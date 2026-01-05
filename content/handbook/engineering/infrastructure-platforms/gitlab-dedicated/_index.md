@@ -55,6 +55,9 @@ To engage with the GitLab Dedicated teams:
   - For feature requests, use the [feature requests issue template](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/.gitlab/issue_templates/feature_request.md) and fill in the required information
 - When creating an issue, it is not necessary to `@`mention anyone
 - In case you want to get attention, use a specific team handle as defined in [group hierarchy below](#gitlab-group-hierarchy)
+- When you need help within hours or days:
+  - We follow the [Request For Help (RFH)](/handbook/support/workflows/how-to-get-help/#the-request-for-help-landing-page) process. Look for our specific templates [here](https://gitlab.com/gitlab-com/request-for-help#infrastucture-section).
+  - For urgent, customer impacting issues follow below [section](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#urgent-availability-or-security-events)
 - Slack channels
   - For GitLab Dedicated specific questions, you can find us in [#f_gitlab_dedicated](https://gitlab.slack.com/archives/C01S0QNSYJ2)
   - The Dedicated Group internally leverages: [#g_dedicated-team](https://gitlab.slack.com/archives/C025LECQY0M)
@@ -66,7 +69,7 @@ To engage with the GitLab Dedicated teams:
 
 ### Urgent Availability or Security Events
 
-In the case of a [Sev-1 or Sev-2 Incident](/handbook/engineering/infrastructure/incident-management/#severities), please *Page* the GitLab Dedicated Engineer On Call. Further guidance on when to use this can be found [here](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#what-is-an-emergency).
+In the case of a [Sev-1 or Sev-2 Incident](/handbook/engineering/infrastructure-platforms/incident-management/#severities), please *Page* the GitLab Dedicated Engineer On Call. Further guidance on when to use this can be found [here](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#what-is-an-emergency).
 
 #### Dedicated for Commercial
 
@@ -760,3 +763,8 @@ Resources used by the team to conduct work are described on the [Development Res
 - Name for [`Switchboard` customer portal](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/7#note_591358260) was suggested by @marin after he spent a day trying to figure out which mixing console (Also known as a switchboard/soundboard) to get for amateur music making. He didn't buy anything, but the suggestion was accepted.
 - Name for [`Amp` management cluster](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/31#note_609710775) was suggested by @ccasella, as it is the instance that is "powering" supply of other instances.
 - [Dedicated Group - Year in Review 2023](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/3681)
+- Dedicated Group - Year in Review 2024 - This year we did an individual team issue:
+  - [Switchboard] (https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/7162)
+  - [Environment Automation] (https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/7167)
+  - [Dedicated for Goverment] (https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/7267)
+- [Dedicated Group - Year in Review 2025] (https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/10957)

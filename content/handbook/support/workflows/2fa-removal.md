@@ -54,6 +54,7 @@ A top-level group owner can [disable 2FA for any enterprise user](https://docs.g
 
 - **Account holder**: The person who uses the account day-to-day. The individual themselves may or may not be the account owner.
 - **Enterprise owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
+- **Owner**: One or more people who represent the business entity who purchased a paid plan with GitLab, hold Owner permissions in that paid namespace, and are NOT [claimed as an Enterprise User](https://docs.gitlab.com/user/enterprise_user).
 
 **Note:** For the purposes of support, a user may still be considered an enterprise user when they meet [support's definition for an enterprise user](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 
@@ -215,6 +216,14 @@ This section is typically done by the peer reviewer. If needed, the peer reviewe
 1. If the user is still unable to pass the risk factor:
    1. Inform them that without verification we will not be able to remove 2FA, use the `Support::SaaS::Gitlab.com::2FA::2FA Removal Verification - GitLab.com - Failed - Final Response` [macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/2FA/2FA%20Removal%20Verification%20-%20GitLab.com%20-%20Failed%20-%20Final%20Response.md?ref_type=heads).
    1. Mark the ticket as "Solved".
+
+#### Request for 2FA removal initiated by an Owner (Non-Enterprise User)
+
+Requests initiated by an Owner (Non-Enterprise User) will be prompted by an autoreply to provide information to satisfy the security challenges.
+
+**Note:** The target user has to be CC'd to the ticket and the challenge questions should be answered directly by the target user. The owner must **NOT** answer the questions on behalf of the target user.
+
+The initial validation and subsequent steps are same as the [request for 2FA removal initiated by the account holder](#request-for-2fa-removal-initiated-by-the-account-holder). 
 
 ##### Backup methods for authenticating an owner
 

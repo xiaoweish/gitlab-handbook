@@ -100,8 +100,8 @@ If you received the same nomination twice (for the same person and the same reas
 
 ##### Any GitLab team member
 
-1. Go to Slack and type `/nominate`
-1. Slack will open a dialog and ask you for some details about the nomination. Use the motivation text field, to write a few sentences describing how the GitLab team member has demonstrated a specific GitLab value in their work.  Please make sure you have viewed the valid and invalid criteria listed above. Don't forget that the nomination request should tie to our values and be detailed enough to ensure that the nomination meets the criteria. You can select the values it applies to.
+1. Go to Slack and type `Nominator` in the search bar and select the Nominator App
+1. Click the 'Nominate!' button to add details about the nomination. Use the text fields to write a few sentences describing how the GitLab team member has demonstrated a specific GitLab value in their work.  Please make sure you have viewed the valid and invalid criteria listed above. Don't forget that the nomination request should tie to our values and be detailed enough to ensure that the nomination meets the criteria. You can select the values it applies to.
 1. If applicable, please be sure to include any relevant issues or merge requests that support the nomination.
 1. Once submitted, the bot will send this over to the manager to kick-off the approval flow.
 1. If at any point in the approval flow the manager or the manager's manager has a question about approving the bonus they can reach out to the manager and/or nominator for more context. If they have remaining questions related to the process and logistics (e.g., where is the bonus in the approval chain?), this [FAQ guide](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) could help clarify, alternatively they can reach out to the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e7b7f30d474c069067429ee0026d431f). For remaining questions regarding guidance on whether to approve a nomination, they can reach out to their aligned [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments).
@@ -280,9 +280,17 @@ Chances are that if you work at GitLab, you have great friends and peers who wou
 - In the past, we had a tiered system of referral bonuses, but we've simplified the structure to add a flat bonus amount.
 - [$1,500](/handbook/total-rewards/compensation/#exchange-rates) base referral bonus for a new hire.
 
+### Q4 Account Executive Referral Incentive (December 8, 2025 - February 23, 2026)
+
+During this limited period, referral bonuses for Account Executive positions will be increased to:
+
+- $7,000 for referrals hired to Commercial or New Business Account Executive roles
+- $10,000 for referrals hired to Strategic or Major Account Executive roles
+These enhanced bonuses apply to any Account Executive referral with a hire date between **December 8, 2025, and February 23, 2026**, and will follow all company referral and payout policies. 
+
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 
-Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
+Please note if the team member has a hire date effective **before 2025-12-07**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
 
 ### How to make a referral
 

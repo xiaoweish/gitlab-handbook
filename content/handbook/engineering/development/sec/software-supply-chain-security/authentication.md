@@ -135,6 +135,18 @@ CODEOWNER file contains commons code areas that can potentially affect authentic
 
 However there are frequently instances where a review request primarily pertains to a non-authentication related development outside of the team, but the review is requested due to an overlap with authentication related features. In such case, we will only review changes to authentication specific files and indicate to the assignee via a comment (mentioning them) that the review is for authentication specific portions only, and they should subsequently request `backend` or `frontend` maintainer reviews separately. A similar technique is followed for reviews directed at `database` reviewers.
 
+- When working on an authentication feature, it's likely that we will have more than one DRI. That is an intentional choice to get faster reviews from that peer(s), and you are encouraged to utilize the peer(s) for reviews.
+- Similarly, when working on authentication features, the team can request reviews internally within the authentication team after checking the reviewer's availability. This should allow for faster review SLA as they will be more familiar with the domain. In such cases reviewers are requested to prioritize those requests over non-authentication changes that will likely take longer to setup or get context of.
+- You can, as always, and especially for non-time sensitive changes take advantage of the roulette. Not all authentication team members are familiar with all domains, and in such cases, they may  redirect the request to another authentication team member or to the roulette. If you need help identifying domain experts for reviews, take a look at the DRI issue, ask in team slack or reach out to the EM.
+
+For reviewers, it looks like the following:
+
+| Reviews | Priority order | SLA for first review|
+| ------ | ------ | ------ |
+| Reviews from ~group::authentication | 1 | 24 hours |
+| Review from other teams as domain experts | 2 | 48 hours |
+| Other BE reviews | 3 | 48 hours |
+
 #### Planning
 
 We plan in monthly cycles in accordance with our [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline). Our typical planning cycle includes:

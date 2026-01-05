@@ -105,4 +105,5 @@ task forward.
 
 1. [CSS Utilities](css-utils/)
 1. [GitLab UI @vue/compat Compatibility](gitlab-ui-vue-compat/)
+1. [Vue 3 Quarantined Tests](vue3-quarantined-tests/)
 1. [Vue 3 Router 4 Test Compatibility](vue3-router4-tests/)

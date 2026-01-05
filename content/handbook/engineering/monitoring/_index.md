@@ -12,7 +12,7 @@ The availability recorded on this page is measured using metrics for selected se
 This page describes the tooling we use internally to monitor GitLab.com.
 The calculation methodology for GitLab.com Service Availability definition is in [the monitoring policy](/handbook/engineering/gitlab-com/policies/monitoring/).
 
-More details on definitions of outage, and degradation are on the [incident-management page](/handbook/engineering/infrastructure/incident-management/#definition-of-outage-vs-degraded-vs-disruption)
+More details on definitions of outage, and degradation are on the [incident-management page](/handbook/engineering/infrastructure-platforms/incident-management/#definition-of-outage-vs-degraded-vs-disruption-and-when-to-communicate)
 
 ## Historical Service Availability
 

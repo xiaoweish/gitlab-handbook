@@ -227,6 +227,10 @@
 /handbook/engineering/infrastructure/team/gitlab-dedicated/ /handbook/engineering/infrastructure-platforms/gitlab-dedicated/ 301
 /handbook/engineering/infrastructure/team/gitlab-dedicated/* /handbook/engineering/infrastructure-platforms/gitlab-dedicated/:splat 301
 
+# Incident Management moved to infrastructure-platforms - remove 2026-02-26
+/handbook/engineering/infrastructure/incident-management/ /handbook/engineering/infrastructure-platforms/incident-management/ 301
+/handbook/engineering/infrastructure/incident-management/* /handbook/engineering/infrastructure-platforms/incident-management/:splat 301
+
 # Removing Papaya Group page per Benefits team - remove 2025-10-20
 /handbook/total-rewards/benefits/general-and-entity-benefits/papaya-global/ /handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/#united-arab-emirates 301
 /handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/total-rewards-processes/ /handbook/total-rewards/benefits/ 301
@@ -270,5 +274,39 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/infrastructure/environments/* /handbook/engineering/infrastructure-platforms/environments/:splat 301
 /handbook/engineering/infrastructure/getting-assistance/ /handbook/engineering/infrastructure-platforms/getting-assistance/ 301
 
+# Rate limiting move to infrastructure-platforms - remove 2026-03-21
+/handbook/engineering/infrastructure/rate-limiting/ /handbook/engineering/infrastructure-platforms/rate-limiting/ 301
+/handbook/engineering/infrastructure/rate-limiting/* /handbook/engineering/infrastructure-platforms/rate-limiting/:splat 301
+
+# DevOps handbook structure reorganization - remove 2026-03-02
+/handbook/engineering/devops/dev/create/ /handbook/engineering/devops/create/ 301
+/handbook/engineering/devops/dev/create/* /handbook/engineering/devops/create/:splat 301
+/handbook/engineering/devops/dev/plan/ /handbook/engineering/devops/plan/ 301
+/handbook/engineering/devops/dev/plan/* /handbook/engineering/devops/plan/:splat 301
+/handbook/engineering/devops/ops/package/ /handbook/engineering/devops/package/ 301
+/handbook/engineering/devops/ops/package/* /handbook/engineering/devops/package/:splat 301
+/handbook/engineering/devops/ops/verify/ /handbook/engineering/devops/verify/ 301
+/handbook/engineering/devops/ops/verify/* /handbook/engineering/devops/verify/:splat 301
+/handbook/engineering/devops/ops/deploy/ /handbook/engineering/devops/deploy/ 301
+/handbook/engineering/devops/ops/deploy/* /handbook/engineering/devops/deploy/:splat 301
+/handbook/engineering/devops/ops/ /handbook/engineering/devops/ 301
+/handbook/engineering/devops/ops/* /handbook/engineering/devops/:splat 301
+
+# Engineering mentoring pages consolidated - remove 2026-06-05
+/handbook/engineering/mentorship/ /handbook/people-group/learning-and-development/mentor/ 301
+/handbook/engineering/careers/mentoring/ /handbook/people-group/learning-and-development/mentor/ 301
+
+# AI Engineering new organization - remove 2026-03-31
+/handbook/engineering/ai/code-creation/ /handbook/engineering/ai/ai-coding 301
+/handbook/engineering/ai/code-creation/knowledge-graph /handbook/engineering/ai/context-systems/knowledge-graph 301
+/handbook/engineering/ai/code-creation/repository_xray /handbook/engineering/ai/context-systems/repository_xray 301
+/handbook/engineering/ai/code-creation/codebase_semantic_indexing /handbook/engineering/ai/context-systems/codebase_semantic_indexing 301
+/handbook/engineering/ai/code-creation/duo_context_exclusion /handbook/engineering/ai/context-systems/duo_context_exclusion 301
+/handbook/engineering/ai/code-creation/* /handbook/engineering/ai/ai-coding/:splat 301
+
+# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
+/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+
 # dev-gitlab-org moved under release-and-deploy - remove 2027-01-31
 /handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/maintenance/dev-gitlab-org /handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/environments/dev-gitlab-org 301
+/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/dev-gitlab-org /handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/environments/dev-gitlab-org 301

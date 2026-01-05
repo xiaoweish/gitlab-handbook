@@ -15,12 +15,12 @@ description: "Security Architects are the trusted security advisors of GitLab En
   - [GitLab Sub-Group](https://gitlab.com/gitlab-com/gl-security/product-security/security-architecture/)
 - **Contact Info**
   - Slack Channels
-    - `#security-architecture`: main channel to engage with the team
+    - `#security-discuss`: main channel to engage with the team
   - Tag on GitLab: `@gitlab-com/gl-security/security-architecture`
 
 ## Overview
 
-[Security Architects](/job-families/security/security-engineer#security-architect) are the
+[Application Security Architects](/job-families/security/security-engineer#security-architect) are the
 trusted security advisors of GitLab Engineering. Security Architecture is a natural extension of the
 greater [Architecture](/handbook/engineering/architecture/) initiative at GitLab. It is the
 preliminary and necessary work to build software with security considerations.
@@ -47,17 +47,20 @@ The process is designed with these constraints in mind:
 - automated as much as possible
 - DRY with strong notes
 
-## Scope of Security Architecture
+## Scope of Application Security Architecture
 
 Any change in our product offering (whether it is a feature, a service, or an acquisition), that
 would impact our security posture. Our security posture is defined by:
 
 - the components we build upon
 - the components we embed
-- everything infrastructure
-- 3rd party services
 - software architecture
 - reference architectures
+
+As of December 2025, we have decentralized Security Architecture across Product Security to reduce unnecessary cross-team dependencies. 
+
+- Application Security Architecture (previously "Security Architecture") sits within [Security Platforms and Architecture](../../security-platforms-architecture/_index.md) and focuses on application-layer concerns
+- Infrastructure Security Architecture is a new function that sits within [Infrastructure Security](../../infrastructure-security/_index.md)
 
 ## Security Architecture Requirements
 
@@ -73,6 +76,7 @@ cycle of source code:
 <!-- Using this page until infrasec requirements are in the handbook -->
 
 - [Security Requirements for Development and Deployment](/handbook/security/planning/security-development-deployment-requirements/)
+- For additional guidance, reach out to [Infrastructure Security](../../infrastructure-security/_index.md)
 
 ### Compliance
 

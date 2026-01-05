@@ -78,9 +78,9 @@ The [Authorization Matrix](https://internal.gitlab.com/handbook/company/authoriz
 
 Follow the [non-disclosure agreement process](/handbook/legal/nda/) to send an NDA.
 
-## NAVEX Compliance Courses
+## Compliance Courses
 
-For information about compliance training, including new hire requirements, and tips for using the NAVEXEngage platform, see [here](/handbook/legal/legalops/navex/).
+For information about compliance training, including new hire requirements, see [here](/handbook/legal/ethics-compliance-program/compliance-training).
 
 ## Freedom of Information Act (FOIA) Requests
 

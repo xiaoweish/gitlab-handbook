@@ -94,7 +94,7 @@ The onboarding program includes individual role-based learning journeys for AEs,
 - Renewals Managers: [RM Onboarding Handbook](/handbook/customer-success/renewals-managers/rm-onboarding/)
 - Customer Success: [CSM Onboarding Handbook](/handbook/customer-success/csm/csm-onboarding/)
 - Customer Success: [CSE Onboarding Handbook](/handbook/customer-success/csm/segment/cse/cse-tm-onboarding/)
-- Solutions Architects: [SA Onboarding Handbook](/handbook/solutions-architects/sa-onboarding/)
+- Solutions Architects: [SA Onboarding Handbook](/handbook/solutions-architects/sa-enablement/sa-onboarding/)
 - Professional Services: [Professional Services Handbook](/handbook/customer-success/professional-services-engineering/)
 - Sales and Business Development - [SDR & BDR Onboarding (Tanuki Tech) Handbook](/handbook/marketing/sales-development/tanuki-tech/)
 

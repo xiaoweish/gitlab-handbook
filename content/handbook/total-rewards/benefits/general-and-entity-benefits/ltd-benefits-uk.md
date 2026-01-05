@@ -134,14 +134,6 @@ As you work with display screens regularly, GitLab reimburses:
 Through our life insurance benefit with Unum, you have access to Employee Assistance and Wellbeing resources.
 
 <details markdown="1">
-<summary>Employee Assistance Program (EAP)</summary>
-
-- Confidential support for personal and work challenges
-- Access the [EAP guide](https://drive.google.com/file/d/1OEXPZxNOq0alVB1fWmF_dso642_F-Yub/view?usp=sharing)
-
-</details>
-
-<details markdown="1">
 <summary>Help@Hand App</summary>
 
 - Remote GP consultations

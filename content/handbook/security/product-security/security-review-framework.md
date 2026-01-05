@@ -7,7 +7,7 @@ security review along with the type of review that needs to be conducted."
 ## Security Review Framework
 
 > [!WARNING]
-> This process is currently being tested by the AppSec team and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
+> This process is in DRAFT and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
 
 This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with
 the right security partners based on your feature's needs, risk profile, and

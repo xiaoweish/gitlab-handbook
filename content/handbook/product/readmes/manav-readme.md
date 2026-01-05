@@ -20,9 +20,9 @@ I am a business-minded technical person. Two things drive my work practice:
 
 2. Optimizing for business results in what we do.  
 
-I take a data-driven approach to make sure we’re making progress in both. You’ll often see me mapping inputs to outputs with data, putting ourselves in our customers’ shoes, and customer feedback. I get a lot of satisfaction in going about that work with my colleagues, building life-long friendships along the way. I believe everything else – feeling of impact, fun, recognition, money, etc – follows.
+I take a data-driven approach to make sure we’re making progress in both. You’ll often see me mapping inputs to outputs with data, putting ourselves in our customers’ shoes, and asking about customer feedback. I get a lot of satisfaction in going about that work with my colleagues, building life-long friendships along the way. I believe everything else – feeling of impact, fun, recognition, money, etc – follows.
 
-I was born and raised in New Delhi, India. I came to the U.S. to study electrical and computer engineering in New York and then moved to San Francisco for what’s now been a 25-year tech career. My wife, whom I met in college, is a psychologist and keeps me accountable to our value system 🙂. We have a 12-year-old son, who is pure joy to be around and inspires us with his curiosity. We cherish our time together at home, with our community, and in our travels. In my spare time, I like sweating it out on a tennis court a couple of times a week.
+I was born and raised in New Delhi, India. I came to the U.S. to study electrical and computer engineering in New York and then moved to San Francisco for what’s now been a 25-year career in tech. My wife, whom I met in college, is a psychologist and keeps me accountable to our value system 🙂. We have a 12-year-old son, who is pure joy to be around and inspires us with his curiosity. We cherish our time together at home, with our community, and in our travels. In my spare time, I like sweating it out on a tennis court a couple of times a week.
 
 I respond to all pronunciations of my name but prefer the original – **Maah-nuhv**.
 
@@ -85,7 +85,7 @@ I expect (and will often ask) for due dates. They are important to me and to the
 ### Meetings
 
 I love meetings that start with a **goal** and an **agenda**. Attendee lists should be as small as possible.  
-> Note: Some invites come from my calendar because my EBA is helping book; in those cases, I do expect the requester to set the agenda.
+> Note: Some invites come from my calendar because my EBA is helping book the session; in those cases, I do expect the requester to set the agenda.
 
 ---
 

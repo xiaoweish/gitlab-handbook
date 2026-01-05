@@ -13,7 +13,7 @@ See [the exhaustive list of projects](#projects) the group maintains.
 
 - Slack channel: [#g_ast-composition-analysis](https://gitlab.slack.com/archives/CKWHYU7U2)
 - Slack alias: @secure_composition_analysis_dev
-- Google groups: composition-analysis-dev@gitlab.com
+- Google groups: <composition-analysis-dev@gitlab.com>
 
 ## How we work
 
@@ -313,7 +313,7 @@ You can leverage quick actions to add the necessary labels.
 /label ~"Category:Container Scanning"
 ```
 
-It's important to add the `~security` and `~"bug::vulnerability"` labels as described above, because the [`AppSec Escalation Engine`](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator/-/blob/3a7e8a4baed7b7e54039558f4f76328046543a0c/README.md#L3) will automatically pick up any issues with these labels and add additional labels `~security-sp-label-missing` and `~security-triage-appsec` as well as mention the issue in the `#sec-appsec` Slack channel. At this point, the [Stable Counterpart](/handbook/engineering/development/sec/secure/#stable-counterparts) or [Application Security team](/handbook/security/product-security/application-security/) triage person will pick up the issue and assign a severity as part of the appsec triage rotation.
+It's important to add the `~security` and `~"bug::vulnerability"` labels as described above, because the [`AppSec Escalation Engine`](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator/-/blob/3a7e8a4baed7b7e54039558f4f76328046543a0c/README.md#L3) will automatically pick up any issues with these labels and add additional labels `~security-sp-label-missing` and `~security-triage-appsec` as well as mention the issue in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/). At this point, the [Stable Counterpart](/handbook/engineering/development/sec/secure/#stable-counterparts) or [Application Security team](/handbook/security/product-security/application-security/) triage person will pick up the issue and assign a severity as part of the appsec triage rotation.
 
 Once the issue is created, please add it to [the vulnerability's linked items](https://docs.gitlab.com/ee/user/application_security/vulnerabilities/#link-a-vulnerability-to-existing-issues) for ease of tracking.
 
@@ -468,7 +468,7 @@ The vulnerabilities reported on the currently used version of the scanner are au
 
 #### Setting up a mirror
 
-1. create a new project in https://gitlab.com/gitlab-org/security-products/dependencies (blank project).
+1. create a new project in <https://gitlab.com/gitlab-org/security-products/dependencies> (blank project).
 2. set up the project repository as [a pull mirror](https://docs.gitlab.com/ee/user/project/repository/mirror/#pulling-from-a-remote-repository) of the upstream repository.
 3. find the git tag that matches the version currently used by our analyzer (usually represented by the `SCANNER_VERSION` variable in the analyzer's `Dockerfile`). Use exact commit if there is no git tag for the corresponding release we use.
 4. create a branch from that ref following naming convention `VERSION-security-checks` where `VERSION` is the version of the upstream scanner we currently use (e.g. `v6.12.0`).

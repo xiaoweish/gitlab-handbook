@@ -114,7 +114,7 @@ When adding a new person to your rotation:
 
 Ensure new team members have access to and understand:
 
-- [On-Call Process & Policies](/handbook/engineering/infrastructure/incident-management/on-call/)
+- [On-Call Process & Policies](/handbook/engineering/infrastructure-platforms/incident-management/on-call/)
 - [Tier 2 On Call Level Up Channel](https://levelup.edcast.com/pathways/ECL-123259b5-e469-485e-a0fe-4be27ee118b3)
 - SSCS-specific runbooks and playbooks (as they're developed)
 - Incident.io training and setup

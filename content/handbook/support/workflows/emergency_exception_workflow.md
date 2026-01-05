@@ -79,6 +79,12 @@ Following is a sample list of problems a customer might submit to GitLab Support
 #### Security incident affecting a publicly-accessible and unpatched self-managed GitLab server
 
 - **Emergency**:  We understand that a security incident can be very unnerving, and so we want to treat them all as emergencies by responding within 30 minutes, most likely not with a Zoom call, and advise the customer to implement measures to prevent access and then to restore from a backup.
+- **Reasoning**: Security incidents require an immediate response from Support to prevent or limit unauthorized access and potential data compromise.
+
+#### Security incident affecting GitLab.com
+
+- **Emergency**: Passwords or tokens have been leaked or exposed, potentially allowing unauthorized access to the customer's GitLab.com resources. Follow the [GitLab.com SIRT emergency workflow](customer_emergencies_workflows.md#gitlabcom-sirt-emergency) to handle this type of emergency.
+- **Reasoning**: Security incidents require an immediate response from Support to prevent or limit unauthorized access and potential data compromise.
 
 ### Situations that Are not Emergencies
 

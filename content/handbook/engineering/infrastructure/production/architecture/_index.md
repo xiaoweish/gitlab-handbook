@@ -74,8 +74,9 @@ In keeping with GitLab's value of transparency, all of the Kubernetes cluster co
 The following projects are used to manage the installation:
 
 - [k8s-workloads/gitlab-com](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com): Contains the GitLab.com configuration for the [GitLab helm chart](https://gitlab.com/gitlab-org/charts/gitlab).
-- [k8s-workloads/gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/): Contains the configuration cluster logging, monitoring and integrations like PlantUML.
-- [k8s-workloads/tanka-deployments](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/tanka-deployments): Contains the configuration for Jaeger and other services not directly related to the GitLab application.
+- [k8s-workloads/gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles/): Contains the configuration cluster logging, monitoring and integrations.
+- [argocd/apps](https://gitlab.com/gitlab-com/gl-infra/argocd/apps): Contains the Applications for all services for ArgoCD.
+- [argocd/config](https://gitlab.com/gitlab-com/gl-infra/argocd/config): Contains the top-level Applications, AppProjects, Repositories, cluster inventory and RBAC configuration for ArgoCD.
 - [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt): Terraform configuration for the cluster, all resources necessary to run the cluster are configured here including the cluster, node pools, service accounts and IP address reservations.
 - [charts](https://gitlab.com/gitlab-com/gl-infra/charts): Charts created by the infrastructure department to deploy services that don't have community charts.
 

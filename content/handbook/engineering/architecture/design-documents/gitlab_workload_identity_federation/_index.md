@@ -83,9 +83,29 @@ sequenceDiagram
     GitLab IAM-->>Client: Return response
 ```
 
+## Dependencies
+
+GitLab Workload Identity Federation has a few dependencies, notably it depends
+on [The New Auth Stack](../new_auth_stack/).
+
+1. **IAM Services**: Required for storing and retrieving external identity
+   provider configurations, identity mapping rules, and service account
+   metadata.
+1. **Secure Token Service (STS)**: Core component responsible for minting access
+   tokens based on external identity tokens, used for API access.
+1. **Service Accounts**: External identities must map to GitLab service accounts
+   for authorization.
+
+## Relationship to Cells Architecture
+
+GitLab Workload Identity Federation is designed to be compatible with the
+[Cells architecture](../cells/). External identity token exchange occurs at the
+appropriate GATE layer, and identity provider configurations replicate across
+the IAM database hierarchy to enable cross-cell access patterns.
+
 ## Decisions
 
-1. [STS-001: Open-source the GLGO service built for GCP integration.](./decisions/001_open_source_glgo.md)
-1. [STS-002: Merge GLGO into IAM service.](./decisions/002_merge_glgo_into_iam_service.md)
-1. STS-003: Implement mapping from external identities to GitLab service accounts.
-1. STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS.
+1. [STS-001: Open-source the GLGO service built for GCP integration](decisions/001_open_source_glgo.md)
+1. [STS-002: Merge GLGO into IAM service](decisions/002_merge_glgo_into_iam_service.md)
+1. STS-003: Implement mapping from external identities to GitLab service accounts
+1. STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS

@@ -35,7 +35,7 @@ The Build Team ensures GitLab components are seamlessly integrated, securely pac
 
 ## Vision
 
-Our vision and direction aligns with the [direction of the broader Delivery Group](https://about.gitlab.com/direction/gitlab_delivery/).
+[The Build Team's vision](vision/) aligns with and supports the broader [Delivery Group](https://about.gitlab.com/direction/gitlab_delivery/).
 
 ### For Internal Customers (Development Teams)
 

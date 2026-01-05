@@ -53,7 +53,7 @@ Perhaps the most useful approach to describing a non-linear workday is to share 
 
 We should pause at this point and recognize that time is still relative. When Darren resumes his workday at 4:30 PM, he has six more hours to contribute if working a standard eight-hour day. It is important to not get caught up in local times. 4:30 PM may sound like an absurd time to resume working, but that's morning, afternoon, and night for various other members on his team.
 
-- Darren resumes his work from 4:30 PM to 10:30 PM, relying on [low-context documentation](/handbook/company/culture/all-remote/) created by his colleagues while he was skiing to understand the current state of work that he is involved in. He contributes asynchronously, as to minimize required [meetings](meetings/) and be considerate of colleagues who may also be working in non-linear fashion.
+- Darren resumes his work from 4:30 PM to 10:30 PM, relying on [low-context documentation](/handbook/communication/#low-context) created by his colleagues while he was skiing to understand the current state of work that he is involved in. He contributes asynchronously, as to minimize required [meetings](meetings/) and be considerate of colleagues who may also be working in non-linear fashion.
 
 ### Examples of a non-linear workday
 

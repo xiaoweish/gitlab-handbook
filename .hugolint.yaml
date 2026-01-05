@@ -4,6 +4,9 @@ exclude:
  - pattern: '^/videos/'
  - pattern: '^/images/'
 
+# Custom anchors
+ - pattern: '^/handbook/communication/#low-context'
+
  # Pages using the `{{% performance-indicators %}}` shortcode.
  - pattern: '^/handbook/engineering/development/performance-indicators/?#'
  - pattern: '^/handbook/engineering/infrastructure/performance-indicators/?#'

@@ -41,7 +41,7 @@ The output of the BIA (designation of a Critical System Tier for a new system) i
 
 ## Reporting
 
-The output of the BIA is reported when [adding a new system](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack) to GitLab's Tech Stack.  The data field for reporting is: `critical_system_tier`.
+The output of the BIA is now reported when submitting an Add a New System request through the [Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) in HelpLab. The field used for reporting this information is: `critical_system_tier`.
 
 ## Exceptions
 

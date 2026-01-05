@@ -331,7 +331,7 @@ We care about what you achieve: the code you shipped, the needle you moved, the 
 
 ##### Dogfooding
 
-We [use our own product](https://en.wikipedia.org/wiki/Eating_your_own_dog_food) in the way our users do to surface improvements that will lead to better [customer results](#results). GitLab is a DevSecOps Platform that can be used by people throughout the business. This is how we use it within GitLab. For example, we use our OKR functionality company-wide to inform product enhancements and for team members to have a great understanding of the customer experience. We also dogfood in the following ways:
+We [use our own product](https://en.wikipedia.org/wiki/Eating_your_own_dog_food) in the way our users do to surface improvements that will lead to better [customer results](#results). GitLab is a DevSecOps Platform that can be used by people throughout the business. This is how we use it within GitLab. For example, our engineering team uses Duo Agent Platform as part of our [standard development process](/handbook/engineering/workflow/duo-first-development/) - this gives team members a great understanding of the customer experience. We also dogfood in the following ways:
 
 1. Our development organization uses GitLab.com to manage the DevOps lifecycle of GitLab itself.
 1. All team members use GitLab to collaborate on this handbook.
@@ -732,7 +732,7 @@ Remember, **brains work differently** and always [assume positive intent](#assum
 
 We also recommend that all team members review the [Reasonable Accommodation](/handbook/people-policies/inc-usa/#reasonable-accommodation) process. A Reasonable Accommodation for a team member could include noise-cancelling headphones, scheduling smaller group session zoom calls, providing very explicit and precise instructions and due-dates when given tasks, or providing a variety of supportive software tools.
 
-The most important thing that managers can do is facilitate an environment in which all team members feel [psychologically safe](/handbook/leadership/emotional-intelligence/psychological-safety/#what-is-psychological-safety) enough to make requests for [what they need](/handbook/company/culture/inclusion/neurodiversity-resources/#resources-for-team-members-and-managers) in order to do their job.
+The most important thing that managers can do is facilitate an environment in which all team members feel [psychologically safe](/handbook/leadership/emotional-intelligence/psychological-safety/#what-is-psychological-safety) enough to make requests for [what they need](/handbook/company/culture/inclusion/neurodiversity-and-neuroinclusion/neurodiversity-resources/#resources-for-team-members-and-managers) in order to do their job.
 
 ##### Family and friends first, work second
 
@@ -933,7 +933,7 @@ In this [GitLab Unfiltered video](https://youtu.be/tPTweQlBS54), GitLab co-found
 
 ##### Everything is in draft
 
-At GitLab, we rarely mark any content or proposals as drafts. Everything is always in draft and subject to change. When everything is in draft, contributions from team members as well as the wider community are welcomed. By having everything in draft and [assuming others have low context](/handbook/company/culture/all-remote/), confusion can be reduced as people have shared access to information.
+At GitLab, we rarely mark any content or proposals as drafts. Everything is always in draft and subject to change. When everything is in draft, contributions from team members as well as the wider community are welcomed. By having everything in draft and [assuming others have low context](/handbook/communication/#low-context), confusion can be reduced as people have shared access to information.
 
 ##### Under construction
 

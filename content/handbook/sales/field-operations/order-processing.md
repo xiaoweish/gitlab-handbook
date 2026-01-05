@@ -629,7 +629,7 @@ For quotes that contain the Professional Services SKU [consulting block](https:/
 
 **For Waived True-Ups that are less than 10 seats**
 
-Sales can bypass the True-Up approval process and directly submit a ticket to the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `L&R internal requests option` option followed by `reset max seats for QSR`. When specifying that the number of seats to be waived is less than 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+Sales can bypass the True-Up approval process and directly submit a ticket to the [Zendesk Form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) using the `L&R internal requests option` option followed by `Gitlab.com Subscription Related  > Reset max seats for QSR`. When specifying that the number of seats to be waived is less than or equal to 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
 
 **For Waived True-Ups that are 10 or greater seats, executive approval is required**
 
@@ -1330,7 +1330,7 @@ This policy dictates the timing of opportunity closure for all sales-assisted de
   - Relevant details about the account/opp seeking a late renewal extension / early booking
   - Why an exception is needed (justification)
   - Impact to the business (Net ARR or Renewal ARR loss)
-  - **Approval from both** Sales VP and Revenue Manager (Please tag Revenue in chatter)
+  - **Approval from** Sales VP per the [Deal Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?tab=t.0#bookmark=kix.ra5sw4kbvcct)
   - Anticipated (revised) Renewal Close Date
 
 - Once all of the above have been documented, request internal support to create a case for Deal Desk on the associated opportunity so that [Sales Operations can take the appropriate actions](https://internal.gitlab.com/handbook/sales/sales-operations/#late-renewal-exception-process) to exclude the opportunity from auto closure.

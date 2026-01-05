@@ -65,7 +65,7 @@ Please refer to the various team pages for response times.
 
 For outages and other urgent matters that require immediate attention:
 
-- Use GitLab's [incident management](../../infrastructure/incident-management/) processes
+- Use GitLab's [incident management](../incident-management/) processes
 - Contact the appropriate on-call engineer if your organization has established escalation procedures
 - For P1 emergencies, you may also reach out directly in team Slack channels while creating the formal issue
 

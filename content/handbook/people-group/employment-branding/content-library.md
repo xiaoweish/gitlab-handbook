@@ -119,6 +119,7 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Articles/Blogs/Features | Category |
 | ------ | ------ |
+| [How the Creation of GitLab’s AI-Native Platform Reflects an Innovative and Collaborative Company Culture](https://builtin.com/articles/how-creation-gitlabs-ai-native-platform-reflects-innovative-and-collaborative-company-culture) | Culture / Product Management |
 | [How a Culture of Learning Unlocks Innovation on These Engineering Teams](https://builtin.com/articles/how-culture-learning-unlocks-innovation-these-engineering-teams#GitLab) | Culture / Engineering |
 | [At GitLab, ‘You’re Not Just Another Number’](https://builtin.com/articles/gitlab-youre-not-just-another-number) | Culture / Sales |
 | [‘If GitLab Wasn’t Already Your Number One Choice, It Should Be’](https://builtin.com/articles/if-gitlab-wasnt-already-your-number-one-choice-it-should-be) | Culture / Sales |

@@ -254,7 +254,7 @@ Due to global phone number regulations, at this time, we can only purchase a loc
 - Spain
 - Netherlands
 - Singapore
-- Austraila
+- Australia
 
 We are also investigating countries where we can purchase toll free numbers we can outbound prospect with. More to come soon.
 
@@ -270,7 +270,7 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 
 ## Call Dispositions
 
-| Call Dispostion Name | Description  | Signal | Sequence Status | Lead/Contact Status |
+| Call Disposition Name | Description  | Signal | Sequence Status | Lead/Contact Status |
 | ------ | ------ | -------| -------| -------|
 | CC: Answered: Info Gathered: Create Stage 0 Opp    |Some qualification questioned were answered and a Stage 0 opp should be created| Positive signal| Ends Sequence | Qualifying |
 | CC: Answered: Create follow up task |Needs follow up in order to gain qualification/no current use case/not the right time| Positive signal | Ends Sequence | Recycle |
@@ -283,7 +283,7 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 | IQM Set | You were able to schedule an IQM while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected| Positive signal | Ends Sequence | Qualifying |
 | Correct Contact: Left Message |You were able to reach the voicemail for the correct contact and you left a message on their machine or with their Personal Assistant | Neutral signal | Sequence Continues | Stays Accepted |
 | Correct Contact: Not Answered/Other |You were able to reach the correct contact through a company directory but it kept ringing. You reached the contacts voicemail but their voicemail was not set up so you could not leave a message|Neutral signal | Sequence Continues | Stays Accepted |
-| Incorrect Contact: Answered |The wrong person answered the phone number that you had for this contact and it is the wrong persons phone number (They were not a personal assistant) A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Referal Sequence. They didn’t take a message for the correct person or give helpful information |  Neutral signal | Ends Sequence | Stays Accepted |
+| Incorrect Contact: Answered |The wrong person answered the phone number that you had for this contact and it is the wrong persons phone number (They were not a personal assistant) A generic task will be created giving you the option to move the lead to recycle or add them to a pre made Referral Sequence. They didn’t take a message for the correct person or give helpful information |  Neutral signal | Ends Sequence | Stays Accepted |
 | Incorrect Contact: Left Message |The wrong person answered the phone and it is the wrong persons phone number (They were not a personal assistant). They took a message for the correct person/gave you the correct number for the contact| Neutral signal | Ends Sequence | Stays Accepted |
 | Incorrect Contact: Not Answered/Other |You got through to the voicemail but the voicemail was for someone other than the person who you were trying to contact. Or the person was not listed in the company directory and you were calling the companies main number |Neutral signal | Ends Sequence | Stays Accepted |
 | Incorrect Contact: Answered: Gave Referral | It was the wrong person but they gave a referral to speak to. Please record in notes who the referral is. | Positive signal | Ends Sequence | Qualifying |
@@ -480,6 +480,18 @@ The table below shows calls placed in the last 7 days, per Sales Development tea
 | XDR APJ | [View Positive Calls](https://web.outreach.io/calls?smart_view=25384) | [View Objections](https://web.outreach.io/calls?smart_view=25396) |
 | SDR AMER | [View Positive Calls](https://web.outreach.io/calls?smart_view=25385) | [View Objections](https://web.outreach.io/calls?smart_view=25398) |
 | SDR EMEA | [View Positive Calls](https://web.outreach.io/calls?smart_view=25386) | [View Objections](https://web.outreach.io/calls?smart_view=25397) |
+
+### Sales Development Kaia Playlists
+
+The playlists below showcase calls that are showing great potential. We use our [Claude call rank prompt on our outbound prospecting project](/handbook/marketing/sales-development/#claude-sales-dev-bdrsdr-user-guide) to sort through all calls that have more than 2' duration on Outreach, and then manually screen as a second step. 
+
+Please find the full list on [Outreach Kaia here](https://web.outreach.io/kaia/playlists/101), and a quick description of their ranking below.
+
+| Category | Score | Description |
+|----------|-------|-------------|
+| **BENCHMARK PERFORMANCE** | 75-100 | Deep discovery, Purposeful use of our sales methodologies, differentiated AI positioning, consultative approach, and strong pipeline quality. Minor gaps only. |
+| **GROWTH OPPORTUNITIES** | 50-74 | Surface-level discovery, generic positioning, single-threaded. Solid foundation with specific refinement needs. |
+| **DEVELOPMENT FOCUS** | 0-49 | Skill-building opportunities. Elements like research, pattern interrupts, discovery or trap-setting questions and differentiatiors are present and can be improved upon. |
 
 ### Comment Quality Standards
 

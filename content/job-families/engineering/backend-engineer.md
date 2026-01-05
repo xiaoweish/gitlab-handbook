@@ -323,7 +323,7 @@ Verify backend engineers are primarily focused on improving the Continuous Integ
 - Work with the Product Manager and Engineering Manager to carefully assess technical feasibility of feature requests
 - Deliver proof-of-concept proposals to help guide technical discussions
 - Identify ways to deliver complex technical projects in an iterative fashion
-- Take [ownership](/handbook/engineering/devops/ops/verify/#mission) of what we build, focusing on stability and availability.
+- Take [ownership](/handbook/engineering/devops/verify/#mission) of what we build, focusing on stability and availability.
 
 ### CI/CD
 
@@ -568,9 +568,9 @@ every GitLab release reaches the public in time.
 - Develop monitoring and alerting to measure release process velocity
 - Identify process bottlenecks and introduce optimizations
 
-### Scalability
+### Production Engineering
 
-The [Scalability team](/handbook/engineering/infrastructure/team/scalability/) is responsible for optimising GitLab.com
+The [Production Engineering team](/handbook/engineering/infrastructure-platforms/production-engineering/) is responsible for optimising GitLab.com
 performance through improving the reliability, availability and performance of individual GitLab services and the application as a whole.
 
 #### Responsibilities

@@ -37,7 +37,7 @@ If you're leaving a team, no longer supporting a service, or have a legitimate r
 
 The frequency depends on your region and team size. [Here's what we're targeting for the DevOps Rails rotation](/handbook/engineering/devops/oncall/rotation-leader/#building-and-maintaining-the-rotation).
 
-[Your rotation leaders conduct quarterly reviews](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#resource-locations) to ensure fairness and prevent burnout. If someone is getting paged constantly, that's valuable data for the team to use in tuning alerts and distributing workload.
+[Your rotation leaders conduct quarterly reviews](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#resource-locations) to ensure fairness and prevent burnout. If someone is getting paged constantly, that's valuable data for the team to use in tuning alerts and distributing workload.
 
 ### If You're Concerned About Fairness
 

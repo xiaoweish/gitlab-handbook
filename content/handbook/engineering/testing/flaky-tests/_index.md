@@ -19,43 +19,89 @@ graph LR
     E -->|No| G[Wonder if this is flaky and retry the job]
 ```
 
-### Automated reporting for the most flaky tests
-
-Automated reporting process for the most flaky tests is described in [Automated Reporting of the most flaky specs](/handbook/engineering/testing/flaky-tests/automated-reporting-of-the-most-flaky-specs).
-
 ## Why is flaky tests management important?
 
 - Flaky tests undermine test results, leading to engineers disregarding test failures as flaky.
 - Manual retries to try to get flaky tests to pass, and the effort needed to investigate flaky tests as failures are a significant waste of time.
 - Managing flaky tests by quickly fixing the cause or removing the test from the test suite allows test time and costs to be used where they add value.
 
-## Flaky tests management process
+## Automated Reporting of Top Flaky Test Files
 
-We started an experiment to [automatically open merge requests for very flaky tests](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/147137) to improve overall pipeline stability and duration.
-To ensure that our product quality is not negatively affected due to test coverage reduction, the following process should be followed:
+GitLab uses custom tooling to automatically identify and report the most impactful flaky test files that block CI/CD pipelines. The [ci-alerts automation](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) creates issues for test files causing repeated pipeline failures, which are then triaged and assigned to Engineering Managers for resolution.
 
-1. Groups are responsible for reviewing their [test-quarantining merge requests](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?label_name=quarantine).
-   These merge requests are meant to start a discussion on whether a test is useful or not.
-   In case a test is impacting `master`' stability heavily, the Engineering Productivity team can merge these merge requests even without a review from their responsible group.
-   The group should still review the merge request and start a discussion about the quarantined test's next step.
-2. Once a test is quarantined, its associated issue will be reported in [weekly group reports](https://gitlab.com/gitlab-org/quality/triage-reports/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=triage%20report&in=TITLE&search=triage%20report%20for&first_page_size=20).
-    Groups can also list all of their [flaky tests](https://gitlab.com/gitlab-org/gitlab/-/issues/?state=opened&label_name%5B%5D=failure%3A%3Aflaky-test&label_name%5B%5D=group%3A%3Axxx) and their [quarantined tests](https://gitlab.com/gitlab-org/gitlab/-/issues/?state=opened&label_name%5B%5D=group%3A%3Axxx&label_name%5B%5D=quarantine) (replace `group::xxx` in the issues list).
-3. The number of quarantined test cases per group is also available as [a dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DRAFTFlakytestissues/MonthlyFlakyTestIssues).
-4. Groups are responsible for ensuring stability and coverage of their own tests, by [getting flaky tests back to running](https://docs.gitlab.com/ee/development/testing_guide/flaky_tests.html#how-to-reproduce-a-flaky-test-locally) or removing them.
+**View all top flaky test file issues:** [automation:top-flaky-test-file label](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/?label_name%5B%5D=automation%3Atop-flaky-test-file)
 
-You can leave any feedback about this process in the [dedicated issue](https://gitlab.com/gitlab-org/quality/engineering-productivity/team/-/issues/447).
+### How It Works
 
-### Goals
+The ci-alerts system analyzes test failure data from ClickHouse to identify test files with the highest impact on pipeline stability. It classifies test files into three categories:
 
-- Increase `master` stability to a solid 95% success rate without manual action
-- Improve productivity - MR merge time - [lower "Average Retry Count"](https://10az.online.tableau.com/#/site/gitlab/views/DRAFTFlakytestissues/FlakyTests?:iid=1)
-- Remove doubts on whether `master` is broken or not
-- Reduce the need to retry a failing job by default
-- Define acceptable thresholds for action like quarantining/focus on refactoring
-- Step towards unlocking [Merge train](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/195)
+1. **Flaky**: Failures spread over 3+ days, still actively failing (≤3 days since last failure)
+2. **Master-broken**: High-volume incidents (≥30 in 12h with 40%+ concentration OR 60+ absolute)
+3. **Unclear**: Don't meet classification criteria
+
+For detailed information about the classification algorithm and configuration, see the [ci-alerts flaky tests reporting documentation](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/doc/flaky_tests_reporting.md).
+
+### Triage Process
+
+Issues created by the automation are triaged by the Development Analytics team and dispatched to the responsible Engineering Managers. The complete triage workflow is documented in the [ci-alerts TRIAGE.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/TRIAGE.md).
+
+**Key steps:**
+
+1. Initial triage to verify genuine flakiness
+2. Dispatch to responsible product group with EM mention
+3. 14-day follow-up with quarantine option if no action taken
+
+### For Engineering Managers
+
+If you've been assigned a top flaky test file issue:
+
+1. **Review the issue description** - Contains impact metrics, Grafana dashboard link, and recommended actions
+2. **Assess the situation** - Use the Grafana dashboard to understand failure patterns
+3. **Take action within 14 days:**
+   - Fix the root cause, or
+   - Merge the provided quarantine MR to unblock pipelines while investigating, or
+   - Request more time if actively working on a fix
+
+For guidance on quarantining tests, see the [quarantine handbook guide](/handbook/engineering/testing/pipeline-triage/#quarantining-tests).
+
+### What About Other Flaky Test Reporting Systems?
+
+You may have noticed other flaky test issues with different labels. GitLab runs multiple flaky test detection systems in parallel:
+
+You may have noticed older flaky test issues with `flakiness::*` labels (e.g., `flakiness::1`, `flakiness::2`). These are from a previous reporting system that runs in parallel with the top flaky test file automation.
+
+**Key differences:**
+
+| Old System (`flakiness::*` labels) | New System (`automation:top-flaky-test-file`) |
+|---|---|
+| Only shows failures on master branch | Includes both MRs and master |
+| Only shows tests that failed then succeeded in the same job (via retry) | Shows tests that actually blocked pipelines |
+| Doesn't impact pipeline stability | Directly measures pipeline blocking impact |
+
+**The old system has significant shortcomings** - it misses the tests that actually block engineers from shipping features and fixes.
+
+**Recommendation:** Prioritize issues with the `automation:top-flaky-test-file` label, as these represent tests actively blocking engineers from shipping features and fixes.
+
+The two systems will eventually be merged into a unified reporting mechanism.
+
+### Technical Details
+
+For developers and automation maintainers:
+
+- **Source code:** [gitlab-org/quality/analytics/ci-alerts](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts)
+- **Classification algorithm:** [doc/flaky_tests_reporting.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/doc/flaky_tests_reporting.md)
+- **Triage workflow:** [TRIAGE.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/TRIAGE.md)
+- **Schedule:** Runs weekly on Sundays at 10:00 UTC
+
+### Getting Help
+
+For questions or support:
+
+- **Slack:** [#g_development_analytics](https://gitlab.enterprise.slack.com/archives/C064M4D2V37)
 
 ## Additional resources
 
+- [Detailed Quarantine Process](../test-governance/detailed-quarantine-process.md) - Overall process for quarantined tests at GitLab
+- [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical reference for debugging and reproducing flaky tests
 - [Flaky tests technical documentation](https://docs.gitlab.com/ee/development/testing_guide/flaky_tests.html)
-- [Measure and act on flaky specs](https://gitlab.com/groups/gitlab-org/-/epics/8789)
-- [Flaky tests dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2283052/views)
+- [Flaky tests dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview)

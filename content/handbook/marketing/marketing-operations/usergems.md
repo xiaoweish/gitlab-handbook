@@ -30,7 +30,11 @@ UserGems helps GitLab track up to 50K matched contacts from different, carefully
 
 In a separate motion to the contact tracking, UserGems also helps GitLab identify **New Hires & Promotions** into our target accounts.
 
-The current list of target accounts UserGems is tracking for GitLab can be viewed using this [Salesforce Report](https://gitlab.lightning.force.com/lightning/r/Report/00OPL0000044fjp/view).
+The current list of target accounts UserGems is tracking for GitLab are as follows:
+
+1. [Compensation Target Prospect Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OPL0000044fjp/view)
+2. [6Sense 6QA Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OQq000003Gf77MAC/view)
+3. [Base Accounts](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000EtAcz2AF/view)
 
 ### What happens when UserGems detects a job change?
 
@@ -65,6 +69,19 @@ Either through reporting or on the lead/contact/UserGems objects, you'll be able
 - *UG - Past Contact*; - This field will be updated on the net new leads created by UG and will link to the previous contact for which the job change was identified;
 - *UG - Past Title*; - This field will be updated on the net new leads created by UG with the title the contact had prior to the job change;
 
+### UserGems Campaign Overview
+
+| Campaign Name | Purpose | Use Case | Signals | Initial Source | Status |
+|---------------|---------|----------|---------|----------------|--------|
+| [UG Contact Tracking](https://gitlab.lightning.force.com/lightning/r/701PL00000MTSqnYAH/view) | Track GitLab champions who have changed companies | Immediate action when champions move to new accounts - leverage existing relationship | Past Champion | UserGems Contact Tracking | Inactive |
+| [UG New Hires & Promos](https://gitlab.lightning.force.com/lightning/r/701PL00000MTkJ0YAL/view) | Monitor job changes at tracked accounts | Engage new decision makers or elevated contacts at key accounts | New Hires, Promotions | UserGems - New Hires & Promotions | Inactive |
+| [UG - PipeGenDays - 7/23](https://gitlab.lightning.force.com/lightning/r/701Qq00000h0qbGIAQ/view) | Track attendees from PipeGenDays event | Follow up with engaged event attendees on discussions and next steps | N/A | UserGems | Inactive |
+| [UG - Engage Past Champions at ICP Companies](https://gitlab.lightning.force.com/lightning/r/701PL00000h1b4rYAA/view) | Re-engage former champions now at ideal customer profile accounts | Warm outreach leveraging past positive experience at new high-value accounts | Past Champion | UserGems | Active |
+| [UG - Multithread Other Decision Makers Past Champions](https://gitlab.lightning.force.com/lightning/r/701PL00000h1gNrYAI/view) | Expand relationships at accounts with existing champions | Build broader relationships beyond single champion contact | New Hires, Promotions, Multi-thread | UserGems - New Hires & Promotions | Active |
+| [UG - Re-Engage Past Champions at ICP Companies](https://gitlab.lightning.force.com/lightning/r/701PL00000h1SrvYAE/view) | Revive relationships with dormant champions at ICP accounts | Prioritize outreach to reactivate valuable relationships at high-potential accounts | Multi-thread, Past Champions, New Hires, Revive Closed Lost | UserGems | Active |
+| [UG - Revive Closed Lost Opps: Re-Engage Past Evaluators](https://gitlab.lightning.force.com/lightning/r/701Qq00000lOVsPIAW/view) | Re-approach contacts from lost opportunities | Revisit conversation as time has passed and circumstances may have changed | Revive Closed Lost | UserGems | Active |
+| [UG - Revive Closed Lost Opps: Engage Newly Joined Decision Makers](https://gitlab.lightning.force.com/lightning/r/701Qq00000lOOkqIAG/view) | Target new decision makers at accounts with past lost opportunities | Fresh outreach angle with new stakeholders who weren't part of previous evaluation | New Hires, Promotions | UserGems - New Hires & Promotions | Active |
+
 ### UserGems Meeting Assistant
 
 UserGems Meeting Assistant is a separate stand alone feature of UG that syncs to SDRs/BDRs Google Calendars and captures & enriches the third party contact data present in their meetings. If this contact data meets all necessary criteria, it is added as a contact in our SFDC instance.
@@ -91,21 +108,21 @@ Traction Complete will be used to route the leads created by UserGems as well as
 
 Do keep in mind that the notifications will be turned off for the retro-active leads due to the high volume of these leads, notifications will be turned back on after the first initial batch is completed.
 
-UserGems leads will be marked as high priority with a high priority reason of `UserGems Lead`, which allows leads to be assigned at creation. Leads are assigned to BDR when there's a BDR assigned, and any of the following criteria below:
+UserGems leads will be marked as high priority with a high priority reason of `UserGems Lead`, which allows leads to be assigned at creation. Leads are assigned to BDR when there's a BDR assigned and any of the following criteria below:
 
 1. Actively Working
 2. PubSec, FINS, Telco, BASE or APJ
 
 If false, they will be assigned to SDR.
 
-| Notifications                                                                                                                                | Related Object | Recipients | Filter                                                                                                                                                                                                                   |
-| -------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1A. Tracked Contacts that joined a new business, no open opps (less than 3 months)                                                           | Lead           | BDR/SDR    | Source = UserGems Contact Tracking<br>Count of Open Opps = 0<br>UG - Started Within the Last 3 month = Yes                                                                                                               |
-| 1B. Tracked Contacts that joined a new business, no open opps (more than 3 months)                                                           | Lead           | BDR/SDR    | Source = UserGems Contact Tracking<br>Count of Open Opps = 0<br>UG - Started Within the Last 3 month = No                                                                                                              |
-| 1C. Tracked Contacts that joined a business where we have an open opp at stage 3 or beyond.                                                  | Lead           | AE and Renewal Manager        | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping<br>UG - Started Within the Last 6 month = Yes                                             |
-| 1D. Tracked Contacts that joined a business where we have an open opp at stage 0, 1 or 2 OR are a customer account with an open renewal opp. | Lead           | BDR, AE and Renewal Manager  | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping<br>Count of Open Renewal Opps GREATER THAN 0<br>UG - Started Within the Last 6 month = Yes |
-| 3A. Contact leaves Company with Opportunity is in stage 3 and beyond                                                                         | Contact        | AE and Renewal Manager         | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                             |
-| 3B. Contact leaves Company with Opportunity is in stage 1 or 2.                                                                              | Contact        | BDR, AE and Renewal Manager  | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                              |
+| Notifications                                                                                                                                | Related Object | Recipients | Filter                                                                                                                                                                                                                   | Status |
+| -------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 1A. Tracked Contacts that joined a new business, no open opps (less than 3 months)                                                           | Lead           | BDR/SDR    | Source = UserGems Contact Tracking<br>Count of Open Opps = 0<br>UG - Started Within the Last 3 month = Yes                                                                                                               | Inactive |
+| 1B. Tracked Contacts that joined a new business, no open opps (more than 3 months)                                                           | Lead           | BDR/SDR    | Source = UserGems Contact Tracking<br>Count of Open Opps = 0<br>UG - Started Within the Last 3 month = No                                                                                                              | Inactive |
+| 1C. Tracked Contacts that joined a business where we have an open opp at stage 3 or beyond.                                                  | Lead           | AE and Renewal Manager        | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping<br>UG - Started Within the Last 6 month = Yes                                             | Active |
+| 1D. Tracked Contacts that joined a business where we have an open opp at stage 0, 1 or 2 OR are a customer account with an open renewal opp. | Lead           | BDR, AE and Renewal Manager  | Source = UserGems Contact Tracking<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping<br>Count of Open Renewal Opps GREATER THAN 0<br>UG - Started Within the Last 6 month = Yes | Active |
+| 3A. Contact leaves Company with Opportunity is in stage 3 and beyond                                                                         | Contact        | AE and Renewal Manager         | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage != 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                             | Active |
+| 3B. Contact leaves Company with Opportunity is in stage 1 or 2.                                                                              | Contact        | AE and Renewal Manager  | UG - No Longer at Company = True<br>Count of Open Opps GREATER THAN 0<br>Stage = 0-Pending Acceptance,1-Discovery,2-Scoping                                                                                              | Active |
 
 ### Dynamic Layouts
 

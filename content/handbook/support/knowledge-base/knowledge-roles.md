@@ -5,7 +5,7 @@ description: Knowledge Roles and Permissions
 
  Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-## Knowledge Contributors (Support Engieneers, Everyone)
+## Knowledge Contributors (Support Engineers, Everyone)
 
 |Task                                   | Executed In                              |
 |:------------------------------------  |:-----------------------------------------|

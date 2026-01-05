@@ -7,9 +7,10 @@ coaches: [ "@ntepluhina", "@igor.drozdov" ]
 dris: [ "@armin.pasalic" ]
 owning-stage: "~devops::plan"
 participating-stages: []
-# Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
+
+{{< engineering/design-document-header >}}
 
 ## Summary
 
@@ -62,7 +63,7 @@ integration:
 - Creating a generic GraphQL client library
 - Parallel mutation execution (GraphQL executes mutations sequentially)
 
-## Proposal
+## Solution
 
 Introduce a **two-layer architecture** for GraphQL-based MCP tools:
 

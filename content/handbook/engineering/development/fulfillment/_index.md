@@ -510,7 +510,7 @@ Zuora follows a [release calendar](/handbook/business-technology/enterprise-appl
 
 On going [Fulfillment Platform](/handbook/engineering/development/fulfillment/fulfillment-platform/) work will provide greater observability to all of the Fulfillment systems. In the meantime, however, we have some tools like [CustomersDot health](https://customersdot.cloudwatch.net/) that post to [#s_fulfillment_status](https://gitlab.slack.com/archives/CL7SX4N86) in Slack. On occasion, there are reports of systemic critical trouble like a liveliness probe check failure, invalid SSL certificate, or other application errors. Look to the following sub-sections below for ways that you can contribute to error resolution.
 
-See this handbook page for more information on [GitLab Monitoring](/handbook/engineering/monitoring/) and [Incident Management](/handbook/engineering/infrastructure/incident-management/).
+See this handbook page for more information on [GitLab Monitoring](/handbook/engineering/monitoring/) and [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/).
 
 #### Escalation process for incidents or outages
 
@@ -521,7 +521,7 @@ Fulfillment has implemented a [Tier 2 SME on-call rotation](https://gitlab.com/g
 **When Tier 2 gets paged:**
 
 - During incidents or outages, the Engineer on Call (EOC) can escalate to the Fulfillment Tier 2 SME on-call rotation through incident.io
-- The Tier 2 SME rotation follows a [defined escalation path](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/):
+- The Tier 2 SME rotation follows a [defined escalation path](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/):
   - **Level 1**: Current SME on-call based on schedule rotation (EMEA, AMER, or APAC)
   - **Level 2**: If Level 1 is not acknowledged within 15 minutes, escalation proceeds via round-robin to all team members
   - **Level 3**: Further escalation to [James Lopez](https://gitlab.com/jameslopez)
@@ -532,7 +532,7 @@ Fulfillment has implemented a [Tier 2 SME on-call rotation](https://gitlab.com/g
 
 **General incident reporting:**
 
-1. When an outage occurs, the [SRE on-call](/handbook/engineering/on-call/) is notified automatically. Incidents can also be [reported manually](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+1. When an outage occurs, the [SRE on-call](/handbook/engineering/on-call/) is notified automatically. Incidents can also be [reported manually](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 1. When required, the SRE on-call or incident reporter can ping `@fulfillment-engineering` on Slack to notify and get help from the team
 
 #### Escalation process for urgent issues
@@ -558,7 +558,7 @@ In these cases please ensure:
 
 #### Declaring incidents
 
-[Raising an incident](/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack) is always an option if you need immediate attention on a blocking problem.
+[Raising an incident](/handbook/engineering/infrastructure-platforms/incident-management/#report-an-incident-via-slack) is always an option if you need immediate attention on a blocking problem.
 
 Examples of blocking problems include:
 

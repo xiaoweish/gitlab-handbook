@@ -122,8 +122,8 @@ We handle these through:
    ```ruby
    # Finding the designated type for a feature
    # (concrete class name might be subject to change).
-   WorkItems::TypeProvider.new(namespace).service_desk_type
-   WorkItems::TypeProvider.new(namespace).incident_type
+   WorkItems::TypesFramework::Provider.new(namespace).service_desk_type
+   WorkItems::TypesFramework::Provider.new(namespace).incident_type
    ```
 
 ### Required widgets
@@ -132,11 +132,20 @@ Types like `ticket` and `incident` have mandatory widgets needed for their assoc
 These required widgets are defined as part of the system-defined type definition and
 inherited by converted custom types via `converted_from_system_defined_identifier`.
 
-### Implementation and release plan
+## Implementation Details
+
+The implementation uses the `WorkItems::TypesFramework` namespace to organize type-related functionality and provide clear separation of concerns.
+It continues the pattern we established with the `WorkItems::Statuses` namespace where we grouped all status related functionality in.
+In detail this means:
+
+1. System-defined classes using the `FixedItemsModel` use the `WorkItems::TypesFramework::SystemDefined` namespace.
+1. Models and classes for custom type related concepts use the `WorkItems::TypesFramework::Custom` namespace.
+
+## Implementation and release plan
 
 We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
 
-#### Beta
+### Beta
 
 For Beta (what we want to demo)
 
@@ -149,14 +158,14 @@ For Beta (what we want to demo)
    3. Create new project level work item types
 5. New types can have an icon and behave like issues in terms of widgets and hierarchy. Users can associate new types to custom fields and status lifecycles in the top-level group.
 
-#### GA (MVC1)
+### GA (MVC1)
 
 For GA (what we want to ship)
 
 1. Add cascading setting to enable/disable a type on any hierarchy level
 2. Add setting to lock visibility for groups/projects on the top level
 
-#### Remaining iterations
+### Remaining iterations
 
 For completeness the remaining iterations/phases that would follow after GA/MVC1 are these. They don't necessarily depend on each other so the order could be changed:
 
@@ -164,9 +173,35 @@ For completeness the remaining iterations/phases that would follow after GA/MVC1
 2. [Customizable types within groups and configurable hierarchy](https://gitlab.com/groups/gitlab-org/-/epics/20076)
 3. [Enhanced configuration options for types (policies)](https://gitlab.com/groups/gitlab-org/-/epics/20077)
 
-#### Timeline
+### Timeline
 
 The target dates are linked in the [internal wiki page](https://gitlab.com/groups/gitlab-org/plan-stage/-/wikis/Plan-Stage-Roadmap/Configurable-Work-Item-Types#target-dates) which may change depending on implementation blockers.
+
+## License and tier considerations
+
+Custom work item types are a Premium and above feature.
+When a customer downgrades to a tier that does not support custom types, we apply the following strategy:
+
+### Downgrade behavior
+
+On downgrade, we keep all existing configurations and data intact but disallow mutations:
+
+- Existing custom types and their configurations remain accessible for reading
+- Creating new custom types is blocked
+- Modifying existing custom types is blocked
+- Relationships and hierarchy remain intact but cannot be modified beyond current license capabilities
+- Renamed system-defined types keep their custom names and cannot be modified further
+
+This approach avoids destructive actions and data loss while clearly communicating the reduced functionality
+of the downgraded tier and is in line with downgrade behavior of the status and custom fields features.
+
+### Custom type limits
+
+We enforce a limit of `30` custom types (excluding system-defined types) per root namespace/organization for the Premium tier.
+
+### Future tier differentiation
+
+In future iterations, we may introduce additional restrictions between Premium and Ultimate tiers, such as hierarchy depth limits. These will follow the same strategy: keep existing configurations and relationships, but restrict new usage and modifications beyond the current license capabilities.
 
 ## Decision registry
 
@@ -184,6 +219,9 @@ The target dates are linked in the [internal wiki page](https://gitlab.com/group
 5. [Use configuration-based approach for type behavior instead of separate capability concept](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17119#ai-summary-of-the-discussion-in-slack-for-the-record).
 
    We explored introducing both "capabilities" (exclusive type identities) and "configurations" (behavioral flags) but chose a unified configuration approach. With only two special types requiring exclusive handling, a single concept is simpler to understand and maintain for now.
+
+6. [We use the `WorkItems::TypesFramework` namespace](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/212636#note_2948286714).
+7. [On license downgrade, keep existing configurations and data but disallow mutations](https://gitlab.com/gitlab-org/gitlab/-/issues/579231).
 
 ## Resources
 

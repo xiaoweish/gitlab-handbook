@@ -38,7 +38,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 - 100% premium coverage for Dependents
   - Spouse/ Domestic Partner
   - 4 dependent children, up to 25 years of age
-  - 2 dependent parents / In-law up to the age of 80yrs
+  - 2 dependent parents / In-law up to the age of 80yrs (Cross combination not allowed for parents.)
 
 </details>
 
@@ -61,7 +61,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 1. Team members will be prompted to fill out a benefit onboarding form on their first day
 2. Membership details arrives within 3 weeks of start date
 3. If team members need access to coverage prior to receiving membership details, please contact Vijay Gupta: Vijay.Gupta@wtwco.com
-4. To add or remove dependents during life events (marriage, birth, death), complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd_q5OFt2kvhV4SvR8aghgGdpG_WzhEf8Jdb81I1PYnlRzSMA/viewform?usp=sharing&ouid=115600862362829120699). You must request to enter the plan within 30 days of the event.
+4. To add or remove dependents during life events (marriage, birth, death), complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd_q5OFt2kvhV4SvR8aghgGdpG_WzhEf8Jdb81I1PYnlRzSMA/viewform?usp=sharing&ouid=115600862362829120699). You must submit your request within 15 days of the life event to ensure the People Team can process your enrollment within the plan's 30-day policy window. Requests submitted after 15 days may not be processed in time, and you'll need to wait until the November open enrollment period to make changes.
 
 </details>
 
@@ -74,7 +74,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 
 #### Annual Health Check Ups
 
-GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care.
+GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care. See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
 
 <details markdown="1">
 
@@ -94,6 +94,8 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 4. Booking confirmation within 48 hours, post health check reports available inapp under order summary
 5. See full instructions on slides 31-35 of the [India Benefit Deck](https://drive.google.com/file/d/1sqHJEL28ZFwDYq3Y5B5TIqTLIGkf7Z8Z/view)
 
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
+
 </details>
 
 <details markdown="1">
@@ -103,6 +105,8 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 - Pranav Ramakanthan: `pranav.ramakanthan@connectandheal.com`
 - Dr Mansi Pandit:  `mansi.pandit@connectandheal.com`
 - Escalations: Vijay Gupta - `Vijay.Gupta@wtwco.com`
+
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
 
 </details>
 
@@ -209,6 +213,10 @@ Please refer to the [Internal handbook Payroll Page](https://internal.gitlab.com
 
 - Team members can access their payslips through OKTA.
 - Leavers can access their payslips through their personal email address for a period of 90 days.
+
+#### Compensation Structure Details
+
+Your compensation structure consists of Basic Salary, Leave Travel Allowance, House Rent Allowance, and Conveyance Allowance. For those under the old tax regime, please see the [Tax-Savings Details Document](https://docs.google.com/document/d/1Vg2vT4cMZze0nLa-asyoQxb1AYHM2aZcPBoGrbTH-gY/edit?tab=t.0) on how to avail the LTA, HRA, and conveyance allowance pieces. 
 
 ### Working hours
 

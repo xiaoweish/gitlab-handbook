@@ -28,7 +28,7 @@ If you determine that a meeting is needed to move a project forward, address a b
 1. Link the agenda in the meeting invite.
 1. Establish the agenda as far in advance of the meeting as possible.
 1. Agendas should use [numbered lists](/handbook/communication/#writing-style-guidelines), not bulleted lists.
-1. `Context` section includes: The goal(s) of the meeting; clear pre-work or pre-watch/read instructions; intent and expected outcomes using [low-context communication](/handbook/company/culture/all-remote/).
+1. `Context` section includes: The goal(s) of the meeting; clear pre-work or pre-watch/read instructions; intent and expected outcomes using [low-context communication](/handbook/communication/#low-context).
 
 ### Pre-work and meeting kick-off
 

@@ -46,7 +46,7 @@ It also happens to be a great remote whiteboarding tool.
 1. Multiple people can write at the same time, allowing purer trains of thought to reach canvas versus waiting your turn
 1. Can see what people are looking at in real-time via cursor indicators
 1. Can make suggestions
-1. Can make [low-context comments](/handbook/company/culture/all-remote/) that are time-stamped
+1. Can make [low-context comments](/handbook/communication/#low-context) that are time-stamped
 1. Can change hierarchy with indentation
 1. Can copy and paste
 1. Doesn't run out of space

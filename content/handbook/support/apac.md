@@ -131,7 +131,10 @@ each financial quarter.
 
 | **Quarter** | **Cliff Number** | **Notification Issue**  |
 |-------------| ---------------- | ------------------------|
-| FY26-Q1 (Current) | 8 | [STM#6651](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6651) |
+| FY26-Q4 (Current) | 6 | [STM#7281](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7281) |
+| FY26-Q3 | 9 | Not calculated until Q4 so not notified |
+| FY26-Q2 | 9 | Not calculated until Q4 so not notified |
+| FY26-Q1 | 8 | [STM#6651](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6651) |
 | FY25-Q4 | 9 | [STM#6468](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6468) |
 | FY25-Q3 | 9 | Not calculated until Q4 so not notified |
 | FY25-Q2 | 8 | [STM#6046](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6046) |

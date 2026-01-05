@@ -4,7 +4,7 @@ controlled_document: true
 ---
 
 {{% alert color="warning" %}}
-If you're a GitLab team member and are looking to alert Reliability Engineering about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+If you're a GitLab team member and are looking to alert Reliability Engineering about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 {{% /alert %}}
 
 {{% alert color="warning" %}}
@@ -43,7 +43,7 @@ Functional queues track team workloads (`infrastructure`, `security`, etc) and a
 The `production` queue tracks events in production, namely:
 
 - [changes](/handbook/engineering/infrastructure-platforms/change-management/)
-- [incidents](/handbook/engineering/infrastructure/incident-management/)
+- [incidents](/handbook/engineering/infrastructure-platforms/incident-management/)
 - deltas (exceptions) -- still need to do handbook write up
 
 Over time, we will implement hooks into our automation to *automagically* inject change audit data into the `production` queue.
@@ -90,7 +90,7 @@ Type labels are very important. They define what kind of issue this is. Every is
 |       Label        | Description                                                                                                             |
 |--------------------|-------------------------------------------------------------------------------------------------------------------------|
 |      `~Change`     | Represents a Change on infrastructure please check details on : [Change](/handbook/engineering/infrastructure-platforms/change-management/)                             |
-|     `~Incident`    | Represents a Incident on infrastructure please check details on : [Incident](/handbook/engineering/infrastructure/incident-management/)                           |
+|     `~Incident`    | Represents a Incident on infrastructure please check details on : [Incident](/handbook/engineering/infrastructure-platforms/incident-management/)                           |
 |     `~Database`    | Label for problems related to database                                                                                  |
 |     `~Security`    | Label for problems related to security                                                                                  |
 

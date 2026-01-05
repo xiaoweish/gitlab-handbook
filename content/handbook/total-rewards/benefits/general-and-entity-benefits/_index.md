@@ -18,12 +18,12 @@ Additional benefits are available based on your employment location. Select your
 
 | EMEA  | Americas | APAC | Global Partners |
 |------|-----------|----------|----------|
-| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/) |
+| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/) |
 | [GitLab BV (Belgium)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/) | [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) | [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/) | [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/) |
 | [GitLab BV (Finland)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/) |  | [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/) |  |
 | [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/) |  | [GitLab Singapore Pte Ltd](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/) | |
 | [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/) |  | [GitLab India Private Limited](/handbook/entity/india-pvt-ltd/) | |
-| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  |  | |
+| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  | [GitLab PTY New Zealand](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand/) | |
 | [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/) |  |  | |
 | [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/) |  |  | |
 | [Gitlab Israel LTD](/handbook/entity/israel-ltd/) |  |  | |
@@ -297,6 +297,47 @@ When natural disasters or unexpected emergencies create financial hardship, GitL
 - **Need assistance?** Visit the [GitLab Cares Portal](/handbook/total-rewards/benefits/general-and-entity-benefits/#gitlab-cares---disaster-relief-program) to check eligibility and apply
 - **Want to contribute?** Select 'Contribute to the Fund' on the portal
 - **Tax Benefits:** Donations are tax-deductible (country-specific tax laws apply)
+
+</details>
+
+#### Bereave Support Benefits
+
+GitLab recognizes that navigating loss and grief are among life's most challenging experiences. We've partnered with [Bereave](https://www.bereave.io/) to provide comprehensive support for team members during these difficult times.
+
+**Effective 2026-01-01**, All GitLab team members have access to [Bereavement Support Benefits](https://drive.google.com/file/d/1cl4KvZ7OVEbPKppZg9unadF6FypuRUDh/view?usp=sharing) through Bereave.
+
+<details markdown="1">
+<summary>Benefit Features</summary>
+
+**For All Team Members**:
+
+- Grief Support Resources: Access to comprehensive guides on navigating various types of loss
+- Practical Checklists: Step-by-step guides for handling logistics during bereavement
+- Support Networks: Resources for supporting colleagues, friends, and family members experiencing loss
+- Family Collaboration: Ability to invite family members to collaborate on platform resources
+- 24/7 Access: Platform available whenever you need support
+- [Getting Started: A Tour of the Bereave Platform](https://www.youtube.com/watch?v=eaGNnMpKrUs)
+
+**For Managers**:
+
+- People Manager Resources: Specialized content on supporting grieving team members
+- Coaching Support: Access to expert guidance during critical situations
+- Communication Tools: Templates and guides for sensitive conversations
+- Team Support Strategies: Best practices for maintaining team cohesion during difficult times
+- [Bereave Tour Walkthrough](https://www.youtube.com/watch?v=NmMhMPfHaJs) for Managers
+
+</details>
+
+<details markdown="1">
+<summary>How to Access</summary>
+
+Enrollment instructions via SSO will be sent in early January.
+
+</details>
+
+<summary>Contact Details</summary>
+
+For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.
 
 </details>
 

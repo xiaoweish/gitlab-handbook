@@ -108,7 +108,7 @@ The Senior Solutions Architect is a [grade 7](/handbook/total-rewards/compensati
 - Regularly enhances GitLab documentation for clarity and accuracy as well as adding new explanations, examples and sections.
 - Share subject matter expertise through Slack posts, documentation updates, communities of practice, issue and MR participation and other common GitLab collaboration mechanisms.
 - Coach sales team-members on deal qualification when necessary.
-- Contributes to SA organizational initiatives that drive postivie impact towards our vision and goals
+- Contributes to SA organizational initiatives that drive positive impact towards our vision and goals
 
 #### Senior Solutions Architect Requirements
 

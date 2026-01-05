@@ -63,17 +63,19 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 * DevOps Engineering
 ** Create
 *** Code Review
-*** Remote Development
 *** Source Code
 *** Import
-** Ops
-*** Deploy
-*** Package
-*** Verify:Runner
-*** Verify:CI Platform
-*** Verify:Pipelines
-**** Pipeline Authoring
-**** Pipeline Execution
+** Package
+*** Container Registry
+*** Package Registry
+** Runner
+*** Environments
+*** Runner Core
+*** CI Functions Platform
+** Verify
+*** CI Platform
+*** Pipeline Authoring
+*** Pipeline Execution
 ** Plan
 *** Product Planning
 *** Project Management
@@ -81,14 +83,7 @@ Our approach to quality will evolve in 3 phases, ultimately targeting ease of us
 @endwbs
 ```
 
-The DevOps department is comprised of:
-
-- [Dev](/handbook/engineering/devops/dev/)
-- [Ops](/handbook/engineering/devops/ops/)
-
-To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
-
-**Onboarding**
+### Onboarding
 
 Welcome to GitLab! We are excited for you to join us.
 Here are some curated resources to get you started:
@@ -103,8 +98,9 @@ Here are some curated resources to get you started:
 | **Meeting (Internal Only, limited access)** | **Frequency** | **DRI**  | **Topics**  |
 |-------|--------|-------|----------|
 | [SaaS Availability](/handbook/engineering/#saas-availability-weekly-standup)   | Weekly        | Infrastructure  | Incident corrective actions, Feature Change Lock status, Past Due Infradev, Error Budget, or Security updates    |
-| Core DevOps Meeting     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
+| DevOps Weekly     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
 |[Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh)       | Weekly        | Michelle Gill   | Coordination on shared quality objectives (bug burndown, instrumentation) across groups   |
+| Core DevOps All-Hands | Every other month | Anand, Michelle, Marcel | Look-back at progress made, forecast upcoming vision, calls to action |
 
 ### Slack Channels
 
@@ -131,14 +127,19 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
 
 ## How We Work
 
+### Planning & Priorities
+
+To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
+
+Core DevOps aligns our work with GitLab's [top 5 company objectives](https://gitlab.com/groups/gitlab-operating-model/-/epics?sort=created_date&state=opened&parent_id=None&label_name%5B%5D=Operating%20Model%3A%3A%201%20-%20Company%20Objective&first_page_size=20), which cascade from the E-Group and [Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/). Our strategic priorities are tracked transparently in the [Core DevOps Planning Project](https://gitlab.com/gitlab-org/core-devops/planning/issues), including the [Planning Overview](https://gitlab.com/gitlab-org/core-devops/planning/issues/-/work_items/1) which provides a high-level view of company priorities and Core DevOps alignment.
+
 ### Incident Management
 
-Team members in [some job families](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) contribute to incident management directly through an on-call schedule for Incident Managers.
-Team members should [complete onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) so they can be added to the schedule when needed.
-These [frequently asked questions](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions) cover exemptions and changing shifts.
+1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
+1. All engineers who meet eligibility criteria contribute to incident management through the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
+1. Some Engineering Managers are [Rotation Leaders](/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
-- [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+We **do not** expect individuals to participate in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations).
 
 ### Availability
 
@@ -157,10 +158,6 @@ At times when cross-functional, or cross-departmental architectural collaboratio
 #### Follow the Sun Coverage
 
 When cross-functional collaboration is required across global regions and time zones, it is recommended to adopt the [Follow the Sun Coverage](/handbook/engineering/development/processes/follow-the-sun-coverage/) approach to ensure seamless global collaboration.
-
-#### Decisions requiring approvals
-
-At GitLab we value [freedom and responsibility over rigidity](/handbook/values/#freedom-and-responsibility-over-rigidity). However, there are some technical decisions that will require approval before moving forward. Those scenarios are outlined in our [required approvals](/handbook/engineering/development/required-approvals/) section.
 
 #### Security Vulnerability Handling
 
@@ -211,17 +208,17 @@ The shared services and components below are extracted from the GitLab [product 
 | Email - Outbound | |  | |
 | Elasticsearch  | Centralized with Specific Team | @changzhengliu<br />Global Search | |
 | GitLab K8S Agent  | Centralized with Specific Team | @nicholasklick<br />Configure |  |
-| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/dev/plan/knowledge/) |  |
+| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/plan/knowledge/) |  |
 | GitLab Rails  | Decentralized |  | DRI for each controller is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
-| GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
+| GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
 | HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
 | Jaeger  | Centralized with Specific Team | @dawsmith<br />Infrastructure:Observability | Observability team made the [initial implementation/deployment](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/210). |
-| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 | Logrotate  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | Mattermost  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | MinIO  | Decentralized | | Some issues can be broken down into group-specific issues. Some issues may need more work identifying user or developer impact in order to find a DRI. |
 | NGINX  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
-| Object Storage  | Centralized with Specific Team |  @lmcandrew<br />[Scalability::Frameworks](/handbook/engineering/infrastructure/team/scalability/) |  |
+| Object Storage  | Centralized with Specific Team |  @lmcandrew<br />[Production Engineering](/handbook/engineering/infrastructure-platforms/production-engineering/) |  |
 | Patroni<br />General except Geo secondary clusters | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
 | Patroni<br />Geo secondary standby clusters | Centralized with Specific Team | @luciezhao<br />[Geo](/handbook/engineering/infrastructure-platforms/tenant-scale/geo/) |  |
 | PgBouncer  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
@@ -232,7 +229,7 @@ The shared services and components below are extracted from the GitLab [product 
 | Redis  | Decentralized |   | DRI is similar to Sidekiq which is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
 | Sentry  | Decentralized |   | DRI is similar to GitLab Rails which is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
 | Sidekiq  | Decentralized |   | DRI for each worker is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
-| Workhorse  | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| Workhorse  | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 
 ## Supporting Customers
 

@@ -733,25 +733,42 @@ Email your valid Statement of Work and Deal ID to partnersupport@gitlab.com. The
     - Opportunity Closed Won status
     - All other [program requirements](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) are met
 
+### Forecasting in Clari
+
+#### Closed Won
+
+A Service Attached Registration is classified as Closed Won and is rolled into the Clari forecast when all of the following criteria are met:
+
+- `Service Attach Approval Date` > 0
+- `Service Attach Registration Status` = Approved
+- `Opportunity Stage` = Closed Won
+- `PSP Engaged` = True 
+
+#### Most Likely
+
+The Most Likely category captures opportunities where Ecosystem Directors have completed forecast entries. This rollup encompasses both Closed Won opportunities and active deals that meet the following requirements:
+
+- `Close Date` falls within the selected quarter
+- `Partner Services Amount` > $0
+- `PSP Engaged` = True
+
+#### Open Pipeline
+
+Open Pipeline follows the same criteria as Most Likely, with the exclusion of Closed Won opportunities. Opportunities appear in this category when they satisfy these conditions:
+
+- `Close Date` falls within the selected quarter
+- `Partner Services Amount` > $0
+- `PSP Engaged` = True
+- `Opportunity Stage` ≠ Closed Won
+
+Please review the links below in Additional Resources for a demo on how to utilize Clari and review Saleforce reporting in regards to Service Attached Registrations. 
+
 ### Additional Resources
 
+- [Ecosystem Service Attach Forecasting in Clari](https://docs.google.com/presentation/d/17P1QTz7I8yUmc6hwmbmfbwJyiCVzz9Ysa2AflFhjrT0/edit?slide=id.g28468b8eaf0_0_36#slide=id.g28468b8eaf0_0_36)
 - [Service Attached Enablement Deck](https://docs.google.com/presentation/d/1YoUHfwDjbF3RIP1egevv7RR_51nak71C016eqHs-jzU/edit?slide=id.g307c5f4f022_0_0#slide=id.g307c5f4f022_0_0)
 - [Service Attached Enablement Recording](https://gitlab.zoom.us/rec/share/1kFNfk2cmtcKRy5okjAGPakmOHlUuYactEUvhnZ8L1SZp3X0ezHUkLf_RaMuvRw0.5PJTjKkjq414Bjyv)
 - [Frequently Asked Questions](https://docs.google.com/document/d/1QwQnN4tjGKV9H3ntnHcC_kucSgP_zVXKPueb8kgzT3Y/edit?tab=t.0)
-
-### Additional Information
-
-- `PSP Engaged` on the software opportunity will automatically check when the linked `Service Attach Partner` is a Designated Professional Services Partner (PSP)
-- `Partner Services Amount` is calculated as `Net ARR` multipled by an attach rate as defined in the [Sales Commissions Internal Handbook](https://internal.gitlab.com/handbook/sales/sales-commission/)
-- Partner Service Attached incentives are outlined in the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/626018776705c7e7d2df0bce?lfrm=rhp.0)
-- Rebates and referral fees may require CRO approval
-- Discounts are off list price. If GitLab is deeply discounting a large ARR customer engagement, the partner can reasonably expect to share in that with a discount reduction. The Partner, GitLab Sales, Ecosystem Sales Manager must agree on the negotiated discount amount
-
-For more information on quoting or the Partner Program, please visit:
-
-- [Deal Desk Quote Configuration](/handbook/sales/field-operations/sales-operations/deal-desk/#zuora-quote-configuration-guide---standard-quotes)
-- [Partner Program](/handbook/resellers/)
-- [Channel Discount Matrices for GitLab Team Members](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing)
 
 ### Partner Rebate Exception Review Process
 

@@ -8,11 +8,10 @@ GitLab offers several programs to help introduce GitLab's most powerful features
 
 - [GitLab for Education](/handbook/marketing/developer-relations/strategy-programs/education-program/)
 - [GitLab for Open Source](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
-- [GitLab for Startups](/handbook/marketing/developer-relations/strategy-programs/startups-program/)
 
 [The Strategy Programs team](/handbook/marketing/developer-relations/strategy-programs/) is the DRI for these programs.
 
-For registered non-profit organizations, GitLab also offers discounts. Contact GitLab's [Environmental, Social, and Governance (ESG) team](/handbook/legal/esg/#faq) for more information regarding this program.
+For registered non-profit organizations, GitLab also offers discounts. Contact GitLab's [Environmental, Social, and Governance (ESG) team](/handbook/legal/esg/#faq) for more information regarding this program. And for Startups, the HVS and FOs team offer discounts through the [GitLab for Startups](/handbook/sales/high-velocity-sales-fo-team/startups-program/) program.
 
 Use the relevant workflows below when you receive a ticket about [GitLab for Education](https://about.gitlab.com/solutions/education/), [GitLab for Open Source](https://about.gitlab.com/solutions/open-source/) or [GitLab for Startups](https://about.gitlab.com/solutions/startups/).
 
@@ -24,7 +23,7 @@ Program members receive only limited support with subscriptions granted through 
 
 ### Applications and renewals
 
-When the requester seeks to apply for membership in a community program or to
+When the requester seeks to apply for membership in a program or to
 renew an existing membership, they will need to submit the program's
 application form. Use the appropriate Zendesk macro:
 

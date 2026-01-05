@@ -106,6 +106,7 @@ These labels help identify the type of activity documented in an issue. These ar
 |-------|-----|
 | `DA-Type::Content` | Issues for Content creation, this can be any type of content |
 | `DA-Type::Evangelist` | Issues for the Evangelist program |
+| `DA-Type::Experiment` | Issues for experimental and R&D work, including prototypes, proof-of-concepts, demos, and exploratory initiatives |
 | `DA-Type::Process` | Issues for operational activities of the team |
 | `DA-Type::Response` | Issues for Community Response activities |
 | `DA-Type::Consulting` | Issues requested by other teams, more details below |

@@ -28,6 +28,7 @@ Engineering divisions, each analyst is assigned to one or more sections or teams
 | [Lily Fisher](/handbook/company/team/#lmai1) | [Senior Product Analyst](/job-families/product/product-analyst/#senior-product-analyst) | [AI](/handbook/product/categories/#ai-section) |
 | [Matthew Petersen](/handbook/company/team/#matthewpetersen) | [Senior Product Analyst](/job-families/product/product-analyst/#senior-product-analyst) | [Dev](/handbook/product/categories/#dev-section), [Growth](/handbook/product/categories/#growth-section)  |
 | [Dave Peterson](/handbook/company/team/#dpeterson1) | [Staff Product Analyst](/job-families/product/product-analyst/#staff-product-analyst) | [Sec](/handbook/product/categories/#sec-section) |
+| [Michael Quansah](/handbook/company/team/#mquansah) | [Product Analyst](/job-families/product/product-analyst/#product-analyst-intermediate) | [Growth](/handbook/product/categories/#growth-section) |
 | [Neil Raisinghani](/handbook/company/team/#nraisinghani) | [Staff Product Analyst](/job-families/product/product-analyst/#staff-product-analyst) | [Fulfillment](/handbook/product/categories/#fulfillment-section) |
 
 ## Handbook contents

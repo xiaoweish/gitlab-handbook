@@ -64,7 +64,7 @@ These are the tools the Developer Relations team is the DRI for:
 
 ### Tools pending addition to tech stack
 
-The Developer Relations team is also the DRI for these tools which are [pending addition to the tech stack](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack):
+The Developer Relations team is also the DRI for these tools, which are pending addition to the Tech Stack through the HelpLab [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) process:
 
 | Tool | Description                                                                                                               | How we use it |
 |---|---------------------------------------------------------------------------------------------------------------------------|---|
@@ -84,5 +84,5 @@ These are the tools that are essential to some Community programs, but the Devel
 
 ### Adding a new tool to the Developer Relations tool stack
 
-1. Please follow the procurement process as you would for [adding any new tool to GitLab's tech stack](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack).
+1. Please follow the procurement process as you would when adding any new tool through the HelpLab [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) process.
 1. Ensure that the `group_owner` field on the tech stack file entry is set to `Developer Relations`. This will make the tool to be automatically listed on the [Developer Relations toolstack](#tool-stack-overview).

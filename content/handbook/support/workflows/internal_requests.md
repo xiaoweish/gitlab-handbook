@@ -110,8 +110,26 @@ See [internal wiki page](https://gitlab.com/gitlab-com/support/internal-requests
 
 Templates available for requesting an engineer with GitLab.com console access to take action:
 
-1. [Console Export Request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Export%20Request) for creating a project export with the console.
-1. [Console Escalation](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation) for running commands in the rails console.
+1. [Console Export Request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Export%20Request) - For creating a project export.
+1. [Console Escalation (Read-only)](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20(Read-only)) - For safe operations like investigations and data gathering.
+1. [GitLab.com Console Escalation (Read/write)](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20(Read-write)) - For operations that modify production data.
+
+### Choosing the right template
+
+**Use Read-only template for:**
+
+- Investigating potential bugs or understanding object states
+- Gathering large datasets where the API is insufficient
+- Any operation that doesn't modify production data
+
+**Use Read/write template for:**
+
+- Operations that modify production data
+- Failed project, group, or user deletions
+- Running one-off scripts or commands
+- Any operation with potential risk to production
+
+### Account verification
 
 Before submitting a console escalation request, ensure that you perform [Account Ownership Verification](/handbook/support/workflows/account_verification) workflow for the following types of customer request:
 
@@ -120,15 +138,27 @@ Before submitting a console escalation request, ensure that you perform [Account
 
 This ensures that the request is coming from an authorized contact. Console escalation requests for internal investigation do not require account verification. See Support Team Meta [#5276](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5276#reasoning) on the discussion.
 
-Common issues include the following when the UI and API methods are not working:
+### Console escalation best practice and general guidelines
 
-- Deletion of projects, groups, cluster integrations, container registry images, etc.
-- User account confirmation retrigger
-- [Project export](https://gitlab.com/gitlab-com/support/internal-requests/-/blob/master/.gitlab/issue_templates/GitLab.com%20Console%20Export%20Request.md)
+The rails console is typically used when we are unable to retrieve information or fix an issue via the UI or API. Common issues include the following when the UI and API methods are not available:
 
-Rarely, console escalations will also be used to workaround lack of a feature where Support can complete actions that would be unavailable or onerously time-consuming to customers. When actions cannot be done via the UI or API, engineers should ensure that a feature request exists to have it in the product. Consider tagging the appropriate Product Manager for prioritization.
+- Deletion of projects, groups, container registry images, etc. where it failed
+- User account issues
+- Data inconsistencies and understanding the state of data
+- Bulk actions that are not available in the UI/API
+- Debugging issues that cannot be replicated
 
-Console escalation requests can also serve a purpose when further information (unavailable through the UI or API) is needed to understand the root cause of a problem. For example, searching for unverified secondary email until [gitlab#367823](https://gitlab.com/gitlab-org/gitlab/-/issues/367823) is resolved. This may be because we are not sufficiently logging in Kibana/Sentry, we're unable to replicate an issue, or the creation of an issue may not be the appropriate action needed to resolve a customer problem. Collaborate with console enabled engineers and product teams to solve these types of problems.
+Rarely, console escalations can be used to work around missing features where Support can complete actions that would be unavailable or onerously time-consuming to customers. When actions cannot be done via the UI or API, engineers should ensure that a feature request exists to have it in the product. Consider tagging the appropriate Product Manager for prioritization. 
+
+We should always prioritize bug fixes and product improvements over manual and potentially risky console interventions.
+
+Console escalation requests can also serve a purpose when further information (unavailable through the UI or API) is needed to understand the root cause of a problem. This may be because we are not sufficiently logging in Kibana/Sentry, we're unable to replicate an issue, or the creation of an issue may not be the appropriate action needed to resolve a customer problem. Collaborate with console enabled engineers and product teams to solve these types of problems.
+
+For any read-write requests, the issue requires:
+
+- Review by a subject matter expert or Request for Help (RFH) issue
+- Developer/PM/EM backing for one-off fixes with clear justification
+- Account ownership verification for customer-requested actions
 
 Any request requiring assistance from infrastructure teams, please see the [SaaS Platforms Request for Help](https://gitlab.com/gitlab-com/saas-platforms/saas-platforms-request-for-help) issue tracker and [SaaS Platforms Getting Assistance](../../engineering/infrastructure-platforms/getting-assistance/) page.
 

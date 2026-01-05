@@ -758,7 +758,7 @@ The Release Post Deployment is a critical and time-sensitive operation. Please r
 Following your best judgement with the following:
 
 - For minor incidents that can be recovered from your intervention alone or in concert with the Release Post Manager, do so while recording your diagnosis and the steps taken to resolve the incident so that we can improve the process and our preparedness. Deposit this info in a new issue or as part of the current release post retrospective.
-- For major incidents that are affecting GitLab.com, check to see if an incident has already been declared, and if not, consider [reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+- For major incidents that are affecting GitLab.com, check to see if an incident has already been declared, and if not, consider [reporting an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
 ## Help Response
 

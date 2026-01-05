@@ -132,9 +132,9 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 | [Attention Needed: EMEA BDR Managers](https://gitlab.my.salesforce.com/01ZPL0000006ABB) | Dashboard outlining items where immediate action is needed for EMEA BDR Managers.          |
 | [Attention Needed: AMER BDR Managers](https://gitlab.my.salesforce.com/01ZPL00000069VF) | Dashboard outlining items where immediate action is needed for AMER BDR Managers.        |
 | [Attention Needed: SDR Global Managers](https://gitlab.my.salesforce.com/01ZPL000000pryL) | Dashboard outlining items where immediate action is needed for SDR Global Managers.        |
-| [High Level Results Dashboard](https://gitlab.my.salesforce.com/01ZPL000000eQob) | The dashboard we use to glance at our bottom-line results. |
 | [Pipeline Progression Dashboard](https://gitlab.my.salesforce.com/01Z8X000000u6mP) | The dashboard we use to measure the progress, or lack of thereof, of opportunities sourced by our org. |
-| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DraftSalesDevAnalyticsHub/Overview?:iid=2) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/TargetAttainment?:iid=1) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Global/Regional Sales Dev Activities Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/RepActivity?:iid=2) | A Tableau dashboard that breaks down the activities of team members in regions or teams, and current/previous Quarters. |
 | [6Sense 6QA Automation Dashboard](https://gitlab.my.salesforce.com/01ZPL000000kAPN) | This dashboard visualizes all the accounts that were automatically imported to SFDC via our 6Sense Automation. |
 | [Global SDR Ops Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL00000255h32AA/view?queryScope=userFolders) | This dashboard shows all of the important activities and opportunities related to the global SDR teams. |
 | [Global Activity KPI Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002KiDR2A0/view?queryScope=userFolders) | This dashboard visualises how each region is tracking against the weekly activity KPIs that we have. |
@@ -508,7 +508,7 @@ Please follow the steps below to understand how to research the data provided on
    1. Check their LAM Dev Count
 1. Search for relevant leads on SFDC:
    1. Check for past communication
-   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events
+   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events. (For Content Syndication leads, navigate to the Lead Campaign History and click into the campaign to see what asset was downloaded to determine topics of interest)
    1. Check for Web Activity on Marketo and PathFactory to gauge past interest
 1. Cross-reference with External sources
    1. Search LinkedIn Insights for company growth, financials and recent news
@@ -569,10 +569,10 @@ The Initial Engagement Channel field is found in the "Lead/Contact Review Admin"
 **When do I create an Opportunity?**
 
 1. **You have scheduled time with AE/SAE to speak with the prospect:**
-If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "required qualification" fields need to be filled in.
+If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "Qualification Questions" fields must be completed and also the "Next Steps" Date and details
 
 1. **You have obtained a commitment/willigness from a prospect to discuss further.**
-If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
+If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. On the opportunity, some "Qualification Questions" fields can be completed but the "Next Steps" Date and details must be completed. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
 
 1. **If the lead is from a new account confirm their number of employees and HQ location for routing purposes**
 When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is.
@@ -1396,9 +1396,13 @@ These reports connect to the [initiative outlined here](https://gitlab.com/gitla
 
 #### Churn and Expand Opportunity Reports
 
-These reports connect to the initiative outlined here and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
+These reports connect to the initiative outlined [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/work_items/1583) and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
 
-When using these templates, please change the `Account Demographics: Territory` to the territory you work with.
+When using these templates:
+
+- Please clone the templates, and change the `Account Demographics: Territory` field to the territory you work with.
+- Use the account health metrics and Propensity To Churn metrics to sort through results. You can find some [further guidance on these data-points here.](https://docs.google.com/presentation/d/184RA89u_vYuSy6xuH9kkiWZUNIjH6BWSOVWfODq_LOc/edit?slide=id.g2f4dd7e9716_0_0#slide=id.g2f4dd7e9716_0_0)
+- Use the `BDR Account Strategy` field values for `Growth - Upgrade` or `Risk Of Churn` to denote what accounts you're targetting.  
 
 **[Expand Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heJp)** <br>
 **[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)**

@@ -14,7 +14,7 @@ Our overriding objective is maximize changes that avoid traditional aspects of c
 
 **Changes** are defined as modifications to the operational environment, including configuration changes, adding or removing components or services to the environment and cloud infrastructure changes. Our [Staging environment](/handbook/engineering/infrastructure-platforms/environments/#staging) is crucial to our GitLab.com release process.  Therefore, Staging should be considered within scope for Change Management, as part of GitLab's operational environment. Application deployments, while technically being changes, are excluded from the change management process, as are most, but not all, [feature flag toggles](https://docs.gitlab.com/ee/development/feature_flags/controls.html#process).
 
-Changes that need to be performed during the resolution of an Incident fall under [Incident Management](/handbook/engineering/infrastructure/incident-management/).
+Changes that need to be performed during the resolution of an Incident fall under [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/).
 
 ## Roles and Responsibilities
 
@@ -327,7 +327,7 @@ Hard PCLs include all restrictions from Soft PCL, plus additional restrictions o
 
 **Approval process for S1/S2 incident changes:**
 
-In case of an active S1/S2 incident, the EOC must interact with the Incident Manager On Call prior to making any decision. It is at their discretion to approve whether a change should be executed. If approved, the Incident Manager On Call must inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
+In case of an active S1/S2 incident, the EOC must interact with the Incident Manager On Call prior to making any decision. It is at their discretion to approve whether a change should be executed. If approved, the Incident Manager On Call must inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities) of this decision (who will inform the executive team as necessary).
 
 ### Requesting exceptions
 
@@ -384,7 +384,7 @@ For unplanned PCLs (such as during critical incidents or unexpected events):
    - Check with `@release-managers` in the `#releases` Slack channel to confirm the state of the monthly release or any patch releases
    - Check with security in the `#security` Slack channel if there are any imminent security patches that release managers may not be notified of yet
    - Check with `@incident-managers` and `@sre-oncall` in the Slack `#production` channel to see if there are any concerns
-   - Inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
+   - Inform the [Infrastructure Leadership Escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities)
 
 2. **Follow the planned PCL process with expedited approvals**
    - Once the need is confirmed, follow steps 1-3 from the planned PCL process above

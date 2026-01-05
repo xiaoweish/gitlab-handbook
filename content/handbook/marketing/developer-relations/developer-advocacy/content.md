@@ -88,6 +88,7 @@ We've created a centralized demo hub that brings together all our product tours 
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
 | [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
+| [GitLab MCP Server with Cursor - Japanese](https://gitlab.navattic.com/gitlab-mcp-server-jp) | GitLab Duo Agent Platform | 2025-12-10 | @nakiyama-ext |
 | [GitLab Duo Agent Platform - MCP - Japanese](https://gitlab.navattic.com/mcp-ja) | GitLab Duo Agent Platform | 2025-10-15 | @nakiyama-ext |
 | [GitLab Duo Self-hosted - japanese](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
 | [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
@@ -151,6 +152,7 @@ GitLab Unfiltered YouTube channel:
 - [Dev Advocacy: GitLab Duo Agent Platform use cases](https://www.youtube.com/playlist?list=PL05JrBw4t0Ko7aR6sM8e4uXGYtjs4-NqK)
 - [GitLab Duo Coffee Chat](/handbook/marketing/developer-relations/developer-advocacy/projects/#gitlab-duo-coffee-chat), learning sessions with GitLab Duo and AI. (status: inactive)
 - [DevOps with GitLab Duo](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5), learning sessions with GitLab Duo, DevOps and AI. (status: inactive)
+- [Contributor Success AI Catalog / Duo Agent Platform Demos](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq5vFCEQLrowmwGGi5YmCJK), user stories demonstrating the power of the AI catalog and encouraging everyone to contribute
 
 #### Upload Videos to GitLab Unfiltered channel
 
@@ -168,7 +170,7 @@ These talks are maintained:
 
 | Title | Area | Focus | Resources | Updated | DRI |
 |-------|------|-------|-----------|---------|-----|
-| Efficient DevSecOps workflows with a little help from My AI Agents | Agentic AI, GitLab Duo Agent Platform | Use cases and problem solving, live demos and AMA | [GitLab DACH Roadshow 2025](https://about.gitlab.com/events/dach-roadshow/) slides: [public](https://dnsmichi.click/efficient-devsecops-ai-agents-gitlab-dach-roadshow-2025), [internal](https://docs.google.com/presentation/d/1YMOQf-5hNzCyfUS2w6yvvDlfu_FqmYebkyxmeFWTyOU/edit), Demo: [Tanuki IoT Platform](https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/challenges/tanuki-iot-platform) | 2025-10-14 | @dnsmichi |
+| Efficient DevSecOps workflows with a little help from My AI Agents | Agentic AI, GitLab Duo Agent Platform | Use cases and problem solving, live demos and AMA | GitLab DACH Roadshow 2025 [recording](https://www.youtube.com/watch?v=amJQkKhe5ys), slides: [public](https://dnsmichi.click/efficient-devsecops-ai-agents-gitlab-dach-roadshow-2025), [internal](https://docs.google.com/presentation/d/1YMOQf-5hNzCyfUS2w6yvvDlfu_FqmYebkyxmeFWTyOU/edit), Demo: [Tanuki IoT Platform](https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/demo-environments/tanuki-iot-platform) | 2025-12-04 | @dnsmichi |
 | Breaking and Entering (Open Source): AI for Swift Contribution | Contribute and co-create with AI | Learned best practices with AI, highlight contributors.gitlab.com | Bitkom Forum Open Source 2025 slides: [public](https://dnsmichi.click/oss-contributions-ai-bitkom-forum-open-source-2025), [internal](https://docs.google.com/presentation/d/1gqxkzoUiTlajYeI4gwWXGdV8fxC8jQwS3oOeKqQxnxg/edit) | 2025-09-18 | @dnsmichi |
 | Evolving the Edge: AI, CI, and Hardware-in-the-Loop for Embedded | Agentic AI, CI, Embedded | Research with  GitLab CI/CD Runners, LLMs and Agentic AI with MCP on embedded hardware | Container Days 2025 [recording](https://www.youtube.com/watch?v=1DGolO9bEfo), slides: [public](https://dnsmichi.click/evolving-edge-ai-ci-hil-embedded-container-days-2025), [internal](https://docs.google.com/presentation/d/1tcsvvgjCAt4lXc_9vhiTg93Rhgn_K-1DYU5tYsKjmEQ/edit) | 2025-09-10 | @dnsmichi |
 | Learning AI 101: Practical Foundations for Developers | Agentic AI | Learning LLMs, RAG, Tools, Agents, MCP use cases and practical prompts, etc. | Open Source @ Siemens 2025 [recording](https://www.youtube.com/watch?v=6NxSJmpjxfo), slides: [public](https://dnsmichi.click/learning-ai-101-os-siemens-2025), [internal](https://docs.google.com/presentation/d/1PUCUrVzKnzc25md8gbh1jYznz-dUFfQcENvbR9xUJ7k/edit) | 2025-06-03 | @dnsmichi |

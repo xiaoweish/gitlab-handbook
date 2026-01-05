@@ -3,11 +3,11 @@ title: "On-Call"
 ---
 
 {{% alert color="warning" %}}
-If you're a GitLab team member and are looking to alert Reliability Engineering about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+If you're a GitLab team member and are looking to alert Reliability Engineering about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 {{% /alert %}}
 
 {{% alert color="warning" %}}
-If you're a GitLab team member looking for who is currently the Engineer On Call (EOC), please see the [Who is the Current EOC?](/handbook/engineering/infrastructure/incident-management/#who-is-the-current-eoc) section.
+If you're a GitLab team member looking for who is currently the Engineer On Call (EOC), please see the [Who is the Current EOC?](/handbook/engineering/infrastructure-platforms/incident-management/#who-is-the-current-eoc) section.
 {{% /alert %}}
 
 {{% alert color="warning" %}}
@@ -43,13 +43,13 @@ If you're a GitLab team member looking for help with a security problem, please 
 
 Tier 1 rotations include SRE EOC for GitLab.com and the Incident Manager rotations.
 
-More details can be found in the [Tier 1 section of the on-call handbook pages](./infrastructure/incident-management/on-call/tier-1.md).
+More details can be found in the [Tier 1 section of the on-call handbook pages](./infrastructure-platforms/incident-management/on-call/tier-1.md).
 
 ### Tier 2 Subject-Matter-Expert (SME) On-Call
 
 This on-call layer contains many different rotations for specialist areas of the product.
 
-More details can be found in the [Tier 2 section of the on-call handbook pages](./infrastructure/incident-management/on-call/tier-2.md)
+More details can be found in the [Tier 2 section of the on-call handbook pages](./infrastructure-platforms/incident-management/on-call/tier-2.md)
 
 ## Security Team On-Call Rotation
 

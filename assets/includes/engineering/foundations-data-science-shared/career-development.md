@@ -101,7 +101,7 @@ This section lists relevant experience areas for individual contributors interes
 * Facilitating a working group
 * Participating in stage, sub-department, skip level, and/or engineering manager discussions
 * Coordinating the dev on-call
-* Experience with being Incident Manager On-Call ([IMOC](/handbook/engineering/infrastructure/incident-management/#incident-manager-responsibilities))
+* Experience with being Incident Manager On-Call ([IMOC](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-responsibilities))
 * Collaboration with the full product group quad planning
 
 </details>

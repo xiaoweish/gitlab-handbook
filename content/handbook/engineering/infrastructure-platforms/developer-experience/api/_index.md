@@ -1,17 +1,23 @@
 ---
-title: "API team"
-description: "The API team enables GitLab contributors to efficiently build and maintain APIs that are discoverable and stable for customers"
+title: "API Platform team"
+description: "The API Platform team enables GitLab contributors to efficiently build and maintain APIs that are discoverable and stable for customers"
 ---
+
+## Team scope
+
+The API Platform team owns GitLab's API architectures, standards, and platform-wide capabilities. Contact us for cross-cutting API concerns, design patterns, or foundational improvements. For feature-specific endpoints or functionality, [reach out to the team that owns that feature area](/handbook/product/categories/features/).
+
+Please direct all API Platform team requests to our [request for help process](/handbook/engineering/infrastructure-platforms/developer-experience/api/#working-with-us). Alternatively, GitLab team members are welcome to attend our [office hours](https://docs.google.com/document/d/1MuN71IU-Y_EhMRKouiANMHdz7yG5znhO4lhT0Lyfdpk/edit?tab=t.0#heading=h.k0ifed17isg9) held at **11am UK time** on the last Tuesday of the month.
 
 ## Mission
 
-The API team owns GitLab's REST and GraphQL APIs as a product, and enables API-first development across GitLab. As part of Developer Experience, the API team provides tooling, processes, and practices to help contributors efficiently build and maintain APIs for customers.
+The API Platform team owns GitLab's REST and GraphQL APIs as a product, and enables API-first development across GitLab. As part of Developer Experience, the API Platform team provides tooling, processes, and practices to help contributors efficiently build and maintain APIs for customers.
 
-As a newly formed team in FY26-Q2, we're building our expertise in `#f_rest_api` and `#f_graphql` by working on platform-level projects and working closely with existing domain experts. Over time, the API team's expertise will evolve into driving steering committee for API standards and decisions across GitLab.
+As a newly formed team in FY26-Q2, we're building our expertise in `#f_rest_api` and `#f_graphql` by working on platform-level projects and working closely with existing domain experts. Over time, the API Platform team's expertise will evolve into driving steering committee for API standards and decisions across GitLab.
 
 ## Vision
 
-The API team transforms GitLab into an API-first platform where APIs are a core part of how customers and agents integrate with GitLab. We achieve this through the 4Ds framework, where each investment reinforces the others in a continuous improvement cycle:
+The API Platform team transforms GitLab into an API-first platform where APIs are a core part of how customers and agents integrate with GitLab. We achieve this through the 4Ds framework, where each investment reinforces the others in a continuous improvement cycle:
 
 - **Documentation**
   - Automated OpenAPI specifications for REST API endpoints
@@ -31,21 +37,11 @@ The API team transforms GitLab into an API-first platform where APIs are a core 
 
 These initiatives create a flywheel effect: better documentation drives adoption, deprecation management builds trust, data insights guide improvements, and development tools make it all sustainable.
 
-As the owners of APIs at GitLab, the API team provides the stewardship and platform-level investment needed to transform our APIs into a product customers can rely on. Through scalable automation and tooling rather than one-off fixes, we achieve economies of scale that benefit both contributors and customers.
-
-## Areas of responsibilities
-
-```mermaid
-flowchart LR
-    API[API Team] --> REST[REST API]
-    click REST "https://docs.gitlab.com/api/rest/"
-    API --> GQL[GraphQL API]
-    click GQL "https://docs.gitlab.com/api/graphql/"
-```
+As the owners of APIs at GitLab, the API Platform team provides the stewardship and platform-level investment needed to transform our APIs into a product customers can rely on. Through scalable automation and tooling rather than one-off fixes, we achieve economies of scale that benefit both contributors and customers.
 
 ## Team structure
 
-The API team consists of 4 engineers (2 Staff, 2 Intermediate) and 1 Engineering Manager.
+The API Platform team consists of 4 engineers (2 Staff, 2 Intermediate) and 1 Engineering Manager.
 
 ### Members
 
@@ -85,7 +81,7 @@ For more information on current projects, refer to our [top-level epic](https://
 
 ### Keeping The Lights On (KTLO)
 
-In addition to planned work, the API team will also be responsible for ongoing maintenance that impacts shared functionality across API surface areas, such as security vulnerabilities, critical bug fixes, etc.
+In addition to planned work, the API Platform team will also be responsible for ongoing maintenance that impacts shared functionality across API surface areas, such as security vulnerabilities, critical bug fixes, etc.
 
 ## Working with us
 
@@ -93,8 +89,8 @@ In addition to planned work, the API team will also be responsible for ongoing m
 
 - For REST API questions: Start in `#f_rest_api` where domain experts can help
 - For GraphQL questions: Start in `#f_graphql` where domain experts can help
-- For platform-level API improvements: Please **[create an issue](https://gitlab.com/gitlab-org/quality/request-for-help/-/issues/new?issuable_template=api_team_request)** in our [RFH repo](https://gitlab.com/gitlab-org/quality/request-for-help#developer-experience---request-for-help). Or you can Engage us in `#g_developer-experience_api`
-- We're not yet requiring reviews by API team until we've built up toward that capability
+- For platform-level API improvements: Please **[create an issue](https://gitlab.com/gitlab-org/quality/request-for-help/-/issues/new?issuable_template=api_team_request)** in our [RFH repo](https://gitlab.com/gitlab-org/quality/request-for-help#developer-experience---request-for-help). Or you can Engage us in `#g_api-platform`
+- We're not yet requiring reviews by API Platform team until we've built up toward that capability
 
 For individual questions, please mention team members directly on GitLab.com or reach out to the team through our Slack channels.
 
@@ -102,20 +98,20 @@ For individual questions, please mention team members directly on GitLab.com or 
 
 | Channel | Purpose |
 | :---: | :--- |
-| [#g_developer-experience_api](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Team |
+| [#g_api-platform](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Platform Team |
 | [#f_rest_api](https://gitlab.enterprise.slack.com/archives/C08LQBMLXPF) | Engage with domain experts on REST API |
 | [#f_graphql](https://gitlab.enterprise.slack.com/archives/C6MLS3XEU) | Engage with domain experts on GraphQL API |
 
 ## How we work
 
-The API team is geographically distributed across AMER and EMEA regions and works asynchronously by default.
+The API Platform team is geographically distributed across AMER and EMEA regions and works asynchronously by default.
 
 ### Meetings
 
-The API team meets synchronously once a week. For more information on sync meeting, refer to [agenda notes](https://docs.google.com/document/d/1GeZ47_EIHVYw1KB4fCn-VUGe-fRNrs5ezTjm2s51YZE/edit?tab=t.0#heading=h.1n5rp8nv4ncb).
+The API Platform meets synchronously once a week. For more information on sync meeting, refer to [agenda notes](https://docs.google.com/document/d/1GeZ47_EIHVYw1KB4fCn-VUGe-fRNrs5ezTjm2s51YZE/edit?tab=t.0#heading=h.1n5rp8nv4ncb).
 
 ### Project Management
 
-The API team follows project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure/platforms/project-management/).
+The API Platform team follows project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure/platforms/project-management/).
 
 For more information on current projects, refer to [parent epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/200).

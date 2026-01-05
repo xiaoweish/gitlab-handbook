@@ -66,7 +66,7 @@ The priority label is used to indicate the importance and guide the scheduling o
 
 If you need help estimating severity, reach out in the `#s_developer_experience` channel.
 
-Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure/incident-management/) for details on incident severity.
+Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure-platforms/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure-platforms/incident-management/) for details on incident severity.
 
 [Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type.
 
@@ -141,7 +141,7 @@ To do that, track subsequent activity on issues that you have closed and adjust 
 
 Issues with `~"bug::availability"` label directly impacts the availability of GitLab SaaS (GitLab.com or a GitLab Dedicated Tenant). It is considered as another category of `~"type::bug"`.
 
-For the purposes of [Incident Management](/handbook/engineering/infrastructure/incident-management/), incident issue severities are chosen based on the `availability` severity matrix below.
+For the purposes of [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/), incident issue severities are chosen based on the `availability` severity matrix below.
 
 We categorize these issues based on the impact to the customer's business goal and day to day workflow.
 

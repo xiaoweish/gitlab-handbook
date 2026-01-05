@@ -55,6 +55,7 @@ The table below provides a summary of the available verification options based o
 | Paid User | Other member of same paid group | Target user passes challenges on own account | N/A | If owner is needed, owner must open a new ticket.|
 | Free User | Non-member of group with intent to be added | Not allowed - request must come from group owner | Owner vouch required |  |
 
+Enterprise Owners are `owners` at the top level of a paid group with Enterprise Users. They must also be an Enterprise User.
 See the [Enterprise User section](../workflows/gitlab-com_overview.md#enterprise-users) on how to identify if a user is an Enterprise User.
 
 ### Step 1: Sending Challenges

@@ -124,7 +124,7 @@ To minimize miscommunications that can stem from cultural diversity, contextual 
 
 ## Low-context communication
 
-[Low-context communication](/handbook/company/culture/all-remote/) assumes that the person you're communicating with has little or no context about the topic at hand. This means the person delivering the information is responsible for providing everything the recipient will need to understand the situation and make an informed response—such as SSoT links, definitions, relevant team members, or updates. This empowers individuals to make decisions and take action without needing to ask unnecessary follow-up questions that could have been avoided.
+[Low-context communication](/handbook/communication/#low-context) assumes that the person you're communicating with has little or no context about the topic at hand. This means the person delivering the information is responsible for providing everything the recipient will need to understand the situation and make an informed response—such as SSoT links, definitions, relevant team members, or updates. This empowers individuals to make decisions and take action without needing to ask unnecessary follow-up questions that could have been avoided.
 
 All low-context communication should be:
 

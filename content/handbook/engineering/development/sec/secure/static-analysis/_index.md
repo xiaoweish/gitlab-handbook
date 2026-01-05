@@ -179,8 +179,8 @@ When there is a doubt about the severity/priority while creating the issue and s
 not added. Then [Appsec Escalation Engine](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator#appsec-escalation-engine)
 could be leveraged to initiate a discussion with the Appsec team.  This bot monitor issues that are labeled
 ~security and not ~test or ~"type::feature". If severity/priority labels are not present, then labels
-security-sp-label-missing and security-triage-appsec will be added and this issue will be mentioned in the
-\#sec-appsec Slack channel. Then, the appsec stable counterpart for the group or App sec team triage person
+security-sp-label-missing and security-triage-appsec will be added and this issue will be listed in the
+[AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/). Then, the appsec stable counterpart for the group or Appsec team triage person
 will pick up the issue and assign a severity as part of the appsec triage rotation.
 
 ### We Own What We Ship

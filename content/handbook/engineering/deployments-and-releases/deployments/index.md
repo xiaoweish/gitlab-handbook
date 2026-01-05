@@ -121,7 +121,7 @@ Example of the Staging environment rollback pipeline:
 
 Anyone can **halt or block a deployment to Production** by:
 
-1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident):
+1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident):
    - Declaring a **severity1** or **severity2** incident will **default to blocking deployments**.
    - Declaring **severity3** and **severity4** will default *"Blocks Deployments"* to **"no"**.
    - Changing from a **severity3 or lower** to **severity2 or higher** will **set** the *"Blocks Deployments"* flag, unless it has been manually changed.
@@ -151,11 +151,11 @@ During the change lock period, manual deployment can be triggered through GitLab
 
 Deployments to production will be blocked by the following events:
 
-1. An [active incident with the `blocks deployment` label](/handbook/engineering/infrastructure/incident-management/#labeling).
+1. An [active incident with the `blocks deployment` label](/handbook/engineering/infrastructure-platforms/incident-management/#labeling).
 1. Ongoing [change issues with the `blocks deployment` label](/handbook/engineering/infrastructure-platforms/change-management/#change-criticalities).
 1. Failures in [blocking (`smoke` and `reliable`) automated end-to-end tests targeting staging canary (gstg-cny), staging (gstg), production canary (gprd-cny), and production (gprd)](/handbook/engineering/testing/end-to-end-pipeline-monitoring/).
 
-Release Managers may decide, with input from the [EOC](/handbook/engineering/infrastructure/incident-management/#incident-response-roles) to override a block and continue with the deployment.
+Release Managers may decide, with input from the [EOC](/handbook/engineering/infrastructure-platforms/incident-management/#incident-response-roles) to override a block and continue with the deployment.
 
 ## Labels of importance
 
@@ -179,7 +179,7 @@ request is especially urgent. For example:
 - Urgent performance or availability fix that can improve the stability of
 GitLab.com
 
-In case of high-severity bugs, please proceed to [report an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) to track
+In case of high-severity bugs, please proceed to [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) to track
 events and response.
 
 If this label is added because a merge request is blocking further deploys,

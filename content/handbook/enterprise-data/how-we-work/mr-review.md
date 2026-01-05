@@ -20,8 +20,11 @@ The responsibility of a reviewer is
 
 ### Code owner
 
-Code ownership is a [feature of GitLab](https://gitlab.com/help/user/project/code_owners) that links a project member to specific folders and files in a project. It is meant to answer the questions "who can I ask about this code?" and "who should review changes to this code?".  The goal is to assign 2 or 3 GitLab Team Members (max 4) to a set of folders and files (if possible).
-With not assigning a big group of people to basically all of our code, we hope to define better ownership and drive better code reviews. To keep the efficiency we potentially will assign more code owners to Snowflake Workspace schemas since the workspaces are not subject to higher quality code reviews.
+Code ownership is a feature of GitLab that links a project member to specific folders and files in a project. It is meant to answer the questions "who can I ask about this code?" and "who should review changes to this code?".
+
+The number of code owners assigned to each code path should strike a balance between ensuring sufficient coverage and maintaining clear ownership. A code owner should have **deep knowledge** of their assigned domain to confidently evaluate changes, we prioritize domain expertise over team size. Code owners must be able to assess whether a change is technically sound and aligns with our standards.
+
+As a general guideline, less complex code (such as dbt models) can accommodate a higher number of code owners (3-5), making reviews more accessible and distributed. More complex code (such as data extraction pipelines) requiring specialized knowledge benefits from a smaller group of code owners (2-3) to ensure thorough, high-quality reviews from domain experts.
 
 A code owner:
 
