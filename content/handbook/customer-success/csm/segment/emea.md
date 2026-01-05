@@ -22,16 +22,184 @@ CSM EMEA is further divided into different regions. There are four different tea
 
 ## Team Contacts and Responsibilities
 
-[Michael Leutz](/handbook/company/team/#mrleutz) is the director of CSM EMEA. Additionally, he manages the SOUTH, NORTH and META teams. The DACH team is led by [Christina Souleles](/handbook/company/team/#csouleles).
+Elaine Barry is the director of CS EMEA. The DACH team is led by [Christina Souleles](/handbook/company/team/#csouleles) with Amy Walker leading the NORTH/SOUTH team
 The GitLab _SME collaboration requests_ project contains a list of the [Subject Matter Experts](https://gitlab.com/gitlab-com/customer-success/emea/sme-collaboration-requests/-/blob/main/emea_sme_map.yml?ref_type=heads) within CSM EMEA.
 
 * **Staff team - Specific experts / DRIs for EMEA CSM**
   * [Manuel Kraft](/handbook/company/team/#mkraft)
-  * [Sander Brienen](/handbook/company/team/#sbrienen)
 
 ## Regional Specific Details
 
 Compared to AMER or APJ, the EMEA CSMs are further divided into four different regions within EMEA (SOUTH, DACH, NORTH and META). Due to the many different countries, cultures and languages within Europe, the Middle East and Africa it makes sense to have designated CSMs for each sub-region. This facilitates collaboration and cooperation with different customers and makes it easier to address the individual needs and expectations of each customer.
+
+### Regional Initiatives FY26/FY27
+
+#### Protected Learning Time Initiative
+
+##### Overview
+
+Issue: https://gitlab.com/gitlab-com/customer-success/csmerm/emea-cs/csm/-/work_items/152 
+
+To address the challenge of maintaining deep product knowledge amid rapid product evolution (especially AI/Agentic capabilities), EMEA CS has implemented a structured Protected Learning Time initiative. This program ensures all CSM and CSA team members have dedicated time for hands-on learning, skill development, and knowledge sharing.
+
+#### The Challenge We're Addressing
+
+CSMs and CSAs face a critical gap between the need to maintain deep product knowledge and the reality of their workload:
+
+* Team members need weekly learning time but typically have only 0-1 hours available
+* Rapid product evolution (especially AI/Agentic) means knowledge becomes outdated faster than it can be refreshed
+* Training is often too generic or too technical rather than customer and business-oriented
+* No protected time historically existed for hands-on learning and experimentation
+
+#### How It Works
+
+#### Protected Time Allocation
+
+* **2 hours every Friday morning** reserved for learning and upskilling
+* Learning time is **factored into capacity planning** - it's not "extra" work
+* Managers support and protect learning time from meeting encroachment
+* No customer meetings or internal meetings should be scheduled during this time
+
+#### Focus Areas
+
+**Q4 FY26 Priority:** GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY27 customer success goals
+
+**General Learning Categories:**
+
+* Hands-on product exploration and testing (not just videos or documentation)
+* Customer-relevant scenarios and use cases
+* Strategic positioning and business value articulation
+* Technical deep-dives in areas relevant to your customer portfolio
+* Discovery and expansion strategies
+
+#### Buddy Learning (Optional but Encouraged)
+
+* Pair up with another team member during your protected learning time
+* Share discoveries and insights in real-time
+* Build collective knowledge faster through collaboration
+
+### Implementation Details
+
+#### For All CS Team Members
+
+**1. Block Your Calendar**
+
+* Reserve **Friday mornings (2 hours)** starting December 19, 2025
+* Mark as "Protected Learning Time - Do Not Schedule"
+* This is non-negotiable capacity planning time
+
+**2. Plan Your Learning**
+
+* Identify learning goals aligned with your customer portfolio needs
+* Focus on Q4 FY26 priority: DAP/Agentic capabilities
+* Choose hands-on learning over passive content consumption
+* Track what you're learning in your personal notes
+
+**3. Share Your Learnings**
+
+* Contribute key insights to regional team meetings
+* Document useful discoveries in the team Slack channel
+* Help scale knowledge across the team
+
+**4. Measure Your Progress**
+
+* Set quarterly learning objectives
+* Track skills development in 1:1s with your manager
+* Connect learnings to customer outcomes
+
+#### For Managers
+
+**1. Protect the Time**
+
+* Do not schedule team meetings on Friday mornings
+* Support team members in declining meeting requests during protected time
+* Factor learning time into capacity planning and account load assessments
+
+**2. Enable Learning**
+
+* Help team members identify relevant learning priorities
+* Connect learning to customer portfolio needs and team OKRs
+* Recognize and celebrate learning achievements
+
+**3. Track Impact**
+
+* Review learning progress in 1:1s
+* Connect upskilling to customer satisfaction and outcomes
+* Participate in quarterly effectiveness reviews
+
+#### Learning Resources
+
+**Recommended Starting Points:**
+
+* [GitLab Duo Documentation](https://docs.gitlab.com/ee/user/gitlab_duo/)
+* [Duo Agent Platform Overview](https://about.gitlab.com/direction/ai-ml/duo_agent_platform/)
+* GitLab University courses relevant to your role
+* Customer collaboration projects for hands-on experimentation
+* Technical Skills Exchange sessions
+
+**Where to Get Help:**
+
+* #emea-cs-team Slack channel for questions and discussion
+* Regional team meetings for knowledge sharing
+* CSA team for technical deep-dives
+* Subject Matter Experts (SMEs) for specialized areas
+
+#### Success Metrics
+
+We'll measure the success of Protected Learning Time through:
+
+* Quarterly team surveys on learning effectiveness
+* Increased GitLab Duo Enterprise / DAP adoption in customer accounts
+* Improved product knowledge scores in customer interactions
+* Reduced time-to-competency for new product capabilities
+* Team member satisfaction with learning opportunities
+
+#### Quarterly Review Process
+
+**Every Quarter (Starting Q1 FY26):**
+
+* Team feedback collection on program effectiveness
+* Adjustment of focus areas based on product roadmap and customer needs
+* Recognition of learning achievements and knowledge sharing contributions
+* Program refinement based on team input
+
+#### Frequently Asked Questions
+
+**Q: What if I have an urgent customer issue on Friday morning?**  
+A: Customer emergencies always take priority. Reschedule your protected learning time to another slot that week.
+
+**Q: Can I use this time for certifications or mandatory training?**  
+A: Yes, if they're directly relevant to your role and customer portfolio. However, prioritize hands-on learning that immediately applies to customer success.
+
+**Q: What if my manager schedules a meeting during protected learning time?**  
+A: Respectfully decline and point them to this handbook page. Managers are briefed to protect this time.
+
+**Q: Can I combine my 2 hours with other weeks for longer learning sessions?**  
+A: The intent is weekly, consistent learning. However, if you have a specific need (like a certification exam), discuss with your manager for flexibility.
+
+**Q: How do I share what I've learned with the team?**  
+A: Brief updates in regional team meetings, Slack posts in #emea-cs-team, or quick recorded demos work well. Keep it lightweight.
+
+**Q: What if I don't know what to focus on?**  
+A: Start with DAP/Agentic capabilities for Q4 FY26. Your manager may also be able to help you identify specific areas based on your customer portfolio.
+
+#### Feedback and Continuous Improvement
+
+This is a living program. We want your input to make it better.
+
+**How to Provide Feedback:**
+
+* Regular team retrospectives
+* Direct feedback to @manuel.kraft or @azaher2 in Slack
+* Quarterly surveys (distributed by program owners)
+* Your manager's 1:1s
+
+**Program Evolution:**
+
+* Quarterly reviews of focus areas
+* Adjustments based on team feedback
+* Alignment with GitLab product roadmap and customer needs
+* Integration with broader CS enablement initiatives
 
 ## Meetings
 
