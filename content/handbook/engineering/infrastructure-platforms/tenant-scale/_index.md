@@ -31,7 +31,7 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ### Tenant Services
 
-{{< team-by-manager-slug manager="jarv" }}
+{{< team-by-manager-slug manager="jarv" >}}
 
 ### Gitaly
 
