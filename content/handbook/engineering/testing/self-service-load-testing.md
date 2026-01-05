@@ -136,10 +136,12 @@ flowchart TD
         %% iterate_test --no--> define_testing
 
     %% Links
-    click define_testing "#Define-Testing"
-    click choose_architecture "#Choose-Reference-Architecture"
-    click identify_image "#Identify-Test-Image"
-    click identify_success "#Identify-Success-Criteria"
+    click define_testing "#define-testing"
+    click choose_architecture "#choose-reference-architecture"
+    click identify_image "#identify-test-image"
+    click identify_success "#identify-success-criteria"
+    click prepare_get "#prepare-get-configuration"
+    click setup_gcp "#set-up-your-gcp-project"
 
 ```
 
@@ -176,6 +178,7 @@ The X Large architecture provides:
 
 You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/administration/reference_architectures/#deciding-which-architecture-to-start-with) to help deciding on architecture. There are a couple of repos containing sample GET configs:
 
+- [GitLab Environment Toolkit Example Configs](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/tree/main/examples)
 - [Reference Architecture Test Environments](https://gitlab.com/gitlab-com/gl-infra/software-delivery/operate/get-environments/ra-test-environments)
 - [GitLab Environment Toolkit Test Configs](https://gitlab.com/gitlab-org/quality/gitlab-environment-toolkit-configs)
 
@@ -197,13 +200,25 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 **Document:**
 
-- Image URL or location
+- Image URL
 - Version/commit information
 - Any authentication requirements
 
 ---
 
 ### Identify Success Criteria
+
+When running a performance test, having an idea of what success looks like can make the difference between a success or failure or wasted effort. You should know what success looks like to guide your efforts, or you may not capture the information you need and have to re-run the testing. Some examples:
+
+- Performance didn't degrade from the baseline
+- Performance has improved by X % in comparison to the baseline
+- We've identified the performance characteristics of a new feature under load
+
+**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
+
+### Prepare GET Configuration
+
+### Set Up Your GCP Project
 
 ---
 
@@ -267,3 +282,43 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 ```
 
 **Note:** ⚠️ Job artifacts expire and are deleted within a day or two, so you will probably need to re-capture the image URL if you need to rebuild your test environment.
+
+---
+
+## Common Issues & Troubleshooting
+
+---
+
+## When to Escalate to Performance Enablement
+
+Contact Performance Enablement if:
+
+- **GET setup issues**: Environment won't deploy after checking [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md) and [troubleshooting section](#common-issues--troubleshooting)
+- **Test framework changes**: Need to modify GPT for new components or test scenarios
+- **Results interpretation**: Results don't match expectations and you need expert analysis
+- **Custom testing**: Need performance testing for components not in standard suite
+
+**How to escalate**: Create an issue in [quality-engineering/team-tasks](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks) with:
+
+- Link to your test environment/results
+- Description of the issue
+- What you've already tried
+- Expected vs actual results
+
+## Related Resources
+
+- [Performance Tools Selection Guide](https://handbook.gitlab.com/handbook/engineering/testing/performance-tools/)
+- [Reference Architectures Documentation](https://docs.gitlab.com/administration/reference_architectures/)
+- [GitLab Environment Toolkit (GET)](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
+- [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance)
+- [Reference Architecture Benchmarks](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest)
+- [Upgrade Example: Rails 7.2 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)
+- [Upgrade Example: Ruby 3.3 Testing](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)
+
+## Questions or Feedback?
+
+If you have questions about this guide or encounter issues not covered here, please:
+
+1. Check the [troubleshooting section](#common-issues--troubleshooting)
+2. Review related resources above
+3. Create an issue in [quality-engineering/team-tasks](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks) if you need Performance Enablement support
