@@ -21,7 +21,7 @@ This page provides an overview of the Cells Infrastructure team. For specific wo
 
 ### Team Members
 
-{{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
+{{< team-by-manager-slug manager="daveyleach" >}}
 
 ### Contact
 
