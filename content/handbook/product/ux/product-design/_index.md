@@ -55,6 +55,10 @@ We aim for **sophisticated simplicity**—balancing structure, discovery, and ca
 
 Our [design principles](https://design.gitlab.com/get-started/principles/) are outlined in the Pajamas Design System and guide all product design work.
 
+## Working in Product Design
+
+- [Product Design Operations](/handbook/product/ux/product-design/operations/) - Headcount planning, procurement, labels, and team processes
+
 ## Workflows, programs, and resources
 
 ### For Product Designers
