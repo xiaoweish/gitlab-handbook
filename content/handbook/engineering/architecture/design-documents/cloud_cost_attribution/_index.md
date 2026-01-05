@@ -434,11 +434,15 @@ Stage groups can report on and visualize their cost data through Grafana.
 
 ### Going beyond attribution
 
-Cost bucketing and attribution is a foundational aspect for:
+The attribution framework described provides the foundational data required for advanced cost management capabilities.
+However, the following capabilities are **out of scope** for this blueprint:
 
-- Optimization recommendations
-- Budget forecasting
-- Cost anomaly detection
+- **Optimization recommendations**: While attribution data enables teams to identify optimization opportunities, automated recommendation systems require additional analysis and are not included in this design.
+- **Budget forecasting**: Accurate cost attribution is foundational for forecasting, but predictive modeling and budget planning tools are separate workstreams.
+- **Cost anomaly detection**: Attribution data can support anomaly detection, but implementing detection algorithms and alerting systems is beyond the scope of this blueprint.
+
+These capabilities depend on reliable, accurate attribution data.
+Once the attribution framework is established and operational, these advanced features can be built on top.
 
 ## Success Criteria
 
