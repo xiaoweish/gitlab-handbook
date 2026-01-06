@@ -12,7 +12,9 @@ Security controls are a way to state our company's position on a variety of secu
 
 ## GitLab Control Framework (GCF)
 
-We have tried to take a comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements. This approach can be visualized as follows:
+We have taken comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements. 
+
+To address this, we developed a common controls framework called the **GitLab Control Framework (GCF)**. This approach can be visualized as follows:
 
 ```mermaid
 graph TD;
@@ -24,7 +26,7 @@ graph TD;
     ISO_Requirement1-->Team2;
 ```
 
-Given our efficiency value here at GitLab we wanted to create a set of security controls that would address multiple underlying requirements with a single security control which would allow us to make fewer requests of our internal teams and efficiently collect all evidence we would need for a variety of audits at once. This approach can be visualized as follows:
+Given our efficiency value here at GitLab we wanted to created a set of security and AI controls that would address multiple underlying requirements with a single control allowing the Security Compliance team to make fewer requests to control owners and efficiently collect all evidence we would need for a variety of audits at once. This approach can be visualized as follows:
 
 ```mermaid
 graph TD;
@@ -38,9 +40,13 @@ graph TD;
     GCF-->Team2;
 ```
 
-As our security compliance goals and requirements have evolved so have our requirements and constraints related to our security control framework. Our GCF is currently based on NIST SP 800-53 and is in the process of being iterated into a custom proprietary framework that aligns to GitLab's needs and security posture. This transformation is necessary due to the fact that not all NIST 800-53 controls map directly to the requirements and standards we maintain.
+### GCF Methodology
 
-The custom framework will maintain mappings to all our compliance requirements (SOC2, ISO, PCI, etc.) while eliminating irrelevant controls and adding GitLab-specific controls where needed. This new framework is scheduled to be implemented starting in Q3 FY26, providing us with a more streamlined and relevant security control structure.
+As our security compliance goals and requirements have evolved so have our requirements and constraints related to our security control framework. Our GCF is a set of controls developed specifically for GitLab's unique infrastructure, business model, and security posture. The framework is based on the certifications and attestations we maintain and are pursuing, such as SOC 2, ISO 27001, PCI DSS, and FedRAMP.
+
+The GCF has been developed by analyzing requirements across all our compliance obligations and comparing our approach against industry-recognized frameworks such as NIST Cybersecurity Framework (CSF), NIST SP 800-53, and the Secure Controls Framework (SCF). This ensures our controls align with industry best practices while remaining tailored to GitLab's all-remote, cloud-native, and AI-powered DevSecOps environment.
+
+This proprietary approach allows us to maintain comprehensive mappings to all our compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed, providing a streamlined and relevant security control structure.
 
 ## Security Control Lifecycle
 
