@@ -238,6 +238,20 @@ The following areas require careful design decisions and will be documented in s
 - Include CD in MVP: Higher implementation complexity, increased security risk, longer delivery timeline.
 - Hybrid approach with limited CD: Still requires sensitive credential handling and approval workflows.
 
+### Decision 5: Complementary feature as the CI Pipeline Language Service
+
+The [CI Pipeline Language Service](https://gitlab.com/groups/gitlab-org/editor-extensions/-/work_items/158) proposal
+aims to improve the pipeline authoring experience by:
+- Supporting multiple IDEs out of the box bringing UX where users feel more productive.
+- Supporting pipeline visualizations.
+- Showing inline and contex-aware autosuggestions and documentation
+- Integrating seamlessly with Duo (to make changes or ask questions)
+- Integrating with CI catalog (components and functions)
+
+AutoDevOps v2 can help new users and new projects generate their first `.gitlab-ci.yml` tailored to their project.
+AutoDevOps v2 will bring AI-powered and project-tailored CI configurations to users.
+Users can then start customizing it according to their needs.
+
 ## Threat Model
 
 ### Security Considerations
