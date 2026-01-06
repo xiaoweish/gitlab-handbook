@@ -430,3 +430,4 @@ Key architectural decisions are documented as Architecture Decision Records (ADR
 2. [ADR-002: Organization-Scoped Storage Deduplication](decisions/002_organization_scoped_storage_deduplication.md) - Deduplication scoped to organizations rather than instance-wide
 3. [ADR-003: Content-Addressable Storage](decisions/003_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
 4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
+5. [ADR-005: System Requirements and Technology Stack](decisions/005_system_requirements_and_technology_stack.md) - Infrastructure components and performance/scale requirements
