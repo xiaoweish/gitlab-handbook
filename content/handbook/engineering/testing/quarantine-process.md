@@ -1,31 +1,53 @@
 ---
-title: Detailed quarantine process
-description: Detailed overview of GitLab's test quarantine process
+title: Test Quarantine Process
+description: Complete guide to GitLab's test quarantine process
 ---
 
-The quarantine process helps maintain pipeline stability by temporarily removing flaky or broken tests
-from CI execution while preserving them for future fixing. Quarantine is intended to be a temporary state,
-with the test either fixed or removed from the test suite.
+Quarantine temporarily removes flaky or broken tests from CI execution while preserving them for fixing. It's not about getting a green pipeline—it's about reducing noise so new failures aren't missed. Quarantine is always temporary: tests must be fixed, removed, or moved to a lower test level.
+
+This process is part of [Phase 1 of the quarantine improvement initiative](https://gitlab.com/groups/gitlab-org/quality/-/epics/259).
+
+## 🗺️ Quick navigation
+
+| Scenario                                  | What to do                                                                           |
+|-------------------------------------------|--------------------------------------------------------------------------------------|
+| 🚨 **I need to quarantine a test**        | [Quarantine types](#quarantine-types)                                                |
+| 📬 **I've been assigned a quarantine MR** | [Review and decide within 48 hours](#youve-been-assigned-a-quarantine-merge-request) |
+| ✅ **I want to dequarantine a test**       | [Follow the dequarantine process](#dequarantine-a-test)                              |
+| 🔍 **How do tests get quarantined?**      | [Automated detection & manual process](#how-tests-become-quarantined)                |
+| 📊 **Where's the data?**                  | [Flaky test tracking systems](#flaky-test-failure-tracking-systems)                  |
+| 🆘 **I need help**                        | [Slack channels & support](#get-help)                                                |
+
+## How tests become quarantined
+
+Tests are identified for quarantine through automated detection and manual identification:
+
+### Automated processes
+
+1. **Test Failure Issues** - Our [test failure tracking system](#1-test-failure-issues) automatically creates and updates GitLab issues when tests fail in CI pipelines. It manages labels based on failure thresholds and provides the foundation for quarantine tracking.
+
+2. **Automated flaky test detection** - Our [ci-alerts system](#2-top-flaky-tests-using-ci-alerts-and-clickhouse) analyzes ClickHouse data to identify the most impactful flaky test files. It creates quarantine merge requests automatically and assigns them to Engineering Managers based on `feature_category` metadata.
+
+### Manual identification
+
+Pipeline DRIs or other team members identify repeated failures and use the associated issue from the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues) project to manually quarantine the test.
 
 ## Prerequisites
 
 Before you quarantine a test, you must have a relevant issue. Test failure and flaky issues are created automatically when a test fails on a scheduled pipeline. Issues such as bug defects may have been manually created.
 
-The pipeline job retries failed tests. When the test fails again, a test failure issue is either updated (if it is found to exist) or created.
-If environment issues are found on an end-to-end test pipeline, a test environment issue is raised instead.
-You can also create a test failure issue manually in the
-[Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/new) project.
+The pipeline job retries failed tests. When the test fails again, a test failure issue is either updated (if it is found to exist) or created. If environment issues are found on an end-to-end test pipeline, a test environment issue is raised instead.
+
+You can also create a test failure issue manually in the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/new) project.
 
 The issue must include:
 
-- The correct `group::*` label (for example, `group::code_review`). For failure issues created due to
-  a failing pipeline test, these labels are applied automatically by the labeler.
+- The correct `group::*` label (for example, `group::code_review`). For failure issues created due to a failing pipeline test, these labels are applied automatically by the labeler.
 - A link to the failing pipeline or job.
 - The stack trace and failure pattern.
 - The `~"failure::flaky-test"` label.
 
-A long-term quarantine merge request is created and assigned to an appropriate DRI (Engineering Manager or code owner based on
-the `feature_category` metadata).
+A long-term quarantine merge request is created and assigned to an appropriate DRI (Engineering Manager or code owner based on the `feature_category` metadata).
 
 The DRI should review the merge request and decide whether to:
 
@@ -35,8 +57,7 @@ The DRI should review the merge request and decide whether to:
 - Move it down a level on the test pyramid (for example, from an end-to-end spec to a frontend spec).
 
 NOTE:
-This classification process is part of Phase 1 and uses ClickHouse data to identify truly flaky tests,
-reducing false-positive quarantines. See below.
+This classification process uses ClickHouse data to identify truly flaky tests, reducing false-positive quarantines.
 
 ## Flaky Test Failure Tracking Systems
 
@@ -63,16 +84,59 @@ See [Flaky tests tracking for non-E2E tests issue](https://gitlab.com/gitlab-org
 
 Test case failures are pushed to ClickHouse from CI jobs via an RSpec formatter. The ci-alerts automation fetches test failure data from ClickHouse, classifies them (flaky vs master-broken), and creates issues for the top flaky test files.
 
-**This powers the [Automated Flaky Test Reporting](../flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) system** that assigns [top flaky test issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) to Engineering Managers weekly.
+**This powers the [Automated Flaky Test Reporting](./flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) system** that assigns [top flaky test issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) to Engineering Managers weekly.
 
 **Data visualizations:**
 
 - [Flaky Tests Overview dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview) - Overall flaky test metrics
 - [Example Single Test File Failure Overview](https://dashboards.devex.gitlab.net/d/63bbf393-7426-403b-a4ec-1ej4280efb6b/single-test-file-failure-overview) - Deep dive into individual test files
 
-For more details on this process, see [Flaky Tests: Automated Reporting](../flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files)
+For more details on this process, see [Flaky Tests: Automated Reporting](./flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files)
+
+## You've been assigned a quarantine merge request
+
+If you have been assigned a quarantine MR, you have been identified as an appropriate DRI to review the quarantine for the failing test.
+
+**What to do:**
+
+1. **Review within 48 hours**.
+1. **Decide the best approach**:
+    - **Fix immediately**: If the root cause is clear and fixable within 2 weeks.
+    - **Delete the test**: If it's low-value or redundant.
+    - **Convert to lower level**: If it can be tested more reliably at unit or integration level.
+    - **Quarantine**: If investigation takes longer than 2 weeks.
+1. **Take action within 2 weeks**:
+    - Merge the merge request (test enters quarantine), OR
+    - Fix the test and close the merge request, OR
+    - Provide feedback on why it shouldn't be quarantined.
+
+**If no action is taken:**
+
+- The merge request is approved by the Pipeline DRI after 2 weeks.
+- The test enters long-term quarantine.
+- The 3-month deletion countdown begins.
+
+**Your responsibilities after merging:**
+
+- Investigate the root cause.
+- Update the issue with progress weekly.
+- Resolve or remove within 3 months.
 
 ## Quarantine types
+
+Choose the right quarantine type based on urgency and your ability to resolve the test failure:
+
+### Fast quarantine
+
+Use fast quarantine when:
+
+- A test failure is blocking critical development work and needs immediate quarantine.
+- The root cause is known or easily identifiable.
+- You can commit to providing an update within 3 days.
+
+Follow the [fast quarantine automation](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine) process to fast-quarantine a test.
+
+⚠️ Warning: The fast quarantine file is automatically cleared every Sunday at 10:00 AM UTC via scheduled pipeline. Please follow up with a permanent quarantine or fix, otherwise the tests may start failing again.
 
 ### Long-term quarantine
 
@@ -89,38 +153,11 @@ To use long-term quarantine:
 1. Add the `~"quarantine"` label to the merge request.
 1. Link the merge request to the test failure issue.
 
-The maximum duration for long-term quarantine is 3 months (3 milestones or releases).
-The owner or Engineering Manager is alerted by the Quarantine Notification System that the test
-is to be deleted. The Quarantine Cleanup System then creates the deletion merge request to be actioned by the Pipeline DRI within a week.
-
-### Fast quarantine
-
-Use fast quarantine when:
-
-- A test failure is blocking critical development work and needs immediate quarantine.
-- The root cause is known or easily identifiable.
-- You can commit to providing an update within 3 days.
-
-To use fast quarantine:
-
-1. Follow the [fast quarantine automation](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine) process.
-1. Create or update the test failure issue.
-1. Add the correct labels and feature category.
-
-Within 3 days, you must do one of the following:
-
-- Fix the test and dequarantine it.
-- Remove the test if it's unfixable.
-- Convert the test to a lower level spec.
-- Convert to long-term quarantine with an investigation plan.
-
-WARNING:
-If you don't take action within 3 days, the test enters long-term quarantine.
+The maximum duration for long-term quarantine is 3 months (3 milestones or releases). The owner or Engineering Manager is alerted by the Quarantine Notification System that the test is to be deleted. The Quarantine Cleanup System then creates the deletion merge request to be actioned by the Pipeline DRI within a week.
 
 #### Quarantine metadata types
 
-When you quarantine a test, use one of the following quarantine types. If the reason for quarantine
-is not listed, consider contributing to this list.
+When you quarantine a test, use one of the following quarantine types. If the reason for quarantine is not listed, consider contributing to this list.
 
 | Quarantine type | Description |
 |-----------------|-------------|
@@ -133,9 +170,7 @@ is not listed, consider contributing to this list.
 | `:test_environment` | This test is failing due to problems with the test environment and will not be fixed within 24 hours. |
 | `:dependency` | This test is failing due to an external dependency the test is reliant on, but is outside of GitLab's control. |
 
-NOTE:
-Be sure to attach an `issue` to the quarantine metadata. This issue is used for tracking the average age
-of quarantined tests.
+NOTE: Be sure to attach an `issue` to the quarantine metadata. This issue to capture information about the failure and assist in removing the test from quarantine.
 
 #### Examples
 
@@ -155,8 +190,7 @@ context 'when these tests rely on another MR', quarantine: {
 
 #### Nested contexts
 
-You should apply the quarantine tag to the outermost `describe` or `context` block that has tags
-relevant to the test being quarantined.
+You should apply the quarantine tag to the outermost `describe` or `context` block that has tags relevant to the test being quarantined.
 
 ```ruby
 # Good
@@ -226,10 +260,9 @@ Before you dequarantine a test, ensure that one of the following is true:
 - The test passes consistently (more than 100 local runs), and the root cause is identified and fixed.
 - The test is removed or replaced with better coverage.
 
-You must also have a plan to monitor the test for 1 week after dequarantine, and commit to
-re-quarantine immediately if failures occur.
+You must also have a plan to monitor the test for 1 week after dequarantine, and commit to re-quarantine immediately if failures occur.
 
-### Dequarantine the test
+### Steps
 
 To dequarantine a test:
 
@@ -267,8 +300,7 @@ If a test is quarantined 3 or more times:
 
 ### Who owns a quarantined test
 
-Ownership is determined by `feature_category`. Each feature category maps to a specific engineering group,
-which is responsible for all tests with their feature category.
+Ownership is determined by `feature_category`. Each feature category maps to a specific engineering group, which is responsible for all tests with their feature category.
 
 ### Ownership responsibilities
 
@@ -290,13 +322,9 @@ If you don't maintain ownership:
 
 ### Three-month deletion timeline
 
-- **Months 1-2**: Active quarantine period. Teams are expected to investigate and resolve.
-  Weekly progress updates are encouraged.
-- **Month 3**: Final warning period. One week advance notification is sent to test owners.
-  A deletion merge request is created and assigned to the team. This is the last opportunity
-  to resolve or justify an extension.
-- **After 3 months**: Automatic deletion. The test is permanently removed from the codebase.
-  The quarantine issue is closed with a deletion note. The team is notified of removal.
+- **Months 1-2**: Active quarantine period. Teams are expected to investigate and resolve. Weekly progress updates are encouraged.
+- **Month 3**: Final warning period. One week advance notification is sent to test owners. A deletion merge request is created and assigned to the team. This is the last opportunity to resolve or justify an extension.
+- **After 3 months**: Automatic deletion. The test is permanently removed from the codebase. The quarantine issue is closed with a deletion note. The team is notified of removal.
 
 ### Notification process
 
@@ -337,8 +365,7 @@ For staging environment problems:
 
 ### Backport support
 
-Support for fast quarantine in backport scenarios is planned for a future phase. Currently, if you need
-to quarantine a test in a backport:
+Support for fast quarantine in backport scenarios is planned for a future phase. Currently, if you need to quarantine a test in a backport:
 
 1. Use the standard long-term quarantine process.
 1. Coordinate with Release Managers in `#releases`.
@@ -348,29 +375,28 @@ to quarantine a test in a backport:
 
 ### Fast quarantine tool
 
-The [fast-quarantine](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine)
-repository automates merge request creation for immediate quarantine.
+The [fast-quarantine](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine) repository automates merge request creation for immediate quarantine.
+
+### Data visualizations
+
+- [Flaky Tests Overview dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview) - Overall flaky test metrics
+- [Single Test File Failure Overview](https://dashboards.devex.gitlab.net/d/63bbf393-7426-403b-a4ec-1ej4280efb6b/single-test-file-failure-overview) - Deep dive into individual test files
 
 ## Glossary
 
 - **Test Failure Issue**: Failure issues raised when a test fails in a pipeline. They can also be manually created. See the [Test Failure Issue project](https://gitlab.com/gitlab-org/quality/test-failure-issues/).
 - **Quarantine merge request**: A merge request that quarantines a test such that it is ignored on test pipeline executions. The metadata includes the type of failure and the Test Failure Issue.
-- **Flaky test**: An unreliable test that occasionally fails but passes eventually if you retry it enough times. See [Flaky Tests handbook page](../flaky-tests/).
+- **Flaky test**: An unreliable test that occasionally fails but passes eventually if you retry it enough times. See [Flaky Tests handbook page](./flaky-tests/).
+
+## Related topics
+
+- [Top Flaky Tests: Automated Reporting](./flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) - How the top flaky tests are automatically detected and reported
+- [Quarantine improvement initiative epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/259) - Full context on the quarantine improvement project
 
 ## Get help
 
-For process questions:
-
-- `#g_test_governance` - Test Governance team
-- `#s_developer_experience` - Developer Experience team
-
-For technical issues:
-
-- `#development` - General development help
-- `#master-broken` - Immediate pipeline issues
-
-For ownership questions:
-
-- Check the feature category mapping.
-- Ask in relevant team channels.
-- Escalate to `#g_test_governance`.
+- **Process questions**: `#g_test_governance` - [Test Governance Group](../infrastructure-platforms/developer-experience/test-governance)
+- **General questions**: `#s_developer_experience` - [Developer Experience Stage](../infrastructure-platforms/developer-experience)
+- **Technical help**: `#development` - General development help
+- **Urgent issues**: `#master-broken` - Immediate pipeline issues
+- **Ownership questions**: Check the feature category mapping, ask in relevant team channels, or escalate to `#g_test_governance`
