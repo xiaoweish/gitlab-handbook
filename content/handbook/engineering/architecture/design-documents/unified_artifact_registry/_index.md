@@ -74,6 +74,8 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
+**⚠️ Important Note on Organizations Dependency**: This blueprint is currently designed around [Organizations](https://docs.gitlab.com/user/organization/). However, Organizations may not be ready for use soon enough for this initiative. This blueprint is therefore subject to significant changes once the feasibility and timeline for Organizations are clarified.
+
 ## Summary
 
 <!--
