@@ -1360,6 +1360,10 @@ The following is an example of how we implement a snapshot:
 - **Prefer Timestamp Strategy**: Unless a reliable `updated_at` field is unavailable, prefer the `timestamp` strategy over `check`. However, note that in Salesforce, the `SystemModstamp` field does not capture changes to formula fields. For SFDC snapshots, it’s better to use the `check` strategy and validate all columns to ensure no updates are missed. Refer to the dbt documentation for more details on [snapshot strategies](https://docs.getdbt.com/reference/resource-configs/strategy).
 - **Enable `invalidate_hard_deletes`**: Use the `invalidate_hard_deletes` option for snapshots where it’s critical to track and exclude deleted records. With this setting enabled, records deleted from the source are assigned a valid end timestamp (`dbt_valid_to`) instead of leaving it NULL.
 
+### Snapshot MR Template
+
+For step-by-step development instructions, use the [`dbt_snapshot_changes.md` MR template](https://gitlab.com/gitlab-data/analytics/-/blob/master/.gitlab/merge_request_templates/dbt_snapshot_changes.md?ref_type=heads).
+
 ### Snapshot Model Types
 
 A dbt Snapshot model is designed to capture changes to records for a single table over time, providing a historical view of the data. The table being snapshotted can originate from a source table or an existing table already used for analysis. Snapshots are defined using the {% snapshot table_name %} configuration in a snapshot file, which specifies how changes are tracked and stored.
@@ -1443,6 +1447,10 @@ The MR author should create a follow-up issue and assign it to the Data Platform
 In some cases, tables may need to be retained for historical purposes even after the dbt models are removed, which means they will no longer be updated but remain in place for reference.
 
 Here is an [Example MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/6990) that shows Models being deprecated with some of the tables being retained in the database.
+
+### Backing up snapshots
+
+Snapshot data cannot be recovered if lost in Snowflake. On a case-by-case basis, team members should evaluate whether to offload critical snapshot data using the [archive process](https://handbook.gitlab.com/handbook/enterprise-data/platform/#backups) as a backup measure.
 
 ## Model Efficiency
 
