@@ -194,141 +194,49 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](http
 3. **Event bus limitations (MVP)**: Redis Pub/Sub lacks persistence; migration to NATS will be needed for advanced event sourcing
 4. **Analytics latency**: ClickHouse may have higher latency than real-time metrics systems
 
-## Performance and Scale Requirements
+## Performance, Scale, and Operational Constraints
 
-The following sections document expected performance targets and scale requirements. These are placeholders to be filled during detailed implementation planning based on current GitLab.com metrics and enterprise customer requirements.
+The Unified Artifact Registry is designed for large enterprise organizations and GitLab.com scale. This ADR captures only the high-level constraints that should guide design and implementation; detailed capacity planning and sizing will be defined later.
 
-### Expected Workload
+### Expected Usage Characteristics
 
-**API Requests**:
-- Peak requests per second: [PLACEHOLDER]
-- Average requests per second: [PLACEHOLDER]
-- Read/write ratio: [PLACEHOLDER]
-- Request size distribution: [PLACEHOLDER]
+- High read volume (downloads, metadata reads) with sustained write activity (uploads, tag updates, lifecycle policy actions).
+- Strong skew toward a small number of "hot" repositories and artifacts, with a long tail of rarely accessed content.
+- Bursty traffic patterns driven primarily by CI/CD workloads (for example, deploy waves, large pipelines, backfills).
+- Many organizations using the same service, each potentially with thousands of repositories and millions of artifacts.
 
-**Database Queries**:
-- Peak queries per second: [PLACEHOLDER]
-- Average queries per second: [PLACEHOLDER]
-- Read/write ratio: [PLACEHOLDER]
-- Query complexity distribution: [PLACEHOLDER]
+### Key Performance and Reliability Goals
 
-**Load Characteristics**:
-- Peak vs average load ratio: [PLACEHOLDER]
-- Burst patterns and duration: [PLACEHOLDER]
-- Time-of-day variations: [PLACEHOLDER]
+- API and registry operations remain responsive under typical enterprise workloads, with predictable degradation under extreme load rather than widespread failures.
+- Core operations (upload, download, garbage collection, lifecycle policies) are safe and correct under high concurrency.
+- Metadata operations (listing, searching, resolving versions) perform well at "millions of artifacts per organization" scale.
+- Background processing (Sidekiq) can drain backlogs created during peak events within an acceptable window.
 
-### Performance Targets
+### Capacity and Growth Considerations
 
-**API Latency**:
-- p50 latency: [PLACEHOLDER] ms
-- p95 latency: [PLACEHOLDER] ms
-- p99 latency: [PLACEHOLDER] ms
-- Max acceptable latency: [PLACEHOLDER] ms
+The following estimates should be populated using current GitLab.com container and package registry metrics, adjusted for the expected adoption increase from the unified offering. They are intended to guide sizing and architectural decisions rather than define strict SLOs.
 
-**Database Performance**:
-- p50 query latency: [PLACEHOLDER] ms
-- p95 query latency: [PLACEHOLDER] ms
-- p99 query latency: [PLACEHOLDER] ms
-- Max acceptable query latency: [PLACEHOLDER] ms
+- **Traffic and jobs (order-of-magnitude targets)**:
+  - Steady-state API traffic: ~`[PLACEHOLDER_RPS_STEADY]` requests per second at GitLab.com scale.
+  - Peak API traffic during CI bursts: ~`[PLACEHOLDER_RPS_PEAK]` requests per second.
+  - Background job throughput (GC, lifecycle, migrations, analytics): ~`[PLACEHOLDER_JOBS_PER_SEC]` jobs per second.
 
-**Upload/Download Performance**:
-- Concurrent upload capacity: [PLACEHOLDER] uploads/sec
-- Concurrent download capacity: [PLACEHOLDER] downloads/sec
-- Upload throughput: [PLACEHOLDER] MB/sec
-- Download throughput: [PLACEHOLDER] MB/sec
-- Max artifact size: [PLACEHOLDER] GB
+- **Data volume (per large organization)**:
+  - Total stored artifact data: from ~`[PLACEHOLDER_ORG_STORAGE_MIN_GB]` GB up to ~`[PLACEHOLDER_ORG_STORAGE_MAX_PB]` PB.
+  - Artifact metadata: ~`[PLACEHOLDER_ARTIFACT_COUNT]` artifacts, resulting in PostgreSQL datasets that can grow into the TB range (for example, ~`[PLACEHOLDER_DB_SIZE_TB]` TB).
+  - Audit/event records retained: ~`[PLACEHOLDER_EVENTS_PER_DAY]` events per day with ~`[PLACEHOLDER_RETENTION_DAYS]` days of retention in the analytics store.
 
-### Enterprise Scale Assumptions
+- **System-wide scale (GitLab.com)**:
+  - Total organizations using the registry: ~`[PLACEHOLDER_TOTAL_ORGS]`.
+  - Total objects in blob storage: ~`[PLACEHOLDER_TOTAL_OBJECTS]`.
+  - Aggregate storage across all organizations: ~`[PLACEHOLDER_TOTAL_STORAGE_PB]` PB.
 
-**Organization Scale**:
-- Repositories per organization (typical): [PLACEHOLDER]
-- Repositories per organization (maximum): [PLACEHOLDER]
-- Artifacts per repository (typical): [PLACEHOLDER]
-- Artifacts per repository (maximum): [PLACEHOLDER]
+- **Growth expectations**:
+  - Year-over-year growth in stored data: ~`[PLACEHOLDER_STORAGE_GROWTH_PERCENT]%`.
+  - Year-over-year growth in request volume: ~`[PLACEHOLDER_RPS_GROWTH_PERCENT]%`.
+  - Year-over-year growth in active organizations: ~`[PLACEHOLDER_ORG_GROWTH_PERCENT]%`.
 
-**Storage Scale**:
-- Storage per organization (typical): [PLACEHOLDER] GB
-- Storage per organization (maximum): [PLACEHOLDER] TB
-- Concurrent users per organization: [PLACEHOLDER]
-- Concurrent uploads per organization: [PLACEHOLDER]
-
-**Metadata Scale**:
-- Total artifacts per organization: [PLACEHOLDER]
-- Total metadata size per organization: [PLACEHOLDER] GB
-- Audit log retention: [PLACEHOLDER] days
-- Audit log volume: [PLACEHOLDER] events/day
-
-### Growth Projections
-
-**Storage Growth**:
-- 1-year projection: [PLACEHOLDER] TB
-- 3-year projection: [PLACEHOLDER] TB
-- 5-year projection: [PLACEHOLDER] TB
-- Growth rate: [PLACEHOLDER] % per year
-
-**Request Volume Growth**:
-- 1-year projection: [PLACEHOLDER] requests/sec
-- 3-year projection: [PLACEHOLDER] requests/sec
-- 5-year projection: [PLACEHOLDER] requests/sec
-- Growth rate: [PLACEHOLDER] % per year
-
-**User Growth**:
-- 1-year projection: [PLACEHOLDER] users
-- 3-year projection: [PLACEHOLDER] users
-- 5-year projection: [PLACEHOLDER] users
-- Growth rate: [PLACEHOLDER] % per year
-
-## Infrastructure Implications
-
-Based on the performance and scale requirements above, the following infrastructure implications should be considered during implementation planning:
-
-### Database Sizing
-
-- [PLACEHOLDER: Database instance type, storage allocation, replication strategy]
-- [PLACEHOLDER: Connection pool sizing]
-- [PLACEHOLDER: Backup and recovery procedures]
-
-### Object Storage Requirements
-
-- [PLACEHOLDER: Storage provider selection]
-- [PLACEHOLDER: Storage allocation and growth planning]
-- [PLACEHOLDER: Multi-region replication strategy]
-- [PLACEHOLDER: Lifecycle policies for old objects]
-
-### Caching Strategy
-
-- [PLACEHOLDER: Redis instance sizing]
-- [PLACEHOLDER: Cache eviction policies]
-- [PLACEHOLDER: Cache warming strategies]
-- [PLACEHOLDER: Cache invalidation patterns]
-
-### Job Processing Capacity
-
-- [PLACEHOLDER: Sidekiq worker count]
-- [PLACEHOLDER: Job queue sizing]
-- [PLACEHOLDER: Retry and dead letter queue policies]
-- [PLACEHOLDER: Job scheduling and prioritization]
-
-### Analytics Infrastructure
-
-- [PLACEHOLDER: ClickHouse cluster sizing]
-- [PLACEHOLDER: Data retention policies]
-- [PLACEHOLDER: Query performance optimization]
-- [PLACEHOLDER: Data ingestion rate]
-
-## Implementation Notes
-
-1. **Phased deployment**: Infrastructure components should be deployed and validated in phases, starting with core components (PostgreSQL, object storage) before adding optional components (ClickHouse, NATS)
-
-2. **Monitoring and alerting**: Comprehensive monitoring should be established for all components, with clear alerting thresholds based on performance targets
-
-3. **Capacity planning**: Regular capacity planning reviews should be conducted to ensure infrastructure can support projected growth
-
-4. **Performance testing**: Load testing should be conducted before production deployment to validate that infrastructure meets performance targets
-
-5. **Disaster recovery**: Backup and recovery procedures should be established for all stateful components
-
-6. **Event bus migration path**: If NATS becomes available in GitLab infrastructure and event persistence becomes critical, a migration path from Redis Pub/Sub to NATS should be planned and documented
+Detailed infrastructure sizing, deployment topologies, and environment-specific SLAs are out of scope for this ADR and will be defined later.
 
 ## References
 
