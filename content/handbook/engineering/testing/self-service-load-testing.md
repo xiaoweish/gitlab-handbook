@@ -60,8 +60,10 @@ flowchart TD
     identify_success(Identify Success Criteria)
     prepare_get(Prepare GET Configuration)
 
-    %% Stand up Environment
+    need_baseline{Need to run a Baseline?}
+    done_testing{Need more testing?}
 
+    %% Stand up Environment
     deploy_env(Deploy Environment)
     seed_data(Seed with Performance Data)
     verify_readiness(Verify Environment Readiness)
@@ -104,7 +106,6 @@ flowchart TD
     end
 
     subgraph Analysis and Results
-        capture_results_change --> compare_results
         compare_results --> document_findings
         document_findings --> cleanup
     end
@@ -114,7 +115,10 @@ flowchart TD
         choose_architecture --> identify_image
         identify_image --> identify_success
         identify_success --> prepare_get
-        prepare_get --> deploy_base_env
+        prepare_get --> need_baseline
+
+        need_baseline -- yes --> deploy_base_env
+        need_baseline -- no --> upgrade_environment
 
      %% Stand up Environment
         deploy_env --> seed_data
@@ -125,11 +129,16 @@ flowchart TD
         upgrade_environment --> deploy_env
         upgrade_environment --> run_test
         run_test --> capture_results_change
+        capture_results_change --> done_testing
+
     %% Baseline testing
         deploy_base_env --> deploy_env
         deploy_base_env --> run_baseline
         run_baseline --> capture_results_base
-        capture_results_base --> upgrade_environment
+        capture_results_base --> done_testing
+
+        done_testing -- yes --> compare_results
+        done_testing -- no --> need_baseline
 
     %% Links
     click define_testing "#define-testing"
