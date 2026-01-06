@@ -222,6 +222,8 @@ The following areas require careful design decisions and will be documented in s
    - **Mitigation**: Implement component verification, maintain component security standards, monitor for vulnerabilities
 3. **User manipulation**: AI recommendations could be manipulated to suggest insecure or malicious configurations
    - **Mitigation**: Implement recommendation validation, maintain audit trails, enable user override
+4. **Prompt injection:** The agent itself could be manipulated to execute arbitrary code during configuration generation.
+   - **Mitigation:** Reduce the privileges of the agent to the bare minimum required for the task. It gets to use very specific read-only API calls, no external network access, and _no_ write API calls outside of its local environment. The only way to get data out is via the generated CI config.
 
 ## Implementation Details
 
