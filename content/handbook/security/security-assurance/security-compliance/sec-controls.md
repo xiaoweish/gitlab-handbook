@@ -48,6 +48,188 @@ The GCF has been developed by analyzing requirements across all our compliance o
 
 This proprietary approach allows us to maintain comprehensive mappings to all our compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed, providing a streamlined and relevant security control structure.
 
+### GCF Data
+
+The GitLab Control Framework is maintained in GAS. This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
+
+As part of developing the GCF, we created custom control domains after analyzing industry-recognized frameworks such as NIST CSF, NIST SP 800-53, and the Secure Controls Framework (SCF). These domains organize controls into logical families that align with GitLab's security program structure and operational model.
+
+#### GCF Control Domains
+
+| Abbreviation | Domain | Description |
+|--------------|--------|-------------|
+| AAM | Audit & Accountability Management | Controls for logging, monitoring, and maintaining audit trails of system activities |
+| AIM | Artificial Intelligence Management | Controls specific to AI system development, deployment, and governance |
+| ASM | Asset Management | Controls for identifying, tracking, and managing organizational assets |
+| BCA | Backups, Contingency, and Availability Management | Controls for business continuity, disaster recovery, and system availability |
+| CHM | Change Management | Controls for managing changes to systems, applications, and infrastructure |
+| CSR | Customer Security Relationship Management | Controls for customer communication, transparency, and security commitments |
+| DPM | Data Protection Management | Controls for protecting data confidentiality, integrity, and privacy |
+| EPM | Endpoint Management | Controls for securing end-user devices and workstations |
+| GPM | Governance & Program Management | Controls for security governance, policies, and program oversight |
+| IAM | Identity, Authentication, and Access Management | Controls for user identity, authentication mechanisms, and access control |
+| INC | Incident Management | Controls for detecting, responding to, and recovering from security incidents |
+| ISM | Infrastructure Security Management | Controls for network, server, and foundational infrastructure security |
+| PSM | People Security Management | Controls for personnel security, training, and awareness |
+| PAS | Product and Application Security Management | Controls for security capabilities built into the GitLab product that are dogfooded to secure GitLab's own development, such as branch protection code security scanning |
+| SDL | Software Development & Acquisition Life Cycle Management | Controls for secure SDLC practices and third-party software acquisition |
+| SRM | Security Risk Management | Controls for risk assessment, treatment, and management |
+| TPR | Third Party Risk Management | Controls for managing security risks from vendors and suppliers |
+| TVM | Threat & Vulnerability Management | Controls for identifying and remediating security vulnerabilities |
+
+#### GCF Control Fields
+
+The GCF tracks the following fields for each control to provide context, enable efficient management, and support audit activities:
+
+<details>
+<summary><b>Core Control Information</b></summary>
+
+**Control ID**
+- Unique identifier for the control
+- Format: `[Domain Abbreviation]-[Number]-[Variant]` (e.g., AAM-1-Entity, IAAM-5-Gitlab.com)
+- Enables consistent tracking and referencing across systems
+
+**Control Name**
+- High-level summary demonstrating the essence of the control
+- Provides at-a-glance understanding of the control's purpose
+- Examples: "Audit Logging Policy", "Multi-Factor Authentication", "AI System Verification and Validation"
+
+**Description**
+- Detailed statement of the control implementation or activity
+- Defines what the control does and the security objective it achieves
+- Written in clear, actionable language without vendor-specific references
+
+**Domain**
+- Control family or category that organizes related controls
+- Examples: Audit & Accountability Management, Identity Authentication and Access Management, Artificial Intelligence Management
+- Helps navigate and understand control relationships
+
+</details>
+
+<details>
+<summary><b>Control Implementation Details</b></summary>
+
+**Status**
+- Current state of the control
+- Values: `In Existence` or `Gap`
+- Indicates whether the control is operational or represents a control deficiency that requires remediation
+
+**Implementation Details**
+- Specific details about how the control is implemented in GitLab's environment
+- May include system-specific configurations, responsible teams, or operational procedures
+- Provides context for auditors and control owners on the practical implementation approach
+
+**Owner**
+- Individual, team, or role responsible for the control
+- Ensures accountability for control design, operation, and remediation
+- The control owner provides evidence and responds to audit requests
+
+**Environment**
+- Entity or service offering the control addresses
+- Values: Entity (organization-wide), GitLab.com (multi-tenant SaaS), GitLab Dedicated (single-tenant)
+- Defines control applicability across different deployment models
+
+**Classification**
+- Original source or methodology used to design the control
+- Examples: Hyperproof (tool-generated), NIST-based, Custom
+- Provides lineage and design rationale
+
+**Test Plan**
+- Procedures used to test whether the control is operating effectively
+- Defines what an auditor or tester should inspect, review, or verify
+- Provides step-by-step testing guidance
+
+**Source**
+- System, tool, or location where control evidence originates
+- Examples: GitLab Handbook, AWS Inspector, Okta, Terraform configurations
+- Identifies where to collect proof of control operation
+
+**Testing Automation**
+- Level of automation in control testing activities
+- Values: Manual, Partially Automated, Fully Automated
+- Indicates efficiency and consistency of testing approach
+
+**Evidence Automation**
+- Level of automation in evidence collection
+- Values: Manual, Partially Automated, Fully Automated
+- Tracks automation maturity for continuous monitoring
+
+
+
+</details>
+
+<details>
+<summary><b>Control Ownership and Operations</b></summary>
+
+**Owner**
+- Individual, team, or role responsible for the control
+- Ensures accountability for control design, operation, and remediation
+- The control owner provides evidence and responds to audit requests
+
+**Environment**
+- Entity or service offering the control addresses
+- Values: Entity (organization-wide), GitLab.com (multi-tenant SaaS), GitLab Dedicated (single-tenant)
+- Defines control applicability across different deployment models
+
+**Classification**
+- Original source or methodology used to design the control
+- Examples: Hyperproof (tool-generated), NIST-based, Custom
+- Provides lineage and design rationale
+
+</details>
+
+<details>
+<summary><b>Control Characteristics</b></summary>
+
+**Frequency**
+- How often the control is performed or operates
+- Values: Continuous, Daily, Monthly, Quarterly, Annually, Event-driven
+- Defines operational cadence and testing intervals
+
+**Nature**
+- Degree of automation in control execution
+- Values: Manual, Semi-Automated, Automated
+- Indicates operational efficiency and consistency
+
+**Type**
+- Classification of the control's security function
+- Values: Preventative, Detective, Corrective, Recovery, Administrative, Compensating
+- Defines how the control reduces risk
+
+**Level**
+- Categorization by scope and implementation point
+- Values: ELC - Administrative, ELC - Technical, SaaS - Administrative, Technical - Asset, Technical - Infrastructure, Technical - Project/Repo, Technical - SaaS
+- See "GCF Control Categories" section above for detailed definitions
+
+**Category**
+- Specific control classification within the level
+- Provides additional context for control positioning
+- Used for reporting and filtering
+
+**GitLab Platform**
+- Specific platform or component where the control is implemented
+- Examples: GitLab.com, GitLab Dedicated, Endpoints, AI Gateway
+- Enables platform-specific control filtering
+
+**Assessment Frequency**
+- How often the control should be assessed or tested
+- Determined by risk, regulatory requirements, and control criticality
+- Aligns with continuous monitoring and audit schedules
+
+</details>
+
+### Using GCF Control Fields
+
+The comprehensive field structure enables powerful filtering and searching capabilities:
+
+- **By Domain**: Find all controls in a specific security area (e.g., all Identity & Access Management controls)
+- **By Environment**: Filter controls applicable to specific offerings (Entity, GitLab.com, Dedicated)
+- **By Owner**: Identify all controls owned by a specific team
+- **By Level/Category**: Find all entity-level controls or infrastructure-specific controls
+- **By Automation Status**: Identify opportunities for automation improvements
+- **By Assessment Frequency**: Plan testing schedules and resource allocation
+
+This structured approach enables efficient control monitoring, audit preparation, and continuous improvement of GitLab's security posture.
 ## Security Control Lifecycle
 
 The lifecycle of our security controls can be found at [this handbook page](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/). As part of the security control lifecycle, GCF security controls are monitored or tested based on risk or as required by regulation.
