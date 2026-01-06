@@ -77,7 +77,7 @@ This workflow applies to deletion requests where the data subject identifies the
 - Username and email must match for the same account
 - Account is not an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/).
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages *(internal only)*. If the automated checks do not find a user account, the user will be notified via email message generated from the system.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the [Support Workflow page](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) *(internal only)*. If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
 ###### **Step 0:** Check for duplicate requests
 
@@ -176,7 +176,7 @@ Unless the condition in Step 2.1 exists, perform the steps in 2.2 to delete the 
 
 It is possible that the user may have deleted the account after submitting the request, or the enterprise admin was able to delete it. In such cases, it will not be possible to perform further account verificiation. Send the `Account Already Deleted` message, and mark the `Support Engineer (GitLab Deletion)` task complete.
 
-2.2 - **GitLab Account Deletion
+2.2 - **GitLab Account Deletion**
 
 - Delete any groups that are blocking deletion - such as groups where the user is the sole owner. There is a 30 day delay for [group deletion](https://docs.gitlab.com/user/gitlab_com/#delayed-group-deletion) on GitLab.com, so after deleting the group go to Advanced Settings and select `Delete group immediately` to complete the deletion.
 - Initiate user deletion with `Delete user and contributions`. Note that this will not delete projects that the user has joined and the user is not the sole owner of. However it will delete any personal projects the user created.
@@ -226,7 +226,7 @@ Please Note: On the form we ask for the email address in a specific order of pre
 2) Account Success email address (used when the authorized agent was added as a Designated Account Successor)
 3) Email of the authorized agent (used when the authorized agent does not know what email was included when they were added as a Designated Account Successor, or if they do not know the email address connected to the account).
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the {need the support workflow} *(internal only)*, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
+After submission, the automated checks will return a risk rating if a GitLab account is found. Support Engineers can review the method by which the risk rating is calculated in the [Support Workflow page](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) *(internal only)*, however this risk calculation should only be considered AFTER the authority of the individual submitting the request has been validated by the Privacy Team. 
 
 If the automated checks do not find a user account, the requestor will be notified via email message generated from the system once all system tasks are completed.
 
@@ -243,7 +243,7 @@ An access request provides a data subjet with information about the personal dat
 - Username and email must match for the same account
 - Account is not an enterprise user
 
-After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the Support Workflow pages (*internal only*). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
+After submission, the automated checks will return a risk rating if a GitLab account is found. The risk rating is used to determine whether additional verification is needed to delete the user account. Support Engineers can review the method by which the risk rating is calculated in the [Support Workflow page](https://internal.gitlab.com/handbook/support/workflows/data-subject-requests/) (*internal only*). If the automated checks do not find a user account, the user will be notified via email message generated from the system.
 
 There is 1 task assigned to Support Engineers for access requests, however it combines querying and pulling data from two separate systems.
 
