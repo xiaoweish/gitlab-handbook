@@ -129,16 +129,6 @@ The GCF tracks the following fields for each control to provide context, enable 
 - Values: `Entity` (organization-wide), `GitLab.com` (multi-tenant SaaS), `GitLab Dedicated` (single-tenant)
 - Defines control applicability across different deployment models
 
-**Classification**
-- Indicates why the control is in scope and the primary driver for its implementation
-- Values:
-  - `External`: Control is in-scope for external certifications and attestations
-  - `Red`: Control addresses systems with access to sensitive data (RED data classification)
-  - `Orange`: Control addresses systems with access to moderately sensitive data (ORANGE data classification)
-  - `Tier 1`: Control addresses mission-critical systems
-  - `Tier 2`: Control addresses business-critical systems
-- Helps prioritize control testing and resource allocation based on risk and compliance drivers
-
 </details>
 
 <details>
@@ -169,24 +159,34 @@ The GCF tracks the following fields for each control to provide context, enable 
 <details>
 <summary><b>Control Characteristics</b></summary>
 
+**Classification**
+- Indicates why the control is in scope and the primary driver for its implementation
+- Values:
+  - `External`: Control is in-scope for external certifications and attestations
+  - `Red`: Control addresses systems with access to sensitive data (RED data classification)
+  - `Orange`: Control addresses systems with access to moderately sensitive data (ORANGE data classification)
+  - `Tier 1`: Control addresses mission-critical systems
+  - `Tier 2`: Control addresses business-critical systems
+- Helps prioritize control testing and resource allocation based on risk and compliance drivers
+
 **Frequency**
 - How often the control is performed or operates
-- Values: Continuous, Daily, Monthly, Quarterly, Annually, Event-driven
+- Values: `Continuous`, `Daily`, `Monthly`, `Quarterly`, `Annually`, `Ad-hoc`
 - Defines operational cadence and testing intervals
 
 **Nature**
 - Degree of automation in control execution
-- Values: Manual, Semi-Automated, Automated
+- Values: `Manual`, `Semi-Automated`, `Automated`
 - Indicates operational efficiency and consistency
 
 **Type**
 - Classification of the control's security function
-- Values: Preventative, Detective, Corrective, Recovery, Administrative, Compensating
+- Values: `Preventative`, `Detective`, `Corrective`, `Recovery`, `Administrative`, `Compensating`
 - Defines how the control reduces risk
 
 **Level**
 - Categorization by scope and implementation point
-- Values: ELC - Administrative, ELC - Technical, SaaS - Administrative, Technical - Asset, Technical - Infrastructure, Technical - Project/Repo, Technical - SaaS
+- Values: `ELC - Administrative`, `ELC - Technica`l, `SaaS - Administrative`, `Technical - Asset`, `Technical - Infrastructure`, `Technical - Project/Repo`, `Technical - SaaS`
 - See "GCF Control Categories" section above for detailed definitions
 
 **Category**
