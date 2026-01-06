@@ -81,6 +81,12 @@ The Unified Artifact Registry will use the following technology stack:
 - Cost-effective for large-scale blob storage
 - Existing operational expertise and integration patterns
 
+**Deployment-Specific Choices**:
+
+- **GitLab.com (SaaS)**: Google Cloud Storage (GCS) is the chosen provider, leveraging existing infrastructure and operational expertise within GitLab.com
+- **Dedicated**: Amazon S3 is the chosen provider, aligning with established patterns in Dedicated deployments
+- **Self-Managed**: Organizations may choose from any of the [officially supported consolidated object storage providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.) based on their infrastructure and operational preferences
+
 ### 4. Analytics Engine: ClickHouse (or similar)
 
 **Purpose**: Efficiently filter, aggregate, and query across large datasets for analytics, cost tracking, and AI-powered insights.
