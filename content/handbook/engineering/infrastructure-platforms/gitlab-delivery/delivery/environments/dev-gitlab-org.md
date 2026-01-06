@@ -1,12 +1,7 @@
 ---
-title: "Distribution Team Infrastructure and Maintenance - dev.gitlab.org"
+title: "Release & Deploy - Team Infrastructure - dev.gitlab.org"
 description: "Guidelines for maintaining dev.gitlab.org, including manual package upgrades/downgrades, and GitLab configuration changes."
 ---
-
-## Common links
-
-* [Distribution Team Handbook](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/)
-* [Distribution Team Infrastructure and Maintenance](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/maintenance/)
 
 ## dev.gitlab.org
 
@@ -32,7 +27,7 @@ operational.  Regular omnibus-gitlab commands can be used on this node.
 
 ### Maintenance tasks
 
-It is Distribution team's responsibility to make sure that the GitLab instance
+It is Release and Deploy team's responsibility to make sure that the GitLab instance
 on this server is operational.
 
 **Requirements**:
@@ -101,7 +96,7 @@ fixes are ready. This is done to ensure stability of dev.gitlab.org for others
 using the instance.
 
 1. To start, create an issue in a team-tasks
-   [issue-tracker](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/) detailing that
+   [issue-tracker](https://gitlab.com/gitlab-com/gl-infra/delivery/-/work_items) detailing that
    you will be downgrading installed version, and adding links to related issues.  Assign the issue
    to yourself.
 
