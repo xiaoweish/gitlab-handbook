@@ -29,6 +29,7 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Asynchronous task execution for long-running operations with reliable retry logic and monitoring.
 
 **Use Cases**:
+
 - Event recording and audit log processing
 - Async bulk operations (bulk delete, bulk tag, bulk move)
 - Artifact migrations (from external providers, from existing GitLab registries)
@@ -38,6 +39,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Metadata extraction and enrichment
 
 **Why Sidekiq**:
+
 - Aligns with GitLab's existing infrastructure and operational practices
 - Proven reliability at scale with extensive GitLab.com experience
 - Rich feature set: retries, scheduling, monitoring, dead letter queues
@@ -49,6 +51,7 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Persistent storage for artifact metadata, repositories, workspaces, and access control.
 
 **Use Cases**:
+
 - Artifact, repository, and workspace metadata management
 - Access control rules and RBAC definitions
 - Audit logs and compliance tracking
@@ -58,6 +61,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Reference tracking for garbage collection
 
 **Why PostgreSQL**:
+
 - Aligns with GitLab's existing infrastructure and database standards
 - Proven at scale with GitLab.com's massive dataset
 - Rich feature set: JSONB for flexible metadata, full-text search, advanced indexing
@@ -69,12 +73,14 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Content-addressable storage for artifact deduplication with support for organization-level deduplication and compatibility with GitLab's consolidated object storage.
 
 **Use Cases**:
+
 - Store actual artifact data (container layers, package files, binary blobs)
 - Support organization-level deduplication (see [ADR-002](002_organization_scoped_storage_deduplication.md))
 - Enable efficient garbage collection and lifecycle management
 - Support multi-region replication and disaster recovery
 
 **Why Object Storage**:
+
 - Aligns with GitLab's [consolidated object storage](https://docs.gitlab.com/administration/object_storage/#configure-a-single-storage-connection-for-all-object-types-consolidated-form) strategy
 - Supports all [officially supported object storage providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.)
 - Proven at scale with existing GitLab registries and CI artifacts
@@ -92,6 +98,7 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Efficiently filter, aggregate, and query across large datasets for analytics, cost tracking, and AI-powered insights.
 
 **Use Cases**:
+
 - Long-term event records (downloads, uploads, access patterns)
 - Cost analytics and forecasting
 - Usage trends and insights
@@ -99,6 +106,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Performance analysis and bottleneck identification
 
 **Why ClickHouse**:
+
 - Optimized for analytical queries on large datasets
 - May leverage existing GitLab infrastructure (ClickHouse is used for other analytics)
 - Efficient columnar storage for time-series data
@@ -112,6 +120,7 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Cache for frequently accessed data, rate limiting, distributed locking, and ephemeral shared application state.
 
 **Use Cases**:
+
 - Cache metadata and session data
 - Rate limiting and quota enforcement
 - Distributed locking for concurrent operations
@@ -120,6 +129,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Cache invalidation coordination
 
 **Why Redis**:
+
 - Aligns with GitLab's existing infrastructure and operational practices
 - Proven reliability at scale with extensive GitLab.com experience
 - Rich data structures (strings, hashes, sets, sorted sets, streams)
@@ -131,6 +141,7 @@ The Unified Artifact Registry will use the following technology stack:
 **Purpose**: Event-driven architecture for real-time notifications and platform integration.
 
 **Use Cases**:
+
 - Publish events for all actions on artifacts (upload, download, delete, tag, etc.)
 - Trigger actions from events (cache invalidation, analytics ingestion, security scanning)
 - Integrate with other GitLab platform components
@@ -142,6 +153,7 @@ The Unified Artifact Registry will use the following technology stack:
 For MVP, the registry will use **Redis Pub/Sub** for event distribution:
 
 **Pros**:
+
 - Aligns with GitLab's existing infrastructure
 - Simple publish/subscribe semantics
 - Low latency for real-time events
@@ -150,6 +162,7 @@ For MVP, the registry will use **Redis Pub/Sub** for event distribution:
 - Sufficient for MVP event distribution needs
 
 **Cons**:
+
 - Messages are not persisted (fire-and-forget semantics)
 - No message replay capability
 - Limited consumer group management
@@ -165,6 +178,7 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](http
 - GitLab's infrastructure includes NATS as a standard component
 
 **Why NATS (for future consideration)**:
+
 - Persistent event streaming with JetStream
 - Message replay and consumer groups
 - Better for event sourcing patterns
@@ -217,21 +231,25 @@ The Unified Artifact Registry is designed for large enterprise organizations and
 The following estimates should be populated using current GitLab.com container and package registry metrics, adjusted for the expected adoption increase from the unified offering. They are intended to guide sizing and architectural decisions rather than define strict SLOs.
 
 - **Traffic and jobs (order-of-magnitude targets)**:
+
   - Steady-state API traffic: ~`[PLACEHOLDER_RPS_STEADY]` requests per second at GitLab.com scale.
   - Peak API traffic during CI bursts: ~`[PLACEHOLDER_RPS_PEAK]` requests per second.
   - Background job throughput (GC, lifecycle, migrations, analytics): ~`[PLACEHOLDER_JOBS_PER_SEC]` jobs per second.
 
 - **Data volume (per large organization)**:
+
   - Total stored artifact data: from ~`[PLACEHOLDER_ORG_STORAGE_MIN_GB]` GB up to ~`[PLACEHOLDER_ORG_STORAGE_MAX_PB]` PB.
   - Artifact metadata: ~`[PLACEHOLDER_ARTIFACT_COUNT]` artifacts, resulting in PostgreSQL datasets that can grow into the TB range (for example, ~`[PLACEHOLDER_DB_SIZE_TB]` TB).
   - Audit/event records retained: ~`[PLACEHOLDER_EVENTS_PER_DAY]` events per day with ~`[PLACEHOLDER_RETENTION_DAYS]` days of retention in the analytics store.
 
 - **System-wide scale (GitLab.com)**:
+
   - Total organizations using the registry: ~`[PLACEHOLDER_TOTAL_ORGS]`.
   - Total objects in blob storage: ~`[PLACEHOLDER_TOTAL_OBJECTS]`.
   - Aggregate storage across all organizations: ~`[PLACEHOLDER_TOTAL_STORAGE_PB]` PB.
 
 - **Growth expectations**:
+
   - Year-over-year growth in stored data: ~`[PLACEHOLDER_STORAGE_GROWTH_PERCENT]%`.
   - Year-over-year growth in request volume: ~`[PLACEHOLDER_RPS_GROWTH_PERCENT]%`.
   - Year-over-year growth in active organizations: ~`[PLACEHOLDER_ORG_GROWTH_PERCENT]%`.
