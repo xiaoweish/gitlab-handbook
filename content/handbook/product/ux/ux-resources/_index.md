@@ -92,8 +92,6 @@ Figma admins and their role scope are defined as:
 |@jeldergl|User management (Provisioning/deprovisioning), design ops|
 |@danmh|Design ops|
 
-To learn when to collaborate in Figma instead of designs in GitLab, see the [product designer workflow](/handbook/product/ux/product-designer/#delivering-your-solution).
-
 #### Figjam
 
 We use [Figjam](https://www.figma.com/figjam/) for collecting design feedback, mapping workflows, brainstorming, affinity mapping, and anything else where we need a visual, whiteboard-like workspace.
