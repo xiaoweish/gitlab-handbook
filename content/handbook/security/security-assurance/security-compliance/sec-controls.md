@@ -125,14 +125,24 @@ The GCF tracks the following fields for each control to provide context, enable 
 - The control owner provides evidence and responds to audit requests
 
 **Environment**
-- Entity or service offering the control addresses
-- Values: Entity (organization-wide), GitLab.com (multi-tenant SaaS), GitLab Dedicated (single-tenant)
+- Entity or product/service offering the control addresses
+- Values: `Entity` (organization-wide), `GitLab.com` (multi-tenant SaaS), `GitLab Dedicated` (single-tenant)
 - Defines control applicability across different deployment models
 
 **Classification**
-- Original source or methodology used to design the control
-- Examples: Hyperproof (tool-generated), NIST-based, Custom
-- Provides lineage and design rationale
+- Indicates why the control is in scope and the primary driver for its implementation
+- Values:
+  - `External`: Control is in-scope for external certifications and attestations
+  - `Red`: Control addresses systems with access to sensitive data (RED data classification)
+  - `Orange`: Control addresses systems with access to moderately sensitive data (ORANGE data classification)
+  - `Tier 1`: Control addresses mission-critical systems
+  - `Tier 2`: Control addresses business-critical systems
+- Helps prioritize control testing and resource allocation based on risk and compliance drivers
+
+</details>
+
+<details>
+<summary><b>Control Testing Details</b></summary>
 
 **Test Plan**
 - Procedures used to test whether the control is operating effectively
@@ -153,28 +163,6 @@ The GCF tracks the following fields for each control to provide context, enable 
 - Level of automation in evidence collection
 - Values: Manual, Partially Automated, Fully Automated
 - Tracks automation maturity for continuous monitoring
-
-
-
-</details>
-
-<details>
-<summary><b>Control Ownership and Operations</b></summary>
-
-**Owner**
-- Individual, team, or role responsible for the control
-- Ensures accountability for control design, operation, and remediation
-- The control owner provides evidence and responds to audit requests
-
-**Environment**
-- Entity or service offering the control addresses
-- Values: Entity (organization-wide), GitLab.com (multi-tenant SaaS), GitLab Dedicated (single-tenant)
-- Defines control applicability across different deployment models
-
-**Classification**
-- Original source or methodology used to design the control
-- Examples: Hyperproof (tool-generated), NIST-based, Custom
-- Provides lineage and design rationale
 
 </details>
 
