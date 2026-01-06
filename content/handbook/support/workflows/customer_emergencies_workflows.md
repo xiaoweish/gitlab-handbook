@@ -543,8 +543,9 @@ To escalate to a subject matter expert, refer to
 the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
 for the appropriate team and escalation criteria. 
 
-**Note**: When [triggering an escalation to Tier 2](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/#how-to-escalate), you will need to run the slash(/) command from the [#support_self-managed](https://gitlab.enterprise.slack.com/archives/C4Y5DRKLK) main channel, as you cannot run this from within the emergency thread. 
+**Note**: When [triggering an escalation to Tier 2](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/#how-to-escalate), you will need to run the slash (/) command from the [#support_self-managed](https://gitlab.enterprise.slack.com/archives/C4Y5DRKLK) main channel, as you cannot run this from within the emergency thread.
 
+The ['_Tier 2 Escalations - How to Escalate_' link](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/#how-to-escalate) has been added to the Bookmarks tab in the [#support_self-managed](https://gitlab.enterprise.slack.com/archives/C4Y5DRKLK) channel for quick reference when you need developer assistance during an emergency.
 You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
 
 When initiating developer escalations, monitor whether their continued active participation remains necessary as the situation evolves. If the issue moves away from their area of expertise, proactively ask if they can disengage from active participation while remaining available for re-engagement if needed. This helps maintain focus and reduces noise for both the customer and Support.
