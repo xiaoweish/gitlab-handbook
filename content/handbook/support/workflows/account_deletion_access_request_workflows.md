@@ -164,7 +164,7 @@ If the automated checks do not find a user account, the user will be notified vi
 When a deletion request is for an enterprise user, send the `Enterprise User` message to the data subject. The data subject has 7 days to respond back and indicate if they want us to attempt to contact the organization system administrator.
 
 - If the data subject does not respond within 7 days AND the organization administrator has not provided written instructions to delete the account through a Support Ticket, send the `No Enterprise Admin Permission-Deletion` message and mark the task as an Exception.
-- If the data subject asks for us to attempt to contact the organization administrator to obtain permission to delete the account, this should be done utilizing the {need the workflow}. Give the administrator 10 days to respond.
+- If the data subject asks for us to attempt to contact the organization administrator to obtain permission to delete the account, this should be done utilizing [this workflow](https://handbook.gitlab.com/handbook/support/workflows/account_changes/#request-from-an-enterprise-user-that-may-or-may-not-be-part-of-the-group) for contacting the owner of an enterprise user account. Give the administrator 10 days to respond.
   - If permission is granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket, then proceed to delete the enterprise user account as below.
   - If permission is not granted, add a note to the `Support Engineer (GitLab Deletion)` task with a link to the Support Ticket to document no permission was received, then mark the task as an Exception.
 
