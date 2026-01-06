@@ -59,6 +59,7 @@ flowchart TD
     identify_image(Identify Test Image)
     identify_success(Identify Success Criteria)
     prepare_get(Prepare GET Configuration)
+    setup_test_infra(Setup Test Infrastructure)
 
     need_baseline{Need to run a Baseline?}
 
@@ -66,7 +67,6 @@ flowchart TD
     %% Stand up Environment
     deploy_env(Deploy Environment)
     seed_data(Seed with Performance Data)
-    verify_readiness(Verify Environment Readiness)
     deploy_base_env(Deploy Base Environment)
     run_baseline(Run Baseline Test)
     upgrade_environment(Upgrade Environment)
@@ -86,12 +86,11 @@ flowchart TD
         choose_architecture --> identify_image
         identify_image --> identify_success
         identify_success --> prepare_get
+        prepare_get --> setup_test_infra
     end
 
     subgraph Stand up Environment
-        deploy_env
-        seed_data
-        verify_readiness
+        deploy_env --> seed_data
     end
 
     subgraph Baseline Testing
@@ -110,17 +109,15 @@ flowchart TD
     end
 
     %% Preperation
-        prepare_get --> need_baseline
+        setup_test_infra --> need_baseline
 
     %% Baseline testing?
         need_baseline -- yes --> deploy_base_env
         need_baseline -- no --> upgrade_environment
 
      %% Stand up Environment
-        deploy_env --> seed_data
-        seed_data --> verify_readiness
-        verify_readiness --> run_baseline
-        verify_readiness --> run_test
+        seed_data --> run_baseline
+        seed_data  --> run_test
 
     %% Change testing
         upgrade_environment --> deploy_env
@@ -140,6 +137,9 @@ flowchart TD
     click identify_image "#identify-test-image"
     click identify_success "#identify-success-criteria"
     click prepare_get "#prepare-get-configuration"
+    click setup_test_infra "#setup-test-infrastructure"
+    click deploy_env "#deploy-environment"
+    click seed_data "#seed-with-performance-data"
 
 ```
 
@@ -214,31 +214,69 @@ When running a performance test, having an idea of what success looks like can m
 
 **Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
 
+---
+
 ### Prepare GET Configuration
 
 Most of the effort is covered in the [GET Quick Start Guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md)
 
 The important section is [configuring `gitlab_deb_download_url`](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_configure.md#direct)
 
-I've had to add:
+To have GET use the [test image](#identify-test-image) identified earlier add to the ansible `vars.yml` file:
 
 ```yaml
 all:
   vars:
-  ...
+  # ... existing vars ...
+
     gitlab_repo_script_url: "https://packages.gitlab.com/install/repositories/gitlab/nightly-builds/script.deb.sh"
     gitlab_deb_download_url: "{{ lookup('env','GITLAB_UBUNTU_IMAGE') | default('https://gitlab.com/api/v4/projects/14588374/jobs/11423868576/artifacts/pkg/ubuntu-jammy/gitlab.deb', true)}}" # update to use latest image url
     gitlab_deb_download_url_headers: {
         "PRIVATE-TOKEN": "{{ lookup('env','PRIVATE_PROD_TOKEN')}}",
     } # use your .com token
-  ...
+
+  # ... rest of file ...
 ```
 
-to the ansible `vars.yml` file to make use of the [test image](#identify-test-image) identified earlier.
+---
+
+### Setup Test Infrastructure
+
+It is recommended that you run the load test from as close to the test environment as possible (unless you are looking to test including internet latency, which is normally outside our testing scope).
+
+On GCP, a `n2-standard-2` vm will be sufficient. If you are intending on running a large number of tests, increasing the boot disk size to 100 GB would help prevent running out of disk space mid run.
+
+- [Install GPT](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md) on the VM.
+- Setup an [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) for your environment
 
 ---
 
 ## Stand up Environment
+
+### Deploy Environment
+
+[Provisioning the environment with GET](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md#2c-provision) is as simple as
+
+```bash
+cd <terraform_folder_in_GET>
+terraform apply
+```
+
+once Terraform is complete, run the [Ansible configure](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md#3c-configure)
+
+```bash
+cd <ansible_folder_in_GET>
+. ./get-python-env/bin/activate
+ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/all.yml
+```
+
+**NOTE**: both of these tasks will take a while to run so be prepared for a wait
+
+---
+
+### Seed with Performance Data
+
+---
 
 ## Baseline Testing
 
