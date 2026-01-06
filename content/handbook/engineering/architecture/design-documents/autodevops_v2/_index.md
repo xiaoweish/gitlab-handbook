@@ -211,6 +211,32 @@ The following areas require careful design decisions and will be documented in s
 - Rule-based component selection: Less flexible, harder to improve over time
 - Black-box AI recommendations: Users may not trust or understand recommendations
 
+### Decision 4: Focus on CI only for MVP
+
+**Context**: AutoDevOps v2 must balance ambition with delivery risk. CD (Continuous Deployment) introduces significantly higher complexity and risk than CI (Continuous Integration).
+
+**Decision**: Scope MVP to CI capabilities only (testing, security scanning, code quality). Exclude all CD functionality (deployments, releases, infrastructure provisioning) from initial implementation.
+
+**Rationale**:
+
+- CI is lower-risk and higher-value for automation, excellent candidate for full automation without human oversight.
+  Catches bugs at high frequency (every branch/tag/MR).
+  Mistakes result in failing pipelines, not production incidents.
+  Can be derived entirely from repository context (no external secrets/credentials needed).
+- CD requires human judgment and carries higher stakes.
+  Delivers software to production at lower frequency (release tags/branches).
+  Mistakes directly cause production incidents, security breaches, or customer-facing failures.
+  Requires handling sensitive credentials and infrastructure access.
+  Deployment patterns vary wildly between projects and organizations.
+  Relies on project-specific details that cannot be deduced from repository context alone.
+
+**Trade-offs**:
+- Limits initial value proposition to pipeline quality and testing.
+- Defers deployment automation to future phases.
+
+**Alternatives Considered**:
+- Include CD in MVP: Higher implementation complexity, increased security risk, longer delivery timeline.
+- Hybrid approach with limited CD: Still requires sensitive credential handling and approval workflows.
 
 ## Threat Model
 
