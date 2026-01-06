@@ -35,7 +35,7 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ### Gitaly
 
-{{< team-by-manager-slug manager="jcaigitlab" >}}
+{{< team-by-departments "Gitaly Team" >}}
 
 ### Git
 
