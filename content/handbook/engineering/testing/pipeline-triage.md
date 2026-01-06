@@ -135,8 +135,8 @@ The general triage steps are:
 After triaging failed tests, possible follow up actions are:
 
 - [Fixing tests](#fixing-the-test)
-- [Quarantining tests](test-governance/detailed-quarantine-process.md)
-- [Dequarantining tests](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
+- [Quarantining tests](./quarantine-process.md)
+- [Dequarantining tests](./quarantine-process.md#dequarantine-a-test)
 
 ### Report the failure
 
@@ -271,7 +271,7 @@ The failure was caused by a bug in the application code.
 - If the problem adheres to the definition of a [transient bug](/handbook/product-development/how-we-work/issue-triage/#transient-bugs), apply the ~"bug::transient" label as well.
 - If there is an issue open already for the bug, use this issue instead and apply the above steps.
 - Communicate the issue in the corresponding Slack channels.
-- [Quarantine](test-governance/detailed-quarantine-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
+- [Quarantine](./quarantine-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
 - When the reason for quarantining a test is because of a low severity bug in the code which will not be fixed in the upcoming couple of releases, add the `~"quarantine"` , quarantine with type and `~"failure::bug"` labels to the test failure issue(s).
 - When the bug is fixed, the related quarantined tests should be unquarantined and verified as well. The bug issue and all related test failure issues should be closed out together.
 
@@ -320,11 +320,7 @@ See [Automated Reporting of Top Flaky Test Files](flaky-tests/_index.md#automate
 
 To see which tests already have been identified as a top flaky test, view all [top flaky test file issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) in the `test-failure-issues` project.
 
-When you identify a flaky test during pipeline triage that hasn't already been auto-detected, follow the quarantine process below.
-
-See [Quarantine Process - Quick Reference](quarantine-process.md)
-
-For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
+When you identify a flaky test during pipeline triage that hasn't already been auto-detected, follow the quarantine process in [Test Quarantine Process](./quarantine-process.md)
 
 #### Failure due to test environment
 
@@ -410,13 +406,11 @@ If the test was in quarantine, [remove it from quarantine](#dequarantining-tests
 
 ### Quarantining Tests
 
-See [Quarantine Process - Quick Reference](quarantine-process.md)
-
-For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
+For detailed quarantine workflows, see the [Test Quarantine Process](./quarantine-process.md)
 
 ### Dequarantining Tests
 
-Please see the Dequarantine section in [Quarantine Process](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
+Please see the Dequarantine section in [Test Quarantine Process](./quarantine-process.md#dequarantine-a-test)
 
 ## Training videos
 
