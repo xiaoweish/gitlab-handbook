@@ -59,25 +59,22 @@ flowchart TD
     identify_image(Identify Test Image)
     identify_success(Identify Success Criteria)
     prepare_get(Prepare GET Configuration)
-    setup_gcp(Set Up Your GCP Project)
 
     %% Stand up Environment
 
-    deploy_base_env(Deploy Baseline Environment)
+    deploy_env(Deploy Environment)
     seed_data(Seed with Performance Data)
     verify_readiness(Verify Environment Readiness)
+    deploy_base_env(Deploy Base Environment)
     run_baseline(Run Baseline Test)
     upgrade_environment(Upgrade Environment)
     run_test(Run Post-Change Test)
     compare_results(Compare Results)
-    %% iterate_test{results conclusive?}
     document_findings(Document Findings)
     cleanup(Cleanup)
 
     capture_results_base(Capture Results)
     capture_results_change(Capture Results)
-    %% refine_test(Refine test design)
-    %% links
 
     %% subgraphs
     subgraph Preperation
@@ -86,17 +83,16 @@ flowchart TD
         identify_image
         identify_success
         prepare_get
-        setup_gcp
     end
 
     subgraph Stand up Environment
-
-        deploy_base_env
+        deploy_env
         seed_data
         verify_readiness
     end
 
     subgraph Baseline Testing
+        deploy_base_env
         run_baseline
         capture_results_base
     end
@@ -112,28 +108,28 @@ flowchart TD
         compare_results --> document_findings
         document_findings --> cleanup
     end
-    %% connections
+
     %% Preperation
         define_testing --> choose_architecture
         choose_architecture --> identify_image
         identify_image --> identify_success
         identify_success --> prepare_get
-        prepare_get --> setup_gcp
-        setup_gcp --> deploy_base_env
+        prepare_get --> deploy_base_env
 
      %% Stand up Environment
-       deploy_base_env --> seed_data
+        deploy_env --> seed_data
         seed_data --> verify_readiness
         verify_readiness --> run_baseline
-        verify_readiness --> upgrade_environment
+        verify_readiness --> run_test
     %% Change testing
-        upgrade_environment <--> deploy_base_env
+        upgrade_environment --> deploy_env
         upgrade_environment --> run_test
         run_test --> capture_results_change
     %% Baseline testing
+        deploy_base_env --> deploy_env
+        deploy_base_env --> run_baseline
         run_baseline --> capture_results_base
         capture_results_base --> upgrade_environment
-        %% iterate_test --no--> define_testing
 
     %% Links
     click define_testing "#define-testing"
@@ -141,7 +137,6 @@ flowchart TD
     click identify_image "#identify-test-image"
     click identify_success "#identify-success-criteria"
     click prepare_get "#prepare-get-configuration"
-    click setup_gcp "#set-up-your-gcp-project"
 
 ```
 
@@ -218,7 +213,25 @@ When running a performance test, having an idea of what success looks like can m
 
 ### Prepare GET Configuration
 
-### Set Up Your GCP Project
+Most of the effort is covered in the [GET Quick Start Guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md)
+
+The important section is [configuring `gitlab_deb_download_url`](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_configure.md#direct)
+
+I've had to add:
+
+```yaml
+all:
+  vars:
+  ...
+    gitlab_repo_script_url: "https://packages.gitlab.com/install/repositories/gitlab/nightly-builds/script.deb.sh"
+    gitlab_deb_download_url: "{{ lookup('env','GITLAB_UBUNTU_IMAGE') | default('https://gitlab.com/api/v4/projects/14588374/jobs/11423868576/artifacts/pkg/ubuntu-jammy/gitlab.deb', true)}}" # update to use latest image url
+    gitlab_deb_download_url_headers: {
+        "PRIVATE-TOKEN": "{{ lookup('env','PRIVATE_PROD_TOKEN')}}",
+    } # use your .com token
+  ...
+```
+
+to the ansible `vars.yml` file to make use of the [test image](#identify-test-image) identified earlier.
 
 ---
 
