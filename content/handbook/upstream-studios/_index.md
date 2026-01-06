@@ -136,7 +136,7 @@ Learn more about our [vision and strategy](/handbook/upstream-studios/vision-str
 
 - **Product Design and Design System:** Valerie Karnes, Senior Director of Product Design
 - **UX Research:** Jessica Kane, Senior Manager, UX Research & Karen Li, Senior Manager, UX Research
-- **Technical Writing:** Diana Logan, Senior Manager, Technical Writing
+- **Technical Writing:** Diana Logan, Director, Technical Writing
 - **Brand:** Adam Mittner, Director of Product Design
 
 *This handbook is maintained by Upstream Studios. Have feedback or suggestions? Open an issue or reach out in #upstream-studios.*

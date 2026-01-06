@@ -170,11 +170,11 @@ From research insights to production code, from brand narrative to technical doc
 
 ## Learn more
 
-[How we work](/handbook/upstream-studios/) - Our principles, manifesto, and approach
-[Product Design](/handbook/product/ux/product-design/) - Workflows and practices
-[UX Research](/handbook/product/ux/ux-research/) - Research methodologies and impact
-[Technical Writing](/handbook/product/ux/technical-writing/) - Documentation philosophy
-[Design System](https://design.gitlab.com/) - Pajamas and platform patterns
-[Brand](/handbook/marketing/brand-and-product-marketing/design/) - Brand strategy and Slippers design system
+- [How we work](/handbook/upstream-studios/): Our principles, manifesto, and approach
+- [Product Design](/handbook/product/ux/product-design/): Workflows and practices
+- [UX Research](/handbook/product/ux/ux-research/): Research methodologies and impact
+- [Technical Writing](/handbook/product/ux/technical-writing/): Documentation philosophy
+- [Design System](https://design.gitlab.com/): Pajamas and platform patterns
+- [Brand](/handbook/marketing/brand-and-product-marketing/design/): Brand strategy and Slippers design system
 
 **For GitLab team members:** See our [internal vision document](https://docs.google.com/document/d/1ZIwhT1x_FMNgk49fG0s3hfqLLO0UBB7hWb9gTV2Wahs/edit?usp=sharing) for additional context on our strategic transformation and organizational direction.
