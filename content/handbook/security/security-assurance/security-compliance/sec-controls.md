@@ -120,7 +120,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 - Provides context for auditors and control owners on the practical implementation approach
 
 **Owner**
-- Individual, team, or role responsible for the control
+- Individual(s) responsible for the control
 - Ensures accountability for control design, operation, and remediation
 - The control owner provides evidence and responds to audit requests
 
