@@ -170,7 +170,7 @@ For MVP, the registry will use **Redis Pub/Sub** for event distribution:
 
 **Future Alternative: NATS**
 
-As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](https://handbook.gitlab.com/handbook/engineering/architecture/abstractions/candidate/nats/)) may be considered as an alternative when:
+As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/handbook/engineering/architecture/abstractions/candidate/nats/)) may be considered as an alternative when:
 
 - Event persistence and replay become critical requirements
 - Audit and compliance requirements demand event sourcing
@@ -182,7 +182,7 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](http
 - Persistent event streaming with JetStream
 - Message replay and consumer groups
 - Better for event sourcing patterns
-- Aligns with [GitLab's NATS abstraction](https://handbook.gitlab.com/handbook/engineering/architecture/abstractions/candidate/nats/)
+- Aligns with [GitLab's NATS abstraction](/handbook/engineering/architecture/abstractions/candidate/nats/)
 - Supports complex event routing and filtering
 - Better for audit and compliance requirements
 
@@ -263,7 +263,7 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 - [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
 - [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Database schema organization
 - [GitLab Object Storage Documentation](https://docs.gitlab.com/administration/object_storage/)
-- [GitLab NATS Abstraction](https://handbook.gitlab.com/handbook/engineering/architecture/abstractions/candidate/nats/)
+- [GitLab NATS Abstraction](/handbook/engineering/architecture/abstractions/candidate/nats/)
 - [Sidekiq Documentation](https://sidekiq.org/)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 - [Redis Documentation](https://redis.io/documentation)
