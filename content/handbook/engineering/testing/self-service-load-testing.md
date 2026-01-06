@@ -61,7 +61,7 @@ flowchart TD
     prepare_get(Prepare GET Configuration)
 
     need_baseline{Need to run a Baseline?}
-    done_testing{Need more testing?}
+
 
     %% Stand up Environment
     deploy_env(Deploy Environment)
@@ -75,16 +75,17 @@ flowchart TD
     document_findings(Document Findings)
     cleanup(Cleanup)
 
+    done_testing{Need more testing?}
+
     capture_results_base(Capture Results)
     capture_results_change(Capture Results)
 
     %% subgraphs
     subgraph Preperation
-        define_testing
-        choose_architecture
-        identify_image
-        identify_success
-        prepare_get
+        define_testing --> choose_architecture
+        choose_architecture --> identify_image
+        identify_image --> identify_success
+        identify_success --> prepare_get
     end
 
     subgraph Stand up Environment
@@ -94,15 +95,13 @@ flowchart TD
     end
 
     subgraph Baseline Testing
-        deploy_base_env
-        run_baseline
-        capture_results_base
+        deploy_base_env --> run_baseline
+        run_baseline --> capture_results_base
     end
 
     subgraph Change Testing
-        upgrade_environment
-        run_test
-        capture_results_change
+        upgrade_environment --> run_test
+        run_test --> capture_results_change
     end
 
     subgraph Analysis and Results
@@ -111,12 +110,9 @@ flowchart TD
     end
 
     %% Preperation
-        define_testing --> choose_architecture
-        choose_architecture --> identify_image
-        identify_image --> identify_success
-        identify_success --> prepare_get
         prepare_get --> need_baseline
 
+    %% Baseline testing?
         need_baseline -- yes --> deploy_base_env
         need_baseline -- no --> upgrade_environment
 
@@ -125,18 +121,16 @@ flowchart TD
         seed_data --> verify_readiness
         verify_readiness --> run_baseline
         verify_readiness --> run_test
+
     %% Change testing
         upgrade_environment --> deploy_env
-        upgrade_environment --> run_test
-        run_test --> capture_results_change
         capture_results_change --> done_testing
 
     %% Baseline testing
         deploy_base_env --> deploy_env
-        deploy_base_env --> run_baseline
-        run_baseline --> capture_results_base
         capture_results_base --> done_testing
 
+    %% Done testing?
         done_testing -- yes --> compare_results
         done_testing -- no --> need_baseline
 
