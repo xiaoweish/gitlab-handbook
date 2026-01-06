@@ -306,3 +306,7 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 
 # GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
 /handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+
+# dev-gitlab-org moved under release-and-deploy - remove 2027-01-31
+/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/maintenance/dev-gitlab-org /handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/environments/dev-gitlab-org 301
+/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/dev-gitlab-org /handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/environments/dev-gitlab-org 301
