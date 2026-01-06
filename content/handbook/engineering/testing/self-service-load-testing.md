@@ -249,6 +249,7 @@ On GCP, a `n2-standard-2` vm will be sufficient. If you are intending on running
 - [Install GPT](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md) on the VM.
 - Setup an [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) for your environment
 
+
 ---
 
 ## Stand up Environment
@@ -275,6 +276,25 @@ ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/all.yml
 ---
 
 ### Seed with Performance Data
+
+To seed the environment, use the load generator you setup in [Setup Test Infrastructure](#setup-test-infrastructure). Ensure your [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) is setup for the environment you are loading data into.
+
+The test generator built into GPT [runs as](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#3-generate-test-data):
+
+```bash
+docker run -it \
+  -e ACCESS_TOKEN=your-access-token \
+  -v $(pwd)/config:/config \
+  -v $(pwd)/results:/results \
+  gitlab/gpt-data-generator --environment my-env.json -u
+```
+
+the `-u` flag enables it to run unattended.
+
+If you want to load a different repo, you can [include a tarball of the project](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/environment_prep.md#setup-custom-test-data-using-the-gpt-data-generator) to be used with the `--large-project-tarball=/home/user/<CUSTOM PROJECT TARBALL>.tar.gz` flag. [The Alternate tarballs that are available](https://gitlab.com/gitlab-org/quality/performance-data/-/tree/main/projects_export?ref_type=heads).
+
+**NOTE**: Loading data can take 1-2 hours to run, it is recommended to run it in a `screen` session so that if you get disconnected, the data loading continues.
+
 
 ---
 
