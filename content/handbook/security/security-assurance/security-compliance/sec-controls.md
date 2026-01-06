@@ -98,7 +98,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 
 **Description**
 
-- Detailed statement of the control implementation or activity
+- Statement of the control implementation or activity
 - Defines what the control does and the security objective it achieves
 - Written in clear, actionable language without vendor-specific references
 
@@ -157,14 +157,33 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Testing Automation**
 
 - Level of automation in control testing activities
-- Values: Manual, Partially Automated, Fully Automated
 - Indicates efficiency and consistency of testing approach
+- Values:
+
+| Value | Description |
+|-------|-------------|
+| `Manual` | Control testing is performed manually without automation tools |
+| `Semi-Automated` | Some aspects of control testing are automated while others require manual effort |
+| `Fully Automated` | Control testing is completely automated with no manual intervention required |
+
 
 **Evidence Automation**
 
 - Level of automation in evidence collection
-- Values: Manual, Partially Automated, Fully Automated
-- Tracks automation maturity for continuous monitoring
+- Indicates automation maturity for continuous control monitoring and streamlined external audit evidence collection
+- Values:
+
+| Value | Description |
+|-------|-------------|
+| `Manual` | Evidence collection is performed manually without automation tools |
+| `Semi-Automated` | Some aspects of evidence collection are automated while others require manual effort |
+| `Fully Automated` | Evidence collection is completely automated with no manual intervention required |
+
+**Assessment Frequency**
+
+- How often the control should be assessed or tested
+- Determined by risk, regulatory requirements, and control criticality
+- Aligns with continuous monitoring and audit schedules
 
 </details>
 
@@ -173,56 +192,109 @@ The GCF tracks the following fields for each control to provide context, enable 
 
 **Classification**
 
-- Indicates why the control is in scope and the primary driver for its implementation
-- Values:
-  - `External`: Control is in-scope for external certifications and attestations
-  - `Red`: Control addresses systems with access to sensitive data (RED data classification)
-  - `Orange`: Control addresses systems with access to moderately sensitive data (ORANGE data classification)
-  - `Tier 1`: Control addresses mission-critical systems
-  - `Tier 2`: Control addresses business-critical systems
+- Indicates why the control is in scope and what types of systems or requirements the control applies to
+- Multiple classifications can be applied to a single control (e.g., a control may apply to both External certifications and Red systems)
 - Helps prioritize control testing and resource allocation based on risk and compliance drivers
+- Values:
+
+| Value | Description |
+|-------|-------------|
+| `External` | Control is in-scope for external certifications and attestations |
+| `Red` | Control applies to systems with access to sensitive data (RED data classification) |
+| `Orange` | Control applies to systems with access to moderately sensitive data (ORANGE data classification) |
+| `Tier 1` | Control applies to mission-critical systems |
+| `Tier 2` | Control applies to business-critical systems |
 
 **Frequency**
 
 - How often the control is performed or operates
-- Values: `Continuous`, `Daily`, `Monthly`, `Quarterly`, `Annually`, `Ad-hoc`
+- Values: `Annual`, `Semi-Annual`, `Quarterly`, `Monthly`, `Weekly`, `Daily`, `Automated`, `Ad-hoc`
 - Defines operational cadence and testing intervals
 
 **Nature**
 
 - Degree of automation in control execution
-- Values: `Manual`, `Semi-Automated`, `Automated`
-- Indicates operational efficiency and consistency
+- Describes how the control operates in practice
+- Values: 
+
+| Value | Description |
+|-------|-------------|
+| `Manual` | Control is executed manually without automation |
+| `Semi-Automated` | Control execution combines automated and manual activities |
+| `Automated` | Control is executed automatically without manual intervention |
 
 **Type**
 
 - Classification of the control's security function
-- Values: `Preventative`, `Detective`, `Corrective`, `Recovery`, `Administrative`, `Compensating`
-- Defines how the control reduces risk
+- Defines the control's role in the overall security program
+- Values:
 
-**Level**
-
-- Categorization by scope and implementation point
-- Values: `ELC - Administrative`, `ELC - Technical`, `SaaS - Administrative`, `Technical - Asset`, `Technical - Infrastructure`, `Technical - Project/Repo`, `Technical - SaaS`
-- See "GCF Control Categories" section above for detailed definitions
+| Value | Description |
+|-------|-------------|
+| `Preventative` | Control prevents security event or policy violations from occurring |
+| `Detective` | Control detects security event, policy violations, or anomalies after they occur |
+| `Corrective` | Control corrects or remediates event identified through detective controls |
+| `Recovery` | Control restores systems or data to normal operations after an event |
+| `Administrative` | Control consists of policies, procedures, or management activities |
+| `Compensating` | Control provides alternative protection when primary controls cannot be implemented |
 
 **Category**
 
-- Specific control classification within the level
-- Provides additional context for control positioning
-- Used for reporting and filtering
+- Categorization by scope and implementation point
+- Defines where the control is implemented within GitLab's architecture and organizational structure
+- Values:
+
+| Value | Description | Examples |
+|-------|-------------|----------|
+| `ELC - Administrative` | Organization-wide policies, procedures, and administrative controls | Security policies, risk assessment processes, training programs, governance frameworks |
+| `ELC - Technical` | Enterprise-wide technical controls deployed across all systems | SIEM monitoring, enterprise antivirus, centralized logging, endpoint security agents |
+| `SaaS - Administrative` | Administrative controls specific to delivery of GitLab.com or GitLab Dedicated services | Customer data handling procedures, SLA management, incident communication to customers, service status notifications |
+| `Technical - Asset` | Foundational IT general controls that apply across multiple systems and contexts | Access provisioning and deprovisioning, privileged access management, change management procedures, segregation of duties |
+| `Technical - Infrastructure` | Controls for network, servers, and foundational infrastructure | Firewalls, load balancers, network segmentation, time synchronization |
+| `Technical - Project/Repo` | Controls within code repositories and development projects | Branch protection rules, merge request approvals, code scanning |
+| `Technical - SaaS` | Technical controls specific to delivery of GitLab.com or GitLab Dedicated services | Multi-tenancy isolation, platform availability monitoring, backup replication, customer data segregation, GitLab.com-specific security configurations |
+
+**Level**
+
+- Indicates the granularity and scope of the control within the organizational hierarchy
+- Defines the control's position in the hierarchy from broad policy to specific implementation
+- Values:
+
+| Level | Description | Example |
+|-------|-------------|---------------------|
+| `Level 1` | Single common control applied across the entire organization | Administrative access requires approval and is granted based on least privilege |
+| `Level 2` | Shared process or system that implements the control for a collection of related assets | Admin access workflow for production infrastructure supporting GitLab.com |
+| `Level 3` | Most granular implementation of the control for a specific asset or component (multiple Level 3 controls exist for each Level 2) | Admin access to PostgreSQL database; Admin access to Redis cache; Admin access to Kubernetes cluster |
+
+**How Control Levels Work:**
+
+Controls follow a hierarchical structure where a single Level 1 control cascades down to multiple Level 2 implementations, which then cascade to multiple Level 3 specific implementations.
+
+```mermaid
+%%{init: { "fontFamily": "GitLab Sans" }}%%
+graph TD
+    L1[Level 1: IAM-10 - MFA Required Organization-Wide]
+    
+    L2A[Level 2: IAM-10-GitLab.com - MFA for GitLab.com]
+    L2B[Level 2: IAM-10-Dedicated - MFA for Dedicated]
+    
+    L3A[Level 3: IAM-10-GitLab.com-GCP - MFA for GCP Resources]
+    L3B[Level 3: IAM-10-GitLab.com-Bastion - MFA for Bastion Hosts]
+    L3C[Level 3: IAM-10-Dedicated-AWS - MFA for AWS Resources]
+    L3D[Level 3: IAM-10-Dedicated-Bastion - MFA for Dedicated Bastion]
+    
+    L1 --> L2A
+    L1 --> L2B
+    L2A --> L3A
+    L2A --> L3B
+    L2B --> L3C
+    L2B --> L3D
 
 **GitLab Platform**
 
 - Specific platform or component where the control is implemented
 - Examples: GitLab.com, GitLab Dedicated, Endpoints, AI Gateway
 - Enables platform-specific control filtering
-
-**Assessment Frequency**
-
-- How often the control should be assessed or tested
-- Determined by risk, regulatory requirements, and control criticality
-- Aligns with continuous monitoring and audit schedules
 
 </details>
 
