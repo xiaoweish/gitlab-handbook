@@ -219,7 +219,7 @@ configuration testing, the following steps can be performed:
    the package!
 
 [^1]: We are looking at the job for Ubuntu 22.04 here because the VM running dev.gitlab.org is
-running Ubuntu 22.04 right now. If the OS version changse, then look for the appropriate job in the
+running Ubuntu 22.04 right now. If the OS version changes, then look for the appropriate job in the
 CE nightly build pipeline.
 
 [^2]: If you can not find it, you can also try searching by clicking on `Show complete raw` to view
