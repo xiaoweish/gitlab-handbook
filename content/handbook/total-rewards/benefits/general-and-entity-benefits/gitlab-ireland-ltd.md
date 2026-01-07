@@ -411,7 +411,7 @@ Support when caring for loved ones.
 <details markdown="1">
 <summary>Statutory Sick Leave</summary>
 
-7 days in 2025 (increasing annually).
+5 days annually since January 1st 2024.
 
 </details>  
 
