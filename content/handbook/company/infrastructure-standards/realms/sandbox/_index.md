@@ -162,7 +162,7 @@ In the [HackyStack v1.11 (November 2021) release](https://gitlab.com/gitlab-com/
         - If you are looking for a more detailed template (where you can set the version and enable a runner) use `support-resources-template-v2`.
     1. Input a name for your environment in the **Environment Name (Alphadash Slug)** text field.
 1. After the Environment is created, click the **View Terraform Configuration** button. This is hosted on a new GitLab instance at [https://gitops.gitlabsandbox.cloud](https://gitops.gitlabsandbox.cloud). Your GitLab instance credentials can be found in the View GitOps Credentials button modal.
-    - There is no limit to the amount of Terraform Environments you can create however every Friday your GCP compute instances will automatically be powered down for cost savings and best security practices.
+    - You can create multiple Terraform Environments, subject to GCP resource quotas and cost considerations. Every Friday, your GCP compute instances will automatically be powered down for cost savings and security best practices.
 
 ### How to Use Terraform Environments
 
@@ -198,9 +198,9 @@ In the [HackyStack v1.11 (November 2021) release](https://gitlab.com/gitlab-com/
 ### Navigate Terraform Environments in a GCP environment
 
 1. Once on your GCP account page you will see the test environments you've created on the bottom of the page.
-1. To View CI Pipelines click on the *rocket* icon on the far right side of your environment's name.
+1. To view CI Pipelines, locate your environment in the list and click on the rocket icon (🚀) in the actions column on the far right side of the row.
 1. Log on to your GitLab Sandbox Cloud GitOps Environments.
-    - To find your GitOps URL credentials to sign into your GCP sandbox account homepage and click **View Credentials**.
+    - To find your GitOps URL credentials, go to your GCP sandbox account homepage and click **View Credentials**.
 1. You are now able to view your environment.
 
 ## Delete an AWS account or GCP project
