@@ -50,8 +50,8 @@ When a request is received through Zendesk as a support ticket, do one the follo
 
 Find the appropriate workflow below to process privacy requests, based on the request type.
 
-- [Deletion Requests]{#deletion-requests}
-- [Data Access Requests]{#data-access-requests}
+- [Deletion Requests](#deletion-requests)
+- [Data Access Requests](#data-access-requests)
 - [Data Portability Requests]*(coming soon)*
 
 As a reminder, before processing a request you should make sure that you have already [Streamlined Your Workflow](/handbook/support/workflows/personal_data_access_account_deletion#streamlining-your-workflow) to make requests easier to process.
