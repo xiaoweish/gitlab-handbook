@@ -166,13 +166,13 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Source**
 
 - System, tool, or location where control evidence originates
-- Examples: GitLab Handbook, AWS Inspector, Okta, Terraform configurations
+- Examples: GitLab Handbook, AWS Inspector, Okta,
 - Identifies where to collect proof of control operation
 
 **Testing Automation**
 
 - Level of automation in control testing activities
-- Indicates efficiency and consistency of testing approach
+- Indicates automation maturity for automated continuous control monitoring (manual effort involved with testing)
 - Values:
 
 | Value | Description |
@@ -185,7 +185,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Evidence Automation**
 
 - Level of automation in evidence collection
-- Indicates automation maturity for continuous control monitoring and streamlined external audit evidence collection
+- Indicates automation maturity for audit evidence collection
 - Values:
 
 | Value | Description |
@@ -195,10 +195,18 @@ The GCF tracks the following fields for each control to provide context, enable 
 | `Fully Automated` | Evidence collection is completely automated with no manual intervention required |
 
 **Assessment Frequency**
-
 - How often the control should be assessed or tested
 - Determined by risk, regulatory requirements, and control criticality
-- Aligns with continuous monitoring and audit schedules
+- Establishes continuous monitoring schedule based on control risk
+- Values:
+
+| Value | Description | Typical Use Case |
+|-------|-------------|------------------|
+| `3 Years` | Control assessed every three years | Low-risk controls such as policy-level controls or controls with minimal change |
+| `2 Years` | Control assessed every two years | Moderate-risk controls or controls with infrequent changes |
+| `Annually` | Control assessed once per year | Standard frequency for most controls |
+| `Quarterly` | Control assessed every quarter | High-risk controls or controls supporting critical systems |
+| `Ad-hoc` | Control assessed on an as-needed basis | Event-driven controls or controls tested in response to incidents or changes |
 
 </details>
 
