@@ -380,6 +380,7 @@ GCF security controls are assessed at the entity, shared process, or system leve
 ## Control Ownership
 
 Control Owner - Ensures that the design of the control and the control activities operate effectively and is responsible for remediation of any control activities that are required to bring that control into a state of audit-readiness.
+
 Process Owner - Supports the operation of the control and carries out the process designed by the control owner. The process owner is most likely to be interviewed by an auditor to determine whether or not the process is operating as intended.
 
 ## Security System Intake
