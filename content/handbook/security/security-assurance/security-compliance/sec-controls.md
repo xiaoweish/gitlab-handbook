@@ -262,8 +262,21 @@ This approach allows us to efficiently prepare for and support multiple audit ty
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 graph TD
+    accTitle: Basic Mermaid diagram example
+    accDescr: Simple flowchart showing nodes A, B, C, and D with connections between them.
+
+  A-->B;
+  A-->C;
+  B-->D;
+  C-->D;
+```
+
+```mermaid
+%%{init: { "fontFamily": "GitLab Sans" }}%%
+graph TD
     accTitle: Control Level Hierarchy - Admin Access Example
     accDescr: Flowchart showing how a Level 1 admin access control cascades to Level 2 product and entity-level processes, then to Level 3 asset-specific implementations.
+
     L1["Level 1: IAM-4<br/>Administrator access is granted based on<br/>job roles and responsibilities"];
     L2A["Level 2: IAM-4-GitLab.com<br/>Admin access for GitLab.com"];
     L2B["Level 2: IAM-4-Dedicated<br/>Admin access for Dedicated"];
