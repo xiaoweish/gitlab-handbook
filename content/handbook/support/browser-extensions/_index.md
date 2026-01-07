@@ -13,6 +13,8 @@ The browser extensions currently maintained by the Support team and are availabl
 |---------------|---------|------------|------|
 | [Zendesk Download Router](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router) | Chrome | Automatically routes Zendesk downloads into separate folders by ticket number | [Chrome Web Store](https://chromewebstore.google.com/detail/zendesk-download-router/pgfhacdbkdeppdjgighdeejjfneifkml) |
 | [Zendesk Download Router](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router) | Firefox | Automatically routes Zendesk downloads into separate folders by ticket number | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/zendesk-download-router/) |
+| [API Helper](https://gitlab.com/gitlab-com/support/toolbox/gitlab-api-helper) | Chrome | Query GitLab's API for the thing you're looking at right now | [Chrome Web Store](https://chromewebstore.google.com/detail/gitlab-api-helper/eahadajgihknngdbmbnaodnaoghndknd?authuser=0&hl=en)
+| [API Helper](https://gitlab.com/gitlab-com/support/toolbox/gitlab-api-helper) | Firefox | Query GitLab's API for the thing you're looking at right now | [Direct install](https://gitlab-api-helper-1aa28e.gitlab.io/firefox/gitlab-api-helper.xpi) |
 
 A more complete list of recommended extensions can be found in [useful browser extensions](../engineering/_index.md#useful-browser-extensions).
 
