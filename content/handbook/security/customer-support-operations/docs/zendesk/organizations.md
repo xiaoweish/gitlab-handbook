@@ -9,7 +9,7 @@ canonical_path: "/handbook/ssecurity/customer-support-operations/docs/zendesk/or
 This is an informational page for Zendesk organizations. It may not reflect the way we actually manage Zendesk organizations.
 
 - If you are looking for information about organization deletions, please see [Organization deletions](org-deletion)
-- If you are looking for information about maintaining organizations, please see [ZD-SFDC Sync](zd-sfdc-sync)
+- If you are looking for information about maintaining organizations, please see ZD-SFDC Sync
 
 {{% /alert %}}
 
