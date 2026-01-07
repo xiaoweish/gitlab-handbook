@@ -65,7 +65,7 @@ Controls are classified by their driver (External, Red, Orange, Tier 1, Tier 2) 
 
 ### GCF Data
 
-The GitLab Control Framework is maintained in GAS (GitLab Assurance System). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
+The GitLab Control Framework is maintained in GAS (GRC Automation Solution). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
 
 #### GCF Control Domains
 
@@ -370,7 +370,7 @@ graph TD
 
 ### Using GCF Control Fields
 
-The comprehensive field structure enables powerful filtering and searching capabilities:
+The comprehensive field structure enables filtering and searching capabilities:
 
 - **By Domain**: Find all controls in a specific security area (e.g., all Identity & Access Management controls)
 - **By Environment**: Filter controls applicable to specific offerings (Entity, GitLab.com, Dedicated)
