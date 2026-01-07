@@ -228,4 +228,4 @@ Successful candidates will subsequently be made an offer through a video call or
 
 The hiring process for internal candidates may be slightly adjusted from the above, but in general the goal is still to evaluate the best fit for the role. Interview questions may be adapted to gauge interest and skills in specific areas the team would like to grow, or about specific operational responsibilities.
 
-Additional details about our process can be found on our hiring page.To run code, enable code execution and file creation in Settings > Capabilities.Claude is AI and can make mistakes. Please double-check responses. Sonnet 4.5Claude is AI and can make mistakes. Please double-check responses.
+Additional details about our process can be found on our hiring page.
