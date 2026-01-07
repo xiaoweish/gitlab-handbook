@@ -425,8 +425,12 @@ Additional support for new parents after parental leave ends, with flexible sche
 
 * Available until child is 9 months old  
 * Two options:  
-  * 1 hour off during workday (or 30 minutes at start and end)  
-  * 15 consecutive days after parental leave  
+  * Option 1 - Daily Absence: 
+   * Single birth: 1 hour per day until child turns 9 months
+   * Multiple births: 2 hours per day until children turn 9 months
+  * Option 2 - Accumulated Consecutive Days:
+   * Approximately 15 consecutive days after birth leave ends
+   * Calculation: Working days between scheduled return date and date children reach 9 months, divided by 8 hours
 * Paid at 100% by GitLab
 
 </details>
