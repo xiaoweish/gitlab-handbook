@@ -128,7 +128,7 @@ Your Finance Business Partner will provide budget guidance and approval for all 
 |    Brand & Product Marketing, Sales Development, Developer Relations & Strategy    |    Luke Holcomb `@lukeholcomb`    |
 |    Direct Sales    |    Kaitlyn Sarmento `@KSarmento`    |
 |    Alliances & Channel    |    Kaitlyn Sarmento `@KSarmento`    |
-|    CS, Pro Serv, and SA    |    Robert Callam `@rcallam`    |
+|    CS, Pro Serv, and SA    |    Riley O'Hara `@rohara2`    |
 |    RS&A    |    Robert Callam `@rcallam`    |
 |    Engineering    |    Jessica Smith `@JessSmith`    |
 |    Product & UX    |    Jessica Smith `@JessSmith`    |
