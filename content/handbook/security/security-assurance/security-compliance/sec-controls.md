@@ -262,42 +262,33 @@ This approach allows us to efficiently prepare for and support multiple audit ty
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 graph TD
-ccTitle: Control Level Hierarchy - Admin Access Example
+    accTitle: Control Level Hierarchy - Admin Access Example
     accDescr: Flowchart showing how a Level 1 admin access control cascades to Level 2 product and entity-level processes, then to Level 3 asset-specific implementations.
-    
-    L1["Level 1: IAM-4<br/>Administrator access is granted based on<br/>job roles and responsibilities and<br/>limited authorized personnel"]
-    
-    L2A["Level 2: IAM-4-GitLab.com<br/>Admin access for GitLab.com<br/>(Shared process)"]
-    L2B["Level 2: IAM-4-Dedicated<br/>Admin access for Dedicated<br/>(Shared process)"]
-    L2C["Level 2: IAM-4-Entity<br/>Admin access for Entity operations<br/>(Shared process)"]
-    
-    L3A1["Level 3: GCP Admin"]
-    L3A2["Level 3: Google Workspace Admin"]
-    
-    L3B1["Level 3: AWS Accounts Admin"]
-    L3B2["Level 3: Password Manager Admin"]
-    
-    L3C1["Level 3: Okta Admin"]
-    L3C2["Level 3: SIEM Admin"]
-    L3C3["Level 3: Antivirus Admin"]
-    L3C4["Level 3: MDM Linux Devices Admin"]
-    L3C5["Level 3: MDM macOS Devices Admin"]
-    
-    L1 --> L2A
-    L1 --> L2B
-    L1 --> L2C
-    
-    L2A --> L3A1
-    L2A --> L3A2
-    
-    L2B --> L3B1
-    L2B --> L3B2
-    
-    L2C --> L3C1
-    L2C --> L3C2
-    L2C --> L3C3
-    L2C --> L3C4
-    L2C --> L3C5
+    L1["Level 1: IAM-4<br/>Administrator access is granted based on<br/>job roles and responsibilities"];
+    L2A["Level 2: IAM-4-GitLab.com<br/>Admin access for GitLab.com"];
+    L2B["Level 2: IAM-4-Dedicated<br/>Admin access for Dedicated"];
+    L2C["Level 2: IAM-4-Entity<br/>Admin access for Entity operations"];
+    L3A1["Level 3: GCP Admin"];
+    L3A2["Level 3: Google Workspace Admin"];
+    L3B1["Level 3: AWS Accounts Admin"];
+    L3B2["Level 3: Password Manager Admin"];
+    L3C1["Level 3: Okta Admin"];
+    L3C2["Level 3: SIEM Admin"];
+    L3C3["Level 3: Antivirus Admin"];
+    L3C4["Level 3: MDM Linux Devices Admin"];
+    L3C5["Level 3: MDM macOS Devices Admin"];
+    L1-->L2A;
+    L1-->L2B;
+    L1-->L2C;
+    L2A-->L3A1;
+    L2A-->L3A2;
+    L2B-->L3B1;
+    L2B-->L3B2;
+    L2C-->L3C1;
+    L2C-->L3C2;
+    L2C-->L3C3;
+    L2C-->L3C4;
+    L2C-->L3C5;
 ```
 
 **How It Works:**
