@@ -82,10 +82,10 @@ flowchart TD
 
     %% subgraphs
     subgraph Preperation
-        define_testing --> choose_architecture
+        define_testing --> identify_success
+        identify_success --> choose_architecture
         choose_architecture --> identify_image
-        identify_image --> identify_success
-        identify_success --> prepare_get
+        identify_image -->  prepare_get
         prepare_get --> setup_test_infra
     end
 
@@ -140,6 +140,15 @@ flowchart TD
     click setup_test_infra "#setup-test-infrastructure"
     click deploy_env "#deploy-environment"
     click seed_data "#seed-with-performance-data"
+    click deploy_base_env "#deploy-base-environment"
+    click run_baseline "#run-baseline-test"
+    click upgrade_environment "#upgrade-environment"
+    click run_test "#run-post-change-test"
+    click compare_results "#compare-results"
+    click document_findings "#document-findings"
+    click cleanup "#cleanup"
+    click capture_results_base "#capture-baseline-results"
+    click capture_results_change "#capture-results"
 
 ```
 
@@ -153,7 +162,29 @@ Your team should already understand what you're testing and why.
 - What change is being evaluated (e.g., Rails 7.2 upgrade, Ruby 3.3 upgrade)
 - Expected impact areas (API response times, throughput, memory usage)
 
+This step will also include deciding which tests to run and which test tooling you need to run it. This example will work off of GPT being selected as as the test tool, but we have others that can be used:
+
+- [K6](https://grafana.com/docs/k6/latest/)
+- [Component Performance Testing (CPT)](https://gitlab.com/gitlab-org/quality/component-performance-testing)
+- [GitLab Browser Performance Tool (GBPT)](https://gitlab.com/gitlab-org/quality/performance-sitespeed)
+
+If GPT is selected as the test tool, there are a [number of tests](https://gitlab.com/gitlab-org/quality/performance/-/tree/main/k6/tests) and [load levels pre defined](https://gitlab.com/gitlab-org/quality/performance/-/tree/main/k6/config/options) that are defined that can be used.
+
+If there is not an existing test/load level that covers the desired use case, new will need to be written.
+
 **If you're unsure about scope**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement) before proceeding.
+
+---
+
+### Identify Success Criteria
+
+When running a performance test, having an idea of what success looks like can make the difference between a success or failure or wasted effort. You should know what success looks like to guide your efforts, or you may not capture the information you need and have to re-run the testing. Some examples:
+
+- Performance didn't degrade from the baseline
+- Performance has improved by X % in comparison to the baseline
+- We've identified the performance characteristics of a new feature under load
+
+**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
 
 ---
 
@@ -204,18 +235,6 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 ---
 
-### Identify Success Criteria
-
-When running a performance test, having an idea of what success looks like can make the difference between a success or failure or wasted effort. You should know what success looks like to guide your efforts, or you may not capture the information you need and have to re-run the testing. Some examples:
-
-- Performance didn't degrade from the baseline
-- Performance has improved by X % in comparison to the baseline
-- We've identified the performance characteristics of a new feature under load
-
-**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
-
----
-
 ### Prepare GET Configuration
 
 Most of the effort is covered in the [GET Quick Start Guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md)
@@ -248,7 +267,6 @@ On GCP, a `n2-standard-2` vm will be sufficient. If you are intending on running
 
 - [Install GPT](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md) on the VM.
 - Setup an [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) for your environment
-
 
 ---
 
@@ -293,16 +311,90 @@ the `-u` flag enables it to run unattended.
 
 If you want to load a different repo, you can [include a tarball of the project](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/environment_prep.md#setup-custom-test-data-using-the-gpt-data-generator) to be used with the `--large-project-tarball=/home/user/<CUSTOM PROJECT TARBALL>.tar.gz` flag. [The Alternate tarballs that are available](https://gitlab.com/gitlab-org/quality/performance-data/-/tree/main/projects_export?ref_type=heads).
 
-**NOTE**: Loading data can take 1-2 hours to run, it is recommended to run it in a `screen` session so that if you get disconnected, the data loading continues.
-
+**NOTE**: Loading data can take 1-2 hours to run, it is recommended to run it in a [`screen` session](https://www.gnu.org/software/screen/manual/screen.html) so that if you get disconnected, the data loading continues.
 
 ---
 
 ## Baseline Testing
 
+### Deploy Base Environment
+
+This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
+
+### Run Baseline Test
+
+With GPT [running the test](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#docker-recommended) is as simple as running
+
+```bash
+docker run -it \
+  -e ACCESS_TOKEN=<TOKEN> \
+  -v <HOST CONFIG FOLDER>:/config \
+  -v <HOST TESTS FOLDER>:/tests \
+  -v <HOST RESULTS FOLDER>:/results \
+  gitlab/gitlab-performance-tool --environment <ENV FILE NAME>.json --options 60s_500rps.json --tests <TEST FILE>.js
+```
+
+**NOTE**: before you run a test, verify that you have the system setup to capture the metrics you need (either in the results directly from the test or in the Observability)
+
+### Capture Baseline Results
+
+Capture and save the metrics for the test for comparison.
+
+Common information to gather:
+
+- Test pass/failure statistics
+- Response timings from the test tool
+- System metrics from Observability
+
+**Make sure you capture the metrics** relevant to your [success criteria](#identify-success-criteria)
+
 ## Change Testing
 
+### Upgrade Environment
+
+Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test.
+
+### Run Post-Change Test
+
+If you ran a [baseline](#run-baseline-test), this is running the exact same tests as you ran previously.
+
+### Capture Results
+
+Similiar to [Capture Baseline Results](#capture-baseline-results), capture and save the metrics for comparison. Make sure to capture the metrics relevant to your [success criteria](#identify-success-criteria)
+
 ## Analysis and Results
+
+### Compare Results
+
+- Compare baseline vs post-upgrade metrics
+- Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
+- Identify any performance regressions
+
+### Document Findings
+
+- Create summary of results
+- Note any concerning metrics
+- Determine if escalation needed
+
+### Cleanup
+
+- Destroy test environments and VMs
+  - For GET
+
+    ```bash
+    # Ansible tear down
+    cd <ansible_folder_in_GET>
+    . ./get-python-env/bin/activate
+    ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/uninstall.yml
+
+    # Terraform tear dwon
+    cd <terraform_folder_in_GET>
+    terraform destroy
+    ```
+
+  - You can leave the test load generator in an off state instead of destroying if you expect to run load tests in the future.
+- Verify GCP resources are cleaned up
+  - Pay particular to resources you created outside of GET, i.e. External IP addresses
 
 ---
 
