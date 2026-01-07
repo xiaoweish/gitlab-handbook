@@ -42,19 +42,22 @@ graph TD;
 
 ### GCF Methodology
 
-As our security compliance goals and requirements have evolved so have our requirements and constraints related to our security control framework. Our GCF is a set of controls developed specifically for GitLab's unique infrastructure, business model, and security posture. The framework is based on the certifications and attestations we maintain and are pursuing, such as SOC 2, ISO 27001, PCI DSS, and FedRAMP.
+As our security compliance goals and requirements have evolved, so have our requirements and constraints related to our security control framework. Our GCF is a proprietary set of controls developed specifically for GitLab's unique infrastructure, business model, and security posture.
 
-The GCF has been developed by analyzing requirements across all our compliance obligations and comparing our approach against industry-recognized frameworks such as NIST Cybersecurity Framework (CSF), NIST SP 800-53, and the Secure Controls Framework (SCF). This ensures our controls align with industry best practices while remaining tailored to GitLab's all-remote, cloud-native, and AI-powered DevSecOps environment.
+The GCF was developed through a comprehensive analysis process:
+1. **Analyzed compliance requirements** from certifications and attestations we maintain and are pursuing (SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 42001, PCI DSS, FedRAMP)
+2. **Compared against industry frameworks** such as NIST Cybersecurity Framework (CSF), NIST SP 800-53, and the Secure Controls Framework (SCF) to ensure alignment with industry best practices
+3. **Created custom control domains and controls** tailored to GitLab's all-remote, cloud-native, and AI-powered DevSecOps environment
 
-This proprietary approach allows us to maintain comprehensive mappings to all our compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed, providing a streamlined and relevant security control structure.
+This approach allows us to maintain comprehensive mappings to all our compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed, providing a streamlined and relevant security control structure. The framework is designed to be customizable and scalable, enabling us to create new domains and controls as we pursue additional certifications and as our business evolves.
 
 ### GCF Data
 
-The GitLab Control Framework is maintained in GAS. This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
-
-As part of developing the GCF, we created custom control domains after analyzing industry-recognized frameworks such as NIST CSF, NIST SP 800-53, and the Secure Controls Framework (SCF). These domains organize controls into logical families that align with GitLab's security program structure and operational model.
+The GitLab Control Framework is maintained in GAS (GitLab Assurance System). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
 
 #### GCF Control Domains
+
+Through our analysis of industry frameworks and compliance requirements, we created custom control domains that organize controls into logical families aligned with GitLab's security program structure and operational model.
 
 | Abbreviation | Domain | Description |
 |--------------|--------|-------------|
