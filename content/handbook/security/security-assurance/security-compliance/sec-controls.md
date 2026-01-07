@@ -221,6 +221,12 @@ The GCF tracks the following fields for each control to provide context, enable 
 | `Technical - Project/Repo` | Controls within code repositories and development projects | Branch protection rules, merge request approvals, code scanning |
 | `Technical - SaaS` | Technical controls specific to delivery of GitLab.com or GitLab Dedicated services | Multi-tenancy isolation, platform availability monitoring, backup replication, customer data segregation, GitLab.com-specific security configurations |
 
+**GitLab Platform**
+- Indicates whether the control is implemented using GitLab the product
+- Used to demonstrate which controls GitLab dogfoods using our own platform
+- Values: Checkbox (Yes/No)
+- Purpose: Enables identification of controls that leverage GitLab features, showcasing real-world usage for potential open-source adoption of the framework
+
 **Level**
 
 - Indicates the granularity and scope of the control within the organizational hierarchy
@@ -230,10 +236,11 @@ The GCF tracks the following fields for each control to provide context, enable 
 | Level | Description | Example |
 |-------|-------------|---------------------|
 | `Level 1` | Single common control applied across the entire organization | Administrative access requires approval and is granted based on least privilege |
-| `Level 2` | Shared process or system that implements the control for a collection of related assets | Admin access workflow for production infrastructure supporting GitLab.com |
-| `Level 3` | Most granular implementation of the control for a specific asset or component (multiple Level 3 controls exist for each Level 2) | Admin access to PostgreSQL database; Admin access to Redis cache; Admin access to Kubernetes cluster |
+| `Level 2` | Shared process that implements the control for entity-level operations or for a product offering (GitLab.com, Dedicated); all Level 2 controls are in-scope for external certifications | Admin access workflow for production infrastructure supporting GitLab.com |
+| `Level 3` | Most granular implementation of the control for a specific asset or component (multiple Level 3 controls can exist for each Level 2) | Admin access to PostgreSQL database; Admin access to Redis cache; Admin access to Kubernetes cluster |
 
-**How Control Levels Work:**
+<details>
+<summary><i>How Control Levels Work (click to expand)</i></summary>
 
 The GCF uses a three-level hierarchy to enable scalable control management. This structure allows us to define a control once at Level 1, then implement it consistently across our service offerings through a shared process (Level 2) and specific assets (Level 3), rather than creating dozens of independent controls.
 
@@ -289,11 +296,7 @@ graph TD
 
 **Key Insight:** Level 3 is where implementation happens. This granular approach enables precise testing, clear ownership, and efficient audit evidence collection while maintaining traceability to organizational policy.
 
-**GitLab Platform**
-
-- Specific platform or component where the control is implemented
-- Examples: GitLab.com, GitLab Dedicated, Endpoints, AI Gateway
-- Enables platform-specific control filtering
+</details>
 
 </details>
 
