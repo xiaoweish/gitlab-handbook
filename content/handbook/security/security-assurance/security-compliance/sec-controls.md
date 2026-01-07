@@ -266,9 +266,9 @@ graph TD
     accDescr: Flowchart showing how a Level 1 admin access control cascades to Level 2 product and entity-level processes, then to Level 3 asset-specific implementations.
 
   L1["Level 1: IAM-4<br/>Administrator access is granted based on<br/>job roles and responsibilities"];
-  L2A["Level 2: IAM-4-GitLab.com<br/>Admin access for GitLab.com"];
-  L2B["Level 2: IAM-4-Dedicated<br/>Admin access for Dedicated"];
-  L2C["Level 2: IAM-4-Entity<br/>Admin access for Entity operations"];
+  L2A["Level 2: IAM-4-GitLab.com<br/>Shared admin access process for systems supporting GitLab.com"];
+  L2B["Level 2: IAM-4-Dedicated<br/>Shared admin access process for systems supporting Dedicated"];
+  L2C["Level 2: IAM-4-Entity<br/>Shared admin access process for entity-level systems"];
   L3A1["Level 3: GCP Admin"];
   L3A2["Level 3: Google Workspace Admin"];
   L3B1["Level 3: AWS Accounts Admin"];
