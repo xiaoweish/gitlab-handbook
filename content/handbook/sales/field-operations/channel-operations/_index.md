@@ -1014,7 +1014,7 @@ The GitLab Ecosystem Operations team is responsible for compiling the reports ou
 
 ## Partner SWAG Requests
 
-Please reference the following [guide](https://docs.google.com/document/d/1GqDsvpVjCRRr8RZNG2oRKNNZFX_FyJSv-SqlY166Ecc/edit?tab=t.0) to requst non-MDF related SWAG for your partners. 
+Please reference the following [guide](https://docs.google.com/document/d/1GqDsvpVjCRRr8RZNG2oRKNNZFX_FyJSv-SqlY166Ecc/edit?tab=t.0) to request non-MDF related SWAG for your partners. 
 
 ## Ecosystem Forecast and MBO Salesforce Dashboards
 
