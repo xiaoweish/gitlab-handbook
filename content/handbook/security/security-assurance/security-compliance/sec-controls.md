@@ -379,8 +379,6 @@ The comprehensive field structure enables filtering and searching capabilities:
 - **By Automation Status**: Identify opportunities for automation improvements
 - **By Assessment Frequency**: Plan testing schedules and resource allocation
 
-This structured approach enables efficient control monitoring, audit preparation, and continuous improvement of GitLab's security posture.
-
 ## Security Control Lifecycle
 
 The lifecycle of our security controls can be found at [this handbook page](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/). As part of the security control lifecycle, GCF security controls are monitored or tested based on risk or as required by regulation.
