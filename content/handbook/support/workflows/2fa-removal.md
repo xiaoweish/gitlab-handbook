@@ -292,7 +292,9 @@ click G href "#request-for-2fa-removal-initiated-by-an-enterprise-owner"
 
 ### Overview
 
-On GitLab.com, MFA is mandatory for users signing in with a password. Users can satisfy this requirement with App-based TOTP or WebAuthn devices. When neither is configured, users must enter a one-time password sent via email to complete sign-in.
+On GitLab.com, MFA will be mandatory\* for users signing in with a password. Users can satisfy this requirement with App-based TOTP or WebAuthn devices. When neither is configured, users must enter a one-time password sent via email to complete sign-in.
+
+\* GitLab Team Members can refer to the [Mandatory MFA Rollout Plan](https://gitlab.com/gitlab-org/gitlab/-/issues/566615) for timing.
 
 **Intended Side effect:** Password authentication for APIs (Git over HTTPS, Container Registry) will fail; a PAT or alternative authentication mechanism must be used instead.
 
@@ -301,7 +303,7 @@ On GitLab.com, MFA is mandatory for users signing in with a password. Users can 
 
 ### Self-Service Options
 
-Users can send an Email OTP code to any [secondary email address](https://docs.gitlab.com/user/profile/#add-emails-to-your-user-profile) they have configured on their account.
+Users can send an Email OTP code to their primary email address or any [secondary email address](https://docs.gitlab.com/user/profile/#add-emails-to-your-user-profile) they have configured on their account.
 
 ### Support Intervention for Paid accounts
 
