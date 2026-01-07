@@ -90,8 +90,8 @@ For teams requesting upgrade support (within or outside office hours):
 
 NOTE! We don't have many team members in APAC area, so sometimes there will be an empty window of 4 hours during which we kindly ask you to use our troubleshooting guides:
 
-- [Using Duo to debug test failures in MRs](/handbook/engineering/testing/using-duo-to-debug-test-failures-in-mrs/)
-- [Guide to E2E test failure issues](/handbook/engineering/testing/guide-to-e2e-test-failure-issues/)
+- [Using Duo to debug test failures](../testing/using-duo-to-debug-test-failures.md)
+- [Guide to E2E test failure issues](../testing/guide-to-e2e-test-failure-issues.md)
 
 For the Pipeline DRI:
 
