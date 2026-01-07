@@ -188,7 +188,7 @@ You can opt out of using Metaview at any time before your interview by using the
 - **Audio:** Kept for 30 days only (to verify transcript accuracy), then deleted
 - **Transcript and notes:** Retained for 3 years to align with our hiring records policy
 
-All data is encrypted, GDPR-compliant, and processed according to GitLab's Applicant, Employee, and Contractor Privacy Notice.
+All data is encrypted and processed pursuant to global data protection laws and regulations, and processed according to GitLab's Recruitment Privacy Policy.
 
 ### Important to Know
 
