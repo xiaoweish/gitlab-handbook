@@ -46,11 +46,11 @@ As our security compliance goals and requirements have evolved, so have our requ
 
 The GCF was developed through a comprehensive analysis process:
 
-1. **Analyzed compliance requirements** from certifications and attestations we maintain and are pursuing (SOC 2, ISO 27001, ISO 27017, ISO 27018, ISO 42001, PCI DSS, FedRAMP)
+1. **Analyzed compliance requirements** from certifications and attestations we maintain and are pursuing (SOC 2, ISO 27001, ISO 42001, PCI DSS, FedRAMP, etc.)
 2. **Compared against industry frameworks** such as NIST Cybersecurity Framework (CSF), NIST SP 800-53, and the Secure Controls Framework (SCF) to ensure alignment with industry best practices
 3. **Created custom control domains and controls** tailored to GitLab's all-remote, cloud-native, and AI-powered DevSecOps environment
 
-This approach allows us to maintain comprehensive mappings to all our compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed, providing a streamlined and relevant security control structure. The framework is designed to be customizable and scalable, enabling us to create new domains and controls as we pursue additional certifications and as our business evolves.
+This approach allows us to maintain mappings to all compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed. The framework is designed to be customizable and scalable, enabling us to create new domains or controls as we pursue additional certifications and as our business evolves.
 
 #### GCF Scope: Beyond External Certifications
 
