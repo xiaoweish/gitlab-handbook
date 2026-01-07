@@ -60,11 +60,11 @@ As a reminder, before processing a request you should make sure that you have al
 
 The following are the types of requests that a user can submit. Click the link for each to jump to the associated workflow for processing that request.
 
-- [Deletion by an individual user]{#individual-user-deletion} (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data)
-- [Deletion by an enterprise user]{#enterprise-user-deletion} (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; subject to Enterprise Account Owner authorization)
-- [Customer Portal Account Deletion]{#customer-portal-deletion} (deletes personal data in customers.gitlab.com only)
-- [Deletion for a Deceased User]{#deletion-for-deceased-account-owner} (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; must be submitted by an authorized agent)
-- [Marketing Deletion]{#marketing-deletion} (deletes marketing and sales-related personal data only)
+- [Deletion by an individual user](#individual-user-deletion) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data)
+- [Deletion by an enterprise user](#enterprise-user-deletion) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; subject to Enterprise Account Owner authorization)
+- [Customer Portal Account Deletion](#customer-portal-deletion) (deletes personal data in customers.gitlab.com only)
+- [Deletion for a Deceased User](#deletion-for-deceased-account-owner) (deletes the GitLab.com account, Zendesk, Customer Portal and all marketing system personal data; must be submitted by an authorized agent)
+- [Marketing Deletion](#marketing-deletion) (deletes marketing and sales-related personal data only)
 
 Currently, only deletions by an individual user or an enterprise user are validated with automated checks upon submission. Marketing deletions will automatically be processed. A deletion request for a deceased user will undergo additional verification steps due to legal requirements related to proof of authority to act.
 
