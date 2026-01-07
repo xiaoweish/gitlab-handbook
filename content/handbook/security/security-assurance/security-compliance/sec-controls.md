@@ -155,62 +155,6 @@ The GCF tracks the following fields for each control to provide context, enable 
 </details>
 
 <details>
-<summary><b>Control Testing Details</b></summary>
-
-**Test Plan**
-
-- Procedures used to test whether the control is operating effectively
-- Defines how the control should be inspected, reviewed, or verified
-- Provides step-by-step testing guidance
-
-**Source**
-
-- System, tool, or location where control evidence originates
-- Examples: GitLab Handbook, AWS Inspector, Okta,
-- Identifies where to collect proof of control operation
-
-**Testing Automation**
-
-- Level of automation in control testing activities
-- Indicates automation maturity for automated continuous control monitoring (manual effort involved with testing)
-- Values:
-
-| Value | Description |
-|-------|-------------|
-| `Manual` | Control testing is performed manually without automation tools |
-| `Semi-Automated` | Some aspects of control testing are automated while others require manual effort |
-| `Fully Automated` | Control testing is completely automated with no manual intervention required |
-
-
-**Evidence Automation**
-
-- Level of automation in evidence collection
-- Indicates automation maturity for audit evidence collection
-- Values:
-
-| Value | Description |
-|-------|-------------|
-| `Manual` | Evidence collection is performed manually without automation tools |
-| `Semi-Automated` | Some aspects of evidence collection are automated while others require manual effort |
-| `Fully Automated` | Evidence collection is completely automated with no manual intervention required |
-
-**Assessment Frequency**
-- How often the control should be assessed or tested
-- Determined by risk, regulatory requirements, and control criticality
-- Establishes continuous monitoring schedule based on control risk
-- Values:
-
-| Value | Description | Typical Use Case |
-|-------|-------------|------------------|
-| `3 Years` | Control assessed every three years | Low-risk controls such as policy-level controls or controls with minimal change |
-| `2 Years` | Control assessed every two years | Moderate-risk controls or controls with infrequent changes |
-| `Annually` | Control assessed once per year | Standard frequency for most controls |
-| `Quarterly` | Control assessed every quarter | High-risk controls or controls supporting critical systems |
-| `Ad-hoc` | Control assessed on an as-needed basis | Event-driven controls or controls tested in response to incidents or changes |
-
-</details>
-
-<details>
 <summary><b>Control Characteristics</b></summary>
 
 **Classification**
@@ -270,7 +214,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 | Value | Description | Examples |
 |-------|-------------|----------|
 | `ELC - Administrative` | Organization-wide policies, procedures, and administrative controls | Security policies, risk assessment processes, training programs, governance frameworks |
-| `ELC - Technical` | Enterprise-wide technical controls deployed across all systems | SIEM monitoring, enterprise antivirus, centralized logging, endpoint security agents |
+| `ELC - Technical` | Enterprise-wide technical controls deployed across all systems | SIEM/centralized logging & monitoring, enterprise antivirus, endpoint security agents |
 | `SaaS - Administrative` | Administrative controls specific to delivery of GitLab.com or GitLab Dedicated services | Customer data handling procedures, SLA management, incident communication to customers, service status notifications |
 | `Technical - Asset` | Foundational IT general controls that apply across multiple systems and contexts | Access provisioning and deprovisioning, privileged access management, change management procedures, segregation of duties |
 | `Technical - Infrastructure` | Controls for network, servers, and foundational infrastructure | Firewalls, load balancers, network segmentation, time synchronization |
@@ -291,13 +235,22 @@ The GCF tracks the following fields for each control to provide context, enable 
 
 **How Control Levels Work:**
 
-The GCF uses a three-level hierarchy to enable scalable control management. This structure allows us to define a control once at Level 1, then implement it consistently across multiple service offerings through a shared process (Level 2) and specific assets (Level 3), rather than creating hundreds of independent controls.
+The GCF uses a three-level hierarchy to enable scalable control management. This structure allows us to define a control once at Level 1, then implement it consistently across our service offerings through a shared process (Level 2) and specific assets (Level 3), rather than creating dozens of independent controls.
 
 **Why This Matters:**
 - **Without levels:** We would need separate controls for "MFA on GCP," "MFA on AWS," "MFA on Bastion Hosts," etc. - potentially hundreds of disconnected controls
 - **With levels:** One Level 1 control (IAM-10: MFA Required) cascades to product-specific implementations (Level 2), which then cascade to asset-specific configurations (Level 3)
 
-**The Solution - Hierarchical Controls:**
+**Alignment with Audit Scope:**
+
+This hierarchical structure aligns with how external audits are typically scoped:
+- **Entity-level audits** focus on Level 1 controls - organization-wide policies, governance, and enterprise controls
+- **Product offering audits** focus on Level 2 controls - controls specific to GitLab.com, GitLab Dedicated, or GitLab Dedicated for Government (FedRAMP)
+- **Level 3 controls** provide the granular evidence and implementation details that support Level 2 assessments
+
+This approach allows us to efficiently prepare for and support multiple audit types without duplicating control documentation or creating separate control frameworks for each product offering.
+
+**Visualized Hierarchy:**
 
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
@@ -341,6 +294,62 @@ graph TD
 - Specific platform or component where the control is implemented
 - Examples: GitLab.com, GitLab Dedicated, Endpoints, AI Gateway
 - Enables platform-specific control filtering
+
+</details>
+
+<details>
+<summary><b>Control Testing Details</b></summary>
+
+**Test Plan**
+
+- Procedures used to test whether the control is operating effectively
+- Defines how the control should be inspected, reviewed, or verified
+- Provides step-by-step testing guidance
+
+**Source**
+
+- System, tool, or location where control evidence originates
+- Examples: GitLab Handbook, AWS Inspector, Okta,
+- Identifies where to collect proof of control operation
+
+**Testing Automation**
+
+- Level of automation in control testing activities
+- Indicates automation maturity for automated continuous control monitoring (manual effort involved with testing)
+- Values:
+
+| Value | Description |
+|-------|-------------|
+| `Manual` | Control testing is performed manually without automation tools |
+| `Semi-Automated` | Some aspects of control testing are automated while others require manual effort |
+| `Fully Automated` | Control testing is completely automated with no manual intervention required |
+
+
+**Evidence Automation**
+
+- Level of automation in evidence collection
+- Indicates automation maturity for audit evidence collection
+- Values:
+
+| Value | Description |
+|-------|-------------|
+| `Manual` | Evidence collection is performed manually without automation tools |
+| `Semi-Automated` | Some aspects of evidence collection are automated while others require manual effort |
+| `Fully Automated` | Evidence collection is completely automated with no manual intervention required |
+
+**Assessment Frequency**
+- How often the control should be assessed or tested
+- Determined by risk, regulatory requirements, and control criticality
+- Establishes continuous monitoring schedule based on control risk
+- Values:
+
+| Value | Description | Typical Use Case |
+|-------|-------------|------------------|
+| `3 Years` | Control assessed every three years | Low-risk controls such as policy-level controls or controls with minimal change |
+| `2 Years` | Control assessed every two years | Moderate-risk controls or controls with infrequent changes |
+| `Annually` | Control assessed once per year | Standard frequency for most controls |
+| `Quarterly` | Control assessed every quarter | High-risk controls or controls supporting critical systems |
+| `Ad-hoc` | Control assessed on an as-needed basis | Event-driven controls or controls tested in response to incidents or changes |
 
 </details>
 
