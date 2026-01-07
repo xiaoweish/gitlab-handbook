@@ -181,7 +181,7 @@ When someone other than the account owner sends a request:
 
 #### Ownership transfer
 
-If a member needs to transfer ownsership of their account to another person, they can do this through the [GitLab Customers portal](https://customers.gitlab.com/) following the instructions outlined [here](https://docs.gitlab.com/subscriptions/billing_account/#change-profile-owner-information).
+If a member needs to transfer ownership of their account to another person, they can do this through the [GitLab Customers portal](https://customers.gitlab.com/) following the instructions outlined [here](https://docs.gitlab.com/subscriptions/billing_account/#change-profile-owner-information).
 
 The "Change of account ownership" comment template can be used to respond to this type of inquiry.
 
