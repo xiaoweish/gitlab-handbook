@@ -233,8 +233,8 @@ The GCF tracks the following fields for each control to provide context, enable 
 - Defines the control's position in the hierarchy from broad policy to specific implementation
 - Values:
 
-| Level | Description | Example |
-|-------|-------------|---------------------|
+| Level     | Description | Example |
+|-----------|-------------|---------------------|
 | `Level 1` | Single common control applied across the entire organization | Administrative access requires approval and is granted based on least privilege |
 | `Level 2` | Shared process that implements the control for entity-level operations or for a product offering (GitLab.com, Dedicated); all Level 2 controls are in-scope for external certifications | Admin access workflow for production infrastructure supporting GitLab.com |
 | `Level 3` | Most granular implementation of the control for a specific asset or component (multiple Level 3 controls can exist for each Level 2) | Admin access to PostgreSQL database; Admin access to Redis cache; Admin access to Kubernetes cluster |
