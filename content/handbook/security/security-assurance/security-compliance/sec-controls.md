@@ -12,7 +12,7 @@ Security controls are a way to state our company's position on a variety of secu
 
 ## GitLab Control Framework (GCF)
 
-We have taken comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements. 
+We have taken a comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements. 
 
 To address this, we developed a common controls framework called the **GitLab Control Framework (GCF)**. This approach can be visualized as follows:
 
@@ -26,7 +26,7 @@ graph TD;
     ISO_Requirement1-->Team2;
 ```
 
-Given our efficiency value here at GitLab we wanted to created a set of security and AI controls that would address multiple underlying requirements with a single control allowing the Security Compliance team to make fewer requests to control owners and efficiently collect all evidence we would need for a variety of audits at once. This approach can be visualized as follows:
+Given our efficiency value here at GitLab we created a set of security and AI controls that would address multiple underlying requirements with a single control allowing the Security Compliance team to make fewer requests to control owners and efficiently collect all evidence we would need for a variety of audits at once. This approach can be visualized as follows:
 
 ```mermaid
 graph TD;
@@ -65,7 +65,7 @@ Controls are classified by their driver (External, Red, Orange, Tier 1, Tier 2) 
 
 ### GCF Data
 
-The GitLab Control Framework is maintained in GAS (GRC Automation Solution). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
+The GitLab Control Framework is maintained in GAS (GitLab Assurance Solution). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
 
 #### GCF Control Domains
 
@@ -222,6 +222,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 | `Technical - SaaS` | Technical controls specific to delivery of GitLab.com or GitLab Dedicated services | Multi-tenancy isolation, platform availability monitoring, backup replication, customer data segregation, GitLab.com-specific security configurations |
 
 **GitLab Platform**
+
 - Indicates whether the control is implemented using GitLab the product
 - Used to demonstrate which controls GitLab dogfoods using our own platform
 - Values: Checkbox (Yes/No)
@@ -245,12 +246,14 @@ The GCF tracks the following fields for each control to provide context, enable 
 The GCF uses a three-level hierarchy to enable scalable control management. This structure allows us to define a control once at Level 1, then implement it consistently across our service offerings through a shared process (Level 2) and specific assets (Level 3), rather than creating dozens of independent controls.
 
 **Why This Matters:**
+
 - **Without levels:** We would need separate controls for "MFA on GCP," "MFA on AWS," "MFA on Bastion Hosts," etc. - potentially hundreds of disconnected controls
 - **With levels:** One Level 1 control (IAM-10: MFA Required) cascades to product-specific implementations (Level 2), which then cascade to asset-specific configurations (Level 3)
 
 **Alignment with Audit Scope:**
 
 This hierarchical structure aligns with how external audits are typically scoped:
+
 - **Entity-level audits** focus on Level 1 controls - organization-wide policies, governance, and enterprise controls
 - **Product offering audits** focus on Level 2 controls - controls specific to GitLab.com, GitLab Dedicated, or GitLab Dedicated for Government (FedRAMP)
 - **Level 3 controls** provide the granular evidence and implementation details that support Level 2 assessments
@@ -262,7 +265,7 @@ This approach allows us to efficiently prepare for and support multiple audit ty
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 graph TD
-    accTitle: Visualization of control hierarchy - Admin Access ExampleBasic Mermaid diagram example
+    accTitle: Visualization of control hierarchy - Admin Access Example
     accDescr: Flowchart showing how a Level 1 admin access control cascades to Level 2 product and entity-level processes, then to Level 3 asset-specific implementations.
 
   L1["Level 1: IAM-4<br/>Administrator access is granted based on<br/>job roles and responsibilities"];
@@ -293,6 +296,7 @@ graph TD
 ```
 
 **How It Works:**
+
 - **Level 1 (1 control):** Organizational policy - defines WHAT must be done
   - Example: IAM-10 - "MFA is required organization-wide"
   
@@ -324,7 +328,7 @@ graph TD
 **Source**
 
 - System, tool, or location where control evidence originates
-- Examples: GitLab Handbook, AWS Inspector, Okta,
+- Examples: GitLab Handbook, AWS Inspector, Okta
 - Identifies where to collect proof of control operation
 
 **Testing Automation**
@@ -339,7 +343,6 @@ graph TD
 | `Semi-Automated` | Some aspects of control testing are automated while others require manual effort |
 | `Fully Automated` | Control testing is completely automated with no manual intervention required |
 
-
 **Evidence Automation**
 
 - Level of automation in evidence collection
@@ -353,6 +356,7 @@ graph TD
 | `Fully Automated` | Evidence collection is completely automated with no manual intervention required |
 
 **Assessment Frequency**
+
 - How often the control should be assessed or tested
 - Determined by risk, regulatory requirements, and control criticality
 - Establishes continuous monitoring schedule based on control risk
@@ -390,13 +394,14 @@ GCF security controls are assessed at the entity, shared process, or system leve
 ## Control Ownership
 
 **Control Owner** 
+
 - Accountable for the overall control and the risk it mitigates
-- Responsible for remediation of any control deficiencies or findings to bring the control into a state of audit-readiness
+- Responsible for remediation of control deficiencies and audit findings to bring the control into a state of audit-readiness
 - May delegate control execution to stewards or responsible parties, but retains ultimate accountability
 - Approves control design changes and major operational adjustments
-- Responsible for audit findings 
 
 **Process Owner**
+
 - Subject matter expert who understands how the control operates in practice
 - Works with the compliance team to provide evidence and explain control implementation
 - May provide technical details, system access, or operational context for testing
