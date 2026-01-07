@@ -138,7 +138,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 
 - Specific details about how the control is implemented in GitLab's environment
 - May include system-specific configurations, responsible teams, or operational procedures
-- Provides context for auditors and control owners on the practical implementation approach
+- Provides context on the practical implementation approach
 
 **Owner**
 
@@ -160,7 +160,7 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Test Plan**
 
 - Procedures used to test whether the control is operating effectively
-- Defines what an auditor or tester should inspect, review, or verify
+- Defines how the control should be inspected, reviewed, or verified
 - Provides step-by-step testing guidance
 
 **Source**
