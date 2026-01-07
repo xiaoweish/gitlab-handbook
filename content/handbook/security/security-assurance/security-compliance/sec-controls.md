@@ -298,16 +298,17 @@ graph TD
 **How It Works:**
 
 - **Level 1 (1 control):** Organizational policy - defines WHAT must be done
-  - Example: IAM-10 - "MFA is required organization-wide"
+  - Example: IAM-4 - "Administrator access is granted based on job roles and responsibilities and limited authorized personnel."
   
 - **Level 2 (Few controls):** Product/environment implementation - defines HOW it's done per offering
-  - Example: IAM-10-GitLab.com - "MFA for all GitLab.com infrastructure"
-  - Example: IAM-10-Dedicated - "MFA for all Dedicated infrastructure"
+  - Example: IAM-4-GitLab.com - "Shared admin access process for systems supporting GitLab.com"
+  - Example: IAM-4-Dedicated - "Shared admin access process for systems supporting Dedicated"
+  - Example: IAM-4-Entity - "Shared admin access process for entity-level systems"
   - Note: All entity-level controls (ELC) are Level 2 controls
   
 - **Level 3 (Many controls):** Asset-specific configuration - WHERE it's actually enforced
-  - Example: IAM-10-GitLab.com-GCP - "MFA configuration on GCP resources"
-  - Example: IAM-10-GitLab.com-Bastion - "MFA configuration on bastion hosts"
+  - Example: IAM-4-GitLab.com-GCP - "Admin access for GCP"
+  - Example: IAM-4-GitLab.com-Bastion - "Admin access to bastion hosts"
   - This is the most granular level where controls are tested and evidence is collected
 
 **Key Insight:** Level 3 is where implementation happens. This granular approach enables precise testing, clear ownership, and efficient audit evidence collection while maintaining traceability to organizational policy.
