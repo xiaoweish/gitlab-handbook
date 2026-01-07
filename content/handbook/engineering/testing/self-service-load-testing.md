@@ -52,104 +52,19 @@ The handbook page provides the "why" and "how" details, while the work item temp
 
 ```mermaid
 flowchart TD
-    %% nodes
-    %% Preperation
-    define_testing(Define Testing)
-    choose_architecture(Choose Reference Architecture)
-    identify_image(Identify Test Image)
-    identify_success(Identify Success Criteria)
-    prepare_get(Prepare GET Configuration)
-    setup_test_infra(Setup Test Infrastructure)
+    A["Phase 1: Preparation<br/>(Define, Choose Architecture, Get Image)"]
+    B["Phase 2: Setup<br/>(GCP, GET Config, Deploy, Seed Data)"]
+    C{Need Baseline?}
+    D["Phase 3: Baseline Test<br/>(Run Test, Capture Results)"]
+    E["Phase 3: Upgrade & Test<br/>(Upgrade, Run Test, Capture Results)"]
+    F["Phase 4: Analysis<br/>(Compare, Document, Cleanup)"]
 
-    need_baseline{Need to run a Baseline?}
-
-
-    %% Stand up Environment
-    deploy_env(Deploy Environment)
-    seed_data(Seed with Performance Data)
-    deploy_base_env(Deploy Base Environment)
-    run_baseline(Run Baseline Test)
-    upgrade_environment(Upgrade Environment)
-    run_test(Run Post-Change Test)
-    compare_results(Compare Results)
-    document_findings(Document Findings)
-    cleanup(Cleanup)
-
-    done_testing{Need more testing?}
-
-    capture_results_base(Capture Results)
-    capture_results_change(Capture Results)
-
-    %% subgraphs
-    subgraph Preperation
-        define_testing --> identify_success
-        identify_success --> choose_architecture
-        choose_architecture --> identify_image
-        identify_image -->  prepare_get
-        prepare_get --> setup_test_infra
-    end
-
-    subgraph Stand up Environment
-        deploy_env --> seed_data
-    end
-
-    subgraph Baseline Testing
-        deploy_base_env --> run_baseline
-        run_baseline --> capture_results_base
-    end
-
-    subgraph Change Testing
-        upgrade_environment --> run_test
-        run_test --> capture_results_change
-    end
-
-    subgraph Analysis and Results
-        compare_results --> document_findings
-        document_findings --> cleanup
-    end
-
-    %% Preperation
-        setup_test_infra --> need_baseline
-
-    %% Baseline testing?
-        need_baseline -- yes --> deploy_base_env
-        need_baseline -- no --> upgrade_environment
-
-     %% Stand up Environment
-        seed_data --> run_baseline
-        seed_data  --> run_test
-
-    %% Change testing
-        upgrade_environment --> deploy_env
-        capture_results_change --> done_testing
-
-    %% Baseline testing
-        deploy_base_env --> deploy_env
-        capture_results_base --> done_testing
-
-    %% Done testing?
-        done_testing -- yes --> compare_results
-        done_testing -- no --> need_baseline
-
-    %% Links
-    click define_testing "#define-testing"
-    click choose_architecture "#choose-reference-architecture"
-    click identify_image "#identify-test-image"
-    click identify_success "#identify-success-criteria"
-    click prepare_get "#prepare-get-configuration"
-    click setup_test_infra "#setup-test-infrastructure"
-    click deploy_env "#deploy-environment"
-    click seed_data "#seed-with-performance-data"
-    click deploy_base_env "#deploy-base-environment"
-    click run_baseline "#run-baseline-test"
-    click upgrade_environment "#upgrade-environment"
-    click run_test "#run-post-change-test"
-    click compare_results "#compare-results"
-    click document_findings "#document-findings"
-    click cleanup "#cleanup"
-    click capture_results_base "#capture-baseline-results"
-    click capture_results_change "#capture-results"
-
+    A --> B
+    B --> C
+    C -->|Yes| D
+    C -->|No| E
+    D --> E
+    E --> F
 ```
 
 ## Preperation
@@ -315,15 +230,9 @@ If you want to load a different repo, you can [include a tarball of the project]
 
 ---
 
-## Baseline Testing
+## Running a Performance Test (Template)
 
-### Deploy Base Environment
-
-This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
-
-### Run Baseline Test
-
-With GPT [running the test](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#docker-recommended) is as simple as running
+With GPT [running the test](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#docker-recommended) is as simple as running:
 
 ```bash
 docker run -it \
@@ -334,19 +243,33 @@ docker run -it \
   gitlab/gitlab-performance-tool --environment <ENV FILE NAME>.json --options 60s_500rps.json --tests <TEST FILE>.js
 ```
 
-**NOTE**: before you run a test, verify that you have the system setup to capture the metrics you need (either in the results directly from the test or in the Observability)
+**Before running a test**, verify that you have the system setup to capture the metrics you need (either in the results directly from the test or in the Observability).
 
-### Capture Baseline Results
-
-Capture and save the metrics for the test for comparison.
-
-Common information to gather:
+**After the test completes**, capture and save the metrics for comparison:
 
 - Test pass/failure statistics
 - Response timings from the test tool
 - System metrics from Observability
 
-**Make sure you capture the metrics** relevant to your [success criteria](#identify-success-criteria)
+**Make sure you capture the metrics** relevant to your [success criteria](#identify-success-criteria).
+
+## Baseline Testing
+
+### Deploy Base Environment
+
+This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
+
+### Run Baseline Test
+
+Execute GPT against your baseline environment to establish comparison metrics.
+
+**Steps**: [See "Running a Performance Test" template above]
+
+**Specific to baseline**:
+
+- Use current/pre-change image
+- Document baseline results with timestamp
+- Save results as `baseline_metrics_YYYY-MM-DD.csv`
 
 ## Change Testing
 
@@ -356,11 +279,15 @@ Re-run the [Standing up the Environment](#stand-up-environment) steps with the c
 
 ### Run Post-Change Test
 
-If you ran a [baseline](#run-baseline-test), this is running the exact same tests as you ran previously.
+Execute the same test configuration against your upgraded environment.
 
-### Capture Results
+**Steps**: [See "Running a Performance Test" template above]
 
-Similiar to [Capture Baseline Results](#capture-baseline-results), capture and save the metrics for comparison. Make sure to capture the metrics relevant to your [success criteria](#identify-success-criteria)
+**Specific to post-upgrade**:
+
+- Use upgraded image
+- Document post-upgrade results with timestamp
+- Save results as `post-upgrade_metrics_YYYY-MM-DD.csv`
 
 ## Analysis and Results
 
@@ -379,7 +306,7 @@ Similiar to [Capture Baseline Results](#capture-baseline-results), capture and s
 ### Cleanup
 
 - Destroy test environments and VMs
-  - For GET
+  - For GET (GitLab Environment Toolkit)
 
     ```bash
     # Ansible tear down
@@ -451,7 +378,163 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ---
 
+## Interpreting Your Results
+
+After running your baseline and post-change tests, you need to understand what the metrics mean. Use this framework to evaluate your results.
+
+### Green (On Track)
+
+- Metrics within published thresholds
+- No significant regressions vs baseline (< 5% difference)
+- Performance stable or improved
+- **Action**: Document results and close testing
+
+### Yellow (Needs Attention)
+
+- Metrics slightly above thresholds (5-10% over)
+- Minor regressions vs baseline (5-10% slower)
+- Investigate root cause, may need optimization
+- **Action**: Investigate cause, consider optimization, may need deeper analysis
+
+### Red (Escalate)
+
+- Metrics significantly above thresholds (> 10% over)
+- Major regressions vs baseline (> 10% slower)
+- Escalate to Performance Enablement for deeper analysis
+- **Action**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement)
+
+### Example Metric Comparison
+
+When comparing baseline vs post-upgrade results:
+
+```text
+Metric                  Baseline    Post-Upgrade    Change      Status
+API Response Time (p95) 250ms       260ms           +4%         Green
+Throughput (RPS)        195         192             -1.5%       Green
+Error Rate              0.1%        0.15%           +0.05%      Green
+Memory Usage            4.2GB       4.5GB           +7%         Yellow
+CPU Utilization         65%         68%             +4.6%       Green
+```
+
+In this example, memory usage shows a minor increase (Yellow), but other metrics are within acceptable ranges (Green). This would warrant investigation into the memory increase, but doesn't necessarily block the upgrade.
+
+### Identifying Relevant Metrics
+
+Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade:
+
+#### For Rails/Ruby upgrades
+
+- API response times (p50, p95, p99)
+- Throughput (requests per second)
+- Error rates
+- Memory usage
+- CPU utilization
+
+#### For database upgrades
+
+- Query execution time
+- Database connection pool usage
+- Disk I/O metrics
+- Memory usage
+
+#### For infrastructure changes
+
+- Network latency
+- Disk throughput
+- CPU utilization
+- Memory usage
+
+---
+
+## Real-World Examples
+
+### Rails 7.2 Upgrade Testing
+
+The Rails 7.2 upgrade testing ([#579847](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)) demonstrates the complete workflow:
+
+**Setup**:
+
+- Deployed 10k environment with Rails 7.2 omnibus package
+- Used custom image from MR artifacts
+- Configured Jammy (Ubuntu 22.04) for package compatibility
+- Seeded with horizontal and vertical performance data
+
+**Baseline Testing**:
+
+- Ran 60s_200rps.json configuration against baseline environment
+- Exported Grafana metrics for comparison
+- Documented all results with timestamps
+
+**Upgrade & Testing**:
+
+- Applied Rails 7.2 upgrade to environment
+- Verified new version running
+- Ran same 60s_200rps.json configuration
+- Exported post-upgrade Grafana metrics
+
+**Results**:
+
+- Compared baseline vs post-upgrade metrics
+- Checked against Reference Architecture benchmarks
+- Identified any performance regressions
+- Documented findings in issue
+
+**Key Learnings**:
+
+- Use `screen` command to prevent test interruption from unstable connections
+- Ensure rate limits are disabled before testing
+- Test VM should be in same region/zone as environment to minimize latency
+- Export Grafana metrics with clear timestamps for accurate comparison
+
+See the full issue for detailed results and analysis: [#579847](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)
+
+### Ruby 3.3 Upgrade Testing
+
+The Ruby 3.3 upgrade testing ([#516194](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)) demonstrates baseline comparison methodology:
+
+**Setup**:
+
+- Deployed 10k environment with Ruby 3.3 omnibus package
+- Created parallel environment with Ruby 3.2 for direct comparison
+- Seeded both environments with identical performance data
+
+**Baseline Testing**:
+
+- Ran 60s_200rps.json configuration against both environments
+- Exported Grafana metrics from each
+- Documented all results with timestamps
+
+**Results Comparison**:
+
+- Compared Ruby 3.3 vs Ruby 3.2 metrics directly
+- Checked against Reference Architecture benchmarks
+- Identified endpoints with performance differences
+- Documented findings in comparison spreadsheet
+
+**Key Findings**:
+
+- Overall test score slightly better for Ruby 3.3 (88.81% vs 88.75%)
+- Only a few endpoints showed degraded performance (api_v4_users, web_user, api_v4_groups_group, web_project_file_rendered)
+- Memory utilization slightly higher for Ruby 3.3 but showed similar patterns
+- Conclusion: Ruby 3.3 maintains acceptable performance levels
+
+**Key Learnings**:
+
+- Creating a parallel environment with the previous version enables direct comparison
+- Spreadsheet-based results tracking helps identify specific endpoints with issues
+- Memory usage patterns are as important as response times
+- Document findings in a way that helps future decision-making
+
+**Resources**:
+
+- Full issue with detailed results: [#516194](https://gitlab.com/gitlab-org/gitlab/-/issues/516194)
+- Runbook for future iterations: [Performance Environment Setup Runbook](https://gitlab.com/gitlab-org/quality/perf-toolkit/-/tree/main/docs/runbooks/performance_environment_setup)
+
+---
+
 ## Common Issues & Troubleshooting
+
+This section will be populated with concrete issues and solutions as they're encountered during testing. Check back here for troubleshooting guidance.
 
 ---
 
