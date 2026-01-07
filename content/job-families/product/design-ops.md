@@ -31,7 +31,7 @@ A Design Operations professional reports to the Chief Design Officer or a Design
 - You share our values, and work in accordance with those values
 - Strong bias for action and ability to develop daily priorities to achieve goals (manager of one)
 - Proficiency in the English language, both written and verbal, sufficient for success in a remote and largely asynchronous work environment
-- Working knowledge of design tools (e.g., Figma) and collaboration platforms
+- Working knowledge of design tools (for example, Figma) and collaboration platforms
 - General knowledge of Git and DevOps workflows as they relate to design handoff and implementation
 
 ### Levels
@@ -41,6 +41,7 @@ A Design Operations professional reports to the Chief Design Officer or a Design
 A Design Operations professional supports the day-to-day operational needs of design teams.
 
 ##### Job Grade
+
 The Design Operations role is a grade 6.
 
 ##### Responsibilities
@@ -65,6 +66,7 @@ A Design Operations professional is expected to meet the base requirements and e
 A Senior Design Operations professional takes ownership of operational domains and proactively improves how teams work.
 
 ##### Senior Job Grade
+
 The Senior Design Operations role is a grade 7.
 
 ##### Senior Responsibilities
@@ -92,6 +94,7 @@ A Senior Design Operations professional is expected to meet the base requirement
 A Staff Design Operations professional drives operational strategy across the design organization and influences how design works at GitLab.
 
 ##### Staff Job Grade
+
 The Staff Design Operations role is a grade 8.
 
 ##### Staff Responsibilities
@@ -119,6 +122,7 @@ A Staff Design Operations professional is expected to meet the base requirements
 A Principal Design Operations professional serves as the operational backbone of GitLab's design organization, driving systems and processes that enable quality at scale.
 
 ##### Principal Job Grade
+
 The Principal Design Operations role is a grade 9.
 
 ##### Principal Responsibilities
@@ -148,6 +152,7 @@ A Principal Design Operations professional is expected to meet the base requirem
 A Distinguished Design Operations professional operates at the highest level of operational leadership, shaping how design works across GitLab and influencing the broader design operations community.
 
 ##### Distinguished Job Grade
+
 The Distinguished Design Operations role is a grade 10.
 
 ##### Distinguished Responsibilities
@@ -181,7 +186,7 @@ A Distinguished Design Operations professional is expected to meet the base requ
 
 ### Relevant Links
 
-- [Brand](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/)
+- [Brand](/handbook/marketing/brand-and-product-marketing/design/)
 - [UX](/handbook/product/ux/)
 - [GitLab Design Project](https://gitlab.com/gitlab-org/gitlab-design)
 - [GitLab Design System](https://design.gitlab.com/)
@@ -198,7 +203,7 @@ Selected candidates will be invited to schedule a 30-minute screening call with 
 
 The interview panel will vary based on the role level:
 
-##### For Design Operations and Senior Design Operations roles:
+##### For Design Operations and Senior Design Operations roles
 
 - **Interview with a Senior or Staff Design Operations professional (1 hour)**: This interview focuses on your operational experience, process design approach, and how you enable teams. You'll be asked situational questions about how you've handled specific operational challenges. Be prepared to discuss how you design processes, manage tools, coordinate across teams, and measure effectiveness.
 
@@ -208,7 +213,7 @@ The interview panel will vary based on the role level:
 
 - **Interview with cross-functional partners (1 hour)**: This interview focuses on your ability to coordinate across Product Management, Engineering, or Brand teams. You'll discuss how you build relationships and drive alignment across functions.
 
-##### For Staff, Principal, and Distinguished roles:
+##### For Staff, Principal, and Distinguished roles
 
 - **Interview with a Staff+ Design Operations professional or Senior Design Leader (1 hour)**: This interview focuses on your strategic operational thinking, leadership approach, and ability to work at scale. Be prepared to discuss complex organizational challenges you've solved and how you approach operational strategy.
 
