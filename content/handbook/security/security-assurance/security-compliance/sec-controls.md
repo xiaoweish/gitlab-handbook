@@ -268,27 +268,50 @@ The GCF tracks the following fields for each control to provide context, enable 
 
 **How Control Levels Work:**
 
-Controls follow a hierarchical structure where a single Level 1 control cascades down to multiple Level 2 implementations, which then cascade to multiple Level 3 specific implementations.
+The GCF uses a three-level hierarchy to enable scalable control management. This structure allows us to define a control once at Level 1, then implement it consistently across multiple service offerings through a shared process (Level 2) and specific assets (Level 3), rather than creating hundreds of independent controls.
+
+**Why This Matters:**
+- **Without levels:** We would need separate controls for "MFA on GCP," "MFA on AWS," "MFA on Bastion Hosts," etc. - potentially hundreds of disconnected controls
+- **With levels:** One Level 1 control (IAM-10: MFA Required) cascades to product-specific implementations (Level 2), which then cascade to asset-specific configurations (Level 3)
+
+**The Solution - Hierarchical Controls:**
 
 ```mermaid
 %%{init: { "fontFamily": "GitLab Sans" }}%%
 graph TD
-    L1[Level 1: IAM-10 - MFA Required Organization-Wide]
+    accTitle: Control Level Hierarchy Example
+    accDescr: Flowchart showing how a Level 1 MFA control cascades to Level 2 environment-specific controls, which then cascade to Level 3 asset-specific controls.
+    L1["Level 1: IAM-10MFA Required Organization-Wide"];
+    L2A["Level 2: IAM-10-GitLab.comMFA for GitLab.com"];
+    L2B["Level 2: IAM-10-DedicatedMFA for Dedicated"];
+    L3A["Level 3: IAM-10-GitLab.com-GCPMFA for GCP Resources"];
+    L3B["Level 3: IAM-10-GitLab.com-BastionMFA for Bastion Hosts"];
+    L3C["Level 3: IAM-10-Dedicated-AWSMFA for AWS Resources"];
+    L3D["Level 3: IAM-10-Dedicated-BastionMFA for Dedicated Bastion"];
     
-    L2A[Level 2: IAM-10-GitLab.com - MFA for GitLab.com]
-    L2B[Level 2: IAM-10-Dedicated - MFA for Dedicated]
-    
-    L3A[Level 3: IAM-10-GitLab.com-GCP - MFA for GCP Resources]
-    L3B[Level 3: IAM-10-GitLab.com-Bastion - MFA for Bastion Hosts]
-    L3C[Level 3: IAM-10-Dedicated-AWS - MFA for AWS Resources]
-    L3D[Level 3: IAM-10-Dedicated-Bastion - MFA for Dedicated Bastion]
-    
-    L1 --> L2A
-    L1 --> L2B
-    L2A --> L3A
-    L2A --> L3B
-    L2B --> L3C
-    L2B --> L3D
+    L1-->L2A;
+    L1-->L2B;
+    L2A-->L3A;
+    L2A-->L3B;
+    L2B-->L3C;
+    L2B-->L3D;
+```
+
+**How It Works:**
+- **Level 1 (1 control):** Organizational policy - defines WHAT must be done
+  - Example: IAM-10 - "MFA is required organization-wide"
+  
+- **Level 2 (Few controls):** Product/environment implementation - defines HOW it's done per offering
+  - Example: IAM-10-GitLab.com - "MFA for all GitLab.com infrastructure"
+  - Example: IAM-10-Dedicated - "MFA for all Dedicated infrastructure"
+  - Note: All entity-level controls (ELC) are Level 2 controls
+  
+- **Level 3 (Many controls):** Asset-specific configuration - WHERE it's actually enforced
+  - Example: IAM-10-GitLab.com-GCP - "MFA configuration on GCP resources"
+  - Example: IAM-10-GitLab.com-Bastion - "MFA configuration on bastion hosts"
+  - This is the most granular level where controls are tested and evidence is collected
+
+**Key Insight:** Level 3 is where implementation happens. This granular approach enables precise testing, clear ownership, and efficient audit evidence collection while maintaining traceability to organizational policy.
 
 **GitLab Platform**
 
