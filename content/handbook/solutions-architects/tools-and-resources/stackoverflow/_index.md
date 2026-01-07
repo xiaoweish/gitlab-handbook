@@ -58,7 +58,7 @@ experience that serve different needs:
 {{% /card %}}
 {{< /cardpane >}}
 
-You can use this as a guide when deciding what should be in [Highspot/ SME Hub](https://gitlab.highspot.com/items/667095b95cc9b08c87d40b68?lfrm=srp.0), [Stack Overflow for Teams](https://stackoverflowteams.com/c/gitlab-customer-success/questions), or GitLab Docs, Blogs or [Zendesk KB](/handbook/support/knowledge-base/#implementation).
+You can use this as a guide when deciding what should be in [Highspot/ SME Hub](https://gitlab.highspot.com/items/667095b95cc9b08c87d40b68?lfrm=srp.0), [Stack Overflow for Teams](https://stackoverflowteams.com/c/gitlab-customer-success/questions), or GitLab Docs, Blogs or [Zendesk KB](/handbook/support/knowledge-base/#implementation-and-process).
 
 ## StackOverflow Workflows
 

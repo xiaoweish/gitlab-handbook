@@ -98,7 +98,7 @@ Some questions to consider:
 
 A list of available training can be found in [Knowledge Base Training Resources](../knowledge-base/knowledge-base-training).
 
-## Implementation
+## Implementation and Process 
 
 We use **ZenDesk** to create, modify, and  publish knowledge base articles.
 
