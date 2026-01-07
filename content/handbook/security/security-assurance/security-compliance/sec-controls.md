@@ -335,7 +335,7 @@ graph TD
 **Testing Automation**
 
 - Level of automation in control testing activities
-- Indicates automation maturity for automated continuous control monitoring (manual effort involved with testing)
+- Indicates automation maturity for continuous control monitoring (manual effort involved with testing)
 - Values:
 
 | Value | Description |
