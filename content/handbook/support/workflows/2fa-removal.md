@@ -296,8 +296,9 @@ On GitLab.com, MFA will be mandatory\* for users signing in with a password. Use
 
 \* GitLab Team Members can refer to the [Mandatory MFA Rollout Plan](https://gitlab.com/gitlab-org/gitlab/-/issues/566615) for timing.
 
-**Intended Side effect:** Password authentication for APIs (Git over HTTPS, Container Registry) will fail; a PAT or alternative authentication mechanism must be used instead.
+**Intended Side effect:** Password authentication for APIs, Git over HTTPS and Container Registry will fail; an alternative authentication mechanism must be used instead:
 
+- [Authenticate API requests with an access token](https://docs.gitlab.com/api/rest/authentication/#personal-project-and-group-access-tokens)
 - [Clone using a token](https://docs.gitlab.com/topics/git/clone/#clone-using-a-token)
 - [Authenticate with Container Registry](https://docs.gitlab.com/user/packages/container_registry/authenticate_with_container_registry/)
 
@@ -309,7 +310,7 @@ Users can send an Email OTP code to their primary email address or any [secondar
 
 #### Lost Email Accounts
 
-If a user has lost access to their email address(es) and cannot complete Email OTP, follow the [Lost Email Account workflow](/handbook/support/workflows/lost_emails/).
+If a user has lost access to their email address(es) and cannot receive their Email OTP, follow the [Lost Email Account workflow](/handbook/support/workflows/lost_emails/).
 
 #### Support Intervention for missing Email OTP code emails
 
