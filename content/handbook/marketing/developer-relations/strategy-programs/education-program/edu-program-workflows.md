@@ -179,6 +179,12 @@ When someone other than the account owner sends a request:
 1. Ask for a screenshot of the namespace showing they are the owner
 1. If the email is not found in the system, request the GitLab account owner's email
 
+#### Ownership transfer
+
+If a member needs to transfer ownsership of their account to another person, they can do this through the [GitLab Customers portal](https://customers.gitlab.com/) following the instructions outlined [here](https://docs.gitlab.com/subscriptions/billing_account/#change-profile-owner-information).
+
+The "Change of account ownership" comment template can be used to respond to this type of inquiry.
+
 ### Upsell and add-on workflow
 
 Each renewal code email suggests add-ons like Duo. When customers express interest:
