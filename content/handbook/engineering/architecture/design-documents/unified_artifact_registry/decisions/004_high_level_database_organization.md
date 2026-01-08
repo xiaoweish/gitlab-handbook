@@ -9,7 +9,7 @@ toc_hide: true
 <!-- vale gitlab.FutureTense = NO -->
 
 <!--TODO-->
-<!--Statistics data where? db or elswhere?-->
+<!--Statistics data where? db or elsewhere?-->
 <!--View of mixed type repositories, how to implement?-->
 
 ## Context
@@ -24,7 +24,7 @@ The Unified Artifact Registry needs a database organization that takes into acco
 Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
 - Table names have been shortened for readability. They will probably share a common prefix that is not shown here (`artifacts_registry_container_repositories` vs `artifacts_registry_maven_repositories`).
-- The presentation have been broken in 5 different areas. They are all connected together.
+- The presentation has been broken in 5 different areas. They are all connected together.
 - Several common columns, such as primary keys or timestamps are omitted.
 
 ## Decisions
@@ -32,7 +32,7 @@ Before diving in the decisions, a few notes on the following schemas. These are 
 We have three areas of data:
 
 - Organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
-- Artifact format level tables repositories. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
+- Artifact format level repositories tables. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
 - [Blob storage level tables](#blob-storage). Handles the actual storage metadata.
 
 ### Lifecycle Policies and Access Rules
@@ -92,16 +92,13 @@ erDiagram
 
 #### Repository level overrides
 
-Each repository type ([container](#container-repositories), [maven](#maven-repositories) and [npm](#node-npm-repositories)) will have similarly named table to provide overrides to the organization level values. This creates a priority system: Organization (lowest) -> Repository (highest).
+Each repository type ([container](#container-repositories), [maven](#maven-repositories) and [npm](#node-npm-repositories)) will have similarly named tables to provide overrides to the organization level values. This creates a priority system: Organization (lowest) -> Repository (highest).
 
 ```mermaid
 erDiagram
     artifact_type_repository ||--|| artifact_type_repository_lifecycle_policies : "has one"
     artifact_type_repository ||--o{ artifact_type_repository_lifecycle_rules : "has many"
     artifact_type_repository ||--o{ artifact_type_repository_access_rules : "has many"
-    artifact_type_virtual_repository ||--|| artifact_type_virtual_repository_lifecycle_policies : "has one"
-    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_lifecycle_rules : "has many"
-    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_access_rules : "has many"
 
     artifact_type_repository_lifecycle_policies {
         bigint artifact_type_repository_id FK "NOT NULL"
@@ -122,21 +119,28 @@ erDiagram
         string pattern "NOT NULL, regex pattern"
         string target_field "NOT NULL, image or tag"
     }
+```
+
+```mermaid
+erDiagram
+    artifact_type_virtual_repository ||--|| artifact_type_virtual_repository_lifecycle_policies : "has one"
+    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_lifecycle_rules : "has many"
+    artifact_type_virtual_repository ||--o{ artifact_type_virtual_repository_access_rules : "has many"
 
     artifact_type_virtual_repository_lifecycle_policies {
-        bigint artifact_type_repository_id FK "NOT NULL"
+        bigint artifact_type_virtual_repository_id FK "NOT NULL"
         boolean enabled "NOT NULL"
         boolean soft_delete "NOT NULL, DEFAULT false, true = items can be restored, false = permanent delete"
     }
 
     artifact_type_virtual_repository_lifecycle_rules {
-        bigint artifact_type_repository_lifecycle_policies_id FK "NOT NULL"
+        bigint artifact_type_virtual_repository_lifecycle_policies_id FK "NOT NULL"
         string rule_type "NOT NULL, keep_last_downloaded_at, keep_last_n, keep_regex"
         jsonb rule_configuration "NOT NULL"
     }
 
     artifact_type_virtual_repository_access_rules {
-        bigint artifact_type_repository_id FK "NOT NULL"
+        bigint artifact_type_virtual_repository_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
         string pattern "NOT NULL, regex pattern"
@@ -246,7 +250,7 @@ erDiagram
     container_images {
         bigint container_repository_id FK "NOT NULL"
         string name "NOT NULL"
-        string path "NOT NULL"
+        timestamp soft_deleted_at "nullable"
     }
 
     container_blobs {
@@ -279,23 +283,23 @@ erDiagram
 ```
 
 - **container_repositories**: The container of multiple images. Each repository can host multiple images with independent versioning.
-- **container_images**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
-- **container_blobs**: Stores individual content-addressable layers and configuration objects that comprise container images.
-- **container_manifests**: Represents the image manifest that describes the configuration and layers for a specific image version.
+- **container_images**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
+- **container_blobs**: Stores individual content-addressable layers and configuration objects that comprise container images. The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
+- **container_manifests**: Represents the image manifest that describes the configuration and layers for a specific image version. The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
 - **container_manifest_relationships**: Handles Docker manifest lists and OCI indexes (such as for multi-architecture images) where a parent manifest can reference multiple other manifests.
 - **container_tags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
-The `container_blobs` table is not working the container registry physical blobs as it might do in other container registry architectures. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `container_*` level, we simply need to store a reference to a `blob_storage_attachments` record and that's it.
+The `container_blobs` table does not directly store the container registry physical blobs as other container registry architectures might do. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `container_*` level, we simply need to store a reference to a `blob_storage_attachments` record and that's it.
 
 #### Query examples
 
-- Get image by path
+- Get image by name
 
   ```sql
   SELECT *
   FROM container_images
-  WHERE container_repository_id = 123 AND path = 'myapp/backend';
+  WHERE container_repository_id = 123 AND name = 'myapp/backend';
   ```
 
 - Get blob by digest for a repository id
@@ -362,7 +366,7 @@ erDiagram
 - **container_virtual_upstreams**: The virtual upstream representing the upstream registry (can be local or remote). Includes credentials to access this upstream.
 - **container_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
 - **container_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
-- **container_virtual_local_cache_entries**: Represents a reference to an locally existing blob.
+- **container_virtual_local_cache_entries**: Represents a reference to a locally existing blob.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 #### Query examples
@@ -753,7 +757,7 @@ erDiagram
     }
 ```
 
-- **blob_storage_attachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here everytime they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
+- **blob_storage_attachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here every time they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
 - **blob_storage_blobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used.
 
 ### Cleanup tasks
@@ -766,7 +770,7 @@ On the other side, we can't simply remove records from the blobs table as they r
 
 Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role: it records the usage of a given blob. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
-Even though we have `attachment_counts` on the `blob_storage_blobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where there value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is way we need accurate usage tracking and the `blob_storage_attachments` table provides that.
+Even though we have `attachment_counts` on the `blob_storage_blobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where their value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is why we need accurate usage tracking and the `blob_storage_attachments` table provides that.
 
 This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `blob_storage_attachments` record. From that point, everything else is taken care by the blob storage part.
 
