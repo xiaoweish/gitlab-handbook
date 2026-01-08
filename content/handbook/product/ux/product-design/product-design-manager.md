@@ -38,6 +38,16 @@ The primary goal of the skills analysis is to inform individual team member's gr
 1. To follow up on the results, the team members and their manager can identify opportunities to fill gaps where team members said they want to improve.
 1. Repeat in Q1 on a yearly cadence.
 
+## Career development conversations
+
+Regular 1:1s focused on growth and development are essential for supporting designers' career progression.
+
+**Use these resources:**
+
+- [Performance factor worksheets](/handbook/product/ux/product-design/operations/#talent-assessment) - Facilitate talent assessment and growth conversations
+- [Growth and Development Benefit](/handbook/people-group/learning-and-development/growth-and-development/) - Support team member development
+- [Product Design job families](/job-families/product/product-designer/) - Understand career progression paths
+
 ## Working with Product Design leadership
 
 Product Design Managers report to either a Senior Product Design Manager or Director of Product Design.
