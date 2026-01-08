@@ -72,7 +72,7 @@ flowchart TD
     click Prep "#test-preperation"
     click Setup "#setup-testing"
     click Baseline_test "#baseline-testing"
-    click Upgrade_test "#change-testing"
+    click Upgrade_test "#upgrade-testing"
     click Analysis "#analysis-and-results"
 ```
 
@@ -182,7 +182,7 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 flowchart LR
     %% Nodes
     GET_prep["Prepare<br/>GET Configuration"]
-    Test_infra["Setup Test Infrastructure"]
+    Test_infra["Setup<br/>Test Infrastructure"]
 
     %% Map
     GET_prep --> Test_infra
@@ -227,6 +227,20 @@ On GCP, a `n2-standard-2` vm will be sufficient. If you are intending on running
 
 ## Baseline Testing
 
+```mermaid
+flowchart LR
+    %% Nodes
+    deploy["Deploy<br/>Base Environment"]
+    baseline_test["Run<br/>Baseline Test"]
+
+    %% Map
+    deploy --> baseline_test
+
+    %% Links
+    click deploy "#deploy-base-environment"
+    click baseline_test "#run-baseline-test"
+ ```
+
 ### Deploy Base Environment
 
 This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
@@ -239,19 +253,33 @@ Execute GPT against your baseline environment to establish comparison metrics.
 
 **Specific to baseline**:
 
-- Use current/pre-change image
+- Use current image
 - Document baseline results with timestamp
 - Save results as `baseline_metrics_YYYY-MM-DD.csv`
 
 ---
 
-## Change Testing
+## Upgrade Testing
+
+```mermaid
+flowchart LR
+    %% Nodes
+    deploy["Upgrade<br/>Environment"]
+    test["Run<br/>Post-Upgrade Test"]
+
+    %% Map
+    deploy --> test
+
+    %% Links
+    click deploy "#upgrade-environment"
+    click test "#run-post-upgrade-test"
+ ```
 
 ### Upgrade Environment
 
 Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test.
 
-### Run Post-Change Test
+### Run Post-Upgrade Test
 
 Execute the same test configuration against your upgraded environment.
 
@@ -265,11 +293,29 @@ Execute the same test configuration against your upgraded environment.
 
 ## Analysis and Results
 
+```mermaid
+flowchart LR
+    %% Nodes
+    compare["Compare Results"]
+    document["Document Findings"]
+    cleanup["Cleanup"]
+
+    %% Map
+    compare --> document
+    document --> cleanup
+
+    %% Links
+    click compare "#compare-results"
+    click document "#document-findings"
+    click cleanup "#cleanup"
+ ```
+
 ### Compare Results
 
 - Compare baseline vs post-upgrade metrics
 - Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 - Identify any performance regressions
+- Review [Interpreting Results](#interpreting-your-results)
 
 ### Document Findings
 
@@ -367,6 +413,8 @@ docker run -it \
 
 **Make sure you capture the metrics** relevant to your [success criteria](#identify-success-criteria).
 
+---
+
 ## Capturing an image URL from a Master pipeline
 
 In this example, I am grabbing from a test run in [e2e-run-master](https://gitlab.enterprise.slack.com/archives/CNV2N29DM)
@@ -387,6 +435,8 @@ On the `build-gdk-image` job it shows the URL that was built:
 
 the url is in:
 `Built image 'registry.gitlab.com/gitlab-org/gitlab/gitlab-qa-gdk:2fe86491afa3db4d9b48c06302e295f038863c11'`
+
+---
 
 ## Capturing an image URL from a branch pipeline
 
@@ -422,7 +472,7 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ## Interpreting Your Results
 
-After running your baseline and post-change tests, you need to understand what the metrics mean. Use this framework to evaluate your results.
+After running your baseline and post-upgrade tests, you need to understand what the metrics mean. Use this framework to evaluate your results.
 
 ### Green (On Track)
 
