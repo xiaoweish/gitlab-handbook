@@ -365,7 +365,9 @@ Documentation is a crucial part of our [definition of done](https://docs.gitlab.
 
 When developing APIs, aim to always use UTC datetime (in [ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601)) for the query parameters, relying on local time or date formats (such as YMD) can cause [unexpected results for different users](https://gitlab.com/gitlab-org/gitlab/-/work_items/462152).
 
-Any local time conversions needed should be done on the frontend, before display.
+Additional considerations:
+- Any local time conversions needed should be done on the frontend before display
+- Data may not be available for the current day, so in most cases it is best to query up until the start of the current day (UTC)
 
 #### Data seeding scripts
 
