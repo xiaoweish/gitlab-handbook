@@ -309,3 +309,14 @@ Some areas have already been identified that meet the definition above, and may 
 | Runtime language updates | impacts to multiple services | [Ruby Upgrade Guidelines](https://docs.gitlab.com/ee/development/ruby_upgrade.html#ruby-upgrade-guidelines)           |
 | Application framework updates | impacts to multiple services | [Rails Upgrade Guidelines](https://docs.gitlab.com/ee/development/rails_update.html)                                  |
 | Navigation | impact to entire application | [Proposing a change that impacts navigation](/handbook/product/ux/navigation)                  |
+
+## Staying aligned to direction
+
+### User Journeys
+
+TBD
+
+### Bi-annual backlog reviews
+
+TBD
+
