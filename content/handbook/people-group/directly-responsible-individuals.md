@@ -47,31 +47,28 @@ One thing to consider when a DRI needs to give or receive feedback is that they 
 
 Giving or receiving feedback is tough and we have looked at this in our previous [Guidance on Feedback Training](/handbook/people-group/guidance-on-feedback/). See also GitLab's [guide to communicating effectively and responsibly through text](/handbook/company/culture/all-remote/).
 
-## DRI, Accountable, Consulted, Informed (DACI)
+## Responsible, Accountable, Consulted, Informed (RACI)
 
 Different organizations use different methods of assigning responsibility; one of the most popular is the [RACI Matrix](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix), which outlines who the Responsible, Accountable, Consulted, Informed people should be on a decision or project.
 
-GitLab's implementation of a DRI for decision-making means that we have evolved the RACI matrix to DACI (DRI, Accountable, Consulted, Informed).
+GitLab's implementation of a DRI (Directly Responsible Individual) for decision-making adds some complexity when using the RACI model given the DRI for a given project or workstream would sit the A - Accountable role.
 
-DRI (Directly Responsible Individual):
-Identifies one person who owns the outcome and has decision-making authority
-Focuses on accountability and speed of execution
-GitLab-specific concept that emphasizes individual ownership
-The DRI is empowered to make decisions and drive results
-Reduces decision-making bottlenecks by having clear ownership
+RACI: A framework for clarifying roles and responsibilities
 
-DACI: A framework for clarifying roles and responsibilities
-
-- DRI: This is the person ultimately accountable for the successful completion of a specific task, decision, or project. They own the outcome and are the point person for that particular effort.
-- Accountable: The person who is ultimately answerable for the completion and success of the task. There should be only one person accountable for each task and it’s often the same as the DRI.
+- Responsible: This is the person or people ultimately responsible for the successful completion of a specific task, decision, or project. They are needed for the planning, execution, and completion of a given task.
+- Accountable: The person who is ultimately accountable for the completion and success of the task. There should be only one person accountable for each task and it’s often the same as the DRI.
 - Consulted: These are individuals whose opinions and expertise are sought and valued before a decision or action is taken. They provide input and feedback, but they are not ultimately responsible for the outcome.
 - Informed: These individuals are kept in the loop about the progress and decisions related to a task or project, but they don't necessarily need to be actively involved in the decision-making process. They are kept informed of the progress and outcome.
 
 This framework helps avoid confusion and ensures that everyone understands their role and level of involvement. It's a way to distribute responsibility and keep the project moving forward efficiently.
 
+# RACI Framework Template 
+
+To implement a RACI matrix as part of a new project or workstream, this [Google Sheet RACI template](https://drive.google.com/drive/folders/1YPEMwXWcNkKGWGPhKUlWEYgwZfd4xAHp?usp=sharing) provides a simple structure to follow.
+
 ## Circumstances Requiring the Rare Need for Approvals
 
-There are circumstances where we do approvals for coordination or have a decision maker who is not the DRI. These are extremely rare. It is the responsibility of the DRI to recognize the need for this and to continue to move the project forward. Most of these circumstances will happen in instances in which initiatives:
+There are circumstances where we do require additional approvals or have a decision maker who is not the DRI. It is the responsibility of the DRI / Accountable to recognize the need for this and to continue to move the project forward. Most of these circumstances will happen in instances in which initiatives:
 
 - Involve 3-or-more functions
 - Could have a large financial impact
