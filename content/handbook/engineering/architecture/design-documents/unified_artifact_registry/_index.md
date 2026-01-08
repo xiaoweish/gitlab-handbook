@@ -109,7 +109,7 @@ This initiative began with an [internal proposal](https://gitlab.com/gitlab-org/
 ## Glossary
 
 - **Organization**: The top-level entity in GitLab that serves as the primary isolation and sharding boundary. Organizations contain workspaces, repositories, and all artifacts. Each organization has independent storage, cost attribution, and deduplication scope.
-- **Workspace**: A logical grouping of repositories within an organization, used to organize artifacts by team, security domain, or product line. Workspaces enable organizational structure mapping and workspace-scoped access controls. (Post-MVP feature)
+- **Workspace**: A logical grouping of repositories within an organization, used to organize artifacts by team, security domain, or product line. Workspaces enable organizational structure mapping and workspace-scoped access controls. (Post-MVP feature) **Note**: The term "workspace" is subject to UX validation and approval to avoid potential confusion with the workspaces feature in remote development environments.
 - **Repository**: A typed container for artifacts of a specific format (Docker, Maven, npm, etc.). Repositories can be either Local (for storing an organization's own artifacts) or Virtual (for aggregating upstream sources).
 - **Local Repository**: A repository that stores artifacts published by the organization. Artifacts are persisted in content-addressable storage and managed with organization-level lifecycle policies.
 - **Virtual Repository**: A proxy/aggregation layer that caches artifacts from multiple upstream sources (public registries, cloud providers, legacy tools). Virtual repositories provide unified access to both local and remote artifacts.
