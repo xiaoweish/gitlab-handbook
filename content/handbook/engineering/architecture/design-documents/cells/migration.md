@@ -416,7 +416,7 @@ sequenceDiagram
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
-  SRE ->> PRails: Unblock user
+  SRE ->> PRails: Unblock all users belonging to the organization
 
   SRE ->> SRE: Resume ALL background jobs.
 
@@ -502,7 +502,7 @@ sequenceDiagram
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
-  SRE ->> PRails: Unblock user
+  SRE ->> PRails: Unblock all users belonging to the organization
 
   SRE ->> SRE: Resume ALL background jobs.
 
