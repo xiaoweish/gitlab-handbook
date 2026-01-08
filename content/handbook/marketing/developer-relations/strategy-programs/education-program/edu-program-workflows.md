@@ -5,6 +5,8 @@ description: "Details on program-specific workflows related to the GitLab for Ed
 
 ## Overview
 
+testing 17552
+
 This page contains details regarding workflows specific to issuing complimentary GitLab Ultimate licenses through the [GitLab for Education Program](/handbook/marketing/developer-relations/strategy-programs/education-program/).
 Program members apply directly through the [GitLab Customers Portal](https://customers.gitlab.com/subscriptions/community_program/coupons/new?program=EDU) and are verified through a third party, [Proxi.id](https://proxi.id/).
 Successfully verified users receive an email sent via `education@gitlab.com` with a coupon code and instructions to claim the subscription.
