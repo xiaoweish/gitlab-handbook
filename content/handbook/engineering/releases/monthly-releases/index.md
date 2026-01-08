@@ -178,20 +178,23 @@ channel.
 **Target deadline: 23:59 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
 
 For the most current deadline, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery-release-information?orgId=1), which shows:
-- The upcoming monthly release due date (when the release candidate and stable branches are created)
-- Current status (open/closed for new features)
+
+* The upcoming monthly release due date (when the release candidate and stable branches are created)
+* Current status (open/closed for new features)
 
 **Important: Your MR must be merged, deployed, AND remain stable**
 
 For your MR to be included, it must:
+
 1. **Merge** to the default branch
 2. **Deploy** successfully to GitLab.com production
 3. **Remain deployed** without being rolled back
 
 **Collective stability matters:** Even if your MR deploys successfully before the deadline, it may not be included in the release if:
-- **Any** change on GitLab.com causes an incident or rollback
-- GitLab.com experiences stability issues from other MRs
-- A rollback occurs that reverts your changes along with problematic ones
+
+* **Any** change on GitLab.com causes an incident or rollback
+* GitLab.com experiences stability issues from other MRs
+* A rollback occurs that reverts your changes along with problematic ones
 
 **The quality and stability of what is delivered by everyone defines the final list of MRs included in the monthly release.**
 
