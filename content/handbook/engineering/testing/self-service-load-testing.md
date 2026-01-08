@@ -370,7 +370,7 @@ ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/all.yml
 
 ### Seed with Performance Data
 
-To seed the environment, use the load generator you setup in [Setup Test Infrastructure](#setup-test-infrastructure). Ensure your [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) is setup for the environment you are loading data into.
+To seed the environment, use the load generator you setup in [Setup Test Infrastructure](#setup-test-infrastructure). Ensure your [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) is setup for the environment you are loading data into. More details can be found in the [GPT environment prep documentation](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/environment_prep.md).
 
 The test generator built into GPT [runs as](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#3-generate-test-data):
 
