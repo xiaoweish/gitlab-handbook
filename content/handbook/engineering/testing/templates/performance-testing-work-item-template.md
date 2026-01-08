@@ -1,136 +1,169 @@
 ---
 title: Performance Testing Work Item Template
-description: Streamlined checklist for teams to run performance tests for upgrades
+description: Streamlined checklist for teams to run performance load testing
 ---
 
-# Performance Testing Work Item Template
+Copy this template and customize it for your specific performance testing. Reference the [Self-Service Load Testing](../self-service-load-testing.md) handbook page for detailed implementation guidance.
 
-Copy this template and customize it for your specific upgrade testing. Reference the [Self-Service Performance Testing for Upgrades](./self-service-performance-testing.md) handbook page for detailed implementation guidance.
+## Test Overview
 
-## Phase 1: Preparation
+**What are we testing?**: [Component/feature and change being evaluated]
 
-- [ ] Define what you're testing and why
-  - [ ] Document component/feature being tested
-  - [ ] Document change being evaluated
-  - [ ] Document expected impact areas
-  - See: [1.1 Define What You're Testing](./self-service-performance-testing.md#11-define-what-youre-testing)
+**Why?**: [Expected impact areas and success criteria]
 
-- [ ] Choose Reference Architecture
-  - [ ] Decided on 10k (or document why different size)
-  - See: [1.2 Choose Your Reference Architecture](./self-service-performance-testing.md#12-choose-your-reference-architecture)
+**Test Date**: [YYYY-MM-DD]
+
+**Reference Architecture**: X Large (10k users) - [or document why different]
+
+**Test Tool**: GitLab Performance Tool (GPT) - [or document if different]
+
+**Test Configuration**: 60s_200rps.json - [or document if different]
+
+---
+
+## Test Preparation
 
 - [ ] Identify test image
   - [ ] Obtained image URL from responsible team
   - [ ] Documented version/commit information
   - [ ] Documented any authentication requirements
-  - See: [1.3 Identify Your Test Image](./self-service-performance-testing.md#13-identify-your-test-image)
+  - See: [Identify Test Image](../self-service-load-testing.md#identify-test-image)
 
-- [ ] Prepare for baseline testing
-  - [ ] Checked for existing baselines
-  - [ ] Documented baseline strategy
-  - See: [1.4 Prepare for Baseline Testing](./self-service-performance-testing.md#14-prepare-for-baseline-testing)
+- [ ] Identify success criteria
+  - [ ] Documented what success looks like
+  - [ ] Identified key metrics to track
+  - See: [Identify Success Criteria](../self-service-load-testing.md#identify-success-criteria)
 
-## Phase 2: Environment Setup
+---
 
-- [ ] Set up GCP project
-  - [ ] Created/identified sandbox GCP project
-  - [ ] Enabled required APIs
-  - [ ] Verified permissions
-  - [ ] Noted project ID
-  - See: [2.1 Set Up Your GCP Project](./self-service-performance-testing.md#21-set-up-your-gcp-project)
+## Environment Setup
 
 - [ ] Prepare GET configuration
   - [ ] Cloned/referenced Reference Architecture configs
-  - [ ] Updated environment.tf for GCP project
-  - [ ] Configured custom image in vars.yaml
-  - [ ] Created GitLab.com token
-  - See: [2.2 Prepare GET Configuration](./self-service-performance-testing.md#22-prepare-get-configuration)
+  - [ ] Updated `gitlab_deb_download_url` with test image
+  - [ ] Configured authentication headers if needed
+  - See: [Prepare GET Configuration](../self-service-load-testing.md#prepare-get-configuration)
 
-- [ ] Deploy baseline environment
-  - [ ] Initialized Terraform
-  - [ ] Planned deployment
-  - [ ] Applied configuration
+- [ ] Setup test infrastructure
+  - [ ] Provisioned test VM (n2-standard-2 or larger)
+  - [ ] Installed GPT on test VM
+  - [ ] Created environment config file for GPT
+  - See: [Setup Test Infrastructure](../self-service-load-testing.md#setup-test-infrastructure)
+
+- [ ] Deploy base environment
+  - [ ] Ran `terraform apply`
+  - [ ] Ran Ansible playbook
   - [ ] Verified all VMs running
-  - [ ] Verified Ruby/Rails versions
-  - See: [2.3 Deploy Baseline Environment](./self-service-performance-testing.md#23-deploy-baseline-environment)
+  - [ ] Verified correct versions deployed
+  - See: [Deploy Environment](../self-service-load-testing.md#deploy-environment)
 
 - [ ] Seed with performance data
-  - [ ] Provisioned test VM in same region/zone
-  - [ ] Installed GPT on test VM
-  - [ ] Loaded horizontal data
-  - [ ] Loaded vertical large project data
-  - See: [2.4 Seed with Performance Data](./self-service-performance-testing.md#24-seed-with-performance-data)
+  - [ ] Ran GPT data generator
+  - [ ] Verified data loading completed
+  - [ ] Confirmed environment ready for testing
+  - See: [Seed with Performance Data](../self-service-load-testing.md#seed-with-performance-data)
 
-- [ ] Verify environment readiness
-  - [ ] Verified rate limits disabled
-  - [ ] Verified test VM connectivity
-  - [ ] Documented environment details
-  - See: [2.5 Verify Environment Readiness](./self-service-performance-testing.md#25-verify-environment-readiness)
+---
 
-## Phase 3: Baseline Testing
+## Baseline Testing
 
 - [ ] Run baseline test
-  - [ ] Executed GPT with 60s_200rps.json
-  - [ ] Documented baseline results
+  - [ ] Executed GPT with configured test
+  - [ ] Captured test results
   - [ ] Exported Grafana metrics
-  - [ ] Saved results with clear naming
-  - See: [3.1 Run Baseline Test](./self-service-performance-testing.md#31-run-baseline-test)
+  - [ ] Saved results as `baseline_metrics_YYYY-MM-DD.csv`
+  - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
+
+**Baseline Results Summary**:
+- Test pass rate: [%]
+- Response time (p95): [ms]
+- Throughput (RPS): [requests/sec]
+- Error rate: [%]
+- Memory usage: [GB]
+- CPU utilization: [%]
+
+---
+
+## Upgrade & Testing
 
 - [ ] Upgrade environment
   - [ ] Applied upgrade to environment
   - [ ] Verified upgrade completion
   - [ ] Confirmed new versions running
   - [ ] Waited for environment stability
-  - See: [3.2 Upgrade Environment](./self-service-performance-testing.md#32-upgrade-environment)
+  - See: [Upgrade Environment](../self-service-load-testing.md#upgrade-environment)
 
 - [ ] Run post-upgrade test
   - [ ] Executed same GPT configuration
-  - [ ] Documented post-upgrade results
+  - [ ] Captured test results
   - [ ] Exported Grafana metrics
-  - [ ] Saved results with clear naming
-  - See: [3.3 Run Post-Upgrade Test](./self-service-performance-testing.md#33-run-post-upgrade-test)
+  - [ ] Saved results as `post-upgrade_metrics_YYYY-MM-DD.csv`
+  - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
 
-## Phase 4: Analysis & Results
+**Post-Upgrade Results Summary**:
+- Test pass rate: [%]
+- Response time (p95): [ms]
+- Throughput (RPS): [requests/sec]
+- Error rate: [%]
+- Memory usage: [GB]
+- CPU utilization: [%]
+
+---
+
+## Analysis & Results
 
 - [ ] Compare results
   - [ ] Compared baseline vs post-upgrade metrics
-  - [ ] Checked against Reference Architecture benchmarks
-  - [ ] Identified performance regressions
-  - [ ] Documented findings
-  - See: [Results Analysis Framework](./self-service-performance-testing.md#results-analysis-framework)
+  - [ ] Checked against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
+  - [ ] Identified any performance regressions
+  - See: [Compare Results](../self-service-load-testing.md#compare-results)
 
-- [ ] Determine escalation
+**Comparison Summary**:
+
+| Metric | Baseline | Post-Upgrade | Change | Status |
+| ------ | -------- | ------------ | ------ | ------ |
+| Response Time (p95) | [ms] | [ms] | [%] | [ ] Green [ ] Yellow [ ] Red |
+| Throughput (RPS) | [rps] | [rps] | [%] | [ ] Green [ ] Yellow [ ] Red |
+| Error Rate | [%] | [%] | [%] | [ ] Green [ ] Yellow [ ] Red |
+| Memory Usage | [GB] | [GB] | [%] | [ ] Green [ ] Yellow [ ] Red |
+| CPU Utilization | [%] | [%] | [%] | [ ] Green [ ] Yellow [ ] Red |
+
+- [ ] Interpret results
   - [ ] Evaluated results against Green/Yellow/Red criteria
-  - [ ] Decided if escalation needed
-  - [ ] Documented decision rationale
-  - See: [When to Escalate to Performance Enablement](./self-service-performance-testing.md#when-to-escalate-to-performance-enablement)
+  - [ ] Documented key findings
+  - See: [Interpreting Your Results](../self-service-load-testing.md#interpreting-your-results)
 
-## Phase 5: Cleanup
+**Key Findings**: [Summary of performance impact and any concerning metrics]
+
+---
+
+## Decision & Escalation
+
+**Overall Status**: [ ] Green (On Track) [ ] Yellow (Needs Attention) [ ] Red (Escalate)
+
+**Escalation Needed?**: [ ] No [ ] Yes
+
+If yes, see: [When to Escalate to Performance Enablement](../self-service-load-testing.md#when-to-escalate-to-performance-enablement)
+
+**Decision Rationale**: [Explain the status and any next steps]
+
+---
+
+## Cleanup
 
 - [ ] Destroy test environments
-  - [ ] Destroyed 10k environment
-  - [ ] Destroyed test VM
+  - [ ] Ran Ansible uninstall playbook
+  - [ ] Ran `terraform destroy`
   - [ ] Verified GCP resources cleaned up
-  - [ ] Documented final costs
+  - [ ] Verified external IPs released
+  - See: [Cleanup](../self-service-load-testing.md#cleanup)
 
-## Results Summary
+---
 
-**Test Date**: [YYYY-MM-DD]
+## Resources
 
-**What was tested**: [Component/feature and change being evaluated]
-
-**Baseline Results**: [Summary of baseline metrics]
-
-**Post-Upgrade Results**: [Summary of post-upgrade metrics]
-
-**Key Findings**: [Summary of performance impact]
-
-**Status**: [ ] Green (On Track) [ ] Yellow (Needs Attention) [ ] Red (Escalate)
-
-**Next Steps**: [Any follow-up actions or escalations needed]
-
-**Resources**:
 - Baseline metrics file: [filename]
 - Post-upgrade metrics file: [filename]
 - Grafana dashboard link: [URL]
-- Related issue: [Link to tracking issue]
+- Related issue/MR: [Link]
+- GET configuration: [Link to repo/branch]
