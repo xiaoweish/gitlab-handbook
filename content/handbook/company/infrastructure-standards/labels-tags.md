@@ -380,3 +380,12 @@ This labeling strategy aligns with the FinOps Framework's [Allocation capability
 
 - [FinOps Foundation: Cloud Cost Allocation Guide](https://www.finops.org/wg/cloud-cost-allocation/)
 - [FinOps Foundation: Managing Shared Cloud Costs](https://www.finops.org/wg/identifying-shared-costs/)
+## Deprecated Sections
+
+### Department Realms
+
+This section has been deprecated. 
+
+### GitLab Department Group (`gl_dept_group`)
+
+This section has been deprecated. 
