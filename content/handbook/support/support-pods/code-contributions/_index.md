@@ -15,8 +15,6 @@ Provide a space for SEs to collaborate in the context of Code Contributions.
 ## Support Pod members
 
 - Lead: {{< member-by-name "Anton Smith" >}} (`@anton`)
-- Co-Lead: {{< member-by-name "Manuel Grabowski" >}} (`@manuelgrabowski`)
-- {{< member-by-name "Brie Carranza" >}} (`@bcarranza`)
 - {{< member-by-name "Ronald van Zon" >}} (`@rvzon`)
 - {{< member-by-name "Cleveland Bledsoe Jr" >}} (`@cleveland`)
 
