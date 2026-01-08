@@ -1,9 +1,7 @@
 ---
 title: "Infrastructure Labels and Tags"
-description: "This handbook section defines the latest iteration of infrastructure standards for AWS and GCP across all departments and groups at GitLab."
+description: "This handbook section defines the labeling strategy for cloud resources across AWS and GCP for all departments and groups at GitLab."
 ---
-
-# Infrastructure Labels and Tags
 
 This handbook section defines the labeling strategy for cloud resources across AWS and GCP for all departments and groups at GitLab. This strategy is informed by [FinOps Foundation Allocation capability guidelines](https://www.finops.org/framework/capabilities/allocation) to enable comprehensive cost allocation and resource management.
 
@@ -33,6 +31,7 @@ The following labels must be applied to all cloud resources to enable proper cos
 **FinOps Foundation Reference:** This label supports the [Allocation Strategy](https://www.finops.org/framework/capabilities/allocation/#definition) by mapping costs to products and features, enabling product managers and engineering teams to understand the cost of cloud resources for which they are responsible.
 
 **Usage Examples:**
+
 ```hcl
 # Terraform example for a Runner resource (GCP)
 resource "google_compute_instance" "runner" {
@@ -47,6 +46,7 @@ resource "google_compute_instance" "runner" {
   }
 }
 ```
+
 ```hcl
 # Terraform example for Container Registry (AWS)
 resource "aws_s3_bucket" "container_registry" {
@@ -62,6 +62,7 @@ resource "aws_s3_bucket" "container_registry" {
 ```
 
 **Example Values (please consult the service catalog):**
+
 - `runner_core` - CI Runner infrastructure
 - `container_registry` - Container Registry services
 - `gitaly` - Git repository storage and access
@@ -76,6 +77,7 @@ resource "aws_s3_bucket" "container_registry" {
 **FinOps Foundation Reference:** Supports [organizational grouping and metadata strategy](https://www.finops.org/framework/capabilities/allocation/#definition) by connecting cloud resources to service ownership structures, enabling accurate showback and chargeback to responsible teams.
 
 **Usage Examples:**
+
 ```hcl
 # Terraform Kubernetes provider example
 resource "kubernetes_service" "ci_jobs_api" {
@@ -102,6 +104,7 @@ resource "kubernetes_service" "ci_jobs_api" {
   }
 }
 ```
+
 ```hcl
 # Terraform AWS RDS example
 resource "aws_db_instance" "gitaly_db" {
@@ -119,6 +122,7 @@ resource "aws_db_instance" "gitaly_db" {
 ```
 
 **Example Values (please consult the service catalog):**
+
 - `ci-runners` - GitLab Runner service
 - `ci-jobs-api` - CI Jobs API service
 - `frontend` - Frontend application service
@@ -133,6 +137,7 @@ resource "aws_db_instance" "gitaly_db" {
 **FinOps Foundation Reference:** Enables [allocation taxonomy](https://www.finops.org/framework/capabilities/allocation/#maturity_assessment) by categorizing resources for more granular cost allocation and analysis, supporting the "Walk" maturity level where "cost allocation can be done to an application or service level."
 
 **Usage Examples:**
+
 ```hcl
 # Terraform GCP Load Balancer example
 resource "google_compute_global_forwarding_rule" "gitlab_lb" {
@@ -148,6 +153,7 @@ resource "google_compute_global_forwarding_rule" "gitlab_lb" {
   }
 }
 ```
+
 ```hcl
 # Terraform AWS S3 Storage example
 resource "aws_s3_bucket" "artifact_storage" {
@@ -163,6 +169,7 @@ resource "aws_s3_bucket" "artifact_storage" {
 ```
 
 **Example Values (please consult the service catalog):**
+
 - `database` - Relational or NoSQL databases
 - `storage` - Object storage, block storage, file systems
 - `compute` - VMs, containers, serverless functions
@@ -179,6 +186,7 @@ resource "aws_s3_bucket" "artifact_storage" {
 **FinOps Foundation Reference:** Supports [hierarchical allocation](https://www.finops.org/framework/capabilities/allocation/#functional_activities) by enabling organizations to split costs by environment type, which is essential for understanding development costs versus production costs and for implementing appropriate shared cost strategies across environments.
 
 **Usage Examples:**
+
 ```hcl
 # Terraform development environment example (AWS)
 resource "aws_instance" "dev_server" {
@@ -193,6 +201,7 @@ resource "aws_instance" "dev_server" {
   }
 }
 ```
+
 ```hcl
 # Terraform production environment example (GCP)
 resource "google_sql_database_instance" "prod_db" {
@@ -214,6 +223,7 @@ resource "google_sql_database_instance" "prod_db" {
 ```
 
 **Common Values:**
+
 - `production` - Production workloads
 - `staging` - Pre-production testing environment
 - `development` - Development and feature testing
@@ -241,6 +251,7 @@ GitLab will extend existing Open Policy Agent (OPA) policies to gradually enforc
 - **Continuous feedback:** Policy violations are reported to resource owners for remediation
 
 The OPA policies will validate:
+
 - Presence of all required labels
 - Valid label values against approved lists
 - Consistency across related resources
@@ -251,11 +262,13 @@ The OPA policies will validate:
 All infrastructure at GitLab is provisioned using Terraform as our authoritative Infrastructure as Code (IaC) tool. Label compliance is enforced through:
 
 **Terraform Modules:**
+
 - Shared Terraform modules include default labels for all resources
 - Custom variables allow teams to override specific label values
 - Module validation ensures all four required labels are present
 
 **Example Terraform Module Usage:**
+
 ```hcl
 module "gitlab_resource" {
   source = "gitlab.com/gitlab-com/terraform-modules/resource"
@@ -270,6 +283,7 @@ module "gitlab_resource" {
 ```
 
 **CI/CD Pipeline Integration:**
+
 - Terraform plans are validated in CI pipelines
 - OPA policies check label presence and validity
 - Pull requests with missing labels trigger automated comments
@@ -295,6 +309,7 @@ To measure the success of our labeling strategy and track progress toward mature
 **KPI:** Percentage of total cloud spend with all four required labels (`gl_product_category`, `gl_service_catalog_entry`, `gl_resource_type`, `gl_env_type`)
 
 **Targets:**
+
 - **Crawl (Current):** 30% of cloud spend fully labeled
 - **Walk (6 months):** 80% of cloud spend fully labeled
 - **Run (12 months):** >90% of cloud spend fully labeled
@@ -344,6 +359,7 @@ To measure the success of our labeling strategy and track progress toward mature
 **KPI:** Number of policy violations per 1,000 resource deployments
 
 **Targets:**
+
 - **Month 1-3:** < 100 violations per 1,000 deployments (warning mode)
 - **Month 4-6:** < 50 violations per 1,000 deployments (warning mode)
 - **Month 7+:** < 10 violations per 1,000 deployments (enforcement mode)
