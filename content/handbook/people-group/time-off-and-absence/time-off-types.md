@@ -283,7 +283,7 @@ Bereavement leave may run concurrently with or be supplemented by other job-prot
 GitLab provides several resources to support team members experiencing grief:
 
 - **Mental Health Benefits**: Access counseling services through our benefits provider, [Modern Health](/handbook/total-rewards/benefits/modern-health/)
-- **Bereave Benefits**: Access grief support resources, practical checklists and general guidanceo on how to navigate loss through [Bereave](handbook/total-rewards/benefits/general-and-entity-benefits/#bereave-support-benefits)
+- **Bereave Benefits**: Access grief support resources, practical checklists and general guidanceo on how to navigate loss through [Bereave](/handbook/total-rewards/benefits/general-and-entity-benefits/#bereave-support-benefits)
 - **Employee Assistance Program (EAP)**: Review your location's benefits for additional support services and resources that might be offered
 - **Life Insurance Support**: Review your location's resources for support that might be offered
 - **Peer Support**: Optional connection with other team members who have experienced similar losses
