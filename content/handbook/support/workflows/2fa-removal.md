@@ -341,7 +341,7 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 
 Support can delay Email OTP enforcement for paid users who complete identity verification. Potential scenarios requiring delay:
 
-- API endpoints are blocked by the Email OTP requirement (see above) and they need time to switch to alternative authentication.
+- API endpoints are blocked by the Email OTP requirement (see above) and the customer needs time to switch to an alternative authentication method.
 - A customer requests an organization-wide delay for migration planning.
 
 ##### Workflow
