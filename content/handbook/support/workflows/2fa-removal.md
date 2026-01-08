@@ -349,8 +349,8 @@ Support can delay Email OTP enforcement for paid users who complete identity ver
 2. Complete identity verification using the [account verification matrix](../workflows/account_verification.md#account-verification-matrix)
 3. Determine delay duration - 1 to 90 days is acceptable.
 4. If multiple users require delay, collect all user IDs.
-   1. Ensure these IDs all belong to the paid account.
-   2. Ensure all already had `email_otp_required_after` set.
+   - Ensure these IDs all belong to the paid account.
+   - Ensure all already had `email_otp_required_after` set.
 5. Request peer review in #support_gitlab-com
 6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set `email_otp_required_after` to the agreed future date for all applicable users.
 
