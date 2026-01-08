@@ -82,6 +82,11 @@ services as GitLab grows.
 - Support for self-hosted installations.
 - Be a replacement to any disaster recovery tooling.
 
+## Cohort Definitions
+
+Due to SAFE data, cohort definitions will be defined in detail instead in
+https://internal.gitlab.com/handbook/engineering/organizations/.
+
 ## High-Level Proposal
 
 A organization move can be broken down into six distinct high-level phases:
