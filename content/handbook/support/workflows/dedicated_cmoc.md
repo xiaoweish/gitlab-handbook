@@ -142,6 +142,9 @@ Locate the customer's contact email in Switchboard, then create a customer suppo
    1. Add a `dedicated_contacted_request` **tag** to the ticket.
    1. Set the "Support Resolution Codes" to **Incident**.
 1. Assign the ticket to yourself.
+1. [Avoid sending RED data](/handbook/support/workflows/sending_notices/#avoid-sending-red-data) in the ticket:
+    1. Include information in a password protected, zipped file following the steps for [sending logs and personal data](/handbook/support/workflows/log_requests/#sending-logs-and-other-personal-data).
+    1. For project/group links, use the [built in redirects](/handbook/support/workflows/sending_notices/#tips-for-avoiding-red-data-in-notices) to hide path names.
 1. After sending the initial outreach message to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 
 #### Closing the Zendesk Ticket
