@@ -75,6 +75,7 @@ Copy this template and customize it for your specific performance testing. Refer
   - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
 
 **Baseline Results Summary**:
+
 - Test pass rate: [%]
 - Response time (p95): [ms]
 - Throughput (RPS): [requests/sec]
@@ -101,6 +102,7 @@ Copy this template and customize it for your specific performance testing. Refer
   - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
 
 **Post-Upgrade Results Summary**:
+
 - Test pass rate: [%]
 - Response time (p95): [ms]
 - Throughput (RPS): [requests/sec]
