@@ -52,19 +52,28 @@ The handbook page provides the "why" and "how" details, while the work item temp
 
 ```mermaid
 flowchart TD
-    A["Phase 1: Preparation<br/>(Define, Choose Architecture, Get Image)"]
-    B["Phase 2: Setup<br/>(GCP, GET Config, Deploy, Seed Data)"]
-    C{Need Baseline?}
-    D["Phase 3: Baseline Test<br/>(Run Test, Capture Results)"]
-    E["Phase 3: Upgrade & Test<br/>(Upgrade, Run Test, Capture Results)"]
-    F["Phase 4: Analysis<br/>(Compare, Document, Cleanup)"]
+    %% Nodes
+    Prep["Preparation<br/>(Define Test & Success, Choose Architecture)"]
+    Setup["Setup<br/>(GCP, GET Config, Deploy, Seed Data)"]
+    baseline{Need Baseline?}
+    Baseline_test["Baseline Test<br/>(Run Test, Capture Results)"]
+    Upgrade_test["Upgrade & Test<br/>(Upgrade, Run Test, Capture Results)"]
+    Analysis["Analysis<br/>(Compare, Document, Cleanup)"]
 
-    A --> B
-    B --> C
-    C -->|Yes| D
-    C -->|No| E
-    D --> E
-    E --> F
+    %% Map
+    Prep --> Setup
+    Setup --> baseline
+    baseline -->|Yes| Baseline_test
+    baseline -->|No| Upgrade_test
+    Baseline_test --> Upgrade_test
+    Upgrade_test --> Analysis
+
+    %% Links
+    click Prep "#Preperation"
+    click Setup "#setup-test-infrastructure"
+    click Baseline_test "#baseline-testing"
+    click Upgrade_test "#change-testing"
+    click Analysis "#analysis-and-results"
 ```
 
 ## Preperation
@@ -407,14 +416,13 @@ After running your baseline and post-change tests, you need to understand what t
 
 When comparing baseline vs post-upgrade results:
 
-```text
-Metric                  Baseline    Post-Upgrade    Change      Status
-API Response Time (p95) 250ms       260ms           +4%         Green
-Throughput (RPS)        195         192             -1.5%       Green
-Error Rate              0.1%        0.15%           +0.05%      Green
-Memory Usage            4.2GB       4.5GB           +7%         Yellow
-CPU Utilization         65%         68%             +4.6%       Green
-```
+| Metric | Baseline | Post-Upgrade | Change | Status |
+| ------ | -------- | ------------ | ------ | ------ |
+| API Response Time (p95) | 250ms | 260ms | +4% | Green |
+| Throughput (RPS) | 195 | 192 | -1.5% | Green |
+| Error Rate | 0.1% | 0.15% | +0.05% | Green |
+| Memory Usage | 4.2GB | 4.5GB | +7% | Yellow |
+| CPU Utilization | 65% | 68% | +4.6% | Green |
 
 In this example, memory usage shows a minor increase (Yellow), but other metrics are within acceptable ranges (Green). This would warrant investigation into the memory increase, but doesn't necessarily block the upgrade.
 
@@ -470,11 +478,13 @@ The Rails 7.2 upgrade testing ([#579847](https://gitlab.com/gitlab-org/gitlab/-/
 - Applied Rails 7.2 upgrade to environment
 - Verified new version running
 - Ran same 60s_200rps.json configuration
-- Exported post-upgrade Grafana metrics
+- Captured the test results
+- Exported post-upgrade Grafana metrics (screenshots of the graphs)
 
 **Results**:
 
-- Compared baseline vs post-upgrade metrics
+- Compared baseline vs post-upgrade metrics from the test run in a Google Sheet
+- Visually compare the Graphana graph exports
 - Checked against Reference Architecture benchmarks
 - Identified any performance regressions
 - Documented findings in issue
@@ -483,7 +493,6 @@ The Rails 7.2 upgrade testing ([#579847](https://gitlab.com/gitlab-org/gitlab/-/
 
 - Use `screen` command to prevent test interruption from unstable connections
 - Ensure rate limits are disabled before testing
-- Test VM should be in same region/zone as environment to minimize latency
 - Export Grafana metrics with clear timestamps for accurate comparison
 
 See the full issue for detailed results and analysis: [#579847](https://gitlab.com/gitlab-org/gitlab/-/issues/579847)
@@ -501,12 +510,14 @@ The Ruby 3.3 upgrade testing ([#516194](https://gitlab.com/gitlab-org/gitlab/-/i
 **Baseline Testing**:
 
 - Ran 60s_200rps.json configuration against both environments
-- Exported Grafana metrics from each
 - Documented all results with timestamps
+- Captured the test results from each
+- Exported post-upgrade Grafana metrics (screenshots of the graphs) from each
 
 **Results Comparison**:
 
-- Compared Ruby 3.3 vs Ruby 3.2 metrics directly
+- Compared Ruby 3.3 vs Ruby 3.2 metrics in a Google Sheet
+- Visually compare the Graphana graph exports
 - Checked against Reference Architecture benchmarks
 - Identified endpoints with performance differences
 - Documented findings in comparison spreadsheet
@@ -543,6 +554,7 @@ This section will be populated with concrete issues and solutions as they're enc
 Contact Performance Enablement if:
 
 - **GET setup issues**: Environment won't deploy after checking [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md) and [troubleshooting section](#common-issues--troubleshooting)
+- **Correct Test Tool choice**: Need to figure out what tool to use to test
 - **Test framework changes**: Need to modify GPT for new components or test scenarios
 - **Results interpretation**: Results don't match expectations and you need expert analysis
 - **Custom testing**: Need performance testing for components not in standard suite
