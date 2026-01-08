@@ -26,10 +26,6 @@ Frontend performance is scoped to response time of the visible pages and UI comp
 
 **DRI**: [Tim Zallman](https://gitlab.com/timzallmann), VP of Engineering, Core Development
 
-Performance Indicators:
-
-- [Largest Contentful Paint (LCP)](/handbook/engineering/development/performance-indicators/#largest-contentful-paint-lcp)
-
 ### Infrastructure performance
 
 Infrastructure performance is scoped to the performance of GitLab SaaS Infrastructure.
