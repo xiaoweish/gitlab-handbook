@@ -509,7 +509,7 @@ Our goal for accessibility at the Experiment stage is to avoid foundational erro
   - [The rules of ARIA](https://www.w3.org/TR/using-aria/#notes2)
   - [ARIA Authoring Practices Guide (ARG)](https://www.w3.org/WAI/ARIA/apg/patterns/)
 - Feature has no [accessibility linting errors](https://docs.gitlab.com/development/fe_guide/accessibility/#linting-for-accessibility-defects)
-- Feature passes an [axe code scan](https://www.deque.com/get-started-axe-devtools-browser-extension/) scan
+- Feature passes an [axe code scan](https://www.deque.com/get-started-axe-devtools-browser-extension/)
 
 #### Experiment testing matrix
 
@@ -594,4 +594,4 @@ General Availability testing will be done by accessibility engineers and employe
 ## Contributing to this page
 
 All merge requests to this page require informing Product and Engineering Leadership (see page "maintainers" or codeowners).
-To make updates such as grammatical fixes and typos, you can have any approver review and merge..
+To make updates such as grammatical fixes and typos, you can have any approver review and merge.
