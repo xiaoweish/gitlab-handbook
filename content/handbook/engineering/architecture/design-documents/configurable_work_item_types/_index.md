@@ -222,6 +222,11 @@ In future iterations, we may introduce additional restrictions between Premium a
 
 6. [We use the `WorkItems::TypesFramework` namespace](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/212636#note_2948286714).
 7. [On license downgrade, keep existing configurations and data but disallow mutations](https://gitlab.com/gitlab-org/gitlab/-/issues/579231).
+8. We are not going ahead with saving/storing pluralization of the work item type name to avoid pluralizing work item type names entirely. Instead of "Issues", "Epics", "Stories", type names should remain singular, and when referring to multiple items of that type, the plurality is handled at the container level: "work items of type: [Name]".
+9. After the service desk issues to tickets migration, Tickets can only be created via email, so the UI should prevent creating them while still allowing existing tickets to be linked. 
+10. Ticket work item view Related items section to be renamed to to "New related item" and remove "Ticket" from creatable types (defaulting to the first available type)
+11. Ticket work item view Child items section to hide the "create new ticket" option but keep "add existing ticket" available
+12. Users can relate tickets to any other item type
 
 ## Resources
 
