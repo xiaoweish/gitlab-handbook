@@ -651,7 +651,7 @@ Contact Performance Enablement if:
 
 ## Related Resources
 
-- [Performance Tools Selection Guide](https://handbook.gitlab.com/handbook/engineering/testing/performance-tools/)
+- [Performance Tools Selection Guide](./performance-tools.md)
 - [Reference Architectures Documentation](https://docs.gitlab.com/administration/reference_architectures/)
 - [GitLab Environment Toolkit (GET)](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
 - [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance)
