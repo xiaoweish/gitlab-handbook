@@ -325,15 +325,14 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 1. Verify the user meets [eligibility conditions](#conditions-for-gitlabcom-users)
 2. Complete identity verification using the [account verification matrix](../workflows/account_verification.md#account-verification-matrix)
 3. Gather the customer's top level path(s) and/or username(s)
-4. Visit https://log.gprd.gitlab.net/ and search the last 1-24 hours for
+4. Visit https://log.gprd.gitlab.net/ and search the `pubsub-rails-inf-gprd-*` index, or use the below searches:
 
-   ```json
-   # For a customer:
-   json.message : "Gitlab::Auth find_with_user_password succeeded" AND json.path: "acme-co"
-
-   # For a user:
-   json.message : "Gitlab::Auth find_with_user_password succeeded" AND json.username: "a-username"
-   ```
+- View Git over HTTPs operations with password authentication for projects in a customer's namespace - [link](https://log.gprd.gitlab.net/app/r/s/mRCq0)
+    - Replace `json.path`'s value with the customer's namespace, such as `/gitlab-org/*`. 
+- View Git over HTTPs operations with password authentication for a single user - [link](https://log.gprd.gitlab.net/app/r/s/XPMwu)
+    - Replace `json.username`'s value with the username you wish to check for.
+- View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX) 
+    - Replace `json.username`'s value with the username you wish to check for.  
 
 5. Increase the search window's lookback period if required.
 
