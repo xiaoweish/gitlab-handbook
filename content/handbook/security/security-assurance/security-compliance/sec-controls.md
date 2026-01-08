@@ -52,20 +52,18 @@ The GCF was developed through a comprehensive analysis process:
 
 This approach allows us to maintain mappings to all compliance requirements while eliminating irrelevant controls and adding GitLab-specific controls where needed. The framework is designed to be customizable and scalable, enabling us to create new domains or controls as we pursue additional certifications and as our business evolves.
 
-#### GCF Scope: Beyond External Certifications
+#### GCF Scope and Assessment Approach
 
-The GCF manages controls beyond just external audit requirements. We take a risk-based approach that includes:
+The GCF includes controls beyond what is in-scope for external certifications, covering both compliance-required and risk-driven controls. Each year, an assessment schedule is created to test and monitor controls, with assessments grouped by quarter and assigned to members of the Compliance team:
 
-- Controls in-scope for external certifications (SOC 2, ISO, PCI DSS, etc.)
-- Controls for mission-critical systems not in external audit scope
-- Controls for systems handling sensitive data (RED/ORANGE classifications)
-- Risk-driven controls identified through security assessments
+- **Compliance controls:** Required for external certifications; tested annually
+- **Risk-based controls:** Driven by system criticality (Tier 1/2) or data sensitivity (RED/ORANGE); tested based on capacity and risk priority
 
-Controls are classified by their driver (External, Red, Orange, Tier 1, Tier 2) and tested according to risk through our [Risk-Based Control Testing](/handbook/security/security-assurance/security-compliance/risk-based-control-testing.md) methodology. This ensures comprehensive security coverage across the entire organization, not just systems in-scope for external audits.
+### GCF Structure and Data
 
-### GCF Data
+Traditional control frameworks typically track minimal information such as a control ID, description, and owner. The GCF takes a more comprehensive approach, capturing extensive data that provides context around control implementation details, requirements the control is mapped to, scope of control (assets and processes included in the control), and other relevant details documented in the [control fields](#gcf-control-fields) below.
 
-The GitLab Control Framework is maintained in GAS (GitLab Assurance Solution). This centralized repository enables efficient control management, audit preparation, and continuous monitoring of GitLab's security posture.
+The GitLab Control Framework is maintained in our GRC solution, GAS (GitLab Assurance Solution). This centralized repository enables efficient control management, visibility into control relationship mappings, audit preparation, and continuous monitoring of GitLab's security posture.
 
 #### GCF Control Domains
 
@@ -102,8 +100,14 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Control ID**
 
 - Unique identifier for the control
-- Format: `[Domain Abbreviation]-[Number]-[Variant]` (e.g., AAM-1-Entity, IAAM-5-Gitlab.com)
-- Enables consistent tracking and referencing across systems
+- Format varies by control level:
+
+  - **Level 1:** `[Domain]-[Number]` (e.g., IAM-4)
+  - **Level 2:** `[Domain]-[Number]-[Environment]` (e.g., IAM-4-GitLab.com, IAM-4-Dedicated, IAM-4-Entity)
+  - **Level 3:** `[Domain]-[Number]-[Environment]-[Asset]` (e.g., IAM-4-GitLab.com-GCP, IAM-4-Entity-Okta)
+- Enables consistent tracking and referencing across the control hierarchy
+
+GitLab operates multiple product deployments (GitLab.com on GCP, GitLab Dedicated on AWS), and compliance requirements are typically scoped by product offering. The environment component in the Control ID differentiates between product-specific and organization-wide controls based on where customer data is maintained and managed. The asset component identifies the specific systems that comprise the product.
 
 **Control Name**
 
@@ -172,6 +176,10 @@ The GCF tracks the following fields for each control to provide context, enable 
 | `Tier 1` | Control applies to mission-critical systems |
 | `Tier 2` | Control applies to business-critical systems |
 
+- Control classifications are determined by whether the control is in-scope for external certifications or identified through risk assessment
+- Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/data-classification-standard/)
+- System criticality tiers (Tier 1, Tier 2) are defined in the [Critical System Tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) methodology
+
 **Frequency**
 
 - How often the control is performed or operates
@@ -208,14 +216,14 @@ The GCF tracks the following fields for each control to provide context, enable 
 **Category**
 
 - Categorization by scope and implementation point
-- Defines where the control is implemented within GitLab's architecture and organizational structure
+- - Enables identification of where a control applies: organization-wide, product-specific (GitLab.com or Dedicated), infrastructure-level, repository-level, etc.
 - Values:
 
 | Value | Description | Examples |
 |-------|-------------|----------|
 | `ELC - Administrative` | Organization-wide policies, procedures, and administrative controls | Security policies, risk assessment processes, training programs, governance frameworks |
 | `ELC - Technical` | Enterprise-wide technical controls deployed across all systems | SIEM/centralized logging & monitoring, enterprise antivirus, endpoint security agents |
-| `SaaS - Administrative` | Administrative controls specific to delivery of GitLab.com or GitLab Dedicated services | Customer data handling procedures, SLA management, incident communication to customers, service status notifications |
+| `SaaS - Administrative` | Administrative controls for service delivery operations, where processes or ownership differ between GitLab.com and Dedicated | Customer data handling procedures, SLA management, service status notifications |
 | `Technical - Asset` | Foundational IT general controls that apply across multiple systems and contexts | Access provisioning and deprovisioning, privileged access management, change management procedures, segregation of duties |
 | `Technical - Infrastructure` | Controls for network, servers, and foundational infrastructure | Firewalls, load balancers, network segmentation, time synchronization |
 | `Technical - Project/Repo` | Controls within code repositories and development projects | Branch protection rules, merge request approvals, code scanning |
@@ -372,25 +380,6 @@ graph TD
 | `Ad-hoc` | Control assessed on an as-needed basis | Event-driven controls or controls tested in response to incidents or changes |
 
 </details>
-
-### Using GCF Control Fields
-
-The comprehensive field structure enables filtering and searching capabilities:
-
-- **By Domain**: Find all controls in a specific security area (e.g., all Identity & Access Management controls)
-- **By Environment**: Filter controls applicable to specific offerings (Entity, GitLab.com, Dedicated)
-- **By Owner**: Identify all controls owned by a specific team
-- **By Level/Category**: Find all entity-level controls or infrastructure-specific controls
-- **By Automation Status**: Identify opportunities for automation improvements
-- **By Assessment Frequency**: Plan testing schedules and resource allocation
-
-## Security Control Lifecycle
-
-The lifecycle of our security controls can be found at [this handbook page](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/). As part of the security control lifecycle, GCF security controls are monitored or tested based on risk or as required by regulation.
-
-GCF security controls are assessed at the entity, shared process, or system level depending upon the nature of the control.
-
-[Risk-based Control Testing](/handbook/security/security-assurance/security-compliance/risk-based-control-testing.md) is our methodology for determining the appropriate frequency and depth of control testing based on the criticality and risk profile of a system. This approach allows us to allocate testing resources more efficiently and expand testing beyond what's in-scope for external audits by focusing more on higher risk systems while maintaining appropriate coverage across all systems. Controls associated with systems are evaluated based upon the system's [critical system tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/).
 
 ## Control Ownership
 
