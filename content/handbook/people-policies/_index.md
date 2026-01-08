@@ -455,3 +455,11 @@ To ensure the physical and mental health and safety of our team members in New Z
 
 - [GitLab PTE LTD Fair Employment Practices Policy](https://docs.google.com/document/d/1osJfO9BysOqjpt5iLnqygXX7B5Imb9NXIXA3KBtDCJk/edit?usp=sharing)
 {{% /details %}}
+
+{{% details summary="GitLab India Pvt Ltd" %}}
+
+### India
+
+[GitLab India Prevention of Sexual Harassment Policy(https://handbook.gitlab.com/handbook/people-policies/india-ltd/)
+[Equal Opportunities Policy](tba)
+{{% /details %}}
