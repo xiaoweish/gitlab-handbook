@@ -361,6 +361,12 @@ During planning we don't plan 100% of the team's capacity to go into deliverable
 
 Documentation is a crucial part of our [definition of done](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done). For any change that requires technical writing, we will add the documentation label. The documentation label should be used in addition to backend/frontend labels. If a feature justifies separate backend and frontend issues, the documentation label should be applied to each issue if applicable. An issue may only get resolved if all the work has been merged, i.e., the technical part and the documentation change.
 
+#### API Design and querying
+
+When developing APIs, aim to always use UTC datetime (in [ISO 8601 format](https://en.wikipedia.org/wiki/ISO_8601)) for the query parameters, relying on local time or date formats (such as YMD) can cause [unexpected results for different users](https://gitlab.com/gitlab-org/gitlab/-/work_items/462152).
+
+Any local time conversions needed should be done on the frontend, before display.
+
 #### Data seeding scripts
 
 Features within the Optimize scope require appropriate data in order to verify functionality and test during development. Data seeding scripts should be created and/or updated as part of our development process.
