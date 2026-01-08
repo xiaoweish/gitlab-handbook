@@ -69,14 +69,37 @@ flowchart TD
     Upgrade_test --> Analysis
 
     %% Links
-    click Prep "#Preperation"
-    click Setup "#setup-test-infrastructure"
+    click Prep "#test-preperation"
+    click Setup "#setup-testing"
     click Baseline_test "#baseline-testing"
     click Upgrade_test "#change-testing"
     click Analysis "#analysis-and-results"
 ```
 
-## Preperation
+---
+
+## Test Preperation
+
+```mermaid
+flowchart LR
+    %% Nodes
+    Testing["Define<br/>Testing"]
+    Success["Identify<br/>Success Criteria"]
+    Architecture["Choose<br/>Reference Architecture"]
+    Test_image["Identify<br/>Test Image"]
+
+    %% Map
+    Testing --> Success
+    Success --> Architecture
+    Architecture --> Test_image
+
+
+    %% Links
+    click Testing "#define-testing"
+    click Success "#identify-success-criteria"
+    click Architecture "#choose-reference-architecture"
+    click Test_image "#identify-test-image"
+```
 
 ### Define Testing
 
@@ -98,8 +121,6 @@ If there is not an existing test/load level that covers the desired use case, ne
 
 **If you're unsure about scope**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement) before proceeding.
 
----
-
 ### Identify Success Criteria
 
 When running a performance test, having an idea of what success looks like can make the difference between a success or failure or wasted effort. You should know what success looks like to guide your efforts, or you may not capture the information you need and have to re-run the testing. Some examples:
@@ -109,8 +130,6 @@ When running a performance test, having an idea of what success looks like can m
 - We've identified the performance characteristics of a new feature under load
 
 **Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
-
----
 
 ### Choose Reference Architecture
 
@@ -137,8 +156,6 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 **If unsure which to use**: Default to [X Large](https://docs.gitlab.com/administration/reference_architectures/10k_users/) Reference Architecture.
 
----
-
 ### Identify Test Image
 
 **Coordinate with the team responsible for the change to obtain the image URL.** They'll have the most up-to-date version and can provide any authentication requirements or special considerations.
@@ -158,6 +175,22 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 - Any authentication requirements
 
 ---
+
+## Setup Testing
+
+```mermaid
+flowchart LR
+    %% Nodes
+    GET_prep["Prepare<br/>GET Configuration"]
+    Test_infra["Setup Test Infrastructure"]
+
+    %% Map
+    GET_prep --> Test_infra
+
+    %% Links
+    click GET_prep "#prepare-get-configuration"
+    click Test_infra "#setup-test-infrastructure"
+ ```
 
 ### Prepare GET Configuration
 
@@ -181,8 +214,6 @@ all:
   # ... rest of file ...
 ```
 
----
-
 ### Setup Test Infrastructure
 
 It is recommended that you run the load test from as close to the test environment as possible (unless you are looking to test including internet latency, which is normally outside our testing scope).
@@ -191,6 +222,80 @@ On GCP, a `n2-standard-2` vm will be sufficient. If you are intending on running
 
 - [Install GPT](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md) on the VM.
 - Setup an [environment config file](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/quick_start.md#2-prepare-environment-config) for your environment
+
+---
+
+## Baseline Testing
+
+### Deploy Base Environment
+
+This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
+
+### Run Baseline Test
+
+Execute GPT against your baseline environment to establish comparison metrics.
+
+**Steps**: [See "Running a Performance Test" template](#running-a-performance-test-template)
+
+**Specific to baseline**:
+
+- Use current/pre-change image
+- Document baseline results with timestamp
+- Save results as `baseline_metrics_YYYY-MM-DD.csv`
+
+---
+
+## Change Testing
+
+### Upgrade Environment
+
+Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test.
+
+### Run Post-Change Test
+
+Execute the same test configuration against your upgraded environment.
+
+**Steps**: [See "Running a Performance Test" template](#running-a-performance-test-template)
+
+**Specific to post-upgrade**:
+
+- Use upgraded image
+- Document post-upgrade results with timestamp
+- Save results as `post-upgrade_metrics_YYYY-MM-DD.csv`
+
+## Analysis and Results
+
+### Compare Results
+
+- Compare baseline vs post-upgrade metrics
+- Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
+- Identify any performance regressions
+
+### Document Findings
+
+- Create summary of results
+- Note any concerning metrics
+- Determine if escalation needed
+
+### Cleanup
+
+- Destroy test environments and VMs
+  - For GET (GitLab Environment Toolkit)
+
+    ```bash
+    # Ansible tear down
+    cd <ansible_folder_in_GET>
+    . ./get-python-env/bin/activate
+    ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/uninstall.yml
+
+    # Terraform tear dwon
+    cd <terraform_folder_in_GET>
+    terraform destroy
+    ```
+
+  - You can leave the test load generator in an off state instead of destroying if you expect to run load tests in the future.
+- Verify GCP resources are cleaned up
+  - Pay particular to resources you created outside of GET, i.e. External IP addresses
 
 ---
 
@@ -261,78 +366,6 @@ docker run -it \
 - System metrics from Observability
 
 **Make sure you capture the metrics** relevant to your [success criteria](#identify-success-criteria).
-
-## Baseline Testing
-
-### Deploy Base Environment
-
-This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
-
-### Run Baseline Test
-
-Execute GPT against your baseline environment to establish comparison metrics.
-
-**Steps**: [See "Running a Performance Test" template above]
-
-**Specific to baseline**:
-
-- Use current/pre-change image
-- Document baseline results with timestamp
-- Save results as `baseline_metrics_YYYY-MM-DD.csv`
-
-## Change Testing
-
-### Upgrade Environment
-
-Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test.
-
-### Run Post-Change Test
-
-Execute the same test configuration against your upgraded environment.
-
-**Steps**: [See "Running a Performance Test" template above]
-
-**Specific to post-upgrade**:
-
-- Use upgraded image
-- Document post-upgrade results with timestamp
-- Save results as `post-upgrade_metrics_YYYY-MM-DD.csv`
-
-## Analysis and Results
-
-### Compare Results
-
-- Compare baseline vs post-upgrade metrics
-- Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
-- Identify any performance regressions
-
-### Document Findings
-
-- Create summary of results
-- Note any concerning metrics
-- Determine if escalation needed
-
-### Cleanup
-
-- Destroy test environments and VMs
-  - For GET (GitLab Environment Toolkit)
-
-    ```bash
-    # Ansible tear down
-    cd <ansible_folder_in_GET>
-    . ./get-python-env/bin/activate
-    ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/uninstall.yml
-
-    # Terraform tear dwon
-    cd <terraform_folder_in_GET>
-    terraform destroy
-    ```
-
-  - You can leave the test load generator in an off state instead of destroying if you expect to run load tests in the future.
-- Verify GCP resources are cleaned up
-  - Pay particular to resources you created outside of GET, i.e. External IP addresses
-
----
 
 ## Capturing an image URL from a Master pipeline
 
