@@ -130,7 +130,6 @@ resource "aws_db_instance" "gitaly_db" {
 - `container-registry-storage` - Registry storage service
 - `monitoring-prometheus` - Prometheus monitoring service
 
-
 ### gl_resource_type
 
 **Purpose:** Categorizes cloud resources by their technical function to enable infrastructure analysis, cost optimization, and capacity planning across resource types.
@@ -229,7 +228,6 @@ resource "google_sql_database_instance" "prod_db" {
 - `staging` - Pre-production testing environment
 - `development` - Development and feature testing
 - `sandbox` - Experimental or learning environments
-
 
 ## Compliance and Enforcement
 
@@ -382,6 +380,7 @@ This labeling strategy aligns with the FinOps Framework's [Allocation capability
 
 - [FinOps Foundation: Cloud Cost Allocation Guide](https://www.finops.org/wg/cloud-cost-allocation/)
 - [FinOps Foundation: Managing Shared Cloud Costs](https://www.finops.org/wg/identifying-shared-costs/)
+
 ## Deprecated Sections
 
 ### Department Realms
