@@ -221,65 +221,6 @@ How can I modernize this Python application to use current best practices and fr
 1. Open the Merge Request and evaluate the changes. Check the overview, commits, pipelines and changes tab to learn more about this new feature.
 1. Wait until the MR pipeline, visible under the pipelines tab in the MR, completes.
 
-### Step 4: Access the app and use Dark Mode (optional)
-
-Let's see the result of what Duo has created for us.  
-Open the review app that's linked to your Merge Request and verify the dark mode feature is available. You should see a moon at the top right of the Swag Shop.  
-
-This concludes the implementation of the Dark Mode feature. We will not merge the MR to the main branch.
-
-## :gear: Automated Code Review
-
-Remember, our Daily Compass had stated: `Code Reviews needed`, you can also review their answer in the chat history of GitLab Duo Chat. In the right bar of the new GitLab UI click the button `GitLab Duo Chat history`. Go to `Give me the Quick Wins for this project` and you are back in this conversation to review.
-
-1. Go to `Code > Merge Requests` and open the Merge Request about the implementation of product search and filtering.
-1. Before we merge, let's ensure this meets our quality standards. First Assign the MR to yourself, then let's apply GitLab Duo as a reviewer.
-1. Go to `Reviewer > Edit` at right side of the screen and add "GitLab Duo" as a reviewer.
-1. After adding GitLab Duo as a reviewer, the review process will commence. This will take a few minutes. In the meantime let's review the instructions we've set for reviewing code.
-1. Navigate to `Code > Repository` and review the file `.gitlab/duo/mr-review-instructions.yaml` and review the file.
-1. Back to `Code > Merge Requests` and open the Merge Request is about improving text contrast on product cards for WCAG compliance.
-1. First Assign the MR to yourself, then let's apply GitLab Duo as a reviewer as before.
-1. Navigate to `Manage > Activity` and see what **GitLab Duo** has been up to.
-1. Use the direct link in the activity to go to the MR where **GitLab Duo** has commented on and review its output.
-1. [Interact freely with GitLab Duo in those reviews](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#interact-with-gitlab-duo-in-reviews). You can mention `@GitLabDuo` in the comments to interact with **GitLab Duo** on your merge requests. You can ask follow-up questions on its review comments, or ask questions on any discussion thread in your merge request. And of course you can apply its suggestions and merge!
-
-#### Exercise: Post-Merge Monitoring  📈
-
-Next use Duo Chat for ongoing monitoring guidance:
-
-**Monitoring**: Ask about monitoring the changes:
-
-```prompt
-What monitoring should I add for these security fixes?
-```
-
-**Performance Monitoring**: Get performance monitoring advice:
-
-```prompt
-How do I monitor performance after fixing the SQL queries?
-```
-
-## :map: Playtime
-
-Feel free to try out more of what Duo can do for you. For example with a prompt to create an issue like this or anything that you want:
-
-```prompt
-Create an issue with implementation plan for adding a product carousel to the swag shop.
-
-Requirements:
-- Horizontal carousel for product articles with prev/next navigation and touch support
-- Show product image, title, price, and CTA button per item
-- Responsive, accessible (ARIA, keyboard nav)
-- Use existing tech stack, minimal dependencies
-
-Issue should include:
-- User story
-- Acceptance criteria
-- Technical implementation plan broken into subtasks
-- Estimated effort per task
-- Testing requirements
-```
-
 ## Lab Guide Complete
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduo).
