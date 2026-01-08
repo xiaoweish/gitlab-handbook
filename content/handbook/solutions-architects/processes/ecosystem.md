@@ -41,22 +41,77 @@ ESAs seek to document all customer interactions and quickly hand off partner-ali
 
 The charter of the Global Ecosystem Team is to develop a partner ecosystem that can **scale the number and size of GitLab opportunities**, engage with customers for rapid and widespread adoption, and create GTM solutions driving mutual revenue growth. This indirect path to GitLab revenue necessitates an objectives-based compensation model for the team, including ESAs.
 
+### Payout
+
+#### Amount
+
 **25% of the variable Bonus component** of ESA compensation is awarded based on the completion of quarterly SMART Objectives. Approximately four quarterly SMART Objectives are assigned by the Ecosystem SA Manager to each Ecosystem team member. These objectives vary quarter over quarter within major themes to align with changing business needs. Payout is a single payment after the quarter concludes. The MBO payout evaluation is holistic, with different percentages awarded based on whether the team member does not meet (0%), meets some (75%), meets majority (100%), or exceeds majority (110%) of expectations.
 
-**MBO Categories for FY26** have been established. These categories include:
+The data of the actual payout amounts can be found in Xactly Incent and Xactly Objectives. The former can be accessed from the Okta dashboard (search for "Xactly"). The latter can be found by clicking on the 9 dots icon in the upper right corner of the page in Xactly Incent and selecting Objectives.
 
-* **Partner Activation:** Develop and implement Partner Activation Plans to systematically advance partner capability maturity, focusing on structured approaches aligned with Partner Business Plans from Ecosystem Sales Managers and directly supporting revenue/growth objectives.  
-* **Technical Sales Readiness:** Elevate partner technical sales capabilities through a structured program, aiming to generate qualified pipeline and revenue contribution. This involves developing standardized enablement materials, tracking conversion of enablement to partner-led opportunities, and supporting partners in landing Ultimate \+ Duo and Premium offers.  
-* **Partner Services Capability:** Accelerate customer onboarding and adoption by integrating partner services offerings into customer account relationships. Focus areas include partner attach rates, CAPs Program participation, subcontracting, greater coordination with GitLab Professional Services, and enabling partners to deliver high-quality implementation services.  
-* **Champions Program:** Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources. This includes driving participation in certification and advocacy programs, cultivating technical champions, and creating a network of GitLab experts across the partner ecosystem.
+To find the numbers for yourself:
+
+1. Open Xactly Objectives. Your quarterly results are there under "My Objectives". By clicking on each, you can see the individual breakdowns.
+
+2. Open Xactly Incent. In the left sidebar: myIncentives -> Incentive Details.
+
+    1. To the left: select a month in the Period dropdown.
+    2. Order the resulting table by Payment, in descending order. The MBO payout for the given month should be somewhere in the first couple of rows.
+    3. If it's one of the first two months of the quarter, it'll have every other column empty, other than "Draw".
+    4. If it's the final month of the quarter, then the value of the "Customer" column will be "Q\<quarter number\> Partner Ecosystem MBO".
+    5. If you are not getting paid in USD, the exchange rate is in the "Payment FX Rate" column.
+
+#### Cadence
+
+Using an example of 10k annual MBO broken down to 2500 per quarter dispersed to MBO payments, the 2500 is then divided evenly between the 3 months allocating $833.33 to each month. ESAs receive 50% of that amount as a draw in months one and two so $416.67 each month.
+
+If we use Q3 as our quarter for the example: the ESA would be credited $416.67 for August (which is paid in September) and September (which is paid in October). Once October comes, they get paid on "actuals" or in other words, the complete quarterly attainment. If the ESA reached a goal of 100% they would be paid their full $2500 for the quarter minus their draws (416.67+416.67) so their October commissions amount released (which is paid in November) would be $1,666.66.
+
+### MBO Categories for FY26
+
+#### Strategic Partner Activation
+
+Partner Activation Plans (PAP) in place to drive mutual partner technical relationship goals against an agreed timeline.  Leverage the PAP to track partner capabilities, champions, people resources, and Activation Outcomes.
+
+**Q3 Requirements:**
+
+ 1. Ensure that 80% of your top partners as agreed with your manager are represented in Partner Activation Plans.
+ 1. Incorporate common elements from other team members’ plans
+
+#### Partner Contribution to Pipeline
+
+Elevate partner technical presales capabilities through a structured readiness program defined in the PAP that generates qualified pipeline and revenue contribution
+
+**Q3 Requirements**
+
+ 1. Account in Rattle your support of at least 2 Partner Sourced new First Order (FO) opportunities
+ 1. Document in PAP, conduct, and account in Rattle, at least 8 Partner Activation sessions that build partner “Demo Ready” presales skills, marketing / tech evangelism events, or tech enablement to drive partner sourced business
+
+#### Ecosystem Services Capability
+
+Accelerate customer onboarding and adoption through integration of services offerings in customer account relationships
+
+**Q3 Requirements**
+
+1. Ensure that 80% of your top partners (as agreed with your manager) have a PAP documented plan for compliance with program certifications
+1. Support and account in Rattle at least 4 opportunities advising field teams where a partner can propose services
+
+#### Commitment and Advocacy
+
+Leverage the GitLab Champions program to drive high-value technical investment and advocacy from partner technical resources
+
+**Q3 Requirements**
+
+1. Collaborate with at least one Champion to deliver a technical session or create a high-value advocacy artifact (e.g., a workshop, demo, or whitepaper) that is directly linked to a solution or service being offered by the partner.
+1. Document Champions in PAPs and identify gaps needing Champion recruitment
 
 ## Partner Activation
 
 ### Partner Activation Planning
 
-The primary content the team leverages for activating partner team members to be able to effectively pitch and demo GitLab is the [Partner Onboarding Workflow & Enablement Resource (POWER) guide.](https://content.gitlab.com/viewer/0ed393608b135917d713d8ddeedf1398)
+The primary content the team leverages for activating partner team members to be able to effectively pitch and demo GitLab is the [Partner Onboarding Workflow & Enablement Resource (POWER) guide.](/handbook/resellers/partner-enablement/power/)
 
-A well 30-60-90 day  plan for partner onboarding is being developed in this [Onboarding Blueprint](https://content.gitlab.com/viewer/c6d3f8818abe58bb3ee4bba266c4e6c4).  It provides a concise approach to consume the content from the POWER guide above.
+A well 30-60-90 day  plan for partner onboarding is being developed in this [Onboarding Blueprint](https://content.gitlab.com/viewer/c6d3f8818abe58bb3ee4bba266c4e6c4). It provides a concise approach to consume the content from the POWER guide above.
 
 ### DRIVE the Champions Program
 
@@ -150,8 +205,8 @@ We have created Digital Rooms in Highspot with the Partner Enablement team that 
    5. Alliance subgroup - The same collaboration hierarchy as for Channel, but our Alliance partners like AWS and Google.  The terms Channel and Alliance are historical.  While we're one big Ecosystem, some may reference Cloud and Services.
    6. Partner Management project - This is a top level project available to put any issue related to generally managing activities with partners.
 
-3. For the record, I do not care if you want to create your planning issues in any of these places.  
-4. EMEA SAs tend to create issues in the partners/channel/emea/emea-internal project.  
+3. For the record, I do not care if you want to create your planning issues in any of these places.
+4. EMEA SAs tend to create issues in the partners/channel/emea/emea-internal project.
 5. Scott tends to use the top level partners/partner-management project
 6. GitLab's hierarchical nature allows all reporting to happen at the partners/ top level, and captures everything properly labeled below
 
@@ -159,7 +214,7 @@ We have created Digital Rooms in Highspot with the Partner Enablement team that 
 
 #### Rattle Integration
 
-Ecosystem SAs like all SAs at GitLab will record their partner and customer facing activity by using Rattle every week.  [Here is the main landing page](/handbook/solutions-architects/processes/activity-capture/activity-logging) and scroll down to the Ecosystem SA Activities for activity types and overall guidance in the use of the tool.  A [video supplement](https://gitlab.highspot.com/items/67be46c991e055ef7c36de79?lfrm=shp.0) is available too.  
+Ecosystem SAs like all SAs at GitLab will record their partner and customer facing activity by using Rattle every week.  [Here is the main landing page](/handbook/solutions-architects/processes/activity-capture/activity-logging) and scroll down to the Ecosystem SA Activities for activity types and overall guidance in the use of the tool.  A [video supplement](https://gitlab.highspot.com/items/67be46c991e055ef7c36de79?lfrm=shp.0) is available too.
 
 1. Go to Okta, and login to SFDC from there, just to have it open in your browser
 2. Open a new tab and go to https://app.gorattle.com/integrations and click the blue Integrate button next to SFDC

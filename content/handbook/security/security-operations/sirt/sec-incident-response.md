@@ -3,7 +3,12 @@ title: "Security Incident Response Guide"
 description: " "
 weight: 20
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_cpir
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 ## Purpose
 
@@ -83,7 +88,7 @@ All artifacts from an investigation must be handled per the [Artifact Handling a
 
 Assigning severity to an incident isn't an exact science and it takes some rational concepts mixed with past experiences and gut feelings to decide how bad a situation may be. When considering severity, look at:
 
-- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/standards/data-classification-standard/)
+- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/policies_and_standards/data-classification-standard/)
   - Was this data leaked or disclosed to parties who should not have visibility to it?
   - Has the data been modified in our records? (either confirmed or believed to be)
 - Was a user or service account taken over?
@@ -128,7 +133,12 @@ The first step in this process is to identify impacted resources and determine a
 
 It's important to remember the containment phase is typically a stop-gap measure to limit damage and not to produce a long term fix for the underlying problem. Additionally the impact of the mitigation on the service must be weighed against the severity of the incident.
 
-When triaging `priority::1/severity::1` incidents there may be times that SIRT or Infrastructure are unable to mitigate an issue, or identify the full impact of a potential mitigation. In these cases the [Development Escalation Process](/handbook/engineering/development/processes/infra-dev-escalation/process/) can be used to engage with the development team on-call. It is important that this process is followed [as documented](/handbook/engineering/development/processes/infra-dev-escalation/process/#process-outline) and only for `priority::1/severity::1` issues.
+When triaging `priority::1/severity::1` incidents there may be times that SIRT
+or Infrastructure are unable to mitigate an issue, or identify the full impact
+of a potential mitigation. In these cases, escalate to the
+appropriate [Tier 2 On-Call team](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/). It is important that escalations are only initiated for
+`priority::1/severity::1` issues and follow
+the [Tier 2 escalation criteria](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#when-does-tier-2-get-paged).
 
 ### Remediation and Recovery
 

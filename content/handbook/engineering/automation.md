@@ -5,7 +5,7 @@ description: "Guidelines for automation with project/group tokens or service acc
 
 ## Overview
 
-Token management is crucial in providing authentication and authorization within various systems and subsystems used by GitLab. The [token overview](https://docs.gitlab.com/ee/security/tokens/index.html#gitlab-token-overview) will assist in identifying the tokens used in GitLab. Refer to the [Token Management Standard](/handbook/security/standards/token-management-standard) for approved token usage and distribution.
+Token management is crucial in providing authentication and authorization within various systems and subsystems used by GitLab. The [token overview](https://docs.gitlab.com/ee/security/tokens/index.html#gitlab-token-overview) will assist in identifying the tokens used in GitLab. Refer to the [Token Management Standard](/handbook/security/policies_and_standards/token-management-standard) for approved token usage and distribution.
 
 ## Guidelines for automation and access tokens
 

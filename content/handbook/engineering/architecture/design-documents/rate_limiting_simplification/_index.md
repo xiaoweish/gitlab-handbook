@@ -32,7 +32,7 @@ This document is intended to define iterative steps that support the existing [N
 
 ## Motivation
 
-Presently the [Rate Limiting for GitLab.com](../../../infrastructure/rate-limiting/) is defined in several different places and in many different ways. This creates a number of challenges for our customers and team members alike.
+Presently the [Rate Limiting for GitLab.com](../../../infrastructure-platforms/rate-limiting/) is defined in several different places and in many different ways. This creates a number of challenges for our customers and team members alike.
 
 Firstly, the spread of places rate limits exist can make it difficult to understand which limits have been applied to a request. This leads to confusion for our users and productivity loss for our support engineers and production engineering teams. Finding which limits have been applied can require investigation into several tools and codebase audits, since it is not always clear where a limit has been reached (for example in Cloudflare or the GitLab Application).
 
@@ -392,7 +392,7 @@ The Cells architecture is based on Dedicated tooling, and with improvements bein
 
 ### Cloud Connector
 
-[Cloud Connector](../../../infrastructure/rate-limiting/#cloud-connector) rate limits are configured in Cloudflare to throttle the consumption of non-horizontally scalable resources such as AI vendor limits. As part of Phase 1 to simplify our edge network configuration, we'll need to ensure Cloud Connector rate limits are included in these improvements.
+[Cloud Connector](../../../infrastructure-platforms/rate-limiting/#cloud-connector) rate limits are configured in Cloudflare to throttle the consumption of non-horizontally scalable resources such as AI vendor limits. As part of Phase 1 to simplify our edge network configuration, we'll need to ensure Cloud Connector rate limits are included in these improvements.
 
 ## Alternative Solutions
 

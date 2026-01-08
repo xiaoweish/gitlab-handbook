@@ -47,9 +47,10 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>Choose your preferred language</li>
       <li>Select your country or region</li>
+      <li>On the Transfer Your Data to This Mac screen, select <b>Set up as new</b></li>
       <li>Choose accessibility options (or click <b>Not Now</b>)</li>
       <li>Select your WiFi network</li>
-      <li>On the **Remote Management** screen, click <b>Enroll</b>/li>
+      <li>On the **Remote Management** screen, click <b>Enroll</b></li>
     </ol>
   </li>
   <li>Log into GitLab Okta:
@@ -74,6 +75,7 @@ You will receive an Okta activation email in your personal email. This is the fi
       <li>Click <b>Continue</b></li>
     </ol>
   </li>
+  <li>Agree to the Apple Terms and Conditions</li>
   <li>Configure system settings:
     <ol type="a">
       <li>On the <b>Enable Location Services</b> screen, check <b>Enable Location Services on this Mac</b></li>
@@ -175,7 +177,7 @@ You will receive an Okta activation email in your personal email. This is the fi
 
 ## Laptop Setup: Linux
 
-This guide assumes that you are using Ubuntu. Please adjust the sytax of any commands to match your distro of choice.
+This guide assumes that you are using Ubuntu. Please adjust the syntax of any commands to match your distro of choice.
 
 ### Linux Step 1: Activate Your Okta Account
 
@@ -186,9 +188,12 @@ This guide assumes that you are using Ubuntu. Please adjust the sytax of any com
 
 ### Linux Step 2: Okta Setup
 
+> **IMPORTANT**: Web browsers on Linux are unable to access the fingerprint reader on Dell laptops. To save a passkey for Okta you will need to either use a YubiKey or mobile phone. <br>
+You will not receive a YubiKey alongside your laptop but you can request one by following the steps [here](/handbook/security/corporate/systems/yubikey/purchasing/).<br>
+
 <ol>
-  <li>On your Linux laptop, download and install Google Chrome</li>
-    <ol style="a">
+  <li>On your Linux laptop, [download and install Google Chrome](https://support.google.com/chrome/a/answer/9025903?hl=en)</li>
+    <ol type="a">
       <li><code>wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb</code></li>
       <li><code>sudo dpkg -i google-chrome-stable_current_amd64.deb</code></li>
       <li><code> sudo apt --fix-broken install</code></li>
@@ -196,16 +201,20 @@ This guide assumes that you are using Ubuntu. Please adjust the sytax of any com
   </li>
   <li>Open Google Chrome, and navigate to https://gitlab.okta.com</li>
   <li>Complete security verification:
-    <ol style="a">
+    <ol type="a">
       <li>Click <b>Verify it's you with a security method</b></li>
       <li>Select <b>Password</b> and click <b>Verify</b></li>
    </ol>
   </li>
   <li>Set up additional security methods:
-    <ol style="a">
+    <ol type="a">
       <li>On the <b>Set up Security methods</b> screen, click <b>Set up</b> for <b>Security Key or Biometric authenticator</b></li>
       <li>Click <b>Set up</b> again to confirm</li>
-      <li>On the <b>Create a passkey for gitlab.okta.com</b> pop-up, click <b>Continue</b></li>
+      <li>On the <b>Passkeys & Security Keys</b> pop-up, you have two options:</li>
+        <ol>
+          <li><b>Use your phone or tablet</b>: Scan the QR code with the camera app on your phone and save the passkey to the Password app (iOS) or Google account (Android)</li>
+          <li><b>Use your security key</b>: Insert your YubiKey into the laptop and push the authentication button on the key</li>
+        </ol>
    </ol>
   </li>
 </ol>

@@ -16,37 +16,36 @@ Automation manages the scheduling and assignment of rotations:
 
 ### What are the rotations?
 
+For any request to the Application Security team member during rotation, the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/) is the single-source-of-truth.
+
 The following rotations are defined:
 
-- (Weekly Assignment) HackerOne + Security Dashboard Review
-  - Point of contact for "New" HackerOne reports during that week.
-  - Responsible to escalating to other team members and management if the size of
-    the either queue spikes.
+- (Weekly Assignment) Security Dashboard Review
   - Responsible for reviewing [security dashboards](/handbook/security/product-security/application-security/runbooks/security-dashboard-review/) on a best-effort level
 - (Weekly Assignment) Triage Rotation (mentions and issues), by order of priority:
-  - First responder to [JiHu Contribution pings](/handbook/ceo/office-of-the-ceo/jihu-support/jihu-security-review-process/) that come into the `#sec-appsec` Slack channel
-  - First responder to automated messages posted in the `#public_merge_requests_referencing_confidential_issues` Slack channel
-    - Add a check mark emoji if the merge request can be public
+  - First responder to [JiHu Contribution pings](/handbook/finance/jihu-support/jihu-security-review-process/) that come up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
+  - First responder to merge requests which reference confidential issues as listed in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/). An individual issue is created for each merge request which references confidential issues in the [AppSec Triage Dashboard issue tracker](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/triage-dashboard/-/issues?sort=created_date&state=opened&label_name%5B%5D=pmrcid-alert&label_name%5B%5D=AppSecWorkType%3A%3ATriageRotation&first_page_size=20). For those issues:
+    - Close it if the merge request can be public (comment any rationale in the issue)
     - If the merge request references a legitimate security issue
-      - If the issue has a `~security-fix-in-public` label, indicating it [has been approved by an AppSec team member to be fixed in public](/handbook/security/product-security/application-security/vulnerability-management#fixing-in-public), link to the comment granting approval or include a message in Slack denoting that the `~security-fix-in-public` label was added.
+      - If the referenced confidential issue has a `~security-fix-in-public` label, indicating it [has been approved by an AppSec team member to be fixed in public](/handbook/security/product-security/application-security/vulnerability-management#fixing-in-public), link to the comment granting approval or include a message in the AppSec Triage Dashboard issue denoting that the `~security-fix-in-public` label was added.
       - Decide if it can be public anyway, and apply the `~security-fix-in-public` label retrospectively
       - Otherwise contact SIRT and the merge request author to get the merge request removed.
       - Use the `Urgent - SEOC should be paged right away` option if waiting up to 24 hours for a resolution would be too long.
   - First responder to mentions of the following group aliases:
-    - @gitlab-com/gl-security/product-security/appsec on GitLab.com
+    - @gitlab-com/gl-security/product-security/appsec on GitLab.com. These mentions appear as "Ping Triage SLA" items in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
       - PSIRT and/or SIRT are responsible for addressing external reports of a product vulnerability or customer exploit. See [Hand-off to PSIRT/SIRT during triage rotation](#hand-off-to-psirtsirt-during-triage-rotation)
     - @appsec-team in Slack
   - First responder to mentions from the custom SAST bot:
-    - All merge requests with the [`~appsec-sast-ping::unresolved` label](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=appsec-sast-ping%3A%3Aunresolved) must be reviewed.
+    - All merge requests with the [`~appsec-sast-ping::unresolved` label](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=appsec-sast-ping%3A%3Aunresolved) must be reviewed. These appear as "Custom SAST Reports" in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
     - Apply the `~appsec-sast-ping::resolved` label once the bot's findings have been resolved.
     - A dashboard with all the bot's findings can be found [here](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/sast-custom-rules/-/issues/80).
-  - First responder for issues created needing triage: [~security-triage-appsec issue search](https://gitlab.com/groups/gitlab-org/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name%5B%5D=security-triage-appsec)
-    - Refer to [this page](/handbook/security/engaging-with-security/#reproducibility-on-security-issues) to learn about the different labels that we can apply to issues when they're not vulnerabilities
+  - First responder to any [Dependency Reviews](/handbook/security/product-security/application-security/runbooks/dependency-review-guidelines/) showing up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
+
 - (~Fortnightly Assignment) Security Engineer for [Security & Patch Releases](https://about.gitlab.com/releases/#patch-releases)
 - (Fortnightly Assignment, Federal AppSec only) Release Certifications
-  - Responsible for the [release certification process](/handbook/ceo/office-of-the-ceo/jihu-support/release-certification/)
+  - Responsible for the [release certification process](/handbook/finance/jihu-support/release-certification/)
   - This applies to any release that might have JiHu contributions, including monthly and patch releases
-- (Quarterly Assignment) Bug Bounty/AppSec Blog Post
+- (Quarterly Assignment) AppSec Blog Post
 
 If the Application Security team member has a conflict for the assigned week
 they may swap rotation weeks with another team member. This may be done for
@@ -157,10 +156,10 @@ Once you apply the complete label:
 
 ### Hand-off to PSIRT/SIRT during triage rotation
 
-When team members are assigned to Triage rotation and are first responder to mentions of @gitlab-com/gl-security/product-security/appsec on GitLab.com or @appsec-team in Slack, assess whether the ping is an external report of a product vulnerability or customer exploit. In these instances, hand off to @gitlab-com/gl-security/product-security/appsec/psirt-group and/or @gitlab-sirt. 
+When team members are assigned to Triage rotation and are first responder to mentions of @gitlab-com/gl-security/product-security/appsec on GitLab.com or @appsec-team in Slack, assess whether the ping is an external report of a product vulnerability or customer exploit. In these instances, hand off to @gitlab-com/gl-security/product-security/appsec/psirt-group and/or @gitlab-sirt.
 
 Direct reports from customers of vulnerabilities found during container scans to the Vulnerability Mangement team.
 
 ### Triaging exposed secrets
 
-Exposure of information and secrets is handled a little differently to vulnerabilities, as there is nothing to patch and therefore no need for a GitLab Project Issue, CVSS, or CVE. When you're pinged during your rotation and you see a leaked secret, follow the process described on the [HackerOne runbook](/handbook/security/product-security/application-security/runbooks/hackerone-process/#triaging-exposed-secrets)
+Exposure of information and secrets is handled a little differently to vulnerabilities, as there is nothing to patch and therefore no need for a GitLab Project Issue, CVSS, or CVE. When you're pinged during your rotation and you see a leaked secret, follow the process described on the [HackerOne runbook](/handbook/security/product-security/psirt/runbooks/hackerone-process/#triaging-exposed-secrets)

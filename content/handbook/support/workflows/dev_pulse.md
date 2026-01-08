@@ -47,24 +47,24 @@ E3 --> F3
    `Waiting on issue or merge request`. Make sure to remove any extra parameters
    from the URL (anything after the IID of the issue or MR)
 
-1. Take the following steps depending if you have an issue or MR:
+2. Take the following steps depending if you have an issue or MR:
 
-- Bug Issue or related MR
-Apply the macro `General::Waiting on bug resolution`
+   - Bug Issue or related MR
+   Apply the macro `General::Waiting on bug resolution`
 
-- Feature request issue or related MR
-Apply the macro `General::Waiting on feature request resolution`
+   - Feature request issue or related MR
+   Apply the macro `General::Waiting on feature request resolution`
 
-- [Request for Help (RFH) issue](../workflows/how-to-get-help.md)
-Apply the macro `General::Waiting on RFH`
+   - [Request for Help (RFH) issue](../workflows/how-to-get-help.md)
+   Apply the macro `General::Waiting on RFH`
 
-1. The macro will set your ticket status to `On-hold`, just submit the update to start the process.
+3. The macro will set your ticket status to `On-hold`, just submit the update to start the process.
 
 ### What views are available for Dev Pulse
 
 #### Bug or feature request tickets
 
-Tickets waiting on bug/feature request resolution      
+Tickets waiting on bug/feature request resolution
 
 #### Links to bugs or feature requests
 
@@ -80,11 +80,11 @@ Tickets waiting on a request for help
 
 ### Can I bulk update all tickets associated with the same MR or issue?
 
-Yes, A parent problem ticket is created for each issue or merge request to 
-group all related support tickets that are dependent on the same bug 
+Yes, A parent problem ticket is created for each issue or merge request to
+group all related support tickets that are dependent on the same bug
 or feature request.
 
-When the parent problem ticket is updated, all linked tickets 
+When the parent problem ticket is updated, all linked tickets
 (i.e., those awaiting resolution of the same issue or MR) will also be updated.
 
 To ensure this process works as intended, follow these steps:

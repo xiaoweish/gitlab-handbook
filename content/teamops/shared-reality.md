@@ -9,10 +9,6 @@ images:
 
 ![GitLab TeamOps collaboration illustration](/teamops/images/teamops-illustration_collaboration_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Shared Reality. To learn more about the other three principles, return to the main TeamOps page for a [complete overview of TeamOps](/teamops/), or enroll in the free [TeamOps Course](https://university.gitlab.com/learn/course/teamops/introduction-to-teamops/introduction).
-{{% /alert %}}
-
 *While other management philosophies prioritize the speed of knowledge **transfer**, TeamOps optimizes for the speed of knowledge **retrieval** in company-wide documentation.*
 
 All teamwork must be based on and informed by an objective — and shared — reality. A collective team member experience that your team shares to develop trust, direct contributions, motivate productivity and empowers new team members to quickly ramp up in their roles. Typically, this shared reality is composed of three elements:
@@ -167,14 +163,14 @@ Additionally, she posted a Slack message in the public `#values` channel asking 
 
 ## Informal communication
 
-An intentional approach to [informal communication](/handbook/company/culture/all-remote/informal-communication/) is crucial in a fast-paced organization with a bias for [asynchronous workflows](/handbook/company/culture/all-remote/asynchronous) and [text-based communication](/handbook/company/culture/all-remote/effective-communication/). Understanding a colleague's unique personality will help teams collaborate more effectively, so leaders should encourage team members to prioritize informal connections (e.g. coffee chats, social calls, special interest chat channels) and [get to know the people](/handbook/values/#get-to-know-each-other) behind the text. This builds trust, prevents conflict, and enables better communication during work-related interactions.
+An intentional approach to [informal communication](/handbook/company/culture/all-remote/informal-communication/) is crucial in a fast-paced organization with a bias for [asynchronous workflows](/handbook/company/culture/all-remote/asynchronous) and [text-based communication](/handbook/company/culture/all-remote/). Understanding a colleague's unique personality will help teams collaborate more effectively, so leaders should encourage team members to prioritize informal connections (e.g. coffee chats, social calls, special interest chat channels) and [get to know the people](/handbook/values/#get-to-know-each-other) behind the text. This builds trust, prevents conflict, and enables better communication during work-related interactions.
 
 Building this level of trust also enables DRIs to make faster decisions, as there's a foundation of confidence in interacting with others.
 
 {{% details summary="Examples and resources for informal communication" %}}
 **Example 1:** [Scheduling coffee chats during team member onboarding](/handbook/company/culture/all-remote/informal-communication/#coffee-chats)
 
-To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
+To set the precedent for informal communication at GitLab, each team member is required to schedule and conduct several [coffee chats](/handbook/company/culture/all-remote/informal-communication/#coffee-chats) and consider applying to join a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/) as mandatory tasks during their [onboarding](/handbook/people-group/general-onboarding/). This ensures that they have the skills and confidence to initiate casual conversations and build cross-functional relationships during their time with the company.
 
 **Example 2:** [Sharing READMEs (personal operating manuals) to build trust with new team members](/handbook/engineering/readmes/)
 
@@ -197,10 +193,6 @@ Two GitLab team members have never worked together before, so they set up a [cof
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Continue the learning experience by exploring <a href="https://handbook.gitlab.com/teamops/equal-contributions/">TeamOps - Everyone Contributes</a>

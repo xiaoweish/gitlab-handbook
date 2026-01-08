@@ -2,7 +2,12 @@
 title: "GitLab Internal Acceptable Use Policy"
 description: "This policy specifies requirements related to the use of GitLab computing resources and data assets"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 ## Purpose
 
@@ -36,9 +41,29 @@ We are currently using Jamf as our endpoint management solution for Mac laptops.
 
 Linux users must install [SentinelOne](https://internal.gitlab.com/handbook/it/endpoint-tools/sentinelone/#how-do-i-install-the-sentinelone-agent-on-linux) and [DriveStrike](https://internal.gitlab.com/handbook/it/it-self-service/it-guides/drivestrike/) as part of their onboarding process during their first week.
 
+GitLab issued assets are company property and must be treated with care and respect. If applying stickers to company assets:
+
+- Ensure all content is professional and appropriate for a workplace environment
+- Do not apply stickers that could damage the device or interfere with its operation
+- Do not cover ventilation ports, fans, or other functional elements
+- Do not apply anything to the screen or areas that could obstruct the screen when closed
+
 ### Security and Proprietary Information
 
-All GitLab data is categorized and must be handled in accordance with the [Data Classification Standard](/handbook/security/standards/data-classification-standard/). All computing assets that connect to any part of the GitLab network, or 3rd party services that are used by GitLab, must comply with the applicable standards.
+All GitLab data is categorized and must be handled in accordance with the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/). All computing assets that connect to any part of the GitLab network, or 3rd party services that are used by GitLab, must comply with the applicable standards.
+
+### Customer Support Data Exception
+
+While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/), a limited exception exists for team members providing technical support to customers.
+
+Team members are permitted to migrate RED classified customer data to their GitLab-managed laptops solely for the purposes of providing customer support services. This exception is subject to the following requirements:
+
+- Data migration is only permitted for active customer support cases
+- Customer data must be promptly deleted immediately upon resolution of the support case
+  - On macOS, this must include emptying the Trash, or using the `rm` command-line utility (which skips the Trash).
+- All data handling activities must be logged and documented within the ZenDesk ticket
+
+Important: Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members requiring similar data access for other purposes must follow the [Security and Technology Policy Exception Process](/handbook/security/security-and-technology-policy-exception/#exceptions) or contact the Security or Privacy teams with questions before proceeding.
 
 ### Open source libraries
 
@@ -80,7 +105,7 @@ Prohibited system and network activities include, but are not limited to, the fo
 - Attempting to uninstall security controls without prior approval from a Security manager
 - Circumventing user authentication or security of any computer host, network, or account used by GitLab.
 - Tunneling between network segments or security zones (e.g., `gprd`, `gstg`, `ops`, `ci`, `ngrok`), except when troubleshooting issues for the benefit of GitLab.
-- Given the potential sensitivity of the data contained in screenshot images, the use of tools that capture and share screenshots to hosted sites online is prohibited without the explicit approval of the Security and Legal Departments.  Screenshots should be stored locally or within Google drive folders associated with your GitLab.com account. Access to these drives and files should be managed in accordance with our [Access Management policy](/handbook/security/security-and-technology-policies/access-management-policy/), and handled according to our [Data Classification Standard](/handbook/security/standards/data-classification-standard/). Tools such as [Lightshot](https://app.prntscr.com/en/index.html), where upload functionality cannot be disabled and could result in inadvertent uploads, should not be used.
+- Given the potential sensitivity of the data contained in screenshot images, the use of tools that capture and share screenshots to hosted sites online is prohibited without the explicit approval of the Security and Legal Departments.  Screenshots should be stored locally or within Google drive folders associated with your GitLab.com account. Access to these drives and files should be managed in accordance with our [Access Management policy](/handbook/security/security-and-technology-policies/access-management-policy/), and handled according to our [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/). Tools such as [Lightshot](https://app.prntscr.com/en/index.html), where upload functionality cannot be disabled and could result in inadvertent uploads, should not be used.
 - The use of high risk remote administration tools, such as TeamViewer and AnyDesk, which are [commonly used by attackers](https://attack.mitre.org/techniques/T1219/) to gain and remotely control systems.
 - Tools that emulate another operating system or create compatibility layers such as [WINE](https://www.winehq.org/)
 - The use of torrent or other P2P software on GitLab computing assets.
@@ -99,7 +124,7 @@ All GitLab-owned computing resources must be [returned](/handbook/people-group/o
 
 ### Bring-Your-Own-Device (BYOD)
 
-As a general rule, non-company devices are not permitted to access company assets. While there are some exceptions listed below, access to RED classified data, as defined by the [GitLab Data Classification Standard](/handbook/security/standards/data-classification-standard/), is still prohibited.
+As a general rule, non-company devices are not permitted to access company assets. While there are some exceptions listed below, access to RED classified data, as defined by the [GitLab Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/), is still prohibited.
 
 The exceptions are as follows:
 
@@ -125,7 +150,7 @@ For [video calls](/handbook/communication/#video-calls), and as a back-up to Sla
 
 The use of removable and external storage devices such as USB flash drives and external backup drives on company-managed devices is not allowed and is blocked by default. An exception request may be opened [here](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?issuable_template=usb_exception) if there is a business need for the use of an external storage device. Corporate Security will coordinate with requestors to determine the most suitable encryption-enabled device and configure encryption and password protection.
 
-As a reminder, Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams. Please refer to GitLab's [Data Classification Standard](/handbook/security/standards/data-classification-standard/) for further details.
+As a reminder, Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams. Please refer to GitLab's [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) for further details.
 
 ### Use of file sharing services other than GitLab's Google Drive
 
@@ -158,7 +183,7 @@ To consult with the Security Team create an issue in the [Security Compliance tr
 Exceptions to this policy must be approved by Security, Legal and PeopleOps Departments.
 
 - [Onboarding Issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/onboarding.md)
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)
 - [Asset return procedure](/handbook/people-group/offboarding/#returning-property-to-gitlab)
 - [Lost or stolen asset procedure](/handbook/security#reporting-an-incident)
 

@@ -16,16 +16,51 @@ description: "Development Analytics Group under Developer Experience Stage"
 
 ## Mission
 
-Our mission is to enhance developer efficiency by delivering actionable insights, optimizing pipeline performance, and building scalable productivity tools that measurably improve the software development lifecycle.
+Our mission is to enhance developer efficiency by delivering actionable insights, empowering teams with quality, CI and related metrics, and to build scalable tools that measurably improve the software development lifecycle for our teams and customers.
 
 ## Vision
 
-We envision a future where GitLab's development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
+Support the establishment and enforcement of the Infrastructure Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
 
-- Establish GitLab as the industry benchmark for measurable developer productivity
-- Improve cycle time to industry-leading standards through tooling and practices
-- Create intuitive, powerful analytics dashboards that drive informed development decisions
-- Deploy AI-powered systems that optimize pipeline performance and resource utilization
+- Enable data visualisation from every test suite, job, and pipeline.
+- Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
+- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified by engineers and customers, incidents, and other Production-data to guide engineering teams
+- Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
+
+## FY26-FY27 Roadmap
+
+### Now FY26-Q4
+
+**Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
+
+| Epic | Description |
+| ------ | ------ |
+|  [Build CI Failure Signatures for Pattern Detection and Correlation](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)| Complete from Q3, add failure categories and signatures to ClickHouse datastore. This will enable real time dashboards and alerts on CI failures, and put in place the data we need to better identify true master broken incidents quickly. This feeds in to pipeline stability improvements as a foundational element.        |
+|  [Build single backend test observability solution across all test levels](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)| Complete from Q3, our ClickHouse based Test Observability dashboards. These dashboards will underpin our work on identifying and fix/delete/quarantine flakey tests, and will support deep links into specific flakey test issues we create, giving engineers much improved visibility into the health of their tests.       |
+|  [Improve the quarantine process for flaky tests](https://gitlab.com/groups/gitlab-org/quality/-/epics/259)| Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. Our success metric here is to drive down the number of flaky tests, and reduce unneeded pipeline failures.     |
+|  [Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)| Aligned with our DX survey actions around CI stability, we will review the top reasons for CI failures (such as infx issues or timeouts) and create issues with the responsible teams to work through and resolve the issues. Our success metric here is to reducing the amount of unneeded pipeline failures       |
+|  [Introduce test coverage observability with ClickHouse and Grafana](https://gitlab.com/groups/gitlab-org/quality/-/epics/240)| Engineering teams lack visibility into test coverage trends and patterns across our codebase. While coverage data is generated during CI/CD, it's trapped in short-lived artifacts. This is a foundational component to being able to surface coverage to teams, to allow them understand how quarantined or deleted tests etc impact their coverage.   |
+|  TBD | Support SaaS availability call with dashboards   |
+|  [Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)| Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability  |
+|  [Migrate existing Devex Dashboards to new Data Path](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)| Support consolidation of Devex dashboards and data to Grafana/ClickHouse |
+
+See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
+
+### Next FY27-Q1/Q2
+
+**Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
+
+- Improved master branch broken detection process to improve time to recovery.
+- Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
+- Build scalable CI job telemetry reporting (into product, via runners)
+- Dogfood Data Insight Platform Dashboarding capabilities (if ready)
+- Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
+
+### Later FY27-Q3 and beyond
+
+**Focus: Move from custom tooling to product features**
+
+- Prioritise custom tooling owned by the team to build into the product.
 
 ## Team members
 
@@ -62,69 +97,6 @@ flowchart LR
     click MRCT "https://gitlab.com/groups/gitlab-org/-/epics/16026"
     click CNG "https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-cng"
 ```
-
-## Roadmap
-
-As part of our commitment to aligning with GitLab's company goals, our team conducts a thorough review of company-level Roadmap and [Objectives and Key Results (OKRs)](/handbook/company/okrs/) at the beginning of each quarter. This process ensures that our efforts are strategically focused on delivering high-impact results that contribute to the broader organizational objectives. View the [Development Analytics Roadmap for FY26](https://gitlab.com/groups/gitlab-org/-/epics/16026) for detailed insights and upcoming priorities
-
-## Custom Tooling and Dogfooding
-
-GitLab [dogfoods](/handbook/values/#dogfooding) extensively. The Development Analytics team builds custom tooling to address GitLab functionality gaps, creating a valuable feedback loop between internal needs and product development.
-
-### The Custom Data ↔ Custom Tooling Loop
-
-Over the years, we've built custom tooling for missing GitLab features (triage-ops, test health management, CI observability, in-job metrics). This custom tooling generates **custom data** that's not part of GitLab's production database.
-
-**By integrating custom tooling as product features, we achieve:**
-
-- Features that benefit customers (if it helps us as customer zero, it likely helps others)
-- Custom data becomes product data, available by default in visualizations
-- Reduced technical debt from maintaining custom solutions
-- Every improvement benefits both customers and internal teams
-
-### Current Custom Tooling
-
-#### CI/CD Pipeline Observability
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **CI Alerts** | Real-time alerting for pipeline failures and performance issues | [ci-alerts](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | High - Could become native pipeline alerting |
-| **CI/CD Pipelines Observability** | Pipeline visualizer, failure categorization, CI log scraping for custom metrics, and comprehensive analytics requiring tests as first-class citizens and runner improvements | [Epic #22](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22), [Pipeline Visualizer](https://pipeline-visualizer-gitlab-org-quality-engineeri-bcf92e4999c4df.gitlab.io/), [Failure Categories](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/doc/failure_categories.md) | Active | High - Requires runner epic and native test concept in product |
-| **Snowflake Observability** | Custom dashboards and analytics for GitLab.com operations and performance | [snowflake-dashboard-sql](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql) | Active | High - Could be integrated directly in product |
-
-#### Triage and Issue Management Automation
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Triage Ops (Reactive)** | Real-time automated issue and MR triage using custom policies and reactive engine | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Advanced real-time triage automation |
-| **Triage Ops (Scheduled)** | Scheduled triage operations including weekly team reports and batch processing | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Could benefit many customers (for example, weekly team reports) |
-
-#### Review and Code Quality Tools
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **GitLab Roulette** | Intelligent reviewer assignment system that considers domain expertise, availability, and workload | [gitlab-roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) | Active | High - Core developer workflow improvement |
-| **GitLab Danger Files** | Standardized CI-based code review automation and policy enforcement | [gitlab-dangerfiles](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles) | Active | High - Demonstrates advanced merge request automation |
-| **Renovate Bot** | Automated dependency management across GitLab projects | [renovate-gitlab-bot](https://gitlab.com/gitlab-org/frontend/renovate-gitlab-bot) | Active | High - Multiple teams built similar solutions, clear product need |
-
-#### Test Health and Quality Management
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Flaky Tests Management** | RSpec report parsing from job artifacts, automated test behavior analysis, GitLab issue creation for test health tracking, and data pipeline to GCS/Snowflake | [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | High - Native test results concept missing from product |
-| **Slow Tests Management** | RSpec profiling and analysis with custom frontend/backend for test performance insights | [RSpec profiling stats](https://gitlab-org.gitlab.io/rspec_profiling_stats/), [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | Medium - Built but limited team adoption/reaction |
-
-#### Incident and Process Management
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Main Branch Broken Process** | Automated identification, incident management, response, and revert MR handling | [broken main branch workflow](/handbook/engineering/workflow/#broken-master) | Active | High - Critical workflow for maintaining stable main branches |
-
-#### Data and Analytics Infrastructure
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Data Pipelines** | Custom data processing pipelines feeding Snowflake dashboards and analytics | [test_tooling project](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling), various GCS buckets, [internal events](https://docs.gitlab.com/development/internal_analytics/internal_event_instrumentation/), [Snowflake SQL queries](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql), [alerting](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | Medium - Could be integrated directly in product |
 
 ## Dashboards
 
@@ -207,103 +179,3 @@ We use [an internal rotation](https://gitlab.com/gitlab-org/quality/analytics/in
 ### Automated Label Migration
 
 For details on label migration, see the [Handbook entry for creating label migration triage policy with GitLab Duo Workflow](https://handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide).
-
-### Our Data Needs
-
-Our team requires flexible and responsive data infrastructure to support **rapid experimentation** and **real-time monitoring**. This section outlines our current platform capabilities and decision-making framework for choosing the appropriate data platform.
-
-#### Current State Analysis
-
-| Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
-|-------------|-----------------|------------------|-----------|-------------------|-------------------|
-| **Data Latency** | < 30 minutes | Real-time incident detection, main branch broken monitoring | ❌ 12+ hours for GitLab.com data** | ❌ 12+ hours for GitLab.com data** | ✅ < 5 minutes |
-| **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
-| **Email/Slack Alerts** | Native integration | Automated incident response and monitoring | ❌ Not available (requires Tableau) | ❌ Not available | ✅ Native support |
-| **Flexible Data Sources** | Self-service addition | Quick iteration from idea to experiment | ❌ Data team required | ✅ MR review only | ✅ Self-service |
-| **Programmatic API** | Full API access | Automated data processing and integration | ⚠️ Some friction, high security requirements | ⚠️ Some friction, high security requirements | ✅ Full Ruby client |
-
-*Internal Events is a mechanism to push data to Snowflake through MR reviews rather than data team projects, but the resulting data still suffers from GitLab.com data availability delays and other limitations.
-
-**GitLab.com Data Limitations:** We can ingest data from a GCS bucket quite quickly, including real-time streaming if needed. For GitLab.com, we're constrained by the schedule of when data becomes available to us. More details are available in the [internal handbook](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/saas-gitlab-com/#slo-explaination).
-
-**TLDR:** We receive a snapshot replica twice per day and refresh our Data Platform (Snowflake) data accordingly. This explains the significant delay in data refreshment.
-
-**Project Siphon - Real-time Solution:** We're working on Change Data Capture (CDC) on Postgres to stream data directly to endpoints like Snowflake and ClickHouse. This project is currently in POC phase with 10 tables and will expand beyond that scope.
-
-#### Alternative Data Setup
-
-To address these GitLab.com data availability limitations, we've implemented and validated an alternative setup using:
-
-- **BigQuery** for data storage and querying with partitioned tables and 6-month retention
-- **Grafana** for visualization and alerting with official BigQuery plugin
-- **Ruby components** for data ingestion and programmatic API access
-- **Direct data ingestion** for real-time data feeds (bypassing GitLab.com snapshot dependency)
-
-**Proven Capabilities** (validated through CI cache analytics PoC):
-
-- ✅ **Near-real-time data**: <5 minutes vs GitLab.com snapshot-dependent delay
-- ✅ **Easy alerting**: Grafana dashboard with Slack alerts configured
-- ✅ **Programmatic API access**: Ruby BigQuery client working
-- ✅ **Data aggregation**: SQL analytics and time-series analysis functional
-- ✅ **Cost monitoring**: Built-in BigQuery cost estimation and tracking
-
-This setup enables faster iteration cycles and real-time monitoring capabilities by collecting data directly rather than waiting for GitLab.com snapshot availability.
-
-#### Data Platform Decision Framework
-
-Use this decision tree to determine the appropriate data platform for your use case:
-
-```mermaid
-flowchart TD
-    A[Data Platform Decision] --> B{Need near-real-time data?}
-
-    B -->|YES| C{Need alerting?}
-    B -->|NO| D{Data already in Snowflake?}
-
-    C -->|YES| E[BigQuery + Grafana]
-    C -->|NO| F[BigQuery + Grafana]
-
-    D -->|YES| G{Can accept GitLab.com snapshot delay?}
-    D -->|NO| H{Can accept GitLab.com snapshot delay?}
-
-    G -->|YES| I{Need alerting capabilities?}
-    G -->|NO| J[BigQuery + Grafana]
-
-    H -->|YES| K[Internal Events]
-    H -->|NO| L[BigQuery + Grafana]
-
-    I -->|YES| M[Grafana with Snowflake or BigQuery + Grafana]
-    I -->|NO| N[Snowflake or Internal Events]
-
-    style E fill:#e1f5fe
-    style F fill:#e1f5fe
-    style J fill:#e1f5fe
-    style L fill:#e1f5fe
-    style M fill:#fff3e0
-    style N fill:#e8f5e8
-    style K fill:#e8f5e8
-```
-
-**Legend:**
-
-- 🔵 Blue: BigQuery + Grafana (proven solution)
-- 🟡 Orange: Mixed approach (Snowflake + Grafana)
-- 🟢 Green: Snowflake only (when requirements align)
-
-#### Path to Consolidation
-
-If the GitLab.com data availability constraints are addressed, we should consolidate to a single platform to align with company standards and reduce maintenance overhead.
-
-**Current Improvement Initiatives:**
-
-| Requirement Gap | Initiative | Status | Link |
-|-----------------|------------|--------|------|
-| **GitLab.com Data Latency** | 🚀 **Project Siphon** - Change Data Capture (CDC) on Postgres to stream data directly to Snowflake and ClickHouse | 🔄 In Progress (POC with 10 tables, expanding scope) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
-| **Custom Data Latency** | ⚡ Increase ingestion frequency for non-GitLab.com data sources | 💡 Possible (GCS streaming already supported) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
-| **Self-service Access** | 🔓 Enable Snowflake access by default for all GitLab team members | 📝 Proposed | [Issue #22919](https://gitlab.com/gitlab-data/analytics/-/issues/22919) |
-| **Email/Slack Alerts** | 📊 Set up Snowflake as Grafana data source for alerting | 📝 Proposed | [GDK Issue #2795](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/2795#note_2653886570) |
-| **Programmatic API** | 🔑 Snowflake service accounts process | ✅ Available | [Handbook Process](https://internal.gitlab.com/handbook/enterprise-data/platform/snowflake/#snowflake-service-accounts-for-other-teams) |
-
-#### When to Reassess
-
-We should evaluate platform capabilities and reassess our data infrastructure decisions **once every quarter**, particularly monitoring the progress of Project Siphon's real-time data streaming capabilities.

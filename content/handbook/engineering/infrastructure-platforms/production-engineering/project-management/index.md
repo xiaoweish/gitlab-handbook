@@ -112,7 +112,7 @@ For an epic to be ready, the following information must be present on the epic:
 2. Participants (only required when in 'Next' section)
 3. Context - why are we working on this (problem, background)
 4. Goals or Impact - what do we expect this project to accomplish
-5. [Dependencies and Stakeholders](/handbook/people-group/directly-responsible-individuals/#dri-consulted-informed-dci) - who is relying on this work, who should be informed, who should be consulted
+5. [Dependencies and Stakeholders](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) - who is relying on this work, who should be informed, who should be consulted
 6. Phases of Delivery
 7. Project Management Arrangements - expectations of the DRI, EM and Participants, and specific status reporting requirements, if sub-epics or milestones are to be used
 8. Status block - should be the final heading in the description with the format `### Status yyyy-mm-dd`.

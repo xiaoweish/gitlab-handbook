@@ -11,7 +11,7 @@ In this lab, you will see how GitLab Duo can help with explaining and resolving 
 
 ## Task A. Explaining a Security Vulnerability
 
-1. Navigate to your GitLab Duo Principles Project.
+1. Navigate to your *Duo Demo* project.
 
 1. Select the `.gitlab-ci.yml` file.
 
@@ -126,4 +126,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the lab, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

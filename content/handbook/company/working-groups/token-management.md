@@ -33,7 +33,7 @@ The Token Management Working Group will deliver:
 
 - Publish the first iteration of an official token and secrets management policy that is based on the [Token Standard](https://gitlab.com/gitlab-com/gl-security/security-research/cryptographic-standards/-/blob/main/token-standard.md) previously created
   - Status: Complete
-  - Results: [GitLab Token Management Standard](/handbook/security/standards/token-management-standard/)
+  - Results: [GitLab Token Management Standard](/handbook/security/policies_and_standards/token-management-standard/)
 - Proposed fixes, with risk assessments, for each identified low effort high risk item
   - Status: Complete
   - Results: [Risk assessments](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/354) and [effort estimations](https://docs.google.com/spreadsheets/d/1selwO27d-Tk2KMlSy5ozY1DnHu7GmGxKO6o7axO7omc/edit#gid=0)
@@ -50,7 +50,6 @@ The retrospective for the Token Working Group was conducted on 2023-04-25 and de
 | Working Group Role              | Person                | Title                                                        |
 |---------------------------------|-----------------------|--------------------------------------------------------------|
 | Facilitator                     | James Ritchey        |  Sr. Manager, Product Security |
-| Member         | Joaquin Fuentes   | Director Security Operations           |
 | Member         | Valentine Mairet   | SIRT Manager           |
 | Member         | Philippe Lafoucrière    | Security Architect           |
 | Member         | Andrew Kelly    | AppSec Manager            |

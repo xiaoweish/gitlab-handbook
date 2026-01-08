@@ -12,7 +12,7 @@ In order to further encourage Cloud Licensing, the Strict Cloud Licensing projec
 
 ## Strict Cloud Licensing
 
-**Effective July 7, 2022:** Cloud Licensing will be enabled by default for all new and renewal customers, as detailed in the [Strict Cloud Licensing roll out plan](https://gitlab.com/gitlab-org/gitlab/-/issues/351682) (except OSS, EDU or Start-Up products). Customers will no longer have the ability to download a license file from the Customers Portal. In addition, Offline licenses will now be available to allow customers with air-gapped or offline instances to receive the benefits of Cloud Licensing. In order to receive a Legacy License or Offline License, customers will need to follow the below outlined process.
+Cloud Licensing is enabled by default for all new and renewal customers, as detailed in the [Strict Cloud Licensing roll out plan](https://gitlab.com/gitlab-org/gitlab/-/issues/351682) (except OSS, EDU or Start-Up products). Customers using Cloud Licensing cannot download a license file from the Customers Portal. Offline licenses are available so that customers with air-gapped or offline instances can still receive the benefits of Cloud Licensing. In order to receive a Legacy License or Offline License, customers will need to follow the process outlined below.
 
 ### Strict Cloud Licensing Process
 
@@ -27,18 +27,15 @@ graph TD;
   D --> E;
   A -->|Customer Ticket| F;
   F -->|Yes| G;
-  F -->|No| H
-  H -->|Yes| G;
-  H -->|No| I;
+  F -->|No| H;
   A{Is the ticket an internal<br>request or a customer ticket?}
-  B{Has approval been granted<br>for the exception?}
+  B{Has approval been granted<br>for the exemption?}
   C(Support uses<br>Support::L&R::Strict Cloud Licensing Sales Exemption Guidance<br>macro)
-  D(Sales has gotten exemption<br>approval)
+  D(Sales has obtained exemption<br>approval)
   E(Support generates legacy<br>license and replies on ticket<br>letting requester know)
-  F{Did the user purchase/renew<br>before July 2022?}
+  F{"Did they always purchase web direct?<br>🔗 See FAQ 4"}
   G(Support uses<br>Support::L&R::Strict Cloud Licensing - Legacy license generated<br>macro)
-  H{"Did they always purchase web direct?<br>🔗 See FAQ 4"}
-  I(Support uses<br>Support::L&R::Strict Cloud Licensing - contact sales<br>macro)
+  H(Support uses<br>Support::L&R::Strict Cloud Licensing - contact sales<br>macro)
 ```
 
 ## Cloud Licensing Exemptions
@@ -47,15 +44,25 @@ graph TD;
 
 Customers who cannot activate with Cloud Licensing will need to obtain either an Offline Cloud License or a Legacy License. If this process is handled correctly at time of sale, no Support involvement is required.
 
-By default, the `TurnOnCloudLicensing__c` flag in SFDC will be set to `Yes` on every quote during the sales cycle. If the Sales Rep wants to opt the customer out, they should update the quote field `[Cloud Lic] Add Cloud Licensing Opt Out` to either `Legacy License File` or `Offline License`. This in turn updates the value of `TurnOnCloudLicensing` to `No` or `Offline` respectively. Once the quote is submitted, Sales VP approval is required via the standard SFDC approval process. Once approved, the quote is synced to Zuora, which in turn creates and activates the subscription. In this scenario, the customer will receive their activation email with their license file attached and will also have the ability to download the license file from the [GitLab Customers portal](https://customers.gitlab.com/customers/sign_in).
+By default, the `TurnOnCloudLicensing__c` flag in Salesforce will be set to `Yes` on every quote during the sales cycle. If the Sales Rep wants to opt the customer out, they should update the quote field `[Cloud Lic] Add Cloud Licensing Opt Out` to either `Legacy License File` or `Offline License`. This in turn updates the value of `TurnOnCloudLicensing` to `No` or `Offline` respectively. Once the quote is submitted, Sales VP approval is required via the standard Salesforce approval process. Once approved, the quote is synced to Zuora, which in turn creates and activates the subscription. In this scenario, the customer will receive their activation email with their license file attached and will also have the ability to download the license file from the [GitLab Customers portal](https://customers.gitlab.com/customers/sign_in).
 
 ### Post-Sale Exemptions (Support)
 
-The Pre-Sale Exemption process is intended to be the **only means** of opt out, and should be used for all customers. However, there may be times where the account manager missed the opt-out during the sale, and the customer has now incorrectly received a Cloud License activation code they cannot use.
+The Pre-Sale Exemption process is intended to be the **only means** of opt out, and should be used for all customers. However, there may be times when the account manager missed the opt-out during the sale, and the customer then received a Cloud License activation code that they will be unable to use.
 
-If a customer requires a Legacy License or an Offline License **post-sale**, the sales account manager must obtain Sales VP approval for a Cloud Licensing exemption. When approval is obtained and documented in SFDC **for each opportunity**, the account manager must then open a [Support Internal Request](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) **for each opportunity**. On the form, select either `GitLab Support Internal Request for Global customers` or `GitLab Support Internal Request for US Federal customers` and then `Self-Managed License Related (for paid customers only)` > `Cloud Licensing exemption`. Full instructions for the account manager [can be found in Highspot](https://gitlab.highspot.com/items/629a82af9092e7ac989947ca?lfrm=srp.0) (visible to Sales team only).
+If a customer requires a Legacy License or an Offline License **post-sale**, the sales account manager must obtain Sales VP approval for a Cloud Licensing Exemption (CLE). When approval is obtained and documented in Salesforce **for each opportunity**, the account manager must then open a Support Internal Request
+**for each opportunity** by:
 
-If the customer's subscription or trial/temp license has expired, and they require access during the approval process, the account manager must [open an Internal Request with Support](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Use either the **GitLab Support Internal Requests for Global customers** or **GitLab Support Internal Requests for Federal customers** request option and then select **Extend an (almost) expired subscription** in the **Self Managed** section. The support engineer should [provide the customer with a trial license](/handbook/support/license-and-renewals/workflows/self-managed/trials/) until post-sales opt-out approval is received and handled in the related Internal Request.
+1. Signing on to the appropriate Zendesk instance:
+   1. Global Support: [Zendesk Global](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)
+   1. US Gov Support: [Zendesk US Gov](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826474429588)
+1. At the prompt labeled "What category of request?*":
+   1. Selecting the sub-menu named "Self-Managed License Related (for paid customers only)"
+   1. In that sub-menu, selecting "Cloud Licensing exemption"
+
+Full instructions for the account manager [can be found in Highspot](https://gitlab.highspot.com/items/629a82af9092e7ac989947ca?lfrm=srp.0) (visible to Sales team only).
+
+If the customer's subscription or trial/temp license has expired, and they require access during the approval process, the account manager must open a separate Support Internal Request, following the same steps as described above **except** for the sub-menu selection, which should be **Extend an (almost) expired subscription**. The support engineer should [provide the customer with a trial license](/handbook/support/license-and-renewals/workflows/self-managed/trials/) until post-sales opt-out approval is received and handled in the related Internal Request.
 
 #### How to process a Cloud Licensing exemption internal request
 
@@ -153,7 +160,7 @@ Check the `Created By` value of either (1) the invoices for the specific purchas
 - Web direct: If it is the **Fulfillment API User** (`svc_zuora_fulfillment_int@gitlab.com` or `ruben_APIproduction@gitlab.com`).
 - Not web direct: If it either the **SalesForce API User** (`svc_ZuoraSFDC_integration@gitlab.com`) or a GitLab team member's email (mostly it would be a Billing team member).
 
-"New Business" web direct purchase opportunities in SFDC will often be created as `ACCOUNT-NAME - Web Direct`.  The **Initial Source** field will also be filled as "Web Direct".
+"New Business" web direct purchase opportunities in Salesforce will often be created as `ACCOUNT-NAME - Web Direct`.  The **Initial Source** field will also be filled as "Web Direct".
 
 - **Note:** A sales-assisted renewal or add-on may still reflect **Initial Source** as "web direct", so you can further confirm:
 

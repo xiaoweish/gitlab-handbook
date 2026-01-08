@@ -38,7 +38,7 @@ You will play a critical role in the success of Professional Services engagement
 - Responsible for leading technical discovery sessions with customers, partners and GitLab PSEs to understand their business goals, technical constraints and requirements
 - Work closely with the customer project team (specifically the Project Manager) to ensure accurate task-level articulation of the work required
 - Stay up to date on new features, and fixes within the monthly GitLab product releases and disseminate key information to the PSE team
-- Provide deep technical guidance and advise, both internally and externally, for a broad spectrum of technologies associated with the Gitlab product and it's environments
+- Provide deep technical guidance and advise, both internally and externally, for a broad spectrum of technologies associated with the GitLab product and it's environments
 
 #### Requirements
 

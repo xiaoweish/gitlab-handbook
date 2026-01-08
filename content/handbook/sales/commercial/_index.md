@@ -122,7 +122,7 @@ For a complete list of our Give Back Projects and other Onboarding assignments o
 
 ### Paid Time Off (PTO) and Results
 
-We have found following steps beneficial to make the process of time off easy for Sales and keep business continuity.  This does not serve as a replacement to the company wide [Guide to Paid Time Off](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) or add process for [Sick Time Policy](/handbook/people-group/paid-time-off/#sick-time---taking-and-reporting). This is the expanded approach to preparing yourself and the team for time off planned specific to the group.
+We have found following steps beneficial to make the process of time off easy for Sales and keep business continuity.  This does not serve as a replacement to the company wide [Guide to Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) or add process for [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/). This is the expanded approach to preparing yourself and the team for time off planned specific to the group.
 
 - [ ] Inform Manager as in the GitLab team members guide to time off
 - [ ] Ask a regional team member for coverage and share planned time off
@@ -673,7 +673,7 @@ The New Logo Team is a specialized sales team within GitLab’s High Velocity Sa
 After the first transaction is closed by the New Logo team, the New Logo AEs are responsible to kickstart the handover process. Below are the responsibilities of the New Logo team and the Mid-Market Key Account Named team.
 
 **When to Pass an Account Mid-Market or Enterprise**
-New Logo AEs will own an account until an account becomes a paid customer. Once this happens, the account will graduate into their respective segment (SMB, MM, or ENT). 
+New Logo AEs will own an account until an account becomes a paid customer. Once this happens, the account will graduate into their respective segment (SMB, MM, or ENT).
 
 ### Handover Process
 

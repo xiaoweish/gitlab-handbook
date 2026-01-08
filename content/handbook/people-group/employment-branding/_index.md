@@ -8,9 +8,9 @@ twitter_image: '/images/tweets/all-remote.jpg'
 
 At GitLab, our mission is simple: to enable everyone to contribute to and co-create the software that powers our world. Our platform doesn’t just bring people together—it unites teams and organizations, breaking down barriers and redefining what’s possible in software development.
 
-As GitLab grows, our Talent Brand team ensures our external reputation as an employer aligns with our internal culture giving candidates a transparent view into what it’s like to be a part of our team. 
+As GitLab grows, our Talent Brand team ensures our external reputation as an employer aligns with our internal culture giving candidates a transparent view into what it’s like to be a part of our team.
 
-We partner across the organization to define our employer value proposition, build strong talent pipelines, and support Talent Acquisition in attracting values-aligned candidates. 
+We partner across the organization to define our employer value proposition, build strong talent pipelines, and support Talent Acquisition in attracting values-aligned candidates.
 
 Through strategic branding and storytelling, we position GitLab as the place to grow, innovate, and co-create the future.
 
@@ -171,7 +171,7 @@ As an engaged employer with Glassdoor, we're able to customize the branded conte
 
 ##### Responding to Glassdoor reviews
 
-The Talent Brand Manager keeps track of new company reviews and escalates them as needed for an external response and internal action. [Here's our process](/handbook/people-group/employment-branding/glassdoor-escalation/) for tracking and escalating reviews.
+The Talent Brand Manager keeps track of new company reviews and escalates them as needed for an external response and internal action. [Here's our process](/handbook/people-group/employment-branding/) for tracking and escalating reviews.
 
 ##### Profile updates on Glassdoor
 
@@ -207,7 +207,7 @@ Check out the content library for a [list of the latest awards and recognition](
 
 ### How we apply for employer and workplace awards
 
-We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/awards-process/).
+We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/).
 
 These awards are important to GitLab's talent brand beacuse they raise awareness for why GitLab is such a unqiue place to work.
 

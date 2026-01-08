@@ -122,8 +122,7 @@ This version has some major updates like:
 - There were some minor changes that can be viewed [here](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation/-/issues/167)
 - We updated the nuxt.config.js in the BE repository. The line `be-navigation/dist/be-navigation.css` has been changed to `be-navigation/dist/style.css`.
 - When running this new version of the Navigation repo, we encountered an issue with the `dist` folder not updating its content if the user already had an older version of the repo installed. To fix this, you need to delete the 'dist' folder and run 'yarn' again
-- From this version onward, we **will no longer support the nav project in the www-repo anymore.** This means that www-gitlab-com **must stay pinned to major version 4**. You will need to move your page over to [Buyer Experience by opening an issue](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new#) if having the most up-to-date navigation is a concern for your content.
-- In the `Buyer Experience` repository the nav updates will follow the current instructions.
+- From this version onward, we **will no longer support the nav project in the www-repo anymore.** This means that www-gitlab-com **must stay pinned to major version 4**. You will need to move your page over to [about.gitlab.com by opening an issue](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/new?type=ISSUE) if having the most up-to-date navigation is a concern for your content.
 
 ## How to update the navigation on the www-gitlab-com repository
 

@@ -1,7 +1,12 @@
 ---
 title: "GCF Security Control Lifecycle"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 ## Process Overview
 

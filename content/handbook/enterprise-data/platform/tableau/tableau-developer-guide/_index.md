@@ -5,7 +5,7 @@ description: "GitLab's Tableau Developer guide"
 ## Quick Links
 
 - [Tips and Tricks](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/tips-and-tricks-for-developers/)
-- [Tableau Style Guide](handbook.gitlab.com/handbook/enterprise-data/platform/tableau/tableau-developer-guide/tableau-style-guide/)
+- [Tableau Style Guide](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/tableau-style-guide/)
 
 ## Data Source Types in Tableau
 
@@ -179,7 +179,7 @@ This indicates that the connection is looking for a column that does not exist/ 
 
 ## Embedding in the Handbook
 
-[GitLab Tableau](https://10az.online.tableau.com/#/site/gitlab) (internal site only) charts and dashboards can be embedded in the GitLab Handbook to share visual content with teams on documentation pages. 
+[GitLab Tableau](https://10az.online.tableau.com/#/site/gitlab) (internal site only) charts and dashboards can be embedded in the GitLab Handbook to share visual content with teams on documentation pages.
 
 **Important:** Users must have a Tableau license to view embedded content. Dashboards will not load for users without proper licensing.
 

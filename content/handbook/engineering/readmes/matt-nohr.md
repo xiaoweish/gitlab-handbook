@@ -1,16 +1,16 @@
 ---
 title: "Matt Nohr's README"
-description: "Personal readme page for Matt Nohr, Engineering Manager, Code Creation, GitLab"
-job: "Engineering Manager, Code Creation"
+description: "Personal readme page for Matt Nohr, Engineering Manager, AI Engineering, GitLab"
+job: "Engineering Manager, AI Engineering"
 ---
 
 ## Matt Nohr's README
 
-I'm an Engineering Manager at GitLab for the [Code Creation](/handbook/engineering/ai/code-creation/) team.
+I'm an Engineering Manager at GitLab for the [AI Coding](/handbook/engineering/ai/ai-coding/) and [Context Systems](/handbook/engineering/ai/ai-coding/) teams.
 
 I've previously worked on these teams at GitLab:
 
-- Create:Code Creation
+- AI Engineering:Code Creation
 - Ecosystem
 - Create:Editor
 - Create:Knowledge

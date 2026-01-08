@@ -10,7 +10,7 @@ This workflow details how to use the CustomersDot Admin Support Tools for L&R re
 
 The CustomersDot Admin Support Tools implementation is tracked in this [epic](https://gitlab.com/groups/gitlab-org/-/epics/6828).
 
-## Where the tool is located 
+## Where the tool is located
 
 The CustomersDot Admin Support Tools can be found by logging into https://customers.gitlab.com/admin. Then scroll down to the **Support** section in the left panel.
 
@@ -18,7 +18,7 @@ In the **Support** section you will have the following tools to select from:
 
 ### Namespace Controls (SaaS)
 
-There are different tabs for namespace control. 
+There are different tabs for namespace control.
 
 > **Important**: Please double check and take note of the Additional computes minutes and Storage **BEFORE** and **AFTER** making the change.
 
@@ -47,7 +47,7 @@ For example, to add 1000 units to namespace with a total of 6000 Additional Comp
 Remove the restrictions for using compute minutes for groups who are part of a sales assisted trial. This should not be confused with [credit card validation when creating a GitLab.com account](/handbook/support/workflows/reinstating-blocked-accounts/#accounts-unable-to-verify-with-a-credit-card-andor-phone-number). To remove the restriction, we add 10 additional compute minutes to the namespace if the namespace does not have any of the additional compute minutes.
 
 - **Namespace ID/Path**: The customer namespace path as it appears in the URL or its ID.
-- **New minutes total**: 
+- **New minutes total**:
   - Check the current "Additional Units" value.
   - If the "Additional Units" is 0 or does not exist, set the value to 10.
   - If there is already "Additional Units", there is no need to update the "Additional Units". If in doubt, ask in slack for further guidance.
@@ -125,9 +125,9 @@ This tool is applicable when a namespace already has a Premium or Ultimate plan 
 
 #### Update or Cancel a Trial
 
-Search for the specific trial or the namespace. 
+Search for the specific trial or the namespace.
 
-##### Update 
+##### Update
 
 Select the **Edit** ![icon](https://gitlab.com/gitlab-org/gitlab-svgs/-/raw/main/sprite_icons/pencil.svg)
 
@@ -164,5 +164,5 @@ Unlinks the GitLab.com account that is tied to the CustomersDot account provided
 - View the CustomersDot account
 - Click on `Unlink GitLab User` tab
 - Verify the GitLab.com account information is correct
-- Provide the Zendesk ticket link where the request is made 
+- Provide the Zendesk ticket link where the request is made
 - Click `Confirm`

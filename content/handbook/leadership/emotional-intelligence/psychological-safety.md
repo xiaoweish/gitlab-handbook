@@ -73,20 +73,6 @@ It is important to enable a human-to-human approach and realize the other party 
 - This person wants to feel respected, appreciated, and competent, just like me.
 - This person wishes for peace, joy, and happiness, just like me.
 
-## Psychological Safety Learning & Development
-
-{{% alert %}}
-[Psychological Safety Short Course](/handbook/leadership/emotional-intelligence/psychological-safety-short-course/)
-{.h4}
-{{% /alert %}}
-
-If you want to learn more about how you can impact psychological safety, you can take the Psychological Safety Short Course which takes approximately 30-45mins. This will guide you things that impact psychological safety, how you can cultivate psychological safety as well as run through scenarios to reaffirm your learning.
-
-You can:
-
-- Access the [Psychological Safety Short Course here](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection).
-- Read the [content of the course here](/handbook/leadership/emotional-intelligence/psychological-safety-short-course/).
-
 ## Live Learning Session
 
 During Week 3 of our Manager Challenge Pilot, we had a course covering Building an Inclusive & Belonging Environment. The [slide deck](https://docs.google.com/presentation/d/1eBr33VeYePGck9K5Q5WGqrhqKmKT8zLgkO3kNNRCew0/edit?usp=sharing) and [meeting agenda](https://docs.google.com/document/d/13BofXLCDC2fafHlYij7sZetBidB2cycuz1BeJSSDsMo/edit?usp=sharing) follow along with the session.
@@ -94,14 +80,6 @@ During Week 3 of our Manager Challenge Pilot, we had a course covering Building 
 A recording of the second of two sessions can be found here:
 
 {{< youtube "pdB-WWeXNjg" >}}
-
-## One Week Challenge
-
-We rolled out a One week challenge in November 2020. All details relating to the challenge can be found here on this page.
-
-The [One Week Challenge](/handbook/people-group/learning-and-development/#gitlab-mini-and-extended-challenges) is a blended learning approach that incorporates self-paced daily challenges and live learning sessions to build knowledge and skills around Psychological Safety.
-
-The challenge was organized in [an Epic](https://gitlab.com/groups/gitlab-com/people-group/learning-development/-/epics/19). Each day of the challenge was an issue within the epic with specific tasks for each day. Participation was tracked based on engagement in the issues, attending and participating in one of the live learning sessions, and completing the self reflection and evaluation forms.
 
 ### Program Overview
 

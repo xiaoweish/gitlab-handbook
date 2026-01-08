@@ -71,7 +71,11 @@ Product Designers need to assess how their work impacts other parts of the produ
 
 ### Designing with AI
 
-When designing AI solutions, Product Designers need to approach the process thoughtfully to ensure that the technology enhances the user experience and meets strategic objectives. Follow this guide to support your work: [Designing with AI: A Guide for Product Designers](/handbook/product/ux/product-designer/ai-design.md)
+To **design AI solutions** thoughtfully, follow the [AI design guide](/handbook/product/ux/product-designer/ai-design.md).
+It helps you ensure that the technology enhances the user experience and meets strategic objectives.
+
+For how you should **use AI in your design work**, see [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/).
+Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper.
 
 ### Designing with modes
 

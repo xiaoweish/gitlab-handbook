@@ -1,7 +1,6 @@
 ---
 title: Secret Detection Group
 description: "The Secret Detection group protects you against leaking credentials, tokens, or other secrets on GitLab."
-layout: single
 ---
 
 ## Secret Detection

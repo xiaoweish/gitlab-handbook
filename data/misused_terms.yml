@@ -480,7 +480,7 @@
   - PII
   use_instead:
   - Personal Data
-  reason: PII is not the term used in most privacy laws and by definition PII is more narrow that what is legislated under global privacy laws. Personal Data is described in [in the Privacy Handbook](https://handbook.gitlab.com/handbook/legal/privacy/#privacy-terms) and [the GitLab Data Classification Levels](https://handbook.gitlab.com/handbook/security/standards/data-classification-standard.html).
+  reason: PII is not the term used in most privacy laws and by definition PII is more narrow that what is legislated under global privacy laws. Personal Data is described in [in the Privacy Handbook](https://handbook.gitlab.com/handbook/legal/privacy/#privacy-terms) and [the GitLab Data Classification Levels](https://handbook.gitlab.com/handbook/security/policies_and_standards/data-classification-standard/).
   exclude_from_exports: false
 
 - avoid:
@@ -497,4 +497,15 @@
   use_instead:
   - The more specific consumption building block from the [Internal Pricing Handbook](https://internal.gitlab.com/handbook/product/pricing/glossary-of-terms-and-resources/consumption-pricing/#core-consumption-building-blocks)
   reason: Consumption can be defined in multiple ways, and when discussing a particular pricing strategy or product it's important to be specific.
+  exclude_from_exports: false
+
+- avoid:
+  - dark pattern
+  use_instead:
+  - deceptive pattern
+  - inaccessible pattern
+  - confusing pattern
+  - discriminatory pattern
+  - exclusionary pattern
+  reason: The phrase is meant to refer to a design pattern that causes a problem for users. Dark is used to mean bad which can unintentionaly reinforce the idea that dark is associated with negative or undesirable traits. More descriptive terms are better in general and help people understand more about the specific problem encountered.
   exclude_from_exports: false

@@ -36,10 +36,10 @@ graph LR
 
 click Aid1 "/handbook/people-group/talent-assessment"
 click Bid1 "/handbook/company/structure/"
-click Did1 "[360-feedback](/handbook/people-group/360-feedback/)"
+click Did1 "/handbook/people-group/360-feedback/"
 click Eid1 "/handbook/people-group/talent-assessment"
 click Fid1 "/handbook/hiring/"
-click Gid1 "[1-1](/handbook/leadership/1-1/#career-development-discussion-at-the-1-1)"
+click Gid1 "/handbook/leadership/1-1/#career-development-discussion-at-the-1-1"
 click Hid1 "/handbook/people-group/learning-and-development/career-development#internal-resources"
 
 classDef classA fill:#dcf3f5, stroke:#20757d

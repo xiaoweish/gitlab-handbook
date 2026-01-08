@@ -20,8 +20,8 @@ If your requirements are not currently supported by Runway, or on the [Runway ro
 
 ## Severity levels for different product maturity
 
-1. Incidents for Experimental and Beta features are assigned as [Severity 4](/handbook/engineering/infrastructure/incident-management/#incident-severity)
-1. Incidents for Generally Available features are assigned according to the [incident severity table](/handbook/engineering/infrastructure/incident-management/#incident-severity) listed on the Incident Management page.
+1. Incidents for Experimental and Beta features are assigned as [Severity 4](/handbook/engineering/infrastructure-platforms/incident-management/#incident-severity)
+1. Incidents for Generally Available features are assigned according to the [incident severity table](/handbook/engineering/infrastructure-platforms/incident-management/#incident-severity) listed on the Incident Management page.
 
 ## How to expedite features to General Availability
 

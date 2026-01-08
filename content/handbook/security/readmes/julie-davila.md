@@ -1,5 +1,4 @@
 ---
-layout: markdown_page
 title: "Julie Davila's README"
 ---
 

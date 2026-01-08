@@ -6,7 +6,7 @@ description: >-
 
 ## Surface accessibility issues on about.gitlab.com
 
-[Open an issue to the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new) and add the `dex-category::accessibility` label.
+[Open an issue to the marketing site repository](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/new?type=ISSUE) and add the `dex-category::accessibility` label.
 
 ## Resolving Accesibility issues
 

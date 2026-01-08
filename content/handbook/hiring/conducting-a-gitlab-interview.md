@@ -8,7 +8,7 @@ Interviewing can be challenging for both parties involved. In a relatively short
 
 ## Interviewer Training Requirements
 
-New internal interviewers must complete the [interviewer training module in Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/interviewer-training), or as a part of the [Becoming a GitLab Manager issue template](https://gitlab.com/gitlab-com/people-group/Training/-/blob/master/.gitlab/issue_templates/becoming-a-gitlab-manager.md).
+New internal interviewers must complete the [interviewer training module in Level Up](https://levelup.csod.com/samldefault.aspx?ouid=1&returnUrl=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253d5c9f6b01-8189-418a-bb52-30b2c6d42b96), or as a part of the [Becoming a GitLab Manager issue template](https://gitlab.com/gitlab-com/people-group/Training/-/blob/master/.gitlab/issue_templates/becoming-a-gitlab-manager.md).
 
 It is typically expected for new hires to focus on and complete their onboarding for at least two weeks before being part of an interview team. There may be extenuating circumstances where a team member needs to participate in interviewing sooner than this, but they should always complete the interviewing training module in LevelUp and discuss the role thoroughly with their manager and the recruiter prior to being on an interview team.
 
@@ -41,7 +41,7 @@ All feedback should be recorded in Greenhouse and/or discussed live with the hir
 
 - Make sure you know our latest headcount, notable awards, messaging, and other facts about working at GitLab. Take a look at these talent brand resources to help guide your conversation with candidates.
 
-Learn more about pre-interviewing preparation in the Interviewer Training Module in [Level Up](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/interviewer-training).
+Learn more about pre-interviewing preparation in the Interviewer Training Module in [Level Up](https://levelup.csod.com/samldefault.aspx?ouid=1&returnUrl=%252fDeepLink%252fProcessRedirect.aspx%253fmodule%253dlodetails%2526lo%253d5c9f6b01-8189-418a-bb52-30b2c6d42b96).
 
 ## During the Interview
 

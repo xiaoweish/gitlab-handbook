@@ -168,7 +168,7 @@ Some common examples include:
 Although filtering as a concept is still under [heavy UX exploration](https://gitlab.com/gitlab-org/gitlab/-/issues/521751), its basic implementation
 is supported and consumers of the framework can make use of filter slots within the [dashboard layout](#dashboard-layout) and [panel](#panels) components.
 While the framework provides slots to place filters in, it is up to the engineer to make sure that filters and their state changes are applied to the
-applicable panels and visualizations. 
+applicable panels and visualizations.
 
 There are two types and levels of filters:
 

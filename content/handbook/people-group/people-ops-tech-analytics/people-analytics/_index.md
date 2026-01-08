@@ -38,6 +38,7 @@ People Analytics uses data-driven insights to improve talent decisions and workf
 - [People Data Governance](/handbook/people-group/people-ops-tech-analytics/people-analytics/data-governance/) - Data quality and compliance
 - [People Analytics Tableau Dashboard Overview](/handbook/people-group/people-ops-tech-analytics/people-analytics/people-tableau/) - Common dashboards and usage
 - [People Analytics Survey Support](/handbook/people-group/people-ops-tech-analytics/people-analytics/survey-support/) - Culture Amp survey administration
+- [People Analytics Office Hours](/handbook/people-group/people-ops-tech-analytics/people-analytics/office-hours/) - Ways to collaborate and ask questions
 
 ### External Resources
 

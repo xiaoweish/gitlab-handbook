@@ -84,7 +84,7 @@ services as GitLab grows.
 
 ## High-Level Proposal
 
-A organization move can be broken down into five distinct high-level phases:
+A organization move can be broken down into six distinct high-level phases:
 
 1. **Continuously replicate an organization's non-PostgreSQL data from the source cell to the target cell.**
 
@@ -148,6 +148,12 @@ A organization move can be broken down into five distinct high-level phases:
     1. Delete organization's stale data from the targer cell:
 
         1. Remove all data from the Geo tracking database.
+
+1. **Rollback.**
+
+    1. If the switchover has not yet started, then rollback is simpler - we simply cancel the migration process.
+
+    1. If the switchover has occurred, we will need to rollback by starting the migration process in the reverse direction.  
 
 ## Implementation Roadmap
 
@@ -341,6 +347,8 @@ This approach repurposes existing Geo replication infrastructure to handle organ
 Unfortunately we must disable Geo configuration in Protocells. Then we can more easily configure the Protocell to act as a secondary Geo site without designing cascading replication or resolving Geo/Organization Migration conflicts. But this tradeoff is acceptable because legacy GitLab.com does not have Geo as a disaster recovery option.
 
 This approach is aligned with the [Long-term vision](#long-term-vision), unlike the [Fully manual migration process](#fully-manual-migration-process). Therefore if it can be achieved in time, it is more efficient overall.
+
+Geo does not support bi-directional replication, which means that we cannot setup the legacy cell as both a Geo primary and a Geo secondary. So this option requires pausing forward migrations when rolling back some organizations.
 
 ```mermaid
 sequenceDiagram

@@ -3,9 +3,9 @@ title: "Sponsorship Program Guide"
 description: "The process for Sponsorship Programs at GitLab"
 ---
 
-Please note that this webpage is no longer actively updated, 
+Please note that this webpage is no longer actively updated,
 as the associated program is currently on hold.
- 
+
 ## Sponsorship vs Mentorship
 
 ### Sponsorship

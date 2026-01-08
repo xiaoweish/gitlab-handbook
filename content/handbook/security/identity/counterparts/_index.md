@@ -93,57 +93,35 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
   handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/reliability/general.html'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues'
 - infra_scalability_leader:
-  team_name: 'Scalability Leadership'
+  team_name: 'Production Engineering Leadership'
   responsibilities:
     - TODO
   manager: rnienaber
   counterparts:
     - rnienaber
   gitlab_saas_tag: '@rnienaber'
-  slack_channel: '#g_scalability'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/scalability/'
-  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues'
+  slack_channel: '##s_production_engineering'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/'
+  issue_tracker: 'https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1443'
 - infra_observability:
-  team_name: 'Scalability Observability'
+  team_name: 'Observability'
   responsibilities:
     - TODO
   manager: 'lmcandrew'
   counterpart: 'lmcandrew'
   gitlab_saas_tag: '@lmcandrew'
-  slack_channel: '#g_scalability'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/scalability/'
-  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues'
-- infra_practices:
-  team_name: 'Scalability Practices'
+  slack_channel: '#g_observability'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/observability/'
+  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues'
+- infra_delivery_release_and_deploy:
+  team_name: 'Delivery::Release and Deploy Team'
   responsibilities:
-    - TODO
-  manager: kwanyangu
-  counterparts:
-    - kwanyangu
-  gitlab_saas_tag: '@kwanyangu'
-  slack_channel: '#g_scalability'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/scalability/'
-  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues'
-- infra_deployment:
-  team_name: 'Delivery Deployment System'
-  responsibilities:
-    - TODO
+    - Coordination of Monthly and Patch Releasese, Deploys to GitLab.com
   manager: dsmith
   counterparts:
     - dsmith
   gitlab_saas_tag: '@dawsmith'
-  slack_channel: '#g_delivery'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/delivery/'
-  issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues'
-- infra_orchestration:
-  team_name: 'Delivery Release Orchestration'
-  responsibilities:
-    - TODO
-  manager: mbursi
-  counterpart:
-    - mbursi
-  gitlab_saas_tag: '@mbursi'
-  slack_channel: '#g_delivery'
+  slack_channel: '#g_release_and_deploy'
   handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/team/delivery/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues'
 - infra_dedicated_general:
@@ -197,7 +175,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
   counterpart: aromaniello
   gitlab_saas_tag: '@ajrom'
   slack_channel: '#people-connect|#peopleops-eng'
-  handbook_page: 'https://handbook.gitlab.com/handbook/people-group/engineering/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/people-group/'
   issue_tracker: 'https://gitlab.com/gitlab-com/people-group/peopleops-eng/people-group-engineering/-/issues'
 - sec_compliance_commercial:
   team_name: 'Security Compliance (Commercial)'

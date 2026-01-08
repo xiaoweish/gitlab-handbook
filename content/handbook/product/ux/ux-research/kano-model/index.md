@@ -170,5 +170,5 @@ Taking the quantitative and qualitative approach will result in a more complete 
 
 - [Monitoring feature prioritization](https://gitlab.com/gitlab-org/ux-research/-/merge_requests/28)
 - [CI feature prioritization](https://gitlab.com/gitlab-org/ux-research/-/issues/1027)
-- [Threat insights feature prioritization](https://gitlab.com/gitlab-org/ux-research/-/issues/1295)
+- [Security Insights feature prioritization](https://gitlab.com/gitlab-org/ux-research/-/issues/1295)
 - [GitLab Plus feature prioritization](https://gitlab.com/gitlab-org/ux-research/-/issues/1128)

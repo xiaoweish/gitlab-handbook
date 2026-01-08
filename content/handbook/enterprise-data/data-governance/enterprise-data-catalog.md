@@ -1,5 +1,4 @@
 ---
-layout: handbook-page-toc
 title: "Enterprise Data Catalog"
 description: "Information about GitLab's Enterprise Data Catalog powered by Atlan"
 ---

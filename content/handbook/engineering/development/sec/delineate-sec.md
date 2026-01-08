@@ -1,7 +1,9 @@
 ---
-title: Secure / Govern sub-department delineation
-description: "Definition of what engineering group is responsible for features in the Secure and Govern stages of the GitLab product"
+title: Sec sub-department delineation
+description: "Definition of what engineering group is responsible for features in the AST and SRM stages of the GitLab product"
 ---
+
+{{<devops-diagram "Application Security Testing"  "Security Risk Management">}}
 
 ## Why does this page exist?
 

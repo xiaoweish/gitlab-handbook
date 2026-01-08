@@ -24,22 +24,22 @@ The parent google group of the CRO org is sales-all. Several child groups fall w
 | Group Name | Group Level/Access | Description |
 | ------ | ------ | ------ |
 | cs.managers | leadership | All managers+ in the Customer Success and Renewal Management orgs |
-| timtams | team | All CSM/A/E team members | 
-| cs-renewals | team | All Renewal Management team members | 
-| digitalsuccess | team | All Digital Success team members | 
+| timtams | team | All CSM/A/E team members |
+| cs-renewals | team | All Renewal Management team members |
+| digitalsuccess | team | All Digital Success team members |
 
 **Sales**
 
 | Group Name | Group Level/Access | Description |
 | ------ | ------ | ------ |
-| sales-amer-comm | team, AVPs/RDs/AEs only | All team members in the AMER Commercial team | 
+| sales-amer-comm | team, AVPs/RDs/AEs only | All team members in the AMER Commercial team |
 | sales-amer-east | team, AVPs/RDs/AEs only | All team members in the AMER East team |
 | sales-amer-finserv | team, AVPs/RDs/AEs only | All team members in the AMER Financial Services team |
 | sales-amer-pubsec | team, AVPs/RDs/AEs only | All team members in the AMER Public Sector team |
 | sales-pubsec, public-sector | team, AVPs/RDs/AEs and cross-functional team members | Team members supporting AMER Public Sector |
 | emea-sales-leadership | leadership |  All leaders in cross-functional GTM teams supporting the EMEA region |
 | sales-emea | team | All cross-functional GTM team members supporting the EMEA region |
-| apj-gtm-leaders | leadership | All leaders in cross-functional GTM teams supporting the APJ region | 
+| apj-gtm-leaders | leadership | All leaders in cross-functional GTM teams supporting the APJ region |
 | apj-gtm-org | team | All cross-functional GTM team members supporting the APJ region |
 
 **High Velocity Sales**
@@ -52,8 +52,8 @@ The parent google group of the CRO org is sales-all. Several child groups fall w
 
 | Group Name | Group Level/Access | Description |
 | ------ | ------ | ------ |
-| rsoe-leaders | leadership | All direct reports to the VP of RSO | 
-| rsoe-extendedlt | leadership | All managers+ in the RSO org| 
+| rsoe-leaders | leadership | All direct reports to the VP of RSO |
+| rsoe-extendedlt | leadership | All managers+ in the RSO org|
 | rsoe-team | team | Members of the Revenue Strategy & Operations (RSO) team |
 | sales-ops | team | Members of the Sales Operations team |
 
@@ -67,14 +67,14 @@ The parent google group of the CRO org is sales-all. Several child groups fall w
 
 | Group Name | Group Level/Access | Description |
 | ------ | ------ | ------ |
-| services | team | All team members in the Professional Services org | 
+| services | team | All team members in the Professional Services org |
 
 **Global Ecosystems**
 
 | Group Name | Group Level/Access | Description |
 | ------ | ------ | ------ |
-| channelleadership | leadership | All leaders on the Global Ecosystems team | 
-| global-ecosystem-all-hands | team | All team members in the Global Ecosystems org | 
+| channelleadership | leadership | All leaders on the Global Ecosystems team |
+| global-ecosystem-all-hands | team | All team members in the Global Ecosystems org |
 | global-ecosystem-all-hands-extended | team | All Global Ecosystem team members + supporting functions, e.g. Legal, FP&A, Marketing, Ops, etc. |
 
 **Sales Development**
@@ -142,65 +142,65 @@ The below channels are specific to the Field organization.
 | #apac_field_team | public | Team channel for APJ sales |
 | #emea_sales | public | Team channel for EMEA sales |
 | #apj-gtm-org | private | Channel for cross-functional GTM team members who are part of the APJ org and based in-region to post APJ specific updates & questions |
-| #emea-leadership | private | Channel for all leaders (i.e. directly reporting to VP, EMEA) in the EMEA region | 
-| #emea-sales-management | private | All managers+ in the EMEA sales organization | 
+| #emea-leadership | private | Channel for all leaders (i.e. directly reporting to VP, EMEA) in the EMEA region |
+| #emea-sales-management | private | All managers+ in the EMEA sales organization |
 
 **Customer Success & Renewals Management**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
 | #customer-success | public | Used to interact with & within Customer Success |
-| #global-renewals-managers | public | RM team channel| 
+| #global-renewals-managers | public | RM team channel|
 | #cs-questions | public | Questions from customers and prospects to the Customer Success team about using GitLab and best practices |
 | #demo-systems | public | Open discussion and questions about demo systems |
-| #csmerm_managers | private | All people managers in the CS and RM orgs | 
-| #tim-tams | private | All Customer Success team members | 
+| #csmerm_managers | private | All people managers in the CS and RM orgs |
+| #tim-tams | private | All Customer Success team members |
 
-**Solutions Architecture** 
+**Solutions Architecture**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
-| #solutions-achitects | public | SA team channel | 
-| #sales-sa-managers | public | manager-facing SA announcements and collaboration | 
+| #solutions-achitects | public | SA team channel |
+| #sales-sa-managers | public | manager-facing SA announcements and collaboration |
 
-**Professional Services** 
+**Professional Services**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
 | #professional-services |  public | Used to [communicate with the Professional Services team](/handbook/customer-success/professional-services-engineering/working-with/#slack) |
-| #ps-internal | private | Team channel for Professional Services team members | 
-| #ps-managers | private | Channel for all managers+ in the PS org | 
-| #ps-operations | private | All team members supporting operations for the PS org | 
-| #ps-project-leadership | private | Leadership supporting PS engagements | 
-| #ps-engagement-mgrs | privat | Team channel for Engagement Mangers on the PS team | 
+| #ps-internal | private | Team channel for Professional Services team members |
+| #ps-managers | private | Channel for all managers+ in the PS org |
+| #ps-operations | private | All team members supporting operations for the PS org |
+| #ps-project-leadership | private | Leadership supporting PS engagements |
+| #ps-engagement-mgrs | privat | Team channel for Engagement Mangers on the PS team |
 | #education_services | public | The general channel to interact with Education Services for customer facing issues with GitLab University |
 | #learninganddevelopment | public | The general channel to interact with L&D for internal issues with GitLab University |
 
-**High Velocity Sales** 
+**High Velocity Sales**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
-| #hvs | public | General team channel for collaboration with and within the HVS team | 
-| #hvs_team | private | All High Velocity Sales and First Order team members | 
-| #hvs_renewals | public | Discussions, questions, announcements, and feedback for the SMB Renewals teams that are part of HVS | 
-| #hvs_new_logo_aes | public | Channel for AEs on the HVS team specifically dedicated to First Order / new logos | 
+| #hvs | public | General team channel for collaboration with and within the HVS team |
+| #hvs_team | private | All High Velocity Sales and First Order team members |
+| #hvs_renewals | public | Discussions, questions, announcements, and feedback for the SMB Renewals teams that are part of HVS |
+| #hvs_new_logo_aes | public | Channel for AEs on the HVS team specifically dedicated to First Order / new logos |
 
 **Revenue Strategy & Operations**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
-| #rsoe-team | private | Team channel for members of the RSO org | 
-| #rsoe-extended-leadership-team | private | Channel for all managers+ in the RSO org | 
-| #rsoe-unplugged | private | Team channel for RSO team members to share more about their lives outside of work | 
-| #rsoe-approvals | private | Channel to seek approvals from the VP of RSO | 
+| #rsoe-team | private | Team channel for members of the RSO org |
+| #rsoe-extended-leadership-team | private | Channel for all managers+ in the RSO org |
+| #rsoe-unplugged | private | Team channel for RSO team members to share more about their lives outside of work |
+| #rsoe-approvals | private | Channel to seek approvals from the VP of RSO |
 | #sales-support | public | Support for general sales-related questions, requests, and updates |
 
-**Field Enablement** 
+**Field Enablement**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
 | #field-enablement-team | public | Used for communication between GitLab Field, cross-functional stakeholders and the Field Enablement Team |
-| #product-marketing-and-field-enablement | public | Collaboration between Field Enablement and Product Marketing | 
+| #product-marketing-and-field-enablement | public | Collaboration between Field Enablement and Product Marketing |
 | #field-enablement-chatter | private | Used for communication between Field Enablement team members |
 
 **Global Ecosystems**
@@ -208,10 +208,10 @@ The below channels are specific to the Field organization.
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |
 | #global-ecosystem-sales | public | Collaboration/questions between Global Ecosystems team and the rest of GitLab |
-| #global-ecosystem-and-ps-all-hands | private | Channel for all Global Ecosystem and Professional Services team members | 
+| #global-ecosystem-and-ps-all-hands | private | Channel for all Global Ecosystem and Professional Services team members |
 | #global-ecosystem-extended-all-hands | private | All Global Ecosystem team members + supporting functions, e.g. Legal, FP&A, Marketing, Ops, etc. |
 
-**Sales Development** 
+**Sales Development**
 
 | Channel Name | Channel Access (Private/Public) | Description |
 | ------ | ------ | ------ |

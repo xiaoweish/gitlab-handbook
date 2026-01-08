@@ -109,20 +109,54 @@ This process not only applies to executive requisitions, but any reqs or intervi
 
 #### Candidate accessibility and accommodation request process
 
-At GitLab, we are committed to fostering an inclusive environment where everyone has the opportunity to contribute.
-The following steps outline the workflow for the Candidate Experience team to process any accessibility and accommodation requests submitted by candidates. The accommodation request form is included in the candidate availability email, which recruiters send when transitioning candidates from the screening stage to the initial interview stage.
+At GitLab, we are committed to fostering an inclusive environment where everyone has the opportunity to contribute. The following steps outline the workflow for the team to process any accessibility and accommodation requests submitted by candidates.
 
-If the candidate submits the form, all the CES team members will receive an email stating that a response has been received via the Google form.
+1. **Google Form Submission**
 
-1. Forward the form to CES desk (ces@gitlab.com).
-2. Label the ticket as “accommodation request” and assign to the respective CES. Type in “accesschecktodo” in the comments section of the issue so the next steps are listed.
-3. The CES assigned to the requisition will process the request by reviewing the response and determining the accommodation need. Candidates can submit three types of accommodation requests: Closed captioning for video interviews and Multi-Day interviews.
-4. Schedule the interview based on the recruiter’s scheduling request.
-5. In the interviewer invite, next to “accommodation requested:” use TE snippets "zoomclose" for zoom closed captioning. If the candidate has requested a multi-day interview, please schedule the interviews accordingly.
-6. Please leave a tag—“Project Equispace”—in the candidate's GH profile for easy reference so we can adequately track and address accommodation needs as the candidate progresses through the hiring process.
-7. If CES receives a written request from a candidate for an accommodation not currently listed on our form, CES will notify TMR for advice and respond accordingly with how we can accommodate. CES will follow steps above to ensure interviewer is advised on how to proceed with the interview.
-8. CES will save email communication with candidate in the event they are hired. If so, CES will upload communications into the hires Workday profile.
-9. Close the issue once the scheduling is completed.
+- Candidate submits an accommodation request form from either:
+  - Candidate portal - Accommodation request form access is provided at phone screen stage through the portal and remains available throughout the interview process.
+  - Initial interview availability email.
+
+1. **CES Notification & Initial Review**
+
+CES will receive a notification as soon as the candidate submits the accommodation form. During initial review, CES will use the matrix below to determine if the accommodation is Level 1 or Level 2.
+
+| Category | Level 1 - Standard<br>(CES handles directly - acknowledgment within 24 hours) | Level 2 - Complex<br>(TMR + Legal - acknowledgment within 24 hours - Follow up with decision within 24-48 hours) |
+|----------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| **Technology Accommodations** | ✓ Closed captioning | ✓ Custom software needs |
+| **Interview Accommodations** | ✓ Multi-day interviews<br>✓ Extended time for interviews | ✓ Resource allocation beyond standard offerings |
+| **Other** | Not applicable | ✓ Unique or complex accommodation needs<br>✓ Requests requiring policy interpretation<br>✓ Resource allocation beyond standard offerings |
+
+1. **Send candidate acknowledgement email**
+
+- Within 24 hours and regardless of level, CES will send the candidate the 'Accommodation Request Acknowledgment Email' (select the template from GH based on the level of the request.)
+
+1. **Greenhouse Coordination Transfer**
+
+- In the Candidates GH profile, Set the "Application Coordinator" to the designated accommodation-handling CES. This will ensure Modernloop auto-routes all future scheduling tasks, maintaining consistent support and zero missed accommodations.
+
+1. **Tagging & Documentation**
+
+- CES will then add an accommodation tag in Greenhouse as well as an internal note in ModernLoop (ML) for tracking. Note will be kept generic to maintain candidate privacy.
+
+1. **Standard Accommodation Implementation**
+
+- For Level 1 accommodations, during scheduling, CES will include the accommodation next to "accommodation requested:" in the interviewer's invite using TE snippets, 'zoomclose' for closed captioning and 'adtime' for extended time.
+- If the candidate has requested a multi-day interview, CES will schedule the interviews accordingly.
+- The SLA for overall accommodation implementation is 24 hours.
+
+1. **Non-Standard Request Escalation**
+
+- For Level 2 requests, CES will escalate the request in a dedicated private Slack channel.
+- The team will create an implementation strategy, secures approvals for policy exceptions, documents the decision rationale, and informs the candidate of the final plan via email.
+- If the accommodation can be supported, CES will update the ML interviewer invite as well to reflect the accommodation request and how it will be implemented.
+- The SLA for overall accommodation implementation is 48 hours, including consultation with TMR/Legal and candidate notification.
+
+1. **Interviewer Communication & Confirmation**
+
+- After scheduling, CES will DM interviewers about the accommodation (both Level 1 & 2 if supported) and ensure they have the necessary support to conduct a successful interview.
+
+Note: CES will maintain internal tracking of all interviewer communications and confirmations for accountability and follow-up purposes. The tracking sheet is linked in the CES team repo for reference.
 
 #### ModernLoop
 
@@ -137,19 +171,19 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 
 ## How to schedule interviews via ModernLoop
 
-- Go to 'My Tasks' using the task bar on the left 
+- Go to 'My Tasks' using the task bar on the left
 - In the 'Action required' bucket, click on the candidate who has the label 'ready to Schedule'
 - A side window will open, scroll down and click the 'Schedule now' button.  The page will open to the candidate's availability.  On the right press 'Next: Setup Interviews' button.
 - Check the information for the required interview to schedule (time, interviewer, scorecard etc), then click 'Next: Find Schedules'
-- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card. 
-- To select a schedule option click on 'use schedule'on the top right corner of the option card. 
+- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card.
+- To select a schedule option click on 'use schedule'on the top right corner of the option card.
 - The location will be automatically selected as Zoom and a zoom room selected. Please check with the CES team to understand which Zoom room to use. Each CES member is assigned a particular zoom room to use when scheduling to avoid overbooking a room.
 - The calenders section when scheduling in ModernLoop refer to the internal calendars that will populate once an interview is scheduled. The are 'Candidate Interview Calendar' for candidate events and 'Interview calendar' for Internal events. These calendars should auto-populate in this section.
-- Select the Email to candidate template from dropdown list. 
+- Select the Email to candidate template from dropdown list.
 - If the interview requires a brief, you can include this by selecting 'Add attachment'
-- For the interviewer invite, select the correct template from the dropdown list 
-- Review all details and then press 'Confirm and send' 
-- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'. 
+- For the interviewer invite, select the correct template from the dropdown list
+- Review all details and then press 'Confirm and send'
+- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'.
 
 ## How to schedule internal interviews
 
@@ -157,45 +191,45 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 - If it is missing, add the "internal candidate" tag to the ModernLoop task yourself for tracking purposes.
 - Unlike with external candidates, recruiters do not request availability from internal candidates via email. Instead, they create a scheduling task for CES to arrange interviews directly, without waiting for candidate-submitted availability.
 - The recruiters will inform the candidate that CES will be making use of their GitLab calendar to schedule the interview.
-- CES should proceed directly to scheduling the calls without waiting for candidate availability submission. 
-- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem. 
+- CES should proceed directly to scheduling the calls without waiting for candidate availability submission.
+- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem.
 - Once a suitable time slot has been identified, schedule the interview and send the internal candidate confirmation in ModernLoop.
 
 ## How to add or replace an interviewer for a scheduled interview
 
 - If you wish to replace or add an extra interviewer to a scheduled interview, in 'My tasks' go to scheduled, click on the scheduled interview.  
 - When the side page opens with the interview details, click on the 3 dots on the interview tile and select 'Edit Interview'.  
-- To add an interviewer select 'add interviewer' and type in the name of the new interviewer. 
-- To remove an interviewer select the three dots next to their name and select remove interviewer. 
+- To add an interviewer select 'add interviewer' and type in the name of the new interviewer.
+- To remove an interviewer select the three dots next to their name and select remove interviewer.
 
 ## How to set up Interviewer Modules (Interviewer pools & training plans)
 
 A module in ModernLoop is an interviewer pool, which also allows for trainees to move through shadows/reverse shadows.  
 
-To set up a module take the following steps: 
+To set up a module take the following steps:
 
-- Go to Modules on the task bar on the left 
+- Go to Modules on the task bar on the left
 - Click on 'New Module'
-- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create 
-- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module. 
+- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create
+- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module.
 - To add the trainees click on 'Add interviewers' in the top right corner.  Type in the names of the trainee interviewers and then select 'Trainee'
 
-To delete a Module, click into the Module, then go to settings and delete module. 
+To delete a Module, click into the Module, then go to settings and delete module.
 
-To assign a module to an interview plan: 
+To assign a module to an interview plan:
 
-- Go to jobs and select the job which you want to use the interviewer module for. 
+- Go to jobs and select the job which you want to use the interviewer module for.
 - Select the stage tab and select the interview stage required.  
 - The interview plan will pull up the interviews in this stage from Greenhouse.  Click on 'Add Interviewer' and then in the box type the name of the module you want to use.  
 
 ## How to schedule a technical interview
 
 - If the technical interview requires a interviewer module, check in the job interview plan that the correct interviewer module is selected.  
-- Continue to schedule the interview using the same steps as for a 1:1 interview. 
-- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet. 
-- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers. 
-- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow. 
-- Select finish and send. 
+- Continue to schedule the interview using the same steps as for a 1:1 interview.
+- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet.
+- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers.
+- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow.
+- Select finish and send.
 
 ## How to update Organization wide settings
 
@@ -311,7 +345,7 @@ In the form, you will find that candidates are required to disclose whether or n
 
 Our hiring process includes an **optional** step where candidates can request to meet with a TMRG team member. We will offer this to a candidate when they complete their interview process before an offer is made. Whether or not the candidate decides to take us up on this offer will have no impact on our overall hiring decision.
 
-All current TMRGs have agreed to take part in this process. You can find the group list [here](/handbook/company/culture/inclusion/erg-guide/).
+All current TMRGs have agreed to take part in this process. You can find the group list [here](/handbook/company/culture/inclusion/tmrg-tmag/).
 
 When a candidate requests to meet with a TMRG team member via the Reference Check Form, the Candidate Experience Specialist will do the following:
 
@@ -325,7 +359,7 @@ When a candidate requests to meet with a TMRG team member via the Reference Chec
 1. Once submitted, the request will ask volunteers to reply with their Calendly link and LinkedIN Profile (optional) for us to share with the candidate.
 1. Once a volunteer has been found the Candidate Experience Specialist will email the candidate the 'TMRG - Reviewed' email template in Greenhouse. The CES will update the template with the Team Members name, Calendly Link and LinkedIN profile if provided and then send to candidate.
 1. If a volunteer has not been found within 24 hours the CES team member will reach out to the TMRG in their dedicated TMRG Slack Channel.
-1. If a volunteer still has not been found within 24 hours of the second request, the CES will reach out to the [TMRG lead(s)](/handbook/company/culture/inclusion/erg-guide/) and request assistance with scheduling. If a volunteer has not been found within 3 business days of the request, the CES will ask the TMRG lead to take part in the conversation.
+1. If a volunteer still has not been found within 24 hours of the second request, the CES will reach out to the [TMRG lead(s)](/handbook/company/culture/inclusion/tmrg-tmag/) and request assistance with scheduling. If a volunteer has not been found within 3 business days of the request, the CES will ask the TMRG lead to take part in the conversation.
 
 As a GitLab team member taking part in these calls, we advise you to start with a short introduction to you and your role here at GitLab. From here, we advise you to let the candidate lead the conversation as the goal is for you to answer their questions and offer insight into how we work.
 
@@ -781,7 +815,7 @@ The People Operation Specialist are in charge of [contract renewals](/handbook/p
 
 ## Process for GitLab Team Members in Australia or New Zealand
 
-GitLab has an entity in this location. All team members in this location are employees. 
+GitLab has an entity in this location. All team members in this location are employees.
 Always ensure the start date is on a Monday, unless Monday is a holiday or the non-Monday date is legally required.
 
 ## Process for GitLab Team Members in Ireland, the UK or Singapore
@@ -826,7 +860,7 @@ Once this information has been received, please go onto GH and follow the steps 
 
 ## Creating an Israel offer
 
-When you receive a request to make an offer in Israel, please take the following steps. 
+When you receive a request to make an offer in Israel, please take the following steps.
 
 1. In Greenhouse, click on Job setup, then hiring team, then add Sarah Rogers & Darren Burr to the job granting them the Job Admin: FPA and Legal permissions, then save.
 1. The start dates for Israel team members can be a Sunday, given that their work week is Sunday through Thursday. Please let the People Connect Team know that the start date would be a Sunday.
@@ -1055,7 +1089,7 @@ Kindly note the following when filling in this section:
 | Switzerland | None |
 | Sweden | None |
 
-1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil).
+1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-).
 If there are any questions, these should be directed to help@remote.com.
 1. Click on the benefits acknowledgement and continue
 1. You be will be on the 'billing cycle' page.

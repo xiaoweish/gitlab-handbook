@@ -8,7 +8,7 @@ title: "Customer Success Monthly Metrics Dashboard"
 2. [Use Cases](#use-cases)  
 3. [Metrics Definitions](#metrics-definitions)  
    * [Financial Measures](#financial-measures)  
-   * [Adoption & Activities](#adoption--activities)   
+   * [Adoption & Activities](#adoption--activities)
 4. [FAQ](#faq)
 
 ## Overview
@@ -126,7 +126,7 @@ A: The dashboard intentionally does not calculate metric attainment for compensa
 A: ARR (Annual Recurring Revenue) represents the annualized value of all active subscriptions for the specified segment or customer group.
 
 **Q: What timeframe do the metrics cover?**  
-A: These metrics reflect the current state as of the last data refresh and represent the percentage of accounts or ARR that are currently in a given status. It's important to note that the Financial metrics are calculated as quarter to date while the Adoption metrics reflect month to date data for that quarter. For example, if today is March 15th the Renewal rate for Q1 would include all relevant renewal opportunity data from February 1st to March 15th. For an adoption metric, such as No Data, that metric calculation is based on data from March 1st to March 15th. 
+A: These metrics reflect the current state as of the last data refresh and represent the percentage of accounts or ARR that are currently in a given status. It's important to note that the Financial metrics are calculated as quarter to date while the Adoption metrics reflect month to date data for that quarter. For example, if today is March 15th the Renewal rate for Q1 would include all relevant renewal opportunity data from February 1st to March 15th. For an adoption metric, such as No Data, that metric calculation is based on data from March 1st to March 15th.
 
 **Q: What should I do if the data doesn't look right?**  
 A: If you notice data discrepancies or have concerns about data accuracy, please report the issue to the #cs-operations-and-analytics slack channel with specific details about what you're seeing.

@@ -191,28 +191,27 @@ Our team members are critical to our success. We provide pathways for them to th
 
 - **[Career development and mobility](/handbook/people-group/learning-and-development/career-development/)** – We provide resources and direction to help team members engage in lifelong growth to meet their unique career goals.
 
-- **[Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
+- **[Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/)** (TMRGs) – TMRGs cultivate an inclusive workplace and empower our employees by fostering a supportive environment where everyone can thrive. Our TMRGs are open to all team members, not just those who specifically identify with a particular group.
 
-  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-gitlab-api/)
-  - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-gitlab-black/)
-  - [Caregivers](/handbook/company/culture/inclusion/tmrg-caregivers/)
-  - [Disabilities and Neurodivergence](/handbook/company/culture/inclusion/erg-gitlab-diversability/)
-  - [Gente](/handbook/company/culture/inclusion/tmrg-gitlab-gente/)
-  - [Generational Understanding](/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding/)
-  - [Global Voices](/handbook/company/culture/inclusion/tmrg-global-voices/)
-  - [Pride](/handbook/company/culture/inclusion/tmrg-gitlab-pride/)
-  - [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/)
+  - [Asian/Pacific Islander](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-api/)
+  - [Black@GitLab](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/)
+  - [Caregivers](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/)
+  - [Disabilities and Neurodivergence](/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability/)
+  - [Gente](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente/)
+  - [Generational Understanding](/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding/)
+  - [Global Voices](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices/)
+  - [Pride](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/)
+  - [GitLab Women](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/)
 
-- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/erg-guide/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
+- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
 
-  - [Career Enablement](/handbook/company/culture/inclusion/tmdg-gitlab-early-career/)
   - Mental Health – Coming soon
 
 **Leadership in Action**
 
 From education to mentorship, sponsorship, and advocacy, GitLab educates its leaders, provides resources for its team members, and holds its leaders accountable so that team members feel empowered to utilize the community they are surrounded by every day.
 
-- **[TMRG Executive Sponsors](/handbook/company/culture/inclusion/erg-guide/#executive-sponsorship)** – VP+ leaders who volunteer to support, advocate, and connect TMRG communities to our shared GitLab mission and vision and E-Group leaders.
+- **[TMRG Executive Sponsors](/handbook/company/culture/inclusion/tmrg-tmag/#executive-sponsorship)** – VP+ leaders who volunteer to support, advocate, and connect TMRG communities to our shared GitLab mission and vision and E-Group leaders.
 - **[Leadership DIB Council](/handbook/company/culture/inclusion/leadership-dib-council/)** – A strategic group of senior leaders who assist the DIB team in implementing and aligning the strategy to each division’s strategic imperatives.
 - **[Sponsorship](/handbook/company/culture/inclusion/dib-sponsorship/)** – VP+ leaders advocate and provide visibility and guidance to our team members for growth and career advancement.
 
@@ -264,9 +263,9 @@ From the beginning, GitLab has been an [open source project](/handbook/company/s
 
 The [Developer Relations](/handbook/marketing/developer-relations/) team supports GitLab’s mission by working with our community to ensure they receive support and recognition for contributing to GitLab. This involves a multifaceted approach that includes creating educational content, organizing events and workshops, developing programs, and providing platforms for knowledge exchange and collaboration. The team focuses not only on promoting GitLab’s features and capabilities but also on actively listening to and incorporating feedback from our community to inform product development and improvements.
 
-##### GitLab Community Programs
+##### GitLab Strategy Programs
 
-GitLab’s [Community Programs](/handbook/marketing/developer-relations/community-programs/) aim to put GitLab’s most powerful features in the hands of communities that may not otherwise have the means to access them, helping them to grow and thrive. Members of the Community Programs team serve as liaisons, tracking the ways their respective communities prefer using GitLab and translating that knowledge into insights that help GitLab create a better product.
+GitLab’s [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) aim to put GitLab’s most powerful features in the hands of communities that may not otherwise have the means to access them, helping them to grow and thrive. Members of the Strategy Programs team serve as liaisons, tracking the ways their respective communities prefer using GitLab and translating that knowledge into insights that help GitLab create a better product.
 
 While each program is unique in its organization and execution, benefits may include:
 
@@ -276,8 +275,8 @@ While each program is unique in its organization and execution, benefits may inc
 
 Our key community programs include the following:
 
-- Launched in FY24, [GitLab for Startups](/handbook/marketing/developer-relations/community-programs/startups-program/) helps qualifying startups streamline their development processes and improve collaboration by providing free access to GitLab Ultimate for one year, followed by deeply discounted access to any tier for a second year. Current participants include several startups focused on delivering innovative sustainability solutions, such as [Breathe Battery Technologies](https://breathebatteries.com/), [Verity Nature](https://www.veritynature.com/), and [ClimaSens](https://climasens.com/).
-- The [GitLab for Open Source](/handbook/marketing/developer-relations/community-programs/open-source-program/) program provides qualifying projects with no-cost subscriptions of GitLab Ultimate. By empowering open source projects with our most advanced features, GitLab for Open Source supports our mission and helps make GitLab the best place for open source projects to grow and thrive.
+- Launched in FY24, [GitLab for Startups](/handbook/sales/high-velocity-sales-fo-team/startups-program/) helps qualifying startups streamline their development processes and improve collaboration by providing free access to GitLab Ultimate for one year, followed by deeply discounted access to any tier for a second year. Current participants include several startups focused on delivering innovative sustainability solutions, such as [Breathe Battery Technologies](https://breathebatteries.com/), [Verity Nature](https://www.veritynature.com/), and [ClimaSens](https://climasens.com/).
+- The [GitLab for Open Source](/handbook/marketing/developer-relations/strategy-programs/open-source-program/) program provides qualifying projects with no-cost subscriptions of GitLab Ultimate. By empowering open source projects with our most advanced features, GitLab for Open Source supports our mission and helps make GitLab the best place for open source projects to grow and thrive.
 - The [GitLab for Education](/handbook/marketing/community-relations/community-programs/education-program/) program aims to enable educational institutions to succeed in teaching, learning, and conducting research with GitLab. We seek to build an engaged community of GitLab users around the world who actively contribute to GitLab and each other’s success and ultimately become evangelists of GitLab in the workplace and beyond. As of January 2024, the GitLab for Education program provides over 3.5 million seats of GitLab Ultimate at more than 1,800 educational institutions in more than 74 countries.
 
 For information on GitLab for Nonprofits, see [Social Impact](#social-impact) below.
@@ -302,7 +301,7 @@ In FY24, our Contributor Success Team sought to enhance community relations and 
 
 Launched in 2023, GitLab’s [Philanthropy Policy](/handbook/legal/philanthropy-policy/) supports GitLab teams that want to engage in charitable giving and activities benefiting registered nonprofit organizations that align with GitLab’s mission, values, and ESG strategy. By enabling teams to contribute to causes aligned with their work, we foster connections between GitLab’s purpose and values and the opportunity to drive impact in the broader community. For example, in FY24:
 
-- [GitLab Women](/handbook/company/culture/inclusion/tmrg-gitlab-women/), our TMRG that helps women advance their skills and leadership potential, donated funds to [Women Who Code](https://www.womenwhocode.com/), a national organization focused on empowering women to excel in technology careers.
+- [GitLab Women](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/), our TMRG that helps women advance their skills and leadership potential, donated funds to [Women Who Code](https://www.womenwhocode.com/), a national organization focused on empowering women to excel in technology careers.
 - Participants in our sales incentive program, GitLab President’s Club, built filter kits with [Water to Wine](https://www.wtw.org/), an international nonprofit committed to building a holistic, community-based model by supporting the life and dignity of all through the power of clean water.
 
 ##### GitLab for Nonprofits
@@ -406,7 +405,7 @@ Our [Privacy Statement](https://about.gitlab.com/privacy/) provides details on h
 
 The [Privacy Team](/handbook/legal/privacy/) (part of GitLab’s Legal and Corporate Affairs Team) provides support and guidance to uphold consistent business processes around the protection of personal data. Privacy Team members collaborate cross-functionally and serve as advocates to ensure that the data privacy practices of GitLab meet the needs of our cross-functional partners and are continually balanced with an ever-changing global data privacy and protection landscape.
 
-The GitLab [Data Classification Standard](/handbook/security/standards/data-classification-standard/) defines data categories and provides a matrix of security and privacy controls for the purposes of determining the level of protection to be applied to GitLab data throughout its lifecycle.
+The GitLab [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) defines data categories and provides a matrix of security and privacy controls for the purposes of determining the level of protection to be applied to GitLab data throughout its lifecycle.
 
 As part of our commitment to privacy, GitLab ensures that, where appropriate, projects and personal data processing activities are subject to Privacy Reviews and a [Data Protection Impact Assessment](/handbook/legal/privacy/dpia/) (DPIA) as key components of a ‘Privacy by Design’ approach.
 

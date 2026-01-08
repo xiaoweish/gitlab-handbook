@@ -6,40 +6,36 @@ extra_js:
   - tech-stack.js
 ---
 
-## Announcement - August'25
+## Tech Stack Process Has Now Moved to HelpLab
 
-We will be transitioning the tech_stack from current YML File to HelpLab, in September. See related [epic](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/enterprise-applications-services/-/epics/46) for details.
+**The entire Tech Stack management process has officially transitioned to HelpLab on Wednesday, October 22nd**.
 
-**Why?**
+- [Tech Stack on HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications) is located [here](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications). It’s also available via the **“Application Tech Stack”** app in Okta.
 
-- Asset Entitlement (who owns what and who has access to what) is critical in maintaining Operational (fiscal, compliance, security) Efficacy
-- HelpLab enables us to maintain the database integrity while promoting better security hygiene
+### Have an existing Merge Request?
 
-**Coming Soon**
+- No need to worry. Depending on the progress, we will complete and replicate the change onto **Tech Stack on HelpLab**.
 
-- Here is an early preview of the **[tech_stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
-- We will be publishing IT Request form to add/manage Software Entitlements in HelpLab
-- We will also publish a Self-Service API Integration instructions
-- Invitations to Office Hour / AMA Sessions 
+### Planning to Create a New Merge Request?
 
-**Roadmap**
+Please use the new **Tech Stack Update Form** instead of submitting an MR:
 
-- Field name standardization
-- Generalized field requirements 
-- Access Control of fields adhering to the Principle of Least privilege
+- Use the **[Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** in HelpLab:
+- **Okta > HelpLab > IT > Tech Stack Update**
 
 ## Definition and Access
 
-> **Note:** Use the **[Tech Stack Index](/handbook/business-technology/tech-stack/)** to browse Tech Stack Apps.
+The Tech Stack is a list of all the technology that GitLab currently uses to support the business. It includes systems, applications, tools, and data used across all departments, along with details such as the business purpose/description, owners, provisioners, access teams, and other relevant attributes.
 
-The Tech Stack is a list of all the technology that GitLab currently uses to support the business. The Tech Stack lists systems/applications/tools/data used by all departments and details the business purpose/description, the owners, the provisioners, the teams that access the tool and other details.
+The **[Tech Stack in HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)** is now the official single source of truth for all system information and changes. You can access it through:
 
-- The Tech Stack single source of truth is the **[Tech Stack YAML file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).**
-- The browsable **[Tech Stack Index](/handbook/business-technology/tech-stack/)** is built from the YAML file.
-- Many applications have a **[Tech Stack Guide](/handbook/business-technology/tech-stack-guide/)** to help you understand how the app is used and implemented.
-- This [Jupyter Notebook view](https://colab.research.google.com/drive/1C0sikfvoY46p2-dbYNtHwo77VJLixCe2?usp=sharing) of the Tech Stack enables filtering and copying CSV/JSON/Markdown versions of the Tech Stack.
+- **Okta → HelpLab → IT → Tech Stack Update**  
+- By searching for the **“Application Tech Stack”** app in Okta Dashboard. 
+- Direct link: **[Tech Stack on HelpLab](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications)**
 
-The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be found [here](https://docs.google.com/spreadsheets/d/1mTNZHsK3TWzQdeFqkITKA0pHADjuurv37XMuHv12hDU/edit#gid=0). Both are protected in case they are needed in future audits. Only Editors of the file (currently the BSAs and Team Member Enablement team) can unhide and unprotect the spreadsheets in case it is needed.
+Many applications have a **[Tech Stack Guide](/handbook/business-technology/tech-stack-guide/)** to help you understand how each app is used and implemented.
+
+This [Jupyter Notebook view](https://colab.research.google.com/drive/1C0sikfvoY46p2-dbYNtHwo77VJLixCe2?usp=sharing) of the Tech Stack allows filtering and exporting CSV, JSON, or Markdown versions of the data.
 
 ## Roles and Responsibilities
 
@@ -57,14 +53,27 @@ The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be fou
 
 ## Tech Stack Updates
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+All Tech Stack changes must now be submitted using the **[Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** in HelpLab.
 
-There are three main reasons you would want to change our Tech Stack:
+### How to Submit a Tech Stack Update Request
 
-- [Adding a new system to the tech stack](#add-new-system-to-the-tech-stack)
-- [Updating the tech stack](#update-tech-stack-information)
-  - This includes updating any of the columns in the tech stack, like Provisioner/Deprovisioner, Business Owner or Technical Owner.
-- [Removing a system from the tech stack](#removing-a-system-from-the-tech-stack)
+1. Go to **HelpLab → IT → Tech Stack Update**  
+   *(Okta path: Okta → HelpLab → IT → Tech Stack Update)*
+  ![Tech Stack Update](/images/business-technology/enterprise-applications/tech-stack/techstackapplication.png "Tech Stack Update")
+
+2. In HelpLab, open the **[Tech Stack Update form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** under the IT section.
+
+3. Once the form loads, select the relevant option under **“What can we help you with?”**  
+   The applicable follow-up questions will automatically appear.
+  ![Form](/images/business-technology/enterprise-applications/tech-stack/form-details.jpeg "Form")
+
+4. Fill in all required details and submit the request.
+
+### Processing & Workflow
+
+- All requests will be routed through HelpLab.
+- The **HelpLab Team / IT EntApps Team** will review, validate, and update entries accordingly.
+- Ownership roles remain unchanged — you will still identify the Business Owner, Technical Owner, and Provisioners for each system.
 
 ### **What data lives in the Tech Stack?**
 
@@ -82,7 +91,7 @@ Please ensure that whenever you update the tech stack, you follow the instructio
 | group_owner_slack_channel | Text | Add the Slack channel where the group owner  can be reached out for help. Example: #infrastructure-lounge | MR Author and contributors |
 | business_owner | Text | The Business Owner is the individual(s) responsible for all budget and decision making around the tool. They should define how the tool is used and by whom. This person(s) usually has login access to the tool as `Owner` but login access isn't necessary in all cases. Please make sure you list individual people in this field, rather than teams. Example: Jane Doe, John Doe | MR Author and contributors |
 | technical_owner | Text | The Technical Owner(s) all the `administrators` of a tool. This includes everyone with the administrative clearance to provision and deprovision access of a tool and/or as the technical expertise needed to manage it. Example: Jane Doe, John Doe. See guidance [above](/handbook/business-technology/tech-stack-applications/#tech-stack-definitions) for instances where a system does not require/have an administrator function | MR Author and contributors |
-| data_classification | Text (Red, Orange, Yellow, Green) or Unknown** | Decided upon by the Security team, please leave as `null` while this process is completed. More information on [Data Classification Standards](/handbook/security/standards/data-classification-standard/).| Security Risk |
+| data_classification | Text (Red, Orange, Yellow, Green) or Unknown** | Decided upon by the Security team, please leave as `null` while this process is completed. More information on [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/).| Security Risk |
 | authentication_method | Text (Okta SWA, Okta SAML, ID and password, other) or Unknown** | Authentication method used to access the system. It can be [SWA](https://help.okta.com/en-us/content/topics/apps/apps_overview_of_managing_apps_and_sso.htm), [SAML](https://support.okta.com/help/s/article/okta-saml?language=en_US) or other such as direct access (email and password login).  | MR Author and contributors |
 |critical_systems_tier|Text (Tier 1 Mission Critical, Tier 2 Business Critical, Tier 3 Business Operational, Tier 4 Administrative, TBD) or Unknown**|This field classifies the system based on GitLab's [Critical System Tier Definitions](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/). The assignment of a critical system tier is dependent on the completion of a [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) (BIA) questionnaire. The Security Risk Team will coordinate the completion of a BIA if it has not yet been completed at the time a system is being added to the Tech Stack.|Security Risk|
 | collected_data | Text or Unknown**  | Data that is collected by the tool | MR Author and contributors |
@@ -98,58 +107,46 @@ Please ensure that whenever you update the tech stack, you follow the instructio
 - *For Booleans, you need to type out either `true` or `false`.
 - **Unknown: If information is unknown, please don't leave the field empty, type `null` instead.
 
-### **Add new system to the tech stack**
+### Adding a New System to the Tech Stack
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+The process for adding a new system to the tech stack has fully moved to HelpLab. Instead of creating a merge request in the `tech_stack.yml` file, follow the process below:
 
-To add a new system to the tech stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) and follow the steps below.
+1. Go to **HelpLab → IT → [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)**  
+   *(Okta path: Okta → HelpLab → IT → Tech Stack Update)*
+    ![Tech Stack Update](/images/business-technology/enterprise-applications/tech-stack/techstackapplication.png "Tech Stack Update")
 
-**Step 1**
+2. Open the form and select **Add a New System**.  
+   The form will automatically display all required fields such as system description, ownership, provisioners, access details, data classification, and other relevant attributes.
 
-Copy the content below (including the `-` before `title`) and please add your system to the stack in its appropriate alphabetical placement. Make sure you fill out anything that the 'MR Author and contributors' are responsible for according to [Tech Stack Data section](/handbook/business-technology/tech-stack-applications/#what-data-lives-in-the-tech-stack). Make sure to use the correct data type for each required field.
+3. Fill out the details and submit the request.
 
-```yaml
-- title:
-  team_member_baseline_entitlement:
-  description:
-  access_to:
-  provisioner:
-  deprovisioner:
-  group_owner:
-  group_owner_slack_channel:
-  business_owner:
-  technical_owner:
-  data_classification:
-  authentication_method:
-  critical_systems_tier: null
-  collected_data: null
-  employee_or_customer_facing_app:
-  notes: null
-  handbook_link: null
-  external_link:
-  google_group: null
-  accessibility:
-  accessibility_description:
-  now_id: null
-```
+> **Note:** Legal, IT Compliance, Internal Audit, Security Risk, and Business Systems will be automatically involved in the workflow to complete their respective sections before the request is finalized.
 
-**Step 2**
+### Updating an Existing System in Tech Stack
 
-Submit MR and select the template `tech-stack-add-new-system.md`. Fill out all the information required in the description.
+All system updates must now be made through HelpLab. Instead of creating a merge request in the `tech_stack.yml` file, follow the process below:
 
-**Step 3**
+1. Navigate to **HelpLab → IT → [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** and select **Update an Existing System**.
+  ![Tech Stack Update](/images/business-technology/enterprise-applications/tech-stack/techstackapplication.png "Tech Stack Update")
+2. Choose the system you want to modify.
+3. The form will automatically display follow-up questions based on the type of update.
+4. Provide the necessary changes and submit the form.
 
-The Legal, IT Compliance, Internal Audit, Security Risk, and Business Systems team will be automatically cc'd in the MR when you use the correct template. These teams will review and update the MR by filling out the missing fields relevant to their teams. Once it is all done, the Business Systems Analysts will merge.
+The appropriate reviewer groups will validate and process the update as part of the HelpLab workflow.
 
-### **Update Tech Stack Information**
+### Removing a System from Tech Stack
 
-***We recommend using the Web IDE for Tech Stack Updates as we have a [JSON Schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/schemas/tech_stack.schema.json) that will automatically validate your changes.***
+To remove a system from the tech stack, use the [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) form instead of submitting a merge request to the `tech_stack.yml` file.
 
-To update any system information listed in the Tech Stack, you must start a merge request in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). Please use the `tech-stack-update-existing-system.md` template when submitting your MR and follow the instructions in the template. Ensure to update the information following the instructions in the [Tech Stack Data section](/handbook/business-technology/tech-stack-applications/#what-data-lives-in-the-tech-stack).
+1. Go to **HelpLab → IT → [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab)** and select **Remove a System**.
+  ![Tech Stack Update](/images/business-technology/enterprise-applications/tech-stack/techstackapplication.png "Tech Stack Update")
+2. Provide context for the deprecation or offboarding, along with any required details to initiate the process.
+3. As part of this workflow, the **Business Owner** must coordinate with **Legal** and **IT Compliance** to ensure data deletion and contractual requirements are fully addressed.
+4. Once all steps are completed and verified, the **HelpLab Team / EntApps Team** will remove the system from the tech stack.
 
-### **Removing a system from the Tech Stack**
+Occasionally, systems listed in our tech stack will be deprecated. If a system is being offboarded (no longer used or being replaced), please submit a Remove a System request through the [Tech Stack Update](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) workflow in HelpLab.
 
-Occasionally systems listed in our tech stack will be deprecated. If a system is being offboarded (no longer being used and/or being replaced), please create an MR in the [tech stack yml file](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) to remove the entry for the tool (DON'T MERGE IT), and then create [an issue following this template](https://gitlab.com/gitlab-com/business-technology/business-technology/-/issues/new?issuable_template=offboarding_tech_stack). Once the issue has been submitted, link the MR in the comments. The Business Owner will need to work with Legal and IT Compliance to ensure that the data deletion process is being completed as outlined in the vendor contract regarding their process and responsibilities.
+As part of this process, the Business Owner must collaborate with Legal and IT Compliance to ensure that all data deletion and contractual requirements are completed according to the vendor agreement. Once all steps are validated, the system will be removed from the Tech Stack through the HelpLab workflow.
 
 ## Other Related Processes
 

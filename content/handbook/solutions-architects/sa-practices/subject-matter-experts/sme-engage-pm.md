@@ -80,7 +80,7 @@ PMs should be engaged in [customer opportunities](/handbook/product/product-proc
 - To request a PM to attend a Customer Call, you should follow the process described in ["Product Joining Customer Calls".](/handbook/product/product-management/#product-joining-customer-calls)
 - PMs usually request a gathering of all customer context, filling out the [PM Customer Meeting Briefing Document](https://docs.google.com/document/d/1TPJwjJTOrlrtuJ_srs631ndL6dkiwl9yIi3PPtgStos/edit#heading=h.sujaka5bd7jl), and contacting the PMs in the slack channel for their [group or category](/handbook/product/categories/#devops-stages).
 
-However [some Stages](/handbook/product/categories/#devops-stages) may have a slight variation of this process, example [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/#customer-issues) may require opening an issue.
+However [some Stages](/handbook/product/categories/#devops-stages) may have a slight variation of this process, example [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/#customer-issues) may require opening an issue.
 
 See also following the [standardized request process based on issues](/handbook/product/product-management/#requests-for-product-support)
 

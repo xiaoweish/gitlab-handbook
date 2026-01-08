@@ -41,7 +41,7 @@ We want to make our corner of the internet a little safer, but also be the best 
 <tbody>
 <tr>
 <td>Matt Coons</td>
-<td><a href="/job-families/security/trust-and-safety">SecOps Manager - Lead T&S Strategy & Project Delivery </a></td>
+<td><a href="/job-families/security/trust-and-safety">Trust and Safety Functional Leader</a></td>
 </tr>
 <tr>
 <tr>
@@ -61,9 +61,6 @@ We want to make our corner of the internet a little safer, but also be the best 
 <td><a href="/job-families/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
 </tr>
 <tr>
-<td>Pedro Lopez</td>
-<td><a href="/job-families/security/trust-and-safety">Security Engineer, Trust & Safety</a></td>
-</tr>
 </tbody>
 </table>
 

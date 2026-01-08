@@ -135,6 +135,18 @@ To view different attribution models, view the Model Comparison report under the
 
 The [Exploration](https://analytics.google.com/analytics/web/#/analysis/p267713722) pane provides a user-friendly method to create and visualize a custom analytics report. Dimensions and events can be drag-and-drop, and the visualization will update in real-time. Available visuals: tables, donut charts, line charts, scatter plots, bar charts, and maps. Within the table visual, different techniques can be applied: free form, cohort, funnel, segment overlap, path exploration, user exploration, and user lifetime. The exploration report provides a self-service way to generate a report or monitor trends over time. Refer to the Events Google Sheet to start building your custom report.
 
+#### Sample Report Template
+
+A [Sample Report](https://analytics.google.com/analytics/web/#/analysis/a37019925p267713722/edit/J2l0ms7fQ8OsqLLxLlHC4g) is available as a starting point for building custom reports. The template includes five pre-configured tabs:
+
+* Landing Page: Sessions, engagement rate, and bounce rate by hostname and page path (filtered to `session_start` events)
+* Page: Page views, scroll depth (75%), and exits by hostname and page path
+* Conversion: Event counts, sessions, and total users for conversion events (`saas_trial`, `form_submit`, `purchase`)
+* Page Conversions: Page performance with session-scoped segments comparing all users vs. conversion events (`saas_trial`, `form_submit`, `purchase`)
+* Clicks: CTA click tracking showing page path, CTA location, CTA name, and total users (filtered to about.gitlab.com and `cta_click` events)
+
+To use the template, make a copy of the Sample Report and customize dimensions, metrics, and filters as needed. Note the green checkmark or exclamation icon in the top right corner, which indicates whether the report is using sampled or unsampled modeled data.
+
 ## Data Availability for Advanced Visualization
 
 ### Data Flow

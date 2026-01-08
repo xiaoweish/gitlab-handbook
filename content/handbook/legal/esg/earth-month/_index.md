@@ -63,11 +63,11 @@ If you're volunteering locally, share your volunteer efforts with us [here](http
 
 - All participation is voluntary and should not interfere with work commitments
 
-- Time off for volunteering must align with GitLab's [PTO policy](/handbook/people-group/paid-time-off/)
+- Time off for volunteering must align with GitLab's [PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 - International travel is not permitted for this program
 
-- To request volunteer time off, follow the [Paid Time Off procedures](/handbook/people-group/paid-time-off/#paid-time-off) in our handbook
+- To request volunteer time off, follow the [Paid Time Off procedures](/handbook/people-group/time-off-and-absence/time-off-types/) in our handbook
 
 ## About GitLab Climate Action
 

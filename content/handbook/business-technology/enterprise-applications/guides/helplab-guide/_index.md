@@ -29,7 +29,7 @@ The following teams are available through HelpLab:
 - [Global Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [People Technology and Analytics](/job-families/people-group/people-systems-and-analytics/)
 - [Team Member Relations](/handbook/people-group/team-member-relations/)
-- [Absence Management](/handbook/people-policies/leave-of-absence/) & [Paid Time Off](/handbook/people-group/paid-time-off/)
+- [Absence Management](/handbook/people-policies/leave-of-absence/) & [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Stock Admin](/handbook/total-rewards/stock-options/)
 - [Expenses](/handbook/finance/expenses/)
 - [Payroll (US & Non-US)](/handbook/finance/payroll/)

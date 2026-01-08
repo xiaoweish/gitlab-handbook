@@ -7,94 +7,49 @@ Teams around GitLab utilize other training providers for accessing role specific
 
 ## O'Reilly Learning
 
-The O'Reilly Learning library, contains thousands of books, videos and live learning courses to assist team members' with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members's can utilize to practice new skills or hone existing ones.
+The O'Reilly Learning library, contains thousands of books, videos and live learning courses to assist team members with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members can utilize to practice new skills or hone existing ones.
 
 ### How to get an O'Reilly license
 
-The Customer Success and Development departments each have a number of licenses available for team-members. If you would like access to O'Reilly, please check Okta for the O'Reilly App.
-
-#### Solutions Architecture
-
-- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/access-requests/).
-- If you are unable to log in from the Okta O'Reilly App, ask your manager to ensure you are part of the sales-sa google group
-- If you are still unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
-
-#### Customer Success
-
-- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/access-requests/).
-- If you are unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
-
-#### Development
-
-- If the O'Reilly App isn't listed on Okta, please contact Jamie Allen or John Hope via Slack or Email to be added to the corresponding Google Group.
-
-#### Other
-
-If you aren't in Customer Success or Development but would still like access to an O'Reilly licenses, you can utilize the [Growth and Development benefit](/handbook/people-group/learning-and-development/growth-and-development/) to purchase a license (Manager approval required).
+If you would like a seat for Google Cloud Skills Boost, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
 
 ### Accessing O'Reilly content
 
-Once you have an active license, we have a content integration set up in [GitLab Learn](https://gitlab.edcast.com/), so you can find and filter O'Reilly content using the search function, alongside all our other self-paces learning materials.
+Once you have an active license, we have a content integration set up in [LevelUp](https://levelup.edcast.com/), so you can find and filter O'Reilly content using the search function, alongside all our other self-paced learning materials.
 
 You can also access via the [O'Reilly platform](https://www.oreilly.com/online-learning/) directly.
 
 ## Google Cloud Skills Boost Learning
 
-As a GCP Partner, GitLab has *unlimited* seats to Google Cloud's [Skills Boost Platform for Partners](https://partner.cloudskillsboost.google/catalog). This portal includes a wide array of learning materials related to Google Cloud's offerings, ranging from introductory to advanced.
+As a GCP Partner, GitLab has a number of seats to Google Cloud's [Skills Boost Platform for Partners](https://partner.cloudskillsboost.google/catalog). This portal includes a wide array of learning materials related to Google Cloud's offerings, ranging from introductory to advanced.
 
 This is a completely self-paced learning platform with a variety of learning formats, including video content and hands-on labs style engagement.
 
-### Sign Up
-
-Any current GitLab team member can gain access to the learning platform by filling out [this form](https://inthecloud.withgoogle.com/partner-training/request-training-resources.html). Required information includes your first and last name, your GitLab email address, a phone number, and your location. While it asks you to identify areas of interest, this is optional, and you are not limited to just the area of interest you've indicated.
-
-Once you've submitted the form, you should receive a welcome email from partner-training@google.com within 1-3 business days with instructions for how to access the learning platform. If you don't receive an email try to sign-in to platform via Google. Once you gain access, all the learning content is available to you, and you can engage as much or as little as suits your individual learning goals and level of interest.
-
-### Certifications
-
-Some learning paths are meant to give you knowledge and experience to pass a certification. To get the voucher code for passing a Google Cloud Certification please reach out to the #learninganddevelopment slack channel.
+If you would like a seat for O'Reilly, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
 
 ## Hone Learning
 
-From January 2025, GitLab has partnered with the Hone employee development platform to provide licenses for all of GitLab's manager population. You can read more about the system and how to access, (including access or ICs) in the Hone handbook page.
+From January 2025, GitLab has partnered with the Hone employee development platform to provide licenses for all of GitLab's manager population. You can read more about the system and how to access, (including access or ICs) in the [Hone handbook page](/handbook/people-group/learning-and-development/hone/).
 
 ## Linux Foundation Courses
 
 GitLab has access to the Linux Foundation [Course Catalog](https://training.linuxfoundation.org/full-catalog/) and certification programs. We have a 60 seat subscription that will be granted to team members who required related course offerings to achieve their career development goals at GitLab. Each license includes 2 free exams. After the exams are used, team members can use their Growth and Development benefit to purchase additional exams at a 25% off discount.
 
-License allocation will follow this approximate breakdown by department. If your department is not listed below and your career development goals required a course offered by the Linux Foundation, please reach out to the Learning and Development team to check on license availability.
-
-*please note that this breakdown is an ideal allocation based on usage and total team members but does not necessarily represent the current license allocation. As license are moved to different team members throughout the year, we'll use both this breakdown and actual need to best allocate licenses.*
-
-| Department | % Licenses Allocated |
-| ----- | ----- |
-| Development | 45% |
-| Support | 30% |
-| Quality, Infra, Security | 10% |
-| Other as needed | 10% |
-| Incubation | 5% |
-
 ### Sign Up
 
-Open an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) and **indicate what career development goal you plan to use Linux Foundation to achieve.** Please assign to your manager for approval, and then assign to `@jallen16` for allocation and to obtain a unique redemption code.
-
-### License Audit
-
-Due to demand and the limited number of licenses available, we want to ensure that the available licenses are utilized as well as they can be.
-
-The L&D team will conduct a voluntary audit at the end of Q1 & Q3 each fiscal year for any users who would like to give up their licenses, in case they have not used it or found it as useful as they had hoped. In times of demand for licenses, we may revoke those that haven't been used in 6+ months. We will always give advanced notice of any licenses being revoked, with the option to keep the license if desired.
+Open an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request) and **indicate what career development goal you plan to use Linux Foundation to achieve.** Please assign to your manager for approval, and then assign to `@jallen16` and `@lcairns` for allocation and to obtain a unique redemption code.
 
 ### Learning Portal Access
 
-After your access request as been approved, team members should follow these steps for activating their license:
+After your access request has been approved, team members should follow these steps for activating their license:
 
 - Go to: <https://trainingportal.linuxfoundation.org/redeem>
-- Log in if you already have an LF-ID, or click `Create an Account`
-- For new accounts, check your email and validate your email address. Please use your `@gitlab.com` email address-
+- Log in if you already have an LF-ID, or click `Create an Account`.
+- For new accounts, check your email and validate your email address. Please use your `@gitlab.com` email address.
 - When back at the LF page, enter your assigned redemption code (case-sensitive) as the `Registration Code`. You will receive this code after your access request has been approved.
-- Accept the terms and conditions and click `Redeem`
+- Accept the terms and conditions and click `Redeem`.
 - You should then land in the learner dashboard where you can start scrolling through courses and exams. Click any title to begin.
-- For support, please log a ticket at <https://trainingsupport.linuxfoundation.org/>
+- For support, please log a ticket at <https://trainingsupport.linuxfoundation.org/>.
 
 ### FAQs
 

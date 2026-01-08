@@ -5,7 +5,7 @@ description: Guidelines for how time off applies to Support team members and wha
 
 ## Support Team Member Time Off
 
-The Support Team follows [GitLab's paid time off policy](/handbook/people-group/paid-time-off/).
+The Support Team follows [GitLab's paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/).
 We balance that with the need to deliver support to our customers every day.
 This page is intended to provide all Support Team Members with an understanding
 of what we need to do to achieve that balance, making it possible for all to
@@ -70,7 +70,7 @@ A little thoughtfulness on everybody's part will go a long way toward making it
 possible for everyone to take their desired days off. As you look to plan your
 time off, please:
 
-- ensure you know the [company wide paid time off guidelines](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
+- ensure you know the [company wide paid time off guidelines](/handbook/people-group/time-off-and-absence/time-off-types/)
 - consider a different time off schedule if your [regional capacity calendar](https://gitlab.com/gitlab-com/support/toolbox/support-calendar) shows that on any of the days you would be absent, the regional team would be short by 20% or more of its people
 - check the regional calendar and coordinate with your manager to ensure we have sufficient cover for days with low availability. You can do this by ensuring that you are subscribed to your associated regional calendar (i.e., `EMEA - OOO`, `AMER - OOO`, `APAC - OOO`) and that prior to booking time off, you check the calendar:
   - 🟩 Green: You're good to book PTO.
@@ -129,7 +129,7 @@ For high priority tickets, tend towards a handing over to someone else:
 
 1. Change your workflow in advance of your absence:
    1. A week in advance: Start thinking about whether you may need to hand off tickets, and pair with others to get them up to speed.
-   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply. 
+   1. One day in advance: Stop assigning new tickets with your own region as the preferred region. Instead, prioritize FRT-stage tickets from other regions that you can respond to initially and then reassign (reHome) after your first reply.
    1. Work to resolve and close as many of your assigned tickets as possible.
    1. Contribute more to first responses and other people's tickets - internal comments, pairing
       sessions - to make up for not taking new tickets of your own.
@@ -153,6 +153,62 @@ Please follow the same guidelines as you would in [Choosing and Recording Time O
 
 During Holidays, GitLab Support continues to operate as normal. Always book holidays as required by your locality. For
 non-statutory holidays, please follow the same guidelines as you would in [Choosing and Recording Time Off](#choosing-and-recording-time-off).
+
+From late November through the first week of January, "the holiday season,"
+each Support region takes additional steps to coordinate time off so that they
+will maintain sufficient staffing levels to meet customer needs.
+
+### APAC
+
+APAC plans for several high-impact holiday periods.  Details of these dates are noted in the [APAC support page](/handbook/support/apac/#holiday-coverage-planning).
+
+For end of year coverage, planning begins in September-October.
+
+This typically involves determining the appropriate coverage based on both the volume of incoming tickets during the holiday period the previous year, and the general ticket volume trend since then.
+
+The team then sign up in the planning issue to provide the necessary coverage by the end of October. This allows time for discussion if anything is at risk.
+
+Other factors taken into account for coverage include:
+
+- L&R expertise
+- CEOC, CMOC & Support-Manager on-call coverage - we prefer people covering on-call roles to be working rather than doing it while they are on PTO, so we'll generally seek to swap shifts with those providing coverage
+- region coverage - as a wide region, we need to ensure we have sufficient people on in both the first and second halves of the APAC day
+- shift coverage for 24/7 support
+
+Previous planning issues can be seen in this [epic](https://gitlab.com/groups/gitlab-com/support/-/epics/252).
+
+### EMEA
+
+The EMEA Support Team plans coverage for several high-impact holiday periods throughout the year, with the two primary planning periods being Easter and the End of year Holiday season.
+
+For each of these periods, EMEA Support Managers will create planning issues such as:
+
+- [EMEA Year End Coverage 2025 - 2026](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/7194) - planning usually begins 6-8 weeks in advance
+- [EMEA Coverage Planning - Easter Long Weekend and the surrounding 2 weeks](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/5806) - planning usually begins in October
+
+These planning issues include an associated spreadsheet where Support Engineers can share their holiday plans and coordinate coverage. This approach ensures:
+
+- Adequate coverage across all EMEA time zones during holiday periods
+- Visibility of team availability well in advance
+- Fair distribution of holiday time off
+- Sufficient expertise coverage (L&R, CEOC, CMOC, and on-call roles)
+
+Team members are encouraged to add their plans to the spreadsheet as early as possible to facilitate better coordination. While the team aims to accommodate all requested time off, Support Engineers should avoid making firm commitments (such as purchasing nonrefundable travel) until coverage has been confirmed by the management team.
+
+### AMER
+
+AMER Support Managers will create and publish an issue in late September, using
+[this template](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/Year%20end%20holiday%20coverage%20AMER.md?ref_type=heads).
+In that issue they will invite everyone in AMER Support to use a specified Google
+Form to indicate their preferences for days off during the holiday season. Once
+the form has closed, around the 15th of October, the AMER Support managers will
+quickly determine whether any changes need to be made to anybody's requested
+days off.
+
+While it's not very likely that anyone will be asked to work on a day that they
+would like to take off, it is possible. For that reason, please don't make any
+firm commitments (such as purchasing a nonrefundable travel itinerary) until
+the management team sends out notice that the schedule is confirmed.
 
 ### Holiday time off ticket management
 
@@ -198,7 +254,7 @@ Otherwise:
 ## General Tips
 
 In addition to the company-wide tips in
-[Communicating Your Time Off](/handbook/people-group/paid-time-off/#communicating-your-time-off),
+[Communicating Your Time Off](/handbook/people-group/time-off-and-absence/time-off-types/),
 take a look at these tips to increase your ability to disconnect from work,
 truly make the most of your time off, and make it easier to return to work:
 
@@ -242,7 +298,7 @@ If you unassigned some of your tickets before going on PTO, take the time to go 
 
 ### Before PTO is taken
 
-The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects. 
+The manager will conduct a thorough review of all ongoing tasks, responsibilities, and projects.
 
 1. List Key Responsibilities: The manager will prepare a comprehensive list of all tasks that require attention during their absence.
 1. Determine Priority: The manager will assess which tasks are time-sensitive and which can be delayed. They will prioritize duties based on urgency, impact, and team dependency.
@@ -261,13 +317,13 @@ Documenting the Process: The manager will create an issue to outline
 
 ### Communicate
 
-The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities. 
+The manager will inform the team and relevant stakeholders about the temporary delegation of responsibilities.
 
 ### After PTO
 
 Conduct a Debriefing: The manager will meet with the team member to review the progress made, any challenges encountered, and the outcomes of decisions made in their absence.
 
-For more tips, check [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+For more tips, check [returning from pto](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Shift Engineer Time Off
 

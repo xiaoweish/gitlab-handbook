@@ -4,7 +4,7 @@ title: "Chief of Staff to the CEO"
 
 The Chief of Staff to the CEO is a very talented individual who serves as a trusted advisor and confidant to the Chief Executive Officer (CEO). The Chief of Staff to the CEO and the CEO work closely together to get twice as much done as the CEO would be able to do alone. The Chief of Staff to the CEO leads the Office of the CEO at GitLab.
 
-This is a senior leadership role. This role does not do any work our [Executive Business Administrators](/job-families/people-group/executive-business-administrator/) (EBAs) are already doing, for example, calendaring. The Chief of Staff to the CEO has some EBA support. A detailed list of the types of projects the Chief of Staff to the CEO might work on can be found in the Chief of Staff to the CEO [handbook page](/handbook/ceo/office-of-the-ceo/#what-projects-does-the-cost-work-on).
+This is a senior leadership role. This role does not do any work our [Executive Business Administrators](/job-families/people-group/executive-business-administrator/) (EBAs) are already doing, for example, calendaring. The Chief of Staff to the CEO has some EBA support.
 
 ## Job Grade
 
@@ -27,7 +27,7 @@ The responsibilities include both directed work that will mostly be triggered by
 1. Moderate the [E-Group](/handbook/company/structure/#e-group) meetings.
 1. Ensure action points coming out of meetings (i.e. executive, OKR, key, or incident meetings) are implemented.
 1. Reinforce [communication guidelines](/handbook/communication/).
-1. Prep for the CEO [Quarterly Kick-offs](/handbook/company/gitlab-all-company-meetings/#quarterly-kickoff).
+1. Prep for the CEO Quarterly Kick-offs.
 1. Draft blog posts and articles about areas of interest to the CEO.
 
 ### Leadership Work
@@ -40,7 +40,7 @@ The responsibilities include both directed work that will mostly be triggered by
 1. Act as a sounding board to the CEO for new ideas and initiatives.
 1. Prepare ahead of formal and informal Board meetings. Ensure CEO has up to date information from every function in advance of questions from the board.
 1. Run special projects that are urgent and important, for example building a company wide [compensation model](/handbook/total-rewards/compensation/compensation-calculator/).
-1. Lead key [many-functional efforts](/handbook/ceo/office-of-the-ceo/#many-functional).
+1. Lead key many-functional efforts.
 
 ## Requirements
 
@@ -69,8 +69,8 @@ The responsibilities include both directed work that will mostly be triggered by
 
 ## Performance Indicators
 
-- [Meetings shifted from CEO - hours spent in meetings decreases overtime by Chief of Staff to the CEO stepping in, supported by Internal Consultants](/handbook/ceo/office-of-the-ceo/performance-indicators/#executive-time-for-the-ceo)
-- [Throughput - Issues or merge requests closed as measurement of projects iterated on](/handbook/ceo/office-of-the-ceo/performance-indicators/#throughput-for-the-cost)
+- Meetings shifted from CEO - hours spent in meetings decreases overtime by Chief of Staff to the CEO stepping in, supported by Internal Consultants
+- Throughput - Issues or merge requests closed as measurement of projects iterated on
 
 ## Hiring Process
 

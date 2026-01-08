@@ -67,7 +67,7 @@ The goal is that we eventually have our partners aligned to our planning cycle, 
 2. The CMM builds a strategic plan of campaigns with the Channel partner's marketing contact. The team is expected meet on as frequent of a basis as is needed to support the plan. At least bi-monthly.
 3. In advance of the due date for the plans (due dates listed above), the CMM is expected to add their plan directly into [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Our CMMs need to add their plan into Allocadia as this is where we track our program spend and can run reports based on the various attributes in the Allocadia details panel.
 4. Each campaign run by the CMM should have a [related epic](https://gitlab.com/gitlab-com/marketing/channel-marketing/-/issues/new?issuable_template=MDF_Campaign ) that further details out with the specific campaign entails.
-5. In advance of the quarterly scheduled QBR, which is run in alignment with [Q1, Q2, Q3 & Q4 Field Marketing QBR schedule](/handbook/marketing/field-marketing/#field-marketing-planning), the CMM's will complete this [regional deck](https://docs.google.com/presentation/d/10bUd4Zdk1NmbQB_a-JT_bBE5-fnZ7xZ9mElga4kn3-8/edit#slide=id.g1287bf62b57_0_209). This deck should be shared with the regional channel sales directora as well as the partner account managers (PAMs) and partner territory managers (PTMs).
+5. In advance of the quarterly scheduled QBR, which is run in alignment with Regional Marketing's QBR schedule, the CMM's will complete this [regional deck](https://docs.google.com/presentation/d/10bUd4Zdk1NmbQB_a-JT_bBE5-fnZ7xZ9mElga4kn3-8/edit#slide=id.g1287bf62b57_0_209). This deck should be shared with the regional channel sales directora as well as the partner account managers (PAMs) and partner territory managers (PTMs).
    - Communication about the campaign should happen in the epics, this Google slide deck is for the purpose of the QBR and high-level plan sharing. Allocadia,the epics and issues are the SSOT.
    - While it is our goal to avoid mid-execution timed campaigns, it is possible to submit for approval mid-planning cycle. Should that be the case, you do not need to go back into your QBR deck and add the activity.
 6. On a bi-annual basis (every 6 months) our CMMs are responsible for creating a [scorecard](https://docs.google.com/spreadsheets/d/1MuyKcDYMeIdfIcRGSzfLgy0SmGUG8ASPrhb4W0iHxkk/edit#gid=0&range=A1) with our partners. We have this scorecard in order to align around what's mutually important to the success of both of our business and to help with goal setting for future quarters. This should be built in collaboration with the Marketing-Ready Channel partner.
@@ -247,7 +247,7 @@ Two smart campaigns filter leads by partner type:
 
 Interesting Moments automatically identify partner type:
 > ALLIANCE LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
-> 
+>
 > CHANNEL LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
 
 For Channel Partner CRM IDs critical to the lead flow, click [here](https://gitlab.my.salesforce.com/00O4M000004aSq6). Alliance Partner CRM IDs can be found [here](https://gitlab.my.salesforce.com/00O8X000008mxIb).
@@ -258,7 +258,7 @@ Channel campaigns lead flows from Marketo → SFDC → Impartner via the ["Prosp
 
 General steps:
 
-1. Clone and update Marketo program template 
+1. Clone and update Marketo program template
 2. Sync Marketo program to Salesforce
 3. Import partner lead list
 
@@ -268,13 +268,54 @@ Partner leads still receive operational emails. To exclude them, add `Impartner 
 
 **Note: [SSOT - ALL EMAILABLE](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52996261A1) excludes partner leads.**
 
+## Partner Notifications
+
+Partners receive automated email notifications at two key stages of the partner lead lifecycle: immediately when leads are shared with them through Impartner, and when leads approach their recall deadline after 30 days of inactivity.
+
+### Notification Types
+
+#### Partner Lead Notification
+
+Partners are alerted within 24 hours when new leads are synced to their Impartner portal.
+
+- **Campaign ID**: [34955](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC34955A1ZN19)
+- **Smart List**: [SL53541997 (Within 24 hours leads shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53541997A1LA1)
+- **Timing**: Triggered for leads shared in the previous 24-hour period
+
+#### Lead Recall Notification  
+
+Partners receive advance notice when leads are approaching their 30-day recall deadline due to inactivity.
+
+- **Campaign ID**: [37430](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC37430A1)
+- **Smart List**: [53542010 (23rd day lead is shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53542010A1LA1)
+- **Timing**: Sent on day 23 after initial lead sharing (7 days before 30-day recall)
+
+### Technical Implementation
+
+#### Workato Integration
+
+All partner notifications are orchestrated through Workato to ensure reliable delivery and prevent duplicate communications. Workato consolidates multiple lead notifications into single, digest-style emails sent to each partner.
+
+#### Required Fields
+
+The notification system depends on two critical Impartner fields:
+
+- **Partner Synced Date**: Timestamp capturing when the lead was first synced to Impartner
+- **Partner Contact Email**: Primary email address for the designated partner contact
+
+#### Notification Logic
+
+- **Daily Processing**: System identifies leads synced within the last 24 hours and sends consolidated notifications to respective Partner Contact Email addresses
+- **Recall Timing**: On day 23 post-sync, partners receive recall reminder notifications
+- **Delivery Method**: One consolidated email per partner, regardless of lead volume
+
 ## Types of Partner Campaigns
 
 Partners have many different type of campaigns that fit into specific categories. Each campaign has it's own ROE for lead routing and email practices. See the campaign [flow chart](https://www.figma.com/file/vOe7ohMpZfYCGEG3siIpbU/Partner-%2B-GitLab-Campaign-Workflows_2023-08-28_19-18-38?type=whiteboard&t=QvcXdK9p5nlkFL2I-1) to understand how leads are distributed.
 
 - [MDF Campaigns](/handbook/marketing/channel-marketing/#mdf-campaigns)
-- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns) 
-- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events) 
+- [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns)
+- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events)
 - [Partner Managed Campaigns](/handbook/marketing/channel-marketing/#partner-managed-campaigns)
 
 ### MDF Campaigns
@@ -323,7 +364,7 @@ The process above will work for an event with **multiple partners** driving to i
 
 If a form/landing page isn't available to capture registrations, see [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
 
-The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list. 
+The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list.
 
 ### Partner Sponsored Events
 
@@ -383,6 +424,41 @@ Note that this type of campaign are not generated by MDF.
 **Step 4: List Import**
 
 Follow the steps in [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
+
+## Lead Sharing to non-Reseller Partner
+
+This process applies when sharing webinar leads with co-marketing partners who are not enrolled in GitLab's partner program and therefore cannot access the standard partner portal for lead sharing.
+
+### Required Consent Language
+
+To ensure compliance when sharing leads with non-partner affiliates, the webinar registration form must include both of the following disclaimers:
+
+**Disclaimer 1 (GitLab Consent):**
+
+> I would like to receive emails from GitLab about products, services and events. GitLab will process your personal data in accordance with the GitLab Privacy Statement found at https://about.gitlab.com/privacy/.
+
+**Disclaimer 2 (Affiliate Sharing Consent):**
+
+> I agree to allow GitLab to share my personal data with its webinar affiliates as applicable, who may send you marketing communications in accordance with the affiliate's privacy policy.
+
+### Data Sharing Method
+
+**Approved Tool: Google Drive**
+
+Process:
+
+1. Export the lead data to an appropriate format
+2. Upload the file to Google Drive
+3. Share the file with only the approved recipient using specific email invitation (not link sharing)
+4. Verify the recipient has successfully accessed and downloaded the file
+Remove sharing access after confirmation of receipt
+
+**Security Notes:**
+
+- Google Drive is approved for Orange Data classification
+- Use caution with sharing settings to ensure only the intended recipient has access
+- Do not use public or "anyone with link" sharing options
+- Unshare the file promptly after the recipient confirms they have downloaded it
 
 <!--#### FY25 GitLab Sales Dev Working Partner Leads
 

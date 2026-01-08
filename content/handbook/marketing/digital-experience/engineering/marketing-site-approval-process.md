@@ -83,10 +83,6 @@ Once an MR is ready for review, approval outlined in the above sequence must occ
 
 All pages of the Marketing site (about.gitlab.com minus /handbook) are included in the requirement of this new approval process.
 
-## Steps to get Approval
-
-When creating a merge request in the [Buyer Experience Repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience) (where we are migrating our marketing pages), please use the [`marketing-site-change` template](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/.gitlab/merge_request_templates/marketing-site-change.md).
-
 ### Step 1: What is changing in this MR?
 
 Please describe the change and link any relevant issues.

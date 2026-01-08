@@ -25,7 +25,7 @@ We communicate respectfully and professionally at all times.
 1. **Focus on what we can directly influence.** There are many factors we can't directly influence and we should avoid spending time discussing those things. For example, we don't talk about our [market capitalization](/handbook/company/being-a-public-company/#market-capitalization) because aspects of this are out of our control. Instead, we should focus on how we can work together to achieve company objectives and grow [annual recurring revenue](/handbook/sales/sales-term-glossary/arr-in-practice/).
 1. **Commit to [active and effective listening](/handbook/leadership/coaching/#essential-coaching-skills)**.
 
-Embracing asynchronous communication and learning to use it effectively requires a mental shift. This can feel unusual or even uncomfortable for those who come from a colocated environment, where in-person meetings and communiques are the norm. Learn more about [mastering the use of the written word in an all-remote setting](/handbook/company/culture/all-remote/effective-communication/).
+Embracing asynchronous communication and learning to use it effectively requires a mental shift. This can feel unusual or even uncomfortable for those who come from a colocated environment, where in-person meetings and communiques are the norm. Learn more about [mastering the use of the written word in an all-remote setting](/handbook/company/culture/all-remote/).
 
 ### Everyone is a moderator
 
@@ -44,13 +44,27 @@ To learn more on when to use asynchronous and synchronous communication, example
 When working on a problem or issue, communicate directly with the people you need support from rather than working through reporting lines. Direct communication with the people you need to collaborate with is more efficient than working through your manager, their manager, or another intermediary.
 Escalate to management if you are not getting the support you need. Remember that everyone is a [manager of one](/handbook/values/#managers-of-one) and they might have to complete their own assignments and inform the reporting lines.
 
+### Communicating When Using Generative AI Tools
+
+1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, appropriateness, and value of any content you share, regardless of how it was created. As the ultimate author, you should read, understand, and refine comments, code or other artifacts before asking others to review.
+   - **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
+   - **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
+   - **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose and repetitive content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group). Consider your audience's time when deciding what to share.
+1. **Protect confidential information**: Be aware of [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/) for the data and AI tooling you're using. Use only approved internal tools for sensitive content.
+1. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
+1. **Don't use AI disclosure to deflect responsibility**: Consider your intent before mentioning AI use. Transparency should add value, not serve as a disclaimer reducing your accountability. If you're mentioning it to hedge against errors, your content may not be ready to share.
+
+AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
+
+If you're a recipient of content you think falls short of this guidance (sometimes called "AI slop"), operate on our principles of ["assume positive intent"](/handbook/values/#assume-positive-intent), ["negative feedback is 1-on-1"](/handbook/values/#negative-feedback-is-1-1), and ["give feedback effectively"](/handbook/values/#give-feedback-effectively).
+
 ## Communicating Potentially GitLab Sensitive Topics
 
 (This guidance supplements and overlaps with [GitLab's SAFE Framework](/handbook/legal/safe-framework/), the guidance on the use of [the internal handbook](/handbook/about/handbook-usage/#the-internal-handbook), and the additional guidance on this page. We ask our team members to consider the factors below in their communication. )
 
 As GitLab matures, we want to continue to foster discussion while evolving our communication guidelines so that topics that are potentially GitLab sensitive are discussed in appropriate forums. This is particularly relevant as team members heavily leverage async modes of communication including merge requests, issues and epics, and in Slack communication.
 
-Words have impact long after they are written, and even when you're communicating internally, the manner in which you speak with one another should be viewed through an external lens. For additional information, please review our [Guidelines for communicating effectively and responsibly through text](/handbook/company/culture/all-remote/effective-communication/).
+Words have impact long after they are written, and even when you're communicating internally, the manner in which you speak with one another should be viewed through an external lens. For additional information, please review our [Guidelines for communicating effectively and responsibly through text](/handbook/company/culture/all-remote/).
 
 ### Confidentiality levels
 
@@ -124,9 +138,9 @@ In those cases, the DRIs may want to engage the [Internal Communications functio
    1. They don't have a subject, so everyone has to remember the topic of each private group based on the participants, or open the group again to read the content.
    1. History is lost when leaving the group or [after 90 days](/handbook/communication/#slack).
 1. It is perfectly fine to create a channel, even for a single customer meeting. These channels should be named "a\_<customer-name>-internal" to indicate their "internal" nature (not shared with customers).
-1. Use [low-context communications](https://en.wikipedia.org/wiki/High-context_and_low-context_cultures) by being explicit in your communications. We are a remote-only company, located all over the world. Provide as much context as possible to avoid confusion. Relatedly, we use [ubiquitous language](#ubiquitous-language) for communication efficiency.
+1. {{% a "low-context" %}} Use [low-context communications](https://en.wikipedia.org/wiki/High-context_and_low-context_cultures) by being explicit in your communications. We are a remote-only company, located all over the world. Provide as much context as possible to avoid confusion. Relatedly, we use [ubiquitous language](#ubiquitous-language) for communication efficiency.
 1. When discussing concepts, be careful not to lean too much into hypotheticals. There is a tipping point in which it decreases value and no longer becomes constructive at helping everyone come into a unified decision.
-1. Consult our [tips for better writing](/handbook/company/culture/all-remote/effective-communication/#tips-for-better-writing).
+1. Consult our [tips for better writing](/handbook/company/culture/all-remote/).
 
 ### Internal Communication Channel Guidance
 
@@ -193,6 +207,7 @@ When you ask:
   Different people might look for different things in the same screenshots.
 - Asking in a single channel helps discoverability, duplicated efforts and reduces noise in other channels.
   Please refrain from asking in general purpose channels like [#frontend](https://gitlab.slack.com/messages/C0GQHHPGW/), [#backend](https://gitlab.slack.com/messages/C8HG8D9MY/), [#development](https://gitlab.slack.com/messages/C02PF508L/) or [#questions](https://gitlab.slack.com/messages/C0AR2KW4B/).
+- For critical production issues, check if there is a related ongoing incident in [`#incidents-dotcom`](https://gitlab.enterprise.slack.com/archives/C08FMPK1DDF). If there is none, please [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
 #### Numbering is for reference, not as a signal
 
@@ -278,9 +293,9 @@ As a later iteration, we will begin tracking the number of emoji reactions for e
 
 Indicate your availability by updating your own calendar using Google's ["out of office"](https://www.theverge.com/2018/6/27/17510656/google-calendar-out-of-office-option) feature and include the dates you plan to be away in your automated response. Note that this feature will automatically decline any meeting invitations during the time frame you select.
 
-1. Put your planned away time including holidays, vacation, travel time, and other leave in your own calendar. Please see [Communicating your time off](/handbook/people-group/paid-time-off/#communicating-your-time-off) for more.
+1. Put your planned away time including holidays, vacation, travel time, and other leave in your own calendar. Please see [Communicating your time off](/handbook/people-group/time-off-and-absence/time-off-types/) for more.
 1. Set your working hours in your Google Calendar settings.
-1. Utilize Time Off by Deel to keep other GitLab team members aware of your [planned time away](/handbook/people-group/paid-time-off/) within Slack.
+1. Utilize Time Off by Deel to keep other GitLab team members aware of your [planned time away](/handbook/people-group/time-off-and-absence/time-off-types/) within Slack.
 
 #### Informal communication
 
@@ -376,7 +391,7 @@ Below are a few things to remember when creating issues:
 
 1. If a user suggests an enhancement, try and find an existing issue that addresses their concern, or create a new one. Ask if they'd like to elaborate on their idea in an issue to help define the first MVC via a subsequent MR.
 1. **Cross link** issues or MRs with related conversations. Another example is to add "Report: " lines to the issue description with links to relevant issues and feature requests. When done, add a comment to relevant issues (and close them if you are responsible for reporting back, or reassign if you are not). This prevents internal confusion and us failing to report back to the reporters.
-1. When cross-linking issues or MRs, include a preview of the content you are linking, to facilitate [low-context communication](/handbook/company/culture/all-remote/effective-communication/#understanding-low-context-communication):
+1. When cross-linking issues or MRs, include a preview of the content you are linking, to facilitate [low-context communication](/handbook/communication/#low-context):
    1. Good: `this would cause performance issue similar to #123456`. The reader has full information on first read and can refer to the link for more.
    1. Avoid: `this would cause issue similar to #123456`. The reader needs to click the link and find the relevant information among other discussion threads, before switching back to the original discussion.
 1. When providing links to specific lines of code relevant to the issue, **always use a permalink** (a link to a specific commit for the file). This ensures that the reference is still valid if the file changes. For more information, see [Link to specific lines of code](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-specific-lines-of-code).
@@ -1437,7 +1452,7 @@ In an all-remote organization effective communication is key to exchanging knowl
 
 If you would like to improve your skills or expand your knowledge on topics relating to Communication at GitLab, check out our resources:
 
-- [Communicating effectively and responsibly through text](/handbook/company/culture/all-remote/effective-communication/)
+- [Communicating effectively and responsibly through text](/handbook/company/culture/all-remote/)
 - [Embracing asynchronous communication](/handbook/company/culture/all-remote/asynchronous/)
 
 **Skills and behavior of applying effective communication as a Team Member**:

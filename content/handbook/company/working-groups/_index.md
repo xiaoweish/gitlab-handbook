@@ -193,6 +193,7 @@ If you are unable to attend the existing working group meeting due to time diffe
 1. [HPT in Product Division](/handbook/company/working-groups/hpt-product-division/)
 1. [Keep around references](/handbook/company/working-groups/keep-around-refs/)
 1. [Product Accessibility](/handbook/company/working-groups/product-accessibility/)
+1. [AI Security](/handbook/company/working-groups/ai-security/)
 
 ## Past Working Groups (alphabetic order)
 

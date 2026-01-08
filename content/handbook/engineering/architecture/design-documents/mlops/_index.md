@@ -154,7 +154,7 @@ Automated model deployment pipeline:
 
 #### 5. API Clients
 
-- [Gitlab MLOps client for Python](https://gitlab.com/gitlab-org/modelops/mlops/gitlab-mlops)
+- [GitLab MLOps client for Python](https://gitlab.com/gitlab-org/modelops/mlops/gitlab-mlops)
 - [Limited MLflow client support](https://docs.gitlab.com/user/project/ml/experiment_tracking/mlflow_client/#supported-mlflow-client-methods-and-caveats): Logging of metrics, artifacts. Creation of models, versions and runs.
 - Command-line (cURL) support with the existing [API](https://docs.gitlab.com/development/documentation/restful_api_styleguide/#curl-examples)
 

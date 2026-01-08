@@ -48,7 +48,7 @@ Below are the GitLab and US-specific leave policies available to US team members
 
 *If leave is taken continuously
 
-If you live in a state where disability or paid family leave benefits are available, GitLab will offset your pay minus these benefits. Please refer to GitLab's [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#parental-leave) policy for more information.
+If you live in a state where disability or paid family leave benefits are available, GitLab will offset your pay minus these benefits. Please refer to GitLab's [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) policy for more information.
 
 ## What Happens Next?
 
@@ -56,7 +56,7 @@ Team members can use this [checklist](https://docs.google.com/document/d/1NCf6Nc
 
 ### State-Specific Leaves
 
-Each US state varies when it comes to types of leave employers are required to allow employees to take. Employees of GitLab Inc. are eligible for our paid time off policy and our Sick Time policy; which will run concurrently with any State or FMLA leave entitlement. Please refer to the [Sick Time Procedures - USA](/handbook/people-group/paid-time-off/#sick-time-procedures---usa) or [Paid Time Off](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) policy for more information.
+Each US state varies when it comes to types of leave employers are required to allow employees to take. Employees of GitLab Inc. are eligible for our paid time off policy and our Sick Time policy; which will run concurrently with any State or FMLA leave entitlement. Please refer to the [Sick Time Procedures - USA](/handbook/people-group/time-off-and-absence/time-off-types/) or [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) policy for more information.
 
 ### The Family Medical Leave Act (FMLA)
 

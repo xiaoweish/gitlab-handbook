@@ -96,7 +96,7 @@ description: "Public Company Headcount Metrics and Processes"
 ### Appendix: Other Talent Acquisition Headcount Definitions
 
 1. [**Greenhouse**](/handbook/hiring/): SSOT for recruiting metrics and pipeline development in various stages of recruiting.
-1. [**Workday**](/handbook/people-group/workday-guide/): SSOT for Actual Starts and Start Dates.
+1. [**Workday**](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854): SSOT for Actual Starts and Start Dates.
 1. **Hires**: Team members who accept an employment offer within a specified period. The start date of the team members' employment is irrelevant. Hires includes Internal Hires.
 1. **Recruiting Capacity**: The capacity of recruiters related to Hires within a specified period. Individual recruiter capacity does not relate to Starts; however, we can estimate the recruiting organization's broader capacity for Starts by looking at historical Hire to Start data.
 1. **Offer Accept**: The date on which a candidate signs the Offer and is transferred into Workday. This process ideally happens within 24 business hours of signing the Offer, but may be backdated to the date of signature as needed.

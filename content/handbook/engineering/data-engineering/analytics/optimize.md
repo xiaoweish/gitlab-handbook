@@ -244,7 +244,7 @@ Once an issue has been estimated, it can then be moved to `workflow::scheduling`
 
 We plan in monthly cycles in accordance with our [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline). Meeting this timeline is up to the discretion of individual groups. A typical Optimize planning cycle looks like:
 
-- By the 4th, Product should have created a planning issue for their group in the [Manage project](https://gitlab.com/gitlab-org/manage/issues) for the coming release.
+- By the 4th, Product should have created a planning issue for their group in the [Optimize Group Admin project](https://gitlab.com/gitlab-org/analytics-section/optimize-group/admin/-/issues) for the coming release.
   - This issue should include a tentative plan for the release, along with links to boards that represent the proposed work for the milestone.
   - A board filtered by the `Next 1 - 3 releases` milestone is used to caputure upcoming issues.
   - Issues of particular significance to our stage's strategy should be marked with `direction`.
@@ -266,7 +266,7 @@ Issues labeled `Stretch` are stretch goals for delivering in the current milesto
 
 Issues that have previously been agreed upon and labeled as `Community contribution` should be [triaged](/handbook/product-development/how-we-work/issue-triage/) to ensure they have:
 
-- A clear [implementation plan](/handbook/engineering/devops/dev/create/remote-development/community-contributions/#treat-wider-community-as-primary-audience).
+- A clear [implementation plan](/handbook/engineering/devops/create/remote-development/community-contributions/#treat-wider-community-as-primary-audience).
 - A relevant weight estimate.
 - The `Seeking community contributors` label assigned.
 
@@ -390,7 +390,7 @@ Although we have a bias for asynchronous communication, synchronous meetings are
 | Frequency | Meeting                              | DRI         | Possible topics                                                                                        |
 |-----------|--------------------------------------|-------------|--------------------------------------------------------------------------------------------------------|
 | Weekly    | Group-level meeting                  | Engineering Managers | Ensure current release is on track by walking the board, unblock specific issues                       |
-| Monthly   | Planning meetings                    | Product Managers         | See [Planning](/handbook/engineering/devops/dev/plan/) section |
+| Monthly   | Planning meetings                    | Product Managers         | See [Planning](/handbook/engineering/devops/plan/) section |
 
 For one-off, topic specific meetings, please always consider recording these calls and sharing them (or taking notes in a [publicly available document](https://docs.google.com/document/d/1kE8udlwjAiMjZW4p1yARUPNmBgHYReK4Ks5xOJW6Tdw/edit)).
 

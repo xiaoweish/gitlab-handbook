@@ -10,12 +10,7 @@ This is a short course designed to help with your understanding of psychological
 
 We are doing this to ensure we create an environment where everyone is able to thrive, as well as easily embody our values of Collaboration, Results, Efficiency, DIB, Iteration and Transparency, and the operating principles that accompany this. In this course you will see how certain actions can quickly lead to erosion of these values and the erosion of trust amongst team members.
 
-There are two ways to take the course. You can:
-
-- Watch the [videos](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/psychological-safety-understanding-empowerment-and-self-reflection) on Level Up.
-- Read the content, which can be done on Level Up where you achieve your badge.
-
-You are free to do both of course, but the content is duplicated across the two mediums.
+We're currently looking for a new solution to house the course. For now the content is available below.
 
 ## Introduction to Psychological Safety
 

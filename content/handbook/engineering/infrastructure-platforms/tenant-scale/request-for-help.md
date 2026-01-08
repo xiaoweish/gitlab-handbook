@@ -52,7 +52,7 @@ Please create issues in the [Request For Help Repo](https://gitlab.com/gitlab-co
 
 #### Request for Help (RFH) Requirements
 
-- RFHs must generally be opened by Support Engineers once a support ticket exists, this allows for alignment across multiple organizations incase of customer escalations. Support engineers typically will be the first to help with emergencies/escalations and we want to make sure all stakeholders are aligned on the context available. 
+- RFHs must generally be opened by Support Engineers once a support ticket exists, this allows for alignment across multiple organizations incase of customer escalations. Support engineers typically will be the first to help with emergencies/escalations and we want to make sure all stakeholders are aligned on the context available.
 - Include all relevant context and previous troubleshooting steps
 - Issues with no updates for 2 weeks will be auto-closed by the team
 
@@ -65,7 +65,7 @@ Please refer to the various team pages for response times.
 
 For outages and other urgent matters that require immediate attention:
 
-- Use GitLab's [incident management](../../infrastructure/incident-management/) processes
+- Use GitLab's [incident management](../incident-management/) processes
 - Contact the appropriate on-call engineer if your organization has established escalation procedures
 - For P1 emergencies, you may also reach out directly in team Slack channels while creating the formal issue
 

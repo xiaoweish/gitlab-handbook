@@ -78,7 +78,7 @@ We recommend you set NordLayer to auto-connect when using untrusted WiFi (networ
 
 ## NordLayer for System Administration
 
-NordLayer is also used for system administration purposes, providing secure access to internal systems and resources via dedicated IP addresses that are limited to certain GitLab Team Members. If you require acecss to these dedicated IP addresses, please request the access via [Lumos](/handbook/security/corporate/systems/lumos/ar/) and select `Permission:Dedicated Gateway`.
+NordLayer is also used for system administration purposes, providing secure access to internal systems and resources via dedicated IP addresses that are limited to certain GitLab Team Members. If you require access to these dedicated IP addresses, please request the access via [Lumos](/handbook/security/corporate/systems/lumos/ar/) and select `Permission:Dedicated Gateway`.
 
 Here are some key points about using NordLayer for system administration:
 

@@ -2,7 +2,12 @@
 title: People Policies
 description: "GitLab's People policies support all GitLab team members and ensures their safe and thriving work environment."
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_ps
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 <!-- markdownlint-disable MD049 -->
 
@@ -50,9 +55,15 @@ This policy applies to all current team members and candidates for open roles. I
 
 Please report any relationship with a significant other or family member to your People Business Partner, if you find yourself in a reporting relationship with the significant other or family member. Furthermore, if two team members who are in a reporting relationship become significant others or family members in the course of their employment, they should also report the relationship to the People Business Partner. Transfers, promotions, and future work assignments will be made in accordance with all applicable anti-discrimination laws and policies.
 
-## Individuals with Disabilities Policy
+## Global Accessibility and Accommodations Policy
 
-GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility.
+### Global Accessibility Definition
+
+Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
+
+**Standard Equipment and Accommodations Framework**
+
+**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets. Individualized workplace modifications beyond standard equipment offerings may be provided as a reasonable accommodation/adjustment (see definition below) in accordance with applicable law.
 
 ### Global Reasonable Accommodation/Adjustment Definition
 
@@ -66,7 +77,7 @@ These accommodations are implemented unless they would:
 
 _Note: Specific legal standards for reasonableness vary by country. Please consult with your Team Member Relations Partner for any country-specific queries._
 
-**Global Undue Hardship Definition
+**Global Undue Hardship Definition**
 
 An accommodation request would create an undue hardship (or disproportionate burden) if it would:
 
@@ -76,15 +87,13 @@ An accommodation request would create an undue hardship (or disproportionate bur
 
 This assessment is made through a partnership between the team member, their manager, People Business Partners, Team Member Relations, and Legal, considering the specific essential functions of the role and departmental context.
 
-### Global Accessibility Definition
-
-Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
-
 ### Team Members Requesting Accommodations
 
 Please submit your request for an accommodation by submitting a ticket in HelpLab. Your answers will be viewed only by the Team Member Relations Team (TMR), and only the requested accommodation(s) will be shared with your Manager/PBP as needed.
 
 Team Members are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to perform the essential functions of your job, in accordance with applicable law. The TMR will provide you with any necessary paperwork, and assist you with your request.
+
+**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab.
 
 - [U.S. Specific Policy](/handbook/people-policies/inc-usa/)
 
@@ -146,7 +155,7 @@ GitLab understands there are extenuating circumstances that can occur. In the in
 
 - The team member should notify their manager about the situation, should a period of unavailability be a foreseen possibility.
 - The team member and manager should consider exchanging cell phone numbers to stay in contact as much as possible in the case that the situation should escalate. If you are based in different countries, consider ensuring you and your manager both have an app that facilitates international communication (ex. Whatsapp, Zalo, etc.). If costs are incurred when trying to contact your manager, this can be considered a business expense and can be submitted for reimbursement through [Navan Expense](/handbook/finance/expenses/).
-- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/paid-time-off/) to take the time you need.
+- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) to take the time you need.
 
 #### Examples of Potential Extenuation Circumstances
 
@@ -228,7 +237,7 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
     - Encourage consultation with our employee assistance programs.
 1. What are we doing to get there?
     - Talk about mental health issues and ideas in the #mental_health_aware Slack channel.
-    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/paid-time-off/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
+    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/time-off-and-absence/time-off-types/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
     - In addition to our current EAP programs available for employees, we encourage GitLab team members to take a look at these [Resources for Employees](https://www.workplacestrategiesformentalhealth.com/topic/Resources-for-employees) for insight into reclaiming well-being at work, off work, and return to work.
     - We believe that our values and culture lends itself to being able to discuss mental health open and honestly without being stigmatized, but let's work together to make it even more inclusive. For example, Finding the right words:
         - "How can we help you do your job?"
@@ -237,7 +246,7 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
         - "It's always OK to ask for help."
         - "It's hard for me to understand exactly what you're going through, but I can see that it's distressing for you."
 
-        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/paid-time-off/#recognizing-burnout) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
+        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
 
 Any questions or concerns? Please feel free to contact the People Operations team via HelpLab.
 
@@ -246,7 +255,7 @@ Any questions or concerns? Please feel free to contact the People Operations tea
 - [Backgound Screenings](/handbook/people-group/contracts-probation-periods/#background-screenings)
 - [Contracts, Background Screenings, Probation Periods, and PIAA](/handbook/people-group/contracts-probation-periods/#piaa-proprietary-information-and-assignment-agreement)
 - [Outside Employment and Activities](/handbook/people-group/contracts-probation-periods/#outside-employment-paid-or-unpaid-projects-and-potentially-conflicting-activities)
-- [Paid Time Off](/handbook/people-group/paid-time-off/)
+- [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [Leave of Absence](/handbook/people-policies/leave-of-absence/)
 - [Return of Property](/handbook/people-group/offboarding/#returning-property-to-gitlab)
@@ -367,7 +376,7 @@ To ensure the physical and mental health and safety of our team members in the U
 
 The handbook also has a wealth of information and recommendations for setting up your workspace and procuring the proper equipment:
 
-- [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
+- [How to Create an Ergonomic Workspace](/handbook/hiring/)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
 - [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
 - [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)
@@ -407,7 +416,7 @@ To ensure the physical and mental health and safety of our team members in Austr
 
 **Right to Disconnect**
 
-- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#gitlab-pty-australia-right-to-disconnect)
+- [Right to Disconnect](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#right-to-disconnect)
 {{% /details %}}
 
 {{% details summary="GitLab PTY (New Zealand)" %}}
@@ -427,7 +436,7 @@ To ensure the physical and mental health and safety of our team members in New Z
 
 **Health and Safety**
 
-- [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
+- [How to Create an Ergonomic Workspace](/handbook/hiring)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
 - [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
 - [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)

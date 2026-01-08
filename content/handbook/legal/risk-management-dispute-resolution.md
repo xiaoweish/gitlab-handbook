@@ -1,5 +1,5 @@
 ---
-title: "Risk Management and Dispute Resolution"
+title: "Risk Management and Dispute Resolution (RMDR)"
 description: "RMDR processes, policies, and resources"
 ---
 

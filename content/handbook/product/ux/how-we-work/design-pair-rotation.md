@@ -80,23 +80,23 @@ Pairs to avoid
 
 -->
 
-| Designer          | Design Pair                |
-|-------------------|----------------------------|
-| Alyssa Trinh      | Sascha Eggenberger         |
-| Jason Hung        | Pedro Moreira da Silva     |
-| Erhan D'Silva     | Austin Regnery             |
-| Julia Miocene     | Alex Fracazo, Bonnie Tsang |
-| Sayo Bittencourt  | Chad Lavimoniere           |
-| Becka Lippert     | Libor Vanc                 |
-| Nick Leonard      | Sam Reiss                  |
-| Annabel Gray      | Andrew Bacon               |
-| Taylor Vanderhelm | Michael Moyers             |
-| Emily Bauman      | Andrew Cummins             |
-| Torian Parker     | Timothy Noah               |
-| Jesse Hoek        | Katie Macoy                |
-| Jeremy Elder      | Lina Fowler                |
-| Veethika Mishra   | Michael Le                 |
-| Nick Brandt       | Divya Alagarsamy           |
-| Mark Unthank      | Graham Bachelder           |
-| Jesse Young       | Michael Fangman            |
-| Ilonah Pelaez     | Dan Mizzi-Harris           |
+| Designer          | Design Pair                   |
+|-------------------|-------------------------------|
+| Alyssa Trinh      | Sascha Eggenberger            |
+| Jason Hung        | Pedro Moreira da Silva        |
+| Erhan D'Silva     | Austin Regnery                |
+| Julia Miocene     | Diego Adams                   |
+| Mark Unthank      | Jaclyn Touchstone             |
+| Alex Fracazo      | Bonnie Tsang                  |
+| Sayo Bittencourt  | Chad Lavimoniere              |
+| Becka Lippert     | Libor Vanc                    |
+| Nick Leonard      | Sam Reiss                     |
+| Annabel Gray      | Andrew Bacon                  |
+| Taylor Vanderhelm | Michael Moyers                |
+| Emily Bauman      | Andrew Cummins                |
+| Torian Parker     | Timothy Noah                  |
+| Jesse Hoek        | Katie Macoy                   |
+| Jeremy Elder      | Lina Fowler                   |
+| Veethika Mishra   | Michael Le                    |
+| Jesse Young       | Michael Fangman               |
+| Ilonah Pelaez     | Dan Mizzi-Harris              |

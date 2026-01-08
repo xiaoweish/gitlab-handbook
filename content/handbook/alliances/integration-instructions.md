@@ -23,18 +23,27 @@ Once [these steps](https://about.gitlab.com/partners/technology-partners/integra
 
 Once you have the above items, follow these steps to add yourself to the Partners page:
 
-1. Sign into gitlab.com and navigate to the home project of [www.gitlab.com](https://gitlab.com) found [here](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/). Click on the **'Fork'** button at the top right to make a copy of the repository within your account.
+1. Sign into gitlab.com and navigate to the home project of [www.gitlab.com](https://gitlab.com) found [here](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/content/en-us/partners/technology-partners/index.yml?ref_type=heads). Click on the **'Fork'** button at the top right to make a copy of the repository within your account.
 1. Next, click on the **'Web IDE**' button to make changes to specific YAML files.
 1. Navigate to the '/content' directory in the left pane and you will see the `apps.yml` file within the folder. Click on the file to open it within the WebIDE. Add the following fields to the correct category of the file and enter the following application information into each of the blank fields:
 
 ```yaml
-- title: Company Name
-     content:  Description
-     links:
-       - url: Company URL
-         title: Company Name
-       - url: Technical documentation URL
-         title: Company Name for GitLab
+  - title: Company title
+    content: >-
+      Description
+    id: lower-case-company-title
+    image:
+      config:
+        src: https://res.cloudinary.com/about-gitlab-com/image/upload/v1757963815/qljiyvb5eatav26mhdxw.png
+    category: Category
+    links:
+      - text: Link name
+        config:
+          href: link-url.com
+          variant: tertiary
+          dataGaName: Link name
+          dataGaLocation: body
+
 ```
 
 Choose the app's category accordingly. The code block is to be added **to the end** of the category list it belongs to.

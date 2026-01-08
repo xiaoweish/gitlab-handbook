@@ -153,7 +153,7 @@ La Société vous demande de [respecter le temps des autres](/handbook/values/#b
 
 ### 9. Conseils
 
-En plus des conseils donnés à l'échelle globale dans la section Communicating Your Time Off [Communiquer sur votre temps libre](/handbook/people-group/paid-time-off/#communicating-your-time-off), prenez connaissance des conseils suivants pour améliorer votre capacité à vous déconnecter du travail, à tirer le meilleur parti de vos congés et à faciliter votre retour au travail:
+En plus des conseils donnés à l'échelle globale dans la section Communicating Your Time Off [Communiquer sur votre temps libre](/handbook/people-group/time-off-and-absence/time-off-types/), prenez connaissance des conseils suivants pour améliorer votre capacité à vous déconnecter du travail, à tirer le meilleur parti de vos congés et à faciliter votre retour au travail:
 
 - Désabonnez-vous de tous les MR qui seront probablement résolus pendant votre absence, ce qui vous évitera d'avoir à traiter tous les e-mails qu'ils vous enverront à votre retour.
 - Mettez en place des filtres de messagerie pour classer les e-mails dans des catégories que vous pourrez traiter un par un à votre retour.

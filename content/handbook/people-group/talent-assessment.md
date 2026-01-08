@@ -1,8 +1,97 @@
 ---
 title: Talent Assessment
-description: "Overview of three critical pieces of GitLab's talent development program: performance, growth potential, and key talent."
+description: "Our talent assessment process is how we recognize and grow the people who make GitLab successful. By evaluating performance, identifying growth potential, and spotlighting key talent, we create clarity on where you stand, where you're headed, and how we'll support you getting there."
 ---
 <!-- markdownlint-disable MD051 -->
+
+**Looking for something specific? This page is designed to be a comprehensive resource, which means there's a lot here. Rather than reading start to finish, use the navigation below to jump directly to the questions you're asking or the tasks you need to complete. Each link takes you straight to the information that matters to you.**
+
+### Quick Start: What You Need to Know Now
+
+- [What's happening with the FY26 Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
+
+- [What are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
+
+- [Who participates in this process?](/handbook/people-group/talent-assessment/#eligibility)
+
+### Understanding How We Evaluate Talent
+
+- [Why does GitLab do talent assessments?](/handbook/people-group/talent-assessment/#purpose)
+
+- [How do we look at performance at GitLab?](/handbook/people-group/talent-assessment/#what-is-performance)
+
+- [What does "growth potential" actually mean?](/handbook/people-group/talent-assessment/#what-is-growth)
+
+- [What is the 9-box?](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)
+
+- [What if I'm new here or just got promoted?](/handbook/people-group/talent-assessment/#too-new-to-rate)
+
+### Your Role in the Process
+
+- [What do I need to do as a team member?](/handbook/people-group/talent-assessment/#team-member-self-evaluations)
+
+- [What do I need to do as a manager?](/handbook/people-group/talent-assessment/#matrix-assessment-timeline)
+
+- [Can I use Claude or AI tools to help me?](/handbook/people-group/talent-assessment/#information-guide)
+
+### The Calibration Process
+
+- [What happens during calibration and why does it matter?](/handbook/people-group/talent-assessment/#calibration)
+
+- [How do we ensure this process is fair?](/handbook/people-group/talent-assessment/#calibration-session)
+
+### After the Assessment: What Comes Next
+
+- [How will my manager share results with me?](/handbook/people-group/talent-assessment/#best-practices-for-communicating-performancegrowth-potential-factors)
+
+- [What happens next with my development and growth?](/handbook/people-group/talent-assessment/#sample-next-steps)
+
+### Special Topics
+
+- [How does GitLab identify key talent?](/handbook/people-group/talent-assessment/#key-talent)
+
+- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#key-talent-and-single-points-of-failure-spof)
+
+- [What is succession planning and how does it work?](/handbook/people-group/talent-assessment/#succession-planning)
+
+### Manager Resources & Scenarios
+
+- [Sample scripts for delivering assessments](/handbook/people-group/talent-assessment/#sample-script-for-delivering-a-talent-assessment)
+
+- [Common manager scenarios and how to handle them](/handbook/people-group/talent-assessment/#talent-assessment---manager-scenarios)
+
+- [Templates and job aids](/handbook/people-group/talent-assessment/#resources)
+
+## FY26 Talent Assessment & Q2 Promotion Cycle
+
+**Want the quick version?** Here's your TLDR on the next talent assessment cycle …
+
+**New for FY26:** We're combining the talent assessment cycle with Q2 promotion nominations to create a more streamlined experience. This means one assessment window where both performance/growth potential ratings and promotion nominations happen together.
+
+**Quick Timeline:**
+
+- **December 2025:** Get ready - [assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) template and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available to start drafting
+
+- **January 12-23, 2026:** Team members complete self-assessment in Workday
+
+- **January 26-30, 2026:**  Managers complete "Assess My Team" in Workday including promotion nominations
+
+- **February 2-27, 2026:** Leadership calibration sessions
+
+- **March 13, 2026:** Manager finalizes and submits team member assessment form
+
+- **March 2026:** Annual Compensation Review (ACR)
+
+- **End of April 2026:** Manager communication window (specific dates to be communicated)
+
+- **May 1, 2026:** Promotions and compensation changes effective
+
+**Want all the details?** Jump to the [full timeline](/handbook/people-group/talent-assessment/#fy26-talent-assessment) for more details, or keep scrolling to learn about our approach, philosophy, and get answers to common questions.
+
+**New to talent assessment at GitLab or need a refresher?** This page covers everything from the "why" behind our process to step-by-step guidance. We encourage you to read through - especially if you're a new manager or haven't been through a cycle with us before.
+
+**Questions?** More details will be shared through January scheduled AMA sessions, or reach out to your People Business Partner.
+
 ## Purpose
 
 The purpose of the Talent Assessment Program is to identify and retain team members who drive the success of our organization. This is a top priority and strategic process for people managers at GitLab. Our Talent Assessment Program (which is a critical piece of our overall [Talent Development Program](/handbook/people-group/talent-development-program/) serves as a mechanism to help mitigate a couple of our biggest concerns: [lack of performance management](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/#underperformance) and [losing key people](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/#key-people-leave).
@@ -123,10 +212,6 @@ Growth Potential:
 - **Exceeding**: 25%
 
 Remember that "Developing" for Performance and Growth Potential should not be automatically associated with underperformance, and that many newly promoted team members and new hires fall into this category.
-
-### The Performance Factor
-
-While the primary objective of the performance axis of the Performance/Growth Potential Matrix is to calibrate team member performance, this axis of the matrix also directly impacts the [Performance Factor](/handbook/total-rewards/compensation/compensation-review-cycle/#performance-factor), which is a determining factor in the annual compensation review. Please reference the [Total Rewards Performance Factor page](/handbook/total-rewards/compensation/compensation-review-cycle/#performance-factor) for more detail on compensation impact.
 
 ### Measuring Performance
 
@@ -319,9 +404,7 @@ It is **absolutely essential** that managers complete the required pre-work to e
 - Review the team member's own [Self-Evaluation](#team-member-self-evaluations)  if they have completed one, if they wished to complete one.
 - Review the Job Family/Families that will be calibrated in detail
 - Review our competencies
-  - [Talent Assessment Training](https://university.gitlab.com/access/saml/login/internal-team-members?returnTo=https://university.gitlab.com/learn/course/fy26-talent-assessment-training)
   - [Job frameworks](/handbook/company/structure/#job-frameworks)
-  - [High Performing Team Indicators](/https://internal.gitlab.com/handbook/company/high-performing-teams/?search=values#high-performing-teams-indicators)
   - [Values competencies](/handbook/people-group/competencies/#values-competencies)
   - [Remote work competencies](/handbook/people-group/competencies/#remote-work-competencies)
   - [Functional competencies](/handbook/people-group/competencies/#functional-competencies) *(if applicable)*
@@ -333,7 +416,6 @@ It is **absolutely essential** that managers complete the required pre-work to e
     - Anything else noteworthy (i.e. recently promoted or transferred, etc.)
 - Keep the [SBI Model](/handbook/people-group/guidance-on-feedback/#s-b-i-model) (Situation, Behavior, Impact) in mind when adding notes for strengths/accomplishments and improvement areas. Each point should include clear examples and blanket statements should be avoided.
 - Review the notes of your peers for other team members and add feedback/questions/thoughts for discussion
-- If you did not attend the people manager live training session, please access the training video.
 
 #### Topics To Avoid
 
@@ -351,35 +433,43 @@ After the calibration sessions the performance and growth potential outcomes can
 - Identifying [L&D opportunities](/handbook/people-group/learning-and-development)
 - Succession Planning
 
-## Q4 Formal Talent Assessment
+## FY26 Talent Assessment
 
 ### Timeline
 
-Detailed dates for FY26 are pending and process is subject to modification. In general the timeframe runs from January through March with ACR (compensation statement) release in April and compensation changes and promos effective beginning of May.
+The FY26 talent assessment cycle runs from January through April, with promotions and compensation changes effective May 1, 2026. **This cycle combines talent assessments with Q2 promotion nominations** to streamline the process for managers and team members.
 
-Note that different departments may have additional due dates built into the high level timeline, so please follow up with your [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) if you have any questions.
+Note that different departments may have additional due dates built into the high-level timeline below. Please follow up with your [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) if you have questions specific to your division.
 
-Below are the current activities for the formal assessment beginning in Q4 (January)
+- **December:** Offline versions of [self-assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available for early drafting
 
-- Kick off Optional Self-Evaluation cycle for all Team Members
-- Due date for all Self-Evaluations
-- Managers begin to review their team members self evaluations and gather feedback. Workday Calibration cycle opens and Calibration discussions occur
-- 5:00pm PST Workday Calibration will be locked
-- Kick off the Manager Evaluation cycle in Workday
-- Annual Compensation Review Kicks off for Managers
-- Due date for all Manager evaluations. Talent Assessment in Workday is locked.
-- Total Rewards and final E-Group review and approval
-- Managers can communicate Performance/Growth Potential assessment and Annual Compensation Review to team members
-- Talent Assessments pending in Workday will be auto advanced to team members*
-- Annual Compensation Review effective date
+- **January 12:** Self-assessment opens in Workday for all team members (due: January 23).  *Note*: Self-assessments automatically advance to managers upon submission. Managers can begin their reviews and ratings immediately without waiting for the mass-advance on January 23.
 
-*Team members who are on Leave of Absence (LOA) on TBD are excluded from the auto advancement of their talent assessment until they return to work.
+- **January 23:** Incomplete self-assessments are mass-advanced to managers
 
-Note: For full details on our Annual Compensation Review (ACR) timeline and cycle, please refer to our ACR [handbook page](/handbook/total-rewards/compensation/compensation-review-cycle/).
+- **January 26-30:** Manager Talent Assessment ratings and promotion nominations due in Workday (via "Assess My Team")
+
+- **February 2-27:** Leadership calibration sessions
+
+- **February 27:** Calibration window closes, all ratings and nominations finalized
+
+- **March 13:** Manager finalizes and submits team member assessment form in Workday
+
+- **March:** Annual Compensation Review (ACR)
+
+- **End of April:**  Manager communication window (specific dates to be communicated)
+
+- **May 1:** Promotions and cash compensation changes effective
+
+Note: This timeline represents the high-level flow for the combined cycle. More detailed guidance, including specific division timelines and process details, will be shared through your respective People Business Partner, January AMAs, and updated resources as we approach each phase.
+
+*Team members who are on Leave of Absence (LOA) are excluded from the auto advancement of their talent assessment until they return to work.
+
+For full details on our Annual Compensation Review (ACR) timeline and cycle, please refer to our ACR [handbook page](/handbook/total-rewards/compensation/compensation-review-cycle/).
 
 ### Cadence
 
-GitLab completes talent assessment *at least* once per year in Q4, with a recommended informal mid-year check-in. The formal assessment ideally takes place prior to the [annual compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/#annual-compensation-review). Our e-group completes Performance/Growth Potential Matrix multiple times a year for their direct reports.
+GitLab completes talent assessment annually, with a recommended informal mid-year check-in. 
 
 ### Eligibility
 
@@ -414,9 +504,8 @@ The cut-off date to determine whether to assess team members as Too New to Rate 
 
 Guidelines are as follows:
 
-1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2024-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2024-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
-1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2024-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2024-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
-1. **Exception for FY25 Talent Assessment Cycle**: Due to the transition of our promotion cycles, team members who receive a promotion effective in the FY26 Q1 (Feb 1) cycle, will receive a talent assessment rating that is reflective of their full FY25 performance, and not be classed as TNTR for this talent assessment cycle. For example, if a Senior Manager is promoted to Director effective 2025-02-01, their Talent Assessment should reflect their Senior Manager level to ensure we are capturing a full year of Performance and Growth Potential feedback.
+1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
+1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
 
 It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
 
@@ -496,8 +585,8 @@ The Talent Assessment involves all team members and managers.
 - Team Members are assessed according to [performance](#what-is-performance) and [growth potential](#what-is-growth). Team Members should be prepared to have a conversation with their manager about their performance and growth potential in **Q1** each year.
 - Managers assess their team members' [performance](#what-is-performance) and [growth potential](#what-is-growth). Managers attend calibration meetings in which team members' ratings are discussed and evaluated to ensure consistency and minimize bias. Once the program closes, managers are responsible for communicating Performance/Growth Potential Factor to team members.
 
-- **Can I use Claude or other AI tools to help me with my self evaluation?**
-- Yes. You may use Claude, Insights, and GitLab Wrapped to assist in the preparation of your self evaluation.  AI tools like these can be super helpful to assist you in gathering information about your accomplishments, or helping you brainstorm how you might refine your self evaluation. However, meaningful human input and review is always required, and you should not rely solely on Claude to write your self-evaluation.
+- **Can I use Claude to help me with my self evaluation?**
+- Yes. You may use Claude to assist in the preparation of your self evaluation.  Claude can be super helpful to assist you in gathering information about your accomplishments, or helping you brainstorm how you might refine your self evaluation. However, meaningful human input and review is always required, and you should not rely solely on Claude to write your self-evaluation.
 
 - **Can I utilize Claude or other AI tools to help with manager evaluations?**
 - Claude is the only AI tool you are permitted to use for this purpose, and it may only be used to assist in the writing of manager evaluations. Use of Insights, GitLab Wrapped, or any other AI tool for the assessment of team members or the writing of manager evaluations is not permitted. Claude can be super helpful to assist you in brainstorming how you might refine the feedback in your manager evaluation. However, meaningful human input is required in assessing performance and growth potential of your team members, and you should not rely solely on Claude to write manager evaluations. We also have a robust calibration process in our talent assessment program to ensure we are consistently and fairly assessing performance and growth potential across GitLab.
@@ -677,12 +766,7 @@ Recommended process for our Mid Year check-in will be as follows:
 
 ### Timeline
 
-Mid-Year Check-In Timeline (FY2026):
-
-- 2025-06-16 – 2025-06-30: Manager & Team Member preparation & 360 feedback gathering (optional)
-- w/c 2025-06-30 & 2025-07-07: People Manager Enablement Sessions
-- 2025-07-01 – 2025-07-18: Mid-year conversations conducted & documented
-- 2025-07-21 – 2025-07-25:Follow-up on development & performance goals
+Mid-Year Check-In Timeline (FY2027): (to be updated)
 
 ## Succession Planning
 
@@ -856,12 +940,6 @@ A couple of options for Key Talent Engagement Discussions that managers can cons
 
 1. **Before Mid-Year check-in**: Before our company-wide [Mid-Year check-ins](/handbook/people-group/talent-assessment/#mid-year-check-in). This cadence would be 1) Key Talent Engagement Discussions, 2) Mid year check-in discussion, 3) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). Touching base with Key Talent ahead of Mid-year check-ins can help provide an insightful baseline and level of insight before going into more performance-focused discussions.
 
-In FY'24 Q2, we will begin *optional* Key Talent Engagement Discussions across the organization aligned with our upcoming mid-year check-in process. For divisions or departments that choose to opt in, the high level timeline would be as follows (exact dates TBD):
-
-- May: Key Talent Engagement Discussions (optional)
-- June: [Mid year check-ins](/handbook/people-group/talent-assessment/#mid-year-check-in) (required)
-- July: IGP (Individual Growth Plan) development (optional)
-
-1. **After our [Talent Assessment cycle](/handbook/people-group/talent-assessment/#q4-formal-talent-assessment)**: This cadence would be 1) Self-assessment, 2) Talent Assessment performance review discussion, 3) Key Talent Engagement Discussion, 4) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). We recommend that Key Talent Engagement Discussions occur *after* Talent Assessments as opposed to before to ensure we have the most recent group of key talent calibrated and confirmed before Key Talent Engagement Discussions occur.
+1. **After our [Talent Assessment cycle](/handbook/people-group/talent-assessment/#fy26-talent-assessment)**: This cadence would be 1) Self-assessment, 2) Talent Assessment performance review discussion, 3) Key Talent Engagement Discussion, 4) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). We recommend that Key Talent Engagement Discussions occur *after* Talent Assessments as opposed to before to ensure we have the most recent group of key talent calibrated and confirmed before Key Talent Engagement Discussions occur.
 
 As mentioned above, Key Talent Engagement Discussions can be done at any point during the year, it is not necessary that they are coupled with our Mid year check-in process.

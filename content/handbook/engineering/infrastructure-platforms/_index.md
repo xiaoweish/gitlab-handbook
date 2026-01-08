@@ -13,9 +13,9 @@ Deliver the industry leading SaaS solutions, empowering organizations worldwide 
 
 ## Getting Assistance
 
-If you're a GitLab team member and are looking to alert the Infrastructure Platforms teams about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident).
+If you're a GitLab team member and are looking to alert the Infrastructure Platforms teams about an availability issue with GitLab.com, please find quick instructions to report an incident here: [Reporting an Incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
-For all other queries, please see the [getting assistance](/handbook/engineering/infrastructure/getting-assistance/) page.
+For all other queries, please see the [getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/) page.
 
 ## Direction
 
@@ -36,7 +36,7 @@ flowchart LR
     click DE "/handbook/engineering/infrastructure-platforms/developer-experience/"
 
     I --> GD[GitLab Dedicated]
-    click GD "/handbook/engineering/infrastructure/team/gitlab-dedicated/"
+    click GD "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/"
     I --> PRODENG[Production Engineering]
     click PRODEND "/handbook/engineering/infrastructure/team/production-engineering/"
     I --> SD[GitLab Delivery]
@@ -44,7 +44,7 @@ flowchart LR
     I --> TS[Tenant Scale]
     click TS "/handbook/engineering/infrastructure-platforms/tenant-scale/"
 
-    PRODENG --> Networking & Incident Management
+    PRODENG --> NIM[Networking & Incident Management]
     click Foundations "/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/"
     PRODENG --> Runners[Runners Platform]
     click Runners "/handbook/engineering/infrastructure-platforms/production-engineering/runners-platform/"
@@ -52,8 +52,8 @@ flowchart LR
     click Observability "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
     PRODENG --> Runway
     click Runway "/handbook/engineering/infrastructure/team/runway/"
-    PRODENG --> FO[FinOps]
-    click FO "/handbook/engineering/infrastructure/team/finops/"
+    PRODENG --> CCU[Cloud Cost Utilization]
+    click CCU "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/"
 
     DE --> DevA[Development Analytics]
     click DevA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/"
@@ -68,33 +68,30 @@ flowchart LR
     click TG "/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/"
 
     GD --> E[Environment Automation]
-    click E "/handbook/engineering/infrastructure/team/gitlab-dedicated/environment-automation/"
+    click E "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/environment-automation/"
     GD --> PSS[Public Sector Services]
-    click PSS "/handbook/engineering/infrastructure/team/gitlab-dedicated/us-public-sector-services/"
+    click PSS "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/"
     GD --> Switchboard
-    click Switchboard "/handbook/engineering/infrastructure/team/gitlab-dedicated/switchboard/"
+    click Switchboard "/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard/"
 
     SD --> B[Build]
     click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
-    SD --> Framework
-    click Framework "/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/"
-    SD --> R[Release]
+    SD --> Operate
+    click Operate "/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/"
+    SD --> R[Release and Deploy]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> D[Deploy]
-    click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-
+    SD --> O[Unnamed Team]
+    click O "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/operate/"
 
     TS --> DA[Data Access]
     click DA "/handbook/engineering/infrastructure-platforms/data-access/"
 
-    DA --> DO[Database Operations]
-    click DO "/handbook/engineering/infrastructure-platforms/data-access/database-operations/"
     DA --> Durability
     click Durability "/handbook/engineering/infrastructure-platforms/data-access/durability/"
     DA --> Git
-    click Git "/handbook/engineering/infrastructure-platforms/data-access/git/"
+    click Git "/handbook/engineering/infrastructure-platforms/tenant-scale/git/"
     DA --> Gitaly
-    click Gitaly "/handbook/engineering/infrastructure-platforms/data-access/gitaly/"
+    click Gitaly "/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/"
 
     TS --> RT[Runtime]
     click RT "/handbook/engineering/infrastructure-platforms/tenant-scale/"
@@ -108,7 +105,7 @@ flowchart LR
 
 ## Dogfooding
 
-The Infrastructure Platforms department uses GitLab and GitLab features extensively as the main tool for operating many [environments](/handbook/engineering/infrastructure/environments/), including GitLab.com.
+The Infrastructure Platforms department uses GitLab and GitLab features extensively as the main tool for operating many [environments](/handbook/engineering/infrastructure-platforms/environments/), including GitLab.com.
 
 We follow the same [dogfooding process](/handbook/engineering/development/principles/#dogfooding) as part of the Engineering function, while keeping the [department mission statement](#mission) as the primary prioritization driver. The prioritization process is aligned to [the Engineering function level prioritization process](/handbook/engineering/#prioritizing-technical-decisions) which defines where the priority of dogfooding lies with regards to other technical decisions the Infrastructure Platforms department makes.
 
@@ -206,7 +203,7 @@ We have a model that we use to help us support product features. [This model](/h
 
 Our main method of communication is Slack.
 
-If you need assistance with a production issue or incident, please see the section on [getting assistance](/handbook/engineering/infrastructure/getting-assistance/).
+If you need assistance with a production issue or incident, please see the section on [getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/).
 
 **SaaS Platforms**
 
@@ -233,9 +230,8 @@ If you need assistance with a production issue or incident, please see the secti
 
 | **Channel** | **Purpose** |
 |-----------|-----------|
-|[#g_delivery](https://gitlab.enterprise.slack.com/archives/CCFV016SV)| Delivery Group channel|
-|[#g_delivery_standups](https://gitlab.enterprise.slack.com/archives/C05KS71438B)| |
-|[#delivery_social](https://gitlab.enterprise.slack.com/archives/C01QX84J6UR)| Social channel for the group. |
+|[#g_release_and_deploy](https://gitlab.enterprise.slack.com/archives/g_release_and_deploy)| Release and Deploy Group channel|
+|[#g_release_and_deploy_social](https://gitlab.enterprise.slack.com/archives/C01QX84J6UR)| Social channel for the group. |
 |[#releases](https://gitlab.enterprise.slack.com/archives/C0XM5UU6B)| General communication about the current Release/Patch|
 |[#f_upcoming_release](https://gitlab.enterprise.slack.com/archives/C0139MAV672)| Detailed Release status / Release Manager channel |
 |[#announcements](https://gitlab.enterprise.slack.com/archives/C8PKBH3M5)|Release-Tools automation posts related to deployment activity|
@@ -263,9 +259,9 @@ If you need assistance with a production issue or incident, please see the secti
 
 The SaaS Platforms group is gradually directing requests for help to the [#saas-platforms-help](https://gitlab.enterprise.slack.com/archives/C07DU5Z7V6V) Slack channel.
 This channel can be used if it is unclear which Infrastructure team the question should be directed to.
-For more information, refer to the [landing page for getting assistance](/handbook/engineering/infrastructure/getting-assistance/).
+For more information, refer to the [landing page for getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/).
 
-The [#saas-platforms-help](https://gitlab.enterprise.slack.com/archives/C07DU5Z7V6V) channel is monitored by SaaS Platforms Engineering Managers and Staff+ engineers who triage any inbound requests. When triaging this channel, one should locate the team who can best answer this question and instruct the requestor to contact that team using the team's preferred contact method. When the requestor is connected to the right team, add a green check emoji to the message. Finally, if needed, update the [getting assistance](/handbook/engineering/infrastructure/getting-assistance/) page with any changes.
+The [#saas-platforms-help](https://gitlab.enterprise.slack.com/archives/C07DU5Z7V6V) channel is monitored by SaaS Platforms Engineering Managers and Staff+ engineers who triage any inbound requests. When triaging this channel, one should locate the team who can best answer this question and instruct the requestor to contact that team using the team's preferred contact method. When the requestor is connected to the right team, add a green check emoji to the message. Finally, if needed, update the [getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/) page with any changes.
 
 #### Meetings
 
@@ -293,7 +289,7 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
   - Production Engineering: run by the Production Engineering Sr. EM and Group PM
   - Software Delivery: run by the Software Delivery Acting Sr. EM and Group PM
   - Developer Experience: run by the Developer Experience Director and a rotation of Product Managers
-  - Dedicated: run by the Dedicated Sr. EM and a rotation of of Product Managers
+  - Dedicated: run by the Dedicated Director and a Group PM
 - Friday: Leadership Review, run by the Sr. Director of Infrastructure Platforms and the Director of Product Infrastructure Platforms. Review the group-level summaries added as threads in the [Infrastructure Platforms Top Level epic](https://gitlab.com/groups/gitlab-com/-/epics/2115), then conduct a deep dive into one specific group to ensure comprehensive project coverage.
 - Friday: Group level and the leadership level reviews are released together in #infrastructure_platforms
 
@@ -309,9 +305,13 @@ The call is recorded to the [Infrastructure Platforms Leads Demo Unfiltered Play
 While the intention is for the call to be made public on GitLab Unfiltered, the default is for it to be published as private.
 At the end of the call, a quick vote is held between the attendees and if all agree that the content is #SAFE, it can be published as public.
 
+##### SaaS Health Review
+
+Engineering Managers from Infrastructure Platforms lead regular calls regarding SaaS Health. For more information, view the [SaaS Health Review page](./saas-health-review.md).
+
 ### Requests for Help
 
-On the [landing page for getting assistance](/handbook/engineering/infrastructure/getting-assistance/), we ask team-members who need assistance to raise Requests for Help using standard templates.
+On the [landing page for getting assistance](/handbook/engineering/infrastructure-platforms/getting-assistance/), we ask team-members who need assistance to raise Requests for Help using standard templates.
 
 These issues are raised in the [request for help issue tracker](https://gitlab.com/gitlab-com/saas-platforms/saas-platforms-request-for-help/-/issues) and are automatically assigned to the Engineering Manager of the relevant SaaS Platforms team.
 
@@ -368,7 +368,7 @@ All team members are encouraged to schedule time for personal development. The f
 | SaaS Platforms | [Product direction](https://about.gitlab.com/direction/saas-platforms/) |
 | Delivery Group | [Delivery Group](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/) |
 | Production Engineering Group| [Production Engineering](/handbook/engineering/infrastructure-platforms/production-engineering/) |
-| Dedicated Group | [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) |
+| Dedicated Group | [Dedicated Group](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/) |
 | Tenant Scale | [Group Page](/handbook/engineering/infrastructure-platforms/tenant-scale/) |
 
 ### Learn about tools and technologies used within Platforms
@@ -377,7 +377,7 @@ All team members are encouraged to schedule time for personal development. The f
 
 ## Common Links
 
-- [How we do Incident Management for GitLab.com](/handbook/engineering/infrastructure/incident-management/)
+- [How we do Incident Management for GitLab.com](/handbook/engineering/infrastructure-platforms/incident-management/)
 - [GitLab.com status information](https://status.gitlab.com)
 
 ### Other Slack Channels
@@ -392,7 +392,7 @@ All team members are encouraged to schedule time for personal development. The f
 
 - [Production Engineering issue queue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues)
 - [Production incidents, and changes](https://gitlab.com/gitlab-com/gl-infra/production/issues/)
-- [Delivery](https://gitlab.com/gitlab-com/gl-infra/delivery/issues/)
+- [Release and Deploy](https://gitlab.com/gitlab-com/gl-infra/delivery/issues/)
 - [Observability](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues/)
 - [Tenant Scale](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/)
 - [Runway](https://gitlab.com/groups/gitlab-com/gl-infra/platform/runway/-/issues)
@@ -401,7 +401,7 @@ All team members are encouraged to schedule time for personal development. The f
 
 - [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
 - [Operational Runbooks](https://gitlab.com/gitlab-com/runbooks)
-- [Environments](/handbook/engineering/infrastructure/environments/)
+- [Environments](/handbook/engineering/infrastructure-platforms/environments/)
 - [Monitoring](/handbook/engineering/monitoring/)
 - [Readiness Reviews](/handbook/engineering/infrastructure/production/readiness/)
 - [Infrastructure Platforms Standards](/handbook/company/infrastructure-standards/)
@@ -414,4 +414,4 @@ All team members are encouraged to schedule time for personal development. The f
 - [SRE Onboarding](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-onboarding/)
 - [SRE Oncall Onboarding Buddies](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/sre-oncall-onboarding-buddy/)
 - [GitLab.com data breach notification policy](https://about.gitlab.com/security/#data-breach-notification-policy)
-- [Coding at scale](/handbook/engineering/infrastructure/team/scalability/#regarding-coding-at-scale)
+- [Coding at scale](/handbook/engineering/infrastructure-platforms/production-engineering/)

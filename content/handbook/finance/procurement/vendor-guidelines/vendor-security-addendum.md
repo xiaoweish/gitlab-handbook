@@ -51,11 +51,11 @@ Vendor will maintain industry standard best practices for securing and operating
 4. Identified vulnerabilities will be classified based on their Common Vulnerability Scoring System ("CVSS") rating and remediated in accordance with the following schedule:
 
    a. Critical - 30 days
-   
+
    b. High - 30 days
-   
+
    c. Medium - 90 days
-   
+
    d. Low - 180 days
 
 5. Application secrets and service accounts are managed by a secrets management service.

@@ -25,7 +25,7 @@ The All-Remote Marketing team holds a unique position on the corporate marketing
 - A natural storyteller with excellent narration and writing skills.
 - Capability to gracefully handle day-to-day tasks, showcasing compassion and empathy.
 - Capability to coordinate across many teams and perform in fast-moving startup environment.
-- Aptitude to be a [manager of one](/handbook/company/culture/all-remote/self-service/) and work with minimal supervision.
+- Aptitude to be a [manager of one](/handbook/company/culture/all-remote/) and work with minimal supervision.
 - Outstanding written and verbal communications skills.
 - You embrace our [values](/handbook/values/), and work in accordance with those values.
 - Ability to use GitLab

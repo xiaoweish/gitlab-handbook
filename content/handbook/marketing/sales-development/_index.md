@@ -52,10 +52,10 @@ If you can't find what you're looking for please reach out to a member of the Sa
 
 | What is your role and ask? | How will the Sales Dev Org help |
 | ------ | ----- |
-| I am Field Marketer, and want to have people invited to my event | We typically work with the FM process outlined on the issue template called `FM-BDR-Collaboration-Template` that can be found [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/new), but are always eager to collaborate in making your events more successful, if your ask is not covered in the template linked above, please write to us on the #sales_dev_global slack channel and we'll jump in to assist. |
-| I am an Account Executive, and want to nominate accounts for outbounding efforts | Our end-to-end outbound process [is here](/handbook/marketing/sales-development/how-tos/#how-to-follow-our-fo-outbound-process). The easiest way to automate your workflow is to find the field BDR Prospecting Status on the SFDC Account record, and select the Queued option from there. The BDR team will then pick it up and research it for their outbound pipeline. |
-| I am an Account Executive, and want to check the state of accounts, or quality of prospects, in my territory | Our BDR team uses a set of [1:1 dashboards](/handbook/marketing/sales-development/#our-sfdc-dashboards) that consolidate all relevant resources in one place. Our BDR team typically uses these on 1:1s with the Sales team to facilitate better account and territory planning. |
-| I am a Sales Manager, and want to gauge the quality and progress of the SAOs provided to my team. | We have a robust set of pipeline [progression dashboards](/handbook/marketing/sales-development/#our-sfdc-dashboards) that break down results in a lot of granularity. We also have a structured path for handing off opportunities from the SDR/BDR teams to the AE team that you can use to measure adherence to qualification criteria and next steps. |
+| I am Field Marketer, and want to have people invited to my event | We typically work with the [FM process](/handbook/marketing/sales-development/#field-marketing--bdr-collaboration-process) outlined on the issue template called `FM-BDR-Collaboration-Template` that can be found [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/new), but are always eager to collaborate in making your events more successful, if your ask is not covered in the template linked above, please write to us on the #sales_dev_global slack channel and we'll jump in to assist. |
+| I am an Account Executive, and want to nominate accounts for outbounding efforts | Our end-to-end outbound process [is here](/handbook/marketing/sales-development/#how-to-follow-our-fo-outbound-process). The easiest way to automate your workflow is to find the field BDR Prospecting Status on the SFDC Account record, and select the Queued option from there. The BDR team will then pick it up and research it for their outbound pipeline. |
+| I am an Account Executive, and want to check the state of accounts, or quality of prospects, in my territory | Our BDR team uses a set of [1:1 dashboards](/handbook/marketing/sales-development/#salesforce-and-tableau-dashboards-for-team-members) that consolidate all relevant resources in one place. Our BDR team typically uses these on 1:1s with the Sales team to facilitate better account and territory planning. |
+| I am a Sales Manager, and want to gauge the quality and progress of the SAOs provided to my team. | We have a robust set of pipeline [progression dashboards](/handbook/marketing/sales-development/#salesforce-and-tableau-dashboards-for-leaders) that break down results in a lot of granularity. We also have a structured path for handing off opportunities from the SDR/BDR teams to the AE team that you can use to measure adherence to qualification criteria and next steps. |
 
 ## Our Slack Channels
 
@@ -73,6 +73,16 @@ If you can't find what you're looking for please reach out to a member of the Sa
 | **BDR ENTG EMEA SEUR - (Manager - Tati Fernandez)**   | [`#bdr_entg_emea_seur`](https://gitlab.slack.com/archives/C04NE65S6AE) |
 | **BDR META TELCO EGC - (Manager - Maroussia Stolarczuk)**          | [`#bdr_emea-egc-meta-telco`](https://gitlab.enterprise.slack.com/archives/C04NA4BQP54) |
 | **BDR APJ - (Manager - Robin Falkowski)**          | [`#apj_sales_dev`](https://gitlab.enterprise.slack.com/archives/C031EGFR5UK) |
+
+### Where To Get Help
+
+| Channel                                             | Use this For                                   |
+| ---------------------------------------------------- | ------------------------------------------------- |
+|[Marketing Operations Team](https://gitlab.enterprise.slack.com/archives/CGL35F20G)      | Reporting [bugs and issues](/handbook/marketing/marketing-operations/#how-to-get-help) around the tools that the MOPs team owns - Cognism, ZoomInfo, UserGems, Outreach, 6Sense |
+| [CorpSec Team](https://gitlab.enterprise.slack.com/archives/CK4EQH50E) | Help around GitLab, Okta, your Laptop and offboarding/onboarding. HelpLab [tickets can also be used directly from here](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e3812e68ebe5a210725cf4f2bad0cd53) |
+| [Sales Dev Operations Team](https://gitlab.enterprise.slack.com/archives/C2V1KLY0Z) | Reaching out to our in-house team for anything day-to-day that you might need, including ideas for iterations and improvements. Please tag `@Mona`, `@Ed Bao` or `@Panos` |
+| [UserGems Feedback](https://gitlab.enterprise.slack.com/archives/C07Q6GHJ2AV) | Specific to improvements on UserGems |
+| [6Sense Help](https://gitlab.enterprise.slack.com/archives/C04L7EV24PK) | Specific to questions around 6Sense |
 
 ## Our GitLab Projects
 
@@ -122,17 +132,17 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 | [Attention Needed: EMEA BDR Managers](https://gitlab.my.salesforce.com/01ZPL0000006ABB) | Dashboard outlining items where immediate action is needed for EMEA BDR Managers.          |
 | [Attention Needed: AMER BDR Managers](https://gitlab.my.salesforce.com/01ZPL00000069VF) | Dashboard outlining items where immediate action is needed for AMER BDR Managers.        |
 | [Attention Needed: SDR Global Managers](https://gitlab.my.salesforce.com/01ZPL000000pryL) | Dashboard outlining items where immediate action is needed for SDR Global Managers.        |
-| [High Level Results Dashboard](https://gitlab.my.salesforce.com/01ZPL000000eQob) | The dashboard we use to glance at our bottom-line results. |
 | [Pipeline Progression Dashboard](https://gitlab.my.salesforce.com/01Z8X000000u6mP) | The dashboard we use to measure the progress, or lack of thereof, of opportunities sourced by our org. |
-| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DraftSalesDevAnalyticsHub/Overview?:iid=2) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/TargetAttainment?:iid=1) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Global/Regional Sales Dev Activities Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/RepActivity?:iid=2) | A Tableau dashboard that breaks down the activities of team members in regions or teams, and current/previous Quarters. |
 | [6Sense 6QA Automation Dashboard](https://gitlab.my.salesforce.com/01ZPL000000kAPN) | This dashboard visualizes all the accounts that were automatically imported to SFDC via our 6Sense Automation. |
 | [Global SDR Ops Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL00000255h32AA/view?queryScope=userFolders) | This dashboard shows all of the important activities and opportunities related to the global SDR teams. |
-| [Global Activity KPI Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002KiDR2A0/view?queryScope=userFolders) | This dashboard visualises how each region is tracking against the weekly activity KPIs that we have. | 
-| [FM Events Follow-Up Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002FOwv2AG/view?queryScope=userFolders) | This dashboard shows the progress of leads associated to Field Marketing events. | 
+| [Global Activity KPI Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002KiDR2A0/view?queryScope=userFolders) | This dashboard visualises how each region is tracking against the weekly activity KPIs that we have. |
+| [FM Events Follow-Up Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002FOwv2AG/view?queryScope=userFolders) | This dashboard shows the progress of leads associated to Field Marketing events. |
 
 ### Dashboard/Report Templates
 
-The list of dashboards below are templates that can be cloned and customized for each team. 
+The list of dashboards below are templates that can be cloned and customized for each team.
 
 | Name/Link                                                            | Description                                            |
 |-----------------------------------------------------------------------| ------ |
@@ -194,7 +204,7 @@ You will find the lead views below. These views are split per use-case for your 
 | FY26 B4 - My HT Leads W/ Phone         | This view should be used when either you do not have enough daily call tasks in Outreach to hit your daily KPI or when your team wants to do a call blitz etc. It allows you to easily pull into Outreach and create additional call tasks for your leads currently in high touch sequences.                                                                                                                             |
 | FY26 B5 - My Qualifying Leads          | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                          |
 | FY26 B6 - 6QA Imported Leads  | leads in your ownership related to accounts that have just hit 6QA status in this view. 6QA means the account has been shown to have high intent signals and has similar signs to other accounts that have purchased from us. We have brought in appropriate titles from ZoomInfo so that when you move the 6QA account into Actively Working, you have some leads all ready for sequencing.|
-| FY26 B7 - AWS Prospecting Last 7 Days  | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                       | 
+| FY26 B7 - AWS Prospecting Last 7 Days  | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                       |
 | FY26 B8 - AWA Leads w/ no LIM  | These are leads in Recycle Queue status with Last Interesting Moment dates older than 12 months which means they were previously engaged but have been inactive for an extended period.                                                                           |
 
 #### Contact Views
@@ -238,7 +248,7 @@ As part of your SDR responsibilities, you are expected to perform due diligence 
 
 For leads that connect to companies that operate in the Financial Services (AMER only) and Telecommunications (EMEA only) industries. We have a seperate routing process that supercedes all of our current [Rules of Engagement](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
-Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
+Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, regardless of sub-industry, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
 
 #### Company Address Based Routing Information
 
@@ -338,7 +348,7 @@ A High Priority Lead is a lead that is related to a high priority campaign. Any 
 
 If you need to move a lead out of high prioriy without contacting them you can [use this sequence.](https://web.outreach.io/sequences/239/overview) This sequence is one generic task for you to complete that will move the lead to accepted status and remove the high priority check.
 
-### Translating Outreach Sequences 
+### Translating Outreach Sequences
 
 For translating sequences to different languages, other than English, the Sales Dev Team will be partnering with our GitLab Localization team. Please follow the grid below to see who the Sales Dev DRI for each language is and the level of support that the localization team can provide. The localization team can provide translations for languages outside of their normal range if given a two weeks heads up. The requestor should know that in these cases, the translation quality may not be as accurate as for the localization team's regularly supported languages. When you are ready to request translations from the localization team please create an issue in the [Localization Issue Tracker GitLab Project](https://gitlab.com/gitlab-com/localization/issue-tracker/-/issues).
 
@@ -384,8 +394,9 @@ The FO Outbound process is split in four phases, which should be followed on a w
 | BDR Next Steps         | A space for the BDR to use as working notes for the current status of prospecting the account.                |
 | BDR Account Strategy   | A categorization system that we use to high-level denote what motion or play was used in trying to engage with an account. |
 | BDR Recycle Date       | Automatically populated two months out from the AW date. Can be manually changed if the BDR chooses to continue working an account. |
-| Worked in FY Reason       | Automatically populats when an accounts get moved to Worked in FY prospecting status. If an account needs to be added to this status before it's appopriate date, this field needs to be manually populated with one of the choices provided. |
-| 6QA Acceptance Status and 6QA Dispute Reason. | When an account has been automatically moved to Actively Working and Showing Intent, as per the 6QA project outlined [here](/handbook/marketing/sales-development/#6sense-6qa-automations), you will need to review the account and change this field to Accepted or Disputed within 48 hours. In case of choosing to Dispute the account you will need to choose a Dispute reason. Use `Account in open opportunity` if there is an SDR with an active open opportunity. These accounts will be flagged on the 1:1 Dashboard for you to review with your manager and other collaborators. |
+| Worked in FY Reason       | Automatically populates when an account gets moved to Worked in FY prospecting status. If an account needs to be added to this status before its appropriate date, this field needs to be manually populated with one of the choices provided. |
+| 6QA Acceptance Status and 6QA Dispute Reason | When an account has been automatically moved to Actively Working and Showing Intent, as per the 6QA project outlined [here](/handbook/marketing/sales-development/#6sense-6qa-automations), you will need to review the account and change this field to Accepted or Disputed within 48 hours. In case of choosing to Dispute the account you will need to choose a Dispute reason. Use `Account in open opportunity` if there is an SDR with an active open opportunity. These accounts will be flagged on the 1:1 Dashboard for you to review with your manager and other collaborators. |
+| Days in Actively Working Status | Stamps the count of days that an account was in Actively Working status between a move from `Actively Working` to `Worked in FY` statuses for any scenario. |
 
 #### Planning Phase (4-5 hours/week)
 
@@ -497,7 +508,7 @@ Please follow the steps below to understand how to research the data provided on
    1. Check their LAM Dev Count
 1. Search for relevant leads on SFDC:
    1. Check for past communication
-   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events
+   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events. (For Content Syndication leads, navigate to the Lead Campaign History and click into the campaign to see what asset was downloaded to determine topics of interest)
    1. Check for Web Activity on Marketo and PathFactory to gauge past interest
 1. Cross-reference with External sources
    1. Search LinkedIn Insights for company growth, financials and recent news
@@ -549,22 +560,22 @@ Team specific variants of these dashboard components will also be found on your 
 Qualification criteria is a minimum set of characteristics that a lead must have in order to be passed to sales and become a Sales Accepted Opportunity (SAO), these are split into [Inbound and Outbound Criteria.](/handbook/sales/field-operations/gtm-resources/#opportunities)
 
 As an SDR or BDR, you will work to connect with inbound/outbound leads that you get a response from to obtain the applicable information required. This information is tracked on the qualification criteria on the `LEAD, CONTACT, and OPPORTUNITY` objects in Salesforce. In order to obtain an SAO, you will need to have the `required information` filled out on the opportunity including documented 2-way communication on the Contacts in the Opportunity. Professional Services opportunities are not credited to sales development, these need to be passed straight to the account AEs for them to qualify.
-The full walkthrough of how to create a SFDC opportunity is [listed here](/handbook/sales/field-operations/gtm-resources/#how-to-create-an-opportunity). 
+The full walkthrough of how to create a SFDC opportunity is [listed here](/handbook/sales/field-operations/gtm-resources/#how-to-create-an-opportunity).
 
-Please note that, in addition to the main requirements listed on this link, the Sales Dev org memebers (both SDRs and BDRs) are expected to fullfill the `Initial Engagement Channel` as a mandatory qualification field, before being allowed to create an opportunity. 
+Please note that, in addition to the main requirements listed on this link, the Sales Dev org memebers (both SDRs and BDRs) are expected to fullfill the `Initial Engagement Channel` as a mandatory qualification field, before being allowed to create an opportunity.
 
-The Initial Engagement Channel field is found in the "Lead/Contact Review Admin" section on leads and will be availible when creating an opp for contacts. 
+The Initial Engagement Channel field is found in the "Lead/Contact Review Admin" section on leads and will be availible when creating an opp for contacts.
 
 **When do I create an Opportunity?**
 
 1. **You have scheduled time with AE/SAE to speak with the prospect:**
-If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "required qualification" fields need to be filled in.
+If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "Qualification Questions" fields must be completed and also the "Next Steps" Date and details
 
 1. **You have obtained a commitment/willigness from a prospect to discuss further.**
-If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
+If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. On the opportunity, some "Qualification Questions" fields can be completed but the "Next Steps" Date and details must be completed. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
 
 1. **If the lead is from a new account confirm their number of employees and HQ location for routing purposes**
-When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is. 
+When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is.
 
 **Who owns the opportunity at this point?**
 
@@ -918,12 +929,6 @@ This complementary table can help structure your thinking around what outbound a
 | - Good Fit Industry / Vertical (High Growth, Technology, Financial, Healthcare, Regulated Business) |
 | - Early Adopters / Innovative IT Shops (Identifiers & Keywords): Kubernetes / Containers, Microservices, Multi-cloud, DevOps, DevSecOps, CICD (and open-source + proprietary tools), SAST / DAST, Digital Transformation |
 | - Current DevOps Adoption (multiple DevOps roles on staff or hiring for multiple DevOps positions) |
-| **Outbound Prospecting Framework** |
-
-| **Priority Level** | **Account Strategy Includes** | **Next Step Date** | **Next Step Notes** |
-| Priority 1 | Priority #, Any Details | Future based next steps | Hyper-personalized, simultaneous outreach, creative, direct mail, ads, groundswell, events |
-| Priority 2 | Priority #, Weekly Plan or Length of Outreach Sequence | Future based next steps depending on account strategy | Include the weeks outreach and overall strategy |
-| Priority 3 | Priority # | Update Next Step Date to next months outreach | BDR Next Step, What kind of nurture (Product Updates, Events, Ect) |
 
 ### Growth Strategies, Ranking and RoE
 
@@ -1014,13 +1019,14 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 #### Claude Sales Dev BDR/SDR User Guide
 
+Please find some [guidance here](https://docs.google.com/presentation/d/1ZwemeDll2Zz4nwhtIFD64edcQCJ6nFYHv6fOPPqV2Hs/edit?slide=id.g3a48b9b62d8_0_18#slide=id.g3a48b9b62d8_0_18) along with a [video walkthrough](https://drive.google.com/file/d/1Gn6BjD6TfRNJ1eDGf3rAUJfA4g7LmCnd/view?usp=sharing)
+
 - [Prompt Library](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) - a place to find prompts the Sales Dev Org is currently using and collaborating on
-- [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c) 
-- [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa) 
+- [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c)
+- [Sales Development Personalisation Claude Project](https://claude.ai/project/019a15a5-c78c-71dc-8ce8-f68048ec8e63)
+- [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa)
 - [EMEA Calling Analysis Claude Project](https://claude.ai/project/01961368-cd7e-7652-a1e3-3d2427367998)
-  - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws) 
-- [SAO Audit Claude Prompt](https://claude.ai/project/0197c14a-1a88-711c-8fa8-e28b3444367b)
-  - [Report Template for SAO Audits](https://gitlab.my.salesforce.com/00OPL00000HXTSt)
+  - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws)
 
 Above are some examples of how information can be stored to a pre-made project. Pre-made prompts are also saved and shared on the same project in the Activity tab of this Project. Please feel free to use and/or duplicate this Project and the Saved Prompts for your purposes. We have the #sales_dev_claude_insights Slack channel or the [Prompt Library Issue](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) that you can use to report your wins to the team.
 
@@ -1035,7 +1041,6 @@ Above are some examples of how information can be stored to a pre-made project. 
 - Treat it like you are having a conversation with a highly intelligent robot (ex. C3P0)
 - Always try to ask follow up questions to get better answers
 - You can always have Claude write ideal prompts for you!
-- Because Claude's data cut off is from April you can upload up to date target account's 10Ks, annual reports, and investor letters for up to date research
 - You can use Claude to help you reformat your spreadsheets! It is recommended to upload your data in CSV format.
 
 **Examples of Questions to Ask**
@@ -1196,7 +1201,7 @@ incoming
 
 #### Sales Dev Operations Team Regional Availability
 
-The Global Sales Dev Operations team has the office hours below, so that regional team members can know how to address internally. Please tag the DRI below in the `#sales_dev_global` slack channel to maintain our [shared reality](/teamops/shared-reality/) and other [GitLab TeamOps tenets.](https://about.gitlab.com/teamops/). 
+The Global Sales Dev Operations team has the office hours below, so that regional team members can know how to address internally. Please tag the DRI below in the `#sales_dev_global` slack channel to maintain our [shared reality](/teamops/shared-reality/) and other [GitLab TeamOps tenets.](https://about.gitlab.com/teamops/).
 
 Please do feel free to reach out to anyone in the ops team based on their availability (Out Of Office etc), and your local time (ie. if you're in EMEA after hours and need someone ASAP, Ed in AMER can assist.)
 
@@ -1211,19 +1216,19 @@ The Sales Dev Ops team aims to visit each team's meeting once per month to be of
 
 #### Sales Dev Operations Working Sessions
 
-The Sales Dev Ops team also holds recurring weekly working sessions, with up to four participants per session. These sessions are aligned to the month's theme outlined above, and are designed to collaborate on key operational topics and initiatives. 
- 
+The Sales Dev Ops team also holds recurring weekly working sessions, with up to four participants per session. These sessions are aligned to the month's theme outlined above, and are designed to collaborate on key operational topics and initiatives.
+
 #### Sales Dev Research Desk
 
-Our Sales Dev Ops team can help you with researching our suite of databases (Sales Nav, ZoomInfo, Cognism, 6Sense) to help you manage your actively worked account list. We typically focus on accounts that are not currently available to our database, but can help with other ideas that you may have. Please log an issue to our board [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691) using the template `BDR_Research_Request` 
+Our Sales Dev Ops team can help you with researching our suite of databases (Sales Nav, ZoomInfo, Cognism, 6Sense) to help you manage your actively worked account list. We typically focus on accounts that are not currently available to our database, but can help with other ideas that you may have. Please log an issue to our board [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691) using the template `BDR_Research_Request`
 
 #### Sales Dev Housekeeping Issue
 
-The team has an issue where we consolidate our monthly to-dos (titled `Monthly Housekeeping`). In this issue there's also a section for any feedback that we gathered that month, so we can plan any next steps. If you'd like to add feedback directly please navigate to our [team's board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691), find this month's issue and log any feedback you have there. 
+The team has an issue where we consolidate our monthly to-dos (titled `Monthly Housekeeping`). In this issue there's also a section for any feedback that we gathered that month, so we can plan any next steps. If you'd like to add feedback directly please navigate to our [team's board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691), find this month's issue and log any feedback you have there.
 
 #### Manager Tool Certification
 
-We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full video playlist of this training is [on our Unfiltered playlist here](https://www.youtube.com/playlist?list=PL05JrBw4t0KpFZmMd8LLfqkcXr9lotTAb). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://docs.google.com/spreadsheets/d/12YbsXUN6-ZeAFHjQa8YTdL1sNIPKiCh8QJmf__IAZkY/edit?gid=690387328#gid=690387328), along with passing criteria and some more video guides. 
+We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full video playlist of this training is [on our Unfiltered playlist here](https://www.youtube.com/playlist?list=PL05JrBw4t0KpFZmMd8LLfqkcXr9lotTAb). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://docs.google.com/spreadsheets/d/12YbsXUN6-ZeAFHjQa8YTdL1sNIPKiCh8QJmf__IAZkY/edit?gid=690387328#gid=690387328), along with passing criteria and some more video guides.
 
 #### General leadership principles
 
@@ -1232,6 +1237,7 @@ This page will serve as a training resource and operational guide for current an
 - [1-1s](/handbook/leadership/1-1/)
 - [Providing regular feedback](/handbook/leadership/#giving-feedback)
 - [Dealing with underperformance](/handbook/leadership/underperformance/)
+- [Call Coaching Guidelines](/handbook/marketing/marketing-operations/outreach/#call-coaching-best-practices)
 
 #### Manager Onboarding
 
@@ -1361,7 +1367,11 @@ Our FM/BDR collaboration process is a method that we follow in the spirit of max
 
 As a BDR Director you will be tagged first in this issue as the primary DRI, while as a BDR Manager you will be involved in this issue on a case-by-case basis by your regional Director. All next steps of this process are clearly mentioned in the template for the issue so please follow each step in turn. The Sales Dev Operations team is also tagged and will be there to monitor progress and offer help if requested.
 
-### Status Related 6Sense Reports
+### Prospecting Reports
+
+The below are a selection of reports and initiatives that can be used for your prospecting efforts.
+
+#### Status Related 6Sense Reports
 
 On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segments/manage), you'll find the templates for the main three categories of accounts that we have. These templates are meant to be cloned and edited for your teams as per the guidelines below and will assist with coaching on 1:1s and team calls, as well as driving more predictable pipeline building.
 
@@ -1373,11 +1383,31 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This report will highlight the best ICP accounts on our existing database, that are not actively being pursued by your team.
 
-**[Greenfield Accounts not in Actively Workin](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
+**[Greenfield Accounts not in Actively Working](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
 
 - This report will highlight the best ICP accounts that are NOt currently on our existing database. Please note that due to the complexity of our sales territories, there may be edits required on filter #8 (Address). There are multiple variants for City, Country or Region that can be used to accurately display each team's territory. Please feel free to reach out to the Ops team to help you determine these and generate the best reports possible.
 
-### Sales Dev Territory and Role Reports
+#### Short Sales Cycle Accounts
+
+These reports connect to the [initiative outlined here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1411), which focused on accounts that are more likely to have shorter sales cycles and thus convert to SAO quicker.
+
+**[6Sense Short Sales Cycle Accounts](https://gitlab.abm.6sense.com/segments/segment/2226154/accounts)** <br>
+**[SFDC Short Sales Cycles Accounts](https://gitlab.my.salesforce.com/00OPL00000J9kru)** <br>
+
+#### Churn and Expand Opportunity Reports
+
+These reports connect to the initiative outlined [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/work_items/1583) and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
+
+When using these templates:
+
+- Please clone the templates, and change the `Account Demographics: Territory` field to the territory you work with.
+- Use the account health metrics and Propensity To Churn metrics to sort through results. You can find some [further guidance on these data-points here.](https://docs.google.com/presentation/d/184RA89u_vYuSy6xuH9kkiWZUNIjH6BWSOVWfODq_LOc/edit?slide=id.g2f4dd7e9716_0_0#slide=id.g2f4dd7e9716_0_0)
+- Use the `BDR Account Strategy` field values for `Growth - Upgrade` or `Risk Of Churn` to denote what accounts you're targetting.  
+
+**[Expand Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heJp)** <br>
+**[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)**
+
+#### Sales Dev Territory and Role Reports
 
 **[Sales Dev by Salesforce Profile and Role -](https://gitlab.my.salesforce.com/00O8X000008gonx)**
 
@@ -1389,7 +1419,7 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This allows you to see what members/roles are associated with each territory. When you need a change in BDR assignment to a territory, please sharethe territory name with Sales Dev Ops, not the name of the account. Search for the account owner name and tell Sales Dev Ops which territory/territories require that BDR to be assigned.
 
-### New Account AE Reports
+#### New Account AE Reports
 
 - Use [this report](https://gitlab.my.salesforce.com/00O8X000008gmAA) to figure out the territory name for the account you are working. Use command F to find the zip/state/country and figure out correct territory name.
 - Then use [this report](https://gitlab.my.salesforce.com/00O8X000008glPn) by plugging in the territory name to figure out who the correct AE is
@@ -1441,7 +1471,7 @@ A organizational change issue is opened the day of the transition date by the Pe
 If an SDR will be out for a prolonged period of time, please follow the proper processes and complete the SDR leave checklist.
 
 - [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- [Emergency Situations](/handbook/people-group/paid-time-off/#communicating-time-off-for-emergency-situations)
+- [Emergency Situations](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Unpaid leave](/handbook/people-policies/leave-of-absence/us/#which-leave-is-right-for-me)
 
 #### Manager Sales Development Leave Checklist
@@ -1527,7 +1557,7 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 - **Customers**
   - Do Not Work If:
     - A lead/contact is route to you, pass to SMB Team
-    - If there is a need for a renewal, convert to a contact and create a renewal case 
+    - If there is a need for a renewal, convert to a contact and create a renewal case
 - **Prospects**
   - SDR is free to work SMB Prospects
 
@@ -1536,30 +1566,30 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 - **Customers**
   - Do Not Work If:
     - A lead/contact is routed to you, pass to:
-      - BDR assigned if Actively Working 
+      - BDR assigned if Actively Working
       - AE Account Owner if not Actively Working
       - Base BDR if Base territory (AWA or Not)
-      - If the account type is partner pass it to the Account Owner 
-      
+      - If the account type is partner pass it to the Account Owner
+
 - **Prospects**
-  - Can Work If: 
-    - Not an Actively Working Account 
-    - No open Opps 
+  - Can Work If:
+    - Not an Actively Working Account
+    - No open Opps
     - Is not a part of a Base Territory
 
 **2. Large/Enterprise (2.5K+)**
 
 - **Customers**
   - Do Not Work If:
-    - If Actively Working 
+    - If Actively Working
     - If part of a Base Territory  
     - If in an Open Opportunity
       - Pass lead/contact to BDR Assigned if AWA
   - If you work a customer align with the AE before reaching out
-    
+
 - **Prospects**
-  - Can Work If: 
-    - Not an Actively Working Account 
+  - Can Work If:
+    - Not an Actively Working Account
     - Is not a part of a Base Territory
 
 ### Standard BDR Rules Of Engagement (RoE)
@@ -1754,7 +1784,7 @@ Announcement Channels
 | Expert    | - Timeframe: Months 4+ - Parameters: SDR is on full quota, leads are set at 100% in Traction, Qualified is on |
 | | - BDR is now able to create their own Outreach Sequences pending approval.               |
 
-- Managers can update MQL round robin pools in traction. PLease watch these videos on [managing your teams and mql round robin in traction](https://www.youtube.com/watch?v=45uJCxoiP1s) and [updating a reps availibility in traction](https://www.youtube.com/watch?v=TvuKYotFI-Q) 
+- Managers can update MQL round robin pools in traction. PLease watch these videos on [managing your teams and mql round robin in traction](https://www.youtube.com/watch?v=45uJCxoiP1s) and [updating a reps availibility in traction](https://www.youtube.com/watch?v=TvuKYotFI-Q)
 
 #### Sales Development Credit Matrix
 
@@ -1933,7 +1963,7 @@ In addition to the above, BDR team members are expected to:
 
 #### Sales Development Organization Time Off
 
-In accordance with the [Time Off Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
+In accordance with the [Time Off Policy](/handbook/people-group/time-off-and-absence/time-off-types/), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
 
 We want to help our team members being able to fully unplug from work during their PTO, while not having to worry about their workload or target attainment. Based on this, we have created this PTO Territory Planning Issue that you can use to strategize your work and be aligned to the GitLab value of being a [Manager of One.](/handbook/leadership/#managers-of-one)
 

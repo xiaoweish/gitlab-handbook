@@ -238,7 +238,7 @@ Our current contract is 99.95% availability and a 20 minute monthly error budget
 
 |**Stage Group**   | **Monthly Spend (28 days)** | **Business Reason** | **Review Date**|
 |------------------|---------------------|---------------------|---------------------|
-| Runtime: Organizations | 99.80% | To allow the group to focus on long-term scalability work (Cells) as well as coordinate changes requiring introduction in the next API version. Described in [this MR](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/108039) | 2025-10-31 (or if total traffic share exceeds 5%) |
+| Runtime: Organizations | 99.79% | To allow the group to focus on long-term scalability work (Protocells/Organizations) as well as coordinate changes requiring introduction in the next API version. Described in [this MR](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/108039) | 2026-04-30 (or if total traffic share exceeds 5%) |
 
 **Exceptions**
 

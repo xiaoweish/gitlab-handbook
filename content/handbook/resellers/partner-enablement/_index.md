@@ -10,6 +10,10 @@ Beyond our Partners Handbook pages you will find sales guides, use cases, traini
 
 Remember that some of the links below require you to login to [GitLab's Partner Portal](https://partners.gitlab.com/) first. If you haven't already, [here is where you register for portal access](https://partners.gitlab.com/partner/registration).
 
+For a step-by-step onboarding guide, please refer to the [GitLab POWER page](/handbook/resellers/partner-enablement/power).
+
+To help with searching all this information, consider [using LLMs](/handbook/resellers/partner-enablement/llm-system-prompts).
+
 ## Presales and Technical Enablement Resources
 
 ## Foundational Knowledge
@@ -96,8 +100,6 @@ Learn how to identify the most valuable challenges and leverage the GitLab DevSe
   - A great collection of self-guided, hands-on, interactive exercises for (potential) customers, powered by [Navattic](https://www.navattic.com/). They can also serve as substitutes or safe fallbacks for live demos.
 - [Start a Free Trial](https://gitlab.com/-/trials/new) (Web Page)
   - Here is the generic link to start a free trial of GitLab SaaS on GitLab.com. This is an increasingly popular option.
-- [GitLab Partner Demo Delivery Guide](https://gitlab.com/gitlab-partner-demos/delivery-guide) (GitLab Project)
-  - A GitLab Project containing all the resources for partners to successfully deliver a 1-hour-long, high-level, technical overview demo of GitLab. Check out the README for further info.
 - [GitLab Learn Labs - Tanuki Racing](https://gitlab.com/gitlab-learn-labs/sample-projects/tanuki-racing) (GitLab Project)
   - A collection of always up-to-date workshops. These can be used either individually for self-learning, delivered for customers as hands-on workshops or serve as a basis for in-depth demos. Check out the README for further info.
 - Building Pipelines Episode 011 (Video)

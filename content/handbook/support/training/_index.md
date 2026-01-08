@@ -114,6 +114,8 @@ The GitLab Support pathway covers all platforms that we offer. In completing the
 | [Self-Managed Support Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Self-Managed%20Basics&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Self-Managed%20Basics)                                                                                    | 2 Weeks  | Understand the basics to answer Self Managed product related tickets       |
 | [GitLab Dedicated Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab%20Dedicated&%5Bissue%5Dtitle=YOUR%20NAME%20-%20GitLab%20Dedicated)                                                                                              | 1 Week   | Understand the basics to answer GitLab Dedicated related tickets           |
 
+#### Role-specific Modules
+
 For some roles, additional modules are also required. Your manager may direct you to complete one or more of the following modules.
 
 | Module | Duration | Description |
@@ -134,7 +136,7 @@ After you complete an Area of Focus, talk with your manager about joining an on-
 
 | Module                                                                                                                                                                                                            | Duration | Description                                                                                                                                                                                               |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [GitLab.com CMOC](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=GitLab-com%20CMOC&%5Bissue%5Dtitle=YOUR%20NAME%20-%20GitLab-com%20CMOC)                                | 1 Day    | Understand the responsibilities of being the [Communications Manager On Call (CMOC)](/handbook/engineering/infrastructure/incident-management/#incident-response-roles) for an active GitLab.com incident |
+| [GitLab.com CMOC](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=GitLab-com%20CMOC&%5Bissue%5Dtitle=YOUR%20NAME%20-%20GitLab-com%20CMOC)                                | 1 Day    | Understand the responsibilities of being the [Communications Manager On Call (CMOC)](/handbook/engineering/infrastructure-platforms/incident-management/#incident-response-roles) for an active GitLab.com incident |
 | [Customer Emergencies](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=Customer%20Emergency%20On-Call&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Customer%20Emergency%20On-Call) | 1 Week   | Understand the responsibilities of being on-call for Customer Emergencies                                                                                                                                 |
 
 ### Support Engineer Achievable Progress - First 6 Months

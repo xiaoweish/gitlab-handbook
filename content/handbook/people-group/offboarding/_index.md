@@ -70,13 +70,17 @@ Team members the the PEO/EOR on UAE work visa's who resign, completes their cont
 
 ### Offboarding
 
-1. **People Ops:** On the Last Day of Work as indicated in the Workday Termination Report at the [pre-determined time](/handbook/people-group/offboarding/offboarding_standards/#notice-of-offboarding) the offboarding issue will be [created](/handbook/people-group/engineering/offboarding#scheduled-offboarding-issue-creation) - this will signal to all system owners that team member access can be revoked.  In the instance that the automation does not trigger the offboarding can be [initiated manually](https://internal.gitlab.com/handbook/people-group/people-operations/engineering/employment-automation/pops-commands/offboarding/) once this has happened all other back-end offboarding processes facilitated by People Operations can get underway.
-1. **Deprovisioners (Systems):** You will be tagged in the departing team members offboarding issue and required to indicate that the team members access has been revoked kindly note that access to SOX Systems must be attended to with urgency and all other tasks within the offboarding issue must be closed out within five days.
+1. **People Ops:** On the Last Day of Work as indicated in the Workday Termination Report at the [pre-determined time](/handbook/people-group/offboarding/offboarding_standards/#notice-of-offboarding) the Offboarding Parent and Child Cases will be created in HelpLab. All system owners will receive an email notifying them of the Child Case creation that team member access can be revoked. 
+1. **Deprovisioners (Systems):** You will receive a Child Case in HelpLab to indicate that the team members access has been offboarded and you will need to remove them from your applications.
+    - Access to SOX Systems must be attended to with urgency
+    - All tasks should be completed within the 5 day SLA
+    - Action the task in the Child Case, and then close the case once completed signaling the completion of the access removal. 
+    - Your Child Case will close automatically in 5 days. 
 
 ## Involuntary Terminations
 
 **Note:** Involuntary terminations are **only** facilitated by Team Member Relations (TMR) who will initiate the process in Workday.
-Involuntary offboarding of any team member is never easy. We've created guidelines and information to make this process as humane as we can. Beyond the points outlined below, make sure to refer to our guidelines on [underperformance](/handbook/leadership/underperformance/), as well as the [offboarding issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/offboarding.md).
+Involuntary offboarding of any team member is never easy. We've created guidelines and information to make this process as humane as we can. Beyond the points outlined below, make sure to refer to our guidelines on [underperformance](/handbook/leadership/underperformance/). 
 
 ### Involuntary Process
 
@@ -226,9 +230,11 @@ The GitLab [Code of Business Conduct and Ethics](https://ir.gitlab.com/governanc
 
 ## Communicating Departures
 
-Our goals in communicating offboardings are transparency, and to provide an opportunity for team members to say goodbye. We understand that different individuals are comfortable with different levels of communication and that each offboarding situation has different situations and nuances. For this reason and out of respect for individuals, we have a couple of key guiding principles for communicating offboarding:
+Our goals in communicating offboardings is transparency, and to provide an opportunity for team members to say goodbye. We understand that different individuals are comfortable with different levels of communication and that each offboarding situation has different situations and nuances. For this reason and out of respect for individuals, we have a couple of key guiding principles for communicating offboarding:
 
-1. We ask that all offboardings are announced in the `#team-member-updates` Slack channel for transparency and awareness. While we encourage all offboardings to be posted in #team-member-updates, we recognize there may be select situations that we should consider a different approach for. If a team member or their manager does not want to post in #team-member-updates, please discuss with your [People Business Partner](/handbook/people-group#people-business-partner-alignment-to-division) or [Team Member Relations](/handbook/people-group/team-member-relations).
+### Voluntary Terminations
+
+1. We ask that all voluntary offboardings are announced in the `#team-member-updates` Slack channel for transparency and awareness. While we encourage all voluntary offboardings be posted in #team-member-updates, we recognize there may be select situations that we should consider a different approach. If a team member or their manager does not want to post in #team-member-updates, please discuss with your [People Business Partner](/handbook/people-group#people-business-partner-alignment-to-division) or [Team Member Relations](/handbook/people-group/team-member-relations).
 1. Team members and managers have the discretion to determine who shares the news of the team member's offboarding (I.E. team member or manager). Regardless of who shares, it is required that team members review offboarding messaging with their managers prior to sharing.
 
 Depending on the team members' role, timing of communication may vary (e.g. direct team, key stakeholders, etc.), and managers have discretion to determine who should be informed most immediately. The typical order followed for communicating departures is:
@@ -269,36 +275,25 @@ I want to share that [team member's name] ([group] [role]) will be leaving GitLa
 
 There will be situations in which team members prefer to share their offboarding message, and situations in which managers prefer to do so. Either is ok, **so long as team member and manager have reviewed the messaging together prior to posting**.
 
+### Involuntary Terminations
+
+Transparency is one of our values. In the case of offboarding, we opt to share the departure only with peers and direct reports as needed.  
 If someone is let go involuntarily, this generally cannot be shared since it affects the individual's privacy and job performance is intentionally kept [between an individual and their manager](/handbook/communication/confidentiality-levels/#not-public).
 
-If you are not close to an employee's offboarding, it may seem unnecessarily swift.
-Please remember that these decisions are never made without following the above process to come to a positive resolution first - we need to protect the interests of the individual as well as the company, and offboarding is a last resort.
-According to our values [negative feedback is 1-1 between you and your manager](/handbook/values/#negative-feedback-is-1-1) and we are limited in what we can share about private employee issues.
 Please discuss any concerns you have about another employee's offboarding with your manager or your People Business Partner.
 
-Given the expectations and responsibility that come with a VP and above position, when there is an involuntary offboarding for one of these positions, additional context for the personnel change can be provided to the organization.
+### 1. Inform The Department/Stakeholders
 
-### 4. Inform The Department
+Managers should consider posting the message in their departmental channels as a way to inform the wider Department of the departing team member.
 
-Managers should consider cross-posting the message in #team-member-updates to inform the wider Department of the departing team member.
+### What Do We Share?
 
-## What Do We Share?
-
-We strive to maintain personal information regarding all team members private, this includes information regarding a team members voluntary or involuntary departure from GitLab.
-However, a manager with the consent and approval of the departing team member can share more details with the GitLab team regarding the decision to leave GitLab. If the departing team member gives their manager permission to share that information then the manager will share while making the departure announcement on the team call.
-
-Regarding involuntary offboarding, certain information can also be shared with the GitLab team regarding the departure.
-
-The departing team member may work with their manager to author a goodbye message for voluntary offboarding:
-
-1. Work with your manager on the message that your manager will share in `#team-member-updates` on Slack.
-1. Send it to your manager for approval. If, as a manager, you are in doubt about the message - please reach out to your manager or [aligned People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) for additional review.
-1. Managers are encouraged to use the suggested template (above link) and have the space to add more color wherever they see fit.
+```text
+I want to share that [team member's name] ([group] [role]) will be leaving GitLab, and [his/her/their] last day is (date of their last day). I would like to take this opportunity to thank (team member's name) for their contributions and wish them all the best for the future. If you have questions about tasks or projects that need to be picked up, please let me know. If you have questions or concerns, please bring them up with your manager. 
+```
 
 In some instances there will be no further clarification on why a team member has departed, if there are concerns you can address those with your manager.
 Different levels of transparency will exist based on maintaining respectful treatment for all departures. Having team members leave may be a learning opportunity for some, but should not be a point of gossip for anyone. Managers will need to balance the opportunity for learning with the expectation of privacy and consult their People Business Partner should they have questions.
-
-Transparency is one of our values. In the case of offboarding, we opt to share the feedback only with peers and direct reports as needed, since we balance transparency with our value of collaboration and [constructive guidance](/handbook/people-group/guidance-on-feedback/) shared 1-1.
 
 ## Turnover Data
 

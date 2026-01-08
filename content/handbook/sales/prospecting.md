@@ -58,7 +58,7 @@ Work with your Sales Development team member to:
 
 **Work with partners:** Work with your Channel Account Manager (CAM), talk to your peers, or use the [Partner Directory](https://partners.gitlab.com/English/directory/) to identify if there is a partner that supports specific accounts and can provide insight into target contacts or stakeholders.
 
-**Work with Regional Marketing:** Learn what events are currently scheduled in your region and view the name of your aligned Regional Marketer.
+**Work with Regional Marketing:** Learn what events are currently scheduled in your region and view the name of your aligned Regional Marketer [here](/handbook/marketing/field-marketing/#regional-marketing-manager-support).
 
 View the below YouTube video hosted on GitLab Unfiltered to see how AEs typically work with their sales development team member to get results. Remember that to view these, you have to switch your YouTube account to the GitLab Unfiltered account first. [View instructions for this on the YouTube handbook page here.](/handbook/marketing/marketing-operations/youtube/#unable-to-view-a-video-on-youtube)
 
@@ -135,7 +135,7 @@ Holding hurts our prospective customers because while they're sitting there, the
 
 ### Support
 
-- Regional Marketing Support and [Regional Marketing events calendar](https://app.asana.com/1/306855239930259/project/1209020056902315/calendar/1209020173960870)
+- [Regional Marketing Support](/handbook/marketing/field-marketing/#regional-marketing-manager-support) and [Regional Marketing events calendar](https://app.asana.com/1/306855239930259/project/1209020056902315/calendar/1209020173960870)
 - [Compete support](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/competitive-intelligence/#account-specific-support) and [Competition Slack channel](https://gitlab.slack.com/archives/C1BBL1V3K)
 - [Executive sponsorship program](/handbook/sales/field-operations/gtm-resources/#executive-sponsorship-program)
 - [Nominate account for ABM marketing support](/handbook/marketing/account-based-marketing/)

@@ -52,8 +52,7 @@ Cohorts will kick off on the below dates. Applications will open up via LevelUp 
 
 Shadow Program Launch Dates:
 
-- Q2 Cohort - In Progress
-- Q3 Cohort - Applications Open: 2025-10-05, Cohort Launches: 2025-10-19
+- Q3 Cohort - Applications Open: 2025-10-31, Cohort Launches: 2025-11-17
 - Q4 Cohort - Applications Open: 2026-01-11, Cohort Launches: 2026-01-25
 - Q1 Cohort - Applications Open: 2026-04-01, Cohort Launches: 2026-04-19
 

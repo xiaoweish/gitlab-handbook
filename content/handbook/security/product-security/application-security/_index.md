@@ -49,21 +49,21 @@ The Secure Design and Development Team's accountability is feature focused, asse
 
 The [Product Security Incident Response Team's](appsec-operations/psirt-services.md) accountability is to triage and technically assesses critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues.  PSIRT has several partners across the company including:
 
-- [Security Operations](../../security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
-- [Security Research](../../product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
-- [PR and Communications](../../../security/external-security-communications-procedure.md)
-- [Legal](../../../legal/)
-- [Delivery](../../../engineering/infrastructure-platforms/gitlab-delivery/delivery/)
-- [Customer Support](../../../security/customer-support-operations/)
+- [Security Operations](/handbook/security/security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
+- [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
+- [PR and Communications](/handbook/security/external-security-communications-procedure/)
+- [Legal](/handbook/legal/)
+- [Delivery](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
+- [Customer Support](/handbook/security/customer-support-operations/)
 
 ## Out of Scope
 
-- [SBOM production](../../../security/security-assurance/security-compliance/sbom-plan/)
+- [SBOM production](/handbook/security/security-assurance/security-compliance/sbom-plan/)
 - Container Scanning
-- [Customer Escalations regarding security scanner findings](../application-security/responding-customers-scan-review-requests.md)
-- [Security Compliance](../../../security/security-assurance/)
+- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests.md)
+- [Security Compliance](/handbook/security/security-assurance/)
 
-## Appliction Security Organization
+## Application Security Organization
 
 Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
 
@@ -74,7 +74,7 @@ Team members can reach the AppSec team by:
 - Finding your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mentioning `@gitlab-com/gl-security/product-security/appsec` on GitLab
 - Submit an issue in the [AppSec Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues)
-- Asking in `#sec-appsec` or mentioning `@appsec-team` on Slack
+- Asking in `#security_help` or mentioning `@appsec-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## FY26 Primary Focus Areas
@@ -86,7 +86,7 @@ In FY26, our key focus areas are:
 - Establish [Product Security Incident Response Team (PSIRT)](appsec-operations/psirt-services.md)
 - Expand [Security Design & Development](appsec-operations/sdd-services.md) team services at scale
 
-**Support Company and [Division](../../../security/) Priorities:**
+**Support Company and [Division](/handbook/security/) Priorities:**
 
 - Authorization & Authentication
 - AI Security & Safety
@@ -171,7 +171,7 @@ Learn more about the [GitLab AppSec Inventory](/handbook/product/ux/navigation/i
 
 ## Responding to customer scan review requests
 
-Please see the [Responding to customers security scanners review requests page](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/).
+Responsibility for responding to customer scan review requests has been moved to the Vulnerability Management team. Please see their [Responding to customers security scanners review requests page](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests/).
 
 ## Reproducible Vulnerabilities
 

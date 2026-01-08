@@ -32,7 +32,7 @@ The *quickest* way to send the *clearest* signal that remote is the future is to
 
 If you force the executive team to work remotely for a meaningful amount of time (over one month, in most cases), you'll discover communication gaps, as well as voids in tooling and process.
 
-If senior leaders default to gathering in the same physical office, decisions are apt to be made less transparently and office-first norms will thwart progress in shifting consensus gathering, brainstorming, collaboration, and decision making to [remote-first](how-to-work-remote-first/).
+If senior leaders default to gathering in the same physical office, decisions are apt to be made less transparently and office-first norms will thwart progress in shifting consensus gathering, brainstorming, collaboration, and decision making to [remote-first](/handbook/company/culture/all-remote/).
 
 ### 2. Are team members empowered to define their working hours?
 
@@ -80,7 +80,7 @@ A [hybrid call](meetings/#7-avoid-hybrid-calls) is one that has a mix of partici
 
 ### 10. Do you have a documented and defined in-person strategy?
 
-Humans are social creatures, and [research](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2443551) has shown that there is value in in-person interactions. While there are tremendous [advantages](remote-benefits/) to operating a 100% remote company, leaders should consider being intentional about [planning in-person elements](in-person/), even if they're optional for team members.
+Humans are social creatures, and [research](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2443551) has shown that there is value in in-person interactions. While there are tremendous [advantages](remote-benefits/) to operating a 100% remote company, leaders should consider being intentional about [planning in-person elements](/handbook/company/culture/all-remote/), even if they're optional for team members.
 
 Quarterly or bi-annual retreats, annual company-wide gatherings, in-person onboarding cohorts, and budgets for ad hoc in-person moments are just a few examples. Great remote organizations recognize that people do not need to spend hours each day commuting to see one another every 24 hours, but budgeting for *strategic* in-person gatherings are useful for bolstering culture and building rapport.
 

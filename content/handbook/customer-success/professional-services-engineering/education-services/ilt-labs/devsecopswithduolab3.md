@@ -11,7 +11,7 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
 
 ## Task A. Creating an Issue with GitLab Duo
 
-1. Navigate to your GitLab Duo Principles Project.
+1. Navigate to your *Duo Demo* project.
 
 1. In your project, from the left sidebar, select **Plan > Issues**.
 
@@ -166,4 +166,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the lab, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

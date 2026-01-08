@@ -25,8 +25,11 @@ The following teams comprise the sub-department:
   - Security Policies group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-policies/)
   - Security Platform Management group
   - Security Insights group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-insights/)
+  - Security Infrastructure group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-infrastructure/)
 
 It is important to delineate who the EM and PM DRIs are for every functionality, especially where this may not be obvious. This is documented on a dedicated [delineation page](delineate-sec.html).
+
+## AI Prompts
 
 ## Product Direction
 
@@ -212,7 +215,7 @@ When creating a new project, all settings should be left to the default options,
          /label ~"devops::secure" ~"Category:" ~"group::" ~"backend"
          ```
 
-When configuring projects that are not part of the secure stage, please see the [GitLab Projects Baseline Requirements](/handbook/security/standards/gitlab_projects_baseline_requirements) for more details.
+When configuring projects that are not part of the secure stage, please see the [GitLab Projects Baseline Requirements](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements) for more details.
 
 ## Performance Indicators
 

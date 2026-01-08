@@ -21,6 +21,7 @@ We take a customer-centric approach to educating prospects on how GitLab enables
 | Senior Product Designer |[Trevor Storey](https://gitlab.com/trevor-storey) |
 | Product Designer |[Sylvie Le](https://gitlab.com/s.le) |
 | Frontend Engineer | [Javi Garcia](https://gitlab.com/jgarc)|
+| Frontend Engineer | [Eliezer Toribio Camacho](https://gitlab.com/eliezert)|
 | Senior Frontend Engineer| [Megan Filo](https://gitlab.com/meganfilo) |
 | Senior Frontend Engineer | [Laura Duggan](https://gitlab.com/lduggan) |
 | Senior Frontend Engineer | [Marg Mañunga](https://gitlab.com/mmanunga-ext) |
@@ -35,10 +36,11 @@ We take a customer-centric approach to educating prospects on how GitLab enables
 Our team leads the GitLab's digital marketing platform, or simply the "Marketing Site" refers to `https://about.gitlab.com`.
 **We own the following repositories:**
 
-- [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience)
+- [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
 - [GitLab Blog](https://gitlab.com/gitlab-com/marketing/digital-experience/gitlab-blog)
 - [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation)
 - [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui)
+- [Buyer Experience (deprecated)](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience)
 
 **Our team strengths & core capabilities:**
 
@@ -82,7 +84,7 @@ We collaboratively define OKRs as a team with cross functional partners in advan
 
 ### Current Quarterly Plan
 
-[FY25Q2 Digital Experience Quarterly Plan & OKRs](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/epics/386)
+[FY26Q3 Digital Experience Quarterly Plan & OKRs](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/epics/478)
 
 ## Iteration Process
 
@@ -130,6 +132,7 @@ Digital Experience teams work across the GitLab codebase on multiple groups and 
 - [GitLab Blog](https://gitlab.com/gitlab-com/marketing/digital-experience/gitlab-blog)
 - [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui)
 - [Marketing Site Navigation Package](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation)
+- [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
 
 ### Estimation
 
@@ -187,10 +190,6 @@ The retrospective is an event held at the end of each quarter, used to discuss w
 
 - Discuss what went well and what can be improved on.
 - Communicate any process changes, etc.
-
-### Iteration Changelogs
-
-At the end of every iteration we run a scheduled pipeline job that generates a [changelog for the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/CHANGELOG.md). It shows all the changes made to the project with semantic commits.
 
 ## **FAQ:**
 
@@ -267,7 +266,7 @@ Each member of the Digital Experience team should be listed as a participant in 
 
 ## Production Change Lock (PCL)
 
-Similar to [the engineering department](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl), we sometimes temporarily halt production changes to [the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience) when team availability is reduced, or we expect atypical user behavior (such as during high-visibility public events).
+Similar to [the engineering department](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl), we sometimes temporarily halt production changes to [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com) repository when team availability is reduced, or we expect atypical user behavior (such as during high-visibility public events).
 
 Risks of making a production environment change during these periods includes immediate customer impact and/or reduced engineering team availability in case an incident occurs. Therefore, we have introduced a mechanism called Production Change Lock (PCL). We are listing the events here so that teams are aware of the PCL periods.
 
@@ -296,7 +295,8 @@ At the end of every iteration cycle, Digital Experience team members can spend o
 The structure of Repository Health Day is as follows:
 
 1. Team members will choose what they wish to work on for this day.
-1. Each team member will submit a single merge request to the [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui), [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), or [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience) repository by the end of repository health day.
+1. Each team member will submit a single merge request to the [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui), [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), or [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
+ repository by the end of repository health day.
 1. This merge request will be related to an issue from any partner or group within GitLab.
 
 By allowing our team members to contribute to the health of our repositories for a day, we can contribute low-effort, high-impact solutions that will drive results for our team, partners, and the entire marketing site. This will enable Digital Experience team members to use their strengths to efficiently drive results for <https://about.gitlab.com/>. We're all good at different things and come from different backgrounds. Let's use that to our advantage to build a better tech stack that is inclusive of the team members that use it everyday.
@@ -363,7 +363,7 @@ Watch our team in action on YouTube!
 We love collaborating on work that drives our North Star and supporting metrics. If you have an idea, a strategic initiative, or an OKR that we requires our support here's how you can kick off our collaboration:
 
 1. Review the FAQ section related to pre-work that will increase the chances your issue is prioritized.
-2. Create an issue using [this template](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new#)
+2. Create an issue using [this template](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/new?type=ISSUE)
 
 ### DEX team members with platform access
 

@@ -1,7 +1,12 @@
 ---
 title: "Security and Technology Operational Risk Management (STORM) Program & Procedures"
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_ra
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 {{% panel header="**Not a GitLab team member but want to provide feedback on our STORM program?**" header-bg="primary" %}}
 We receive [feedback](/handbook/people-group/guidance-on-feedback/#feedback-at-gitlab) from GitLab team members regularly and we wanted to provide a mechanism for non-GitLab team members to provide feedback as well to help us [iterate](/handbook/values/#iteration) and align more closely with [our values](/handbook/values). If you are not a GitLab team member and would like to provide feedback on our Security and Technology Operational Risk Management (STORM) program or methodology, please use this [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfmD4G6CTdpbCe5Aymoz0oD6Z3Oi1X-2xxYzGNbJ2wcYh6uOA/viewform?usp=sf_link) to submit anonymous feedback.
@@ -68,16 +73,7 @@ Our risk appetite is translated to a tolerance which defines a range in which a 
 |:---------:|:---------:|:---------:|:---------:|
 |1-5|1-10|11-15|16-20|
 
-Risk scores above 20 (High or Critical risk rating) are considered too risky to be considered within tolerance. In other words, risks that are rated High and Critical must be treated.
-
-#### Historical and Current Record of GitLab's Security Risk Appetite
-
-|Fiscal Year|Departments|Risk Appetite|
-|:-----:|----------|:-----:|
-|FY24|All Departments|Risk Neutral|
-|FY23|Engineering, Finance, and Legal|Risk Neutral|
-|FY22|E-group, Engineering, Finance, and Legal|Risk Neutral|
-|FY21|Engineering, Finance, and Legal|Risk Neutral|
+Risk scores above 20 (High or Critical risk rating) are considered too risky to be considered within tolerance. In other words, risks that are rated High and Critical must be treated. Current and past risk appetites by year can be found in our [internal handbook](https://internal.gitlab.com/handbook/security/security-assurance/#historical-and-current-record-of-gitlabs-security-risk-appetite).
 
 ### Risk Identification
 
@@ -88,7 +84,7 @@ There are multiple ways the team can be engaged for risk:
 1. (**Preferred**) Submit a [Risk Escalation issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/STORM/-/issues/new?issuable_template=risk-escalation) on the STORM Repo.
 1. If the risk is identified within an issue, team members can tag the team directly by @ mentioning `@gitlab-com/gl-security/security-assurance/security-risk-team` on the issue or MR
 
-When documenting risks, team members can leverage [Observation Description guidance](/handbook/security/security-assurance/observation-management-procedure/#drafting-observation-description-guidance) for existing issues/observations or [risk drafting guidance](#risk-drafting-guidance).
+When documenting risks, team members can leverage [description guidance](/handbook/security/security-observations-risk-management/#drafting-finding-description-guidance) for existing issues/observations or [risk drafting guidance](#risk-drafting-guidance).
 
 #### Risks identified during risk assessments
 

@@ -110,37 +110,37 @@ Sales Development promotions will be reviewed on a monthly basis.
 - Processing: promotions must be added to HRIS by the 5th day of each effective month
 - Effective date for promotions: 20XX-11-01, 20XX-12-01, 20XX-01-01
 
+### Engineering Promotion Planning
+
+In order to have insight into upcoming promotions, identify support needed and increased visibility into growth trajectories, Engineering keeps a Promotion Tracker. Managers are asked to complete [this form](https://docs.google.com/forms/d/e/1FAIpQLScK24g4ia2oshA3krcXNvVtqip1byhgKc2X2gJhiCyx0qcVGw/viewform) throughout the fiscal year as they identify promotion readiness of team members.
+
+Responses are visible only to the Engineering Leadership team (CTO direct reports) and Engineering People Business Partners.
+
 ### Twice Annual Process
 
-Below is the timeline for FY26:
+Below is the timeline for FY27:
 *Please note that the Calibration timeline for Senior Director+ promotions will differ slightly from the timelines indicated above, as Senior Director+ promotions are calibrated twice per year at the [E-group offsite](/handbook/company/offsite/#schedule).*
-
-### FY26-Q4 (Nov 1)
-
-Below are the dates for the FY26-Q4 promotion cycle:
-
-- Aug 1-15: Team members prepare & submit [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing)
-- Aug 18-29: Managers review team member promotion document & conducts discussion with team member
-- Sep 1: **DEADLINE** - All manager promotion nominations must be submitted in Workday
-- Sep 2-30: Promotion calibration sessions and promotion approvals
-- Oct 3: Compensation grid opens in Workday (promotion approval required prior to opening process in Workday)
-- Oct 3-10: Dir+ enters compensation amount in grid
-- Oct 13-20:  eGroup / PBP comp approvals
-- Oct 21-27:  Final approvals + statement generation in Workday
-- Oct 28-31: Team member communication window
-- Nov 1: Promotions go live! 🎉
-
-Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
-
-#### Manager Enablement Sessions (People Manager Pivotal Moments Series)
-
-As part of our new People Manager Pivotal Moments series, the Talent Management & Development team will host specialized sessions focusing on those critical interactions that define your effectiveness as a leader. To support the promotion cycle, these sessions will help managers gain confidence in handling any promotion conversation scenario that comes their way, transforming discussions into opportunities for building trust and driving development.
-
-- Enablement sessions will be available in August - session dates and sign-ups to come
 
 ### FY27-Q2 (May 1)
 
-Status: Dates are to be determined and posted.  Check back!
+Below is the timeline for the FY26-Q2 promotion cycle:
+
+**PROMOTION NOMINATION PREPARATION & SUBMISSION**
+
+- **Jan 12-30**: Managers and team members meet to discuss promotion readiness; if aligned on business need and individual readiness, collaborate to prepare [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing) form for manager submission by Jan 30
+- **Jan 30**: DEADLINE - All manager promotion nominations must be submitted in Workday
+- **Feb 2-27**: Promotion calibration sessions and promotion approvals
+
+**COMPENSATION/ ACR PLANNING (tentative schedule)**
+
+- **Week of Mar 23**:  ACR opens to planners (promotion approval required prior to opening process in Workday)
+- **Mar 23 - April 3**: Planners enters compensation amount in grid
+- **April 9-13**: eGroup / PBP comp approvals
+- **April 21**: Statement generation in Workday
+- **April 21-30**: Team member communication window
+- **May 1**: Promotions go live!
+
+*Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q4 (Nov 1)
 
@@ -356,12 +356,14 @@ Giving and receiving feedback is a critical part of building high performing tea
 
 The steps below outline the process promotion candidates should follow to request feedback as part of our bi-annual promotion process, key due dates, and helpful resources for both promotion candidates and feedback providers to review.
 
+**Note: For the FY27 Q1 cycle, we will be combining Talent Assessment calibration with promotion calibration for efficiency. Department Heads need to have both Talent Assessment calibration complete at the department level and promotion documents and feedback documents analyzed and prepped ahead of the CISO Directs calibration session.**
+
 1. Team members aligns with manager on promotion readiness and candidacy
     - Ahead of requesting feedback, team members should have a conversation on promotion readiness with their manager. If there is alignment on readiness for the upcoming promotion cycle between both manager and team member, the team member qualifies as a "promotion candidate". Managers should ensure that the CISO direct in their leadership chain is also aware and supportive of the promotion candidacy before kicking off the process. This also creates space for early feedback.
-    - **Due date: 2025-08-01**
+    - **Due date: 2026-01-09**
 2. Team member completes their [promotion document](/handbook/people-group/promotions-transfers/#promotion-document)
     - The promotion document completion should be team member driven with manager support, review, and feedback. Ahead of requesting feedback, the promotion document should be complete, as it will serve as the baseline to provide feedback. Team members should ensure their manager has reviewed their promotion document and is aligned with the content ahead of requesting feedback.
-    - **Due date: 2025-08-08**
+    - **Due date: 2026-01-16**
 3. Team member makes a copy of feedback form template
     - This [Google Form](https://docs.google.com/forms/d/1h-_ZOQS8Hug168P76qgdO5Coj2rfPceLHZ6xjjLPWjQ/edit) provides a template for promotion feedback collection across the Security division to ensure consistency in the format and questions to facilitate more consistent and equitable [calibration process](/handbook/people-group/promotions-transfers/#calibration). This process focuses specifically on feedback related to the business results section of the promotion document to ensure feedback is consistently tied back to key deliverables that demonstrate next level performance.
     - *Each promotion candidate should make a copy of this form to use to collect feedback from their respective feedback providers.*
@@ -370,31 +372,31 @@ The steps below outline the process promotion candidates should follow to reques
     - Requirements for feedback providers are:
         - Feedback providers should have direct experience working with the team member on one or more of the [business results](/handbook/people-group/promotions-transfers/#business-results) highlighted in their [promotion document](/handbook/people-group/promotions-transfers/#promotion-document) as a project team member, DRI, or stakeholder.
         - Feedback provider is not in the same reporting line as the manager (I.E. not team member's manager, skip level, etc.)
-        - Feedback providers can be cross-functional or within the division, with a mix of both being the preference and recommendation. The core focus when thinking through who the most appropriate team members to provide feedback are is to reflect on who worked most closely with the promotion candidate on the business results highlighted in the promotion document.
+        - Feedback providers can be cross-functional or within the division, with a mix of both being the preference and recommendation. The core focus when thinking through who the most appropriate team members to provide feedback are is to reflect on who worked most closely with the promotion candidate on the business results highlighted in the promotion document. **Note: Cross-functional feedback is defined as feedback outside of the Security division for calibration purposes. Cross-functional feedback is required for Staff+ promotions. Any exception to this rule needs to be justified and explain in calibration by the CISO direct.**
         - Feedback providers should be at or above the target promotion level (I.E. if a Security Engineer is targeting a Senior Security Engineer promotion, the feedback provider's level should be Senior Security Engineer or higher). Feedback providers can be individual contributors or people managers at or above the target promotion level. The reason we require feedback providers to be at or above the target promotion level is to ensure they are able to speak to business results and collaboration in the context of next level expectations as team members who are already operating at the next level.
     - You can reference our [job grades](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) for a refresh on the people management and individual contributor corresponding job levels, [GitLab Job Frameworks](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) for an overview of key differences by level company-wide, and our [job families](/job-families/security/) as a resource for Security-specific differences in expectations by level.
     - If you need assistance meeting these requirements for selecting feedback providers, please discuss with your manager for support.
-    - **Due date: 2025-08-15**
+    - **Due date: 2026-01-21**
 5. Team member sends out feedback form copy to feedback providers
     - This references the form promotion candidates made a copy of in Step 3.
     - Team members can leverage this as a structure to include in the feedback request if helpful: *Hi [team member name], I am currently under consideration for a promotion to [next level job title]. I would really appreciate your feedback on our work together, specifically on results and our collaboration related to [name business result]. Please complete this feedback form by [insert due date]. You can read more about the feedback process [link this handbook section].*
     - For promotion candidates requesting feedback and for team members providing feedback, we recommend that you review our [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/) ahead of the process kicking off. The [S-B-I model](/handbook/people-group/guidance-on-feedback/#s-b-i-model) can be a helpful framework in ensuring feedback is structured in a clear and digestible way.
-    **Feedback will be ongoing from 2025-08-15 through 2025-08-29. If team members are prepared to send out the feedback form to stakeholders prior to 2025-08-15 they may do so. All feedback needs to be obtained by 2025-08-29.** <br>
-    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1) all promotion nominations must be submitted in Workday by 2025-09-01. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
+    **Feedback will be ongoing from 2026-01-21 through 2026-02-04. If team members are prepared to send out the feedback form to stakeholders prior to 2026-01-21 they may do so. All feedback needs to be obtained by 2026-02-04.** <br>
+    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1) all promotion nominations must be submitted in Workday by 2026-01-30. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
 6. Team member and manager analyze feedback
     - Team member shares the feedback obtained with their manager and they discuss and analyze themes and trends
     - Team member and manager compile themes to share with CISO direct. Leverage [this template](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for theme compilation and analysis to ensure consistency. Analysis should focus on key themes and feedback provided in the Google Form.
     - CISO direct has the opportunity to review, provide feedback, and ask any clarifying questions to ensure they are able to represent the feedback in the CISO directs [calibration session](/handbook/people-group/promotions-transfers/#calibration).
-    - **Due date: 2025-09-05**
+    - **Due date: 2026-02-10**
 7. CISO direct adds feedback summary to calibration spreadsheet
     - CISO direct is responsible for adding the promotion feedback analysis compiled in Step 6 to the CISO directs promotion calibration spreadsheet to ensure visibility ahead of the calibration session. The spreadsheet is titled `Security Promotion Projections` for reference.
     - Add the complete [feedback analysis](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for each promotion candidate to column J and ensure that the CISO, CISO directs, and the Security [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) have access.
-    - **Due date: 2025-09-12**
+    - **Due date: 2026-02-12**
 8. Calibration session occurs
-    - Calibration is scheduled for the week of 2025-09-22 where CISO directs calibrate promotion candidates across the division.
+    - Calibration will be scheduled the week of 2026-02-16, where CISO directs calibrate promotion candidates across the division.
     - CISO direct is responsible for following up with the promotion candidate's manager to provide feedback and key takeaways from the calibration session.
 9. Managers communicate promotion status
-    - Promotions are effective 2025-11-01 and the communication window is 2025-10-28 to 2025-10-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1)
+    - Promotions are effective 2026-05-01 and the communication window is between 2026-04-27 and 2026-04-30, aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1)
     - Managers will communicate successful or unsuccessful promotion with team members directly. For unsuccessful promotions, clear feedback should be provided to the team member.
 
 #### Feedback Confidentiality
@@ -497,7 +499,7 @@ This section describes the approval chain after the People Business Partner subm
     - For all other changes, the effective date should be the first of the current month if processed on or before the 8th of the month and the first of the next month if processed after the 8th of the month.
     - For example, if a GitLab Ltd team member has a change being processed on June 7, this would be effective June 1.
     - If the change was instead being processed on June 15, this would be effective July 1.
-1. Equity compensation should not be included in job change letters for anyone outside of the US. Please ensure that a separate letter with the RSU information is included with the job change letter. 
+1. Equity compensation should not be included in job change letters for anyone outside of the US. Please ensure that a separate letter with the RSU information is included with the job change letter.
 1. If the team member is employed in France please share the Job Change Letter with the Legal Employment team so they can confirm the classification in the letter.
 1. If only the company stamp is required the letter should get emailed to the team member's manager to communicate the change
 1. If e-signatures are required stage the letter in DocuSign and add the following team members to sign via their GitLab email addresses:
@@ -763,6 +765,8 @@ While the [Organization Change Checklist](/handbook/people-group/promotions-tran
 1. For cases where announcing on the same day the Job Change Letter is signed is not possible, the announcement should be no more than 24 hours after the candidate has signed.
 1. Following this initial announcement, the `current manager` can proceed with making this announcement in other relevant team-specific channels.
 
+The announcement in all cases should explain the 'why' behind the promotion. Sharing in a few points the team member's contributions or their actual promotion document, promotes transparency, provides clarity on performance expectations and helps others understand the path to advancement.
+
 NOTE: Although the Total Rewards and People Operations Team may have visibility into promotions or transfers due to the administration of updating information as part of their roles, they should not communicate with the team member about their promotion/transfer until an announcement has been made._
 
 ### For People Success & Talent Acquisition Team
@@ -797,7 +801,7 @@ The [People Operations Specialist](/job-families/people-group/people-operations)
 
 The People Operations Leads will pull a monthly report to check that any qualifying team members did get their Organization Change Checklist is opened.
 
-The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](/handbook/people-group/engineering/employment-issues/#organization-change-issues) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
+The [Organization Change Checklist](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/career_mobility.md) will then be created by the People Operations Team member assigned by using the [automated Slack command](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) on the effective date or within 3 days after the effective date to allow for the managers to start preparing for the team member's transition.
 
 Important things to ensure:
 
@@ -868,9 +872,17 @@ Your profile will need to be updated in a few places to reflect your new title c
 
 - [GitLab profile](https://gitlab.com/-/user_settings/profile)
 - [GitLab Team Page](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person)
-- [Zoom profile](https://zoom.us/profile)
-- Slack profile (updated within Slack)
+- [Zoom profile](https://zoom.us/profile) (updated in Zoom web)
+- [Slack profile](/handbook/tools-and-tips/slack/#profile) (updated within Slack)
 - Gmail signature (updated within Gmail), see [guidelines](/handbook/tools-and-tips/#email-signature)
 - [Guide profile](https://app.guide.co/account/profile), if you take part in hiring
+- Handbook: Your README, and other static title entries, if existing.
+
+For field teams:
+
+- [Business cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards), if needed.
+- GitLab community platforms: [Forum](/handbook/marketing/developer-relations/workflows-tools/forum/), [Discord](/handbook/marketing/developer-relations/workflows-tools/discord/)
+- Biography/CV for speaking engagements (Sessionize, etc.)
+- Social media platforms (LinkedIn, X, Fediverse, Reddit, etc.)
 
 ## Footnotes

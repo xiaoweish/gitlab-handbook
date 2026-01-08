@@ -30,7 +30,7 @@ You will access your GitLab installation using SSH. As a part of this class, you
 1. Use your assigned IP address and SSH key file to log in to the server that will host your GitLab Omnibus install:
 
     ```bash
-    ssh -i <keyfile_name> root@<vm_ip_address>
+    ssh -i <keyfile_name> student-user@<vm_ip_address>
     ```
 
     > If you encounter an error like: WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!, you may need to reset your SSH known hosts. To do this, run the command `ssh-keygen -R <vm_ip_address>`.
@@ -45,7 +45,7 @@ You will access your GitLab installation using SSH. As a part of this class, you
 
 The `kubectl` command line tool is one of the main ways you will check and verify the status of your GitLab instance. In this section, we will explore the different ways we can see the status of a GitLab instance.
 
-1. On your instance, run the command `sudo kubectl get pods`. You will see an output similar to below:
+1. On your instance, run the command `kubectl get pods`. You will see an output similar to below:
 
     ```bash
         NAME                                              READY   STATUS      RESTARTS        AGE
@@ -93,7 +93,7 @@ When you work with Kubernetes, many of your administration tasks will run throug
 
 1. Save the resulting file.
 
-1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab -f values.yml`.
+1. Let's try deploying our values file to verify that these values deploy successfully. To do this, run the command `helm upgrade gitlab gitlab/gitlab --version 9.4.3 -f values.yml`.
 
     > This command may take several minutes to run.
 
@@ -121,6 +121,6 @@ GitLab Rails is a command line tool which allows you to interact with GitLab dir
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/sysadminhandson).
 
-### Suggestions?
+## Suggestions?
 
-If you'd like to suggest changes to the GitLab System Admin Basics Hands-on Guide, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

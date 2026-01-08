@@ -10,7 +10,7 @@ These workflows discuss how support engineers can asynchronously manage and summ
 
 ### Using the OOO Ticket Summary macro
 
-As part of this workflow, the Support Engineer going on leave will leave notes on currently Open, Pending and On-Hold tickets with a macro. This macro will provide a summary of the ticket, add the Support Engineer to the ticket's CC list, and adds the `ooo_summary` summary tag to the ticket. It is recommended to follow this workflow for all high-priority tickets or when taking three or more days of PTO.
+As part of this workflow, the Support Engineer going on leave will leave notes on currently Open, Pending and On-Hold tickets with a macro. This macro will provide a summary of the ticket, add the Support Engineer to the ticket's CC list, and adds the `ooo_summary` summary tag to the ticket. It is recommended to follow this workflow for all high-priority tickets or when taking three or more days of PTO. Pending tickets do not need to be manually unassigned as the macro adds the `ooo_summary` tag, which enables automatic unassignment when customers respond.
 
 ### Ticket Prioritization Workflow
 
@@ -40,6 +40,17 @@ For lower-priority tickets:
 1. Inform customers of your upcoming absence.
 2. Set your ticket to Pending status.
 3. Apply the `General::OOO Ticket Summary` macro to all tickets.
+
+#### For solved tickets
+
+Solved tickets can reopen if the customer replies. We need to tag them as well.
+
+1. In Zendesk click on your profile icon on the top right and then "View profile"
+2. Under "status: solved" select the tickets by adding a checkbox
+3. Click on the black "Edit X ticket(s)" button on the top right
+4. Apply "OOO Solved" macro
+
+This will apply the `ooo_summary` tag to those tickets so they are properly unassigned and returned to the queue.
 
 ### Workflow
 

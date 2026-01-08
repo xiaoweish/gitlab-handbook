@@ -19,7 +19,7 @@ The alignment process outlines a joint approach across product-driven and
 engineering-driven initiatives while ensuring clear communication channels with
 various stakeholders.
 
-Note: During the remainder of FY26 (through January 2026), the team will participate in accelerated planning, planning one quarter every 2 months. Our goal is to deliver a 4-quarter roadmap that is in alignment with industry-wide trends and maturing SaaS companies similar to GitLab. Once we have achieved that at the end of January, we will go to regular planning cadence of planning 1 quarter every 3 months. 
+Note: During the remainder of FY26 (through January 2026), the team will participate in accelerated planning, planning one quarter every 2 months. Our goal is to deliver a 4-quarter roadmap that is in alignment with industry-wide trends and maturing SaaS companies similar to GitLab. Once we have achieved that at the end of January, we will go to regular planning cadence of planning 1 quarter every 3 months.
 
 ## Resource Allocation Framework
 
@@ -474,7 +474,7 @@ committed feature of priorities P1/E1 and P2/E2 should be raised to respective
 PLT and ELT members as well as CPO and CTO through a **Commitment Change Request**
 to get explicit approval and keep all stakeholders in the loop:
 
-1. Project DRIs add an internal note (comment) as a new thread on the relevant interlock epic, 
+1. Project DRIs add an internal note (comment) as a new thread on the relevant interlock epic,
    and a link to the comment in [\#r-and-d-roadmap-changes](https://gitlab.enterprise.slack.com/archives/C08G1GJLKN0),
    mentioning the respective stakeholders. The epic comment should follow a standardized
    format, so decision makers can quickly respond / act:

@@ -243,7 +243,7 @@ work from read-only to read-write so that everyone can contribute.
 
 We [value](/handbook/values/) results, transparency,
 sharing, freedom, efficiency,
-[self-learning](/handbook/company/culture/all-remote/self-service/#how-self-learning-leads-to-success-in-your-role),
+[self-learning](/handbook/company/culture/all-remote/),
 frugality, collaboration, directness, kindness, diversity, inclusion and
 belonging, boring solutions, and quirkiness. If these values match your
 personality, work ethic, and personal goals, we encourage you to visit our

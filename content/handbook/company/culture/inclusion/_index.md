@@ -134,7 +134,7 @@ Source: GitLab's People Analytics Team, WorkDay
 Inclusive teams are naturally more engaged, collaborative and innovative.
 We aim to align [our values](/handbook/values/) to be reflective of our company wide commitment to fostering a diverse and inclusive environment.
 
-## Fully distributed and completely connected 
+## Fully distributed and completely connected
 
 The GitLab team is fully distributed across the globe, providing our team the opportunity to connect with each others cultures, celebrations and unique traditions.
 We collaborate professionally and connect personally!
@@ -180,7 +180,7 @@ In our [GitLab Values](/handbook/values/#inclusive-language--pronouns) we list: 
 
 ### TMRGs - Team Member Resource Groups
 
-We have created several TMRGs and welcome interest in creating new ones. Would you like to sign up for an Team Member Resource Group, start an TMRG, or just learn more?  See our [TMRG Guide](/handbook/company/culture/inclusion/erg-guide/).
+We have created several TMRGs and welcome interest in creating new ones. Would you like to sign up for an Team Member Resource Group, start an TMRG, or just learn more?  See our [TMRG Guide](/handbook/company/culture/inclusion/tmrg-tmag/).
 
 ### Military veterans and spouses
 
@@ -188,13 +188,13 @@ GitLab welcomes military veterans from around the world, as well as military spo
 
 Our [all-remote culture](/handbook/company/culture/all-remote/) provides an ideal work environment for military veterans and spouses. By empowering team members to live and work where they are most comfortable, veterans and spouses can work in a safe, nurturing environment that they [choose and design](/handbook/company/culture/all-remote/workspace).
 
-We encourage military veterans and spouses to [read testimonials](/handbook/company/culture/all-remote/people#military-spouses-and-families) from GitLab team members to understand the benefits of all-remote when [joining the workforce](/handbook/company/culture/all-remote/getting-started) following military service. We are committed to our [Military Leave](/handbook/people-policies/leave-of-absence#military-leave) policy.
+We encourage military veterans and spouses to [read testimonials](/handbook/company/culture/all-remote/) from GitLab team members to understand the benefits of all-remote when [joining the workforce](/handbook/company/culture/all-remote/getting-started) following military service. We are committed to our [Military Leave](/handbook/people-policies/leave-of-absence#military-leave) policy.
 
 *GitLab is actively [iterating](/handbook/values/#iteration) within Diversity, Inclusion & Belonging and Talent Acquisition to ensure that additional underrepresented groups are pursued, embraced, and positioned for success.*
 
 ### Disability Inclusion
 
-GitLab welcomes all types of team members, including any that may choose to identify as ones that currently have or were previously diagnosed as having a disability. In our HRIS (Human Resource Information System) Workday, on the Job tab page, in the Equal Employment Opportunity section, we have a field titled `Disability Status` that we ask our team members to complete during the onboarding process. 
+GitLab welcomes all types of team members, including any that may choose to identify as ones that currently have or were previously diagnosed as having a disability. In our HRIS (Human Resource Information System) Workday, on the Job tab page, in the Equal Employment Opportunity section, we have a field titled `Disability Status` that we ask our team members to complete during the onboarding process.
 
 The reason we ask is because it is a legal requirement in the United States under Section 503 of the [Rehabilitation Act of 1973](https://www.eeoc.gov/employment-protections-under-rehabilitation-act-1973-50-years-protecting-americans-disabilities), as we are a Federal contractor and are required to ask employees to **voluntarily** self-identify if they have a disability or have ever had a disability, and to provide equal employment opportunity to qualified people with disabilities.
 

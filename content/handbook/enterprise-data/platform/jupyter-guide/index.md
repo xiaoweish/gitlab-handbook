@@ -28,7 +28,7 @@ When setting up JupyterLab, the following will happen:
 
 ## Installation Instructions
 
-**Note:** This setup is geared towards MacOS. The code may also work on Linux or Windows with some modifications. 
+**Note:** This setup is geared towards MacOS. The code may also work on Linux or Windows with some modifications.
 
 1. Prerequisites - before installing please make sure the following are installed on your local machine:
    - [Python3.11+](https://www.python.org/)
@@ -38,7 +38,7 @@ When setting up JupyterLab, the following will happen:
 1. Clone the data-science repo to your local machine `git clone git@gitlab.com:gitlab-data/data-science.git`
 1. Navigate to the directory: `cd data-science`
 1. Execute the following command: `make setup`. This will do several things:
-   - Check, and if necessary, install/update brew, node.js, uv, and certain python packages on your local machine. 
+   - Check, and if necessary, install/update brew, node.js, uv, and certain python packages on your local machine.
    - Setup a virtual environment in the `data-science` directory
 1. Launch Jupyter
    - To launch JupyterLab: `make jupyter`
@@ -56,7 +56,7 @@ Although we recommend running JupyterLab from a virtual environment, sometimes t
 
 By default, the local install will use the `data-science` folder as the root directory for JupyterLab. This is not terribly useful when your code, data, and notebooks are in other locations on your computer. To change, this you will need to create and modify a Jupyter Notebook config file:
 
-1. Open terminal and navigate to the data-science repo, e.g. `cd repos/data-science`. 
+1. Open terminal and navigate to the data-science repo, e.g. `cd repos/data-science`.
 1. Run `./.venv/bin/jupyter lab --generate-config` which generates `/Users/{your_user_name}/.jupyter/jupyter_lab_config.py`.
 1. Browse to the file location and open it in a text editor
 1. Search for the following line in the file: `#c.ServerApp.root_dir = ''` and replace with `c.ServerApp.root_dir = '/the/path/to/other/folder/'`. If unsure, set the value to your repo directory (i.e. `c.ServerApp.root_dir = '/Users/{your_user_name}/repos'`). Make sure you remove the `#` at the beginning of the line.

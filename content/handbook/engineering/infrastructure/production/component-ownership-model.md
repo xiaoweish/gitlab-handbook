@@ -98,7 +98,7 @@ and greater alignment with Infrastructure.
 
 - **`infra-mgmt`**: Infrastructure management repository at <https://gitlab.com/gitlab-com/gl-infra/infra-mgmt>
   used to automate the creation and management of GitLab's repositories on GitLab.com,
-  including enforcement of [baseline project requirements](../../../security/standards/gitlab_projects_baseline_requirements.md),
+  including enforcement of [baseline project requirements](/handbook/security/policies_and_standards/gitlab_projects_baseline_requirements/),
   managing Vault integration, secrets rotation,
   and mirroring between GitLab instances.
 
@@ -267,7 +267,7 @@ As the platform provider, the Infrastructure Platforms department will commit to
 #### Component Owner Team SLAs
 
 The Component Owner will commit to the following SLAs.
-    - Component Owners undertake to follow the [Security Department's Vulnerability mitigation and remediation SLAS](../../../security/product-security/vulnerability-management/sla.md#vulnerability-management-slas-and-labels)
+    - Component Owners undertake to follow the [Security Department's Vulnerability mitigation and remediation SLAS](/handbook/security/product-security/vulnerability-management/sla/)
     - For embargoed vulnerabilities: Must comply with coordinated disclosure timelines.
 
 1. **Tooling and Dependency Updates**:
@@ -295,8 +295,8 @@ The Component Owner will commit to the following SLAs.
 
 1. **On-call Coverage**:
     - The Component Owner team must provide either a
-      [Tier 1 On-Call](../../infrastructure/incident-management/_index.md) or
-      [Tier 2 On-Call](../../infrastructure/incident-management/tier2-oncall.md).
+      [Tier 1 On-Call](../../infrastructure-platforms/incident-management/on-call/tier-1.md) or
+      [Tier 2 On-Call](../../infrastructure-platforms/incident-management/on-call/tier-2.md).
       Note: a new 24x5 Pilot On-Call is being considered at present,
       and this may be used once it is available.
     - Escalation path configured in PagerDuty, through automation

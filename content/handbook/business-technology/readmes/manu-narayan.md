@@ -36,7 +36,7 @@ I am passionate about technology’s ability to act as a true force multiplier f
 
 1. **Always On:** I'm often "on" and will respond to messages and work late. This is a personal preference to manage my time and be present with my family when needed. However, it can create the impression that I expect the same from others. I absolutely do not. I am a strong believer that each person must set their own boundaries.
 
-1. **How to help me:** Please set your own boundaries and communicate your needs. I will respect them. 
+1. **How to help me:** Please set your own boundaries and communicate your needs. I will respect them.
 
 1. **Pushing for More:** I push teams hard to accelerate delivery times and expand our impact. It may sometimes feel unreasonable, but I believe it's critical to constantly challenge the status quo and set a high bar for excellence. I want us to move beyond checking tasks off a list and focus on achieving significant business outcomes.
 
@@ -52,21 +52,21 @@ I believe in an async-first approach and a clear hierarchy for communication.
 
 1. **Meetings:** Let's reserve meetings for discussions that require live collaboration, brainstorming, or addressing a specific roadblock that can't be solved asynchronously. Please follow GitLab's meeting norms by providing a clear agenda and pre-reads.
 
-1. **Text/Phone:** Please use my phone for emergencies or urgent, time-sensitive issues that require an immediate response. 
+1. **Text/Phone:** Please use my phone for emergencies or urgent, time-sensitive issues that require an immediate response.
 
 ## My Expectations
 
-My expectations are aligned with our ways of working and CREDIT values, and here are a few areas I focus on: 
+My expectations are aligned with our ways of working and CREDIT values, and here are a few areas I focus on:
 
 1. **Manager of One and Taking Ownership:** Take accountability for the areas you own or manage.  Context is always important, but the buck has to stop with us.
 
-1. **Transparent Communication:** Give context. Speak openly with candor.  Provide direct feedback. 
+1. **Transparent Communication:** Give context. Speak openly with candor.  Provide direct feedback.
 
-1. **Results Driven:** Plan for specific business outcomes and not binary results of specifically scoped projects. Don’t fall into the trap of conflating effort or executing tasks as progress unless we’re actively making progress toward the business outcome. 
+1. **Results Driven:** Plan for specific business outcomes and not binary results of specifically scoped projects. Don’t fall into the trap of conflating effort or executing tasks as progress unless we’re actively making progress toward the business outcome.
 
 1. **Disagree, Commit, and Advocate:** Healthy friction is important amongst teams and business partners, but it is also important to be able to disagree and commit.  Share your perspective and opinion, but allow the DRI to make a decision and move forward.
 
-1. **Be Agile:** We’re undergoing a business transformation, priorities change, and sometimes can change drastically.  Be agile.  Communicate often with your stakeholders and leaders and constantly seek to re-align on desired outcomes. 
+1. **Be Agile:** We’re undergoing a business transformation, priorities change, and sometimes can change drastically.  Be agile.  Communicate often with your stakeholders and leaders and constantly seek to re-align on desired outcomes.
 
 ## My Role
 

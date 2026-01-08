@@ -11,16 +11,17 @@ Read more about what the goals of Switchboard are on the [Category Direction pag
 
 ## Accessing Switchboard
 
-GitLab Support Engineers can access the [Switchboard](https://about.gitlab.com/direction/platforms/switchboard/) application via [Okta](/handbook/security/corporate/end-user-services/okta/).
+GitLab Support Engineers can access the [Switchboard](https://about.gitlab.com/direction/platforms/switchboard/) application by searching for **Switchboard (production)** in the [Okta](/handbook/security/corporate/end-user-services/okta/) homepage.
 
-1. Log in to Okta at `https://gitlab.okta.com`
-1. Search for and click on the **Switchboard (production)** app
-1. Click **Sign in**
-1. Under **Sign in with your corporate ID**, select **Okta**
+You can also access directly:
 
-You should now be in **Switchboard**.
+1. Navigate to https://console.gitlab-dedicated.com
+1. Enter your GitLab email and click **Continue**
+1. You should be signed in to Switchboard through Okta
 
-During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding-to-gitlab-dedicated-using-switchboard), GitLab Dedicated customers get access to Switchboard. Temporary credentials are sent to these customers via email. If these credentials expire, customers may open a Support ticket. Support Engineers should open a [request for help](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) with Switchboard.
+A complete list of Switchboard URLs can be found [in the Switchboard project docs](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard/-/blob/main/README.md#deployed-environments).
+
+During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding-to-gitlab-dedicated-using-switchboard), GitLab Dedicated customers get access to Switchboard. Temporary credentials are sent to these customers through email. If these credentials expire, customers may open a Support ticket. Support Engineers should open a [request for help](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) with Switchboard.
 
 ### Customers with Dedicated Preprod deployments
 
@@ -41,6 +42,40 @@ To reset MFA, create a [request for help issue](https://gitlab.com/gitlab-com/re
 When launching Switchboard, you should default to the `/tenants` page with a list of tenant customers.
 **Name**, **Identifier**, **Internal reference**, and **External URL** are listed in a table.
 Click on **Manage** to view settings for that customer.
+
+### Understanding Tenant Status Indicators
+
+The Switchboard Overview page displays real-time status information for each GitLab Dedicated instance. When troubleshooting customer-reported incidents, support engineers should refer to the [GitLab documentation](https://docs.gitlab.com/administration/dedicated/tenant_overview/#tenant-status) to understand these status indicators.
+
+Watch this [demo on YouTube](https://www.youtube.com/watch?v=RANeaAeitsU) to see how tenant status indicators appear to customers and internal users (Support and Dedicated SREs).
+
+#### Support Actions on Customer-reported Incidents
+
+When responding to customer-reported incidents:
+
+1. [Log in to Switchboard](dedicated_switchboard.md#accessing-switchboard)
+1. Select the affected tenant
+1. Check the tenant status and take the appropriate action:
+
+**Normal status:**
+
+- No known internal incidents
+- [Raise a Dedicated incident](dedicated.md#raise-a-dedicated-incident) to engage the Dedicated SRE on-call
+
+**Degraded Performance** or **Service Disruption:**
+
+- Review **Active incidents** to determine if the customer-reported impact matches an internal incident
+
+  - **If a relevant incident exists:** Inform the customer that SREs are actively investigating and they will receive [ongoing incident updates through Switchboard](dedicated_cmoc.md#providing-ongoing-incident-updates-using-switchboard)
+  - **If no relevant incident exists:** [Raise a Dedicated incident](dedicated.md#raise-a-dedicated-incident) to engage the Dedicated SRE on-call
+
+#### Important Notes for Support
+
+- Status indicators are **informational only** and not factored into SLA calculations
+- Status updates may take 1-2 minutes to appear after incident state changes
+- Severity 3 or 4 incidents aren't displayed (minimal customer impact)
+- Incidents in non-impacting lifecycle stages won't appear
+- If incident occurs during maintenance, both incident and maintenance statuses will be displayed
 
 ### Version information
 

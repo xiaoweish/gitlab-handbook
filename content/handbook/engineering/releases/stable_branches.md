@@ -45,6 +45,6 @@ Engineers should treat stable branch incidents with the same priority as master-
 
 ## Stable branches over threshold
 
-- When stable branch pipelines run over [thresholds](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blame/main/lib/pipeline_duration/constants.rb?ref_type=heads#L16-20)(for past 7 days), **issues are created in [gitlab-org/quality/analytics/ci-alerts](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/issues/?label_name%5B%5D=automation%3Apipeline-duration-threshold) project** and tagged with label `automation:pipeline-duration-threshold`.
+- When stable branch pipelines run over [thresholds](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/c2cf86eea7f0d566de0f9d8f9d9f3d904f073528/lib/shared/constants.rb#L22-26)(for past 7 days), **issues are created in [canonical](https://gitlab.com/gitlab-org/gitlab/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Apipeline-duration-threshold&label_name%5B%5D=automation%3Abot-authored&first_page_size=20) project** and tagged with label `automation:pipeline-duration-threshold`.
 - The [daily_pipeline_thresholds](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/pipeline_schedules) is responsible for creating the issues and also updates any further threshold violations for last 24hrs as a comment on existing issues.
 - Issues are created uniquely based on stable branch and pipeline tier combination for the 3 latest stable branches.

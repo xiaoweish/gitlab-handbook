@@ -209,7 +209,7 @@ If you have not been assigned to a Release Post X.Y MR by the end of the day on 
 
 ### Communication
 
-The Release Post Manager, the Technical Advisor, the Technical Writer, and PMM Lead will need to communicate about topics that are related to the release post but not relevant to the broader team, these chats should occur in Slack `#X-Y-release-post-prep` channel in Slack, to minimize distractions and unnecessary notifications for the broader team in Slack #release-post.
+The Release Post Manager, the Technical Advisor, the Technical Writer, and PMM Lead will need to communicate about topics that are related to the release post but not relevant to the broader team, these chats should occur in Slack `#release-post-prep` channel in Slack, to minimize distractions and unnecessary notifications for the broader team in Slack #release-post.
 
 The Release Post Manager posts in Slack channels most frequently with reminders. As such, if the Release Post Manager is seeking guidance on how to phrase certain posts, it's recommended to scroll to the approximate date that post would have been made by the previous Release Post Manager in the relevant Slack channel. However, here are some best practices and an example:
 
@@ -219,7 +219,7 @@ The Release Post Manager posts in Slack channels most frequently with reminders.
 - If there are known issues they need to be aware of, list them out
 - Always cc your release post team for big announcements so everyone is in the loop
 
-When communicating in either Slack `#release-post` or `#X-Y-release-post-prep`, organize your announcements and requests via unique discussions threads to make it easier to track conversations. For example, avoid combining various reminders just because they fall on the same date when they address different topics. As a general rule, if there's is a unique task list item for the reminder in the MR template, that reminder should get its own separate post whether it is in Slack or the MR itself. Also, review GitLab's [effective slack communication](/handbook/communication/#slack) guidance.
+When communicating in either Slack `#release-post` or `#release-post-prep`, organize your announcements and requests via unique discussions threads to make it easier to track conversations. For example, avoid combining various reminders just because they fall on the same date when they address different topics. As a general rule, if there's is a unique task list item for the reminder in the MR template, that reminder should get its own separate post whether it is in Slack or the MR itself. Also, review GitLab's [effective slack communication](/handbook/communication/#slack) guidance.
 
 Sample post to executive stakeholders for review is below.
 The name of the PLT member who is reviewing this month can be found on the [release post scheduling page](/handbook/marketing/blog/release-posts/managers/)
@@ -330,6 +330,7 @@ The generator will not create an MR for a confidential issue. To add a release p
   - Images should be placed in `/source/images/unreleased/`
 - Update the `data/features.yml` (if applicable) to include your feature and commit the changes as part of the same merge request
 - Complete the PM checklist included in the [Release Post Item MR template](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/.gitlab/merge_request_templates/Release-Post-Item.md), which includes but not limited to these tasks:
+  - Add the appropriate `release post item::` scoped label based on the [content type](#content)
   - Assign the MR to the relevant Tech Writer for review
   - Assign the MR to the relevant Product Marketing Manager, and/or Director if additional review is needed
   - Once all content is reviewed and complete, add the `Ready` label and assign MR to the appropriate Engineering Manager (EM) to merge when the feature is deployed and enabled.
@@ -705,11 +706,12 @@ The responsibilities of the Engineering Manager are documented in the
 
 ## Technical Advisors
 
-Each month, the Release Post Manager may need help with technical hurdles during the release post process. In order to provide the release post, which is a time-sensitive and highly visible asset for customers and users, with adequate technical advisement and support, we are piloting a partnership with the GitLab development team to leverage the [Dev Escalation process](/handbook/engineering/on-call/#development-team-on-call-rotation) via the Slack `#dev-escalation` channel as an extension. This ensures that at all times, if something breaks that the release post team can not resolve themselves, they have access to technical experts for resolution. It is recommended that technical advisors review the documented [technical aspects](/handbook/marketing/blog/release-posts/#technical-aspects) of the release post for reference, and the [escalation process](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process).
+Each month, the Release Post Manager may need help with technical hurdles during the release post process.
+It is recommended that technical advisors review the documented [technical aspects](#technical-aspects) of the release post for reference.
 
-Please note that unlike other monthly volunteers of the release post, the technical advisor is not expected to follow the release post process at all times. The Release Post Manager will reach out to the technical advisor on call via Slack in the `#dev-escalation` channel and then cross-post to the `#release-post` channel for transparency that issues are being worked on. It is then expected that the technical advisor will respond to the Release Post Manager or release post DRI as soon as possible, including evenings/weekends, as the release post asks are often time sensitive, **especially between the Monday of release week and the [release date](/handbook/engineering/releases/) of the month**. The technical advisor is responsible for determining if further dev escalation should proceed.
+Please note that unlike other monthly volunteers of the release post, the technical advisor is not expected to follow the release post process at all times. The Release Post Manager will reach out to the technical advisor via Slack. It is then expected that the technical advisor will respond to the Release Post Manager or release post DRI as soon as possible, including evenings/weekends, as the release post asks are often time sensitive, **especially between the Monday of release week and the [release date](/handbook/engineering/releases/) of the month**.
 
-The good news is that the release post technical hurdles are often reasonably easy to troubleshoot for technical experts, which is why we're excited about this partnership!
+The good news is that the release post technical hurdles are often reasonably easy to troubleshoot for technical experts!
 
 Below are the types of problems the Release Post Managers may need help with.
 
@@ -722,7 +724,7 @@ Below are the types of problems the Release Post Managers may need help with.
 
 ### Release Post Manager
 
-Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#dev-escalation` channel and cross-post in `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
+Post in the `#release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in assembly.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -746,7 +748,7 @@ We have introduced [scheduled pipeline jobs](https://gitlab.com/gitlab-com/www-g
 
 ### Release Post Manager
 
-Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#dev-escalation` channel and cross-post in `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
+Should you exhaust your ability to resolve your blocker quickly mention the Technical Advisor in `#release-post-prep` or `#release-post` channel to ask for help, and make others aware that there may be a delay in release post deployment.
 Describe your blocker in detail, screenshots, videos, etc. can assist in diagnosing the problem. Indicate whether your problem is urgent or not. If you indicate it is urgent, provide a clear date/time by which you need a response or resolution.
 
 ### Technical Advisor
@@ -756,38 +758,39 @@ The Release Post Deployment is a critical and time-sensitive operation. Please r
 Following your best judgement with the following:
 
 - For minor incidents that can be recovered from your intervention alone or in concert with the Release Post Manager, do so while recording your diagnosis and the steps taken to resolve the incident so that we can improve the process and our preparedness. Deposit this info in a new issue or as part of the current release post retrospective.
-- For major incidents that require immediate assistance from an SRE, developer on call, or other team members with increased access rights, create an issue and follow the [dev escalation procedure](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process). Record the diagnosis and the steps taken to resolve so that we can improve the process and our preparedness. Deposit this info in a new issue or as part of the current release post retrospective.
+- For major incidents that are affecting GitLab.com, check to see if an incident has already been declared, and if not, consider [reporting an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
-## Incident Response
+## Help Response
 
-Release post content assembly on the Monday of release week and release post deployment on the [release date](/handbook/engineering/releases/) are time sensitive with multiple dependencies across various departments. GitLab team members often voluntarily go out of their way to assist with blockers found during these two time-sensitive procedures, but it can be confusing as to who is doing what to resolve an active blocking incident. Some procedural detail to our response efforts is shown below.
+Release post content assembly on the Monday of release week and release post deployment on the [release date](/handbook/engineering/releases/) are time sensitive with multiple dependencies across various departments. GitLab team members often voluntarily go out of their way to assist with blockers found during these two time-sensitive procedures, but it can be confusing as to who is doing what to resolve an active blocking issue. Some procedural detail to our response efforts is shown below.
 
 ### Response and Resolution SLOs
 
-Due to the time-sensitive nature of both key Release Post actions, assembly and deployment, the initial response time must be very quick, within 15 minutes. Incident resolution should also be as quick, within 60 minutes or less, if possible.
+Due to the time-sensitive nature of both key Release Post actions, assembly and deployment, the initial response time must be very quick, within 15 minutes. Issue resolution should also be as quick, within 60 minutes or less, if possible.
 
 ### The Role of the Technical Advisor
 
-The introduction of the technical advisor role is meant to be a coordinating role responding to blockers that occur along the way. They may work alone or in tandem with other volunteers to resolve the blocker as they see fit. They are also responsible for clearing the blocker, assembly of others, delegating response tasks including engaging in dev escalation.
+The technical advisor role is meant to be a coordinating role responding to blockers that occur along the way. They may work alone or in tandem with other volunteers to resolve the blocker as they see fit. They are also responsible for clearing the blocker, assembly of others, and delegating response tasks.
 
 ### Ownership, Positive Control, and Intent
 
-There should only be one owner of an incident at any given time. There must be clear understanding of who has control of actions to investigate and remedy the incident. Use positive exchange of control, that is pass control to another person who will now be in charge. The extreme example is from aviation where pilots exchange control in a manner like the following where you might hear "your airplane" to pass control followed by "my airplane" from the second pilot to accept control followed by the acknowledgement and release of control from the initiating pilot with "your airplane." This avoids multiple people working at cross purposes from each other. Pilots operating an airplane is an extreme example, but it shows how to use clear language in your efforts to resolve the incident as to who is doing what. Only one person should be have control at a time. Similarly, the person taking action should declare their intent, "I'm going to merge master into the 13.8 release post branch and resolve any conflicts."
+There should only be one owner of an issue at any given time. There must be clear understanding of who has control of actions to investigate and remedy the issue. Use positive exchange of control, that is pass control to another person who will now be in charge.
+Only one person should be have control at a time. Similarly, the person taking action should declare their intent, "I'm going to merge master into the 13.8 release post branch and resolve any conflicts."
 
 ### Timeline
 
 1. Release Post Manager is blocked. Their initial attempts to get unblocked fails.
-2. Release Post Manager joins `#dev-escalation`; mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
-3. Technical Advisor acknowledges that they have seen the message and responds.
-4. Technical Advisor creates a dedicated public Slack channel for communication around the incident like `release-post-13.8-deploy-failure`. That channel is then shared with `#release-post` for others to follow along.
-5. Begin a Zoom call. Post the invitation to the Zoom room in the newly created Slack channel.
-6. Technical Advisor assumes control from the Release Post Manager.
-7. Investigation begins. Be as visible as possible, share your screen. Consider recording the Zoom session.
-8. Action taken.
-9. Blocker is resolved.
-10. Close Zoom.
-11. Collect screenshots, recordings, terminal history, comments in Slack, or other evidence on the issue.
-12. Open a new issue to document the incident, deposit history, and add suggestions for corrective action or prevention. Link issue to the current release post retrospective.
+1. Release Post Manager posts in `#release-post-prep` channel and mentions the Technical Advisor for this release detailing the nature of the blocker and its severity.
+1. Technical Advisor acknowledges that they have seen the message and responds.
+1. Technical Advisor optionally creates a dedicated public Slack channel for communication around the issue like `release-post-13.8-deploy-failure`. That channel is then shared with for others to follow along.
+1. If needed, begin a Zoom call. Post the invitation to the Zoom room in the newly created Slack channel.
+1. Technical Advisor assumes control from the Release Post Manager.
+1. Investigation begins. Be as visible as possible, share your screen. Consider recording the Zoom session.
+1. Action taken.
+1. Blocker is resolved.
+1. Close Zoom.
+1. Collect screenshots, recordings, terminal history, comments in Slack, or other evidence on the issue.
+1. Open a new issue to document the incident, deposit history, and add suggestions for corrective action or prevention. Link issue to the current release post retrospective.
 
 See also: [Google SRE Ch. 14](https://sre.google/sre-book/managing-incidents/)
 
@@ -951,12 +954,12 @@ For the subscription tier where the feature is available, use `available_in` wit
 
 ##### Offering
 
-Features can be made available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated using the following fields:
+Features must be specified as available on GitLab.com, GitLab Self-Managed, or GitLab Dedicated using the following fields:
 
 | Field | Description | Default |
 |----|----|---|
 | `gitlab_com` | Controls availability on GitLab.com. | `true` |
-| `self_managed` | Controls availability on GitLab Self-Managed. | `true` if the tier contains `core`, `premium`, or `ultimate` |
+| `self_managed` | Controls availability on GitLab Self-Managed. | `true` |
 | `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
 
 Common scenarios:
@@ -977,26 +980,12 @@ Common scenarios:
     gitlab_dedicated: false
   ```
 
-  Or simply:
-
-  ```yaml
-    available_in: [ultimate]
-    gitlab_com: false
-  ```
-
 - For features available for GitLab.com and GitLab Self-Managed:
 
   ```yaml
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: false
-  ```
-
-  Or simply:
-
-  ```yaml
-    available_in: [ultimate]
-    gitlab_com: true
   ```
 
 - For features available only on GitLab Dedicated:
@@ -1200,7 +1189,7 @@ The release post will link directly to closed issues or merge requests for the r
 
 - Bug fixes: `type::bug` `workflow::complete` `workflow::verification` `workflow::production`
 - Performance improvements: `bug::performance` `workflow::complete` `workflow::verification` `workflow::production`
-- UI improvements: `UI polish` `Beautifying our UI` `UX Paper Cuts`
+- UI improvements: `UI polish` `Beautifying our UI`
 
 `workflow::verification` and `workflow::production` are being included while we adopt the [addition of the `workflow::complete` label](/handbook/product-development/how-we-work/product-development-flow/#required-labels-2). `workflow::complete` is the desired label to indicate an issue is considered by users to be delivered.
 
@@ -1375,7 +1364,7 @@ When the MR is approved, add the `Ready` label before merging.
 
 ## Major releases
 
-Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release. 
+Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release.
 
 ### Communicating breaking changes
 
@@ -1724,7 +1713,11 @@ please make sure to specify them in the title, add the correct [category](../#ca
 
 **"What's new" can be seen by clicking on the `?` icon in the navigation menu of GitLab and choosing "What's new."**
 
-The What's New MR will be initiated by the Release Post Manager on the Tuesday of release week, finalized on the Wednesday of release week, and typically get merged by a `maintainer` 2 to 4 hours AFTER the release post is live on the [release date](/handbook/engineering/releases/). The exact timing of the merge depends on the availability of a `maintainer` to merge it**
+The [What's New](/handbook/product/categories/gitlab-the-product/#using-whats-new-to-communicate-updates-to-users) MR will be initiated by the Release Post Manager on the Tuesday of release week, finalized on the Wednesday of release week, and typically get merged by a `maintainer` 2 to 4 hours AFTER the release post is live on the [release date](/handbook/engineering/releases/). The exact timing of the merge depends on the availability of a `maintainer` to merge it**.
+
+{{< note >}}
+The instructions below outline the full manual process. The release post MR description provides instructions on any partial automation available.
+{{< /note >}}
 
 1. On the Tuesday of release week, the Release Post Manager creates the What's New MR.
 1. The RPM will pull all of the final/approved primary items in the release post to feature in  "What's New"
@@ -1742,8 +1735,7 @@ The What's New MR will be initiated by the Release Post Manager on the Tuesday o
    1. Images will end up at a URL like `https://about.gitlab.com/images/X_Y/XXXXXXX.XXX` Make sure you provide a full URL for the YAML entry. Ex: `https://about.gitlab.com/images/13_7/reviewers_sidebar.png`.
    1. If an image is not available, you can use a generic image (ex: `https://about.gitlab.com/images/ci/gitlab-ci-cd-logo_2x.png`) or omit the image_url.
    1. Before committing the MR, [check the YAML with a validator](https://jsonformatter.org/yaml-validator).
-1. Add the ~"documentation" label.
-1. Apply the affiliated release `milestone` (it's ok if it says "expired") and labels `whats new` and `release post`.
+1. Apply the affiliated release `milestone` (it's ok if it says "expired") and labels, `documentation`, `type::maintenance`, `whats new` and `release post`.
 1. On the Tuesday of release week, when the MR is ready for review, assign `@[name of PLT member who is reviewing this month]` as reviewer and `@mention` them in the MR to complete their review by the Wednesday of release week. The name of the PLT member who is reviewing this month can be found on the [release post scheduling page](/handbook/marketing/blog/release-posts/managers/)
 1. After the release post is live and you have verified the images load locally in GDK by pulling down the What's New branch, have the MR reviewed following our standard [code review process](https://docs.gitlab.com/ee/development/code_review.html) and have it merged by a `maintainer`. It is recommended to communicate directly to the maintainer that the MR is time sensitive to avoid unnecessary delays.
 1. Open a duplicate MR and set the target branch to `X-Y-stable-ee` where `X-Y` aligns with the version released `X.Y`. Assign it to the same maintainer that merged the previous MR. This second MR ensures that any additional releases to version `X.Y` include this "What's New" update. If you have trouble, ask for help in `#mr-buddies` or refer to the [full process for backporting an MR](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/process_new.md#gitlab-project).

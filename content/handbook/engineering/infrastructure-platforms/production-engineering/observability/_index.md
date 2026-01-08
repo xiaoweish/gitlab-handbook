@@ -13,7 +13,7 @@ Our mission is to deliver and maintain a world-class observability offering and 
 
 |                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Workflow**                   | [Team workflow](/handbook/engineering/infrastructure/team/scalability/#how-we-work)                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| **Workflow**                   | [Team workflow](/handbook/engineering/infrastructure-platforms/production-engineering/)                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | **GitLab.com**                 | `@gitlab-org/production-engineering/observability`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Issue Trackers**             | [Observability Tracker](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) <br/> [Tamland](https://gitlab.com/gitlab-com/gl-infra/tamland/-/issues)                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Team Slack Channels**        | [#g_observability](https://gitlab.slack.com/archives/g_observability) - Team channel<br/> [#infrastructure_platforms_social](https://gitlab.enterprise.slack.com/archives/C062T669RFD) - Social channel                                                                                                                                                                                                                                                                                                                                              |
@@ -136,7 +136,7 @@ We transparently prioritize our Roadmap in this [epic](https://gitlab.com/groups
 
 ### Project Management
 
-Most projects that we work on are represented by [Epics](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/) that contain multiple Issues. Simple tasks can be worked on in [Issues](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) without a parent epic. 
+Most projects that we work on are represented by [Epics](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/) that contain multiple Issues. Simple tasks can be worked on in [Issues](https://gitlab.com/gitlab-com/gl-infra/observability/team/-/issues) without a parent epic.
 
 ### Project Sizing
 
@@ -167,7 +167,7 @@ We use `theme::` labels to group the type of work and its benefit. Labels includ
 
 The first 5 `theme` labels cover the primary pillars covered by Well-Architected Frameworks. You can read more about this topic [here](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1350).
 
-We also use the `workflow-infra::` labels to show where in the work cycle a particular Epic or Issue is. 
+We also use the `workflow-infra::` labels to show where in the work cycle a particular Epic or Issue is.
 
 In addition, all issues require either a Service label or the team-tasks, discussion, or capacity planning labels.
 
@@ -191,6 +191,8 @@ We unassign ourselves from issues we are not actively working on or planning to 
 
 The Production Engineering group review happens every Thursday. We ensure that all work items with a `roadmap::now` label have a status update each Wednesday. We use [this epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1638) to share updates, which is generated by this [script](https://gitlab.com/gitlab-com/gl-infra/group-review-automator/).
 
+To help improve visibility of all work in progress, it is expected that each team member is assigned to at least one project that is visible in the `roadmap::now` section of the [Group Review epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1638#-current-focus-roadmapnow) - either as a DRI or participant.
+
 #### Retrospectives
 
 A team-level retrospective issue is created every 6 weeks, allowing the team to regularly reflect and to encourage a culture of continuous improvement. The creation of the retrospective issue is the responsibility of the Engineering Manager. You can find retrospectives [here](https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues/?sort=created_date&state=all&label_name%5B%5D=team%3A%3AScalability-Observability&label_name%5B%5D=Retrospective&first_page_size=100).
@@ -199,11 +201,11 @@ A team-level retrospective issue is created every 6 weeks, allowing the team to 
 
 We are using [GeekBot](https://app.geekbot.com/dashboard/w/184476) for weekly updates, which go to the #g_observability channel.
 
-When posting updates, consider providing enough context (e.g. through links) so that interested team members are able to dive in on their own ([low context](/handbook/communication/#top-tips-and-best-practices)).
+When posting updates, consider providing enough context (e.g. through links) so that interested team members are able to dive in on their own ([low context](/handbook/communication/#low-context)).
 
 ### Team Happiness
 
-Each Thursday a reminder is sent in our Slack channel asking team members to score their happiness for the week using [this form](https://forms.gle/xsToh7RzGBas2rkp8). Team members can view the results in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JMYG9HCRMj6ZBMrqsRy2TCs3LwIBL3Hz44WtlbDTpQk/) (note there is also a visualization in the 'Graph' sheet). 
+Each Thursday a reminder is sent in our Slack channel asking team members to score their happiness for the week using [this form](https://forms.gle/xsToh7RzGBas2rkp8). Team members can view the results in [this spreadsheet](https://docs.google.com/spreadsheets/d/1JMYG9HCRMj6ZBMrqsRy2TCs3LwIBL3Hz44WtlbDTpQk/) (note there is also a visualization in the 'Graph' sheet).
 
 ### Cost Management
 

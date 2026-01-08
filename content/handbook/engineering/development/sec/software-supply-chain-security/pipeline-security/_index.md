@@ -76,6 +76,8 @@ We will apply a two-step estimating process:
 
 The intention of this phased process is to enable agile planning and reduce the burden of our engineers in frequent context-switching required to investigate and refine issues throughout each milestone. Additionally, this provides our team a quarterly look ahead in the group's direction.
 
+For assistance with creating detailed implementation plans during the refinement process, see our [Issue Refinement AI prompt](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/#issue-refinement).
+
 #### Implementation Template
 
 During the refinement process (Phase 2), issues must use the [GitLab Implementation issue template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md) to ensure consistency and clarity. This template emphasizes:
@@ -174,7 +176,7 @@ Before the team will accept an issue into a milestone for work it must meet thes
 - Issues labeled with ~"type::feature" include a well stated "why" and customer problem
 - Issues labeled ~"type::bug" include steps to reproduce
 - Designs are in the design tab if needed
-- If the issue will be worked on by Software Supply Chain Security:Pipeline Security engineers, it has a [weight](/handbook/engineering/devops/dev/create/source-code/backend/#weighting-issues)
+- If the issue will be worked on by Software Supply Chain Security:Pipeline Security engineers, it has a [weight](/handbook/engineering/devops/create/source-code/backend/#weighting-issues)
 - Design proposal satisfies the [UX Definition of Done (DoD)](https://docs.gitlab.com/development/contributing/merge_request_workflow/#definition-of-done)
 
 #### Definition of Blocked
@@ -348,7 +350,7 @@ This synchronous meeting is to discuss anything that is blocking, or notable fro
 
 #### Async Standups
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Monday, Wednesday, and Friday at 10am in the team members local time and will ask 3 questions:
+We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Tuesday and Friday at 10am in the team members local time and will ask 3 questions:
 
 1. What have you done since last update?
 2. What are you currently working on?
@@ -364,6 +366,8 @@ can publish a weekly update for the group on the following Monday.
 We use a GitLab issue in [this project](https://gitlab.com/gl-retrospectives/sscs/pipeline-security/-/issues) for our monthly retrospective. The issue is created automatically towards the end of the current milestone. The purpose of the monthly retrospective issue is to reflect on the milestone and talk about what went well, what didn't go so well, and what we can do better.
 Instead of waiting until the end of the milestone to add items to the retrospective issue, we encourage team members to add comments throughout the month. We have a slack reminder on our #g_pipeline-security channel to remind us to add items to the issue each Friday.
 
+For assistance with analyzing retrospective comments and extracting actionable insights, see our [Retrospective Summary AI prompt](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/#retrospective-summary).
+
 ## How to work with us
 
 ### On issues
@@ -371,3 +375,9 @@ Instead of waiting until the end of the milestone to add items to the retrospect
 Issues worked on by the Pipeline Security group have a group label of ~"group::pipeline security". Issues that contribute to the SSCS stage of the DevOps toolchain have the ~"devops::software supply chain security" label.
 
 You can tag a team member with `@mention` in the issue if you have someone specific to address. If you need to call the attention of the entire group, you can tag `@gitlab-com/pipeline-security-group` which notifies the entire team.
+
+## AI Prompts
+
+We maintain a collection of AI prompts designed for use with GitLab Duo to assist with common day-to-day tasks. These prompts are tailored to our team's specific workflows and processes.
+
+- [AI Prompts for Pipeline Security Group](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ai-prompts/)

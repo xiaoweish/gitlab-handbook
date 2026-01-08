@@ -409,7 +409,7 @@ Dakota is a key IT leader who manages and leads several teams of developers supp
 
 ##### My Role
 
-I am responsibility for assessing potential business-critical vulnerabilities, performing code reviews to focus on security best practices, and verifying security fixes in the environment.
+I ensure that the applications we build are secure from the earliest design stage through production, by enabling developers, designing secure architectures, proactively identifying risks, and overseeing remediation of vulnerabilities.
 
 ##### Jobs to be done
 

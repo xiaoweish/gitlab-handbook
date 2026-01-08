@@ -3,6 +3,10 @@ title: A Guide for Designing with AI
 description: "Here are some guidelines to help Product Designers navigate AI projects"
 ---
 
+This guide helps you **design AI solutions** thoughtfully to ensure that the technology enhances the user experience and meets strategic objectives.
+
+For how you should **use AI in your design work**, see [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/).
+
 ## Understanding AI Design Challenges
 
 The main difference between designing AI features and traditional features is uncertainty. With Large Language Models (LLMs), we face uncertainty in both:

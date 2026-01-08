@@ -3,7 +3,11 @@ title: "Design Studios"
 description: "What are Design Studios for product designers, and how to join or start one."
 ---
 
-## Design Studios
+{{% alert title="Paused" color="warning" %}}
+Studios are paused but might resume with a new purpose and format. Feedback and attendance suggest the original goals are being fulfilled by other means.
+{{% /alert %}}
+
+## What are they
 
 Design Studios (or just Studios) are regular meetings for product designers to connect and work together. These meetings aren't limited to specific teams - any product designer can join.
 

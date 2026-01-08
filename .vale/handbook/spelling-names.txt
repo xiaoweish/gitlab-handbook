@@ -86,6 +86,7 @@ Naheil
 Narayanan
 Neuberger
 Ng
+Nirmal
 Nnamdi
 Nupur
 Nuritzi
@@ -136,6 +137,7 @@ Terhar
 Thakkar
 Tre
 Treas
+Tuan
 Turcotte
 Turinske
 Tye
@@ -145,6 +147,7 @@ Vatalidis
 Venker
 Vesey
 Viktor
+viktomas
 Villanueva
 Vincy
 Vinueza

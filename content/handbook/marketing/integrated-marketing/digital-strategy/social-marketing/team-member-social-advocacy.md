@@ -178,7 +178,7 @@ Pro tip: Aim to reply to comments within 1-2 days to keep the conversation timel
 
 #### Slack and EveryoneSocial (TBC)
 
-The Slack integration (WIP) will allow us to broadcast an EveryoneSocial story link to Slack, giving our team the headsup on big news items that we'd like to share. 
+The Slack integration (WIP) will allow us to broadcast an EveryoneSocial story link to Slack, giving our team the headsup on big news items that we'd like to share.
 You can also check out the latest stories on EveryOne Social inside of any Slack channel by using `TBD` for a private message showing you our top stories.
 
 #### Okta
@@ -300,7 +300,7 @@ Sometimes, the best course of action is to walk away and not engage with the per
 
 You can choose not to engage with arguments, step away from the conversation and delegate to someone else, or give a simple acknowledgment (e.g. "Thanks for sharing your opinion.")
 
-For a foundational understanding of these nuances, read [GitLab's guide to communicating effectively and responsibly through text](/handbook/company/culture/all-remote/effective-communication/).
+For a foundational understanding of these nuances, read [GitLab's guide to communicating effectively and responsibly through text](/handbook/company/culture/all-remote/).
 
 - Assume good faith. People have opinions and sometimes they're strong ones. It's usually not personal.
 - Sometimes all people need is acknowledgment. Saying "Sorry things aren't working for you" can go a long way.
