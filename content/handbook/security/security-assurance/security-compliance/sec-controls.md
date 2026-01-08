@@ -177,7 +177,7 @@ GitLab operates multiple product deployments (GitLab.com on GCP, GitLab Dedicate
 | `Tier 2` | Control applies to business-critical systems |
 
 - Control classifications are determined by whether the control is in-scope for external certifications or identified through risk assessment
-- Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/data-classification-standard/)
+- Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)
 - System criticality tiers (Tier 1, Tier 2) are defined in the [Critical System Tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) methodology
 
 **Frequency**
