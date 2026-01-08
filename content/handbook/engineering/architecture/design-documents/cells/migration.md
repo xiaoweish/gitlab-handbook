@@ -343,6 +343,9 @@ The current direction is the [Geo-leveraged migration process](#geo-leveraged-mi
    migrating that org will not lead to data loss.
 1. There is a way to determine if the organization has any data in Unsupported Tables.
    A table can be unsupported due to either sharding, or feature parity.
+1. Most background operations are annotated with the organization in question.
+   Unannotated background operations are guaranteed to be idempotent, and are
+   eventually re-scheduled for the migrated organization.
 
 ### Geo-leveraged migration process
 
@@ -392,7 +395,7 @@ sequenceDiagram
   SRE ->> LRails: Archive root group
   SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2 (block non-group user actions)
-  SRE ->> SRE: Drain ALL background jobs.
+  SRE ->> SRE: Drain background jobs for org 2
   SRE ->> LPG: Capture unstarted and in-progress background migrations
 
   Note right of SRE: Copy PG data again
@@ -417,8 +420,6 @@ sequenceDiagram
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
   SRE ->> PRails: Unblock all users belonging to the organization
-
-  SRE ->> SRE: Resume ALL background jobs.
 
   Note right of SRE: Post move hooks
 
@@ -453,7 +454,7 @@ sequenceDiagram
   SRE ->> LRails: Archive root group
   SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2
-  SRE ->> SRE: Drain ALL background jobs.
+  SRE ->> SRE: Drain background jobs for org 2
 
   Note right of SRE: Copy PG data
   SRE ->> LPG: Select data for org 2 (all 3 DBs: main, ci, sec)
@@ -503,8 +504,6 @@ sequenceDiagram
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
   SRE ->> PRails: Unblock all users belonging to the organization
-
-  SRE ->> SRE: Resume ALL background jobs.
 
   Note right of SRE: Post move hooks
 
