@@ -13,7 +13,7 @@ Copy this template and customize it for your specific performance testing. Refer
 
 **Test Date**: [YYYY-MM-DD]
 
-**Reference Architecture**: X Large (10k users) - [or document why different]
+**Reference Architecture**: [X Large (10k users)](https://docs.gitlab.com/administration/reference_architectures/10k_users/) - [or document why different]
 
 **Test Tool**: GitLab Performance Tool (GPT) - [or document if different]
 
