@@ -175,7 +175,7 @@ channel.
 
 ### When do I need to have my MR merged in order for it to be included in the monthly release?
 
-**Target deadline: 23:59 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
+**Target deadline: 16 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
 
 For the most current deadline, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery-release-information?orgId=1), which shows:
 
@@ -190,7 +190,7 @@ For your MR to be included, it must:
 2. **Deploy** successfully to GitLab.com production
 3. **Remain deployed** without being rolled back
 
-**Collective stability matters:** Even if your MR deploys successfully before the deadline, it may not be included in the release if:
+**Collective stability matters:** Even if your MR deploys successfully before the due date, it may not be included in the release if:
 
 * **Any** change on GitLab.com causes an incident or rollback
 * GitLab.com experiences stability issues from other MRs
