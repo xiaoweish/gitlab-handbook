@@ -3,7 +3,7 @@ title: "Infrastructure Labels and Tags"
 description: "This handbook section defines the labeling strategy for cloud resources across AWS and GCP for all departments and groups at GitLab."
 ---
 
-This handbook section defines the labeling strategy for cloud resources across AWS and GCP for all departments and groups at GitLab. This strategy is informed by [FinOps Foundation Allocation capability guidelines](https://www.finops.org/framework/capabilities/allocation) to enable comprehensive cost allocation and resource management.
+This handbook section defines the labeling strategy for cloud resources across AWS and GCP for all departments and groups at GitLab. This strategy leverages our service catalog and aligns with [FinOps Foundation Allocation capability guidelines](https://www.finops.org/framework/capabilities/allocation) to enable comprehensive cost allocation and resource management.
 
 ## Overview
 
@@ -286,7 +286,7 @@ module "gitlab_resource" {
 
 - Terraform plans are validated in CI pipelines
 - OPA policies check label presence and validity
-- Pull requests with missing labels trigger automated comments
+- Merge requests with missing labels trigger automated comments
 - Label validation runs before `terraform apply`
 
 ### Monitoring and Reporting
