@@ -145,7 +145,7 @@ For Product Designers, think often about:
 Service Design work will be prioritised by UX Research Managers in collaboration with Service Designer based on our strategic priorities. We also want to offer ongoing support for 2-4 hours/week through:
 
 - **Slack**: Tag the [service designer in your area](/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned) on #ux-research for quick support/questions
-- **Walk-in hours**: Join weekly office hours (Check [the UX Calendar](/handbook/product/ux/#ux-calendar) for upcoming sessions) for sparring or feedback
+- **Walk-in hours**: Join weekly office hours (Check [the UX Calendar](/handbook/product/ux/operations/#ux-calendar) for upcoming sessions) for sparring or feedback
 - **Issues**: For larger efforts, create an issue after a meeting/walk-in hour in agreement with Service Designer to prioritize the work
 
 ---

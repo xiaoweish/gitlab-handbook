@@ -10,7 +10,7 @@ The following service level agreement applies to SaaS Software purchased or rene
 
 ### Service Availability Commitment
 
-GitLab will use commercially reasonable efforts to make the [Covered Experiences](#covered-experiences)
+GitLab commits to make the [Covered Experiences](#covered-experiences)
 available with a Monthly Uptime Percentage of at least **99.9%** during each calendar month.
 
 ### Covered Experiences

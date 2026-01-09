@@ -19,6 +19,8 @@ You can also access directly:
 1. Enter your GitLab email and click **Continue**
 1. You should be signed in to Switchboard through Okta
 
+A complete list of Switchboard URLs can be found [in the Switchboard project docs](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/switchboard/-/blob/main/README.md#deployed-environments).
+
 During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding-to-gitlab-dedicated-using-switchboard), GitLab Dedicated customers get access to Switchboard. Temporary credentials are sent to these customers through email. If these credentials expire, customers may open a Support ticket. Support Engineers should open a [request for help](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) with Switchboard.
 
 ### Customers with Dedicated Preprod deployments
@@ -66,7 +68,7 @@ When responding to customer-reported incidents:
 
   - **If a relevant incident exists:** Inform the customer that SREs are actively investigating and they will receive [ongoing incident updates through Switchboard](dedicated_cmoc.md#providing-ongoing-incident-updates-using-switchboard)
   - **If no relevant incident exists:** [Raise a Dedicated incident](dedicated.md#raise-a-dedicated-incident) to engage the Dedicated SRE on-call
-    
+
 #### Important Notes for Support
 
 - Status indicators are **informational only** and not factored into SLA calculations

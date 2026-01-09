@@ -13,47 +13,23 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 **In addition to the benefits below, all team members have access to the [company-wide](/handbook/total-rewards/benefits/general-and-entity-benefits/) benefits.**
 
-## 2026 Plan year
+## 2026 Plan Year Information
 
-As the costs of healthcare increase, GitLab strives to offer a competitive benefits program and maintain low costs for Team Members. For 2026, GitLab will continue to cover the majority of costs for your total benefits package.
-
-### 2026 Open Enrollment
-
-GitLab’s US Benefit Open Enrollment for Calendar Year 2026 will take place from 2025-11-03 through 2025-11-14.
-
-This year is a **passive enrollment**, meaning your current benefits will automatically continue into 2026. However, **FSA elections do not roll over - you must actively enroll in Flexible Spending Accounts (FSAs) and Dependent Care FSAs each year**, even if you are not making other changes.
-
-To enroll in an FSA or make changes, [log in to PlanSource](https://www.myworkday.com/gitlab/d/inst/13102!CK5mGhIKBggDEMenAhIICgYI1A0QjAI~*wFIjauxgbeY~/cacheable-task/2997$2151.htmld) between Monday, November 3, and Friday, November 14.
-
-Please see additional information on the 2026 US Benefit Plans
+### Quick Start Resources
 
 - Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs.
-- Review the [2026 Benefits Memo](https://theloop.gitlab.com/site/cdd5f8a8-3cb0-4d48-a561-721e360418c2/page/6179981b-f2de-4afc-a474-051ae1f26d3c) for highlights and updates
 - Review the [2026 Benefits At A Glance](https://drive.google.com/file/d/1mWNnQw97V_tMrI9_uAvOoYojX7av8yjc/view) for benefits overview
 - See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
 - See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)
 - See our 2026 [Annual Rights Notices](https://drive.google.com/file/d/1YK79mgmrv3qwkD-7DqWF8ZfBlOTFsEoq/view)
 - See the [Transparency in Coverage](https://www.cigna.com/legal/compliance/machine-readable-files). These machine readable files are made available in response to the federal Transparency in Coverage Rule and include negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.
 
-## 2025 Plan Year Information
-
-### Quick Start Resources
-
-- **Need help selecting a plan?** Use the [Flimp PlanSelect tool](https://myplanselect.com/navigation/Gitlab/2025) to find the plan that best fits you and your family's needs
-- **High-Level Information:** [Benefits At A Glance](https://drive.google.com/file/d/1-1Y15FG5oiksax_871eIX-bJBeDxIF_k/view)
-- **Complete plan details:** [2025 US Benefits Guide](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)
-- **Watch our information:** [2025 Benefits Video](https://www.brainshark.com/1/player/willis?pi=zHgzXkIHdzaInCz0&r3f1=&fb=0)
-- **Company-Wide Benefits:** Don't forget the additional [benefits available company-wide](/handbook/total-rewards/benefits/general-and-entity-benefits/)
-- **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](/handbook/total-rewards/benefits/modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
-- **Transparency in Coverage:** [Machine readable files](https://www.cigna.com/legal/compliance/machine-readable-files) available in response to federal Transparency in Coverage Rule
-- **Legal notices:** [2025 Annual Rights Notices](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing)
-
 <details markdown="1">
 <summary>Additional Important Documents, Archived Plans, Medicare Notices & Tax Documents</summary>
 
 - [Summary of Material Modifications](https://drive.google.com/file/d/1_j61NVNqUQ0A4RBWM3ihooRuf094QdWr/view?usp=sharing) from Jan 1, 2022
 - **Illinois Team Members:** [2023 Coverage Summary](https://drive.google.com/file/d/1LUjsk4eWyQIktMR1li_Mp0KIKQ2ZKarF/view?usp=sharing) per Illinois Consumer Coverage Disclosure Act
-- [2024 Calendar Year archived plans](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/76bffb195bf7cc1623710c167e3e165ffb2adb9c/content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md)
+- [2025 Calendar Year archived plans](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/77ba1198a74543f39ff60ff3c50a13aa5c88b89a/content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md)
 - **1095-C Tax Documents:** Access via PlanSource through your Workday profile
 
 **Medicare Resources:**
@@ -488,8 +464,8 @@ Rollover funds from prior year won't be available until 5-15 business days after
 
 **Contribution and Rollover Limits:**
 
-- **2024:** $3,200 max contribution, $640 max rollover
 - **2025:** $3,300 max contribution, $660 max rollover
+- **2026:** $3,400 max contribution, $680 max rollover
 
 **Important Notes:**
 
@@ -603,8 +579,8 @@ MetLife Pet Insurance with flexible plans:
 
 Tax-advantaged transportation benefits through [WEX (Discovery Benefits)](https://drive.google.com/file/d/0B4eFM43gu7VPek1Ia0ZqYjhuT25zYjdYTUpiS1NFSXFXc0Vn/view?usp=sharing):
 
-- Up to $325/month for parking
-- Up to $325/month for transit
+- Up to $340/month for parking
+- Up to $340/month for transit
 - Funds roll over month to month
 - **Mid-year Changes:** Available through Qualifying Life Event process
 

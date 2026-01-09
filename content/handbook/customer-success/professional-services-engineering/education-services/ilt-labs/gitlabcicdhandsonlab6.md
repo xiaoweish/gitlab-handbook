@@ -52,18 +52,18 @@ First, let’s make some small adjustments to our code so that it runs as a web 
 
     ```yaml
     workflow:
-    rules:
-        - if: $CI_COMMIT_TAG
+      rules:
+          - if: $CI_COMMIT_TAG
             when: never 
-        - when: always
+          - when: always
 
     default:
         image: golang
 
     include:
-        - component: $CI_SERVER_FQDN/training-users/session-0a9ee9b9/iu6t0rjr/example-component/sample-template@v0.36.0
-            inputs:
-            stage: build
+        - component: <replace-with-link-to-your-component>
+          inputs:
+              stage: build
 
     stages:
         - test

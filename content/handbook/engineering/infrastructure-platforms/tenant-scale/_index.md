@@ -23,11 +23,23 @@ Build GitLab’s next generation multi-tenant, horizontally scalable SaaS platfo
 
 ### Organizations
 
-{{< team-by-manager-slug manager="mandrewsgl" team="Organizations" >}}
+{{< team-by-manager-slug manager="mandrewsgl" >}}
 
 ### Cells Infrastructure
 
-{{< team-by-departments departments="Cells Infrastructure SRE,Cells Infrastructure BE" >}}
+{{< team-by-manager-slug manager="daveyleach" >}}
+
+### Tenant Services
+
+{{< team-by-manager-slug manager="jarv" >}}
+
+### Gitaly
+
+{{< team-by-departments "Gitaly Team" >}}
+
+### Git
+
+{{< team-by-manager-slug manager="pks-gitlab" >}}
 
 ## Resources
 

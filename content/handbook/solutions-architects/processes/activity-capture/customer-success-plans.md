@@ -38,7 +38,7 @@ A Customer Success Plan should be initiated when:
 
 ## Documentation Structure
 
-The SA organization maintains a standard schema for Customer Success Plans to ensure consistency and completeness. The schema can be found in the [AccountPlan.schema.json](https://gitlab.com/gl-demo-ultimate-ryappleby/technical-close-plans/generators/-/blob/main/plan-schemas/accountPlan.schema.json) file, which details all required and optional fields along with their descriptions.
+The SA organization maintains a standard schema for Customer Success Plans to ensure consistency and completeness. The schema can be found in the [AccountPlan.schema.json](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/blob/main/plan-schemas/accountPlan.schema.json) file, which details all required and optional fields along with their descriptions.
 
 ## Tracking in Salesforce
 
@@ -83,5 +83,8 @@ For details about post-sales plan management and CSM responsibilities, see the [
 ## Resources
 
 - [Mutual Customer Success Plan Information](https://gitlab.com/gitlab-sales-continuous-planning/gitlab-profile/-/blob/main/README.md)
-- [Account Planning Data Schema](https://gitlab.com/gl-demo-ultimate-ryappleby/technical-close-plans/generators/-/blob/main/plan-schemas/accountPlan.schema.json)
-- [Example Success Plans](https://gitlab.com/gl-demo-ultimate-ryappleby/customer-collab/customers)
+- [Automated Customer Success Plan documentation](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/wikis/home)
+- [Account Planning Data Schema](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/blob/main/plan-schemas/accountPlan.schema.json)
+- [Automated Customer Success Plans - AMER](https://gitlab.com/gitlab-customer-success-plans/accounts/amer)
+- [Automated Customer Success Plans - APJ](https://gitlab.com/gitlab-customer-success-plans/accounts/apj)
+- [Automated Customer Success Plans - EMEA](https://gitlab.com/gitlab-customer-success-plans/accounts/emea)

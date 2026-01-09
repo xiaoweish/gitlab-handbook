@@ -127,7 +127,7 @@ All other actions are the responsibility of the assigned DRI.
 
 ## <i id="biz-tech-icons" class="fas fa-users"></i>Contacting the Team
 
-- Join our slack channel: #security-discuss or #security-help
+- Join the #security-help slack channel and tag `@security-assurance`
 - Email: <security-assurance@gitlab.com>
 
 ### Team READMEs

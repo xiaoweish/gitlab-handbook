@@ -54,6 +54,15 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Primary Slack Channel: #s_fulfillment_engineering
 - [More Information](/handbook/engineering/development/fulfillment/#escalation-process-for-incidents-or-outages)
 
+### Authn/Authz/Pipeline Security
+
+- Rotation Leader: Adil Farrukh
+- Coverage: 24x5 (Monday-Friday, with APAC being best effort)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01KBH1JNFC4M00T7KDJ4BCFRDD)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01KBH1JNFC4M00T7KDJ4BCFRDD)
+- Primary Slack Channel: ##s_software-supply-chain-security (or #g_sscs_authentication, #g_sscs_authorization, #g_sscs_pipeline_security)
+- [More Information](/handbook/engineering/development/sec/software-supply-chain-security/oncall/)
+
 ### Dev Escalation
 
 - This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.

@@ -246,10 +246,11 @@ Every two weeks, a Groups & Projects engineer is assigned to be the DRI for the 
     1. Working on any scheduled support issues in the current milestone
     1. Working on any scheduled bug issues in the current milestone
     1. Triaging any new issues from the customer support [backlog](https://gitlab.com/gitlab-com/request-for-help/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Help%20group%3A%3AOrganizations&first_page_size=20) and asking for followup information where needed
+- There is a live-updating issue here with the above items listed: https://gitlab.com/gitlab-com/gl-infra/tenant-scale/organizations/groups-and-projects/discussions/-/work_items/2
 - If the DRI is unable to perform an upcoming triage rotation shift due to any reason (e.g. PTO, sick leave, other responsibilities taking precedence), they are expected to swap their rotation with another team member or notify the EM to facilitate. Once the swap is identified, the schedule should be updated.
-- The DRI needs to update this [issue](https://gitlab.com/gitlab-org/tenant-scale-group/groups-and-projects/discussions/-/issues/1) for the 2025 rotation when handing over to the next participant.
+- The DRI needs to update this [issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/organizations/groups-and-projects/discussions/-/work_items/8) for the 2026 rotation when handing over to the next participant.
 
-At the end of the rotation, each engineer should provide handover notes inside the [team support issue](https://gitlab.com/gitlab-org/tenant-scale-group/groups-and-projects/discussions/-/issues/1):
+At the end of the rotation, each engineer should provide handover notes inside the [team support issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/organizations/groups-and-projects/discussions/-/work_items/8):
 
 - Use the example format in the issue description to summarise what was worked on during the rotation
 - Post this directly on the issue, with a ping to the new DRI, in a new root comment (not on a thread)
