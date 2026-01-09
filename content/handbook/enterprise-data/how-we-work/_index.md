@@ -2,7 +2,7 @@
 title: "Data Team - How We Work"
 description: "GitLab Data Team Workflow"
 ---
-
+ 
 ---
 
 ### <i class="fas fa-map-marked-alt fa-fw -text-purple"></i>Quick Links
