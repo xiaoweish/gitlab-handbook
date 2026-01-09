@@ -362,13 +362,13 @@ Potential scenarios where enforcement delay may be requested:
 3. Request peer review in #support_gitlab-com
 4. Determine delay duration - 1 to 90 days is acceptable.
 5. Collect user ID(s)
-    - ***If the request is made by an enterprise owner targeting enterprise users***.
-        - Collect all user IDs
-        - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](/handbook/support/workflows/gitlab-com_overview/#enterprise-users)). ~/content/handbook/support/workflows/account_verification.md
-        - Ensure all target users already had `email_otp_required_after` set.
-    - ***If the request is made by a top-level group owner targeting non-enterprise users***, we can only delay enforcement for one target user.
-        - Collect the target user's ID and ensure it belongs to the paid account.
-        - Ensure the target user already had `email_otp_required_after` set. 
+  - ***If the request is made by an enterprise owner targeting enterprise users***.
+    - Collect all user IDs
+    - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](/handbook/support/workflows/gitlab-com_overview/#enterprise-users)). ~/content/handbook/support/workflows/account_verification.md
+    - Ensure all target users already had `email_otp_required_after` set.
+  - ***If the request is made by a top-level group owner targeting non-enterprise users***, we can only delay enforcement for one target user.
+    - Collect the target user's ID and ensure it belongs to the paid account.
+    - Ensure the target user already had `email_otp_required_after` set. 
 6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set `email_otp_required_after` to the agreed future date for all applicable users.
 
 <!--template sourced from https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Default.md-->
