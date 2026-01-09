@@ -1,5 +1,5 @@
 ---
-title: Self-Service Regression Testing
+title: Self-Service Performance Regression Testing
 description: Guide for teams to independently run performance Regression testing
 ---
 
