@@ -64,18 +64,18 @@ A GitLab.com user must meet **one of** the following conditions to be eligible f
 
 1. The user occupies a seat in a paid group on GitLab.com, or a top-level group owner intends to add the user to the paid group.
 1. The user is claimed as an [Enterprise User](https://docs.gitlab.com/user/enterprise_user/#automatic-claims-of-enterprise-users).
-1. The user meets the support definition for an [Enterprise User](../workflows/gitlab-com_overview/#enterprise-users).
+1. The user meets the support definition for an [Enterprise User](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 1. The user is the primary billing contact on a current invoice for a GitLab.com purchase.
 1. A GitLab team member (account managers, CSMs, or others) collaborates with the holder of this account in an account management project.
 1. The user account is required for SSO access to Customers Portal to manage a paid subscription - see: [Conditions for 2FA Reset when account is used to access Customers Portal](#conditions-when-account-is-used-to-access-customers-portal).
 
 More succinctly: they're paid, they use the account to pay, or we use the account to communicate with them.
 
-In many cases, a top-level group owner may submit a ticket on behalf of the user. See the [Account verification matrix](../workflows/account_verification.md#account-verification-matrix) for more information and eligibility.
+In many cases, a top-level group owner may submit a ticket on behalf of the user. See the [Account verification matrix](/handbook/support/workflows/account_verification.md#account-verification-matrix) for more information and eligibility.
 
 ### Account verification matrix
 
-Find the Account verification matrix on the [Account Owner Verification handbook page](../workflows/account_verification.md#account-verification-matrix).
+Find the Account verification matrix on the [Account Owner Verification handbook page](/handbook/support/workflows/account_verification.md#account-verification-matrix).
 
 ### Conditions when account is used to access Customers Portal
 
@@ -131,7 +131,7 @@ If a user submits a 2FA reset request ticket using the `2FA Assistance` category
 This section is typically done by the peer reviewer. If needed, the peer reviewer (or approving manager) may leave an approval note, in which case the original reviewer will perform the actions.
 
 1. If you agree with the decision, sign into your admin account and locate the username in the users table or by going to `https://gitlab.com/admin/users/usernamegoeshere`
-      1. Under the account tab, click `Edit`, add an [Admin Note](../workflows/admin_note.md), and save.
+      1. Under the account tab, click `Edit`, add an [Admin Note](/handbook/support/workflows/admin_note.md), and save.
       1. On the account tab, click on `Disable 2FA`.
       1. Use the `Support::SaaS::Gitlab.com::2FA::2FA Removal Verification - Successful` [macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/2FA/2FA%20Removal%20Verification%20-%20Successful.md?ref_type=heads).
 
@@ -200,7 +200,7 @@ If any of these are inaccurate, the ticket will be closed.
 This section is typically done by the peer reviewer. If needed, the peer reviewer (or approving manager) may leave an approval note, in which case the original reviewer will perform the actions.
 
 1. If you agree with the decision, sign into your admin account and locate the username in the users table or by going to `https://gitlab.com/admin/users/usernamegoeshere`
-      1. Under the account tab, click `Edit`, add an [Admin Note](../workflows/admin_note.md), and save.
+      1. Under the account tab, click `Edit`, add an [Admin Note](/handbook/support/workflows/admin_note.md), and save.
       1. On the account tab, click on `Disable 2FA`.
       1. Use the `Support::SaaS::Gitlab.com::2FA::2FA Removal Verification - Successful` [macro](https://gitlab.com/gitlab-com/support/zendesk-global/macros/-/blob/master/active/Support/SaaS/GitLab.com/2FA/2FA%20Removal%20Verification%20-%20Successful.md?ref_type=heads).
 
@@ -323,7 +323,7 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 ##### Workflow
 
 1. Verify the user meets [eligibility conditions](#conditions-for-gitlabcom-users)
-2. Complete identity verification using the [account verification matrix](../workflows/account_verification.md#account-verification-matrix)
+2. Complete identity verification using the [account verification matrix](/handbook/support/workflows/account_verification.md#account-verification-matrix)
 3. Gather the customer's top level path(s) and/or username(s)
 4. Visit https://log.gprd.gitlab.net/ and search the `pubsub-rails-inf-gprd-*` index, or use the below searches:
 
@@ -342,11 +342,11 @@ Support can delay Email OTP enforcement for paid users when we receive the reque
 
 ##### Delay enforcement for enterprise users
 
-To delay email OTP enforcement for **enterprise users**, the request must originate from an enterprise owner of the top-level namespace. Refer to the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix) to check eligibility for each request. This also applies to users who meet [support's definition for enterprise users](../workflows/gitlab-com_overview/#enterprise-users).
+To delay email OTP enforcement for **enterprise users**, the request must originate from an enterprise owner of the top-level namespace. Refer to the [account ownership verification eligibility matrix](/handbook/support/workflows/account_verification/#account-verification-matrix) to check eligibility for each request. This also applies to users who meet [support's definition for enterprise users](/handbook/support/workflows/gitlab-com_overview/#enterprise-users).
 
 ##### Delay enforcement for non-enterprise users
 
-To delay email OTP enforcement for **paid (non-enterprise) users**, the request must originate from a top-level namespace owner **targeting a single user**, but account ownership verification answers must be submitted by the target user as per the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix).
+To delay email OTP enforcement for **paid (non-enterprise) users**, the request must originate from a top-level namespace owner **targeting a single user**, but account ownership verification answers must be submitted by the target user as per the [account ownership verification eligibility matrix](/handbook/support/workflows/account_verification/#account-verification-matrix).
 
 > One user per ticket. Communication is direct from the target user who must be CC’d on ticket.
 
@@ -357,14 +357,14 @@ Potential scenarios where enforcement delay may be requested:
 
 ##### Workflow
 
-1. Verify the requestor is eligible to request the changes based on the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix)
-2. Complete account ownership verification by issuing the [challenge questions](../workflows/account_verification/#step-1-sending-challenges)
+1. Verify the requestor is eligible to request the changes based on the [account ownership verification eligibility matrix](/handbook/support/workflows/account_verification.md#account-verification-matrix)
+2. Complete account ownership verification by issuing the [challenge questions](/handbook/support/workflows/account_verification/#step-1-sending-challenges)
 3. Request peer review in #support_gitlab-com
 4. Determine delay duration - 1 to 90 days is acceptable.
 5. Collect user ID(s)
     - ***If the request is made by an enterprise owner targeting enterprise users***.
         - Collect all user IDs
-        - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](../workflows/gitlab-com_overview/#enterprise-users)).
+        - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](/handbook/support/workflows/gitlab-com_overview/#enterprise-users)). ~/content/handbook/support/workflows/account_verification.md
         - Ensure all target users already had `email_otp_required_after` set.
     - ***If the request is made by a top-level group owner targeting non-enterprise users***, we can only delay enforcement for one target user.
         - Collect the target user's ID and ensure it belongs to the paid account.
