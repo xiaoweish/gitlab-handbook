@@ -1,9 +1,9 @@
 ---
 title: Performance Testing Work Item Template
-description: Streamlined checklist for teams to run performance load testing
+description: Streamlined checklist for teams to run performance regression testing
 ---
 
-Copy this template and customize it for your specific performance testing. Reference the [Self-Service Load Testing](../self-service-load-testing.md) handbook page for detailed implementation guidance.
+Copy this template and customize it for your specific performance testing. Reference the [Self-Service Performance Regression Testing](../self-service-perf-regression-testing.md) handbook page for detailed implementation guidance.
 
 ## Test Overview
 
@@ -27,12 +27,12 @@ Copy this template and customize it for your specific performance testing. Refer
   - [ ] Obtained image URL from responsible team
   - [ ] Documented version/commit information
   - [ ] Documented any authentication requirements
-  - See: [Identify Test Image](../self-service-load-testing.md#identify-test-image)
+  - See: [Identify Test Image](../self-service-perf-regression-testing.md#identify-test-image)
 
 - [ ] Identify success criteria
   - [ ] Documented what success looks like
   - [ ] Identified key metrics to track
-  - See: [Identify Success Criteria](../self-service-load-testing.md#identify-success-criteria)
+  - See: [Identify Success Criteria](../self-service-perf-regression-testing.md#identify-success-criteria)
 
 ---
 
@@ -42,26 +42,26 @@ Copy this template and customize it for your specific performance testing. Refer
   - [ ] Cloned/referenced Reference Architecture configs
   - [ ] Updated `gitlab_deb_download_url` with test image
   - [ ] Configured authentication headers if needed
-  - See: [Prepare GET Configuration](../self-service-load-testing.md#prepare-get-configuration)
+  - See: [Prepare GET Configuration](../self-service-perf-regression-testing.md#prepare-get-configuration)
 
 - [ ] Setup test infrastructure
   - [ ] Provisioned test VM (n2-standard-2 or larger)
   - [ ] Installed GPT on test VM
   - [ ] Created environment config file for GPT
-  - See: [Setup Test Infrastructure](../self-service-load-testing.md#setup-test-infrastructure)
+  - See: [Setup Test Infrastructure](../self-service-perf-regression-testing.md#setup-test-infrastructure)
 
 - [ ] Deploy base environment
   - [ ] Ran `terraform apply`
   - [ ] Ran Ansible playbook
   - [ ] Verified all VMs running
   - [ ] Verified correct versions deployed
-  - See: [Deploy Environment](../self-service-load-testing.md#deploy-environment)
+  - See: [Deploy Environment](../self-service-perf-regression-testing.md#deploy-environment)
 
 - [ ] Seed with performance data
   - [ ] Ran GPT data generator
   - [ ] Verified data loading completed
   - [ ] Confirmed environment ready for testing
-  - See: [Seed with Performance Data](../self-service-load-testing.md#seed-with-performance-data)
+  - See: [Seed with Performance Data](../self-service-perf-regression-testing.md#seed-with-performance-data)
 
 ---
 
@@ -72,7 +72,7 @@ Copy this template and customize it for your specific performance testing. Refer
   - [ ] Captured test results
   - [ ] Exported Grafana metrics
   - [ ] Saved results as `baseline_metrics_YYYY-MM-DD.csv`
-  - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
+  - See: [Running a Performance Test](../self-service-perf-regression-testing.md#running-a-performance-test-template)
 
 **Baseline Results Summary**:
 
@@ -92,14 +92,14 @@ Copy this template and customize it for your specific performance testing. Refer
   - [ ] Verified upgrade completion
   - [ ] Confirmed new versions running
   - [ ] Waited for environment stability
-  - See: [Upgrade Environment](../self-service-load-testing.md#upgrade-environment)
+  - See: [Upgrade Environment](../self-service-perf-regression-testing.md#upgrade-environment)
 
 - [ ] Run post-upgrade test
   - [ ] Executed same GPT configuration
   - [ ] Captured test results
   - [ ] Exported Grafana metrics
   - [ ] Saved results as `post-upgrade_metrics_YYYY-MM-DD.csv`
-  - See: [Running a Performance Test](../self-service-load-testing.md#running-a-performance-test-template)
+  - See: [Running a Performance Test](../self-service-perf-regression-testing.md#running-a-performance-test-template)
 
 **Post-Upgrade Results Summary**:
 
@@ -118,7 +118,7 @@ Copy this template and customize it for your specific performance testing. Refer
   - [ ] Compared baseline vs post-upgrade metrics
   - [ ] Checked against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
   - [ ] Identified any performance regressions
-  - See: [Compare Results](../self-service-load-testing.md#compare-results)
+  - See: [Compare Results](../self-service-perf-regression-testing.md#compare-results)
 
 **Comparison Summary**:
 
@@ -133,7 +133,7 @@ Copy this template and customize it for your specific performance testing. Refer
 - [ ] Interpret results
   - [ ] Evaluated results against Green/Yellow/Red criteria
   - [ ] Documented key findings
-  - See: [Interpreting Your Results](../self-service-load-testing.md#interpreting-your-results)
+  - See: [Interpreting Your Results](../self-service-perf-regression-testing.md#interpreting-your-results)
 
 **Key Findings**: [Summary of performance impact and any concerning metrics]
 
@@ -145,7 +145,7 @@ Copy this template and customize it for your specific performance testing. Refer
 
 **Escalation Needed?**: [ ] No [ ] Yes
 
-If yes, see: [When to Escalate to Performance Enablement](../self-service-load-testing.md#when-to-escalate-to-performance-enablement)
+If yes, see: [When to Escalate to Performance Enablement](../self-service-perf-regression-testing.md#when-to-escalate-to-performance-enablement)
 
 **Decision Rationale**: [Explain the status and any next steps]
 
@@ -158,7 +158,7 @@ If yes, see: [When to Escalate to Performance Enablement](../self-service-load-t
   - [ ] Ran `terraform destroy`
   - [ ] Verified GCP resources cleaned up
   - [ ] Verified external IPs released
-  - See: [Cleanup](../self-service-load-testing.md#cleanup)
+  - See: [Cleanup](../self-service-perf-regression-testing.md#cleanup)
 
 ---
 
