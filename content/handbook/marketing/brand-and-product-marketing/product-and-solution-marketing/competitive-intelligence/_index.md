@@ -18,7 +18,7 @@ The competitive intelligence team brings timely and insightful analysis of compe
 - We work both on the front lines, empowering our sales teams with better tools to help dismantle competitors' narratives, and with the highest levels of seniority, guiding strategic direction to help anticipate market movements.
 - We measure our win and loss reasons, surfacing, triaging, and helping to solve key weaknesses, while ensuring we celebrate our strengths
 - We use strategic information to proactively inform senior leadership across the company to help guide company strategy, and to ensure GitLab is a market and thought leader as the DevSecOps platform of choice
-- We take timely information from the market and use it to guide our assessment of how GitLab should act, react and consider our competitors\
+- We take timely information from the market and use it to guide our assessment of how GitLab should act, react and consider our competitors
 
 ## Comparison Assets
 
