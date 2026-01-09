@@ -1,0 +1,119 @@
+---
+title: Using GitLab Duo to Improve the Quality of Approval Requests
+---
+
+## Overview
+
+At GitLab, approvals are an essential part of how we maintain quality, ensure cross-functional alignment, and deliver efficiently at scale. Whether you’re proposing a new technical direction, introducing an architectural change, or making a post-commitment adjustment, the clarity and completeness of your request directly impact how quickly and confidently it can be approved.
+
+GitLab Duo can help you **verify and strengthen your approval request before submission**, ensuring that it meets all required criteria and communicates effectively with reviewers. By using Duo, you can improve the quality of your proposals, reduce review cycles, and learn to express technical and strategic intent more clearly.
+
+## Common Approval Processes in Engineering
+
+Approval processes vary across teams and scopes, but many engineering workflows include one or more of the following:
+
+1. **Architecture Review** – For validating technical design decisions and system impacts.  
+2. **Security Approval** – For reviewing changes that affect authentication, authorization, data storage, or encryption.  
+3. **Performance Review** – For improvements that could impact scalability, latency, or load management.  
+4. **Feature Change Lock (FCL) Approval** – For resuming feature work after incidents or reliability investigations.  
+5. **Release Approval** – For production releases, hotfixes, or rollback actions.  
+6. **Infrastructure or Deployment Change Approval** – For operational, configuration, or provisioning changes.  
+7. **Interlock Approval** – For ensuring alignment across teams when changes impact shared resources or roadmap commitments.  
+8. **Interlock Commitment Change Request (Post-Commitment)** – For modifying milestones or commitments after initial planning.  
+9. **Proposing a Separate Database** – For introducing or modifying database layers, storage models, or data boundaries.  
+10. **Proposing the Creation of Microservices** – For decoupling existing components or introducing new service boundaries.  
+11. **Product Management Approval** – For changes that alter scope, priorities, or user-facing behaviors.  
+12. **Budget or Resource Request Approval** – For requests involving new resources, headcount, or tooling costs.
+
+Each of these processes relies on a clear and well-structured request. When a request is concise, complete, and aligned with its intended goal, reviewers can act faster and with greater confidence — improving overall engineering velocity.
+
+## Using GitLab Duo to Improve Your Approval Request
+
+Before submitting your request, you can use GitLab Duo to validate that it meets the required expectations for the relevant approval process. Duo can review your draft, identify missing context, detect unclear reasoning, and suggest improvements that make your request easier to approve.
+
+> **Note:** GitLab Duo does not have full awareness of all GitLab-specific approval processes or gates. To ensure accurate results, always include or summarize the **requirements, gates, or decision criteria** for the approval process you are working with. This helps Duo understand the expectations and provide contextually accurate feedback.
+
+### Prompt Formula for Duo Review
+
+Use the following structure to guide your Duo prompt when reviewing an approval request:
+
+**Prompt Example**
+
+> **Please review this approval request for clarity, completeness, and alignment with GitLab’s [approval type] process.**  
+>  
+> The applicable requirements for this process are:  
+> - (List the key gates, expectations, or criteria reviewers look for in this approval process.)  
+>  
+> Confirm that the request includes:  
+> - A clear purpose and problem statement  
+> - The impact and risk of the proposed change  
+> - Dependencies and affected components  
+> - Stakeholders and required reviewers  
+> - Links to related issues, epics, or documentation  
+> - Supporting data, metrics, or rationale  
+> - Any required follow-up actions or next steps  
+>  
+> **Suggest specific improvements that will make this request easier and faster to approve.**
+
+Replace `[approval type]` with the applicable process (for example: *Architecture Review*, *Proposing a Separate Database*, or *Interlock Commitment Change Request*).  
+
+By documenting your process gates up front, you ensure Duo has enough context to give precise, actionable guidance. The clearer you are about what the reviewers expect, the more useful Duo’s feedback will be.
+
+## Example: Breaking Changes
+
+A real-world example of how GitLab Duo can improve an approval request is the **Breaking Change Exception** process.
+
+Breaking changes occur when customers must take action to ensure their GitLab workflows aren’t disrupted. These can stem from intentional product updates, configuration changes, or third-party deprecations. Because GitLab is a tier-zero system for many customers, breaking changes require careful justification and cross-functional approval.
+
+### Scenario
+
+An engineer proposes to deprecate the *Projects API v3* in favor of *Projects API v4*, which provides consistent pagination and improved performance.
+
+### Challenge
+
+The initial Breaking Change Exception request lacks clarity on customer impact and mitigation steps, leading to multiple review cycles and questions from approvers.
+
+### Using GitLab Duo
+
+Before submitting the request, the engineer runs the draft through Duo with the following prompt:
+
+> **Please review this Breaking Change Exception request for clarity and completeness.**  
+>  
+> The applicable approval gates are:  
+> - Alternatives have been explored and documented.  
+> - Customer impact is measured and quantified.  
+> - Mitigation and migration plans are clearly defined.  
+> - Communication plans for internal and customer audiences are included.  
+>  
+> **Suggest how I can improve this request to make it easier and faster to approve.**
+
+### Outcome
+
+GitLab Duo recommends:
+
+- Adding usage data to quantify the percentage of customers affected.  
+- Clarifying migration timelines and automation plans.  
+- Improving the executive summary for better readability.  
+
+After applying the suggestions, the revised request clearly demonstrates:
+
+- Less than **0.5%** customer impact.  
+- Full mitigation through automated migration scripts.  
+- A well-defined rollout and communication plan.  
+
+As a result, the approval process moves faster, reviewers have fewer questions, and the engineer gains better communication and documentation habits.
+
+## Why Quality Requests Matter
+
+Submitting a high-quality request doesn’t just help you get approval faster — it also strengthens your communication skills, builds reviewer trust, and helps the organization move more efficiently.
+
+**Quality requests improve:**
+
+- **Velocity** – Well-written requests reduce back-and-forth clarifications, helping decisions happen faster.  
+- **Efficiency** – Reviewers can focus on the substance of the request instead of locating missing context.  
+- **Learning** – Duo’s feedback helps engineers reflect on their reasoning, improving how they communicate complex ideas.  
+- **Collaboration** – Clear requests enable stronger cross-functional alignment with Product, Security, Infrastructure, and other teams.  
+- **Consistency** – Using Duo to validate structure and completeness creates a more standardized approach to how engineering decisions are made.
+
+Improving the quality of your request is not about writing more — it’s about writing with purpose.  
+GitLab Duo helps you communicate clearly, justify decisions effectively, and ensure every approval request moves the organization forward with confidence.
