@@ -180,3 +180,57 @@ The rationale here is similar, teams know their services better than us.
 
 Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
 instead of simply relying on the default values of GDK.
+
+### Use Cases
+
+It is worth noting that a developer is likely to work on a service and its direct dependencies, which together constitute a **component**.
+Team members are also unlikely to frequently switch between development activities on multiple services in a short period of time.
+
+Additionally, the number of active developers and the number of incoming code changes, per such component, have a high variance.
+There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state, and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
+
+Furthermore, the proposed approach considers use cases for newly onboarded and existing developers alike.
+
+#### Onboarding targeting the monolith
+
+A new user can [follow the existing documentation](https://gitlab-org.gitlab.io/gitlab-development-kit/#use-gdk-to-install-gitlab) on how to
+set up a GDK. As the primary use case for most team members and contributors is to change the monolith, no configuration changes are necessary. The monolith will run in a source based way for the forseeable future and therefor, will always be `editable`.  
+
+### Onboarding targeting Gitaly
+
+A new user can [follow the existing documentation](https://gitlab-org.gitlab.io/gitlab-development-kit/#use-gdk-to-install-gitlab) on how to
+set up a GDK. As the GDK will be optimized for the primary use-case, a developer wishing to make changes to Gitaly will be able to do so simply by executing
+
+```shell
+gdk config set gitaly.editable true
+gdk reconfigure
+```
+
+The same would eventually apply for all other GitLab-developed services supported by the GDK. 
+
+### Switching from working on Gitaly to working on the monolith
+
+When a developer has finished working on Gitaly they would need update the version of Gitaly to use. 
+
+Depending on the [outcome on the GitLab Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674) there a few options here:
+
+#### The relevant change is released
+
+As noted in [the proposal for the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), 
+the upcoming (monolith) release would then have a release manifest, which would have been [propagated to CNG](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_199)
+
+By using 
+
+```shell
+gdk config set gitaly.editable false
+gdk switch main
+gdk reconfigure
+```
+
+a developer would indicate that they want to use the version in the release manifest
+
+#### The relevant change is not in the Release Manifest or not yet released
+
+In the event that the satellite service in question is [not covered by the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_203), 
+the developer will have to keep the satellite service `editable` and will not be able to use it in a containerized fashion.
+This is consistent with today's behaviour. Efforts to enable local building of CNG-like images are not planned. 
