@@ -236,7 +236,7 @@ See the team's [handbook page](/handbook/security/product-security/infrastructur
 
 - GCP Infrastructure (SaaS Production) Folder and Projects
   - Architecture, deployment, and management of all product workloads
-  - Reliability of customer-facing services in the [production architecture](/handbook/engineering/infrastructure/production/architecture)
+  - Reliability of customer-facing services in the [production architecture](/handbook/engineering/infrastructure-platforms/production/architecture)
   - Management of GitOps deployments using [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt) and [runbooks](https://gitlab.com/gitlab-com/runbooks)
 - Runway Infrastructure for Development Teams
 

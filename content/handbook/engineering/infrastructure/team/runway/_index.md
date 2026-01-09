@@ -18,7 +18,7 @@ For [services deployed to Runway](/handbook/engineering/infrastructure/platforms
 
 #### Production Readiness Review
 
-The Runway team is responsible for [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness/) process in collaboration with various subject matter experts. The purpose of the Runway team owning PRR is to ultimately build production-readiness criteria directly into the platform.
+The Runway team is responsible for [Production Readiness Review](/handbook/engineering/infrastructure-platforms/production/readiness.md) process in collaboration with various subject matter experts. The purpose of the Runway team owning PRR is to ultimately build production-readiness criteria directly into the platform.
 
 #### CustomersDot
 

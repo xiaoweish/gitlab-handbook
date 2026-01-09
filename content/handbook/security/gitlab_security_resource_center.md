@@ -17,7 +17,7 @@ Our Customer Assurance Package contains documents such as our SOC2 report, ISO 2
 
 ### GitLab's Trust Center
 
-Our [Trust Center](https://about.gitlab.com/security/) outlines the various compliance and assurance credentials that GitLab maintains. This page also contains links to important security, legal & privacy, and availability resources, such as an [overview of our security practices](/handbook/security/), our [Environmental, Social, and Governance strategy](/handbook/legal/esg/), and our [production architecture](/handbook/engineering/infrastructure/production/architecture/).
+Our [Trust Center](https://about.gitlab.com/security/) outlines the various compliance and assurance credentials that GitLab maintains. This page also contains links to important security, legal & privacy, and availability resources, such as an [overview of our security practices](/handbook/security/), our [Environmental, Social, and Governance strategy](/handbook/legal/esg/), and our [production architecture](/handbook/engineering/infrastructure-platforms/production/architecture/).
 
 ## Frequently asked questions
 
@@ -97,7 +97,7 @@ The following links contain frequently asked security, legal & privacy, and avai
 
 - [Monitoring of gitlab.com](/handbook/engineering/monitoring/)
 - [Log management for gitlab.com](/handbook/engineering/monitoring/#logs)
-- [Logging and monitoring architecture](/handbook/engineering/infrastructure/production/architecture/#monitoring-and-logging)
+- [Logging and monitoring architecture](/handbook/engineering/infrastructure-platforms/production/architecture/#monitoring-and-logging)
 - [GitLab audit logging policy](/handbook/security/security-and-technology-policies/audit-logging-policy/)
 - [Log and audit requests process](/handbook/support/workflows/log_requests/)
 - [Infrastructure production runbooks](https://gitlab.com/gitlab-com/runbooks/)

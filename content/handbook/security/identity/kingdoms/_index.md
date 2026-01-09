@@ -25,7 +25,7 @@ See the [Identity Infrastructure](/handbook/security/identity/infrastructure) ha
 
 The Product Tech stack refers to all of the infrastructure packages, services, and software that we use to any host GitLab.com SaaS, GitLab Dedicated, GitLab product source code and related services, and any customer-facing services related to our product.
 
-The [Infrastructure Production Architecture](/handbook/engineering/infrastructure/production/architecture/) handbook page has more details on how services are managed. See the [Services Catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) for a non-exhaustive list of included services. You can also see the infrastructure-as-code configuration in the [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt) repository.
+The [Infrastructure Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/) handbook page has more details on how services are managed. See the [Services Catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml) for a non-exhaustive list of included services. You can also see the infrastructure-as-code configuration in the [config-mgmt](https://gitlab.com/gitlab-com/gl-infra/config-mgmt) repository.
 
 Our counterparts in the Infrastructure department are responsible for the architecture, configuration, and management of the `Product Stack`.
 

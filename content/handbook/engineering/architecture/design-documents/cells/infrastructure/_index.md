@@ -51,7 +51,7 @@ toc_hide: true
 
 ## Architecture
 
-Below is the Cell architecture. You can find the current GitLab.com architecture (pre-Cells) in <https://handbook.gitlab.com/handbook/engineering/infrastructure/production/architecture/>.
+Below is the Cell architecture. You can find the current GitLab.com architecture (pre-Cells) in <https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production/architecture/>.
 
 ```plantuml
 @startuml
