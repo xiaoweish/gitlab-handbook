@@ -190,7 +190,7 @@ Each UX Theme will have a dedicated issue and serve as the SSOT for all research
 
 ### UX Theme organization
 
-Existing product epics, category maturity, or vision epics can be used as containers for UX Theme issues, depending on how your product team organizes their work.
+Existing product epics or vision epics can be used as containers for UX Theme issues, depending on how your product team organizes their work.
 
 It is recommended to use GitLab boards to visualize your UX Themes in a roadmap format as they are in a place we are comfortable with, not to mention this adds another use case for dogfooding boards and provides the team feedback for potential improvements. The [UX Roadmap board](https://gitlab.com/groups/gitlab-org/-/boards/4036976?label_name%5B%5D=UX%20Theme) will be the primary way we consume and share the roadmap, while the individual themes will be the primary way we plan and work on the roadmap.
 

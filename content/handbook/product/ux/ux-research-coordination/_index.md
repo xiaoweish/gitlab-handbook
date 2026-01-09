@@ -56,7 +56,6 @@ To deal with situations of over capacity, we have two plans of action:
 Given the nature of how we conduct research at GitLab, it's difficult to have an accurate view into the pipeline at any given time to understand what research projects will be coming up when.  However, we can rely on research project volume data from the past and predict the cadence of some projects quarterly to plan accordingly.  An example of identified projects that require extra coordination are:
 
 * SUS measuring
-* Category Maturity Scorecard testing
 * Large N surveys (n=200+)
 
 A quarterly planning session is conducted at the start of each quarter.  The planning exercise maps out the upcoming research requests, by month, with known research projects, predicted research projects, upcoming events requiring research participants, anticipated changes to our processes (ex: new hires, unmoderated testing, etc), and coordinator unavailability.  In addition, check-ins at the beginning of each month take place between UX Research Operations Coordination and the UX Research Director.
