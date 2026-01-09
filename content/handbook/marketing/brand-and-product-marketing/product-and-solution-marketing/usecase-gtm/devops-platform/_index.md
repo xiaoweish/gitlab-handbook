@@ -105,7 +105,7 @@ GitLab fully supports coexistence with other tools. Since the DevOps Platform pr
 
 **You can't be best at everything / I don't want to compromise**
 
-By GitLab's own admission, [some aspects of the DevOps Platform are more mature than others](https://about.gitlab.com/direction/#maturity). Customers naturally want the best of everything, so the possibility of "missing out" is very much on their minds when considering solutions. In these cases, work with the customer to lay out their business needs and the tradeoffs they're making to integrate a given point solutions.
+By GitLab's own admission, some aspects of the DevOps Platform are more mature than others. Customers naturally want the best of everything, so the possibility of "missing out" is very much on their minds when considering solutions. In these cases, work with the customer to lay out their business needs and the tradeoffs they're making to integrate a given point solutions.
 
 For example, if the customer is focused on a specific project planning solution, find out whether there are any specific must-have features that GitLab simply lacks. If that is truly the case, integrating that specific tool with the remainder of GitLab may be the best course of action as our functionality matures. On the other hand, if a solution is considered more mature for reasons that are irrelevant to the user or there is a different approach within GitLab that can meet the same business needs, the network effect of a DevOps Platform and the simplicity of maintaining it are more than enough reason to switch. In either case, the GitLab DevOps Platform can streamline and simplify the remainder of the customer's lifecycle.
 

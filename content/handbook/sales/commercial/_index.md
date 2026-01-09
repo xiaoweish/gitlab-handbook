@@ -42,7 +42,7 @@ Please ensure you read the [Commercial Sales onboarding page](/handbook/sales/co
 
 Below is a list of resources considered highly valuable for continuous learning and development by Commercial Sales team members at GitLab. Note, that some of these resources are not publicly available, so consult a fellow teammate for access where necessary.
 
-- [GitLab Direction](https://about.gitlab.com/direction/#vision-1) Includes GitLab's Vision, [Maturity](https://about.gitlab.com/direction/#maturity) framework and planned features and their release dates within each of GitLab's [Paid Tiers](https://about.gitlab.com/direction/#paid-tiers).
+- [GitLab Direction](https://about.gitlab.com/direction/#vision-1) Includes GitLab's Vision, framework and planned features and their release dates within each of GitLab's [Paid Tiers](https://about.gitlab.com/direction/#paid-tiers).
 - [GitLab Blog](https://about.gitlab.com/blog/) Monthly articles on Releases, Engineering, Open Source, Culture and other popular topics of interest.
 - [GitLab Unfiltered YouTube](https://www.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A) A YouTube channel private to GitLab employees with video recordings and playlists on company meetings, enablement sessions and other topics. Access GitLab's [Sales Enablement playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KrirMKe3CyWl4ZBCKna5rJX).
 - [Chorus Recordings](/handbook/business-technology/tech-stack/#chorus) Our team's history of call and demo recordings is a valuable training resource for new and existing sales team members.

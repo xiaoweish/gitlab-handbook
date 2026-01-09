@@ -3,7 +3,7 @@ title: Unmoderated usability testing
 description: Using unmoderated usability testing at GitLab.
 ---
 
-At GitLab, we use [UserTesting.com](https://www.usertesting.com/) for certain unmoderated testing for [Solution Validation](/handbook/product/ux/ux-research/solution-validation-and-methods/) and [Category Maturity Scorecard studies](/handbook/product/ux/category-maturity/category-maturity-scorecards/). Unmoderated usability testing allows us to obtain evaluative feedback from our users very quickly, thereby allowing us to iterate faster in a more independent manner that requires fewer resources.
+At GitLab, we use [UserTesting.com](https://www.usertesting.com/) for certain unmoderated testing for [Solution Validation](/handbook/product/ux/ux-research/solution-validation-and-methods/). Unmoderated usability testing allows us to obtain evaluative feedback from our users very quickly, thereby allowing us to iterate faster in a more independent manner that requires fewer resources.
 
 ### What is unmoderated usability testing?
 
@@ -65,7 +65,7 @@ If using Figma for your prototype, there are a few tips to keep in mind before a
 - **Do I have to ask certain screening questions, to meet GitLab's requirements?** Yes.  At the very least, you must ask the 'Individual contributor license agreement' question - and possibly the IP Assignment question.  Both of which are already saved as a 'Saved Screener Question' within UserTesting.com for you to add to your screening criteria.
 - **I ended up with a not-so-great participant (for example, they didn't meet the screening criteria, they weren't very vocal, or they didn't follow instructions, etc.). What do I do?** Within UserTesting.com, you have the ability to rate your participants on a 5-star scale.  If you rate them as 1-star, UserTesting.com Support will reach out to you and ask if you would like a replacement participant.  You can either say yes or ask for credit instead.
 - **Do I have to worry about how many times I use UserTesting.com?** You should be aware that we have a limited number of 'units' that we use within the year.  It's not an unlimited number of units.  However, you are encouraged to utilize UserTesting.com as much as you need to.
-- **How do I get an account?** Request via [Lumos](https://app.lumosidentity.com/app_store), which is accessible via Okta. UserTesting.com seats are allocated only to Product Designers and UX Researchers at this time, since those are the disciplines that are closely involved with solution validation and Category Maturity Scorecard testing.
+- **How do I get an account?** Request via [Lumos](https://app.lumosidentity.com/app_store), which is accessible via Okta. UserTesting.com seats are allocated only to Product Designers and UX Researchers at this time, since those are the disciplines that are closely involved with solution validation testing.
 - **How do recruitment and gratuities work?** When recruiting through the UserTesting.com panel, gratuities are taken care of.  You don't have to worry about that step at all.
 - **What's the output of a UserTesting.com study?** Video clips and a summary of the data, if survey questions were asked.  Video clips can be downloaded to be used in Dovetail.
 - **I'm not finding the kinds of participants I need in the UserTesting.com panel.  What do I do?** Reach out to @asmolinski2. Note that gratuities would have to be handled by the UX Researcher, though.

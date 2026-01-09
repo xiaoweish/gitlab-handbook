@@ -365,7 +365,6 @@ When creating your content for a Release Post item you'll need to determine if i
 
 A feature should be `primary` if the feature:
 
-- Matures a category (post release you'd update the `category maturity` for the category your feature lives within)
 - Is **new**, or a significant improvement - it adds key functionality that did not exist previously or significantly changes existing functionality
 - Has high demand from customers or the wider community (measured by discussion or upvotes on an epic/issue)
 - Feature ties into a current Marketing narrative or campaign
@@ -388,7 +387,6 @@ PM Director/Group Manager, PMM, and Product Design reviews are highly recommende
 As PMM reviews are not required, but recommended - and Product Leader and Product Design reviews are optional - PMs should consider a few things when determining which content blocks to request a review for:
 
 - Does the feature contribute to a Group or Stage's overall Direction?
-- Does the feature contribute to increasing a Category's maturity?
 - Does the feature increase our ability to compete in the market?
 - Does the feature have considerable customer demand?
 - Does the feature represent a significant UX improvement?
@@ -696,7 +694,7 @@ Product Designers [DRIs](/handbook/people-group/directly-responsible-individuals
 Product Designers should collaborate on release post items and review:
 
 - **JTBD**: Ensure that the messaging encapsulates how the item supports a user's [Job to be Done](/handbook/product/ux/jobs-to-be-done/).
-- **MVC messaging**: Articulate any design vision or future iterations if applicable. This is especially important when considering items that are [under construction](/handbook/values/#under-construction), or contribute toward a Category's maturity.
+- **MVC messaging**: Articulate any design vision or future iterations if applicable. This is especially important when considering items that are [under construction](/handbook/values/#under-construction), or contribute toward maturing that product area in a significant level.
 - **Artifacts**: Validate that UI elements (screenshots, GIFs) included in the post are up to date and reflect all design changes. Ensure that no mocks are used.
 
 ## Engineering Managers
