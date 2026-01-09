@@ -13,7 +13,6 @@ description: "This Hands-On Guide walks you through the lab exercises in the Git
 | Using GitLab Duo to Write New Code | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/devsecopswithduolab4) |
 | Working with Security Vulnerabilities | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/devsecopswithduolab5) |
 
-
 ## Quick links
 
 * [GitLab Duo Principles Course Description](https://university.gitlab.com/pages/duo-training)
