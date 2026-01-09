@@ -37,7 +37,7 @@ Before starting, ensure you have:
 
 ## Using This Guide in Your Work
 
-This handbook page provides comprehensive implementation guidance for running performance regression tests. For a streamlined checklist version, see the [Performance Testing Work Item Template](./templates/performance-testing-work-item-template.md) that you can copy and customize for your specific upgrade testing.
+This handbook page provides comprehensive implementation guidance for running performance regression tests and is paired with an issue template on the GitLab project to track progress. Create a work item using the `Performance Regression Testing` template to begin.
 
 ### How to use these resources together
 
