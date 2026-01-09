@@ -182,12 +182,10 @@ For the most current deadline, check the [Release Information dashboard](https:/
 * The upcoming monthly release due date (when the release candidate and stable branches are created)
 * Current status (open/closed for new features)
 
-**Important: Your MR must be merged, deployed, AND remain stable**
-
 For your MR to be included, it must:
 
-1. **Merge** to the default branch
-2. **Deploy** successfully to GitLab.com production
+1. **Merged** to the default branch
+2. **Deployed** successfully to GitLab.com production
 3. **Remain deployed** without being rolled back
 
 **Collective stability matters:** Even if your MR deploys successfully before the due date, it may not be included in the release if:
