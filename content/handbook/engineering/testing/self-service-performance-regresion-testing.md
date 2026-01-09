@@ -248,7 +248,7 @@ flowchart LR
 
 ### Deploy Base Environment
 
-This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today.
+This links into [Standing up the Environment](#stand-up-environment). To run a baseline, stand up a version of the environment that reflects how the system functions today, so you will probably want to comment out the `gitlab_deb_download_url` parameter.
 
 ### Run Baseline Test
 
@@ -284,7 +284,7 @@ flowchart LR
 
 ### Upgrade Environment
 
-Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test.
+Re-run the [Standing up the Environment](#stand-up-environment) steps with the changes necessary to implement the change under test. Make sure you uncomment the `gitlab_deb_download_url` parameter if you commented it out for a baseline test.
 
 ### Run Post-Upgrade Test
 
