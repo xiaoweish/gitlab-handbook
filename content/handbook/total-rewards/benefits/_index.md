@@ -27,7 +27,7 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 **Direct support:** Our Total Rewards team is here to guide you through any questions or life changes. Reach out to us via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b677b7c9474c069067429ee0026d43d1).
 
-### Our Global Approach
+### Guiding Principles
 
 #### Globally Aligned, Locally Relevant
 
