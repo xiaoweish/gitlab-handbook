@@ -629,7 +629,22 @@ For quotes that contain the Professional Services SKU [consulting block](https:/
 
 **For Waived True-Ups that are less than 10 seats**
 
-Sales can bypass the True-Up approval process and directly submit a ticket to the [Zendesk Form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) using the `L&R internal requests option` option followed by `Gitlab.com Subscription Related  > Reset max seats for QSR`. When specifying that the number of seats to be waived is less than or equal to 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+Sales can bypass the True-Up approval process and directly submit a ticket to the [Zendesk Form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780) using the `L&R internal requests option` followed by `Gitlab.com Subscription Related > Reset max seats for QSR`. When specifying that the number of seats to be waived is less than or equal to 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+
+**For Self-Managed Subscriptions:**
+
+GitLab Support cannot remotely reset max seats for self-managed instances because user data is stored in the customer's local database. Sales can waive overages using either approach:
+
+1. [Pause QSR for the customer](https://handbook.gitlab.com/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data) and waive at renewal
+   - Customer pays $0 for the overage
+   - Applied at renewal time
+
+1. Increase subscription seat count at $0 cost
+   - Adjusts the licensed seat count to eliminate the overage
+   - Customer pays $0
+   - Appropriate for seat count corrections (e.g., Guest user conversions on Ultimate)
+
+Follow your standard deal approval process for waiver requests.
 
 **For Waived True-Ups that are 10 or greater seats, executive approval is required**
 
