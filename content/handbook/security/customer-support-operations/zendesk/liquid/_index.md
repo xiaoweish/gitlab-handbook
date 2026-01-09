@@ -1,24 +1,34 @@
 ---
-title: Liquid language
-description: Operations documentation page for Zendesk liquid language
-canonical_path: "/handbook/security/customer-support-operations/docs/zendesk/liquid"
+title: 'Liquid language'
+description: 'Documentation on Zendesk liquid language'
+date: 2025-12-23
+aliases:
+- '/handbook/security/customer-support-operations/docs/zendesk/liquid/'
 ---
+
+This guide provides a reference for using Liquid templating language in Zendesk. Liquid enables dynamic content in triggers, automations, and themes. This page covers common variables, functions, and practical examples.
 
 ## What is the liquid language
 
-Liquid is an [open-source](https://github.com/Shopify/liquid) template language created by Shopify and written in ruby. It is used to allow for more dynamic content on themes, pages, etc.
+Liquid is an [open-source template language created by Shopify](https://github.com/Shopify/liquid) and written in ruby. It is used to allow for more dynamic content on themes, pages, etc.
 
 ## How we use liquid in Zendesk
 
-In Zendesk, we utilize liquid most commonly in triggers, automations, and extensions. We utilize this to allow for more dynamic messaging (comments, URLs, etc.). It can take time to learn how to fully utilize the liquid language, especially as there is a lot to it and it gets added to frequently.
+In Zendesk, we utilize liquid most commonly in triggers, automations, and extensions. We utilize this to allow for more dynamic messaging (comments, URLs, etc.). It can take time to learn how to fully utilize the liquid language, especially as it has a lot of features and is frequently updated.
 
 ## Variable interpolation
 
-To insert a value into a text/output, you would use double curly bracks around the name of the variable/function/value.
+To insert a value into a text/output, you would use double curly brackets around the name of the variable/function/value.
 
-As an example, to output a ticket requester's name, you might do something like `Greetings {{ticket.requester.name}}`.
+As an example, to output a ticket requester's name, it would follow this style:
 
-You can also use functions in this manner. As an example, if you wanted to put your role into a message, but ensure it was capitalized, you might do something like `My role is {{current_user.role | capitalize }}`.
+- Input: `Greetings {{ticket.requester.name}}`
+- Output: `Greetings John Doe`
+
+You can also use functions in this manner. As an example, if you wanted to put your role into a message, but ensure it was capitalized, it would follow this style:
+
+- Input: `My role is {{current_user.role | capitalize }}`
+- Output: `My role is Fullstack Engineer`
 
 ## Code blocks
 
@@ -46,7 +56,7 @@ As an example, if you wanted to start a loop on ticket comments, you might do so
 | Organization | `name` | The organization's name |
 | Organization | `details` | The organization's details text box |
 | Organization | `notes` | The organization's notes text box |
-| Organization | `custom_fields.saleforce_id` | The Salesforce ID for an organization |
+| Organization | `custom_fields.salesforce_id` | The Salesforce ID for an organization |
 | Organization | `custom_fields.arr` | The ARR for an organization |
 | Organization | `custom_fields.technical_account_manager` | The CSM for an organization |
 | Organization | `custom_fields.account_owner` | The AM for an organization |
@@ -86,6 +96,10 @@ As an example, if you wanted to start a loop on ticket comments, you might do so
 
 There are [many more](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference) that can be used, these are by far just the most common used at GitLab.
 
+### Determining ticket field IDs
+
+This often can require admin level access, so it is best to reach out to the Customer Support Operations team for assistance.
+
 ## Common functions
 
 | Function | Description |
@@ -93,7 +107,7 @@ There are [many more](https://support.zendesk.com/hc/en-us/articles/440888685813
 | [slice](https://shopify.github.io/liquid/filters/slice/) | Returns a substring |
 | [split](https://shopify.github.io/liquid/filters/split/) | Divides a string into an array based on a separator |
 | [url_encode](https://shopify.github.io/liquid/filters/url_encode/) | Converts a string into URL encoded characters |
-| [url_decode](https://shopify.github.io/liquid/filters/url_decode/) | Decodes a strubg tgat was encoded by url_encode |
+| [url_decode](https://shopify.github.io/liquid/filters/url_decode/) | Decodes a string that was encoded by url_encode |
 | [first](https://shopify.github.io/liquid/filters/first/) | The first item in an array |
 | [last](https://shopify.github.io/liquid/filters/last/) | The last item in an array |
 | [join](https://shopify.github.io/liquid/filters/join/) | Combines items in an array |
@@ -135,9 +149,9 @@ There are [many more](https://support.zendesk.com/hc/en-us/articles/440888685813
 | for | `for x in y`, `for x in y limit:5`, `for x in y offset:3`, `for x in y reversed` |
 | cycle | `cycle "apple", "banana", "cherry"` |
 
-### Examples
+## Examples
 
-#### Create documentation issue trigger
+### Create documentation issue trigger
 
 We used this in a trigger to determine the author, title, and description of the most recent comment to create a documentation issue.
 
@@ -180,9 +194,9 @@ Line by line breakdown:
    - This is passed into the join function, to join the items using the separator `\n`
 1. Ends for the first `for` loop
 
-#### New ticket confirmation email trigger
+### Determine if we should show an out-of-hours message
 
-We used this to determine is a block of text should display based on if the ticket is currently within business hours or not.
+We used this to determine if a block of text should display based on if the ticket is currently within business hours or not.
 
 ```string
 {% if ticket.in_business_hours == 'false' %}
@@ -197,7 +211,7 @@ Line by line breakdown:
    - This inserts the ticket's ID using a liquid variable via `{{ticket.id}}`
 1. Ends the `if` block
 
-#### SSAT Issue Creation trigger
+### SSAT Issue Creation trigger
 
 We used this as part of the triggers that create issues based on SSAT ratings customers leave us. This is used to determine the form the ticket is using and set a variable to be used containing the GitLab issue tag that corresponds to the ticket form.
 
@@ -247,3 +261,7 @@ Line by line breakdown:
 - [Liquid GitHub repo](https://github.com/Shopify/liquid)
 - [Liquid documentation](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 - [Zendesk placeholders reference](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference)
+
+## Common issues and troubleshooting
+
+This is a living section that will have items added to it as needed.
