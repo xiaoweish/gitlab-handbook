@@ -28,7 +28,7 @@ Once the MR is merged, they will then be used to populate the form.
 
 ## Zendesk Automations changes
 
-Please see our [Zendesk automations workflow](./automations)
+Please see our [Zendesk automations workflow](../../zendesk/automations/)
 
 ## Zendesk Ticket Fields changes
 
