@@ -1,11 +1,11 @@
 ---
-title: Self-Service Load Testing
-description: Guide for teams to independently run performance load testing
+title: Self-Service Regression Testing
+description: Guide for teams to independently run performance Regression testing
 ---
 
 ## Overview
 
-This guide enables teams to run their own performance load testing without requiring Performance Enablement support.
+This guide enables teams to run their own performance regression testing without requiring Performance Enablement support.
 
 **Who this is for**: Teams who understand what they're testing and why. If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
 
@@ -29,7 +29,7 @@ Before starting, ensure you have:
 
 ### Access & Accounts
 
-- Access to [GitLab Sandbox](https://gitlabsandbox.cloud/login) (available to most GitLab employees)
+- Access to [GitLab Sandbox](https://gitlabsandbox.cloud/login)
 - GitLab.com account with pull access to pre-release images
 - GCP/AWS accounts within your sandbox account
 
@@ -37,7 +37,7 @@ Before starting, ensure you have:
 
 ## Using This Guide in Your Work
 
-This handbook page provides comprehensive implementation guidance for running performance tests. For a streamlined checklist version, see the [Performance Testing Work Item Template](./templates/performance-testing-work-item-template.md) that you can copy and customize for your specific upgrade testing.
+This handbook page provides comprehensive implementation guidance for running performance regression tests. For a streamlined checklist version, see the [Performance Testing Work Item Template](./templates/performance-testing-work-item-template.md) that you can copy and customize for your specific upgrade testing.
 
 ### How to use these resources together
 
@@ -129,7 +129,9 @@ When running a performance test, having an idea of what success looks like can m
 - Performance has improved by X % in comparison to the baseline
 - We've identified the performance characteristics of a new feature under load
 
-**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, beening too focused on a specific result that you miss interesting results that are not in that scope.
+Part of determining the Success Criteria is determining what the baseline to compare against is. Is there an existing baseline that can be used or should you run a new baseline?
+
+**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, being too focused on a specific result that you miss interesting results that are not in that scope.
 
 ### Choose Reference Architecture
 
@@ -158,7 +160,7 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 ### Identify Test Image
 
-**Coordinate with the team responsible for the change to obtain the image URL.** They'll have the most up-to-date version and can provide any authentication requirements or special considerations.
+**Coordinate with the team responsible for the change to obtain the image URL.** They'll have the most up-to-date version and can provide any special considerations.
 
 **Common image sources** (for reference):
 
@@ -172,7 +174,7 @@ You can use the [Reference Architecture sizing guide](https://docs.gitlab.com/ad
 
 - Image URL
 - Version/commit information
-- Any authentication requirements
+- Source of the Image (in case you need to get a refreshed Image)
 
 ---
 
@@ -253,7 +255,7 @@ Execute GPT against your baseline environment to establish comparison metrics.
 
 **Specific to baseline**:
 
-- Use current image
+- Use a current image (not the custom image you [identified as your test image](#identify-test-image))
 - Document baseline results with timestamp
 - Save results as `baseline_metrics_YYYY-MM-DD.csv`
 
@@ -356,7 +358,7 @@ cd <terraform_folder_in_GET>
 terraform apply
 ```
 
-once Terraform is complete, run the [Ansible configure](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md#3c-configure)
+Once Terraform is complete, run the [Ansible configure](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md#3c-configure)
 
 ```bash
 cd <ansible_folder_in_GET>
@@ -472,7 +474,18 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ## Interpreting Your Results
 
-After running your baseline and post-upgrade tests, you need to understand what the metrics mean. Use this framework to evaluate your results.
+After running your baseline and post-upgrade tests, you need to understand what the metrics mean.
+
+You can analyze the metrics several different ways:
+
+- GPT generates a [summary comparing against thresholds](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#test-output-and-results)
+- Reviewing the raw output
+  - Loading the output into a spreadsheet and comparing (like it was done in the [examples](#real-world-examples))
+  - Writing a script to compare
+  - Generating some graphs (script/other tool)
+  - Manually comparing the results
+
+Use this framework to evaluate your results.
 
 ### Green (On Track)
 
@@ -511,7 +524,7 @@ In this example, memory usage shows a minor increase (Yellow), but other metrics
 
 ### Identifying Relevant Metrics
 
-Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade:
+Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade, some commone metrics:
 
 #### For Rails/Ruby upgrades
 
