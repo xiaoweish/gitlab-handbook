@@ -22,6 +22,7 @@ These services are generally not modified on a code level, and they are integrat
 It is worth noting that a developer is likely to work on a service and its direct dependencies, which together constitute a **component**.
 Team members are also unlikely to frequently switch between development activities on multiple services in a short period of time.
 
+
 Additionally, the number of active developers and the number of incoming code changes, per such component, have a high variance.
 There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state, and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
 
@@ -55,12 +56,36 @@ Notice how there are multiple ways to toggle the same feature, and which one to 
 
 Secondly, as it stands, we are faced with a choice whenever a new service is integrated in GDK.
 
-**Option 1:** Integrate as a source-based service. Following this approach, users will have to install more build tools.
-This reduces stability and performance, due to recompilation of services.
+<table>
+  <tr>
+    <th rowspan="2">Integration Option</th>
+    <th colspan="3">Reduces...</th>
+  </tr>
+  <tr>
+    <th>Build Tool Requirements</th>
+    <th>Development Tooling Maintenance Effort</th>
+    <th>Cross-org Duplicated Effort</th>
+  </tr>
+  <tr>
+    <td>Source-based services</td>
+    <td>:x:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+  </tr>
+  <tr>
+    <td>Precompiled binary</td>
+    <td>:white_check_mark:</td>
+    <td>:x:</td>
+    <td>:x:</td>
+  </tr>
+  <tr>
+    <td>Containerized Service</td>
+    <td>:white_check_mark:</td>
+    <td>:white_check_mark:</td>
+    <td>:white_check_mark:</td>
+  </tr>
+</table>
 
-**Option 2:** Add capabilities to run from precompiled binaries. This increases the maintenance effort on our team, as we need to build MacOS native binaries.
-
-**Option 3:** Add capabilities to run from a containerized image. This requires service owners to build container images, ideally for every commit of their service.
 
 We conducted a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084),
 as well as a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) to identify a
@@ -154,6 +179,8 @@ as they know best how to build the necessary artifacts.
 At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized.
 Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
 The rationale here is similar, teams know their services better than us.
+
+Additionally, 
 
 Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
 instead of simply relying on the default values of GDK.
