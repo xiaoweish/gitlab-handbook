@@ -338,20 +338,37 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 
 #### Support Intervention for Delaying Email OTP
 
-Support can delay Email OTP enforcement for paid users who complete identity verification. Potential scenarios requiring delay:
+Support can delay Email OTP enforcement for paid users when we receive the request from a top-level namespace owner.
 
-- API endpoints are blocked by the Email OTP requirement (see above) and the customer needs time to switch to an alternative authentication method.
+##### Delay enforcement for enterprise users
+
+To delay email OTP enforcement for **enterprise users**, the request must originate from an enterprise owner of the top-level namespace. Refer to the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix) to check eligibility for each request. This also applies to users who meet [support's definition for enterprise users](../workflows/gitlab-com_overview/#enterprise-users).
+
+##### Delay enforcement for non-enterprise users
+
+To delay email OTP enforcement for **paid (non-enterprise) users**, the request must originate from a top-level namespace owner **targeting a single user**, but account ownership verification answers must be submitted by the target user as per the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix).
+
+> One user per ticket. Communication is direct from the target user who must be CC’d on ticket.
+
+Potential scenarios where enforcement delay may be requested:
+
+- API endpoints are blocked by the Email OTP requirement (see above) and they need time to switch to alternative authentication.
 - A customer requests an organization-wide delay for migration planning.
 
 ##### Workflow
 
-1. Verify the user meets [eligibility conditions](#conditions-for-gitlabcom-users)
-2. Complete identity verification using the [account verification matrix](../workflows/account_verification.md#account-verification-matrix)
-3. Determine delay duration - 1 to 90 days is acceptable.
-4. If multiple users require delay, collect all user IDs.
-   - Ensure these IDs all belong to the paid account.
-   - Ensure all already had `email_otp_required_after` set.
-5. Request peer review in #support_gitlab-com
+1. Verify the requestor is eligible to request the changes based on the [account ownership verification eligibility matrix](../workflows/account_verification/#account-verification-matrix)
+2. Complete account ownership verification by issuing the [challenge questions](../workflows/account_verification/#step-1-sending-challenges)
+3. Request peer review in #support_gitlab-com
+4. Determine delay duration - 1 to 90 days is acceptable.
+5. Collect user ID(s)
+    - ***If the request is made by an enterprise owner targeting enterprise users***.
+        - Collect all user IDs
+        - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](../workflows/gitlab-com_overview/#enterprise-users)).
+        - Ensure all target users already had `email_otp_required_after` set.
+    - ***If the request is made by a top-level group owner targeting non-enterprise users***, we can only delay enforcement for one target user.
+        - Collect the target user's ID and ensure it belongs to the paid account.
+        - Ensure the target user already had `email_otp_required_after` set. 
 6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set `email_otp_required_after` to the agreed future date for all applicable users.
 
 <!--template sourced from https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Default.md-->
