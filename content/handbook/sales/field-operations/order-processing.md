@@ -329,14 +329,7 @@ All contracts / Agreements that require GitLab countersignature will be digitall
 
 - Once GitLab and the customer / prospect reach executable terms, the Contract Manager or legal representative will provide a final "Clean" version. This will be in PDF format and include a digital stamp below the GitLab signature line/block which indicates, (i) the name of the GitLab legal member that approved, and (ii) the date of approval.
 - If a final agreement has been reached, the Sales Team Member should ensure the contract / Agreement includes the stamp (mentioned above). If a stamp is not included, please contact the contract manger or legal representative involved on the negotiation. Upon being notified of the need for a digital stamp, the Contract Manager or legal representative will respond and attach promptly.
-- Contracts / Agreement without a digital stamp indicating approval by a GitLab Contract Manager or legal representative will be rejected and not signed.
-
-NOTE: In very few circumstances, a Customer may refuse to use a PDF with GitLab Legal stamp for signature, due to their electronic signature tool(s). If this is the case, please supply the Agreement to be signed, and notify the individual(s) with signatory authority with the following information: (I) Overview that the Customer toolset prohibits the use of our GitLab Legal stamp, and (II) A link to the SFDC Case where the Contract / Agreement was negotiated. With this information, the GitLab individuals with signatory authority will be able to compare the requested version for execution, and the latest version approved by Legal in the case.
-
-The signatory Authorization Matrix can be found here: /handbook/finance/authorization-matrix/
-
-**Process for Signature**
-Once negotiations are completed, and the digital stamp has been affixed to the final version of the contract / Agreement:
+- Contracts / Agreement without acustomerand the digital stamp has been affixed to the final version of the contract / Agreement:
 
 1. Change the status of the contract, in SFDC, to 'Approved to Sign'; and
 1. [stage the contract](https://support.docusign.com/s/document-item?language=en_US&rsc_301=&bundleId=ulp1643236876813&topicId=lak1578456412477.html&_LANG=enus) in DocuSign for signatures;
@@ -635,7 +628,7 @@ Sales can bypass the True-Up approval process and directly submit a ticket to th
 
 GitLab Support cannot remotely reset max seats for self-managed instances because user data is stored in the customer's local database. Sales can waive overages using either approach:
 
-1. [Pause QSR for the customer](https://handbook.gitlab.com/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data) and waive at renewal
+1. [Pause QSR for the customer](/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data) and waive at renewal
    - Customer pays $0 for the overage
    - Applied at renewal time
 
