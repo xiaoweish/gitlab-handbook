@@ -37,11 +37,10 @@ The compute and network layout that runs GitLab.com
 - [Monitoring of GitLab.com](/handbook/engineering/monitoring/)
 - [GitLab performance monitoring documentation](https://docs.gitlab.com/ee/administration/monitoring/performance/index.html)
 - [Performance of the Application](/handbook/engineering/performance/)
-- [Gemnasium Service Production Architecture](supporting-architecture.md#gemnasium)
-- [CI Service Architecture](ci-architecture.html)
+- [CI Service Architecture](ci-architecture.md)
 - [dev.gitlab.org Architecture](supporting-architecture.md#dev-gitlab-org)
 - [ops.gitlab.net Architecture](supporting-architecture.md#ops-gitlab-net)
-- [version.gitlab.com Architecture](supporting-architecture.md#version-gitlab-com)
+- [version.gitlab.com Architecture](supporting-architecture.md)
 
 ### Current Architecture {#infra-current-archi-diagram}
 

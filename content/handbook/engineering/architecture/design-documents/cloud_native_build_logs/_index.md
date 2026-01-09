@@ -17,7 +17,7 @@ one of the top two biggest tailwinds that are helping us grow faster as a
 company behind the project.
 
 This effort is described in a more details
-[in the infrastructure team handbook](../../../infrastructure/production/architecture/).
+[in the infrastructure team handbook](../../../infrastructure-platforms/production/architecture/).
 
 ## Traditional build logs
 

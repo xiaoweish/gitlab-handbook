@@ -165,7 +165,7 @@ Infrastructure will look to begin OS upgrades for Ubuntu LTS releases 6 months a
 
 ## Penetration Testing
 
-Infrastructure will provide support to the [security team](../../security) for issues found during
+Infrastructure will provide support to the [security team](/handbook/security/) for issues found during
 penetration testing. For coordinating a pen test or to coordinate any procedures to address and remidiate
 vulnerabilities, should be communicated to the infrastructure team through an issue in the [infrastructure issue tracker](https://gitlab.com/gitlab-com/infrastructure/issues/).
 
