@@ -636,7 +636,6 @@ This section will be populated with concrete issues and solutions as they're enc
 
 Contact Performance Enablement if:
 
-- **GET setup issues**: Environment won't deploy after checking [GET quick start guide](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_quick_start_guide.md) and [troubleshooting section](#common-issues--troubleshooting)
 - **Correct Test Tool choice**: Need to figure out what tool to use to test
 - **Test framework changes**: Need to modify GPT for new components or test scenarios
 - **Results interpretation**: Results don't match expectations and you need expert analysis
