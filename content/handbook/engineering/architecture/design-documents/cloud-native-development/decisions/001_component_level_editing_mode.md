@@ -22,7 +22,6 @@ These services are generally not modified on a code level, and they are integrat
 It is worth noting that a developer is likely to work on a service and its direct dependencies, which together constitute a **component**.
 Team members are also unlikely to frequently switch between development activities on multiple services in a short period of time.
 
-
 Additionally, the number of active developers and the number of incoming code changes, per such component, have a high variance.
 There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state, and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
 
@@ -85,7 +84,6 @@ Secondly, as it stands, we are faced with a choice whenever a new service is int
     <td>:white_check_mark:</td>
   </tr>
 </table>
-
 
 We conducted a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084),
 as well as a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) to identify a
