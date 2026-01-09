@@ -58,9 +58,9 @@ the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel
   1. Post an internal note on the ticket denoting the number of compute minutes to be applied, using the following formula:
   - `Total compute minutes = Their current compute minutes + (2 x sum of compute minutes for all failed jobs)`
   1. **Determine if manager approval is needed:**
-     - **Approval NOT required:** If the minute usage clearly results from a product issue outside the customer's control (e.g., confirmed bug, documented outage), you may proceed and leave an internal note for reference.
-     - **Approval required:** If the circumstances are unclear or the root cause is difficult to determine, request Manager Approval to `Restore Compute Minutes as an act of goodwill` in the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel in Slack. 
-        - MANAGERS: Acknowledge in Slack and post approval via internal note in the ticket.
+     - **Approval NOT required:** If the minute usage clearly results from a product issue outside the customer's control (e.g., confirmed bug, documented outage on the [GitLab Status page](https://status.gitlab.com/)), you may proceed and leave an internal note for reference.
+     - **Approval required:** If the circumstances are unclear or the root cause is difficult to determine (e.g., possible customer misconfiguration, unclear if issue is product-related, or unusual usage patterns), request Manager Approval to `Restore Compute Minutes as an act of goodwill` in the [#support_leadership](https://gitlab.slack.com/archives/C01F9S37AKT) channel in Slack.
+       - MANAGERS: Acknowledge in Slack and post approval via internal note in the ticket.
   1. Restore the compute minutes using the [CustomersDot Support Admin Tools / Set extra CI minutes](/handbook/support/license-and-renewals/workflows/customersdot/support_tools#set-extra-ci-minutes)
 - This will provide recovery of the compute minutes lost, with an additional amount in recognition of the inconvenience caused to the customer.
 
