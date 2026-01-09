@@ -5,7 +5,7 @@ description: "Overview of GitLab's Quarterly Business Review process"
 
 ## Quarterly Business Review (QBR) Overview
 
-QBRs are held during between the 11th calendar day of the month and the 20th calendar day of the first month in the quarter depending on when the CRO LT QBR is scheduled ** The sessions span between 5-7 business days. The goal of these sessions is to:
+QBRs are held between the 11th calendar day of the month and the 20th calendar day of the first month in the quarter depending on when the CRO LT QBR is scheduled. The sessions span between 5-7 business days. The goal of these sessions is to:
 
 1. Review team performance and lessons learned from the past quarter
 1. Review customer wins, use cases and insights to repeat "what good looks like"
