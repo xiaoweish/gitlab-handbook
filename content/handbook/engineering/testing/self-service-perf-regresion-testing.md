@@ -129,7 +129,9 @@ When running a performance test, having an idea of what success looks like can m
 - Performance has improved by X % in comparison to the baseline
 - We've identified the performance characteristics of a new feature under load
 
-Part of determining the Success Criteria is determining what the baseline to compare against is. Is there an existing baseline that can be used or should you run a new baseline?
+Part of determining the Success Criteria is determining what the baseline to compare against is. Is there an existing baseline that can be used or should you run a new baseline? Or is establishing a baseline the goal?
+
+Baseline testing produces valuable performance metrics even without subsequent comparison testing. Teams documenting current system performance can stop after running the baseline if that is sufficient.
 
 **Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, being too focused on a specific result that you miss interesting results that are not in that scope.
 
@@ -258,6 +260,8 @@ Execute GPT against your baseline environment to establish comparison metrics.
 - Use a current image (not the custom image you [identified as your test image](#identify-test-image))
 - Document baseline results with timestamp
 - Save results as `baseline_metrics_YYYY-MM-DD.csv`
+
+**Note**: If generating a baseline / documenting current system performance is the goal, the team can stop testing and go direct to [documenting the findings](#document-findings)
 
 ---
 
