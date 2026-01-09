@@ -774,6 +774,8 @@ Even though we have `attachment_counts` on the `blob_storage_blobs` table, it's 
 
 This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `blob_storage_attachments` record. From that point, everything else is taken care by the blob storage part.
 
+This blueprint establishes the high-level database primitives (attachment tracking, blob storage organization) that can enable cleanup processes, but the specific implementation details (triggers, background job logic, performance analysis) are left for later detailed specification work.
+
 ### Storage usage calculation
 
 The blob storage schema is designed to make organization-level storage usage calculations and attribution both accurate and efficient:
