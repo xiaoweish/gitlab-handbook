@@ -224,7 +224,7 @@ graph TB
 
         subgraph Cells["Cells (Cell 1, Cell N...)"]
             subgraph CellsAWS["Cloud Provider"]
-                CellsNLB[Load BalancerK8s-provisioned]
+                CellsNLB[Load Balancer<br/>K8s-provisioned]
 
                 subgraph CellsEKS["Kubernetes Cluster"]
                     CellsENVOY[Envoy Gateway]
@@ -259,7 +259,7 @@ graph TB
         CF2[Cloudflare]
 
         subgraph AWS["Cloud Provider"]
-            NLB[Load BalancerK8s-provisioned]
+            NLB[Load Balancer<br/>K8s-provisioned]
 
             subgraph EKS["Kubernetes Cluster"]
                 ENVOY_Ded[Envoy Gateway]
@@ -327,7 +327,7 @@ graph TB
 
         subgraph Cells["Cells (Cell 1, Cell N...)"]
             subgraph CellsAWS["Cloud Provider"]
-                CellsNLB[Load BalancerK8s-provisioned]
+                CellsNLB[Load Balancer<br/>K8s-provisioned]
 
                 subgraph CellsEKS["Kubernetes Cluster"]
                     CellsENVOY[Envoy Gateway]
@@ -360,7 +360,7 @@ graph TB
         CF2[Cloudflare]
 
         subgraph AWS["Cloud Provider"]
-            NLB[Load BalancerK8s-provisioned]
+            NLB[Load Balancer<br/>K8s-provisioned]
 
             subgraph EKS["Kubernetes Cluster"]
                 ENVOY_Ded[Envoy Gateway]
@@ -414,7 +414,7 @@ graph TB
 
        subgraph Cells["Cells (Cell 1, Cell N...)"]
            subgraph CellsAWS["Cloud Provider"]
-               CellsNLB[Load BalancerK8s-provisioned]
+               CellsNLB[Load Balancer<br/>K8s-provisioned]
 
                subgraph CellsEKS["Kubernetes Cluster"]
                    CellsENVOY[Envoy Gateway]
@@ -442,7 +442,7 @@ graph TB
        CF2[Cloudflare]
 
        subgraph AWS["Cloud Provider"]
-           NLB[Load BalancerK8s-provisioned]
+           NLB[Load Balancer<br/>K8s-provisioned]
 
            subgraph EKS["Kubernetes Cluster"]
                ENVOY_Ded[Envoy Gateway]
