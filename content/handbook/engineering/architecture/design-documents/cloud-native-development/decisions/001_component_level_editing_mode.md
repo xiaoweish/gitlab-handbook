@@ -67,21 +67,21 @@ Secondly, as it stands, we are faced with a choice whenever a new service is int
   </tr>
   <tr>
     <td>Source-based services</td>
-    <td>:x:</td>
-    <td>:x:</td>
-    <td>:x:</td>
+    <td>❌</td>
+    <td>❌</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>Precompiled binary</td>
-    <td>:white_check_mark:</td>
-    <td>:x:</td>
-    <td>:x:</td>
+    <td>✅</td>
+    <td>❌</td>
+    <td>❌</td>
   </tr>
   <tr>
     <td>Containerized Service</td>
-    <td>:white_check_mark:</td>
-    <td>:white_check_mark:</td>
-    <td>:white_check_mark:</td>
+    <td>✅</td>
+    <td>✅</td>
+    <td>✅</td>
   </tr>
 </table>
 
@@ -177,8 +177,6 @@ as they know best how to build the necessary artifacts.
 At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized.
 Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
 The rationale here is similar, teams know their services better than us.
-
-Additionally, 
 
 Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
 instead of simply relying on the default values of GDK.
