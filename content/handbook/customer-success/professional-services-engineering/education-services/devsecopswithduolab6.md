@@ -7,7 +7,7 @@ description: "This Hands-On Guide walks you through using GitLab Duo Agentic Cha
 
 The goal of this workshop is to give you a look into all of the features the GitLab AI team is delivering, called GitLab Duo Agent Platform. We put a big emphasis on trying to help all contributors throughout the entire Software Delivery Life Cycle (SDLC) and not just developers on their coding tasks.
 
-**PLEASE NOTE:** Most of these features in this workshop are in the [beta or experimental phase](https://docs.gitlab.com/ee/policy/experiment-beta-support.html#experiment), which means they may be prone to outages as the development team is actively working on enhancing them. Check out our [documentation here](https://docs.gitlab.com/user/gitlab_duo/feature_summary/#beta-and-experimental-features) to see each feature's Maturity level.
+**Note:** Most of these features in this workshop are in the [beta or experimental phase](https://docs.gitlab.com/ee/policy/experiment-beta-support.html#experiment), which means they may be prone to outages as the development team is actively working on enhancing them. Check out our [documentation here](https://docs.gitlab.com/user/gitlab_duo/feature_summary/#beta-and-experimental-features) to see each feature's Maturity level.
 
 > Estimated time to complete: 20 minutes
 
@@ -35,7 +35,7 @@ For this section of the course, we will use a template with prepopulated code to
 
 1. Click **Create project**.
 
-### Task B: Create issues and Merge Requests via Duo Agentic Chat
+## Task B: Create issues and Merge Requests via Duo Agentic Chat
 
 Throughout this workshop, you will get AI-generated support from GitLab Duo Chat.
 
@@ -86,93 +86,48 @@ Read the file `RunBooks/issues_and_mrs_lvl-101.json` and create GitLab issues an
 
 1. Once the Flow completes, view your issues and merge requests to see the tasks have been completed.
 
-### Prep Step 4: Get the Daily Compass Agent
-
-1. Navigate to the [Daily Compass](https://gitlab.com/explore/ai-catalog/agents/345/) in the [AI Catalog](https://docs.gitlab.com/user/duo_agent_platform/ai_catalog/) and review the agent we plan to add to our project
-1. Navigate back to your workshop project view, then click through `Automate > Agents` (using the navigation menu on the left).
-1. Click **Enable agent from group**, then on the resulting dropdown select _Compass Agent_.
-1. If you want to delete an agent from a project (we don't need to do that now), simply click the three dots / more menu and select remove.
-1. The _Security Analyst Agent_ and our other [Foundational agents](https://docs.gitlab.com/user/duo_agent_platform/agents/foundational_agents/) are natively available
-
-## :checkered_flag: Get Started - Plan our work
-
-### Step 1. Open GitLab Duo Chat
-
-#### Exercise: Explore Agentic Capabilities in GitLab UI 🤖
-
 Let's explore how GitLab Duo Chat can act as an intelligent agent to help with various development tasks:
 
-#### 1. **Project Analysis**: Ask Duo Chat to analyze your current project
+## Task C. Ask Duo Chat to analyze your current project
 
-1. Using the right hand navigation options click the **Add New Chat** button, and select **GitLab Duo** as the agent we want to converse with
-1. Next in the new chat window ask the following prompt:
+1. Using the right hand navigation options click the **Add New Chat** button, and select **GitLab Duo** as the agent we want to converse with.
+
+1. In the new chat window ask the following prompt:
 
 ```prompt
 Analyze this project's structure and suggest improvements for maintainability and scalability
 ```
 
-For easier reading, click the double arrow icon in the top right to expand the chat agent dialogue.
-
-- Follow up after you read the output with this prompt
+1. Follow up after you read the output with this prompt
 
 ```prompt
 Create an issue in this project based on your recommendations.
 ```
 
-- Approve the Tool usage and read the issue Duo has created.
-- Assign that issue to yourself, we will come back later to this
+1. Approve the Tool usage and read the issue Duo has created.
 
-#### 2. **Quick Wins**: Duo Chat Task Analysis
+1. Assign that issue to yourself.
 
-1. Again click **Add New Chat** button
-1. On the resulting dropdown select custom **Daily Compass** agent to get daily priorities. The other three shown Agents with the tanuki badge, we will come later to.
-1. Prompt in the chatbox with (make sure Agentic mode is switched on)
+1. Again click **Add New Chat** button, and select **GitLab Duo Chat**.
+
+1. Prompt in the chatbox with (make sure Agentic mode is switched on).
 
 ```prompt
-Give me the Quick Wins for this project
+Give me the Quick Wins for this project.
 ```
 
-We see how AI understands the entire project context and prioritizes our work. Let us follow those recommendations of the agent, and continue working with our agent.
+1. We see how AI understands the entire project context and prioritizes our work. Let us follow those recommendations of the agent, and continue working with our agent by typing in:
 
 ```prompt
 Give me the link to the item in Priority 1.
 ```
 
-and follow the given link to the MR with the broken pipeline. The chat window will come with you with the context of your conversation. Forward to [Step 1 of fixing the pipeline](#-ai-in-your-cicd-pipeline--fix-the-failed-pipeline-).
-
-## 🔥 AI in your CI/CD Pipeline : Fix the failed pipeline 🥤
-
-A pipeline that is part of a Merge Request has failed. We're going to fix it using Duo Agent Platform.
-
-1. Open the Pipelines tab in the Merge Request you are in.
-1. Evaluate the failed pipeline, and verify that the test stage has failed.
-1. Now use the **Fix pipeline with Duo** button to fix the pipeline. The button is represented as a Tanuki logo and is located next to the pipeline refresh button.
-1. You will see a Pop up "Fix pipeline/v1 #XXXXXX created" - please note there is a known bug where an error popup may show. If this happens use the left hand navigation to click through **Automate > Sessions** to see your active flow and skip to step 8.
-1. Click the **View** link and follow the steps Duo is taking.
-1. Click the **Details** tab and then the **Job ID** - the agent has started a workload pipeline that is resolving the pipeline issue.
-1. Now go back to the original Agent Session (or choose `Automate > Sessions` from the menu on the left and select the Fix pipeline session).
-1. Wait until the session has finished, scroll all the way to the bottom and read the Agent reasoning part.
-1. Based on its analysis Duo provides some recommendations how to solve the failed pipeline, the recommendations are also added to the original Merge Request.
-1. Follow the recommendations to fix the pipeline from Duo by reviewing the MR (`Code > Merge Request`) it created and merging it to the target branch.
-
-Let us move to the second `Quick Win opportunity: Dark mode implementation`. Prompt your daily Compass:
-
-```prompt
-I've finished with Priority 1. What was the second Quick Win opportunity, please?
-```
-
-> **Important**: if you swaped chats in the last section, click **GitLab Duo Chat History** and click back into your _quick wins_ chat
-
-We will use this information as guidance to complete the next section.
-
-## :crescent_moon: Implement Dark Mode
-
-The next step in this lab is to add a new feature to the app: we're going to implement a Dark Mode capability for improved readability.
-
-### Step 1: Review the state of your project issues
+## Task D: Review the state of your project issues
 
 1. Open `Plan > Issues` using the menu on the left. You get a list with existing issues.
+
 1. In the upper-right corner, click the **Add New Chat** icon and select the **Planner** Agent. During this workshop we will be taking advantage of our new Agentic AI features, so make sure **Agentic mode** is still selected.
+
 1. Prompt them with:
 
 ```prompt
@@ -183,14 +138,20 @@ Observe the results, which help you and your team to get a better grip on your p
 
 ### Step 3: Issue to MR Automation
 
-Now we have a new issue available explaining what has to be done to build "Dark mode" for our application.
+Let's take one of our issues, and have GitLab Duo Create an MR for it.
+
+1. Select one of your issues in the project. 
 
 1. In the issue look for a button that says **Generate MR with Duo**, click this button.
+
 1. A pop up with `Issue to merge request #XXXXX created` appears. Click the **View** link. If this popup is not show you can click through **Build > Pipelines** and click into the running pipeline to track its progress.
+
 1. Follow the activities that are being executed. It might take some time before you see activities popping up.
-1. Duo is now writing the "Dark mode" implementation for us, it's creating a Merge Request, listing directories, reading files, writing the actual code and doing everything else that is required to implement this new feature.
+
 1. This process will take a few minutes (usually 5-10 minutes) to finish. Perfect time to grab a coffee while Duo does the heavy lifting!
+
 1. You can monitor the progress in the Session bar. In the right bar of the new GitLab UI click the button `GitLab Duo Sessions`. Your Issue to MR and all other flows are listed there and can be monitored regardless where you are.
+
 1. Back in Duo Chat, feel free to ask Duo any of the following prompts while we wait as well:
 
 - **Testing Strategy**: Ask about testing approaches:
@@ -218,7 +179,9 @@ How can I modernize this Python application to use current best practices and fr
 ```
 
 1. Once the session has finished (check status at `Automate > Sessions`), navigate to `Code > Merge Requests` and locate the merge request that Duo just created.
+
 1. Open the Merge Request and evaluate the changes. Check the overview, commits, pipelines and changes tab to learn more about this new feature.
+
 1. Wait until the MR pipeline, visible under the pipelines tab in the MR, completes.
 
 ## Lab Guide Complete
