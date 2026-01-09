@@ -128,10 +128,11 @@ When running a performance test, having an idea of what success looks like can m
 - Performance didn't degrade from the baseline
 - Performance has improved by X % in comparison to the baseline
 - We've identified the performance characteristics of a new feature under load
+- We've established a baseline for this component
 
 Part of determining the Success Criteria is determining what the baseline to compare against is. Is there an existing baseline that can be used or should you run a new baseline? Or is establishing a baseline the goal?
 
-Baseline testing produces valuable performance metrics even without subsequent comparison testing. Teams documenting current system performance can stop after running the baseline if that is sufficient.
+Baseline testing produces valuable performance metrics even without subsequent comparison testing. Teams documenting current system performance can stop after running the baseline if that meets the goal.
 
 **Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, being too focused on a specific result that you miss interesting results that are not in that scope.
 
