@@ -64,7 +64,7 @@ Below is a non-exhaustive list of considerations from the perspective of new fea
 7. Data for any user-facing feature MUST reside, and be accessed through, a data store corresponding to the feature maturity.
    1. For example, a General Availability launch REQUIRES data to be stored in, and accessed through, a production-quality Infrastructure-owned data store.
 8. Changes MUST have documented rollout plans.
-9. The points above MUST be reconsidered each time a feature experiences a lifecycle change (launch, significant growth, change in [maturity](https://about.gitlab.com/direction/#maturity) or scope, sunsetting) before the lifecycle change can take place. The responsibility to revisit belongs to feature owners, aided by Data Access experts.
+9. The points above MUST be reconsidered each time a feature experiences a lifecycle change (launch, significant growth, change in maturity or scope, sunsetting) before the lifecycle change can take place. The responsibility to revisit belongs to feature owners, aided by Data Access experts.
 10. Exceptions to any of the above MUST be thoroughly and permanently documented with risk assessment and business considerations, and approved by Senior Manager, Data Access or above, and the appropriate Product counterpart(s).
 
 ## All Team Members
