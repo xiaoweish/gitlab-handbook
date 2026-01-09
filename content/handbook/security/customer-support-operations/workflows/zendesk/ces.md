@@ -36,7 +36,7 @@ Please see our [Zendesk ticket fields workflow](./ticket-fields)
 
 ## Zendesk Triggers changes
 
-Please see our [Zendesk triggers workflow](./triggers)
+Please see our Zendesk triggers workflow
 
 ## Workato changes
 
