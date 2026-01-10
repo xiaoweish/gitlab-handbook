@@ -12,7 +12,7 @@ title: GitLab's Guide to Total Rewards
 {{% /card %}}
 
 {{% card header="**Benefits**" %}}
-**Why:** [Our Benefits Principle](/handbook/total-rewards/benefits/#guiding-principles)
+**Why:** [Our Benefits Principle](/handbook/total-rewards/benefits/#our-guiding-principles)
 
 **What:** [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 

@@ -8,6 +8,14 @@ The EUS team oversees all laptop procurement and management. While certain aspec
 
 At GitLab, we use centralized laptop management for company issued devices. If you are in possession of a company issued device, the details below apply to you. However, not all endpoint management technologies GitLab deploys will be required for all devices. Some technologies may be specific to the hardware platform or operating system.
 
+We order laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
+
+**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
+
+**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
+
+> **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
+
 ## Laptop Specs
 
 GitLab approves and supports the use of [Linux](../onboarding101/linux-onboarding101/) and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
@@ -17,14 +25,6 @@ Further information on GitLab authorized operating systems, versions, and except
 Apple hardware is the recommended choice for GitLab team members. Team members may select a Dell Linux laptop if they are familiar with Linux and are capable of self-support.
 
 ### Apple Hardware
-
-We order Apple laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
-
-**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
-
-**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
-
-> **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
 
 Our standard laptop offerings include:
 

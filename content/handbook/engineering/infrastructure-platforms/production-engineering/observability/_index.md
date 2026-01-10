@@ -142,6 +142,8 @@ Most projects that we work on are represented by [Epics](https://gitlab.com/grou
 
 Projects will be staffed by at least three engineers from the team, and preferably from both SRE and BE roles.  This will allow us to share knowledge and keep projects moving forward when people are unavailable.
 
+With the number of people on the team and the additional demands of KTLO and on-call, we can only have 2 projects in progress at any time.
+
 #### Labels
 
 All Epics/Issues pertaining to our team have the `~"group::Observability"` label.

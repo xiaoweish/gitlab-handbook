@@ -27,7 +27,7 @@ At GitLab, we believe team member benefits should be simple to understand and th
 
 In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
-## Overview
+Currently, GitLab provides the below additional benefits, in addition to mandatory state requirements. [General GitLab benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) still apply. As part of the [guiding principles](/handbook/total-rewards/benefits/#our-guiding-principles), we will continuously review our benefits design and offerings available through GitLab in Germany.
 
 This guide provides clear information about the total rewards package for all GitLab team members employed through GitLab GmbH (registered at Elsenheimerstra√üe 7, M√ºnchen 80687, Germany).
 
