@@ -1077,11 +1077,11 @@ If GCP or AWS support a deal and help drive the customer to buy GitLab, but were
   - Invoice Owner Contact = Accounts Payable (AWS)
   - Resale Partner = Amazon Web Services
 
-### Opportunity Tagging for Carahsoft Distributor Seller of Record (DSOR) AWS Marketplace Transactions
+### Opportunity Tagging for Distributor Seller of Record (DSOR) AWS Marketplace Transactions
 
-Carahsoft's DSOR (Distributor Seller of Record) Program is a partner program designed to provide ISV clients a 2-Tier channel enablement in expanding their business growth through the AWS Marketplace. Under the program, Carahsoft would list GitLab's products on AWS Marketplace and drive the private offer selling motion. Carahsoft develops the selling opportunity and authorizes the Consulting Partner within the AWS Marketplace to release a private offer to the customer.
+GitLab's Distributor DSOR (Distributor Seller of Record) Program is a partner program designed to provide ISV clients a 2-Tier channel enablement in expanding their business growth through the AWS Marketplace. Under the program, GitLab Distributors would list GitLab's products on AWS Marketplace and drive the private offer selling motion. Distribution partners develop the selling opportunity and authorizes the Consulting Partner within the AWS Marketplace to release a private offer to the customer.
 
-For deals transacting through the Carahsoft DSOR program, the quote should reflect a normal two-tier channel transaction where the `Distributor` = "Carahsoft Technology Corporation" and `Resale Partner` = the reseller working the opportunity. For more information/instructions on quoting two-tier distribution deals, please refer to [this Deal Desk handbook section](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes).
+For deals transacting through the GitLab DSOR program, the quote should reflect a normal two-tier channel transaction where the `Distributor` = "Distribution Partner" and `Resale Partner` = the reseller working the opportunity. For more information/instructions on quoting two-tier distribution deals, please refer to [this Deal Desk handbook section](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes).
 
 To recognize and properly compensate these transactions, please ensure the `CPPO or DSOR Partner` field = "Amazon Web Services" on the opportunity record. Please chatter David La Tour or Pilar Meija on your DSOR opportunity so they can review the opportunity and update the `CPPO or DSOR Partner` field.
 
