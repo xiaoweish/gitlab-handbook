@@ -18,7 +18,7 @@ The following labels must be applied to all cloud resources to enable proper cos
 | Label | Meaning | Stakeholders | Example Values | 
 |-------|---------|--------------|----------------| 
 | `gl_product_category` | Maps resources to GitLab product capabilities and feature categories that the resource supports | FP&A Team, Product Management, Engineering Leadership | `runner_core`, `container_registry`, `gitaly`| 
-| `gl_service_catalog_entry` | Links resources to specific services in the GitLab service catalog for ownership and operational responsibility | Infrastructure, Service Owners | `ci-runners`, `ci-jobs-api`, `frontend`| 
+| `gl_service` | Links resources to specific services in the GitLab service catalog for ownership and operational responsibility | Infrastructure, Service Owners | `ci-runners`, `ci-jobs-api`, `frontend`| 
 | `gl_resource_type` | Categorizes the type of cloud resource for cost allocation and infrastructure analysis | Infrastructure | `database`, `loadbalancer`, `storage` | 
 | `gl_env_type` | Identifies the environment where the resource is deployed | Infrastructure | `production`, `staging`, `development`, `sandbox` |
 
@@ -40,7 +40,7 @@ resource "google_compute_instance" "runner" {
   
   labels = {
     gl_product_category      = "runner_core"
-    gl_service_catalog_entry = "ci-runners"
+    gl_service               = "ci-runners"
     gl_resource_type         = "compute"
     gl_env_type              = "production"
   }
@@ -54,7 +54,7 @@ resource "aws_s3_bucket" "container_registry" {
   
   tags = {
     gl_product_category      = "container_registry"
-    gl_service_catalog_entry = "container-registry-storage"
+    gl_service               = "container-registry-storage"
     gl_resource_type         = "storage"
     gl_env_type              = "production"
   }
@@ -70,7 +70,7 @@ resource "aws_s3_bucket" "container_registry" {
 - `monitoring` - Observability infrastructure
 - `security_scanning` - Security scanning services
 
-### gl_service_catalog_entry
+### gl_service
 
 **Purpose:** Links resources to entries in the [service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml), establishing clear ownership and operational responsibility for cost allocation and incident management.
 
@@ -86,7 +86,7 @@ resource "kubernetes_service" "ci_jobs_api" {
     
     labels = {
       gl_product_category      = "ci_pipeline"
-      gl_service_catalog_entry = "ci-jobs-api"
+      gl_service               = "ci-jobs-api"
       gl_resource_type         = "application"
       gl_env_type              = "production"
     }
@@ -114,7 +114,7 @@ resource "aws_db_instance" "gitaly_db" {
   
   tags = {
     gl_product_category      = "gitaly"
-    gl_service_catalog_entry = "gitaly-postgresql"
+    gl_service               = "gitaly-postgresql"
     gl_resource_type         = "database"
     gl_env_type              = "production"
   }
@@ -126,9 +126,6 @@ resource "aws_db_instance" "gitaly_db" {
 - `ci-runners` - GitLab Runner service
 - `ci-jobs-api` - CI Jobs API service
 - `frontend` - Frontend application service
-- `gitaly-postgresql` - Gitaly database service
-- `container-registry-storage` - Registry storage service
-- `monitoring-prometheus` - Prometheus monitoring service
 
 ### gl_resource_type
 
@@ -147,7 +144,7 @@ resource "google_compute_global_forwarding_rule" "gitlab_lb" {
   
   labels = {
     gl_product_category      = "frontend"
-    gl_service_catalog_entry = "frontend-lb"
+    gl_service               = "frontend-lb"
     gl_resource_type         = "loadbalancer"
     gl_env_type              = "production"
   }
@@ -161,7 +158,7 @@ resource "aws_s3_bucket" "artifact_storage" {
   
   tags = {
     gl_product_category      = "ci_pipeline"
-    gl_service_catalog_entry = "ci-artifacts"
+    gl_service               = "ci-artifacts"
     gl_resource_type         = "storage"
     gl_env_type              = "production"
   }
@@ -195,7 +192,7 @@ resource "aws_instance" "dev_server" {
   
   tags = {
     gl_product_category      = "ci_pipeline"
-    gl_service_catalog_entry = "ci-test-environment"
+    gl_service               = "ci-test-environment"
     gl_resource_type         = "compute"
     gl_env_type              = "development"
   }
@@ -215,7 +212,7 @@ resource "google_sql_database_instance" "prod_db" {
   
   labels = {
     gl_product_category      = "gitaly"
-    gl_service_catalog_entry = "gitaly-postgresql"
+    gl_service               = "gitaly-postgresql"
     gl_resource_type         = "database"
     gl_env_type              = "production"
   }
@@ -306,7 +303,7 @@ To measure the success of our labeling strategy and track progress toward mature
 
 **Objective:** Achieve comprehensive cost allocation across all cloud resources
 
-**KPI:** Percentage of total cloud spend with all four required labels (`gl_product_category`, `gl_service_catalog_entry`, `gl_resource_type`, `gl_env_type`)
+**KPI:** Percentage of total cloud spend with all four required labels (`gl_product_category`, `gl_service`, `gl_resource_type`, `gl_env_type`)
 
 **Targets:**
 
@@ -322,7 +319,7 @@ To measure the success of our labeling strategy and track progress toward mature
 
 **Objective:** Minimize unallocated cloud costs that cannot be attributed to products or services
 
-**KPI:** Percentage of cloud costs without valid `gl_product_category` or `gl_service_catalog_entry` labels
+**KPI:** Percentage of cloud costs without valid `gl_product_category` or `gl_service` labels
 
 **Target:** < 5% of total monthly cloud spend
 
@@ -334,11 +331,11 @@ To measure the success of our labeling strategy and track progress toward mature
 
 **Objective:** Ensure all labeled resources map to valid service catalog entries
 
-**KPI:** Percentage of resources with `gl_service_catalog_entry` values that match active service catalog entries
+**KPI:** Percentage of resources with `gl_service` values that match active service catalog entries
 
 **Target:** 100% of labeled resources
 
-**Measurement:** Resources with validated service catalog entries / resources with `gl_service_catalog_entry` label
+**Measurement:** Resources with validated service catalog entries / resources with `gl_service` label
 
 ---
 
