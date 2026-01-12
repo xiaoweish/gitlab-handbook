@@ -32,7 +32,7 @@ Please see our [Zendesk automations workflow](../../zendesk/automations/)
 
 ## Zendesk Ticket Fields changes
 
-Please see our [Zendesk ticket fields workflow](./ticket-fields)
+Please see our Zendesk ticket fields workflow
 
 ## Zendesk Triggers changes
 
