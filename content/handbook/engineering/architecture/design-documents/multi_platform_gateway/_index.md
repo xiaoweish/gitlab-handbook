@@ -496,7 +496,7 @@ Deprecating HAProxy aligns with the strategic goal of establishing a single unif
 
 ### Auth Architecture Requirements
 
-The New Auth Stack requires Envoy Proxy as the L7 Ingress Firewall at both L1 (Cell/Deployment Unit) and L2 (Regional Request Plane) layers, acting as the policy enforcement point that delegates authorization decisions to the Secure Token Service (STS). **This design document focuses primarily on the L2 (Cell/Deployment Unit) layer deployment.**
+The New Auth Stack requires Envoy Proxy as the L7 Ingress Firewall at both L2 (Cell/Deployment Unit) and L1 (Regional Request Plane) layers, acting as the policy enforcement point that delegates authorization decisions to the Secure Token Service (STS). **This design document focuses primarily on the L2 (Cell/Deployment Unit) layer deployment.**
 
 The Auth Architecture team formally adopted Envoy (via [ADR-005](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/decisions/005_adopt_envoy.md?ref_type=heads)) for its filter-based architecture, dynamic xDS configuration, and native external authorization support. [Early sandbox experience](https://gitlab.com/groups/gitlab-org/-/epics/19363#note_2905765147) confirms zero-downtime updates, strong observability, and is suitable for their requirements.
 
