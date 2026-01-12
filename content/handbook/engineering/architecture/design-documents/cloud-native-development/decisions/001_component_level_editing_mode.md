@@ -19,15 +19,9 @@ The GitLab Runner, Workhorse, and Gitaly are all supported by GDK in this way, f
 **Third-party Services:** These services are exclusively run from binaries. PostgreSQL, ElasticSearch, and Redis are examples of third-party services.
 These services are generally not modified on a code level, and they are integrated into GDK mostly for the convenience of developers.
 
-It is worth noting that a developer is likely to work on a service and its direct dependencies, which together constitute a **component**.
-Team members are also unlikely to frequently switch between development activities on multiple services in a short period of time.
-
-Additionally, the number of active developers and the number of incoming code changes, per such component, have a high variance.
-There is a stark contrast between services, such as the HTTP Router, which have reached a mature feature-state, and actively developed services such as the [AI Gateway](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist) or the interconnected monolith.
-
 To improve the development workflow, especially the runtime of `gdk update`,
 services with a comparatively low change rate, like the GitLab Runner,
-were enabled to run from container images or binaries, instead of only being source-based services.
+were enabled to optionally run from container images or binaries, instead of only being source-based services.
 
 However, we did this iteratively, largely without adapting the GDK architecture and without involving the owners of the services.
 
