@@ -112,7 +112,6 @@ these goals because collaboration with component owners is difficult.
 
 ### Decisions
 
-
 - [002: Containerized Service Runtime](decisions/002_containerized_service_runtime.md)
 
 We propose a three-phase approach to future-proof development of the
