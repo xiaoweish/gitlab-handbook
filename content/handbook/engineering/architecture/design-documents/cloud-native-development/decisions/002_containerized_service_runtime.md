@@ -33,6 +33,8 @@ This will allow us to use a lightweight approach to ensure isolation of configur
 The decision will further ensure we harness stability and startup performance benefits, without introducing unnecessary
 complexity and potential sources of instability.
 
+Furthermore, it does not preclude us from adding a Kubernetes-based approach in future iterations.
+
 ## Alternatives
 
 We considered both, remote and local Kubernetes clusters as an alternative.
@@ -52,3 +54,8 @@ Additionally, while an SSH-based development workflow is portable across major I
 and configurations for editors like Emacs work, would require extra effort.
 
 Furthermore, concerns were raised that Kubernetes itself could become a new source of instability in this context, especially if we had to support local and remote Kubernetes clusters.
+
+### References
+
+- [Decision on going with a containerized service runtime](https://docs.google.com/document/d/1z2yufP5OTFjZ5lxiN10VRAEvbleGSXShsMKeGX7Xss4/edit?usp=sharing)
+- [Feasibility Matrix of Services](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908)
