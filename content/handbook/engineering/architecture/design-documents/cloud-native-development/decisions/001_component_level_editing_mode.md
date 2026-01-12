@@ -31,29 +31,16 @@ were enabled to run from container images or binaries, instead of only being sou
 
 However, we did this iteratively, largely without adapting the GDK architecture and without involving the owners of the services.
 
-One drawback of this approach is that [the GDK package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages),
+### Drawbacks of the current approach
+
+The current approach does not scale well in relation to the frequent addition of new services to GDK.
+This is true from an integration implementation perspective, as well as from a performance perspective.  
+
+For example, [the GDK package registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/packages),
 currently hosts MacOS native binaries for [Gitaly and other services](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#skip-compile),
-which are built within the GDK pipelines.
-
-The drawback this document is concerned with is that adding new services does not scale well, both from a performance perspective and from a maintenance perspective.
-
-First, the GDK core has no standard interface with the services it manages. Therefore, we can't delegate the integration with GDK to the teams owning a service.
-Users have no intuitive way to switch between binary-, container-, and source-based deployments consistently across all services.
-
-As an example, the default configuration in GDK today looks like this:
-
-```yaml
-gitaly:
-  skip_compile: true
-workhorse:
-  skip_compile: true
-runner:
-  install_mode: 'binary'
-```
-
-Notice how there are multiple ways to toggle the same feature, and which one to choose can only be found by looking at the options for the service you are interested in.
-
-Secondly, as it stands, we are faced with a choice whenever a new service is integrated in GDK.
+which are built within the GDK pipelines. The ownership of these jobs lies with Development Tooling and requires maintenance effort. 
+Secondly, as it stands, we are faced with a choice related to which deployment option to support, 
+whenever a new service is integrated with GDK.
 
 <table>
   <tr>
@@ -88,6 +75,21 @@ Secondly, as it stands, we are faced with a choice whenever a new service is int
 We conducted a comparison between the [different deployment modes](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084),
 as well as a [service-based feasibility analysis](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3084#note_2864373908) to identify a
 suitable approach for the hybrid development environment as well as ideal candidate components for the first iteration.
+
+Additionally, the GDK core has no standard interface with the services it manages. Therefore, we can't delegate the integration with GDK to the teams owning a service. Similarly, users have no consistent way to switch between binary-, container-, and source-based deployments across all services, due to the iterative and ad-hoc nature these services were integrated. 
+
+As an example, the default configuration in GDK today looks like this:
+
+```yaml
+gitaly:
+  skip_compile: true
+workhorse:
+  skip_compile: true
+runner:
+  install_mode: 'binary'
+```
+
+Notice how there are multiple ways to toggle the same feature, deploy a service as a precompiled binary, and which one to choose can only be found by looking at the options for the service you are interested in.
 
 ## Alternatives
 
@@ -219,7 +221,8 @@ Depending on the [outcome on the GitLab Release Platform](https://gitlab.com/git
 As noted in [the proposal for the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), 
 the upcoming (monolith) release would then have a release manifest, which would have been [propagated to CNG](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_199)
 
-By using 
+If the above mentioned proposal is delivered upon,
+a developer would indicate that they want to use the version in the release manifest.
 
 ```shell
 gdk config set gitaly.editable false
@@ -227,10 +230,8 @@ gdk switch main
 gdk reconfigure
 ```
 
-a developer would indicate that they want to use the version in the release manifest
-
 #### The relevant change is not in the Release Manifest or not yet released
 
 In the event that the satellite service in question is [not covered by the Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_203), 
 the developer will have to keep the satellite service `editable` and will not be able to use it in a containerized fashion.
-This is consistent with today's behaviour. Efforts to enable local building of CNG-like images are not planned. 
+This is consistent with today's behaviour. Efforts to enable local building of CNG-like images are not planned at the moment. 
