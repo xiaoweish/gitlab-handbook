@@ -144,18 +144,18 @@ For GitLab-developed services we intend to strongly focus on using the images pr
 Using CNG images for GitLab-developed services is a great way to dogfood the multi-arch images we already build for our customers.
 Additionally, it avoids costs associated with developing and maintaining separate container image pipelines.
 
-We have to be cognizant of some limitations at the moment, which will effect the degree to which users can make use of teh container-based Service Runtime. 
+We have to be cognizant of some limitations at the moment, which will effect the degree to which users can make use of the container-based Service Runtime.
 
 #### Only a subset of services is currently supported by CNG
 
 Some services, such as the AI Gateway are currently [not integrated with CNG](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3058#note_2838647818).
-Despite this, the longer-term goal is to consolidate our service landscape and increase adoption of CNG across the organization and this proposal might support this endavour.
+Despite this, the longer-term goal is to consolidate our service landscape and increase adoption of CNG across the organization and this proposal might support this endeavour.
 If a Component Owner would like to see their component integrated with containerized runtime support, they would need to integrate their service with CNG first.
 
 Existing components which are not integrated with CNG will not be able to benefit from running as containerized services.
 They will still be supported as source-based components in a backwards-compatible way. 
 
-I assume that the adoption of CNG will increase over time. Any necessary cross-collaboration is likely more meaningful than reinventing another image pipeline in parallel to CNG's infrastructure, both from an initial implementation and maintenance point of view.   
+I assume that the adoption of CNG will increase over time. Any necessary cross-collaboration is likely more meaningful than reinventing another image pipeline in parallel to CNG's infrastructure, both from an initial implementation and maintenance point of view.
 
 #### CNG will not provide images for all commits of a satellite service
 
@@ -183,7 +183,7 @@ developers cannot use the container-based Service Runtime.
 
 UBT and TUBE are key initiatives to unify the build process across the organization, which will enable Component Owners across the organization to build container images faster and more efficiently.
 These initiatives are still [under active development](https://gitlab.com/groups/gitlab-org/distribution/build-architecture/-/work_items/4) and it's expected that we can evaluate their use in the latter half of FY27.
-Ultimately these initiatives are expected to further drive the adoption of CNG across the organizaton, which will synergy effects with the proposed initiative. 
+Ultimately these initiatives are expected to further drive the adoption of CNG across the organization, which will have synergistic effects with the proposed initiative.
 
 ## Alternative Solutions
 
