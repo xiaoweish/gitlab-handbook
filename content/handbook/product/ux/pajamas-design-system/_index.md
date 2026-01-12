@@ -6,7 +6,7 @@ we use to build the GitLab product"
 
 The [Pajamas Design System](https://design.gitlab.com/) is GitLab’s shared foundation for designing and building the core product experience. It provides design tokens, components, patterns, and guidance that help teams create cohesive, accessible, and high-quality experiences efficiently and at scale.
 
-Pajamas supports GitLab.com, GitLab Self-Managed, and GitLab Dedicated, while also enabling consistency across the broader GitLab ecosystem through shared foundations such as tokens, patterns, and Figma libraries. The system is maintained and evolved in close partnership with contributors across GitLab.
+Pajamas supports GitLab.com, GitLab Self-Managed, and GitLab Dedicated, while also enabling consistency across the broader GitLab ecosystem through shared foundations such as tokens, patterns, and Figma libraries.
 
 The Design System team maintains and evolves the Pajamas Design System in close partnership with contributors and teams across Gitlab. 
 
