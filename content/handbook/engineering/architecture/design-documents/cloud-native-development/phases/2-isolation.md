@@ -178,7 +178,6 @@ When a service is not integrated in [the GitLab Release Platform's Release Manif
 It is assumed that, as adoption of the proposed [Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191) grows, only few edge cases will remain, where
 developers cannot use the container-based Service Runtime. 
 
-
 ### Relation to UBT / TUBE
 
 UBT and TUBE are key initiatives to unify the build process across the organization, which will enable Component Owners across the organization to build container images faster and more efficiently.
