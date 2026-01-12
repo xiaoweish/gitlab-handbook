@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/gitlab
 
 As we maintain Zendesk, when an Personal Data Requests involves the deletion of an account, we will be notified by the team member working the issue.
 
-When this occurs, you will need to delete the user's account in Zendesk. For information on doing that, please see [Deleting End-users](../docs/zendesk/end-users#deleting-an-end-user)
+When this occurs, you will need to delete the user's account in Zendesk. For information on doing that, please see Deleting End-users
 
 There is no need to "permanently delete" the user, as we have automated processes in place to do this for you.
 
