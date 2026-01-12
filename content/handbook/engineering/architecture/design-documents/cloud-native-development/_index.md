@@ -112,6 +112,8 @@ these goals because collaboration with component owners is difficult.
 
 ### Decisions
 
+- [001: Support development mode on component-level](decisions/001_component_level_editing_mode.md)
+
 We propose a three-phase approach to future-proof development of the
 GitLab application using GDK:
 
