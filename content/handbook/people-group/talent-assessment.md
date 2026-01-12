@@ -8,7 +8,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 ### Quick Start: What You Need to Know Now
 
-- [What's happening with the FY26 Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
+- [What's happening this Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
 
 - [What are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
 
@@ -50,7 +50,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [How does GitLab identify key talent?](/handbook/people-group/talent-assessment/#key-talent)
 
-- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#key-talent-and-single-points-of-failure-spof)
+- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#single-point-of-failure)
 
 - [What is succession planning and how does it work?](/handbook/people-group/talent-assessment/#succession-planning)
 
@@ -302,14 +302,14 @@ After assessing team member growth potential based on the four pillars outlined 
 
 #### Developing
 
-"Developing" growth potential generally refers to a team member who is not working at full growth potential against the roles and responsibilities outlined in their Job Family. There could be a variety of reasons for this, including:
+"Developing" growth potential means a team member is not currently showing readiness or interest in taking on significantly greater scope, complexity, or responsibility in the near term (next 12-18 months). This is often because:
 
-- They are new to their role and did not have the time to demonstrate willingness and/or ability aligned with the pillars of growth potential
-- Lack of motivation to take on new projects
-- Motivated to do what is needed in current job, not in what is required in a higher level
-- Not expressing interest or demonstrating desire to continuously learn new skills
+- They are too new to the role or company to have demonstrated sustained growth capacity
+- They have clearly communicated they are happy in their current role and don't want more responsibility
+- They are focused on deepening expertise in their current scope rather than expanding
+- They haven't demonstrated interest in or capacity for the four growth potential pillars: Adaptability, Expandability, Consistency, and Self-Awareness
 
-Please note that "developing" growth potential *does not* equate to "developing" performance, but correlates with the pillars of growth potential outlined in the "measuring growth potential" section below.
+Note: "Developing" growth potential *does not* reflect on current job performance. A team member can be "Exceeding" in performance while "Developing" in growth potential.
 
 Examples:
 
@@ -826,100 +826,65 @@ The succession planning process might vary slightly for different areas of the b
 
 ### Key Talent Criteria
 
-Key Talent makes up roughly ~10% of the population. Key Talent represents team members who have a significant impact on GitLab's present and future success. They deliver quality results that are instrumental in moving critical company initiatives forward and do so consistently in alignment with our values. These team members are often recognized as experts in their current role. Team members, at any level, can be considered Key Talent.
+Key Talent makes up roughly ~10% of the population. Key Talent represents team members who have a significant impact on GitLab's Key Talent represents approximately 10% of our workforce—team members who consistently exceed performance expectations in their current role AND demonstrate strong potential for greater scope and responsibility. They deliver measurable results that advance critical company initiatives while aligning with our values. Team members at any level can be Key Talent.
 
-Team members identified as Key Talent typically have knowledge, skills, and experience that:
+#### Characteristics of Key Talent
 
-- Substantially impacts the company’s ability to achieve significant milestones and results
-- Demonstrates consistently strong performance
-- Demonstrates growth potential; the ability and desire to assume increasingly more broad or complex responsibilities and learn new skills.
+Team members identified as Key Talent:
+
+- Consistently surpass performance expectations with valuable contributions beyond requirements
+- Substantially impact the company's ability to achieve significant milestones
+- Demonstrate growth potential and desire to assume broader or more complex responsibilities
 - Has an outsized, measurable impact on business performance
-- Has a significant impact to the operation of a critical functional area
+- Significantly impact critical functional areas
 - Has demonstrated the ability to scale with the organization
 
 ### Key Talent, Performance, and Growth Potential
 
-Team members identified as key talent must be assessed at minimum Performing and Growing (Box 4) in the [Talent Assessment process](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix).
+Key Talent should typically be assessed as "Exceeding and Growing" or higher [(Boxes 1, 2, or 3)](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix). In rare cases, "Performing and Growing" [(Box 4)](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix) may qualify with strong justification showing exceptional impact AND clear trajectory toward exceeding expectations. Box 4 should be the exception, not the norm.
 
-Although Performance and Growth Potential are a consideration in the Key Talent selection process, they are not the only criteria used to determine the designation and should not be used in isolation. It is important to look holistically at the Key Talent Criteria outlined above when determining who qualifies as Key Talent on your team.
+Team members with less than 3 months tenure ("TNTR" - Too New to Rate) cannot be considered Key Talent.
 
-"TNTR" (Too New to Rate) team members can be considered key talent but this would be an exception. In order for a "TNTR" team member to be identified as key talent they must meet the criteria above and be ramping successfully in their new role.
+**Examples of Key Talent:**
 
-We exclude team members rated "TNTR" when we calculate our Key Talent distribution across the company. E.g. Team members designated Key Talent during Calibration *divided by* Talent Assessment eligible team members (excluding TNTR) = Key Talent Distribution %
+- A Staff Engineer who consistently exceeds delivery expectations while driving architectural decisions across multiple teams, led platform improvements reducing system latency by 40%, established technical standards adopted across engineering, mentored three engineers into senior roles, and proactively solved scaling challenges.
+- An Account Executive consistently achieving 130-150% of quota while expanding deal sizes by 35% year-over-year, closed strategic reference accounts contributing to enterprise market expansion, developed a discovery methodology now used organization-wide, and mentored two junior AEs who exceeded ramp targets.
+- A Senior Manager consistently delivering above team targets while completing two director-level stretch assignments, built scalable processes improving team efficiency by 25%, and developed two direct reports who were promoted.
 
-Below are a few examples to help managers think through Key Talent designations as they relate to Performance and Growth Potential:
+**NOT Key Talent**
 
-1. A team member that has a performance assessment of "Exceeding" is not automatically indentified as Key Talent. Perhaps they are doing exceptionally well in their role, but the impact on business performance may not be significant enough to meet the definition above.
-1. A team member that is new to the role due to recent promotion and rated "TNTR" could be identified as Key Talent if they are ramping successfully in their role and have a high impact on the ability for the company to achieve results.
+- A Principal Engineer who is the only expert in a critical system but performs at "Performing" level with no demonstrated growth potential (This may signal a ‘single point of failure’ issue requiring succession planning, not Key Talent)
+- An Account Executive with deep, hard-to-replace customer relationships but performs at "Performing" level with no interest in increased scope (retention issue, not Key Talent)
+- A Manager with 10+ years and institutional knowledge but performs at "Performing" level and is content with current scope (retention strategy needed, not Key Talent)
 
-*Note: Intentionally hoarding knowledge is in direct conflict with our [transparency value](/handbook/values/#transparency) and is viewed as a performance issue as we measure performance based on alignment with our values.*
+Note: "Exceeding" performance alone doesn't automatically qualify someone as Key Talent. They must also demonstrate ability and desire for broader responsibilities, outsized business impact, and significant impact on critical functional areas.
 
-### Key Talent and Single Points of Failure (SPOF)
+### Single Point of Failure
 
-Single Points of Failure (SPOF) refers to a single person whose absence would significantly impact the ability of an area of the company to function.
+A Single Point of Failure (SPOF) is any person whose failure or absence would cause significant operational disruption, prevent critical work completion, or result in substantial knowledge loss that cannot be readily covered by others.
 
-Team members that are identified as Key Talent can also be SPOF, as the definition of SPOF overlaps with a few of the Key Talent Criteria outlined above, however, a team member who is identified as SPOF is not also Key Talent by default.
+**CRITICAL DISTINCTION:** Being a SPOF does NOT automatically make someone Key Talent. Key Talent requires surpassing performance expectations AND readiness for greater scope, not only possessing unique knowledge, relationships, or capabilities critical to operations.
 
-A few key differences between Key Talent and SPOF include: team member's performance and growth potential, risk mitigation plans, and support/development strategies.
+### Process to Determine Key Talent
 
-Four scenarios exist in the context of our Talent Assessment:
-
-- Team member identified as Key Talent
-- Team member identified as SPOF
-- Team member identified as Key Talent and SPOF
-- Team member identified as neither one
-
-To review the SPOF definition in more detail along with a few examples, please review our [Organizational Design](https://internal.gitlab.com/handbook/people-group/people-business-partners/organizational-design/) handbook page.
-
-## Process To Determine Key Talent
-
-It is important to have a holistic view of all team members when determining who meets the key talent criteria, which is why we require a certain scope when calibrating key talent and making final recommendations in the organization. There are several factors that can help determine the level at which key talent should be assessed, including things like reporting lines and span of control. As a general rule, if a people manager meets the following requirements, key talent calibrations should start at their level:
-
-- Senior Manager level or above
-- 20+ direct and indirect reports
-
-The process to determine Key Talent is as follows:
-
-1. Direct managers make initial key talent recommendations in Workday. The direct manager should include the key talent recommendation along with the Performance and Growth Potential recommendation. The [key talent criteria](/handbook/people-group/talent-assessment/#key-talent-criteria) that is met should be noted in Workday.
-1. During sub-department calibration sessions, Senior Managers+ should calibrate on the initial key talent recommendations and make adjustments as appropriate, keeping in mind both [key talent criteria](/handbook/people-group/talent-assessment/#key-talent-criteria), and number of individuals identified as key talent, as key talent makes up only ~10% of team members company-wide.
-1. The Senior Manager (if applicable), Director, Senior Directors, VP, and People Business Partner (PBP) discuss and calibrate the Key Talent nominations at the department level calibration sessions.
-1. A final proposal goes to the E-Group member who adds in their Key Talent and reviews for final approval on Division level.
+1. Direct managers make initial Key Talent recommendations in Workday during talent assessment (also indicating Performance and Growth Potential assessment and SPOF status)
+1. Leaders discuss and calibrate recommendations during divisional calibration sessions
+1. E-Group member provides final approval at the divisional level
 
 ## Organizational Value
 
-A very small portion of our business (roughly ~10% of the population) is considered to be key talent. As such, a team members' value in the organization should not be determined based on whether or not they are identified as key talent.
-
-While some team members are identified as key talent, this does not mean the rest of our team is not valued and important to our organization's success. Aligned with our [expected performance distribution](/handbook/people-group/talent-assessment), approximately 60-65% of our team are core performers (or ["performing"](/handbook/people-group/talent-assessment/#performing). Core performers are responsible for keeping things consistently moving forward. This group comprises the largest population in companies across the board for a reason and is an essential part of any organization's success.
+A team member's organizational value should not be determined solely by Key Talent designation. While Key Talent represents ~10% of our workforce, approximately 60-65% are core performers ("Performing") who keep things consistently moving forward. This group is essential to organizational success.
 
 ## Impact of Being Identified as Key Talent
 
-We want to make sure we use engagement tools to retain Key Talent. A few of our primary engagement tools are: [Learning & Development](/handbook/people-group/learning-and-development), growth opportunities and compensation.
+We use several engagement tools to retain Key Talent:
 
-- **Learning & Development:** We want to support the growth of Key Talent and their competencies, skills, and knowledge by providing them with the tools they need and the opportunities to progress their own personal and professional development goals. As a people manager it's your priority to identify [L&D opportunities](/handbook/people-group/learning-and-development) for your team.
-- **Growth Opportunities:** As a people manager, it's important to have career conversations and identify growth opportunities with your team members. For Key Talent, it's especially important to discuss their motivation and ambitions. Growth opportunities can be both horizontal and vertical. Examples of growth opportunities are: expanding the scope within a team member's current role, a lateral move to a new role, or a promotion to the next level.
-- **Compensation:** At GitLab, compensation = cash + equity + benefits. We have a [market-based approach](/handbook/total-rewards/compensation/#market-based-approach) and differentiate pay based on performance. Our Annual Compensation Review Cycle and Annual Equity Refresh program allow us to differentiate compensation based on performance and for Key Talent.
-- **Succession Planning:** As team members identified as Key Talent are critical to roles that have a high impact on the company's success, it is important that we identify successors to mitigate risk in the organization.
+- **Learning & Development:** Support Key Talent growth by providing tools and opportunities for personal and professional development.
+- **Growth Opportunities:** Discuss motivation and ambitions with Key Talent. Opportunities include expanding scope within current role, lateral moves, or promotions.
+- **Compensation:** Our market-based approach differentiates pay based on performance through Annual Compensation Review Cycle and Annual Equity Refresh programs.
+- **Succession Planning:** Identify successors for Key Talent roles to mitigate organizational risk.
 
-**Note that being considered or designated as a key talent one year, does not mean or guarantee that a team member will be considered or designated as a key talent moving forward.**
-
-## Key Talent Program
-
-Supporting Key Talent at GitLab is a critical element of business scalability and organizational development and growth. Our Key Talent are often individuals that can be looked to for mentorship and guidance by others, but it is also important that we invest in the development of this group and ensure that key knowledge is shared. A couple of key ways we can support our Key Talent is through regular discussions and the development of [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/).
-
-Below are suggestions for getting started, resources for managers, a [Key Talent Engagement Discussion template](https://docs.google.com/document/d/1ZMDkD8TE7mAcB1IUuHjNi5VeuXDbvsEsqKnGFXUqxsc/edit#heading=h.akod5o3a8i5q), and a recommended cadence.
-
-### Key Talent Engagement Discussion
-
-One way to set up a structure and regular cadence for touchpoints with our Key Talent population is through Key Talent Engagement Discussions. We recommended these discussion focus areas are: Overall Engagement, Growth/Challenge, and Support Needed. The main goals for check-ins with this group include:
-
-1. Get a pulse on overall engagement
-1. Uncover potential risks for business continuity and implement plans to mitigate
-1. Identify areas of support needed
-1. Identify opportunity for stretch projects and continued growth
-1. Use this discussion as a starting point to partner with team members to get [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) in place
-1. Leverage this data to identify key themes and potential actions across our Key Talent pool with the goal of improving engagement (leaders can work with their aligned [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) on this piece)
-
-Managers can leverage [this template](https://docs.google.com/document/d/1ZMDkD8TE7mAcB1IUuHjNi5VeuXDbvsEsqKnGFXUqxsc/edit#heading=h.akod5o3a8i5q) to help facilitate consistency in Key Talent Engagement Discussions.
+**Note: Key Talent designation in one year does not guarantee designation in subsequent years.**
 
 ### Individual Growth Plans (IGPs)
 
@@ -932,14 +897,4 @@ Key Talent Engagement Discussions can be a great starting point to start thinkin
 - Cross-functional/leadership exposure plan
 - Cross learning plan with other roles within their division
 
-### Cadence
-
-We recommend that managers perform Key Talent Engagement Discussions twice per year, roughly every 5-6 months. Discussion timing is at manager discretion, as we want to ensure these discussions are held at the most relevant and impactful time for each team member. Key Talent Engagement Discussions are more geared towards stay interview format, and should not replace ongoing informal check-ins, regular feedback, and growth discussions that happen more regularly in 1:1s.
-
-A couple of options for Key Talent Engagement Discussions that managers can consider are:
-
-1. **Before Mid-Year check-in**: Before our company-wide [Mid-Year check-ins](/handbook/people-group/talent-assessment/#mid-year-check-in). This cadence would be 1) Key Talent Engagement Discussions, 2) Mid year check-in discussion, 3) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). Touching base with Key Talent ahead of Mid-year check-ins can help provide an insightful baseline and level of insight before going into more performance-focused discussions.
-
-1. **After our [Talent Assessment cycle](/handbook/people-group/talent-assessment/#fy26-talent-assessment)**: This cadence would be 1) Self-assessment, 2) Talent Assessment performance review discussion, 3) Key Talent Engagement Discussion, 4) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). We recommend that Key Talent Engagement Discussions occur *after* Talent Assessments as opposed to before to ensure we have the most recent group of key talent calibrated and confirmed before Key Talent Engagement Discussions occur.
-
-As mentioned above, Key Talent Engagement Discussions can be done at any point during the year, it is not necessary that they are coupled with our Mid year check-in process.
+Key Talent Engagement Discussions can be done at any point during the year, it is not necessary that they are coupled with our Mid year check-in process.

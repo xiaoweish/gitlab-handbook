@@ -87,13 +87,13 @@
 /content/handbook/eba/ @jrotenberry
 
 ^[engineering]
-/content/handbook/engineering/ @sabrinafarmer
-/content/handbook/engineering/cross-functional-prioritization.md @sabrinafarmer @bill_staples
+/content/handbook/engineering/ @bill_staples
+/content/handbook/engineering/cross-functional-prioritization.md @bill_staples
 /content/handbook/engineering/developer-onboarding.md @jeromezng @timzallmann
-/content/handbook/engineering/open-source/ @rymai @sabrinafarmer @nick_vh
-/content/handbook/engineering/on-call.md @sabrinafarmer @jscarborough @marin @joshlemos @rnienaber
+/content/handbook/engineering/open-source/ @rymai @nick_vh @bill_staples
+/content/handbook/engineering/on-call.md @jscarborough @marin @joshlemos @rnienaber @bill_staples
 /content/handbook/engineering/performance.md @timzallmann
-/content/job-families/engineering/ @sabrinafarmer @dparsonage @glucchesi @carlierussell @amccrank @rallen3
+/content/job-families/engineering/ @dparsonage @glucchesi @carlierussell @amccrank @rallen3 @bill_staples
 /content/job-families/engineering/incubation/ @jeromezng @dparsonage @glucchesi @carlierussell @amccrank @rallen3
 
 ^[Eng-Architecture]
@@ -172,7 +172,7 @@
 /content/handbook/engineering/devops/create/source-code/frontend/ @andr3 @jerasmus @psjakubowska @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[Eng-Infrastructure-department]
-/content/handbook/engineering/infrastructure-platforms/ @marin @sabrinafarmer
+/content/handbook/engineering/infrastructure-platforms/ @marin @bill_staples
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/ @glopezfernandez @nhxnguyen
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/geo/ @luciezhao
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/tenant-services/ @jarv
@@ -182,17 +182,17 @@
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams
-/content/handbook/engineering/careers/matrix/infrastructure @marin @sabrinafarmer @dawsmith @amyphillips @rnienaber @mbursi
+/content/handbook/engineering/careers/matrix/infrastructure @marin @dawsmith @amyphillips @rnienaber @mbursi @bill_staples
 /content/handbook/engineering/deployments-and-releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
 /content/handbook/engineering/error-budgets/ @marin @rnienaber
-/content/handbook/engineering/infrastructure/ @marin @sabrinafarmer
+/content/handbook/engineering/infrastructure/ @marin @bill_staples
 /content/handbook/engineering/infrastructure-platforms/capacity-planning.md @andrewn @gitlab-org/scalability @marin
 /content/handbook/engineering/infrastructure/team/cloud-connector/ @pjphillips
 /content/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/ @marin @denisra @mbursi
-/content/handbook/engineering/infrastructure-platforms/emergency-change-processes.md @marin @sabrinafarmer
+/content/handbook/engineering/infrastructure-platforms/emergency-change-processes.md @marin @bill_staples
 /content/handbook/engineering/infrastructure-platforms/incident-management/ @dawsmith @rnienaber @marin @sabrams @jtoto-gtl
 /content/handbook/engineering/infrastructure/platforms/ @marin @rnienaber @amyphillips
-/content/handbook/engineering/infrastructure-platforms/service-maturity-model.md @rnienaber @marin @sabrinafarmer
+/content/handbook/engineering/infrastructure-platforms/service-maturity-model.md @rnienaber @marin @bill_staples
 /content/handbook/engineering/infrastructure/team/ @marin
 /content/handbook/engineering/infrastructure/team/dei.md @andrewn
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/ @marin @fviegas
@@ -201,10 +201,10 @@
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/switchboard.md @ashiel @marin @fviegas
 /content/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services.md @marin @fviegas @mckgl
 
-/content/handbook/engineering/monitoring/ @marin @sabrinafarmer
+/content/handbook/engineering/monitoring/ @marin @bill_staples
 /content/handbook/engineering/releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
-/content/handbook/engineering/gitlab-com/ @marin @sabrinafarmer
-/content/handbook/engineering/gitlab-com/policies/ @marin @sabrinafarmer
+/content/handbook/engineering/gitlab-com/ @marin @bill_staples
+/content/handbook/engineering/gitlab-com/policies/ @marin @bill_staples
 
 ^[Eng-Developer-Experience-department]
 /content/handbook/engineering/automation.md @rymai @marin
@@ -496,11 +496,11 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product/ai/continuity-plan.md @robin @ktesh @m_taylor @dfrhodes @tichen @tmccaslin @gitlab-com/egroup @gitlab-com/content-sites @manav-gl
 
 ^[product-dev-flow]
-/content/handbook/product-development/ @sabrinafarmer @manav-gl
-/content/handbook/product-development/how-we-work/product-development-flow/ @sabrinafarmer @timzallmann @maw @marin @fzimmer @manav-gl @jonahsterling @vkarnes
+/content/handbook/product-development/ @manav-gl @bill_staples
+/content/handbook/product-development/how-we-work/product-development-flow/ @timzallmann @maw @marin @fzimmer @manav-gl @jonahsterling @vkarnes @bill_staples
 
 [product-dev-flow required]
-/content/handbook/product-development/how-we-work/product-development-flow/_index.md @sabrinafarmer @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl @johnhope @izzychu @gweaver @vkarnes
+/content/handbook/product-development/how-we-work/product-development-flow/_index.md @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl @johnhope @izzychu @gweaver @vkarnes @bill_staples
 
 ^[Product Design]
 /content/handbook/product/ux/product-design/ @vkarnes @mvanremmerden
@@ -623,7 +623,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/support/workflows/pii_removal_requests.md @gitlab-com/support/managers @gitlab-com/gl-security/security-operations/trust-and-safety @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/support/workflows/reinstating-blocked-accounts.md @gitlab-com/support/managers @gitlab-com/gl-security/security-operations/trust-and-safety @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/support/workflows/setting_ticket_priority.md @gitlab-com/support/managers @gitlab-com/support/support-ops @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/support/workflows/team/performance_review.md @sabrinafarmer @leeeee-gtlb @lyle @jscarborough @vparsons @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/support/workflows/team/performance_review.md @leeeee-gtlb @lyle @jscarborough @vparsons @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/support/workflows/working_with_security.md @gitlab-com/support/managers @gitlab-com/gl-security @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/support/workflows/zendesk-instances.md @gitlab-com/support/managers @gitlab-com/support/support-ops @gitlab-com/egroup @gitlab-com/content-sites
 
@@ -673,8 +673,8 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/company/working-groups/ai-integration.md @timzallmann @tmccaslin @manav-gl
 /content/handbook/company/working-groups/api-vision.md @g.hickman @arturoherrero @timzallmann
 /content/handbook/company/working-groups/clickhouse-datastore.md @sgoldstein @nhxnguyen @nicolewilliams
-/content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @sabrinafarmer @manav-gl
-/content/handbook/company/working-groups/demo-test-data.md @grantyoung @poffey21 @sabrinafarmer @marin
+/content/handbook/company/working-groups/cross-functional-prioritization.md @vkarnes @manav-gl @bill_staples
+/content/handbook/company/working-groups/demo-test-data.md @grantyoung @poffey21 @marin @bill_staples
 /content/handbook/company/working-groups/disaster-recovery.md @mjwood @glopezfernandez
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
 /content/handbook/company/working-groups/multi-large.md @marin @mbursi
@@ -722,19 +722,19 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ## This section is for SOX related documents.
 [SOX-Documents]
-/content/handbook/engineering/gitlab-com/policies/teleport/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/gitlab-com/policies/teleport/ @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 
 ## Please do not add or remove documents from the Controlled Documents section without checking with Security Governance. The Controlled Documents program is only for documents that are in-scope for Security Compliance's external audits. You can contact Security Governance in the #sec-assurance Slack channel.
 [Controlled-Documents]
 /content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @james.shen @mnarayan-gl @ccurato @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/backup/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
 /content/handbook/engineering/gitlab-com/policies/disaster-recovery/ @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
-/content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @gitlab-com/egroup @gitlab-com/content-sites @glopezfernandez
-/content/handbook/engineering/infrastructure-platforms/service-level-agreement/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/infrastructure-platforms/service-level-agreement/ @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/engineering/infrastructure/production/_index.md @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
+/content/handbook/engineering/infrastructure/production/architecture/ @marin @gitlab-com/egroup @gitlab-com/content-sites @bill_staples
 /content/handbook/legal/gitlab-code-of-business-conduct-and-ethics.md @robin @ktesh @m_taylor @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/acceptable-use-policy.md @boconnor @bill_staples @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/people-group/offboarding/offboarding_standards.md @boconnor @gitlab-com/egroup @gitlab-com/content-sites
