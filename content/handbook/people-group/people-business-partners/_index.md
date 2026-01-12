@@ -26,8 +26,8 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 | Marcy Tavano  | CPO (People Group) |
 | Devin Miller | CIO (Information Security), CFO (Finance), CLO (Legal and Corporate Affairs) |
 | Danielle Weiskopf  | CTO (Customer Support, Infrastructure, Quality) |
-| Jess Durbin       | Engineering - Core Development, Expansion |
-| Giuliana Lucchesi | CPMO (Product & Marketing), CISO (Security) |
+| Giuliana Lucchesi | CPMO (Product), CISO (Security) |
+| Jess Durbin       | Marketing (Marketing Operations & Analytics, Developer Relations & Strategy, Growth Marketing, Regional Marketing, Digital Marketing, Product Marketing, Corporate Communications) |
 | Liz Kerr | Security - Product Security, Security Assurance, Corporate Security, Security Operations |
 | Brandi McDonald | CRO (Sales) |
 | Lauren Tepper     | Sales - AMER, Public Sector, Global Digital, Field Operations  |

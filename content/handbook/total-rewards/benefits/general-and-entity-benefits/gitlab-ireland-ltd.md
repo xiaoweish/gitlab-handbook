@@ -314,10 +314,10 @@ Extended support for new parents.
 <details markdown="1">
 <summary>Leave Entitlement</summary>
 
-- 7 weeks leave in child's first 2 years  
+- 9 weeks leave in child's first 2 years  
 - Can be taken consecutively or separately  
 - State Parent's Benefit available (subject to PRSI)  
-- GitLab salary top-up applies
+- GitLab salary top-up applies if taken within the first 16 weeks of GitLab's Parental Leave
 
 </details>  
 

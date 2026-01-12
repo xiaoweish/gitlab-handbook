@@ -24,7 +24,7 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA |Laura Fagan (VP, Regional Marketing)<br>Özer Dondurmacioǧlu (VP, Product Marketing)<br>Andy Ramirez (VP, Growth Marketing) |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) & [Marketing](/handbook/marketing/) |**Sara Jamieson**<br>Staff EBA (interim)| Manav Khurana (CPMO)|
+| [Product](/handbook/product/) & [Marketing](/handbook/marketing/) |**Sara Jamieson**<br>Sr EBA (interim)| Manav Khurana (CPMO)|
 | [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA | Fabian Zimmer (Sr. Director, Product Management)<br> Jonah Sterling (Chief Design Officer) |
 | [Product](/handbook/product/) | **Liz Costello**<br>EBA | Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|

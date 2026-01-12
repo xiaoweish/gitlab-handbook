@@ -126,6 +126,8 @@ See the [general information about how to set up an on-call rotation](_index.md#
 
 Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up a new Tier 2 rotation.
 
+Rotations in the process of being created and onboarded can be viewed in the [On Call Rotation Onboarding board](https://gitlab.com/groups/gitlab-com/-/boards/9981508?label_name%5B%5D=On%20Call%20Rotation).
+
 ## When does Tier 2 get paged?
 
 ### Tier 1 EOC or IM requests
