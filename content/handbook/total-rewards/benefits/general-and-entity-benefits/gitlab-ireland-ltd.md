@@ -487,3 +487,7 @@ For any questions, reach out to our support teams:
 - **NFP Ireland Pension Support**: employeebenefits@nfpireland.ie | +353 1 210 0210
 - **VHI Corporate Line**: 056 777 5800
 - **Company Stamp Requests**: See 'Company Stamp Ireland' in People Connect 1 Password
+
+## Gender Pay Gap Reporting
+
+[2025 pay gap report](https://drive.google.com/file/d/1eDA3sZ4Zz6qPQT3l8uuvRAlia4i-BV36/view)
