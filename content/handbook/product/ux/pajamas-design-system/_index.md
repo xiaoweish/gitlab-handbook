@@ -108,34 +108,3 @@ commits to completing one Vue.js component per release within gitlab-ui, includi
 correct functionality and styling. The Product Designers in each stage group
 will collaborate with the PM and Frontend Engineering Manager to determine
 which component and how to prioritize.
-
-## How do we measure success?
-
-There are two avenues of success in relation to a design system: adoption and
-goal achievement. Providing metrics for both adoption and goal achievement provides
-the organization with a tangible way to measure the overall success of a design
-system over time.
-
-### Adoption
-
-The value of a design system is only fully realized when the organization ships
-product that uses its parts. A commitment to adopt is essential to ensuring that
-the design system achieves the goals highlighted in this document.
-
-To measure adoption, we:
-
-- Track the status of individual components.
-- TBD
-
-### Goal Achievement
-
-As design system adoption increases, we are able to measure the success of our
-goals, which can be evaluated regularly at major adoption milestones (0%, 25%,
-50%, 75%, 100%).
-
-- The UX team sends surveys to Product Designers and Front-End Engineers to gather
-data related to the time they spend building unique components.
-- We pull reports to determine the number of `UI polish` and
-[`Deferred UX`](https://docs.gitlab.com/development/labels/#technical-debt-and-deferred-ux)
-issues to track trends over time. A reduction in overall issues affirms consistency
-throughout the product.
