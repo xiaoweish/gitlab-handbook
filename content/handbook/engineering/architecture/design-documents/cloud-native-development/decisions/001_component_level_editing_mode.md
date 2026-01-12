@@ -180,8 +180,9 @@ At the same time, this model will encourage teams to contribute to the respectiv
 Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
 The rationale here is similar, teams know their services better than us.
 
-Lastly, streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
+Additionally, consolidating streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
 instead of simply relying on the default values of GDK.
+It will also encourage developers to see the monolith and it's satellite services as decoupled components rather than a [distributed monolith](https://www.gremlin.com/blog/is-your-microservice-a-distributed-monolith).
 
 ### Use Cases
 
