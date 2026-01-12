@@ -146,7 +146,7 @@ To ensure efficient code reviews and maintainer approvals, all contributions mus
 
 - Review [breaking changes and deprecation guidelines](https://docs.gitlab.com/ee/development/deprecation_guidelines/) before implementing breaking changes
 - Follow [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html)
-- Ensure [AppSec review](/handbook/engineering/devops/package/#appSec-review-process) for security-sensitive changes
+- Ensure [AppSec review](/handbook/security/product-security/application-security/appsec-reviews/) for security-sensitive changes
 
 ### Developer Workflow and Contribution Process
 
@@ -228,12 +228,7 @@ The entire team is notified through a group mention (`@gitlab-org/ci-cd/package-
 
 #### Response Time SLOs
 
-The Package team commits to the following First Response Time (FRT) SLOs based on severity:
-
-- **Severity 1**: 12 hours
-- **Severity 2**: 24 hours
-- **Severity 3**: 36 hours (default for dedicated RFH issues)
-- **Severity 4**: 48 hours
+The Package team commits to following First Response Time (FRT) SLOs based on [timelines]( https://gitlab.com/gitlab-com/request-for-help#responsiveness-guidelines) in the request-for-help handbook page.
 
 These SLOs represent the time to provide an initial response, not necessarily a complete resolution.
 
