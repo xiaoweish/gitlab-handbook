@@ -175,9 +175,9 @@ channel.
 
 ### When do I need to have my MR merged in order for it to be included in the monthly release?
 
-**Target deadline: 16 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
+**Target due date for including MRs in the release: 16 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
 
-For the most current deadline, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery-release-information?orgId=1), which shows:
+For the most current due date, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery-release-information?orgId=1), which shows:
 
 * The upcoming monthly release due date (when the release candidate and stable branches are created)
 * Current status (open/closed for new features)
