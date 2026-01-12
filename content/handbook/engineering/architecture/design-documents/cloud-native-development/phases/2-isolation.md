@@ -128,78 +128,95 @@ While the Docker Service Runtime is the defined goal of the first iteration, our
 Future iterations of GDK could support a subset of the service configuration of Runway and map this to Docker or Kubernetes concepts
 resulting in a Runway-supporting Service Runtime.
 
-#### Container Images
+### Container Images
 
-As production-parity is out of scope, viable container images can come from a variety of sources.
+As production-parity is out of scope, viable container images can theoretically come from a variety of sources.
 
 > [!note]
 > These images are not development-optimized. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles), they are artifacts intended to be owned by the Component Owner.
 
 1. Ideally, CNG images would be great candidates for being used in a cloud-enabled GDK.
-   However, due to current limitations, outlined below, this strategy has to be supplemented by alternative sources for container images.
 2. A subset of satellite services, such as the GitLab Runner, are readily available in the form of a [container image](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).
 3. Third-party services, such as PostgreSQL or NGINX, have officially backed and maintained container images readily available for newer releases.
-4. As a fallback, container images can be built on the hardware of the developers.
 
-##### CNG Container Images
+For GitLab-developed services we intend to strongly focus on using the images provided by CNG.
 
-Using CNG images is a great way to dogfood the multi-arch images we already build for our customers.
+Using CNG images for GitLab-developed services is a great way to dogfood the multi-arch images we already build for our customers.
 Additionally, it avoids costs associated with developing and maintaining separate container image pipelines.
 
-On the other hand, we have to be cognizant of the following limitations at the moment:
+We have to be cognizant of some limitations at the moment, which will effect the degree to which users can make use of teh container-based Service Runtime. 
 
-1. Only a subset of services is **currently** supported by CNG.
-2. For the subset of supported services, builds are triggered by the monolith repository for specific versions.
-3. The only guaranteed version to be available is built daily by nightly build pipelines of all services supported by CNG.
+#### Only a subset of services is currently supported by CNG
+
+Some services, such as the AI Gateway are currently [not integrated with CNG](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3058#note_2838647818).
+Despite this, the longer-term goal is to consolidate our service landscape and increase adoption of CNG across the organization and this proposal might support this endavour.
+If a Component Owner would like to see their component integrated with containerized runtime support, they would need to integrate their service with CNG first.
+
+Existing components which are not integrated with CNG will not be able to benefit from running as containerized services.
+They will still be supported as source-based components in a backwards-compatible way. 
+
+I assume that the adoption of CNG will increase over time. Any necessary cross-collaboration is likely more meaningful than reinventing another image pipeline in parallel to CNG's infrastructure, both from an initial implementation and maintenance point of view.   
+
+#### CNG will not provide images for all commits of a satellite service
+
+Because building images for every commit on all our services would simply be cost-prohibitive, CNG builds 
+only certain versions of satellite services.
+
+For some components, such as the [GitLab Registry](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/gdk.example.yml?ref_type=heads#L527), the GDK currently allows users to configure a specific version to be used. 
+
+In general, this version can currently be an arbitrary git reference - even commits not associated with any tag. 
+While we would still support this use-case, **the user will not be able to benefit from containerized services**.
+
+For other components, such as the GitLab HTTP Router, the GDK does not support the version to be directly configured by the user.
+Instead, it is read from specific file, similar to the [version files mentioned in the GitLab Release Platform design document](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_193).
+
+When a service is integrated in [the GitLab Release Platform's Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), the manifest availiable in the working copy of the monolith's repository can be used instead of the currently used version file. 
+
+When a service is not integrated in [the GitLab Release Platform's Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), we will not [not be able to retrieve the CNG image](https://docs.google.com/document/d/12TZ_z6f_h1dIf8REeUqamfKBzqyIrU7FABtwajyx4uA/edit?usp=sharing).
+**In this case, the user will not be able to benefit from containerized services.**
+
+It is assumed that, as adoption of the proposed [Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191) grows, only few edge cases will remain, where
+developers cannot use the container-based Service Runtime. 
 
 
-This means that images are generally only available for the versions of a satellite service that have been part of a release, not for arbitrary commit references in a satellite service.
+### Relation to UBT / TUBE
 
-Alternatively, the images from the [CNG Nightly Builds](https://gitlab.com/gitlab-org/build/CNG/-/pipeline_schedules) can be used,
-providing a sensible default for users to whom the version of a service they use is not important.
-
-##### Images provided by Service Repository
-
-A minority of services, such as the [GitLab Runner](https://gitlab.com/gitlab-org/gitlab-runner/container_registry), provide working container images with useful tags out of the box.
-For these services, commit references or tags would just yield a relevant container image.
-
-##### Locally built images as fallback
-
-If neither the team owning a service nor Release and Deploy (through [CNG](https://gitlab.com/gitlab-org/build/CNG)) can provide a specific image for what the user has configured, an image must be built locally.
-The goal is to minimize local builds and the risk of Development Tooling owning the "recipes" for building the container images, as per the [Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles).
-
-#### UBT / TUBE
-
-UBT and TUBE are key initiatives to unify the build process across the organization, which will enable Component Owners across the organization to build container images.
-These initiatives are still under actively development and it's expected that we can evaluate their use in the latter half of FY27.
-
-#### A note on Architecture-specific images
-
-In principle, it has to be considered that multi-arch images would be the best case.
-
-MacOS hardware runs on arm64, while some team members and members of the community will likely have the need for amd64 images.
-Even so, amd64 container images can currently be used through [Rosetta](https://podman-desktop.io/docs/podman/rosetta) on Mac hardware, which is supported by all major tools used to create and run containers on MacOS.
-
-> [!note]
-> There's the risk that the [planned phase-out of Rosetta in MacOS 28](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment/) will impact containerization tools. However, it is worth noting that even before Rosetta was available, these tools were working using QEMU's emulation layer. A performance degradation for containers on MacOS can be expected.
-
-CNG seems to currently build multi-arch images successfully.
+UBT and TUBE are key initiatives to unify the build process across the organization, which will enable Component Owners across the organization to build container images faster and more efficiently.
+These initiatives are still [under active development](https://gitlab.com/groups/gitlab-org/distribution/build-architecture/-/work_items/4) and it's expected that we can evaluate their use in the latter half of FY27.
+Ultimately these initiatives are expected to further drive the adoption of CNG across the organizaton, which will synergy effects with the proposed initiative. 
 
 ## Alternative Solutions
 
-For a detailed discussion of alternative solutions, please refer to the [decision record related to containerized components](../decisions/002_containerized_production_mode).
+We considered both, remote and local Kubernetes clusters as an alternative, but ultimately [decided against it](https://docs.google.com/document/d/1z2yufP5OTFjZ5lxiN10VRAEvbleGSXShsMKeGX7Xss4/edit?usp=sharing)
+
+This seemed like a promising approach initially, because of the organizations desire to focus on CNG and because there are tools like [DevSpace](https://devspace.sh)
+and [Tilt](https://tilt.dev), which we were hoping to use to craft a cloud-native Development Environment.
+
+However, there are some conceptual issues related to managing a Kubernetes cluster from within GDK.
+
+Providing only the option to use remote Kubernetes clusters is likely not inclusive of community members since most lack access to hosted infrastructure.
+
+While team members could obtain budget approval, community support requires local Kubernetes options like MiniKube.
+This, in turn, would either require manual setup by developers, increasing contribution friction, or adding maintenance overhead to GDK by providing automated management of a local Kubernetes cluster.
+
+Furthermore, concerns were raised that Kubernetes itself could become a new source of instability in this context, especially if we had to support local and remote Kubernetes clusters.
 
 > [!note]
 > There are [architectural proposals](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16581) underway which could change the variables on the long run. It is worth noting that this proposal enables us to implement a Service Runner deploying services on a local Kubernetes cluster, should the need therefor arise.
 
 We have also considered using the new container runtime of MacOS briefly.
 However, as this is still a relatively new feature with likely instabilities and missing features, we discarded this option for the moment.
-As it does not provide a Docker API-compatible interface, it would require us to implement a separate Service Runner just for MacOS.
-In the future, we could revisit this option.
+
+As it does not provide a Docker API-compatible interface, it would require a seperate implementation just for MacOS, ultimately defying the point of providing isolation from the host operating system. 
 
 ## Rollout Plan
 
-We intend to migrate a few components to the new Service Runner.
+We intend to migrate a few components to the new Service Runner, while essentially leaving GDK's default configuration unchanged.
+
+As there exists a [service gap](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/3058#note_2838647818) between CNG and GDK,
+we intend to start with an often-used service already integrated with CNG. 
+The GitLab Runner and the GitLab Registry would provide for suitable candidates.  
+
 This would allow us to demonstrate value early on in the process and provide valuable examples to guide component-owning teams in the integration of new services, as migrations will follow a self-service approach.
 We also intend to use tasks to implement new features for existing services to nudge teams into migrating existing services to the new runner.
-Furthermore, once sufficient documentation is available, we intend to enforce integration of new services through the enw self-service approach, while offering support when needed.
+Furthermore, once sufficient documentation is available, we intend to enforce integration of new services through the new self-service approach, while offering support when needed.
