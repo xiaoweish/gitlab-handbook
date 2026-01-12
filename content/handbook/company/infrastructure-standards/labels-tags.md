@@ -72,7 +72,7 @@ resource "aws_s3_bucket" "container_registry" {
 
 ### gl_service_catalog_entry
 
-**Purpose:** Links resources to entries in the GitLab service catalog, establishing clear ownership and operational responsibility for cost allocation and incident management.
+**Purpose:** Links resources to entries in the [service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml), establishing clear ownership and operational responsibility for cost allocation and incident management.
 
 **FinOps Foundation Reference:** Supports [organizational grouping and metadata strategy](https://www.finops.org/framework/capabilities/allocation/#definition) by connecting cloud resources to service ownership structures, enabling accurate showback and chargeback to responsible teams.
 
@@ -121,7 +121,7 @@ resource "aws_db_instance" "gitaly_db" {
 }
 ```
 
-**Example Values (please consult the service catalog):**
+**Example Values (please consult the [service catalog](https://gitlab.com/gitlab-com/runbooks/-/blob/master/services/service-catalog.yml)):**
 
 - `ci-runners` - GitLab Runner service
 - `ci-jobs-api` - CI Jobs API service
