@@ -7,8 +7,6 @@ description: "This Hands-On Guide walks you through using GitLab Duo Agentic Cha
 
 The goal of this workshop is to give you a look into all of the features the GitLab AI team is delivering, called GitLab Duo Agent Platform. We put a big emphasis on trying to help all contributors throughout the entire Software Delivery Life Cycle (SDLC) and not just developers on their coding tasks.
 
-**Note:** Most of these features in this workshop are in the [beta or experimental phase](https://docs.gitlab.com/ee/policy/experiment-beta-support.html#experiment), which means they may be prone to outages as the development team is actively working on enhancing them. Check out our [documentation here](https://docs.gitlab.com/user/gitlab_duo/feature_summary/#beta-and-experimental-features) to see each feature's Maturity level.
-
 > Estimated time to complete: 20 minutes
 
 ## Task A. Create a Project
