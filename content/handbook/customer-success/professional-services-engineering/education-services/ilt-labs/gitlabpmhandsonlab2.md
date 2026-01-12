@@ -33,9 +33,9 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 1. On the groups page, click on the **Awesome Inc** subgroup. Inside the subgroup, click **Software**.
 
-1. In the left pane of the **Software** group landing page, click **Plan > Epics**.
+1. In the left pane of the **Software** group landing page, click **Plan > Work Items**.
 
-1. Click on the **New epic** button.
+1. Click on the **New work item** button.
 
 1. On the *New Epic* page, enter `Feature Category: Retirement Planning` in the **Title (required)** field. Having a descriptive title helps make it clear what issues and sub-epics should be associated with the epic.
 
@@ -73,9 +73,9 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 ## Task C: Create a child epic
 
-1. You will now create a new child epic to link to the parent epic. Navigate to your Epics page by clicking on **Plan > Epics** on the left pane.
+1. You will now create a new child epic to link to the parent epic. Navigate to your Epics page by clicking on **Plan > Work Items** on the left pane.
 
-1. Click the **New epic** button in the top right corner.
+1. Click the **New work item** button in the top right corner.
 
 1. In the title section, type in `Investment Tracking`.
 
@@ -89,11 +89,11 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 1. Leave all other fields as they are, and click **Create epic**.
 
-1. Return to the Software group's full list of epics by clicking **Epics** in the breadcrumbs at the top of the page.
+1. Return to the Software group's full list of epics by clicking **Work items** in the breadcrumbs at the top of the page.
 
 1. Click into the **Feature Category: Retirement Planning** epic.
 
-1. You will now designate the **Investment Tracking** epic as a child of the **Retirement Planning** epic. In the **Child items** tab, select the **Add** drop-down menu, and click **Existing epic**.
+1. You will now designate the **Investment Tracking** epic as a child of the **Retirement Planning** epic. In the **Child items** tab, select the **Add** drop-down menu, and click **Existing task**.
 
     > You can also use this menu to create a child epic from scratch.
 
@@ -101,7 +101,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
     > The `&` symbol lets you refer to epics by their unique epic ID rather than their name. This is useful for when you have a large number of epics with similar names.
 
-1. Click **Add Epic** to link **Investment Tracking** as a child epic to the **Retirement Planning** parent epic.
+1. Click **Add** to link **Investment Tracking** as a child epic to the **Retirement Planning** parent epic.
 
 ## Task D. Set milestones to represent product goals
 

@@ -43,7 +43,7 @@ Approval rules define how many approvals a merge request must receive before it 
 
 ## Task B. Create a merge request
 
-1. In your **Family Budget Calculator** project, click **Issues** in the left pane.
+1. In your **Family Budget Calculator** project, click **Work items** in the left pane.
 
 1. Click into your **Third-party financial services integration** issue.
 
