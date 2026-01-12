@@ -4,94 +4,47 @@ description: "The goal of Pajamas is to be the single source of truth for the ro
 we use to build the GitLab product"
 ---
 
-## What is the Pajamas Design System?
+The [Pajamas Design System](https://design.gitlab.com/) is GitLab’s shared foundation for designing and building the core product experience. It provides design tokens, components, patterns, and guidance that help teams create cohesive, accessible, and high-quality experiences efficiently and at scale.
 
-Located at [design.gitlab.com](https://design.gitlab.com/), the goal of Pajamas
-is to be the single source of truth for the robust library of UI components that
-we use to build the GitLab product, including usage and implementation guidelines.
+Pajamas supports GitLab.com, GitLab Self-Managed, and GitLab Dedicated, while also enabling consistency across the broader GitLab ecosystem through shared foundations such as tokens, patterns, and Figma libraries. The system is maintained and evolved in close partnership with contributors across GitLab.
 
-As a fully implemented design system, Pajamas includes:
+The Design System team maintains and evolves the Pajamas Design System in close partnership with contributors and teams across Gitlab. 
 
-- **UX/Design Philosophy:** GitLab has strong foundational principles by which
-we work, and Pajamas reflects those values&mdash;helping to tell the story of
-how we build products and translating "our way of working" to the outside world.
-- **Contribution Guidelines:** We clearly outline how anyone can contribute to
-GitLab through issue creation/discussions, component documentation, designs,
-and/or code.
-- **Component Documentation:** Every component includes guidelines for Interaction
-(how it works), Visual (how it looks), and Usage (how you should use it).
-- **Page Layouts:** We clearly document page layout options and our grid implementation.
-- **Content Guidelines:** We provide voice and tone guidance for our UI that
-aligns with GitLab's brand standards.
-- **Accessibility Guidelines:** As a company, GitLab strongly believes that
-everyone should be able to contribute. That means we must always consider how to
-design and code in an adaptive way to support our users, regardless of their abilities.
-- **Developer Resources:** Our components include live code snippets and developer
-documentation for our Vue.js based front end.
-- **Designer Resources:** We provide tools to make designing for GitLab easier&mdash;for
-example, our Sketch pattern library.
+## Operating principles
 
-## Why is Pajamas important?
+The Design System team operates with a strong focus on collaboration, contribution, and delivery. The following principles guide how we work with product teams while continuing to invest in the strategic evolution and health of the system, including visual quality, technical debt, and tooling improvements. 
 
-Pajamas enables anyone to contribute towards GitLab. It allows Product, Engineering,
-UX Design, and Contributors to work together more seamlessly and improve our product faster.
+Our system and strategy work is informed by what we learn through service delivery and is scoped to ensure we can meet our commitments.
 
-**It's efficient.**
+1. **Speedy decision making:** We actively guide discussions toward decisions and resolution and stay with them to the end. We shape proposals quickly, identify what is needed, and give clear next steps — all within our service commitments. For complex work, we break decisions into smaller pieces so everyone can keep moving.
+2. **Service-first mindset:** We prioritize unblocking product teams. When teams need something, our default is “how do we help them move forward?”. We work with teams to find solutions that enable progress, even if they're not perfect yet.
+3. **Scoped for delivery:** We scope work so it can ship and then improve through iteration rather than waiting for a perfect solution, while maintaining our standards for accessibility, visual quality, performance, and code quality.
+4. **Shared ownership model:** We partner with product teams on the implementation with shared responsibilities and ownership.
+5. **Proactive connection:** We identify common needs and emerging themes from across product teams to prioritize system work based on what would unblock the most teams.
 
-- Product Designers can spend more time solving problems and less time designing
-(and redesigning) UI components. Components can be reused, making design efforts
-scalable and ensuring our UI stays [DRY](https://deviq.com/principles/dont-repeat-yourself).
-- Engineers can reference design documentation that enables them to easily eliminate
-inconsistencies between design and code without assistance from a Product Designer.
-- Engineers can find coding and development guidelines which will enable them to
-write better code and conform to set practices more efficiently.
-- Product Managers can quickly propose solutions that follow documented usability
-guidelines.
+## Service commitments
 
-**It creates a cohesive product.**
+When engaging with product teams on Pajamas-related work, the Design System team operates with the following service commitments:
 
-- GitLab Teams can make fast, continuous feature additions within their iterative
-groups, while still maintaining consistency with other product areas.
-- GitLab Users can get up to speed more quickly on new features, because they
-don't need to spend time learning how to interact with inconsistent UI patterns.
-- Product Designers can feel more confident that their designs are visually
-appealing, consistent, and on brand.
-- It enables Marketing and UX to create consistent experiences across GitLab
-through a shared visual language.
+- **48-hour response**: Every request receives an initial response within 48 hours.
+- **One-week path forward:** Within one week, teams receive clear direction on how their problem will be addressed.
+- **Two-week decisions:** Decisions are time-boxed to a maximum of two weeks. If something is complex, it is intentionally broken into phases.
+- **Transparent communication:** If the Design System team cannot help within these timeframes, we explain why and provides alternative paths forward.
 
-**It helps GitLab communicate.**
+## Collaboration guidelines
 
-- We can more quickly envision and align on the details of how a proposed solution
-might be implemented.
-- It proves to our customers and Contributors that we have a deep commitment to
-improving the experience of our UI.
-- It improves alignment between departments through shared principles and personas.
+Pajamas is effective only through collaboration between the Design System team and product teams. The design system provides stable foundations; product teams apply those foundations to solve real user problems. Quality and coherence emerge from this partnership, not from a single owner.
 
-## Who can contribute?
+### Ownership and quality expectations
 
-Everyone can contribute! Pajamas is a living system, meaning it continually evolves
-to support new UI components and also deprecate outdated components. For this
-evolution to be scalable, we encourage everyone to [contribute](https://design.gitlab.com/get-started/contributing/)
-ideas, designs, code, and bug reports.
+UI quality depends on clear roles and mutual accountability.
+- The Design System team provides accessible, tested, and documented foundations, along with guidance on appropriate usage.
+- Product teams are responsible for applying those foundations thoughtfully and ensuring the resulting experience is cohesive, usable, and high quality within their domain.
 
-External contributions can be particularly valuable, because GitLab Contributors
-have experiences and insights we may not have considered.
+When building together or contributing back:
+- Product teams bring the use case, context, and initial solution.
+- The Design System team brings system knowledge, refinement, and integration.
+- Both parties work together to make the result usable by others.
+- Neither party should carry the majority of the work alone.
 
-We have specific rules around [design review](/handbook/product/ux/pajamas-design-system/design-review/).
-
-## When do we add a new component to Pajamas?
-
-Not every component used in the GitLab product must be codified as part of the
-design system, because sometimes we create components that are relevant for only
-a specific use case in a distinct product area.
-
-To learn more about when to add a new component to Pajamas, read our [component lifecycle documentation](https://design.gitlab.com/get-started/lifecycle/#determining-whether-a-component-should-be-included-in-pajamas).
-
-## What is the component development lifecycle?
-
-The goal of this process is to make it easy to: submit new designs (including
-documentation), propose changes to existing designs, and translate component
-designs into built components.
-
-To learn more about the stages of the component lifecycle, read our [component lifecycle documentation](https://design.gitlab.com/get-started/lifecycle/).
-
+This model allows the system to scale while staying grounded in real product needs.
