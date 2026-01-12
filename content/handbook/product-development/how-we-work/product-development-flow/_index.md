@@ -387,8 +387,8 @@ In addition to the [experiment details](https://docs.gitlab.com/policy/developme
 - Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments),
   if needed.
 
-All experimental features that [meet the review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review)
-must [initiate Production Readiness Review](/handbook/engineering/infrastructure/production/readiness/#process)
+All experimental features that [meet the review criteria](/handbook/engineering/infrastructure-platforms/production/readiness.md#criteria-for-starting-a-production-readiness-review)
+must [initiate Production Readiness Review](/handbook/engineering/infrastructure-platforms/production/readiness.md#process)
 and complete the [experiment section in the readiness template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#experiment).
 
 ### Beta features
@@ -415,16 +415,16 @@ In addition to the [beta details](https://docs.gitlab.com/policy/development_sta
 - Be promoted in the user interface through [discovery moments](https://design.gitlab.com/usability/feature-management/#discovery-moments),
   if needed.
 
-All beta features that [meet the review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review)
+All beta features that [meet the review criteria](/handbook/engineering/infrastructure-platforms/production/readiness.md#criteria-for-starting-a-production-readiness-review)
 must complete all sections up to and including the [beta section in the readiness template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#beta)
-by following the [Production Readiness Review process](/handbook/engineering/infrastructure/production/readiness/#process).
+by following the [Production Readiness Review process](/handbook/engineering/infrastructure-platforms/production/readiness.md#process).
 
 ### Publicly available features
 
 Publicly available features must:
 
-1. Meet the [review criteria](/handbook/engineering/infrastructure/production/readiness/#criteria-for-starting-a-production-readiness-review).
-1. Complete the [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness/).
+1. Meet the [review criteria](/handbook/engineering/infrastructure-platforms/production/readiness.md#criteria-for-starting-a-production-readiness-review).
+1. Complete the [Production Readiness Review](/handbook/engineering/infrastructure-platforms/production/readiness.md).
 1. Complete all sections up to and including the [General availability section in the readiness template](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/.gitlab/issue_templates/production_readiness.md#general-availability).
 1. TODO: [DRI needed] Terms and conditions (or other agreements and legal) added or linked here.
 1. TODO: [DRI needed] Telemetry requirements added or linked to here.

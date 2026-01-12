@@ -65,9 +65,9 @@ While not necessary for the interview, the following links will help you to unde
 
 - [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 - [Change Management](/handbook/engineering/infrastructure-platforms/change-management/)
-- [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
+- [Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/)
 - [Infrastructure Runbooks](https://gitlab.com/gitlab-com/runbooks)
-- [Production Readiness](/handbook/engineering/infrastructure/production/readiness/)
+- [Production Readiness](/handbook/engineering/infrastructure-platforms/production/readiness.md)
 - [Open and closed incidents for GitLab.com](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=updated_desc&state=all&label_name%5B%5D=incident&first_page_size=20)
 
 To help you understand more about the team you are interviewing with, we share information about your interviewer (including their GitLab profile) ahead of each team interview via Guide.

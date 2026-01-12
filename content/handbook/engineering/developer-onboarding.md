@@ -40,7 +40,7 @@ All issues should be filed on GitLab.com.
 
 For everything related to infrastructure, check out the
 [Infrastructure handbook](/handbook/engineering/infrastructure/).
-In particular [production architecture](/handbook/engineering/infrastructure/production/architecture/) might be useful for onboarding.
+In particular [production architecture](/handbook/engineering/infrastructure-platforms/production/architecture/) might be useful for onboarding.
 
 If you need a VPS for any reason, it's probably easiest to set one up at DigitalOcean. Ask another developer for access.
 

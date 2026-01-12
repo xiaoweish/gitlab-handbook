@@ -99,7 +99,7 @@ For any staging or production(-esque) infrastructure services that are customer 
 
 Most environments are typically created in the [config-mgmt project](https://gitlab.com/gitlab-com/gl-infra/config-mgmt) using the [Create a new environment](https://gitlab.com/gitlab-com/gl-infra/config-mgmt/#creating-a-new-environment) instructions.
 
-You can learn more about GitLab.com SaaS on the [Production Architecture](/handbook/engineering/infrastructure/production/architecture/) handbook page.
+You can learn more about GitLab.com SaaS on the [Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/) handbook page.
 
 Any projects with [yellow or green](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels) data usually are better suited for self management using [Group Projects](#groupteam-aws-account-or-gcp-project-non-production) using [Infrastructure Standards](/handbook/infrastructure-standards) guidelines.
 
