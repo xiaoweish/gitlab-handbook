@@ -336,6 +336,14 @@ Log into Bereave via [Okta](https://gitlab.okta.com/app/UserHome).
 </details>
 
 <details markdown="1">
+<summary>Resources</summary>
+
+- Launch Webinar Recordings: [People Managers](https://drive.google.com/file/d/1lulxxqhnfgUFXcSpKhgqHpbiCaKpnBLO/view?usp=sharing) | [All Team Members](https://drive.google.com/file/d/1zfntybez1wodG-2h7a6lqWwC6O6T6gWT/view?usp=sharing)
+- [Bereave FAQs](https://docs.google.com/document/d/1kdud9Z6GpamFcufdhKCPHzVuNHTuo3t71yUmODg79LA/edit?usp=sharing)
+
+</details>
+
+<details markdown="1">
 <summary>Contact Details</summary>
 
 For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.
