@@ -95,16 +95,3 @@ designs into built components.
 
 To learn more about the stages of the component lifecycle, read our [component lifecycle documentation](https://design.gitlab.com/get-started/lifecycle/).
 
-## Beautifying the GitLab UI
-
-A design system is only valuable if it's used consistently throughout the product
-it supports. Because Pajamas is a new design system, we have to catch up the
-existing product to using "single source of truth" Pajamas components.
-
-To ramp up implementation, we commit to ensuring that:
-
-- Building New Components: Starting in the 11.11 milestone, each stage group
-commits to completing one Vue.js component per release within gitlab-ui, including
-correct functionality and styling. The Product Designers in each stage group
-will collaborate with the PM and Frontend Engineering Manager to determine
-which component and how to prioritize.
