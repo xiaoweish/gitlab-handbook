@@ -15,25 +15,24 @@ This page details processes and general guidelines specific to the Executive Bus
 | [Engineering](/handbook/engineering/) | **Liki Simonot**<br>Sr EBA | Marin Jankovski (Sr. Director of Infrastructure)<br>Tim Zallmann (VP of Engineering, Core Development)<br>Michael Wildpaner (VP Engineering) |
 | [Engineering](/handbook/engineering/) | **Kyra Wright**<br>EBA | Johnny Scarborough (VP of Support)<br>Michelle Gill (Director of Engineering, DevOps)<br>Nitin Singhal (VP Data Eng & Monitization) |
 | Enterprise Technology & AI | **Christina Lettire**<br>Sr EBA  | Manu Narayan (CIO)<br>Amie Bright (VP, Data) |
-| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  James Shen (Interim CFO) |
+| [Finance](/handbook/finance/) | **Darci Tadich**<br>Staff EBA |  Jessica Ross (CFO) |
 | [Finance](/handbook/finance/) | **Sarah Hobbs**<br>Sr EBA | Simon Mundy (Chief Accounting Officer)<br>Julie Malloy (VP Accounting Operations)<br>Danielle Ritter (VP of Internal Audit) |
-| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | Jim Gladen (VP of Tax )<br>Yao Chew (VP of Investor Relations) |
+| [Finance](/handbook/finance/) | **Anita Mall**<br>Sr EBA | James Shen (VP of FP&A)<br>Jim Gladen (VP of Tax )<br>Yao Chew (VP of Investor Relations) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Sharlene Seemungal**<br>Staff EBA  | Robin Schulman (CLO and Head of Corporate Affairs) |
 | [Legal & Corporate Affairs](/handbook/legal/) | **Victoria Hutson**<br> EBA | Craig Patrick (Chief of Staff, CLO & Head of Corporate Affairs) <br> Matt Taylor (VP of Legal, Commercial)<br>Rashmi Chachra (VP of Legal - Corporate & Compliance)<br>Stacy Cline (Sr. Director of ESG)|
 | [Legal & Corporate Affairs](/handbook/legal/)  | **Amanda Wells**<br>EBA  | Eliran Mesika (VP of Corporate Development)<br>Emily Plotkin (Sr. Director of Legal, Employment)<br>Lynsey Sayers (VP of Legal, Privacy & IP)<br>Dan Hodes (Sr. Director of Legal, Risk Management and Dispute Resolution)<br> Sam Rizzo (Sr. Director of Public Policy) |
 | [Marketing](/handbook/marketing/)| **Linsea O'Shea**<br>Sr EBA |Laura Fagan (VP, Regional Marketing)<br>Özer Dondurmacioǧlu (VP, Product Marketing)<br>Andy Ramirez (VP, Growth Marketing) |
 | [Marketing](/handbook/marketing/)| **Jazmin Cox**<br>Sr EBA | Emilio Salvador (VP of Developer Relations & Growth)<br>Lisa Boughner (VP of Corporate Communications)<br>Christine Lee (VP of Marketing Ops & Analytics) |
 | [People](/handbook/people-group/) | **Annette Ramirez**<br> Sr EBA | Rob Allen (CPO)<br>Karen Iacobucci (VP of People Operations and Technology)<br> Allia McCrank (VP of Total Rewards)<br> Sherida McMullan (VP of Diversity, Inclusion and Belonging) |
-| [Product](/handbook/product/) & [Marketing](/handbook/marketing/) | **Lisette Kok**<br>Sr EBA| Manav Khurana (CPMO)|
-| [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA | Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
-| [Product](/handbook/product/) | **Liz Costello**<br>EBA | Fabian Zimmer (Sr. Director, Product Management) |
-| [Product](/handbook/product/) | **Sara Jamieson**<br>Sr EBA (interim)| Jonah Sterling (Chief Design Officer) |
+| [Product](/handbook/product/) & [Marketing](/handbook/marketing/) |**Sara Jamieson**<br>Sr EBA (interim)| Manav Khurana (CPMO)|
+| [Product](/handbook/product/) | **Lindsey Beyl**<br>Sr EBA | Fabian Zimmer (Sr. Director, Product Management)<br> Jonah Sterling (Chief Design Officer) |
+| [Product](/handbook/product/) | **Liz Costello**<br>EBA | Omer Azaria (VP, Product for Security & Compliance)<br>Sarah Waldner (Sr. Director, Product Management) |
 | [Sales](/handbook/sales/) | **Missy Keasler**<br>Staff EBA | Ian Steward (CRO) - effective 2025-05-05|
 | [Sales](/handbook/sales/) | **Becky Piccone**<br>Sr EBA | Jonathan Fullam (VP of Global Solutions Architecture)<br> Jean-Baptiste Larramendy (VP of Sales Development) |
 | [Sales](/handbook/sales/) | **Lauren Traylor**<br>Sr EBA | Sherrod Patching (VP of CSMS)<br>Allie Marconi (VP of Online Sales and Self Service) |
 | [Sales](/handbook/sales/) | **Janice Parker**<br> EBA | Craig Nielsen (VP of APJ Sales) |
 | [Sales](/handbook/sales/) | **Kiran Gill**<br>Sr EBA | Dave Hayward (VP Revenue, Strategy & Operations)<br>Alex Picker (VP, Global Ecosystems) |
-| [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP of AMER Sales) |
+| [Sales](/handbook/sales/) | **Victoria Reinhardt**<br>Sr EBA | Bob Stevens (VP, AMER Sales)<br>Michael Rooney (VP, Global New Business) |
 | [Sales](/handbook/sales/) | **Oana Migeon**<br>EBA | Duncan Greenwood (VP of Enterprise Sales) |
 | [Security](/handbook/security/) | **Marisa Carlson**<br>Staff EBA  | Josh Lemos (CISO) |
 | [Security](/handbook/security/) | **Destiny Jenkins**<br> EBA  | Julie Davila (VP of Product Security) <br> Jorge Lopez (VP of Security Operations)  |

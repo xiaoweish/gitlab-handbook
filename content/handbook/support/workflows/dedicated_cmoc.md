@@ -8,7 +8,7 @@ description: "Describes the role and responsibilities for the GitLab Dedicated C
 
 The GitLab Dedicated Communications Manager on Call (GDCMOC) is an async role with the purpose of keeping GitLab Dedicated customers up-to-date about their environments. It involves liaising with Dedicated infrastructure team members on Slack or GitLab issues, and then relaying the information to the customer. 
 
-The GDCMOC rotation currently uses the GitLab.com CMOC rotation to determine who is oncall. When you go oncall as a GitLab.com CMOC, you will also be the GDCMOC. The [Communications Lead](/handbook/engineering/infrastructure/incident-management/roles/communications-lead) is currently staffed by CMOC and GDCMOC, with plans to evolve this structure in the future.
+The GDCMOC rotation currently uses the GitLab.com CMOC rotation to determine who is oncall. When you go oncall as a GitLab.com CMOC, you will also be the GDCMOC. The [Communications Lead](/handbook/engineering/infrastructure-platforms/incident-management/roles/communications-lead) is currently staffed by CMOC and GDCMOC, with plans to evolve this structure in the future.
 
 ## Guidelines for the Role
 
@@ -25,6 +25,7 @@ The GDCMOC role involves two types of customer communication, each serving a dif
 - Requires creating a notification using pre-approved templates in [Switchboard](dedicated_switchboard.md)
 - Notifications are sent to the **[Operational Email Addresses](https://docs.gitlab.com/administration/dedicated/tenant_overview/#contact-information)** list of the tenant and Switchboard Users with email notifications enabled
 - This mode of communication replaces the previous manual process of creating individual support tickets for each tenant, to provide scalable and compliant customer communication during incidents. [See STM#6768](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6768)
+- Watch an [internal demo](https://www.youtube.com/watch?v=e2ZRD8csjow) of this feature using the GitLab Unfiltered YouTube account
 - → Follow [Sending Notifications using Switchboard](#sending-notifications-using-switchboard)
 
 **Mode Two: Contact Request using Zendesk**

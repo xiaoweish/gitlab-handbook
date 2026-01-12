@@ -267,7 +267,7 @@ There is a guide about [developing application limits](https://docs.gitlab.com/d
 
 ##### When implementing application limits
 
-See [Rate Limiting::Managing Limits](/handbook/engineering/infrastructure/rate-limiting/managing-limits/).
+See [Rate Limiting::Managing Limits](/handbook/engineering/infrastructure-platforms/rate-limiting/managing-limits/).
 
 #### Managing data lifecycle and growth
 
@@ -316,12 +316,14 @@ See the [Cross-Functional Prioritization page](/handbook/product/product-process
 
 {{% include "includes/engineering/engineering-allocations.md" %}}
 
-{{% include "includes/engineering/feature-change-locks.md" %}}
-
 Please also note the corresponding [Engineering handbook section](/handbook/engineering/development/principles/#prioritizing-technical-decisions) about the relative importance and prioritization of availability, security, and feature velocity. To ensure we're providing an appropriate focus on security, data loss, and availability, PMs should consider:
 
 - **tracking the appropriate labels for each prioritization category**: Use a standing item to discuss these issues with an engineering manager and ensure you understand the impact of related issues in your area before planning a release.
 - **optimizing for quality once a merge request is ready for review**: This means ensuring that Engineering has sufficient time to meet our [definition of done](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done) - including a [high-quality code review](/handbook/engineering/workflow/code-review/) - without cutting corners to get something into production.
+
+##### Feature Change Locks (FCLs)
+
+A feature change lock shifts a team's focus to reliability work for a timeboxed duration following high severity incidents. When an FCL is enacted, it has potential of impacting existing priorities. The FCL process is driven by engineering. See the detailed process in the [engineering page](/handbook/engineering/#feature-change-locks)
 
 #### Prioritization sessions
 
@@ -491,7 +493,7 @@ Other resources PMs can consult to identify and prioritize Infradev issues inclu
 - The weekly triage report emailed to PMs [now includes infradev items](https://gitlab.com/gitlab-org/quality/triage-ops/-/issues/661) to prevent missing SLOs.
 - [Largest Contentful Paint](/handbook/engineering/development/performance-indicators/#largest-contentful-paint-lcp) metrics to monitor application performance.
 
-While not required, PMs are encouraged to listen in on [Incident Management](/handbook/engineering/infrastructure/incident-management/#incident-management) calls for incidents related to their product areas to 1) build empathy with the SRE team by gaining insight into how they handle incidents 2) gain a better sense of the impact of the incident to their customer base, and 3) identify improvements to their product areas, whether technical or feature-related, that could have prevented the incident. PMs are not expected to be in the decision-making path on actions taken to resolve the incident. They are there to listen and learn rather than attempting to decide/influence the course of resolution. After incidents involving their product area, PMs are also encouraged to engage in the [Incident Review](/handbook/engineering/infrastructure-platforms/incident-review/), including attendance at the [Sync Incident Review](/handbook/engineering/infrastructure-platforms/incident-review/) call if their incident is scheduled. PMs can periodically review incidents via the [Production Incident Board](https://gitlab.com/gitlab-com/gl-infra/production/-/boards/1717012?label_name%5B%5D=incident)
+While not required, PMs are encouraged to listen in on [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/#incident-management) calls for incidents related to their product areas to 1) build empathy with the SRE team by gaining insight into how they handle incidents 2) gain a better sense of the impact of the incident to their customer base, and 3) identify improvements to their product areas, whether technical or feature-related, that could have prevented the incident. PMs are not expected to be in the decision-making path on actions taken to resolve the incident. They are there to listen and learn rather than attempting to decide/influence the course of resolution. After incidents involving their product area, PMs are also encouraged to engage in the [Incident Review](/handbook/engineering/infrastructure-platforms/incident-review/), including attendance at the [Sync Incident Review](/handbook/engineering/infrastructure-platforms/incident-review/) call if their incident is scheduled. PMs can periodically review incidents via the [Production Incident Board](https://gitlab.com/gitlab-com/gl-infra/production/-/boards/1717012?label_name%5B%5D=incident)
 
 #### Enterprise Customer Needs
 
@@ -1196,7 +1198,7 @@ to this paragraph for the person picking this up to follow
 
 You may want to interview a specific account because they are exhibiting atypical usage patterns or behaviors. In this case, [request Support to contact GitLab.com user(s) on your behalf](../../support/internal-support/#contacting-users-about-gitlab-incidents-or-changes).
 
-If it is the weekend, and the contact request is urgent as a result of an action that might affect a users' usage of GitLab, [page the CMOC](/handbook/engineering/infrastructure/incident-management/#how-to-engage-response-teams)
+If it is the weekend, and the contact request is urgent as a result of an action that might affect a users' usage of GitLab, [page the CMOC](/handbook/engineering/infrastructure-platforms/incident-management/#how-to-engage-response-teams)
 
 ### Assessing opportunities
 
@@ -1262,7 +1264,7 @@ new features that we release, and help them to adopt all our own features.
 
 ### USAT+ Responder Outreach
 
-Twice a year, we reach out to [User Satisfaction (USAT+)](/handbook/product/ux/performance-indicators/usat) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
+Twice a year, we reach out to [User Satisfaction (USAT+)](/handbook/product/ux/performance-indicators/usat-plus/) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
 
 When we speak to users directly during this workflow, we must be mindful of [Product Legal guidance](/handbook/product/product-processes/product-safe-guidance/) and the [SAFE framework](/handbook/legal/safe-framework/), just as we would be with any other documentation or communication within Product.
 

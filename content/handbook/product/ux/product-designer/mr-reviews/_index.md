@@ -183,7 +183,7 @@ Some MRs require additional setup:
 **After review**:
 
 - [Keep yourself as a reviewer](https://docs.gitlab.com/development/code_review/#dogfooding-the-reviewers-feature) and [submit the review with a summary comment](https://docs.gitlab.com/user/project/merge_requests/reviews/#submit-a-review), with the appropriate review status selected. For example, if changes are required, select `Request changes`.
-- Create follow-up issues for any outstanding UX concerns that deviate from the Minimal Valuable Change (MVC), labeling them as `Deferred UX` (details on [UX labels](/handbook/product/ux/#ux-labels)).
+- Create follow-up issues for any outstanding UX concerns that deviate from the Minimal Valuable Change (MVC), labeling them as `Deferred UX` (details on [UX labels](/handbook/product/ux/operations/#ux-labels)).
 
 **Follow-up with authors**:
 

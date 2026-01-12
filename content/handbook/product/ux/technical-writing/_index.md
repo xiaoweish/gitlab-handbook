@@ -138,10 +138,13 @@ Use the following searches to track completed style-related issues:
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
-To learn more about translation and internationalization at GitLab, visit the Import and Integrate direction page and Manage stage Category Direction page on [Internationalization](https://about.gitlab.com/direction/foundations/import_and_integrate/internationalization/).
-For a step-by-step guide to translation contributions, read [Translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
+To learn more about translation and internationalization at GitLab, see
+[internationalization](/handbook/marketing/localization/category_internationalization/).
+For a step-by-step guide to translation contributions, see [translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
 
-The [docs.gitlab.com](https://docs.gitlab.com/) site is not included in the community efforts to internationalize GitLab. Discussion on translating documentation into other languages is included in [this issue](https://gitlab.com/gitlab-org/gitlab/-/issues/15471#note_214823504).
+The [docs.gitlab.com](https://docs.gitlab.com/) site is available in English and Japanese.
+To learn more about the localization process, see
+[product documentation localization](/handbook/marketing/localization/tech_docs_localization/).
 
 ## Assignments
 
@@ -391,8 +394,9 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 19.2| July 2026 | TBD | TBD | {{< member-by-name "Achilleas Pipinellis" >}} |
-| 19.1| June 2026 | TBD | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
+| 19.3| August 2026 | TBD | TBD | {{< member-by-name "Fiona Neill" >}} | 
+| 19.2| July 2026 | TBD | {{< member-by-name "Fiona Neill" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
+| 19.1| June 2026 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
 | 19.0| May 2026 | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
 | 18.11| April 2026 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
 | 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |

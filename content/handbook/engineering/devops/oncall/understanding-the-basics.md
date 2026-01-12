@@ -59,4 +59,4 @@ The Tier 2 on-call program involves you and your teammates as Tier 2 engineers, 
 
 - [Your First Shift](/handbook/engineering/devops/oncall/your-first-shift) — Prepare for your first on-call rotation
 - [Communication and Culture](/handbook/engineering/devops/oncall/communication-and-culture) — Learn how we communicate during incidents
-- [On Call Processes and Policies](/handbook/engineering/infrastructure/incident-management/on-call/) — Learn about Tier 2 specific responsibilities
+- [On Call Processes and Policies](/handbook/engineering/infrastructure-platforms/incident-management/on-call/) — Learn about Tier 2 specific responsibilities

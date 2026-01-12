@@ -18,7 +18,7 @@ For personal data collected under this Privacy Policy, the controller will be th
 
 If you are employed by a Professional Employment Organization ("PEO(s)"), your personal data may be processed according to both this Privacy Policy and any separate privacy policies published by your PEO as your Employer of Record.
 
-GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc, its affiliate entities and its subsidiaries participate in group-wide Information Technology ("IT") systems in order to harmonize GitLab's IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize the People Group processes within the company, GitLab Inc. in the U.S. is responsible for these systems.
+GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc., its affiliate entities and its subsidiaries participate in group-wide Information Technology ("IT") systems in order to harmonize GitLab's IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize the People Group processes within the company, GitLab Inc. in the U.S. is responsible for these systems.
 
 ## Applicability of Other GitLab Privacy Policies
 
@@ -28,11 +28,11 @@ Additionally, some of our third-party products and services may have separate pr
 
 ## Third-Party Services
 
-In some cases, you may provide personal data to third-parties that GitLab works with or that provide services to GitLab. This includes those parties or systems identified in the [Tech Stack Applications](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
+In some cases, you may provide personal data to third-parties that GitLab works with or that provide services to GitLab. This includes those parties or systems identified in the [Tech Stack Applications](https://helplab.gitlab.systems/esc?id=gitlab_cmdb_applications).
 
 The Tech Stack is updated periodically to ensure accurate, up-to-date disclosures of Team Member and customer third-party applications used at GitLab. This particular Privacy Policy applies to those applications identified as relating to Team Member applications, provided such applications are not provided by entities legally designated as independent Controllers of your data (e.g., Modern Health).
 
-The use of some third-party websites and applications may be governed by separate terms of use and privacy policies which are not under our control and are not subject to this Privacy Policy. Please contact such third-parties for questions regarding their privacy practices, as well as if you would like to have them correct, delete, port, or provide access to your personal data. Please understand that there are exceptions to rights surrounding personal data relating to employment. For example, third-parties may be required to maintain certain employment information by law.
+The use of some third-party websites and applications may be governed by separate terms of use and privacy policies which are not under our control and are not subject to this Privacy Policy. Please contact such third-parties for questions regarding their privacy practices, as well as if you would like to have them correct, delete, port, or provide access to your personal data. Please understand that there are exceptions to rights surrounding personal data relating to employment. For example, third-parties may be required to maintain certain employment information by law (e.g., E-Trade).
 
 ## What is Personal Data?
 
@@ -73,7 +73,7 @@ GitLab, either directly or through our service providers, will collect and maint
 - **Communications data**, such as emails, meeting agendas, voicemails, video conference recordings, calendar events, work schedules, access requests, and other communications created, stored or transmitted for professional or job-related purposes using our networks, applications, devices, or communications equipment.
 - **Operational data**, such as survey responses, engagement metrics, accommodation requests, headcount, and turnover metrics.
 - **Employment qualifications**, such as employment history, employment agreements, job titles, resumes, language capabilities, professional certifications, job applications, interview notes, references, background checks, training records, identity verification, work permits, and government identification numbers.
-- **Performance and Team Member relations data**, such as performance reviews, performance metrics, project contributions, investigation details, improvement plans, promotion documents, claims documentation, growth plans, meeting minutes, grievances, investigation records, disciplinary records, interview notes, and other personnel records.
+- **Performance and Team Member relations data**, such as performance reviews, performance metrics, project contributions, improvement plans, promotion documents, claims documentation, growth plans, meeting minutes, grievances, investigation records, disciplinary records, and other personnel records.
 - **Payroll and benefits data**, such as salary, bonuses, stock plan compensation, compensation benchmarking, bank details, sick or family leave, paid time off, retirement plans, insurance policies, benefits enrollment, benefits selections, beneficiary selections, and taxpayer information.
 - **Regulatory compliance data**, such as policy acknowledgements, insider status, mandatory training records, equal opportunity metrics, and other information required for us to comply with laws.
 - **Workplace safety data**, such as criminal records (*where allowed by local law*), requests for assistance, phishing or malware investigations, and other security related claims.
@@ -97,7 +97,7 @@ The following table outlines the categories of personal data we may obtain from 
 
 ## How Do We Collect Information Regarding Your Family or Other Third-Parties?
 
-As noted above, you may be required to provide us personal data regarding your dependents and other family members so that we may administer team member benefits and contact your next-of-kin in the case of an emergency. Before you provide such third-party personal data to us, you must first inform these third-parties of any such data which you intend to provide us and the processing to be carried out by us. If these third-parties want to know more information about why their data is being shared with us, please direct them to this Privacy Policy or provide them with our contact information at [dpo@gitlab.com](mailto:dpo@gitlab.com).
+As noted above, you may be required to provide us personal data regarding your dependents and other family members so that we may administer Team Member benefits and contact your next-of-kin in the case of an emergency. Before you provide such third-party personal data to us, you must first inform these third-parties of any such data which you intend to provide us and the processing to be carried out by us. If these third-parties want to know more information about why their data is being shared with us, please direct them to this Privacy Policy or provide them with our contact information at [dpo@gitlab.com](mailto:dpo@gitlab.com).
 
 ## How Do We Process and Use Your Personal Data?
 
@@ -175,9 +175,9 @@ When we transfer your personal data from the European Economic Area, United King
    4. Republic of Korea (Commission Decision 2022/254)
    5. United Kingdom (Commission Decision 2021/1772)
 2. Standard Contractual Clauses (Art. 46.2 GDPR), meaning European Commission-approved model contracts that allow transfers to countries without an adequacy decision (e.g., the United States, Australia, Singapore), including:
-   1. Module 1 (Controller-to-Controller) for transfers between GitLab affiliate entities and to third parties who act as independent controllers
-   2. Module 2 (Controller-to-Processor) for transfers between GitLab affiliate entities and to service providers who process data on our behalf
-3. United Kingdom International Data Transfer Agreement, meaning an approved amending agreement to the European Standard Contractual Clauses that allows for United Kingdom based transfers to countries without an adequacy decision (e.g., the United States, Australia, Singapore)
+   1. Module 1 (Controller-to-Controller) for transfers between GitLab affiliate entities and to third parties who act as independent controllers; and
+   2. Module 2 (Controller-to-Processor) for transfers between GitLab affiliate entities and to service providers who process data on our behalf.
+3. United Kingdom International Data Transfer Agreement, meaning an approved amending agreement to the European Standard Contractual Clauses that allows for United Kingdom based transfers to countries without an adequacy decision (e.g., the United States, Australia, Singapore).
 
 Furthermore, GitLab will ensure that additional measures or safeguards are in place to protect your personal data as required by applicable data protection laws. We maintain records of our international transfers, including specific transfer mechanisms used for different types of personal data. Upon request, we can provide more detailed information about the specific protections we've used for particular personal data transfers.
 
@@ -233,7 +233,7 @@ We are committed to protecting the security of the personal data collected, and 
 
 ### Access to Personal Data We Collect
 
-To the extent access is required by applicable law, you can request access to the personal data that we hold about you. There are two separate processes to obtain access to your personal data. If you are an active GitLab team member you can access your personnel documents via self-service in Workday (and the various payroll systems as applicable). For additional assistance on obtaining your personnel file GitLab team members should reach out through [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). Former team members can email people-operations@gitlab.com to request their personnel file. You can review the types of personal data contained in a Personnel File [here](/handbook/legal/record-retention-policy/#team-member-personnel-file-retention-policy). If you want to review personal data beyond what is included in a Personnel File, please submit a Data Access Request [form](https://forms.gle/8LVd1jseHoxCD47o9). If you want to correct your personal data, please make necessary changes directly in Workday.
+To the extent access is allowed by applicable law, you can request access to the personal data that we hold about you. There are two separate processes to obtain access to your personal data. If you are an active GitLab Team Member you can access your personnel documents via self-service in Workday (and the various payroll systems as applicable). For additional assistance on obtaining your personnel file GitLab team members should reach out through [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). Former team members can email people-operations@gitlab.com to request their personnel file. You can review the types of personal data contained in a Personnel File [here](/handbook/legal/record-retention-policy/#team-member-personnel-file-retention-policy). If you want to review personal data beyond what is included in a Personnel File, please submit a Data Access Request [form](https://forms.gle/8LVd1jseHoxCD47o9).
 
 When requesting access to your personal data, please note that we may request specific information from you to enable us to confirm your identity and right to access, as well as to search for and provide you with the personal data that we hold about you.
 
@@ -295,7 +295,7 @@ For information on how to submit a complaint, please visit the relevant authorit
 
 ### Team Pages or Recordings
 
-Despite GitLab being public by default, Team Members can opt-out of most public exposure, as long as there is no requirement within their job description to be public-facing. For example, on the [team page](https://about.gitlab.com/company/team/), Team Members can remove themselves from the page, they can modify the content that is available, or they can use their initials or an alias instead of their name. To enable an asynchronous working environment, we aim to record the majority of meetings at GitLab and post many of them on [GitLab Unfiltered](https://www.youtube.com/c/GitLabUnfiltered/videos). Thus, the only way to limit unwanted exposure from these videos is to have the camera turned off and an alias or initials added to the Zoom profile, and even then, you may still be identifiable through your voice and alias. If a Zoom call is being recorded, there will be a recording icon in the top left hand corner of the screen. For any GitLab live streams through YouTube, a team member can watch and comment through YouTube instead of through the internal video link.
+Despite GitLab being public by default, Team Members can opt-out of most public exposure, as long as there is no requirement within their job description to be public-facing. For example, on the [team page](https://about.gitlab.com/company/team/), Team Members can remove themselves from the page, they can modify the content that is available, or they can use their initials or an alias instead of their name. To enable an asynchronous working environment, we aim to record the majority of meetings at GitLab and post many of them on [GitLab Unfiltered](https://www.youtube.com/c/GitLabUnfiltered/videos). Thus, the only way to limit unwanted exposure from these videos is to have the camera turned off and an alias or initials added to the Zoom profile, and even then, you may still be identifiable through your voice and alias. If a Zoom call is being recorded, there will be a recording icon in the top left hand corner of the screen. For any GitLab live streams through YouTube, a Team Member can watch and comment through YouTube instead of through the internal video link.
 
 ### Other Inquiries or Concerns
 

@@ -30,7 +30,7 @@ You will access your GitLab installation using SSH. As a part of this class, you
 1. Use your assigned IP address and SSH key file to log in to the server that will host your GitLab Omnibus install:
 
     ```bash
-    ssh -i <keyfile_name> root@<vm_ip_address>
+    ssh -i <keyfile_name> student-user@<vm_ip_address>
     ```
 
     > If you encounter an error like: WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!, you may need to reset your SSH known hosts. To do this, run the command `ssh-keygen -R <vm_ip_address>`.
@@ -45,7 +45,7 @@ You will access your GitLab installation using SSH. As a part of this class, you
 
 The `kubectl` command line tool is one of the main ways you will check and verify the status of your GitLab instance. In this section, we will explore the different ways we can see the status of a GitLab instance.
 
-1. On your instance, run the command `sudo kubectl get pods`. You will see an output similar to below:
+1. On your instance, run the command `kubectl get pods`. You will see an output similar to below:
 
     ```bash
         NAME                                              READY   STATUS      RESTARTS        AGE

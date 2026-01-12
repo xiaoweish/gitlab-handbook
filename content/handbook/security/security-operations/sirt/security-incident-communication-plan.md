@@ -35,7 +35,7 @@ For Support or Infrastructure managed incidents where external communication gui
 
 ### 👷 Infrastructure incident response
 
-For Infrastructure incidents, please follow the [infrastructure incident management and communication process](/handbook/engineering/infrastructure/incident-management/#communication).
+For Infrastructure incidents, please follow the [infrastructure incident management and communication process](/handbook/engineering/infrastructure-platforms/incident-management/#communication).
 
 ## Defining the scope/severity of an incident
 

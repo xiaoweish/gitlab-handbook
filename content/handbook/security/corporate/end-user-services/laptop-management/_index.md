@@ -8,6 +8,14 @@ The EUS team oversees all laptop procurement and management. While certain aspec
 
 At GitLab, we use centralized laptop management for company issued devices. If you are in possession of a company issued device, the details below apply to you. However, not all endpoint management technologies GitLab deploys will be required for all devices. Some technologies may be specific to the hardware platform or operating system.
 
+We order laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
+
+**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
+
+**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
+
+> **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
+
 ## Laptop Specs
 
 GitLab approves and supports the use of [Linux](../onboarding101/linux-onboarding101/) and macOS for team member laptops. To keep GitLab IT Support efficient, Windows is not supported as a laptop OS.
@@ -17,14 +25,6 @@ Further information on GitLab authorized operating systems, versions, and except
 Apple hardware is the recommended choice for GitLab team members. Team members may select a Dell Linux laptop if they are familiar with Linux and are capable of self-support.
 
 ### Apple Hardware
-
-We order Apple laptops in bulk through our global vendors to ensure on time and consistent delivery experiences for all team members.
-
-**We work through existing inventory before ordering new releases** This means the newest model will not be immediately available when announced. There is no set timeline for when new models will be in stock - it will vary by region depending on the pace of new hires and device refreshes in each area.
-
-**Laptop configurations vary by regional inventory availability.** For example, some regions may have 2024 models in Space Gray while others have 2025 models in Silver.
-
-> **Note**: In most cases, we will prioritize new hire laptop orders over refreshes. Refreshes may be delayed, depending on stock availability.
 
 Our standard laptop offerings include:
 
@@ -82,15 +82,5 @@ In addition to specific hardware requirements, we also employ various policies a
 ### Backblaze
 
 [Backblaze](https://www.backblaze.com/) is a tool that might be deployed to backup data on your company owned device in the event of a security or legal hold/investigation and only following a request of the Legal and People Ops teams, subject to local data, privacy and employment laws.
-
-### Apple IDs
-
-Laptops should be configured with security in mind.
-
-We require the use of an @gitlab.com Apple ID that is separate from any personal Apple IDs you may have. Some of these reasons include:
-
-* Backups, keychains and documents are all considered sensitive information, and should not be stored in personal services.
-* 2FA for remote lock, wipe, or account resets are common methods of account compromises, and ensuring the use of GitLab.com email addresses also ensures we are in control of that aspect of multi-factor authentication.
-* Keeping a strong separation between work and personal accounts will help prevent the accidental leak of information from one to the other, in either direction.
 
 Defense in depth, in part, means you make a best effort to be secure at each layer. To read through more instructions, please refer to [security best practices](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/) when configuring your new laptop.

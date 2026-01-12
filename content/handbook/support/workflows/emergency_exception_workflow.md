@@ -64,6 +64,12 @@ Following is a sample list of problems a customer might submit to GitLab Support
 - **Not Emergency**: The customer has a disaster recovery failover exercise planned for next month in order to meet regulatory requirements.
 - **Reasoning**:  Not executing a planned disaster recovery failover exercise will create immediate compliance problems for a customer's business and may even result in fines. If timelines are very short, this qualifies for an emergency. Otherwise, with customer agreement this situation may be treated as a normal support ticket with priority set to 'high' as it is still important to restore the secondary site quickly for business continuity purposes.
 
+#### GitLab Geo secondary site is unhealthy, but replicating slowly
+
+- **Emergency**: See the ["not replicating" case](#gitlab-geo-secondary-site-is-not-replicating), or if replication lag is not decreasing at a reasonable rate.
+- **Not Emergency**: [Replication is lagging](https://docs.gitlab.com/administration/geo/replication/troubleshooting/common/#check-the-health-of-the-geo-sites) but progressing at a reasonable rate towards a healthy state. For example, after a large amount of data was added to the Primary, and the Secondary's networking bandwidth can't be increased.
+- **Reasoning**: Replication _performance_ can be low for many different reasons, some of which are [out of scope reasons](https://about.gitlab.com/support/statement-of-support/#configuration-of-deployment-environments). The duration of an investigation should be in a sensible relation to the amount of speed-up that can be expected.
+
 #### Access tokens or SSH keys on the instance stopped working
 
 - **Emergency**:  all access tokens or SSH keys on the instance stopped working

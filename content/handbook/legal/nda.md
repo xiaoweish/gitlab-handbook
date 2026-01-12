@@ -27,6 +27,8 @@ For a non-standard NDA, open a [Legal Request](/handbook/legal/customer-negotiat
 
 The process above is only related to NDAs with customers. If a team member is engaging a new vendor or third party, GitLab's mNDA **must** be executed with them first before sharing any type of confidential information.
 
+**Note:** All confidential information shared with third parties must be reviewed and approved by Security Risk and Privacy teams prior to disclosure. This review ensures the data types and sharing methods comply with GitLab's security and data protection requirements. For authorized data sharing guidance, refer to [GitLab's Safe Framework Handbook.](/handbook/legal/safe-framework/)
+
 To initiate an NDA request with a vendor or third-party:
 
 1. Log into Zip via Okta.

@@ -4,7 +4,7 @@ title: "Infrastructure Escalations"
 
 ## Infrastructure Engineering Team Process for Incident Management
 
-Please reference Infrastructure's Incident Management [Handbook Page](/handbook/engineering/infrastructure/incident-management/)
+Please reference Infrastructure's Incident Management [Handbook Page](/handbook/engineering/infrastructure-platforms/incident-management/)
  for a definitive record of roles & responsibilities, communication and workflow
  around infrastructure incidents when they occur.
 

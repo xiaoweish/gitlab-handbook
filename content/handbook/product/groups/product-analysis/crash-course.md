@@ -538,7 +538,8 @@ Growth owns the free and trial registration and new user onboarding experiences.
 
 **Important data documentation**
 
-- [workspace_product.wk_rpt_namespace_onboarding](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.wk_rpt_namespace_onboarding) This model contains all of the most commonly analyzed Growth use cases including namespace and namespace creator attributes and SaaS product behavior. This model can be contributed to by PDI, DEX and Marketing Analytics teams.
+- [common_mart_product.rpt_namespace_onboarding](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.rpt_namespace_onboarding) This model contains all of the most commonly analyzed Growth use cases including namespace and namespace creator attributes and SaaS product behavior. This model can be contributed to by PDI, DEX and Marketing Analytics teams.
+- [common_mart_product.rpt_plg_funnel](https://dbt.gitlabdata.com/#!/model/model.gitlab_snowflake.rpt_plg_funnel) This model is used in key PLG/Growth reporting and includes both GitLab.com and Self-Managed product entities.
 
 - Because Growth topics are broad and cross-functional, there are many data models that are commonly used to answer Growth product analytics questions. More comprehensive documentation can be found in [Product Data Insights Data Models Cheat Sheet](/handbook/product/groups/product-analysis/data-model-cheat-sheet/).
 

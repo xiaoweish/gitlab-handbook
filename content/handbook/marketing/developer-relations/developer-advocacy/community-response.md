@@ -4,7 +4,7 @@ title: "Developer Advocacy Community Response Process"
 
 ## How to engage developer advocates in community response
 
-Given the developer advocacy team's familiarity with our community and broad knowledge of GitLab, we regularly engage in managing situations that require GitLab to address urgent and important concerns of our community members.
+Given the developer advocacy team's familiarity with our community and broad knowledge of GitLab, we engage in situations that require GitLab to address urgent and important concerns of our community members.
 
 Our team uses the [Community response board](https://gitlab.com/groups/gitlab-com/-/boards/2727876?&label_name[]=Community%20response) to organize tasks.
 
@@ -64,9 +64,9 @@ Tip: If the blog post URL is not ready yet, create an empty forum topic, and add
 
 #### Monitoring automation
 
-We should strive to automate manual tasks for efficiency and to avoid unnecessary stress to individuals in the response team. In many cases, we use [Zapier integrations](/handbook/marketing/developer-relations/workflows-tools/zapier/#current-zaps) to post mentions of GitLab in a Slack channel.
+We should strive to automate manual tasks for efficiency and to avoid unnecessary stress to individuals in the response team. In many cases, we use RSS feeds to post mentions of GitLab in a Slack channel.
 
-While we strive for consistency in the process of monitoring the individual community response channels, in some cases it might not be possible due to the nature of the platform (e.g. lack of an API). In cases where automation is not possible,  we distribute monitoring tasks amongst that team.
+While we strive for consistency in the process of monitoring the individual community response channels, in some cases it might not be possible due to the nature of the platform. In cases where automation is not possible, we distribute monitoring tasks amongst that team.
 
 This is a set of general recommendations for automating the monitoring processes on some of the channels the team will be listening to:
 
@@ -75,8 +75,7 @@ This is a set of general recommendations for automating the monitoring processes
   * Posts that reach the front page and contain the keyword "GitLab" are shared in the [#dev-advocacy-team](https://gitlab.slack.com/archives/CMELFQS4B) Slack channel with additional tags for @dev-advocates and @sytses
   * Note: for both of these automations many posts and comments are captured that do not require a response. For example, posts that link to an open source project hosted on GitLab.
 * **GitLab Forum**:
-  * [Set up a Zap](/handbook/marketing/developer-relations/workflows-tools/zapier/) that posts on the relevant Slack channel created for internal response coordination. The trigger will be any new post created on the monitored thread in the forum. Depending on the topic's activity, this might mean quite a lot of unfiltered traffic. In this case, the Zap updates could be temporarily turned off at the discretion of the DRI assigned to monitor, and only manually posts that require a response.
-  * Optionally, everyone in the response team can subscribe to the specific forum thread to distribute the task of monitoring.
+  * Everyone in the response team can subscribe to alerts for the specific forum thread to distribute the task of monitoring.
 * **Blog Posts**:
   * When there is a forum post linked to from the blog post announcing a change, it is recommended that comments will be disabled to encourage engagement on the forum post and for more efficient monitoring. Check the blog handbook [to disable comments](/handbook/marketing/blog/#comments).
   * If comments are enabled, new comments will be posted in the [#mentions-of-gitlab](https://gitlab.slack.com/messages/mentions-of-gitlab) Slack channel. Please join that channel for more efficient monitoring.

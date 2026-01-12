@@ -142,13 +142,13 @@ test linearsearch:
       stage: test
       script:
         - node_modules/.bin/jest --ci --testResultsProcessor=jest-junit binarysearch.test.js
-      <<: [*artifactdef, *cachedef]
+      <<: [ *artifactdef, *cachedef ]
 
     test linearsearch:
       stage: test
       script:
         - node_modules/.bin/jest --ci --testResultsProcessor=jest-junit linearsearch.test.js
-      <<: [*artifactdef, *cachedef]
+      <<: [ *artifactdef, *cachedef ]
     ```
 
     > This change not only reduces the total number of lines of code, but also makes it so if the artifact changes, you only need to change it in one place, rather than multiple locations.

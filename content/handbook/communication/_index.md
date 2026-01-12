@@ -207,6 +207,7 @@ When you ask:
   Different people might look for different things in the same screenshots.
 - Asking in a single channel helps discoverability, duplicated efforts and reduces noise in other channels.
   Please refrain from asking in general purpose channels like [#frontend](https://gitlab.slack.com/messages/C0GQHHPGW/), [#backend](https://gitlab.slack.com/messages/C8HG8D9MY/), [#development](https://gitlab.slack.com/messages/C02PF508L/) or [#questions](https://gitlab.slack.com/messages/C0AR2KW4B/).
+- For critical production issues, check if there is a related ongoing incident in [`#incidents-dotcom`](https://gitlab.enterprise.slack.com/archives/C08FMPK1DDF). If there is none, please [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
 #### Numbering is for reference, not as a signal
 

@@ -1,7 +1,11 @@
 ---
 title: Product Designer Priorities and Capacity Management
-description: "Here are some guidelines to help Product Designers prioritize their work and manage their capacity at GitLab."
+description: "Guidelines for Product Designers to prioritize work and manage capacity as strategic partners working in trios and on platform initiatives."
 ---
+
+Product Designers work as [managers of one](/handbook/values/#managers-of-one), managing their own capacity across stage group work, platform initiatives, and broader UX responsibilities. This page provides guidance on prioritizing work and planning capacity.
+
+For Product Designers working in [Product Design](/handbook/product/ux/product-design/), part of [Upstream Studios](/handbook/upstream-studios/).
 
 ## Planning and managing capacity
 
@@ -47,29 +51,11 @@ Nice to do:
 - Issues in future milestones (e.g., next release or [Backlog](https://gitlab.com/groups/gitlab-org/-/issues?state=opened&milestone_title=Backlog&label_name%5B%5D=UX)).
 - Popular issues with no milestone (based on comments or upvotes).
 - [Other issues labeled `UX`](https://gitlab.com/groups/gitlab-org/-/issues?state=opened&label_name%5B%5D=UX).
-- [Socializing design work](/handbook/product/ux/product-designer/#socialize-your-work) outside GitLab (blog posts, social media, conferences).
+- [Socializing design work](/handbook/product/ux/product-designer/#socializing-your-work) outside GitLab (blog posts, social media, conferences).
 
 #### Supporting Product Management
 
-To aid Product Management in their prioritization efforts, we provide insights into UX needs, identifying both quick wins and larger strategic initiatives.
-
-#### Engagement with Single Engineer Groups (SEGs)
-
-The Engineering Department uses [Single Engineer Groups](/handbook/company/structure/#single-engineer-groups) (SEGs) to quickly develop "new market" initiatives. SEGs may request temporary design support for high-usage product areas.
-
-Product Designers and managers should provide in-depth design critiques in issues and during MR reviews, collaborating with Incubation Engineering to ensure a great user experience.
-
-**Design reviews/critiques**
-
-- SEGs handle their [design ideation](/handbook/product/ux/product-designer/#ideate-and-iterate). Product Designers are not responsible for solving customers problems or creating design assets for SEGs.
-- SEGs can request feedback at any phase (early ideations, wireframes, high-fidelity mockups) by contacting the relevant Product Design Manager.
-- Ideally, SEGs provide advance notice for design reviews for better planning and capacity management.
-
-**Reviewing SEG merge requests**
-
-- All MRs with user-facing changes require a designer review.
-- Treat SEG MRs like [community contributions](/handbook/product/ux/product-designer/mr-reviews/#community-contributions), with the nearest area designer collaborating with the SEG.
-- For new product areas without direct stage group impact, use [GitLab Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) to help assign a Product Designer to an MR for review. Manually spin the wheel to identify the designer.
+As strategic partners in trios, Product Designers provide insights into UX needs and help identify both quick wins and larger strategic initiatives. This collaborative approach to prioritization ensures design is involved upstream in planning discussions.
 
 ### UX Issue Weights
 
@@ -77,22 +63,22 @@ Issue weights are optional but useful for planning. They help Product Designers 
 
 #### Using UX Issue Weighting
 
-1. Review upcoming issues and break down the work.
-1. Assign an issue weight using the provided chart. Collaborate with the Product Manager for clarity if needed.
-1. Record your issue weight using your team's preferred method.
-    - List issues and weights in Google docs.
+1. Review upcoming issues and break down the work
+1. Assign an issue weight using the provided chart. Collaborate with the Product Manager for clarity if needed
+1. Record your issue weight using your team's preferred method
+    - List issues and weights in Google docs
     - Create a linked issue for the UX work and add a weight (close it after completion).
-    - Use [design-weight labels](https://gitlab.com/gitlab-org/gitlab/-/labels?utf8=%E2%9C%93&subscribed=&search=design-weight).
-1. Communicate your capacity and total issue weights when planning iterations or milestones.
-1. Review weights post-milestone to improve future planning accuracy.
+    - Use [design-weight labels](https://gitlab.com/gitlab-org/gitlab/-/labels?utf8=%E2%9C%93&subscribed=&search=design-weight)
+1. Communicate your capacity and total issue weights when planning iterations or milestones
+1. Review weights post-milestone to improve future planning accuracy
 
 **Additional Notes:**
 
-- Most UX issues, including research and Pajamas related issues can be weighted, if desired.
-- Consider visual reviews, meetings, and other non-weighted responsibilities when determining capacity.
-- Do not weight very small issues (less than 1).
-- A weight of 8 or 13 indicates that the issue may be too large.
-- Add weights to unplanned work during a milestone and discuss trade-offs with the Product Manager.
+- Most UX issues, including research and Pajamas related issues can be weighted, if desired
+- Consider visual reviews, meetings, and other non-weighted responsibilities when determining capacity
+- Do not weight very small issues (less than 1)
+- A weight of 8 or 13 indicates that the issue may be too large
+- Add weights to unplanned work during a milestone and discuss trade-offs with the Product Manager
 
 > Milestone Capacity Template:
 >

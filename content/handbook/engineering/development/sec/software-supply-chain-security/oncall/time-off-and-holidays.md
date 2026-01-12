@@ -28,7 +28,7 @@ An **override** is a way to reassign a shift when someone can't make it. If you 
 
 ## Public Holidays
 
-Please refer to the general on-call documentation regarding [holidays](/handbook/engineering/infrastructure/incident-management/on-call/holiday-coverage-planning/).
+Please refer to the general on-call documentation regarding [holidays](/handbook/engineering/infrastructure-platforms/incident-management/on-call/holiday-coverage-planning/).
 
 ### Regional Considerations
 

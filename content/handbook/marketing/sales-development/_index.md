@@ -508,7 +508,7 @@ Please follow the steps below to understand how to research the data provided on
    1. Check their LAM Dev Count
 1. Search for relevant leads on SFDC:
    1. Check for past communication
-   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events
+   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events. (For Content Syndication leads, navigate to the Lead Campaign History and click into the campaign to see what asset was downloaded to determine topics of interest)
    1. Check for Web Activity on Marketo and PathFactory to gauge past interest
 1. Cross-reference with External sources
    1. Search LinkedIn Insights for company growth, financials and recent news
@@ -569,10 +569,10 @@ The Initial Engagement Channel field is found in the "Lead/Contact Review Admin"
 **When do I create an Opportunity?**
 
 1. **You have scheduled time with AE/SAE to speak with the prospect:**
-If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "required qualification" fields need to be filled in.
+If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "Qualification Questions" fields must be completed and also the "Next Steps" Date and details
 
 1. **You have obtained a commitment/willigness from a prospect to discuss further.**
-If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
+If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. On the opportunity, some "Qualification Questions" fields can be completed but the "Next Steps" Date and details must be completed. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
 
 1. **If the lead is from a new account confirm their number of employees and HQ location for routing purposes**
 When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is.

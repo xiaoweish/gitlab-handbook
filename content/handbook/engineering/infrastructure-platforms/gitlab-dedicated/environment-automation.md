@@ -33,6 +33,11 @@ To engage with the Environment Automation team:
   - Other teams in Dedicated group have their own work channels for team work discussions:
     - [#g_dedicated-us-pubsec](https://gitlab.slack.com/archives/C03R5837WCV)
     - [#g_dedicated-switchboard-team](https://gitlab.slack.com/archives/C04DG7DR1LG)
+- When you need help within hours or days:
+  - We follow the [Request For Help (RFH)](/handbook/support/workflows/how-to-get-help/#the-request-for-help-landing-page) process. Look for our specific templates [here](https://gitlab.com/gitlab-com/request-for-help#infrastucture-section).
+  - For customer impact, please follow our incident management process for [Dedicated Commercial](/handbook/engineering/infrastructure-platforms/gitlab-dedicated/#urgent-availability-or-security-events)
+ and page us.
+  - For Geo migrations, EA and PS have a [specific engagement model](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/geo_migration_engagement_model/geo_migration_engagement_model.html), according to migration phase.
 
 ### How We Work
 

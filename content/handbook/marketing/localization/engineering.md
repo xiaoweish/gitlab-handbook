@@ -119,10 +119,40 @@ Localization Engineering helps review MRs that are authored in Decap CMS by the 
 
 ### Syncing product documentation forks with upstream projects
 
-We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
+We have automated the content syncing between upstream [product documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/automate-tech-docs-fork) project. 
 
-* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/).
-* At the top of each hour, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from master/main branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to its `main-translation` branch.
+Two independent processes handle this:
+
+#### Part One: Mirroring process (upstream sync)
+
+First part of the process is to sync between `master`/`main` branches of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to the [upstream projects](#translation-content-sources) `master`/`main` branches. This process is called [Mirroring](https://docs.gitlab.com/user/project/repository/mirror/) and it gets done using [GitLab's internal Pull Mirroring API](https://docs.gitlab.com/api/project_pull_mirroring/). The mirroring process is not [bidirectional](https://docs.gitlab.com/user/project/repository/mirror/bidirectional/), meaning it only mirrors every change from upstream to downstream. There's a minimum of [5-minute interval](https://docs.gitlab.com/user/project/repository/mirror/pull/):
+
+  1. GitLab first adds the mirrored repository to a queue
+  2. Once per minute, a Sidekiq cron job schedules mirrors for updates based on available capacity
+  3. If an update succeeds, the execution is re-queued with at least a 30-minute wait
+  4. If the mirroring fails, it retries later. However, after 14 consecutive failures, it stops automatically and needs manual intervention. See the [troubleshooting ideas](#mirroring-failed) below.
+
+#### Part Two: Pipeline sync process (translation branch sync)
+
+Once `master`/`main` branches are in sync with [upstream projects](#translation-content-sources), another mechanism follows inside each of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod). The goal of this step is to run a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) that merges the changes from respective `master`/`main` branch of each of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to [it's](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) `main-translation` branch. This process runs completely independent of the [pull mirroring](https://docs.gitlab.com/user/project/repository/mirror/) at 12-hour interval and this only brings changes from `master/main` down to `main-translation` branches, making it one directional. This makes the [Automate Tech Docs fork pipeline](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/automate-tech-docs-fork) sync within the fork repository itself with no direct connection to the [upstream projects](#translation-content-sources). This design decision is to ensure we do not have any direct interdependency (e.g., adding a bot as a member or creating access tokens) to any of the [upstream projects](#translation-content-sources).
+
+#### Troubleshooting Ideas
+
+Despite having some fail-safe measures built into the [pipeline](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/automate-tech-docs-fork), we may encounter errors. Here's some common troubleshooting techniques:
+
+##### Mirroring failed
+
+If you receive error messages like `Pull mirroring failed xx minute(s) ago`, then here's what needs to be verified:
+
+1. Check the error message by going into the Mirroring settings ("Maintainer" level access is required). Hover over on the "Error" button to view the error log
+2. If the error is somewhere along the lines of `fatal: unable to access ...` or `Token was revoked ...`, you may have an issue with the project access token. To resolve this, go to the "Access tokens" under "Settings" and re-verify the validity of the token.
+3. However, if the error message says `... You are not allowed to push code to protected branches on this project`, then make sure the user (associated with the access token) has Push or Merge rights to the `master`/`main` branch.
+4. The error messages can also be debugged using the [GitLab's internal Pull Mirroring API](https://docs.gitlab.com/api/project_pull_mirroring/).
+
+##### Automated Tech Docs Fork Pipeline failed
+
+1. If the error is due to access issues (similar to the ones above), check the associated CI/CD variables for the relevant access token and update if necessary.
+2. If the pipeline is failed due merge conflicts, consider fixing the conflicts for the respective project.
 
 #### `#Localization-alerts` Slack channel
 

@@ -71,4 +71,4 @@ The following GitLab programs are not part of the Developer Relations Strategy P
 
 * **GitLab for Non-Profits Program**: [Handbook](/handbook/legal/esg/#gitlab-for-non-profits)
 Managed by GitLab Environment, Social, and Governance (ESG)
-* **GitLab for Startups**: [Handbook](/handbook/marketing/developer-relations/strategy-programs/startups-program/)
+* **GitLab for Startups**: [Handbook](/handbook/sales/high-velocity-sales-fo-team/startups-program/)

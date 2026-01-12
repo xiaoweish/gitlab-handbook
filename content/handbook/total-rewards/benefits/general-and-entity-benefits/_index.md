@@ -18,12 +18,12 @@ Additional benefits are available based on your employment location. Select your
 
 | EMEA  | Americas | APAC | Global Partners |
 |------|-----------|----------|----------|
-| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/) |
+| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/) |
 | [GitLab BV (Belgium)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/) | [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) | [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/) | [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/) |
 | [GitLab BV (Finland)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/) |  | [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/) |  |
 | [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/) |  | [GitLab Singapore Pte Ltd](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/) | |
 | [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/) |  | [GitLab India Private Limited](/handbook/entity/india-pvt-ltd/) | |
-| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  |  | |
+| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  | [GitLab PTY New Zealand](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-new-zealand/) | |
 | [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/) |  |  | |
 | [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/) |  |  | |
 | [Gitlab Israel LTD](/handbook/entity/israel-ltd/) |  |  | |
@@ -114,7 +114,7 @@ Comprehensive parental leave to support you during one of life's most important 
 - Flexible scheduling - take all at once or split into up to three segments
 - Runs concurrently with statutory benefits where applicable
 
-**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com
+**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
 
 **Returning to Work:**
 
@@ -122,7 +122,7 @@ Comprehensive parental leave to support you during one of life's most important 
 - Access to Your 4th Trimester coaching program
 - Support through #intheparenthood Slack channel
 
-For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
 
 </details>
 
@@ -331,10 +331,11 @@ GitLab recognizes that navigating loss and grief are among life's most challengi
 <details markdown="1">
 <summary>How to Access</summary>
 
-Enrollment instructions via SSO will be sent in early January.
+Log into Bereave via [Okta](https://gitlab.okta.com/app/UserHome).
 
 </details>
 
+<details markdown="1">
 <summary>Contact Details</summary>
 
 For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.

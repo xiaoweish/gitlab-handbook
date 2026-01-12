@@ -19,7 +19,7 @@ The PSIRT investigates reports from the following sources:
 - Security Tooling with demonstrable exploitation
 - Internal Security Research
 
-PSIRT raises an incident when a critical vulnerability is being actively exploited or is publicly known. See the [Unified Incident Severity Matrix](/handbook/engineering/infrastructure/incident-management/#severities) once it's in the handbook for details of how the PSIRT works within the GitLab incident process. Otherwise, reports are investigated, filed, and remediated within established SLAs.
+PSIRT raises an incident when a critical vulnerability is being actively exploited or is publicly known. See the [Unified Incident Severity Matrix](/handbook/engineering/infrastructure-platforms/incident-management/#severities) once it's in the handbook for details of how the PSIRT works within the GitLab incident process. Otherwise, reports are investigated, filed, and remediated within established SLAs.
 
 ## PSIRT Case Investigation
 

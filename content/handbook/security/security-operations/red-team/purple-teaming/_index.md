@@ -28,10 +28,6 @@ These are very short (1-2 weeks) and start with the identification of a relevant
 3. The detections are created or improved, resulting in a better security result for GitLab.
 4. We collaborate on a report and share it within the security division (and wider company if applicable), so everyone is aware.
 
-### Longer-term collaborations
-
-[Atomic Testing](atomic-testing.md) is our first long-term Purple Team collaboration, enabling the easy re-run of these TTPs, much like unit tests do.
-
 ## Requesting a Purple Team Exercise
 
 If you're another team within GitLab and have a Purple Team scenario you'd like us to work through, you can open an issue in our [Internal Issue Tracker](https://gitlab.com/gitlab-com/gl-security/security-operations/redteam/redteam-internal/red-team-operations/-/issues/new?description_template=purple-01-request-for-purple-team). Use the issue template called `purple-01-request-for-purple-team`, which will guide you through providing all the information we need to help.

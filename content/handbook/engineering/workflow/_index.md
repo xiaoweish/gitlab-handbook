@@ -62,7 +62,7 @@ There are two phases for fixing a broken `master` incident which have a target S
 | [Triage](#triage-broken-master) | 4 hours from the 2nd occurrence of a broken `master` incident creation until assignment | group labeled on the incident |
 | [Resolution](#resolution-of-broken-master) | 4 hours from assignment to DRI until incident is resolved | Merge request author or team of merge request author or dev on-call engineer |
 
-Note: Recurring incidents are negatively impacting master pipeline stability and development velocity. Any untriaged, recurring incident will be automatically escalated to `#dev-escalation` following this timeline:
+Note: Recurring incidents are negatively impacting master pipeline stability and development velocity. Any untriaged, recurring incident will be automatically escalated to `#development` following this timeline:
 
 ```mermaid
 timeline
@@ -78,17 +78,17 @@ timeline
         : pings attributed group channel after 10 minutes of inactivity
         : 2nd ping to group channel after 30 minutes of inactivity
         : pings stage channel in after 3 hours 40 minutes of inactivity
-        : escalates to dev-escalation after 4 hours of inactivity
+        : escalates to development after 4 hours of inactivity
         : labels incident #1 is escalated
 ```
 
-If an incident becomes a blocker for MRs and deployments before being auto-escalated, the team member being impacted should refer to the [broken `master` escalation](#broken-master-escalation) steps to request help from the current [engineer on-call](/handbook/engineering/infrastructure/incident-management/#who-is-the-current-eoc) as early as needed.
+If an incident becomes a blocker for MRs and deployments before being auto-escalated, the team member being impacted should refer to the [broken `master` escalation](#broken-master-escalation) steps to request help from the current [engineer on-call](/handbook/engineering/infrastructure-platforms/incident-management/#who-is-the-current-eoc) as early as needed.
 
 Additional details about the phases are listed below.
 
 ### Broken `master` escalation
 
-Recurring broken `master` incidents are automatically escalated to `#dev-escalation` unless it is triaged within 4 hours.
+Recurring broken `master` incidents are automatically escalated to `#development` unless it is triaged within 4 hours.
 
 If a broken `master` is blocking your team before auto-escalation (such as creating a security release) then you should:
 
@@ -100,7 +100,12 @@ If a broken `master` is blocking your team before auto-escalation (such as creat
 
 #### Escalation on weekends and holidays
 
-Master broken incidents must be manually escalated to `#dev-escalation` on [weekends and holidays](/handbook/engineering/development/processes/infra-dev-escalation/process/#weekends-and-holidays-utc) if necessary. Without a manual escalation, the service level objective can extend to the next working day; that is, triage DRI is expected to triage the incident on the next working day. Regardless of when the label was applied, we always consider an incident to be in an `escalated` state as long as it has the ~"escalation::escalated" label, until the incident is resolved.
+Master broken incidents must be manually escalated to `#development` if
+necessary. Without a manual escalation, the service level objective can extend
+to the next working day; that is, triage DRI is expected to triage the incident
+on the next working day. Regardless of when the label was applied, we always
+consider an incident to be in an `escalated` state as long as it has the ~"
+escalation::escalated" label, until the incident is resolved.
 
 ### Triage broken master
 

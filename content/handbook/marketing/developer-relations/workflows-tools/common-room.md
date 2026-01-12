@@ -114,24 +114,6 @@ which runs via a scheduled pipeline to injest data.
 * Identify potential members and activities for the OSS program.
 * Increase the number and quality of collaborations by proactively identifying opportunities.
 
-### Identifying Opportunities for the Startups Expansion Program
-
-**DRI**: [Alex Karsten](https://gitlab.com/akarsten1)
-
-**Description**:
-
-* Monitor potential organizations for the [Startups program](/handbook/marketing/developer-relations/strategy-programs/startups-program/).
-* Review the activities, trending keywords, and sentiment of existing partners in Community Programs to identify potential collaborations.
-
-**KPI**:
-
-* Percentage of active participation from existing partner organizations.
-
-**Outcome**:
-
-* Identify potential members and activities based on their activity.
-* Increase the number and quality of collaborations by proactively identifying opportunities.
-
 ### New Member Onboarding (Discord)
 
 **DRI**: [Fatima Sarah Khalid](https://gitlab.com/sugaroverflow)

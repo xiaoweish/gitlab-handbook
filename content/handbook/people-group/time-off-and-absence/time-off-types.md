@@ -284,6 +284,7 @@ GitLab provides several resources to support team members experiencing grief:
 
 - **Mental Health Benefits**: Access counseling services through our benefits provider, [Modern Health](/handbook/total-rewards/benefits/modern-health/)
 - **Employee Assistance Program (EAP)**: Review your location's benefits for additional support services and resources that might be offered
+- **Bereave Support Benefits**: [Bereave](/handbook/total-rewards/benefits/general-and-entity-benefits/#bereave-support-benefits)
 - **Life Insurance Support**: Review your location's resources for support that might be offered
 - **Peer Support**: Optional connection with other team members who have experienced similar losses
 

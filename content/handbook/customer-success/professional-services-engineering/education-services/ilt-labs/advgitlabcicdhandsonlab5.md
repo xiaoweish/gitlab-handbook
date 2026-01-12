@@ -164,6 +164,9 @@ When multiple users work on a project at the same time, merge conflicts are ofte
       workflow:
         auto_cancel:
           on_job_failure: all
+        rules:
+          - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+          - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
       default:
         image: node:latest

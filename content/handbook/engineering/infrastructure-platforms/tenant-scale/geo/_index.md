@@ -84,7 +84,7 @@ If you like, you may assign a priority label to your request. A geo team member 
 
 \* Response times are based on weekdays (excluding holidays) within regular business hours in the time zones that team members are located.
 
-\* Outages and other urgent matters should be channeled through GitLab's [incident management](/handbook/engineering/infrastructure/incident-management/) processes.
+\* Outages and other urgent matters should be channeled through GitLab's [incident management](/handbook/engineering/infrastructure-platforms/incident-management/) processes.
 
 ## Common Links
 

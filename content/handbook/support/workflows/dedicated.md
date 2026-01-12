@@ -193,18 +193,29 @@ If the customer is reporting an availability or performance issue:
    - Assist the customer and the Dedicated SRE as necessary.
 1. If there isn't an open incident, [raise a Dedicated incident](#raise-a-dedicated-incident).
 
+#### Understanding Tenant Status in Switchboard
+
+The Switchboard Overview page displays real-time status information about each GitLab Dedicated instance. Refer to the Dedicated Switchboard workflows to [Understand Tenant Status Indicators](dedicated_switchboard.md#understanding-tenant-status-indicators).
+
 #### Raise a Dedicated incident
 
 When raising a GitLab Dedicated incident, you must complete all three steps:
 
-1. [Declare a Dedicated incident through Slack](../../engineering/infrastructure/incident-management/_index.md#reporting-an-incident).
+1. [Declare a Dedicated incident through Slack](../../engineering/infrastructure-platforms/incident-management/_index.md#reporting-an-incident).
    - Provide the `internal_reference` and `tenant_id` (also known as identifier) of the customer by referring to [Dedicated Switchboard](dedicated_switchboard.md#accessing-switchboard).
 1. In the incident channel that is automatically created on Slack, provide a summary of the current state.
-1. Escalate the incident to the GitLab Dedicated Engineer On-Call (SRE) to page them. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Do so by selecting **dedicated EOC** as the **On-Call Teams** when you:
-   - Click on the button **📟 Escalate to someone** in the Slack channel, or
-   - Type `/inc escalate` into the Slack channel.
+1. Dedicated incidents declared do not automatically page EOCs, unlike for GitLab.com. Proceed to [escalate the incident to the GitLab Dedicated Engineer On-Call](#escalate-to-gitlab-dedicated-engineer-on-call).
 
 You are now done raising the incident!
+
+#### Escalate to GitLab Dedicated Engineer On-Call
+
+Sometimes, you may need to escalate to the GitLab Dedicated Engineer On-Call (GDEOC), which is a GitLab Dedicated SRE, to get their immediate attention on an urgent Dedicated issue or an incident. 
+
+Escalate to the GDEOC by paging them. Select **dedicated EOC** as the **On-Call Teams** when you:
+
+- Click on the button **📟 Escalate to someone** in the Slack channel, or
+- Type `/inc escalate` into the Slack channel.
 
 #### Engaging the GitLab Dedicated CMOC
 

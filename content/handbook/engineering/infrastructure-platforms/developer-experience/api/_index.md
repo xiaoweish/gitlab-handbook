@@ -89,7 +89,7 @@ In addition to planned work, the API Platform team will also be responsible for 
 
 - For REST API questions: Start in `#f_rest_api` where domain experts can help
 - For GraphQL questions: Start in `#f_graphql` where domain experts can help
-- For platform-level API improvements: Please **[create an issue](https://gitlab.com/gitlab-org/quality/request-for-help/-/issues/new?issuable_template=api_team_request)** in our [RFH repo](https://gitlab.com/gitlab-org/quality/request-for-help#developer-experience---request-for-help). Or you can Engage us in `#g_developer-experience_api`
+- For platform-level API improvements: Please **[create an issue](https://gitlab.com/gitlab-org/quality/request-for-help/-/issues/new?issuable_template=api_team_request)** in our [RFH repo](https://gitlab.com/gitlab-org/quality/request-for-help#developer-experience---request-for-help). Or you can Engage us in `#g_api-platform`
 - We're not yet requiring reviews by API Platform team until we've built up toward that capability
 
 For individual questions, please mention team members directly on GitLab.com or reach out to the team through our Slack channels.
@@ -98,7 +98,7 @@ For individual questions, please mention team members directly on GitLab.com or 
 
 | Channel | Purpose |
 | :---: | :--- |
-| [#g_developer-experience_api-platform](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Platform Team |
+| [#g_api-platform](https://gitlab.enterprise.slack.com/archives/C095E77BLHJ) | Engage directly with API Platform Team |
 | [#f_rest_api](https://gitlab.enterprise.slack.com/archives/C08LQBMLXPF) | Engage with domain experts on REST API |
 | [#f_graphql](https://gitlab.enterprise.slack.com/archives/C6MLS3XEU) | Engage with domain experts on GraphQL API |
 

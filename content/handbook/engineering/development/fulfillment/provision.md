@@ -61,6 +61,10 @@ The target weight for issues closed during a milestone is `0.5 * (Total number o
 
 In the spirit of [Iteration](/handbook/values/#iteration)and [Collaboration](/handbook/values/#collaboration) these processes are a work in process. Suggestions on improvements or new processes to try can be proposed under [this epic](https://gitlab.com/groups/gitlab-org/-/epics/8387).
 
+### Collaboration with Growth Team on Trials
+
+The Provision team collaborates with the Growth team on CustomersDot trials work. Growth team focuses on trial-specific functionality (eligibility, duration, UX, tracking) while Provision maintains ownership of core provisioning, billing, and subscription infrastructure. For detailed collaboration guidelines, see the [Growth team's CustomersDot Trials Collaboration Framework](/handbook/engineering/development/growth/customersdot-collaboration/). When Growth engineers need to contribute to CustomersDot for trials work, they should follow the decision framework documented there. For questions or collaboration requests, reach out in [#s_fulfillment](https://gitlab.slack.com/channels/s_fulfillment) or [#s_growth](https://gitlab.slack.com/channels/s_growth) Slack channels.
+
 ### Historical capacity
 
 Points of weight delivered by the team on the last milestones. This allows for more accurate estimation of what we can deliver
@@ -73,3 +77,7 @@ in future milestones. Full chart [to be migrated](https://gitlab.com/gitlab-data
 ### OKRs
 
 The Engineering Manager will report on the progress of [OKRs](/handbook/company/okrs/) every two weeks. Current OKRs: [FY22-Q1](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/10680)
+
+## Common Links
+
+- [Growth team CustomersDot collaboration framework](/handbook/engineering/development/growth/customersdot-collaboration/) - Decision framework for Growth-Provision collaboration on trials work

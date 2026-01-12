@@ -55,7 +55,7 @@ The following teams have role-based access to 6sense:
 - Field Marketing
 - Sales & Business Development
 
-6sense is access is managed through Okta. To request access, open an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/). After receiving manager approval, tag the provisioner listed in the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml). When requesting access, please specify a role from the list below along with justification as to why this role is needed.
+The Marketing Operations team is responsible for managing access requests & provisioning the appropriate level of access for each role/function. 6sense is not provisioned as a baseline entitlement. If you need access, please request via [Lumos App Store](https://app.lumosidentity.com/app_store) and provide business reason why access is needed. When requesting access, please specify a role from the list below along with justification as to why this role is needed. Once access is provisioned, the 6sense tile will appear on your Okta home page.
 
 ### User Configuration
 

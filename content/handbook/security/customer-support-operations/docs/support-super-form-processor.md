@@ -21,11 +21,3 @@ While there are many functions here, most are involving creating artifacts for o
 This is for disabling US Government Support on a SFDC account that currently has an exception on it.
 
 It will create a request issue.
-
-### Create a Zendesk macro
-
-This will handle macro creation, either via automation or via a request issue. For "simple" macros, it fully creates the macro automatically. For "complex" ones, it will create a request issue.
-
-### Create a support ticket on behalf of a prospect or customer
-
-This will handle creating a ticket as an end-user.

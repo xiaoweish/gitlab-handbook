@@ -8,10 +8,10 @@ Welcome to the Rotation Leader role for the DevOps Tier 2 On-Call program. As a 
 
 Rotation Leaders are expected to:
 
-- [align according to Infrastructure Platform expectations](/handbook/engineering/infrastructure/incident-management/on-call/#responsibilities-for-rotation-leaders),
-- coordinate the DevOps on-call rotation (adding and removing shifts),
-- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure/incident-management/tier2-escalations/),
-- ensure those team members understand their role,
+- [align according to Infrastructure Platform expectations](/handbook/engineering/infrastructure-platforms/incident-management/on-call/#responsibilities-for-rotation-leaders),
+- coordinate the DevOps on-call rotation (adding and removing shifts), 
+- ensure there are enough team members to [provide adequate coverage](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/), 
+- ensure those team members understand their role, 
 - serve as a point of escalation on the escalation path, and  
 - conduct regular reviews on the effectiveness of the rotation
 
@@ -19,7 +19,7 @@ Rotation Leaders are expected to:
 
 ### Building and Maintaining the Rotation
 
-While [general guidance is provided](/handbook/engineering/infrastructure/incident-management/on-call/#how-many-people-are-needed-to-set-up-a-rotation), you are responsible for the overall structure and composition of the rotation:
+While [general guidance is provided](/handbook/engineering/infrastructure-platforms/incident-management/on-call/#how-many-people-are-needed-to-set-up-a-rotation), you are responsible for the overall structure and composition of the rotation:
 
 - Target 8 people per region (APAC, EMEA, AMER) for balanced workload and flexibility, but minimally 6
 - Maximum 12 people before reassessing team structure
@@ -41,21 +41,21 @@ While [general guidance is provided](/handbook/engineering/infrastructure/incide
 
 ### Coverage Hours
 
-[See coverage expectations here.](/handbook/engineering/infrastructure/incident-management/tier2-escalations/#coverage-expectations)
+[See coverage expectations here.](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations/#coverage-expectations)
 
 ### Public Holidays
 
-[See here.](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#public-holidays)
+[See here.](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#public-holidays)
 
 ## Regular Reviews
 
 Every quarter, conduct a review of:
 
-- [Do we need more Subject Matter Experts?](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#how-to-determine-if-we-need-a-specific-set-of-subject-matter-experts-to-form-a-tier-2-rotation)
+- [Do we need more Subject Matter Experts?](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#how-to-determine-if-we-need-a-specific-set-of-subject-matter-experts-to-form-a-tier-2-rotation)
 - How many times was each person on-call? Was anyone on-call more than once every 4 weeks? How fairly were shifts distributed?
 - How many times are team members paged during a shift?
 - Did anyone burn out or report unsustainable load?
-- Did you meet your [coverage and response time goals](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#metrics-that-can-be-reviewed-to-assist-in-this-decision) for each region?
+- Did you meet your [coverage and response time goals](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#metrics-that-can-be-reviewed-to-assist-in-this-decision) for each region?
 - Are there services generating too few pages (potential coverage gaps) or exessively (alert fatigue)?
 - Time to Fix: How long from declaration to resolution?
 - Are there patterns around what gets escalated, from who, and why?
@@ -69,7 +69,7 @@ Every quarter, conduct a review of:
 
 ### Required Onboarding Resources
 
-[Ensure new team members have access to and understand the 1st shift information](/handbook/engineering/infrastructure/incident-management/on-call/tier-2/#resource-locations).
+[Ensure new team members have access to and understand the 1st shift information](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#resource-locations).
 
 ## Iterate
 

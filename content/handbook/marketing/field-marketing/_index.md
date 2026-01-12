@@ -827,7 +827,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 
 - Enable a [`Waitlist`](/handbook/marketing/marketing-operations/campaigns-and-programs/#waitlist-processing---owned-event-workshop-webcasts) for the Marketo Landing Page and establish a redemption limit.
 - Include the Pizzatime order link in your `Confirmation Email` copy.
-- Individually [register](/handbook/marketing/marketing-operations/campaigns-and-programs/#moving-from-waitlist-to-registered---owned-event-workshop-webcasts) registrants until the established redemption limit is reached.
+- Individually [register](/handbook/marketing/marketing-operations/campaigns-and-programs/#moving-from-waitlist---owned-event-workshop-webcasts) registrants until the established redemption limit is reached.
   - Note: When a registrant is moved from `Waitlisted` to `Registered`, they will receive the `Confirmation Email`.
 - Once the established redemption limit is reached, re-open the Marketo LP issue and request Marketing Ops remove the Pizzatime order link from the `Confirmation Email` copy.
 

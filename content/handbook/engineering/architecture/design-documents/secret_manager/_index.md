@@ -87,6 +87,7 @@ This blueprint does not cover the following:
 - [ADR-009: Request Flow & Architecture Diagrams](decisions/009_request_flows.md)
 - [ADR-010: Using Rails ActiveRecord for Secret Rotation Metadata](decisions/010_secret_rotation_metadata_storage.md)
 - [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
+- [ADR-012: Separate JWT Domains](decisions/012_jwt_separation.md)
 
 ### Superseded
 
@@ -392,6 +393,8 @@ protections in the URL to allow broad access to any secret for that branch
 or environment), we suggest using `env-` and `branch-` as prefixes.
 
 #### Authentication
+
+For more information on JWT tokens, see [ADR-012: Separate JWT Domains](decisions/012_jwt_separation.md).
 
 Authentication uses three sets of mounts:
 
