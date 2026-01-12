@@ -76,7 +76,7 @@ emit Gitlab::Events::Package::Published.new(package)
 - Publishing events should be a non-blocking, and near zero-cost operation.
 - Publishing events should take their origin and identity into the account.
 - Publishing events should build their payload based on their lineage.
-- `emit` can be a syntactic sugar over mechanism used in `GitLab::EventStore`.
+- `emit` can be a syntactic sugar over mechanism used in `Gitlab::EventStore`.
 
 ### Subscribers
 

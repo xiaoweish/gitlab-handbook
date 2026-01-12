@@ -113,7 +113,7 @@ already.
 
 As an example, in the
 [specs](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/spec/lib/gitlab/checks/secrets_check_spec.rb?ref_type=heads) for
-[Gitlab::Checks::SecretsCheck](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/lib/gitlab/checks/secrets_check.rb?ref_type=heads) we use the shared examples from [secrets_check_shared_example.rb](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/spec/support/shared_examples/lib/gitlab/secrets_check_shared_examples.rb?ref_type=heads).
+[Gitlab::Checks::SecretPushProtection::SecretsCheck](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/lib/gitlab/checks/secret_push_protection/secrets_check.rb?ref_type=heads) we use the shared examples from [secrets_check_shared_example.rb](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/spec/support/shared_examples/lib/gitlab/secrets_check_shared_examples.rb?ref_type=heads).
 
 In that file, most of the specs call `subject.validate!` to run the secrets
 check, but for the internal tracking shared examples, it expects to be able to
@@ -147,7 +147,7 @@ days. However, this is not guaranteed and may be generated anywhere from 4-10 da
 #### Process for adding
 
 Database metrics are implemented by a Ruby subclass of
-`GitLab::Usage::Metrics::Instrumentation::DatabaseMetric` and
+`Gitlab::Usage::Metrics::Instrumentation::DatabaseMetric` and
 utilizes `ActiveRecord` relations to build the queries. Alternatively, you can
 provide the SQL for the query too.
 
