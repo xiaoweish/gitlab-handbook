@@ -661,7 +661,7 @@ Contact Performance Enablement if:
 - **Results interpretation**: Results don't match expectations and you need expert analysis
 - **Custom testing**: Need performance testing for components not in standard suite
 
-**How to escalate**: Create an issue in [quality-engineering/team-tasks](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks) with:
+**How to escalate**: Create a RFH in the [Developer Experience RFH Project](https://gitlab.com/gitlab-org/quality/request-for-help) with:
 
 - Link to your test environment/results
 - Description of the issue
