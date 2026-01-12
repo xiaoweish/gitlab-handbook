@@ -221,7 +221,7 @@ Episodes generally run for 30 minutes and feature 4-5 panelists and a moderator 
 
 - Goal: Share developer-focused content, keep community members informed about upcoming events, and promote contributions within the community. The target audience for this newsletter is aspiring and existing GitLab contributors in our community. This newsletter will not be used to drive or generate leads.
 - Duration: 2022-2024
-- [Organization epic](https://gitlab.com/groups/gitlab-com/-/work_items/1821),
+- [Organization epic](https://gitlab.com/groups/gitlab-com/-/work_items/1821)
 - Maintainer: @sugaroverflow
 - Archive:
   - [FY23 Newsletter Epic.](https://gitlab.com/groups/gitlab-com/-/epics/1915)
