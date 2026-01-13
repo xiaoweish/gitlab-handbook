@@ -253,3 +253,5 @@ On a weekly basis, review reported CVEs to investigate severity, applicability, 
 
 * Make sure you do not have any filters applied when checking the Vulnerability Report so that you see all vulnerabilities
 * Duo is helpful with triaging and identifying vulnerable package locations
+* Sometimes automation will open an issue that was resolved a long time ago, it is always good to check that the report is referencing current OS and builds and that the CVE is actually still present in the Vulnerability Report
+  * If the CVE is not present and the vulnerability is connected to an older image, you can safely close the issue with a comment explaining that
