@@ -162,7 +162,7 @@ Give me the Quick Wins for this project.
 Give me the link to the item in Priority 1.
 ```
 
-## Task D: Review the state of your project issues
+## Task D. Review the state of your project issues
 
 1. Open `Plan > Issues` using the menu on the left. You get a list with existing issues.
 
@@ -176,15 +176,19 @@ Which issues are missing estimates, due dates or assignees?
 
 Observe the results, which help you and your team to get a better grip on your project state.
 
-### Step 3: Issue to MR Automation
+## Task E. Issue to MR Automation
 
 1. Still in the issues view (Plan > Issues), click the Add New Chat icon, in the upper-right corner and select the GitLab Duo Agent. Make sure Agentic mode is still selected.
 
-```Create issue: Implement dark mode for the swag shop. A toggle button (moon/sun icon) in the navbar switches between light and dark theme. Dark mode must change background colors, text colors, and card styles across all pages. Use CSS custom properties, localStorage persistence, and respect prefers-color-scheme. Follow KISS principle from AGENTS.md.```
+```prompt
+Create issue: Implement dark mode for the swag shop. A toggle button (moon/sun icon) in the navbar switches between light and dark theme. Dark mode must change background colors, text colors, and card styles across all pages. Use CSS custom properties, localStorage persistence, and respect prefers-color-scheme. Follow KISS principle from AGENTS.md.
+```
 
-2. You'll get a prompting response from Duo asking to create a work item / issue, click Approve.
-3. Duo will then create the issue which we will open and review. You may need to refresh your Issues view to see the new issue.
-4. Assign yourself to the issue.
+1. You'll get a prompting response from Duo asking to create a work item / issue, click Approve.
+
+1. Duo will then create the issue which we will open and review. You may need to refresh your Issues view to see the new issue.
+
+1. Assign yourself to the issue.
 
 1. Select one of your issues in the project. 
 
@@ -230,28 +234,33 @@ How can I modernize this Python application to use current best practices and fr
 
 1. Wait until the MR pipeline, visible under the pipelines tab in the MR, completes.
 
-## Lab Guide Complete
-
-You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduo).
-### Step 4 - Automated Code Review
+## Task F. Automated Code Review
 
 Remember, our Daily Compass had stated: `Code Reviews needed`, you can also review their answer in the chat history of GitLab Duo Chat. In the right bar of the new GitLab UI click the button `GitLab Duo Chat history`. Go to `Give me the Quick Wins for this project` and you are back in this conversation to review.
 
 1. Go to `Code > Merge Requests` and open the Merge Request about the implementation of product search and filtering.
+
 1. Before we merge, let's ensure this meets our quality standards. First Assign the MR to yourself, then let's apply GitLab Duo as a reviewer.
+
 1. Go to `Reviewer > Edit` at right side of the screen and add "GitLab Duo" as a reviewer.
+
 1. After adding GitLab Duo as a reviewer, the review process will commence. This will take a few minutes. In the meantime let's review the instructions we've set for reviewing code.
+
 1. Navigate to `Code > Repository` and review the file `.gitlab/duo/mr-review-instructions.yaml` and review the file.
+
 1. Back to `Code > Merge Requests` and open the Merge Request is about improving text contrast on product cards for WCAG compliance.
+
 1. First Assign the MR to yourself, then let's apply GitLab Duo as a reviewer as before.
+
 1. Navigate to `Manage > Activity` and see what **GitLab Duo** has been up to.
+
 1. Use the direct link in the activity to go to the MR where **GitLab Duo** has commented on and review its output.
-1. [Interact freely with GitLab Duo in those reviews](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#interact-with-gitlab-duo-in-reviews). You can mention `@GitLabDuo` in the comments to interact with **GitLab Duo** on your merge requests. You can ask follow-up questions on its review comments, or ask questions on any discussion thread in your merge request. And of course you can apply its suggestions and merge!
 
-## Suggestions?
-## :map: Playtime
+1. [Interact freely with GitLab Duo in those reviews](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#interact-with-gitlab-duo-in-reviews). You can mention `@GitLabDuo` in the comments to interact with **GitLab Duo** on your merge requests. You can ask follow-up questions on its review comments, or ask questions on any discussion thread in your merge request. You can also apply the suggestions and merge the changes.
 
-Feel free to try out more of what Duo can do for you. For example with a prompt to create an issue like this or anything that you want:
+## Optional: Further Practice
+
+1. Feel free to try out more of what Duo can do for you. For example with a prompt to create an issue like this or anything that you want:
 
 ```prompt
 Create an issue with implementation plan for adding a product carousel to the swag shop.
@@ -268,4 +277,12 @@ Issue should include:
 - Technical implementation plan broken into subtasks
 - Estimated effort per task
 - Testing requirements
+```
+
+## Lab Guide Complete
+
+You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduo).
+
+## Suggestions?
+
 If you wish to make a change to the lab, please submit your changes via Merge Request.
