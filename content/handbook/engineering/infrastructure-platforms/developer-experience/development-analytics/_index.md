@@ -135,16 +135,18 @@ The metric supports drill-down by product group, enabling groups to track their 
 #### How It Works
 
 We measure "defects" in two ways:
+
 - **Defects that escaped**: Production bugs (issues with `type::bug` label)
 - **Defects caught**: Failed pipelines/tests that prevented problematic code from reaching production
 
 The formula calculates what percentage of total defects made it to production:
 
-```
+```plaintext
 DER = Defects Escaped / (Defects Escaped + Defects Caught)
 ```
 
 **What We Count as "Defects Escaped":**
+
 - `type::bug` issues from the `gitlab-org/gitlab` project (canonical scope)
 - Or `type::bug` issues from the `gitlab-org` and `gitlab-com` groups (broad scope)
 
@@ -153,6 +155,7 @@ DER = Defects Escaped / (Defects Escaped + Defects Caught)
 We use failed pipelines as a proxy for caught defects, assuming pipeline failures prevented problematic code from progressing further.
 
 Counted across these SDLC stages:
+
 1. **MR pipelines** - Failed pipelines in `gitlab-org/gitlab` and `gitlab-org/gitlab-foss`
 2. **Master pipelines** - Failed pipelines on the master branch  
 3. **Deployment E2E tests** - Failed E2E test pipelines running against deployment environments:
@@ -174,6 +177,7 @@ Future iterations measuring only test failures (functional defects) will likely 
 DER can be filtered by product group using MR `group::` labels. The underlying assumption is that engineers from a given group primarily generate defects in code they're responsible for - defects their test suite should catch.
 
 Specifically:
+
 - Bugs assigned to groups via `group::` labels on issues  
 - MR pipeline failures assigned to groups via `group::` labels on merge requests
 - Only MR pipeline failures can be attributed (we don't have `group::` labels on Master pipelines or E2E test pipelines)
@@ -185,15 +189,18 @@ Future iterations would ideally use test ownership (`feature_category`) for attr
 #### Known Limitations
 
 **Data Collection:**
+
 - E2E pipeline failures retrieved manually via ops.gitlab.net API (not automated)
 - ops.gitlab.net pipeline data not available in ClickHouse or current Snowflake (legacy data stopped Aug 2025)
 - ClickHouse is our platform of choice for this metric, but we currently lack most required data (issues, merge requests, E2E pipelines). We plan to add this data in Q1 2026.
 
 **Global DER Limitations:**
+
 - Current version counts all pipeline failures (infrastructure, timeouts, linting) not just functional test failures
   - More precise test-only measurement would ideally be implemented in ClickHouse once data is available
 
 **Group Attribution Limitations:**
+
 - Group-level DER only includes MR pipeline failures (Master/E2E failures cannot be attributed without group labels on those pipelines)
 - Group DER percentages will be higher than global DER due to smaller denominator (MR-only vs. all SDLC stages)
 - MR label attribution assumes engineers primarily create defects in their own code areas - may not hold for cross-functional work
@@ -213,12 +220,14 @@ Until we can filter these confounding factors, month-to-month DER changes should
 #### Planned Improvements
 
 **Q1 2026:**
+
 - Automate E2E pipeline data ingestion from ops.gitlab.net to ClickHouse
 - Add issue and merge request data to ClickHouse for full automation
 - Construct the dashboard in ClickHouse
 - Refine "defects caught" to count only pipelines that failed due to RSpec or Jest test failures (note: still includes flaky tests and master-broken incidents)
 
 **Future:**
+
 - Filter out infrastructure failures, flaky tests, and master-broken incidents for cleaner measurement
 - Expand test ownership data (`feature_category`) to enable accurate group attribution based on which tests failed
 
