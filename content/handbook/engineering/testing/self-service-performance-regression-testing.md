@@ -132,7 +132,10 @@ Part of determining the Success Criteria is determining what the baseline to com
 
 Baseline testing produces valuable performance metrics even without subsequent comparison testing. Teams documenting current system performance can stop after running the baseline if that meets the goal.
 
-**Note**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, being too focused on a specific result that you miss interesting results that are not in that scope.
+#### Important Considerations
+
+- **Avoid tunnel vision**: Going into a performance test with too specific of a goal (`We expect a 2 ms response on the Workhorse P95 metric`) can lead to tunnel vision, being too focused on a specific result that you miss interesting results that are not in that scope.
+- **Test results don't translate 1:1 to production**: Performance improvements in test environments don't translate 1:1 to production. A 3 ms improvement in your test environment may result in an improvement in production, but the magnitude will differ due to different hardware, load patterns, and data characteristics.
 
 ### Choose Reference Architecture
 
