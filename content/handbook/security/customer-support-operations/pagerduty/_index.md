@@ -1,18 +1,29 @@
 ---
-title: Pagerduty
-description: Operations documentation page for Pagerduty
-canonical_path: "/handbook/security/customer-support-operations/docs/pagerduty/"
+title: 'Pagerduty'
+description: 'Documentation on Pagerduty'
+date: 2026-01-07
+aliases:
+- '/handbook/security/customer-support-operations/docs/pagerduty/'
+- '/handbook/security/customer-support-operations/workflows/pagerduty/'
 ---
 
-{{% pageinfo color="warning" %}}
+This guide covers how Customer Support Operations works with and uses with Pagerduty at GitLab.
 
-This is an information page for the Pagerduty components Customer Support Operations utilizes.
+## Understanding Pagerduty
 
-If you are looking for information about using or managing them, please see [workflows](../../workflows).
+### What is Pagerduty
 
-{{% /pageinfo %}}
+PagerDuty is a SaaS-based incident management platform that helps IT, DevOps, and security teams prevent and resolve business-impacting issues by automating alerts, orchestrating responses, and providing real-time visibility into operations, ensuring the right people are notified at the right time to minimize downtime and improve customer experience. It collects alerts from monitoring tools, uses on-call schedules and escalation policies, and offers AI for incident summarization and automation. 
 
-## Schedules
+### How we manage items in Pagerduty
+
+We currently manage all Pagerduty items within Pagerduty itself.
+
+For information on paging Customer Support Operations or being oncall for Customer Support Operations, please see our Oncall documentation.
+
+## Customer Support Operations Pagerduty components
+
+### Schedules
 
 We currently utilize the following schedules:
 
@@ -38,9 +49,9 @@ We currently utilize the following schedules:
       - Rotation type: weekly
       - Handoff time: Monday 08:00 AM
       - Restrict on-call shifts to specific times:
-        - from 08:00 AM to 04:00 PM
+      - from 08:00 AM to 04:00 PM
 
-## Escalation Policies
+### Escalation Policies
 
 We currently utilize the following escalation policies:
 
@@ -50,14 +61,14 @@ We currently utilize the following escalation policies:
     - [Customer Support Operations](https://gitlab.pagerduty.com/schedules#PXYIFEP)
     - escalates after 10 minutes
   - Notify the following users or schedules
-    - Jason Colyer
+    - Jason
     - escalates after 10 minutes
   - Notify the following users or schedules
-    - Dylan Tragjasi
+    - Dylan
     - escalates after 10 minutes
   - If no one acknowledges, repeat this policy 5 times
 
-## Services
+### Services
 
 We currently utilize the following services:
 
@@ -82,5 +93,5 @@ We currently utilize the following services:
     - Remediate
       - Documentation link: No documentation link listed for this service
       - Custom Incident Actions: No custom incident actions on this service
-  - Service Dependencies
-    - None
+    - Service Dependencies
+      - None
