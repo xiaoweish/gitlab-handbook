@@ -83,6 +83,7 @@ Effective 2026-03-01, all Belgium-based team members are entitled to meal vouche
 
 </details>
 
+<details markdown="1">
 <summary>Coverage & Key Features</summary>
 
 - Daily Value: €8.00 per worked day
@@ -94,6 +95,7 @@ Effective 2026-03-01, all Belgium-based team members are entitled to meal vouche
 
 </details>
 
+<details markdown="1">
 <summary>Resources</summary>
 
 - [Meal Voucher Benefit Overview](https://drive.google.com/file/d/1y3IPMfTPlkoxNF12O3_56h2rpOETLhnr/view?usp=sharing)
@@ -101,6 +103,7 @@ Effective 2026-03-01, all Belgium-based team members are entitled to meal vouche
 
 </details>
 
+<details markdown="1">
 <summary>Contact Details</summary>
 
 - For questions about meal vouchers, please contact:
