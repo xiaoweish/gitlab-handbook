@@ -175,30 +175,24 @@ channel.
 
 ### When do I need to have my MR merged in order for it to be included in the monthly release?
 
-**Target due date for including MRs in the release: 16 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
+> [!WARNING] :warning:
+> The earlier in the monthly cycle your MR is merged, the higher the chances are for it to be included in that month's release.
 
-For the most current due date, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery-release-information?orgId=1), which shows:
+**Target due date for including MRs in the monthly release: 16 UTC on the day before release procedures begin** (typically 2 days before the [release date](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule)).
 
-* The upcoming monthly release due date (when the release candidate and stable branches are created)
-* Current status (open/closed for new features)
+The quality and stability of what is delivered by everyone define the final list of MRs that will be included in the monthly release. When GitLab.com is stable, MRs merged 2 days before release can be included. When stability is lower due to any team's changes, even MRs merged 1 week before release may not make it.
 
-For your MR to be included, it must:
-
-1. **Merged** to the default branch
-2. **Deployed** successfully to GitLab.com production
-3. **Remain deployed** without being rolled back
-
-**Collective stability matters:** Even if your MR deploys successfully before the due date, it may not be included in the release if:
+Even if your MR deploys successfully before the due date, it may not be included in the release if:
 
 * **Any** change on GitLab.com causes an incident or rollback
 * GitLab.com experiences stability issues from other MRs
 * A rollback occurs that reverts your changes along with problematic ones
 
-**The quality and stability of what is delivered by everyone defines the final list of MRs included in the monthly release.**
+For your MR to be included, it must be:
 
-When GitLab.com is stable, MRs merged 2 days before release can be included. When stability is lower due to any team's changes, even MRs merged 1 week before release may not make it.
-
-**For time-sensitive requirements:** Merge as early as possible in the monthly cycle to maximize the buffer against potential rollbacks from any source.
+1. **Merged** to the default branch
+2. **Deployed** successfully to GitLab.com production
+3. **Remain deployed** without being rolled back
 
 For real-time status of your MR, use the [available tooling](#how-can-i-determine-if-my-merge-request-will-make-it-into-the-monthly-release).
 
