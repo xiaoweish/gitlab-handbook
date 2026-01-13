@@ -13,7 +13,6 @@ The goal of this workshop is to give you a look into all of the features the Git
 
 For this lab, we are going to use a predefined instruction file to assist the Duo Agentic Chat in creating our issues and MR.
 
-
 1. Go to your repository.
 
 1. Select **+ > New file**.
