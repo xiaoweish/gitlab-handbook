@@ -9,8 +9,6 @@ This guide enables teams to run their own performance regression testing without
 
 **Who this is for**: Teams who understand what they're testing and why. If you need help defining what to test or how to test a new component, [escalate to Performance Enablement](#when-to-escalate-to-performance-enablement).
 
-This is based on learnings from [Rails 7.2](https://gitlab.com/gitlab-org/gitlab/-/issues/579847) and [Ruby 3.3](https://gitlab.com/gitlab-org/gitlab/-/issues/516194) upgrade testing.
-
 ## When to Use This Guide
 
 - Validating performance under load
