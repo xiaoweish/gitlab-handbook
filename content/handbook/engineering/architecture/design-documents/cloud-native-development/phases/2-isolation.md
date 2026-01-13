@@ -144,7 +144,8 @@ For GitLab-developed services we intend to strongly focus on using the images pr
 Using CNG images for GitLab-developed services is a great way to dogfood the multi-arch images we already build for our customers.
 Additionally, it avoids costs associated with developing and maintaining separate container image pipelines.
 
-We have to be cognizant of some limitations at the moment, which will effect the degree to which users can make use of the container-based Service Runtime.
+We have to be cognizant of some limitations at the moment, which will effect the degree to which users can make use of the container-based Service Runtime. 
+Where a particular service or service version is not supported by CNG, GDK will provide graceful degradation in the sense that existing source-based Service Runner will be used. 
 
 #### Only a subset of services is currently supported by CNG
 
@@ -170,12 +171,13 @@ While we would still support this use-case, **the user will not be able to benef
 For other components, such as the GitLab HTTP Router, the GDK does not support the version to be directly configured by the user.
 Instead, it is read from specific file, similar to the [version files mentioned in the GitLab Release Platform design document](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_193).
 
-When a service is integrated in [the GitLab Release Platform's Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), the manifest availiable in the working copy of the monolith's repository can be used instead of the currently used version file. 
+When a service is integrated in [the GitLab Release Platform's Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), the Release Manifest can be used 
+to find suitable CNG images for the currently checked-out working copy of the monolith. 
 
 When a service is not integrated in [the GitLab Release Platform's Release Manifest](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191), we will not [not be able to retrieve the CNG image](https://docs.google.com/document/d/12TZ_z6f_h1dIf8REeUqamfKBzqyIrU7FABtwajyx4uA/edit?usp=sharing).
-**In this case, the user will not be able to benefit from containerized services.**
+**In this case, the user will not be able to benefit from containerized services**
 
-It is assumed that, as adoption of the proposed [Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191) grows, only few edge cases will remain, where
+I assume that, as adoption of the proposed [Release Platform](https://gitlab.com/gitlab-com/content-sites/internal-handbook/-/merge_requests/7674/diffs#de7f639f645587dc201411c8c0d5a385112b83d2_0_191) grows, only few edge cases will remain, where
 developers cannot use the container-based Service Runtime. 
 
 ### Relation to UBT / TUBE
@@ -208,7 +210,7 @@ However, as this is still a relatively new feature with likely instabilities and
 
 As it does not provide a Docker API-compatible interface, it would require a seperate implementation just for MacOS, ultimately defying the point of providing isolation from the host operating system. 
 
-## Rollout Plan
+## Implementation and Rollout Plan
 
 We intend to migrate a few components to the new Service Runner, while essentially leaving GDK's default configuration unchanged.
 
