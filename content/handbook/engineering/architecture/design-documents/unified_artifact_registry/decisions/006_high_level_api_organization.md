@@ -10,7 +10,7 @@ toc_hide: true
 The Unified Artifact Registry requires a comprehensive API design with the following constraints:
 
 1. **Two API categories**: Management APIs to interact with registry concepts, and Artifact Management Client APIs that follow strict specifications to be used by specific clients.
-1. **Follow the database data organization**: The API endpoints are organized by artifact format, matching the database schema where repositories have format-specific tables and fields. This one-to-one mapping simplifies implementation by avoiding complex multi-format abstractions and enables format-specific optimizations.
+1. **Follow the database data organization**: The API endpoints are organized by artifact format, matching the database schema (see [ADR-004](004_high_level_database_organization.md)) where repositories have format-specific tables and fields. This one-to-one mapping simplifies implementation by avoiding complex multi-format abstractions and enables format-specific optimizations.
 
 All API endpoints will be mounted to a base URL and common prefix which, among other things, will contain other metadata on the API such as the version. These will be determined during implementation. The specifications in this document omit this base path for readability.
 
