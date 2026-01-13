@@ -3,8 +3,6 @@ title: "Data Quality Program"
 description: "GitLab Data Quality Program framework, standards, and procedures for ensuring trusted data across the enterprise"
 ---
 
-# Data Quality Program
-
 ## Overview
 
 The Data Quality Program establishes comprehensive standards and procedures to enhance trust in GitLab's data assets, enabling accurate insights and effective decision-making while reducing manual data correction efforts. This program is led by the Data Governance & Quality team and covers all enterprise data domains.
@@ -23,7 +21,7 @@ The Data Quality Program establishes comprehensive standards and procedures to e
 The GitLab Data Quality Program measures quality across six key dimensions:
 
 |Dimension|Definition
-|-----------|----------|
+|-----------|----------
 |**Accuracy**|Data correctly represents real-world entities and values
 |**Completeness**|All required data fields are populated
 |**Consistency**|Data aligns across different systems and over time
@@ -74,12 +72,12 @@ Open a Data Quality issue when you discover:
 <details>
 <summary><b>Step 2: Complete Required Information</b></summary>
 
-##### Issue Classification & Severity
+#### Issue Classification & Severity
 
 Select severity level based on business impact:
 
 |Severity|Business Impact|Response SLA
-|---|---|---|
+|---|---|---
 |**Sev1 - Critical**|Revenue/customer affecting|4 hours
 |**Sev2 - High**|Executive reporting affected|24 hours
 |**Sev3 - Medium**|Operational inefficiency|72 hours
@@ -175,7 +173,7 @@ A comprehensive workflow diagram detailing decision points, escalation paths, an
 All resolved issues require root cause classification:
 
 |Label|Category|Description|Examples
-|---|---|---|---|
+|---|---|---|---
 |`RC::Technical-Implementation`|Technical|Code logic errors, implementation issues, technical debt|Join logic errors, optimization issues
 |`RC::Data-Integration`|Integration|Cross-system issues, pipeline failures|ETL failures, sync errors
 |`RC::Quality-Assurance`|Testing|Testing gaps, validation misses, monitoring failures|Missing dbt tests, no alerts
@@ -190,7 +188,7 @@ All resolved issues require root cause classification:
 Assign a prevention score (1-5) to each resolved issue:
 
 |Score|Definition|Required Action
-|---|---|---|
+|---|---|---
 |**5**|Highly Preventable - Basic checks should have caught|Document prevention measures
 |**4**|Easily Preventable - Simple validation would help|Add monitoring/tests
 |**3**|Moderately Preventable - Requires process changes|Consider improvements
@@ -202,7 +200,7 @@ Assign a prevention score (1-5) to each resolved issue:
 #### Prevention Guidelines by Root Cause
 
 |Root Cause Category|Typical Score|Common Prevention Measures
-|---|---|---|
+|---|---|---
 |RC::Quality-Assurance|4-5|Add dbt tests, Monte Carlo monitors
 |RC::Process-Business-Rules|3-4|Update documentation, training
 |RC::Technical-Implementation|3-4|Code reviews, refactoring
@@ -291,7 +289,7 @@ The quarterly retrospective drives continuous improvement by:
 ## Roles & Responsibilities (RACI Matrix)
 
 |Activity|Data Governance|Functional Analytics|Data/Engineering|Business Stakeholders
-|---|---|---|---|---|
+|---|---|---|---|---
 |**Program Strategy**|R, A|C|C|I
 |**Issue Detection**|I|R|R|R
 |**Issue Triage**|A|C|C|I
@@ -336,7 +334,7 @@ The quarterly retrospective drives continuous improvement by:
 ### Current Tools
 
 |Tool|Purpose|Current Use
-|---|---|---|
+|---|---|---
 |**Snowflake**|Data Platform|Native quality testing, data profiling
 |**dbt**|Transformation|Quality tests in pipelines
 |**Tableau**|Visualization|Dashboard monitoring, alerts
