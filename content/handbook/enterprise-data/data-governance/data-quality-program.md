@@ -22,14 +22,14 @@ The Data Quality Program establishes comprehensive standards and procedures to e
 
 The GitLab Data Quality Program measures quality across six key dimensions:
 
-| Dimension | Definition 
+|Dimension|Definition
 |-----------|------------|
-| **Accuracy** | Data correctly represents real-world entities and values 
-| **Completeness** | All required data fields are populated 
-| **Consistency** | Data aligns across different systems and over time 
-| **Timeliness** | Data is available within expected timeframes 
-| **Validity** | Data conforms to defined formats and business rules 
-| **Uniqueness** | No inappropriate duplicate records exist 
+|**Accuracy**|Data correctly represents real-world entities and values
+|**Completeness**|All required data fields are populated
+| **Consistency**|Data aligns across different systems and over time
+|**Timeliness**|Data is available within expected timeframes
+|**Validity**|Data conforms to defined formats and business rules
+|**Uniqueness**|No inappropriate duplicate records exist
 
 *Note: Specific target thresholds will be established through baseline measurements and domain-specific requirements.*
 
@@ -84,7 +84,7 @@ Select severity level based on business impact:
 
 **⚠️ For Sev1/Sev2 issues:** Immediately notify #data-team Slack channel and tag `@data-governance`
 
-For more details on Incident management and Severity Levels, kindly refer the [Data Team Incident Management](https://handbook.gitlab.com/handbook/enterprise-data/data-governance/incident-management/) Handbook Page.
+For more details on Incident management and Severity Levels, kindly refer the [Data Team Incident Management](/handbook.gitlab.com/handbook/enterprise-data/data-governance/incident-management/) Handbook Page.
 
 ##### Problem Description
 
@@ -110,8 +110,6 @@ For more details on Incident management and Severity Levels, kindly refer the [D
 - **ARR Impact:** Dollar amount or "None"  
 - **Records Impacted:** Estimated count
 - **Strategic Impact:** Business implications
-
-##### Systems Information
 
 ##### Systems Information
 
@@ -186,13 +184,13 @@ A comprehensive workflow diagram detailing decision points, escalation paths, an
 
 All resolved issues require root cause classification:
 
-| Label | Category | Description | Examples |
-|-------|----------|-------------|----------|
-| `RC::Technical-Implementation` | Technical | Code logic errors, implementation issues, technical debt | Join logic errors, optimization issues |
-| `RC::Data-Integration` | Integration | Cross-system issues, pipeline failures | ETL failures, sync errors |
-| `RC::Quality-Assurance` | Testing | Testing gaps, validation misses, monitoring failures | Missing dbt tests, no alerts |
-| `RC::Process-Business-Rules` | Process | Documentation gaps, business rules, training needs | Unclear requirements, process gaps |
-| `RC::Source-System` | External | Source system configurations, refresh timing | Vendor issues, API changes |
+|Label|Category|Description|Examples|
+|---|---|---|---|
+|`RC::Technical-Implementation`|Technical|Code logic errors, implementation issues, technical debt|Join logic errors, optimization issues|
+|`RC::Data-Integration`|Integration|Cross-system issues, pipeline failures|ETL failures, sync errors|
+|`RC::Quality-Assurance`|Testing|Testing gaps, validation misses, monitoring failures|Missing dbt tests, no alerts|
+|`RC::Process-Business-Rules`|Process|Documentation gaps, business rules, training needs|Unclear requirements, process gaps|
+|`RC::Source-System`|External|Source system configurations, refresh timing|Vendor issues, API changes|
 
 ### Prevention Framework
 
@@ -201,45 +199,40 @@ All resolved issues require root cause classification:
 
 Assign a prevention score (1-5) to each resolved issue:
 
-| Score | Definition | Required Action |
-|-------|------------|-----------------|
-| **5** | Highly Preventable - Basic checks should have caught | Document prevention measures |
-| **4** | Easily Preventable - Simple validation would help | Add monitoring/tests |
-| **3** | Moderately Preventable - Requires process changes | Consider improvements |
-| **2** | Difficult to Prevent - Complex dependencies | Monitor for patterns |
-| **1** | Not Preventable - External factors | Document for awareness |
+|Score|Definition|Required Action|
+|---|---|---|
+|**5**|Highly Preventable - Basic checks should have caught|Document prevention measures|
+|**4**|Easily Preventable - Simple validation would help|Add monitoring/tests|
+|**3**|Moderately Preventable - Requires process changes|Consider improvements|
+|**2**|Difficult to Prevent - Complex dependencies|Monitor for patterns|
+|**1**|Not Preventable - External factors|Document for awareness|
 
 **For scores 4-5:** Specify prevention measures in the issue
 
 #### Prevention Guidelines by Root Cause
 
-| Root Cause Category | Typical Score | Common Prevention Measures |
-|-------------------|---------------|---------------------------|
-| RC::Quality-Assurance | 4-5 | Add dbt tests, Monte Carlo monitors |
-| RC::Process-Business-Rules | 3-4 | Update documentation, training |
-| RC::Technical-Implementation | 3-4 | Code reviews, refactoring |
-| RC::Data-Integration | 2-3 | Cross-system validation |
-| RC::Source-System | 1-2 | External monitoring, vendor communication |
+|Root Cause Category|Typical Score|Common Prevention Measures|
+|---|---|---|
+|RC::Quality-Assurance|4-5|Add dbt tests, Monte Carlo monitors|
+|RC::Process-Business-Rules|3-4|Update documentation, training|
+|RC::Technical-Implementation|3-4|Code reviews, refactoring|
+|RC::Data-Integration|2-3|Cross-system validation|
+|RC::Source-System|1-2|External monitoring, vendor communication|
 
 </details>
 
 <details>
 <summary><b>Resolution Checklist</b></summary>
 
-Before closing an issue, complete:
+Complete all items in the resolution checklist provided in the issue template, ensuring:
 
-- [ ] Root cause identified and documented
-- [ ] Fix implemented and tested
-- [ ] Downstream impacts assessed
-- [ ] Prevention score assigned (1-5)
-- [ ] For scores 4-5: Prevention measures documented
-- [ ] Validation completed:
-  - [ ] DBT tests added/updated
-  - [ ] Monte Carlo monitors configured (if applicable)
-  - [ ] Cross-system validation done
-  - [ ] Documentation updated
-- [ ] Stakeholders notified
-- [ ] Pattern documented for future reference
+- Root cause is documented with appropriate RC label
+- Prevention score (1-5) is assigned
+- For scores 4-5: Prevention measures are specified
+- All validation steps are completed
+- Stakeholders are notified
+
+*Refer to the Data Quality issue template for the complete checklist.*
 
 </details>
 
@@ -300,17 +293,17 @@ The quarterly retrospective drives continuous improvement by:
 
 ## Roles & Responsibilities (RACI Matrix)
 
-| Activity | Data Governance | Functional Analytics | Data/Engineering | Business Stakeholders |
-|----------|----------------|---------------------|------------------|---------------------|
-| **Program Strategy** | R, A | C | C | I |
-| **Issue Detection** | I | R | R | R |
-| **Issue Triage** | A | C | C | I |
-| **Issue Remediation** | C | R | R | I |
-| **Metric Definitions** | R | A | C | C |
-| **Quality Monitoring** | A | R | R | C |
-| **Prevention Measures** | R | C | R | I |
-| **Retrospectives** | R, A | C | C | I |
-| **Communication** | A | R | C | I |
+|Activity|Data Governance|Functional Analytics|Data/Engineering|Business Stakeholders|
+|---|---|---|---|---|
+|**Program Strategy**|R, A|C|C|I|
+|**Issue Detection**|I|R|R|R|
+|**Issue Triage**|A|C|C|I|
+|**Issue Remediation**|C|R|R|I|
+|**Metric Definitions**|R|A|C|C|
+|**Quality Monitoring**|A|R|R|C|
+|**Prevention Measures**|R|C|R|I|
+|**Retrospectives**|R, A|C|C|I|
+|**Communication**|A|R|C|I|
 
 *R = Responsible (does the work), A = Accountable (decision maker), C = Consulted (input), I = Informed (updated)*
 
@@ -342,12 +335,12 @@ The quarterly retrospective drives continuous improvement by:
 
 ### Current Tools
 
-| Tool | Purpose | Current Use |
-|------|---------|-------------|
-| **Snowflake** | Data Platform | Native quality testing, data profiling |
-| **dbt** | Transformation | Quality tests in pipelines |
-| **Tableau** | Visualization | Dashboard monitoring, alerts |
-| **GitLab** | Issue Tracking | DQ issue management |
+|Tool|Purpose|Current Use|
+|---|---|---|
+|**Snowflake**|Data Platform|Native quality testing, data profiling|
+|**dbt**|Transformation|Quality tests in pipelines|
+|**Tableau**|Visualization|Dashboard monitoring, alerts|
+|**GitLab**|Issue Tracking|DQ issue management|
 
 ### Planned Enhancements
 
