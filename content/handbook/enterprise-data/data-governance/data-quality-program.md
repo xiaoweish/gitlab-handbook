@@ -12,7 +12,7 @@ The Data Quality Program establishes comprehensive standards and procedures to e
 ### Program Objectives
 
 - **Measure** data quality objectives across all dimensions
-- **Track** progress against specific, measurable targets  
+- **Track** progress against specific, measurable targets
 - **Report** on program effectiveness at multiple levels
 - **Improve** continuously through data-driven insights
 
@@ -23,10 +23,10 @@ The Data Quality Program establishes comprehensive standards and procedures to e
 The GitLab Data Quality Program measures quality across six key dimensions:
 
 |Dimension|Definition
-|-----------|------------|
+|-----------|----------|
 |**Accuracy**|Data correctly represents real-world entities and values
 |**Completeness**|All required data fields are populated
-| **Consistency**|Data aligns across different systems and over time
+|**Consistency**|Data aligns across different systems and over time
 |**Timeliness**|Data is available within expected timeframes
 |**Validity**|Data conforms to defined formats and business rules
 |**Uniqueness**|No inappropriate duplicate records exist
@@ -35,13 +35,15 @@ The GitLab Data Quality Program measures quality across six key dimensions:
 
 ### Implementation Approach
 
-The Data Quality Program will be implemented through close partnership with domain stakeholders and functional data stewarda. Each domain's unique requirements and challenges will be addressed through:
+The Data Quality Program will be implemented through close partnership with domain stakeholders and functional data stewards. Each domain's unique requirements and challenges will be addressed through:
+
 - Collaborative baseline assessments with domain teams
 - Co-development of domain-specific quality thresholds
 - Joint ownership of improvement initiatives
 - Regular touchpoints with domain stewards for continuous refinement
 
 **Timeline:**
+
 - **FY27**: Pilot implementation for Product domain to establish frameworks, processes, and best practices
 - **FY27-28**: Expand program to additional domains based on pilot learnings and domain readiness
 
@@ -50,6 +52,7 @@ The Data Quality Program will be implemented through close partnership with doma
 ### When to Open a Data Quality Issue
 
 Open a Data Quality issue when you discover:
+
 - **Inaccurate Data** - Values that don't match reality (e.g., incorrect revenue amounts)
 - **Missing Data** - NULL or empty fields that should exist (e.g., missing customer IDs)
 - **Inconsistent Data** - Conflicting information across systems (e.g., different customer counts in Salesforce vs. Snowflake)
@@ -75,45 +78,41 @@ Open a Data Quality issue when you discover:
 
 Select severity level based on business impact:
 
-| Severity | Business Impact | Response SLA |
-|----------|----------------|--------------|
-| **Sev1 - Critical** | Revenue/customer affecting | 4 hours | 
-| **Sev2 - High** | Executive reporting affected | 24 hours | 
-| **Sev3 - Medium** | Operational inefficiency | 72 hours | 
-| **Sev4 - Low** | Minor inconvenience | 1 week |
+|Severity|Business Impact|Response SLA
+|---|---|---|
+|**Sev1 - Critical**|Revenue/customer affecting|4 hours
+|**Sev2 - High**|Executive reporting affected|24 hours
+|**Sev3 - Medium**|Operational inefficiency|72 hours
+|**Sev4 - Low**|Minor inconvenience|1 week
 
 **⚠️ For Sev1/Sev2 issues:** Immediately notify #data-team Slack channel and tag `@data-governance`
 
-For more details on Incident management and Severity Levels, kindly refer the [Data Team Incident Management](/handbook.gitlab.com/handbook/enterprise-data/data-governance/incident-management/) Handbook Page.
+For more details on Incident management and Severity Levels, kindly refer the [Data Team Incident Management](/handbook/enterprise-data/data-governance/incident-management/) Handbook Page.
 
 ##### Problem Description
 
 **Required Details:**
+
 - **What is the problem?** - Detailed description of the issue
 - **Where was it discovered?** - Dashboard, report, system, or process
 - **When was it first noticed?** - Date and time of discovery
 - **Identifying Fields** - UUID, Hostname, Namespace_ID, Subscription ID, etc.
 
-**Technical Evidence (Required):**
-```sql
--- Include relevant SQL queries
--- Provide specific record examples
--- Show before/after comparisons
-```
-- Screenshots of incorrect data
-- Error messages or logs
-- Expected vs. actual values
+**Technical Evidence:**
+
+Complete the evidence section in the issue template with relevant SQL queries, screenshots, and data samples.
 
 ##### Impact Assessment
 
 - **Customer Impact:** Number affected or "None"
-- **ARR Impact:** Dollar amount or "None"  
+- **ARR Impact:** Dollar amount or "None"
 - **Records Impacted:** Estimated count
 - **Strategic Impact:** Business implications
 
 ##### Systems Information
 
 Complete the systems and domain checkboxes provided in the issue template:
+
 - **Primary Affected System** - Select all systems where the issue occurs
 - **Data Domain Affected** - Identify which business domain is impacted
 
@@ -123,12 +122,14 @@ Complete the systems and domain checkboxes provided in the issue template:
 <summary><b>Step 3: Apply Labels</b></summary>
 
 Use the quick label command:
-```
+
+```bash
 /label ~"Data Quality Issue" ~"Sev[1-4]" ~"Champion: [Domain]" ~"Team: [TeamName]" ~"DQ-[Dimension]" ~"RC::[Category]" ~"workflow::1 - triage & validation"
 ```
 
 **Example:**
-```
+
+```bash
 /label ~"Data Quality Issue" ~"Sev2" ~"Champion: Sales" ~"Team: Analytics Engineering" ~"DQ-Accuracy" ~"RC::Data-Integration" ~"workflow::1 - triage & validation"
 ```
 
@@ -147,36 +148,25 @@ Use the quick label command:
 
 **Detection → Triage & Validation → Investigation → Resolution → Prevention → Closed**
 
-
 <details>
 <summary><b>Triage Process</b></summary>
 
 **For Issue Triagers:**
 
-1. **Validate Severity** - Confirm severity matches business impact
+1. **Validate Severity** - Confirm it matches business impact
 2. **Check for Duplicates** - Search for similar existing issues
-3. **Apply DQ Dimension Label** - Select from:
-   - `DQ-Accuracy`
-   - `DQ-Completeness`
-   - `DQ-Consistency`
-   - `DQ-Timeliness`
-   - `DQ-Validity`
-   - `DQ-Uniqueness`
-4. **Assign DRI** based on issue type:
-   - Source system issues → Engineering/Platform team
-   - Transformation issues → Analytics Engineering
-   - Business logic issues → Functional Analytics team
+3. **Apply DQ Dimension Label** - Use appropriate `DQ-[Dimension]` label
+4. **Assign DRI** based on issue type
 5. **Set Workflow State** - Move to appropriate stage
-6. **Communicate** - Notify assigned team via Slack if Sev1/Sev2
+6. **Communicate** - Notify via Slack if Sev1/Sev2
 
 </details>
 
 ### Data Quality Issue Management Workflow
 
-**📋 Detailed Workflow Diagram - Coming Soon**
+**Detailed Workflow Diagram - Coming Soon**
 
 A comprehensive workflow diagram detailing decision points, escalation paths, and automated triggers for data quality issue management is currently being developed and will be added to this handbook page.
-
 
 *For current procedures, please follow the steps outlined in the sections above.*
 
@@ -184,13 +174,13 @@ A comprehensive workflow diagram detailing decision points, escalation paths, an
 
 All resolved issues require root cause classification:
 
-|Label|Category|Description|Examples|
+|Label|Category|Description|Examples
 |---|---|---|---|
-|`RC::Technical-Implementation`|Technical|Code logic errors, implementation issues, technical debt|Join logic errors, optimization issues|
-|`RC::Data-Integration`|Integration|Cross-system issues, pipeline failures|ETL failures, sync errors|
-|`RC::Quality-Assurance`|Testing|Testing gaps, validation misses, monitoring failures|Missing dbt tests, no alerts|
-|`RC::Process-Business-Rules`|Process|Documentation gaps, business rules, training needs|Unclear requirements, process gaps|
-|`RC::Source-System`|External|Source system configurations, refresh timing|Vendor issues, API changes|
+|`RC::Technical-Implementation`|Technical|Code logic errors, implementation issues, technical debt|Join logic errors, optimization issues
+|`RC::Data-Integration`|Integration|Cross-system issues, pipeline failures|ETL failures, sync errors
+|`RC::Quality-Assurance`|Testing|Testing gaps, validation misses, monitoring failures|Missing dbt tests, no alerts
+|`RC::Process-Business-Rules`|Process|Documentation gaps, business rules, training needs|Unclear requirements, process gaps
+|`RC::Source-System`|External|Source system configurations, refresh timing|Vendor issues, API changes
 
 ### Prevention Framework
 
@@ -199,25 +189,25 @@ All resolved issues require root cause classification:
 
 Assign a prevention score (1-5) to each resolved issue:
 
-|Score|Definition|Required Action|
+|Score|Definition|Required Action
 |---|---|---|
-|**5**|Highly Preventable - Basic checks should have caught|Document prevention measures|
-|**4**|Easily Preventable - Simple validation would help|Add monitoring/tests|
-|**3**|Moderately Preventable - Requires process changes|Consider improvements|
-|**2**|Difficult to Prevent - Complex dependencies|Monitor for patterns|
-|**1**|Not Preventable - External factors|Document for awareness|
+|**5**|Highly Preventable - Basic checks should have caught|Document prevention measures
+|**4**|Easily Preventable - Simple validation would help|Add monitoring/tests
+|**3**|Moderately Preventable - Requires process changes|Consider improvements
+|**2**|Difficult to Prevent - Complex dependencies|Monitor for patterns
+|**1**|Not Preventable - External factors|Document for awareness
 
 **For scores 4-5:** Specify prevention measures in the issue
 
 #### Prevention Guidelines by Root Cause
 
-|Root Cause Category|Typical Score|Common Prevention Measures|
+|Root Cause Category|Typical Score|Common Prevention Measures
 |---|---|---|
-|RC::Quality-Assurance|4-5|Add dbt tests, Monte Carlo monitors|
-|RC::Process-Business-Rules|3-4|Update documentation, training|
-|RC::Technical-Implementation|3-4|Code reviews, refactoring|
-|RC::Data-Integration|2-3|Cross-system validation|
-|RC::Source-System|1-2|External monitoring, vendor communication|
+|RC::Quality-Assurance|4-5|Add dbt tests, Monte Carlo monitors
+|RC::Process-Business-Rules|3-4|Update documentation, training
+|RC::Technical-Implementation|3-4|Code reviews, refactoring
+|RC::Data-Integration|2-3|Cross-system validation
+|RC::Source-System|1-2|External monitoring, vendor communication
 
 </details>
 
@@ -252,6 +242,7 @@ If a DQ issue requires immediate intervention:
 ### Purpose
 
 The quarterly retrospective drives continuous improvement by:
+
 - Identifying patterns across individual issues
 - Understanding root causes beyond symptoms
 - Sharing knowledge across teams
@@ -260,11 +251,13 @@ The quarterly retrospective drives continuous improvement by:
 ### Process
 
 #### 1. Data Collection
+
 - Compile all DQ issues from the quarter
 - Include Monte Carlo alerts and Tableau monitoring
 - Document: Issue details, root cause, impact, resolution
 
 #### 2. Analysis
+
 - Categorize by dimension, severity, and root cause
 - Calculate metrics:
   - Issue volume by domain
@@ -273,7 +266,9 @@ The quarterly retrospective drives continuous improvement by:
   - Prevention score distribution
 
 #### 3. Retrospective Meeting
+
 **Agenda:**
+
 - Review metrics and trends
 - Celebrate wins and improvements
 - Analyze recurring patterns
@@ -281,35 +276,38 @@ The quarterly retrospective drives continuous improvement by:
 - Prioritize improvement actions
 
 #### 4. Action Planning
+
 - Assign owners to improvements
 - Set implementation timelines
 - Update documentation
 - Schedule follow-ups
 
 #### 5. Progress Tracking
+
 - Monitor improvement effectiveness
 - Adjust strategies based on outcomes
 - Report to Data Steering Committee
 
 ## Roles & Responsibilities (RACI Matrix)
 
-|Activity|Data Governance|Functional Analytics|Data/Engineering|Business Stakeholders|
+|Activity|Data Governance|Functional Analytics|Data/Engineering|Business Stakeholders
 |---|---|---|---|---|
-|**Program Strategy**|R, A|C|C|I|
-|**Issue Detection**|I|R|R|R|
-|**Issue Triage**|A|C|C|I|
-|**Issue Remediation**|C|R|R|I|
-|**Metric Definitions**|R|A|C|C|
-|**Quality Monitoring**|A|R|R|C|
-|**Prevention Measures**|R|C|R|I|
-|**Retrospectives**|R, A|C|C|I|
-|**Communication**|A|R|C|I|
+|**Program Strategy**|R, A|C|C|I
+|**Issue Detection**|I|R|R|R
+|**Issue Triage**|A|C|C|I
+|**Issue Remediation**|C|R|R|I
+|**Metric Definitions**|R|A|C|C
+|**Quality Monitoring**|A|R|R|C
+|**Prevention Measures**|R|C|R|I
+|**Retrospectives**|R, A|C|C|I
+|**Communication**|A|R|C|I
 
 *R = Responsible (does the work), A = Accountable (decision maker), C = Consulted (input), I = Informed (updated)*
 
 ### Key Responsibilities by Role
 
 #### Data Governance Team
+
 - Lead program strategy and implementation
 - Design and maintain quality frameworks
 - Conduct stakeholder assessments
@@ -318,6 +316,7 @@ The quarterly retrospective drives continuous improvement by:
 - Report to Data Steering Committee
 
 #### Functional Analytics Teams
+
 - Maintain accurate metric definitions
 - Implement quality monitoring for owned domains
 - Lead remediation for domain-specific issues
@@ -325,6 +324,7 @@ The quarterly retrospective drives continuous improvement by:
 - Contribute to data catalog (Atlan)
 
 #### Analytics/Data Engineering Teams
+
 - Implement high-quality data products
 - Establish proactive monitoring
 - Expand Monte Carlo coverage
@@ -335,37 +335,41 @@ The quarterly retrospective drives continuous improvement by:
 
 ### Current Tools
 
-|Tool|Purpose|Current Use|
+|Tool|Purpose|Current Use
 |---|---|---|
-|**Snowflake**|Data Platform|Native quality testing, data profiling|
-|**dbt**|Transformation|Quality tests in pipelines|
-|**Tableau**|Visualization|Dashboard monitoring, alerts|
-|**GitLab**|Issue Tracking|DQ issue management|
+|**Snowflake**|Data Platform|Native quality testing, data profiling
+|**dbt**|Transformation|Quality tests in pipelines
+|**Tableau**|Visualization|Dashboard monitoring, alerts
+|**GitLab**|Issue Tracking|DQ issue management
 
 ### Planned Enhancements
 
 #### Monte Carlo Implementation
+
 - Add/Modify alerts as needed for issue identification including Data freshness and volume monitoring for models/tables
 
-#### Atlan Integration  
+#### Atlan Integration
+
 - Expand usage as centralized source for metric definitions
 - Data lineage tracking for impact analysis
 - Business glossary maintenance
 
 #### Enhanced dbt Testing
+
 - Increase test coverage across critical data models
 - Custom business rule validation
 - Improved test documentation
 
 #### Tableau Quality Scorecards
+
 - Build domain-specific quality dashboards
 - Track DQ metrics and trends
 - Executive summary views
 
-
 ## Additional Resources
 
 ### Documentation
+
 - [Data Quality Issue Template](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=data_quality_issue)
 - [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 - [Data Governance](/handbook/enterprise-data/data-governance/)
@@ -374,6 +378,7 @@ The quarterly retrospective drives continuous improvement by:
 - [Data Sources & SLOs](/handbook/enterprise-data/platform/#data-sources)
 
 ### Quick Links
+
 - **Report Issue:** [New DQ Issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=data_quality_issue)
 - **View Issues:** [Open DQ Issues](https://gitlab.com/gitlab-data/analytics/-/issues?label_name%5B%5D=Data+Quality+Issue)
 - **Slack:** #data-team, #data-governance-quality
