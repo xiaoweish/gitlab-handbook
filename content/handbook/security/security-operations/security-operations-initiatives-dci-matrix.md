@@ -27,10 +27,10 @@ This matrix defines roles and responsibilities for Security Operations initiativ
 | **Alert Triage & Response** | I | **DRI** | C | I | I | I | I |
 | **Incident Response Log Support** | C | **DRI** | I | I | I | I | C |
 | **Compliance Audit Data Extraction** | **DRI** | I | I | C | I | I | I |
-| **Logging Gap Identification** | C | **DRI** | **DRI** | C | I | C | C |
+| **Logging Gap Identification** | C | **DRI** | C | C | I | C | C |
 | **Logging Requirements Definition** | C | C | C | **DRI** | I | C | C |
 | **SIEM Query Optimization** | **DRI** | C | C | I | I | I | I |
-| **Log Data Retention Policy** | **DRI** | C | I | **DRI** | C | I | I |
+| **Log Data Retention Policy** | C | C | I | **DRI** | C | I | I |
 | **Security Monitoring Workflows** | C | **DRI** | C | I | I | I | I |
 | **Platform Training & Adoption** | **DRI** | C | C | I | I | I | I |
 | **Detection Engineering Metrics** | C | I | **DRI** | I | C | I | I |
