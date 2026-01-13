@@ -74,14 +74,7 @@ Open a Data Quality issue when you discover:
 
 #### Issue Classification & Severity
 
-Select severity level based on business impact:
-
-|Severity|Business Impact|Response SLA
-|---|---|---
-|**Sev1 - Critical**|Revenue/customer affecting|4 hours
-|**Sev2 - High**|Executive reporting affected|24 hours
-|**Sev3 - Medium**|Operational inefficiency|72 hours
-|**Sev4 - Low**|Minor inconvenience|1 week
+Select the appropriate severity level (Sev1-4) based on business impact as defined in the issue template.
 
 **⚠️ For Sev1/Sev2 issues:** Immediately notify #data-team Slack channel and tag `@data-governance`
 
@@ -89,12 +82,7 @@ For more details on Incident management and Severity Levels, kindly refer the [D
 
 ##### Problem Description
 
-**Required Details:**
-
-- **What is the problem?** - Detailed description of the issue
-- **Where was it discovered?** - Dashboard, report, system, or process
-- **When was it first noticed?** - Date and time of discovery
-- **Identifying Fields** - UUID, Hostname, Namespace_ID, Subscription ID, etc.
+Provide comprehensive details in all required fields of the template, including technical evidence.
 
 **Technical Evidence:**
 
@@ -102,10 +90,7 @@ Complete the evidence section in the issue template with relevant SQL queries, s
 
 ##### Impact Assessment
 
-- **Customer Impact:** Number affected or "None"
-- **ARR Impact:** Dollar amount or "None"
-- **Records Impacted:** Estimated count
-- **Strategic Impact:** Business implications
+Complete all impact fields in the template (Customer, ARR, Records, Strategic Impact).
 
 ##### Systems Information
 
