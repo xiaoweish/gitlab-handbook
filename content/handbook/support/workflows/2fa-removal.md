@@ -300,11 +300,11 @@ On GitLab.com, MFA will be mandatory\* for users signing in with a password. Use
 
 - [Authenticate API requests with an access token](https://docs.gitlab.com/api/rest/authentication/#personal-project-and-group-access-tokens)
 - [Clone using a token](https://docs.gitlab.com/topics/git/clone/#clone-using-a-token)
-- [Authenticate with Container Registry](https://docs.gitlab.com/user/packages/container_registry/authenticate_with_container_registry/)
+- [Authenticate with Container Registry](https://docs.gitlab.com/user/packages/container_registry/authenticate_with_container_registry/#authenticate-with-a-token)
 
 ### Self-Service Options
 
-Users can send an Email OTP code to their primary email address or any [secondary email address](https://docs.gitlab.com/user/profile/#add-emails-to-your-user-profile) they have configured on their account.
+Users can send an Email OTP code to their primary email address or any verified [secondary email address](https://docs.gitlab.com/user/profile/#add-emails-to-your-user-profile) they have configured on their account.
 
 ### Support Intervention for Paid accounts
 
@@ -365,10 +365,10 @@ Potential scenarios where enforcement delay may be requested:
   - ***If the request is made by an enterprise owner targeting enterprise users***.
     - Collect all user IDs
     - Ensure these IDs all belong to the paid account and they are enterprise users (or meet [support's definition](/handbook/support/workflows/gitlab-com_overview/#enterprise-users)). ~/content/handbook/support/workflows/account_verification.md
-    - Ensure all target users already had `email_otp_required_after` set.
+    - Ensure all target users already had `email_otp_required_after` set. A GitLab.com admin can check this by visiting `/admin/users/<username>` and checking for the `Email OTP` field.
   - ***If the request is made by a top-level group owner targeting non-enterprise users***, we can only delay enforcement for one target user.
     - Collect the target user's ID and ensure it belongs to the paid account.
-    - Ensure the target user already had `email_otp_required_after` set. 
+    - Ensure the target user already had `email_otp_required_after` set. A GitLab.com admin can check this by visiting `/admin/users/<username>` and checking for the `Email OTP` field.
 6. File a [console escalation internal request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation%20%28Read-write%29) to set `email_otp_required_after` to the agreed future date for all applicable users.
 
 <!--template sourced from https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Default.md-->
