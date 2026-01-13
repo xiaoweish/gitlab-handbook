@@ -37,6 +37,9 @@ duplicated efforts across all of these teams.
 Defining a consistent set of standards can help us to build better solutions for our customers to also
 better observe how the platforms they are operating and performing.
 
+This will also directly help reduce the mean-time-to-recovery for incidents as it will reduce any
+potential confusion in high-stress incident situations with discrepancies in field naming conventions.
+
 ### DX Survey Results
 
 The [Aug 31, 2025 DX survey](https://app.getdx.com/snapshots/NDMzOA/drivers) provided a number of comments
