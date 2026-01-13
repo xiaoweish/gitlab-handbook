@@ -59,11 +59,11 @@ When a component is included:
 5. The HTTP Router service (being implemented for Cells) will route the request to the correct cell
 
 **Benefits:**
+
 - Has potential to also enable Self-Managed/Dedicated instances to use GitLab.com components (unless they're air-gapped)
 - Leverages existing remote include infrastructure
 - Can use aggressive caching for published component versions are immutable
   - Concern: Performance impact with non-published components? Do we allow/block that across different instances?
-
 
 ### 3.2. Publishing and Listing Components (Issue #442195)
 
@@ -82,7 +82,6 @@ This service would:
 - **Organization-scoped catalog:** Limit catalog to organization boundaries (conflicts with catalog's purpose)
 - **Repository mirroring:** Creates global uniqueness issues and path inconsistencies
 
-
 **Challenges:**
 
 - Unprecedented for the Pipeline Authoring group to own a service with uptime requirements
@@ -93,7 +92,6 @@ This service would:
 ## 4. Timeline and Scope
 
 ### Cells 1.0 (FY25-Q4)
-
 
 ### Protocells Migration
 
