@@ -4,6 +4,7 @@ description: "Traffic Analysis — Uncover traffic sources, top-performing keywo
 ---
 
 ## Overview
+
 SimilarWeb is used to understand search and organic traffic, and competitor Benchmarking.
 
 Tool is currently being implemented. Page WIP.
