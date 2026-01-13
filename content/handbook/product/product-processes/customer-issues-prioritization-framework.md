@@ -30,7 +30,7 @@ The outcomes the framework is aimed at providing:
 
 #### Customer success
 
-> "How can I easily see and track a list of issues requested by my customers without having to manually compile and maintain a list that requires constantly check-in on when solutions are expectd to be shipped."
+> "How can I easily see and track a list of issues requested by my customers without having to manually compile and maintain a list that requires constantly check-in on when solutions are expected to be shipped."
 
 ## Quickstart
 
