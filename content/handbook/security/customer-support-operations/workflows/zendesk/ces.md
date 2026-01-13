@@ -40,4 +40,4 @@ Please see our Zendesk triggers workflow
 
 ## Workato changes
 
-Please see our [Workato workflow](../workato)
+Please see our Workato workflow
