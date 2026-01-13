@@ -122,7 +122,7 @@ Some apps support multiple environments, tenants, and organizations. The environ
 
 **Multi-Purpose Apps**
 
-Generally, apps should serve as singular particular function, such as SSO or Provisioning. However, some apps may serve multiple functions (e.g. both SSO and SCIM). This is especially true for historical apps or those with specific limitations that do not allow splitting of functions across multiple app instances. In such cases, the app name will be determined based on app-visibility and purpose
+Generally, apps should serve as singular particular function, such as SSO or Provisioning. However, some apps may serve multiple functions (e.g. both SSO and SCIM). This is especially true for historical apps or those with specific limitations that do not allow splitting of functions across multiple app instances. In such cases, the app name will be determined based on app-visibility and purpose.
 
 - If the app is end-user visible, use a user-friendly name (e.g. `GitLab`)
 - If the app combines SSO and SCIM, use the SSO Apps naming convention (e.g. `GitLab - SSO`)
