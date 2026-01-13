@@ -19,7 +19,6 @@ As emphasized in [Upstream Studios' vision](/handbook/upstream-studios/vision-st
 - **Build designer connections**: Strengthen designer-to-designer relationships through [Design Studios](/handbook/product/ux/product-design/design-studios/), cross-stage collaboration, and peer feedback
 - **Advocate for quality with data**: Help designers define success criteria and hold the line on quality
 
-
 ## Team Skills Matrix
 
 We conduct an annual team skills analysis based on a [process recommended by Nielsen-Norman](https://www.nngroup.com/articles/skill-mapping/).
