@@ -18,14 +18,14 @@ To reduce coupling between the services and the system of the host, we evaluated
 The original idea was to reuse CNG Helm Charts and the underlying images to deploy services to Kubernetes when configured in production mode,
 while using extended images, based on the CNG images, in development mode.
 
-This should ensure smooth startup performance and a level of production parity, while using established tooling, such as SSH Development integrations in IDEs, for cloud-enabled development.
+This should ensure smooth startup performance and a level of production alignment, while using established tooling, such as SSH Development integrations in IDEs, for cloud-enabled development.
 
 However, our evaluation concluded that using the CNG Helm charts would [currently not be feasible](https://gitlab.com/groups/gitlab-org/-/epics/17447#note_2889556056)
 for several reasons, detailed in the referenced closing statement.
 
 ## Decision
 
-Services, which are not to receive code-changes can be started in a containerized mode using a [container runtime](./../phases/1-modularization/#service-runtime-types).
+Services, which are not to receive code changes can be started in a containerized mode using a [container runtime](./../phases/1-modularization/#service-runtime-types).
 
 ## Consequences
 
