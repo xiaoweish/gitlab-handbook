@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/gitlab
 
 {{% alert title="Note" color="primary" %}}
 
-This does not apply for `Incident` type issues. Please see our [incident workflow](../incidents) for more information on those.
+This does not apply for `Incident` type issues. Please see our incident workflow for more information on those.
 
 {{% /alert %}}
 
