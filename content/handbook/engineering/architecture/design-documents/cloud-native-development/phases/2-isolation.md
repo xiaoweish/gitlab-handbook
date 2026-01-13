@@ -4,11 +4,10 @@ status: proposed
 creation-date: 2025-11-26
 authors:
   - "@gitlab.mschoenlaub"
-  - "@kkloss"
 coaches:
   - "@splattael"
 dris:
-  - "@mgamea"
+  - "@kkloss"
 owning-stage: ~devops::developer experience
 participating-stages: []
 toc_hide: true
