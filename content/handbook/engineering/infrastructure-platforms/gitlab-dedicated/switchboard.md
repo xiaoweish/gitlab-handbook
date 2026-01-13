@@ -341,61 +341,12 @@ Stale feature flags create technical debt and obscure the intended behaviour of 
 | [External - Tenant Admin](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 | [Internal - Read Only](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 
-### User Access Matrix
+### User Permissions
 
-<details>
-<summary>Access matrix table</summary>
-
-| Permission | Internal - Operator | Internal - Support | Internal - Provisioner | Internal - Read Only | Internal - Hosted Runner Operator | Internal - Migration Operator | External - Tenant Admin | External - Read Only |
-|------------|---------------------|-------------------|----------------------|---------------------|----------------------------------|------------------------------|------------------------|---------------------|
-| **Fleet-Level Permissions** |
-| `create_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_gitlab_users` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_onboarding_tenants` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_sidekiq` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_maintenance` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `use_access_tokens` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `can_create_customer_notifications` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `can_access_customer_notifications` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_fleet_scheduled_changes` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `view_fleet_scheduled_changes` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `access_multiple_tenants` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_tenant_configuration` (fleet) | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| **Tenant-Level Permissions** |
-| `tenant_base_access` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `update_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `admin_update_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `update_tenant_json` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_tenant_configuration` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_tenant_users` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `create_tasks` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `create_jobs` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_jobs` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_audit_logs` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_root_credentials` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `create_hosted_runner_json` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `create_hosted_runner` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `list_hosted_runners` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `view_scheduled_changes` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_scheduled_changes` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_tenant_health_status` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `update_tenant_health_status` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `read_tenant_incidents` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `destroy_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `view_gitlab_users` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `manage_gitlab_users_in_tenant` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `view_job_logs` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| `json_override` | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-
-**Notes:**
-- Check boxes indicate which permissions are required for users to access this feature
-- Fleet-level permissions apply across all tenants
-- Tenant-level permissions require tenant access/context
-- External users (Tenant Admin, Read Only) never have fleet-level permissions
-- Some tenant-level permissions have additional conditions (e.g., "if tenant deployed")
-
-</details>
+| Functionality | Roles with Access | Fleet-Level (Y/N) | Permission Name (set by Engineering) |
+|---------------|-------------------|-------------------|--------------------------------------|
+| e.g. View runner |  |  |  |
+| e.g. Create runner |  |  |  |
 
 ### User experience goal :goal:
 
