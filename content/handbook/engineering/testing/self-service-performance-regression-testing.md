@@ -40,7 +40,7 @@ This handbook page provides comprehensive implementation guidance for running pe
 ### How to use these resources together
 
 1. **Read this handbook page** to understand the full process and implementation details
-2. **Copy the work item template** to track your progress and results
+2. **Open a work item using the template** to track your progress and results
 3. **Reference specific sections** of this handbook as you work through each phase
 4. **Document your findings** in the work item for team visibility
 
@@ -254,7 +254,7 @@ This links into [Standing up the Environment](#stand-up-environment). To run a b
 
 Execute GPT against your baseline environment to establish comparison metrics.
 
-**Steps**: [See "Running a Performance Test" template](#running-a-performance-test-template)
+**Steps**: [See "Running a Performance Test"](#running-a-performance-test)
 
 **Specific to baseline**:
 
@@ -290,7 +290,7 @@ Re-run the [Standing up the Environment](#stand-up-environment) steps with the c
 
 Execute the same test configuration against your upgraded environment.
 
-**Steps**: [See "Running a Performance Test" template](#running-a-performance-test-template)
+**Steps**: [See "Running a Performance Test"](#running-a-performance-test)
 
 **Specific to post-upgrade**:
 
@@ -322,7 +322,7 @@ flowchart LR
 - Compare baseline vs post-upgrade metrics
 - Check against [published thresholds](https://gitlab.com/gitlab-org/reference-architectures/-/wikis/Benchmarks/Latest/10k)
 - Identify any performance regressions
-- Review [Interpreting Results](#interpreting-your-results)
+- Review [Interpreting the Results](#interpreting-the-results)
 
 ### Document Findings
 
@@ -397,7 +397,7 @@ If you want to load a different repo, you can [include a tarball of the project]
 
 ---
 
-## Running a Performance Test (Template)
+## Running a Performance Test
 
 With GPT [running the test](https://gitlab.com/gitlab-org/quality/performance/-/blob/main/docs/k6.md#docker-recommended) is as simple as running:
 
@@ -477,7 +477,7 @@ https://gitlab.com/gitlab-org/build/omnibus-gitlab-mirror/-/jobs/12607844542/art
 
 ---
 
-## Interpreting Your Results
+## Interpreting the Results
 
 After running your baseline and post-upgrade tests, you need to understand what the metrics mean.
 
@@ -490,7 +490,7 @@ You can analyze the metrics several different ways:
   - Generating some graphs (script/other tool)
   - Manually comparing the results
 
-Use this framework to evaluate your results.
+Use this framework to evaluate your results and determine next steps.
 
 ### Green (On Track)
 
@@ -504,14 +504,18 @@ Use this framework to evaluate your results.
 - Metrics slightly above thresholds (5-10% over)
 - Minor regressions vs baseline (5-10% slower)
 - Investigate root cause, may need optimization
-- **Action**: Investigate cause, consider optimization, may need deeper analysis
+- **Action**: Determine if the performance trade-off is acceptable for your use case. If acceptable, document the changed baseline and proceed. If not, investigate optimization opportunities.
 
-### Red (Escalate)
+### Red (Rework Needed)
 
 - Metrics significantly above thresholds (> 10% over)
 - Major regressions vs baseline (> 10% slower)
-- Escalate to Performance Enablement for deeper analysis
-- **Action**: [Escalate to Performance Enablement](#when-to-escalate-to-performance-enablement)
+- Functionality breaks under load
+- **Action**: Investigate root cause and implement fixes. Re-run testing after changes to verify improvement.
+
+### Mixed Results
+
+If your results are mixed (some metrics Green, some Yellow or Red), focus on metrics most relevant to your change. Document trade-offs and fix the unacceptable problems.
 
 ### Example Metric Comparison
 
