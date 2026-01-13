@@ -78,7 +78,7 @@ Effective 2026-03-01, all Belgium-based team members are entitled to meal vouche
 
 - All GitLab Belgium Team Members
 - Prorated based on actual worked days (excludes weekends, public holidays, vacation days, sick leave and unpaid leave)
-- Team members receive meal vouchers based on their worked days during the previous month for the current month. E.g., if you worked 19 days in January, 19 meal vouchers (nominal value: €8) will be loaded to your meal card in February
+- Team members receive meal vouchers based on their worked days during the previous month for the current month. E.g., if you worked 19 days in February, 19 meal vouchers (nominal value: €8) will be loaded to your meal card in March
 - Part-time team members receive vouchers proportional to their working schedule
 
 </details>
