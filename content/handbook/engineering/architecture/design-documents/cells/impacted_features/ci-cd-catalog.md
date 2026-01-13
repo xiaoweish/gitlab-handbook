@@ -62,8 +62,8 @@ When a component is included:
 
 - Has potential to also enable Self-Managed/Dedicated instances to use GitLab.com components (unless they're air-gapped)
 - Leverages existing remote include infrastructure
-- Can use aggressive caching for published component versions are immutable
-  - Concern: Performance impact with non-published components? Do we allow/block that across different instances?
+- Can use aggressive caching since published component versions are immutable
+  - **Concern:** Performance impact with non-published components needs evaluation - should cross-instance access be allowed or blocked for unpublished components?
 
 ### 3.2. Publishing and Listing Components (Issue #442195)
 
