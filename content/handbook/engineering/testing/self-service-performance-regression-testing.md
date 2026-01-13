@@ -67,7 +67,7 @@ flowchart TD
     Upgrade_test --> Analysis
 
     %% Links
-    click Prep "#test-preperation"
+    click Prep "#test-preparation"
     click Setup "#setup-testing"
     click Baseline_test "#baseline-testing"
     click Upgrade_test "#upgrade-testing"
@@ -76,7 +76,7 @@ flowchart TD
 
 ---
 
-## Test Preperation
+## Test Preparation
 
 ```mermaid
 flowchart LR
@@ -341,7 +341,7 @@ flowchart LR
     . ./get-python-env/bin/activate
     ansible-playbook -i environments/<ENV_NAME>/inventory playbooks/uninstall.yml
 
-    # Terraform tear dwon
+    # Terraform tear down
     cd <terraform_folder_in_GET>
     terraform destroy
     ```
@@ -529,7 +529,7 @@ In this example, memory usage shows a minor increase (Yellow), but other metrics
 
 ### Identifying Relevant Metrics
 
-Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade, some commone metrics:
+Not all metrics are relevant to every change. Focus on metrics related to your specific upgrade, some common metrics:
 
 #### For Rails/Ruby upgrades
 
