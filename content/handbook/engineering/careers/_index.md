@@ -249,7 +249,9 @@ For more details on logistics of ending an interim or acting period please refer
   subgraph Based on Merit & Company Need
   eng:sfe-->eng:stfe-->eng:sstfe;
   eng:sbe-->eng:stbe-->eng:sstbe;
-  eng:sfs-->eng:stfs-->eng:sstfs;
+  eng:sfe-->eng:stfe-->eng:sstfe & eng:em;
+  eng:sbe-->eng:stbe-->eng:sstbe & eng:em;
+  eng:sfs-->eng:stfs-->eng:sstfs & eng:em;
 
   eng:em-->eng:sme-->eng:dir-->eng:sde-->eng:vpd;
   eng:sstbe & eng:sstfe & eng:sstfs-->eng:pre-->eng:dis-->eng:fel;
