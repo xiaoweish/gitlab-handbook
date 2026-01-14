@@ -273,6 +273,7 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 - Open and Select Partners in good standing may request 1,000 monthly GitLab Credits for Duo Agent Platform
 - Credits must be attached to an NFR subscription (SaaS or Self-Managed)
 - Partners with both SaaS and Self-Managed subscriptions may split the 1,000 credits (e.g., 500 each)
+- NFRs for GitLab Duo Agent Platform Self-Hosted are not available at this time
 
 #### Eligibility Requirements
 
