@@ -14,9 +14,13 @@ title: "Engineering Career Framework: Associate"
 
 ### Associate Leadership Competencies
 
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
+
 {{% include "includes/engineering-careers/associate-leadership-competency.md" %}}
-  
+
 ### Associate Technical Competencies
+
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
 
 {{% include "includes/engineering-careers/associate-technical-competency.md" %}}
 

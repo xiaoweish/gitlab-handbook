@@ -15,9 +15,13 @@ title: "Engineering Career Framework: Senior"
 
 ### Senior Leadership Competencies
 
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
+
 {{% include "includes/engineering-careers/senior-leadership-competency.md" %}}
 
 ### Senior Technical Competencies
+
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
 
 {{% include "includes/engineering-careers/senior-technical-competency.md" %}}
 

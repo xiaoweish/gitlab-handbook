@@ -9,15 +9,19 @@ title: "Engineering Career Framework: Principal"
 - [Principal Leadership Competencies](#principal-leadership-competencies)
 - [Principal Technical Competencies](#principal-technical-competencies)
 - [Principal Values Alignment](#principal-values-alignment)
-- [All competencies exhibited by a Principal](/handbook/engineering/careers/matrix/principal/)
+- [All competencies exhibited by a Senior Staff](/handbook/engineering/careers/matrix/senior-staff/)
 
 ---
 
 ### Principal Leadership Competencies
 
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
+
 {{% include "includes/engineering-careers/principal-leadership-competency.md" %}}
 
 ### Principal Technical Competencies
+
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
 
 {{% include "includes/engineering-careers/principal-technical-competency.md" %}}
 
