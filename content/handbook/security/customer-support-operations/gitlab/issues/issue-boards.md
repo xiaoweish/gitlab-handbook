@@ -20,9 +20,11 @@ As per [GitLab](https://docs.gitlab.com/user/project/issue_board/):
 > - Organize multiple boards for different teams and projects.
 > - Visualize workload and progress across your entire process.
 
-### How to manage issue boards
+Customer Support Operations uses our issue boards to:
 
-For more information on managing issue boards, please see [GitLab's documentation](https://docs.gitlab.com/user/project/issue_board/).
+- get an overview of issues we have to work
+- move issues quickly between stages
+- plan upcoming workloads and iterations
 
 ## Current issue boards
 
@@ -43,7 +45,7 @@ This is the primary board the Customer Support Operations team works from. It sh
     - Milestones: Don't filter milestones
     - Iteration: Any iteration
     - Labels: Any label
-    - Assignee: Ant assignee
+    - Assignee: Any assignee
     - Weight: Any weight
 - Lists
   - `Stage::Triage`
@@ -86,7 +88,7 @@ This is a less used board by Customer Support Operations. It shows all non-close
     - Milestones: Don't filter milestones
     - Iteration: Any iteration
     - Labels: Any label
-    - Assignee: Ant assignee
+    - Assignee: Any assignee
     - Weight: Any weight
 - Lists
   - `Customer::Support`
@@ -126,7 +128,7 @@ This is a less used board by Customer Support Operations. It shows all non-close
     - Milestones: Don't filter milestones
     - Iteration: Any iteration
     - Labels: Any label
-    - Assignee: Ant assignee
+    - Assignee: Any assignee
     - Weight: Any weight
 - Lists
   - `bug`

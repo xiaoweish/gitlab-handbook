@@ -6,6 +6,8 @@ aliases:
 - '/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files/'
 ---
 
+This guide documents the Support team YAML files - a centralized data source containing team member information used by various Customer Support Operations automation and integrations. These files enable consistent agent data across systems and serve as the source of truth for team structure, skills, schedules, and assignments.
+
 {{% alert title="Technical Details" color="primary" %}}
 
 - Deployment type: `Ad-hoc`
@@ -17,7 +19,7 @@ aliases:
 
 ### What are the Support team YAML files
 
-The Support team YAML files are a group of YAML files that contain various data we utilize in other components at GitLab.
+The Support team YAML files are a group of YAML files containing team member information including work schedules, skill areas, system IDs (Zendesk, Slack, GitLab, PagerDuty), regional assignments, and focus allocations. This data serves as the single source of truth for team member information used across multiple Customer Support Operations systems.
 
 ### Where are the Support team YAML files
 
@@ -26,6 +28,12 @@ The Support team YAML files live within the [Support Team project](https://gitla
 ### How are the Support team YAML files used
 
 Various scripts and projects will use [GitLab Deploy Keys](https://docs.gitlab.com/user/project/deploy_keys/) to clone the repo and then parse the YAML files.
+
+Some examples of use for the files:
+
+- Managing Zendesk agent data and settings ([source](/handbook/security/customer-support-operations/zendesk/users/agents))
+- Determining a list of US Government support agents ([source](/handbook/security/customer-support-operations/zendesk/tickets/round-robin))
+- Mapping Zendesk agents to Slack user IDs ([source](/handbook/security/customer-support-operations/slack/#notify-oncall))
 
 ## Changing Support team YAML files
 
@@ -161,9 +169,9 @@ A list of current focuses available are:
 
 #### Additional info about the ASE focus
 
-When the name of the focus is `ASE`, additonal attributes can be added to the hash:
+When the name of the focus is `ASE`, additional attributes can be added to the hash:
 
-- `zendesk`, which species the instance the organizations are on
+- `zendesk`, which specifies the instance the organizations are on
 - `organizations`, which is an array of information about the specific organizations, having the attributes of:
   - `id`, which is the Zendesk ID for the organization
   - `percentage`, which specifies the percent of ASE time spent on that organization
@@ -208,8 +216,8 @@ This means Bob spends 40% of his time doing Self-Managed work, and 60% of his ti
 
 A hash containing Zendesk information. The attributes are:
 
-- `main`, which is a hash containing the information pertaining to Zendesk Global
-- `us-federal`, which is a hash containing the information pertaining to Zendesk US Government
+- `main`, which is a hash containing the information pertaining to Zendesk Global (note: the YAML key is `main` even though we refer to it as "Zendesk Global" in documentation)
+- `us-federal`, which is a hash containing the information pertaining to Zendesk US Government (note: the YAML key is `us-federal` even though we refer to it as "Zendesk US Government" in documentation)
 
 Each of those attributes have further child attributes within them:
 
@@ -217,7 +225,7 @@ Each of those attributes have further child attributes within them:
 - `groups`, which is the groups the team member’s Zendesk user is in
 - `role`, which is the role the team member’s Zendesk user has
 - `show_in_signature`, which is a hash containing an attribute of:
-   - `gitlab_handle`, which tells the agent sync to add a line to your signature including your GitLab.com handle
+  - `gitlab_handle`, which tells the agent sync to add a line to your signature including your GitLab.com handle
 - `alias`, which is what display name to use in Zendesk. If left blank, your full name will be used as the default
 - `salutations`, which is an array of salutations to use in a team member’s Zendesk user’s signature
 - `article_publisher`, which determines if you will have Zendesk article publisher rights or not
@@ -226,7 +234,7 @@ Each of those attributes have further child attributes within them:
 
 For the `us-federal` attribute, there is an additional attribute:
 
-- `round_robin`, which is a Hash cotnaining the attributes:
+- `round_robin`, which is a Hash containing the attributes:
   - `active`, which dictates whether you are part of the round robin or not
   - `modifier`, which is the modifier to multiply by when calculating your total workload weight
     - In the event this number is 0, the round robin will use 1
@@ -237,7 +245,7 @@ A hash containing GitLab.com information. The attributes are:
 
 - `id`, which is the team member’s GitLab.com user ID
 - `username`, which is the team member’s GitLab.com username
-- `works_account_deletion`, which nt_deletion, which dictates whether the team member works Account Deletion issues
+- `works_account_deletion`, which dictates whether the team member works Account Deletion issues
   - **NOTE** this is deprecated and no longer in use
 - `notes_link`, which is a link the team member uses for notes
   - **NOTE** this is deprecated and no longer in use
@@ -257,9 +265,9 @@ An array of learning modules the team member has completed.
 
 An array of areas in which the team member is knowledgeable.
 
-Each item is a Hash containing information about the team member’s perceived knowledgeable on along with the corresponding skill level they have on it.
+Each item is a Hash containing information about the team member’s perceived knowledge of along with the corresponding skill level they have on it.
 
-Each item’s attribures are:
+Each item’s attributes are:
 
 - `name`, which is the knowledge area’s name
 - `level`, which is the team member’s knowledge level of the area
@@ -269,7 +277,12 @@ Each item’s attribures are:
 
 ### product_categories
 
-An array of team member competencies tied to the product categories.
+An array of team member competencies tied to GitLab product categories.
+
+Each item is a Hash containing:
+
+- `name`, which is the product category name (e.g., "CI/CD", "Security", "Backup/Restore")
+- `level`, which is the competency level (uses same 1-3 scale as `knowledge_areas`)
 
 ### hobbies
 
