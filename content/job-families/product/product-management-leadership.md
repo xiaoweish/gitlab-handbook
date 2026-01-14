@@ -160,14 +160,14 @@ The Director, Product Management is a [grade 10](/handbook/total-rewards/compens
 
 - Perform all non-IC responsibilities of a [Group Manager of Product](#group-manager-product-gmp---responsibilities)
 - Contribute to the [job family](/handbook/hiring/job-families/), [CDF](/handbook/product/product-management/product-cdf-competencies/) and [hiring content](https://gitlab.com/gitlab-com/people-group/hiring-processes/-/tree/master/Product) for the Product function
-- Help the team to avoid shipping our org chart.
-  - Within the area of ownership, ensure that team creates product experiences that solve the job-to-be-done.
-  - Across your peer group - work to identify areas to partner with peers to create single app experiences that solve the job-to-be-done.
+- Help the team to avoid shipping our org chart
+  - Within the area of ownership, ensure that team creates product experiences that solve the job-to-be-done
+  - Across your peer group - work to identify areas to partner with peers to create single app experiences that solve the job-to-be-done
 - Ensure adequate Career Coaching is available to all Product Managers in your organization
 - Maintain a comprehensive understanding of GitLab's overall, and Section specific Product Direction to spot, propose and complete appropriate [global optimizations](/handbook/values/#efficiency-for-the-right-group) of our R&D investment
 - Analyze GTM metrics and propose and complete improvements to our R&D and GTM interactions including [pricing](/handbook/company/pricing/), product positioning and process
-- Maintain priorities for and champion [acquisitions](/handbook/acquisitions/) that impact our [product maturity](https://about.gitlab.com/direction/#maturity)
-- Perform [product walk-throughs](/handbook/product/product-processes/#walk-through) regularly to highlight opportunities for improved workflows that span groups, stages and section.
+- Maintain priorities for and champion [acquisitions](/handbook/acquisitions/) that impact our product maturity
+- Perform [product walk-throughs](/handbook/product/product-processes/#walk-through) regularly to highlight opportunities for improved workflows that span groups, stages and section
 - Exemplify, coach others on, and contribute to [GitLab values](/handbook/values/)
 - Drive cross-functional, high impact business workstreams outside of the direct area of ownership
 - Demonstrate leadership as [expected of Directors across GitLab](/handbook/company/structure/#director-group)

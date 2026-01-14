@@ -41,7 +41,7 @@ capabilities that may be a standalone product at another company. e.g.
 Portfolio Management. To the extent possible we should map categories to
 vendor categories defined by [analysts](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/analyst-relations/).
 Categories are maintained in [`data/categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/data/categories.yml).
-Each category has a corresponding [`Category:<Category>` label](https://docs.gitlab.com/development/labels/#category-labels) under the `gitlab-org` group. Category maturity is managed in the product [Category Maturity Change](/handbook/product/categories/#changing-category-maturity) process.
+Each category has a corresponding [`Category:<Category>` label](https://docs.gitlab.com/development/labels/#category-labels) under the `gitlab-org` group.
 1. **Features**: Small, discrete functionalities, such as Issue weights. Some
 common features are listed within parentheses to facilitate finding
 responsible PMs by keyword.
@@ -308,20 +308,6 @@ When deciding on the naming, ensure that each team tag is unique. For example, `
 
 Examples are shown in the [team members data README](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md#team-tags).
 
-### Changing category maturity
-
-We primarily use the [Category Maturity Scorecard](/handbook/product/ux/category-maturity/category-maturity-scorecards) process to determine category maturity.
-
-Typically, category maturity moves up from planned to minimal to viable to complete to lovable. However, maturity can also be downgraded. For example, in cases where we discover a JTBD is not met (see [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/74367)), or when we [change the definition of maturity](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/92858), we may choose to move category maturity down.
-
-When downgrading product maturity, we adjust our customer's current expectations about our product. This is particularly impactful to our go-to-market team members in customer success and product marketing. We need to do the following to enable alignment between all affected and interested parties:
-
-- Raise an MR for the downgrade and clearly state the reasons for change in the description (see [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/74367))
-- Inform the relevant PLT member by adding them as Reviewer on the MR
-- Notify the product group counterparts in the MR: Product Marketing, Product Designer, Engineering Manager, and Technical Writer
-- Post the MR in the [`#customer-success` Slack channel](https://gitlab.slack.com/archives/C5D346V08) prior to merging, to allow the team to assess impact and adjust
-- Post the MR in the [`#product` Slack channel](https://gitlab.slack.com/archives/C0NFPSFA8) for awareness
-
 ## DevOps Stages
 
 ![Dev Ops Diagram](/images/product/categories/devops-diagram.svg)
@@ -335,14 +321,6 @@ We have boundless [ambition](/handbook/product/product-principles/#how-this-impa
 1. Data, maybe leveraging [Meltano product](https://meltano.com/)
 1. Networking, maybe leveraging some of the [open source standards for networking](https://www.linux.com/news/5-open-source-software-defined-networking-projects-know/) and/or [Terraform networking providers](https://developer.hashicorp.com/terraform/language/providers)
 1. Design, we already have [design management](https://gitlab.com/groups/gitlab-org/-/epics/1445) today
-
-Stages are different from the [application types](https://about.gitlab.com/direction/#maturity) you can service with GitLab.
-
-## Maturity
-
-Not all categories are at the same level of maturity. Some are just minimal and
-some are lovable. See the [category maturity page](https://about.gitlab.com/direction/#maturity) to see where each
-category stands.
 
 ## Other functionality
 

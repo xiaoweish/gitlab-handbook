@@ -88,7 +88,6 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 ### Tools and resources
 
 - [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/)
-- [Category Maturity Scorecard](/handbook/product/ux/category-maturity/category-maturity-scorecards/)
 - [Competitor Evaluation](https://gitlab.com/gitlab-org/competitor-evaluations) (*GitLab team member access only*)
 - [Heuristics](/handbook/product/ux/heuristics/)
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)

@@ -667,7 +667,7 @@ A top priority for us is usability, and one way to effectively evaluate our [JTB
 - Create an overall epic and add issues for task tracking for infrastructure creation
 - Schedule a kick off or record a walkthrough of the scenarios for everyone to have a shared understanding of the JTBD that are being evaluated
 
-We are also working on maintaining a library of precreated tasks for contribution from the engineering team in the [CI Sample Projects group](https://gitlab.com/ci-sample-projects). These will help avoid having too much overhead from UX Scorecards and Category Maturity Scorecards in the future.
+We are also working on maintaining a library of precreated tasks for contribution from the engineering team in the [CI Sample Projects group](https://gitlab.com/ci-sample-projects). These will help avoid having too much overhead from UX Scorecards in the future.
 
 #### Breaking down issues for iteration
 

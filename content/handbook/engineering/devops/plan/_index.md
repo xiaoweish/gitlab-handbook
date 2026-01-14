@@ -137,16 +137,9 @@ graph TD;
   A["devops::plan"] --> B["group::*"];
   B --> C["Category:*"];
   B --> D["non-category feature"];
-  C --> E["maturity::minimal"];
-  C --> F["maturity::viable"];
-  C --> G["maturity::complete"];
-  C --> H["maturity::lovable"];
-  E--> I["Iterative Epic(s)"];
-  F--> I;
-  G --> I;
-  H --> I;
-  D --> I;
-  I--> J["Issues"];
+  C --> E["Iterative Epic(s)"];
+  D --> E;
+  E--> J["Issues"];
 ```
 
 ### Executing on the Roadmap
