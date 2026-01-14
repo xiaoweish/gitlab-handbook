@@ -334,6 +334,7 @@ The Engineering Job Architecture was recently adjusted to use levels instead of 
 Please refer to the [Engineering Job Leveling Matrix](https://theloop.gitlab.com/site/70d35807-248d-4f6e-91a5-622cd09d2331/page/79626fef-22a6-480c-ae20-66bd4a14557f) for the current functional and leadership competencies for each engineering job level.
 
 | Individual Contributor (IC) | Management         |
+|-----------------------------|--------------------|
 | P0 Intern                   |                    |
 | P1 Entry (not used)         |                    |
 | P2 Associate                |                    |
