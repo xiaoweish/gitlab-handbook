@@ -8,7 +8,7 @@ The [Pajamas Design System](https://design.gitlab.com/) is GitLab’s shared fou
 
 Pajamas supports GitLab.com, GitLab Self-Managed, and GitLab Dedicated, while also enabling consistency across the broader GitLab ecosystem through shared foundations such as tokens, patterns, and Figma libraries.
 
-The Design System team maintains and evolves the Pajamas Design System in close partnership with contributors and teams across Gitlab. 
+The Design System team maintains and evolves the Pajamas Design System in close partnership with contributors and teams across GitLab. 
 
 ## Operating principles
 
