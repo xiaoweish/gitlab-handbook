@@ -516,7 +516,7 @@ Managers should assess team members who were promoted during FY26 by evaluating:
 
 *Example:* A team member promoted from Senior Software Engineer to Staff Software Engineer November 1, 2025 performed in the Senior role for 9 months of FY26 (February-October) and in the Staff role for 3 months (November-January). The manager should assess the full year, recognizing performance in both roles and documenting the promotion timing in the written commentary.
 
-### Transfers ###
+### Transfers
 
 A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.)
 
