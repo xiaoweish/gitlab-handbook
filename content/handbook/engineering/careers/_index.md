@@ -247,8 +247,6 @@ For more details on logistics of ending an interim or acting period please refer
 
   %% career progression
   subgraph Based on Merit & Company Need
-  eng:sfe-->eng:stfe-->eng:sstfe;
-  eng:sbe-->eng:stbe-->eng:sstbe;
   eng:sfe-->eng:stfe-->eng:sstfe & eng:em;
   eng:sbe-->eng:stbe-->eng:sstbe & eng:em;
   eng:sfs-->eng:stfs-->eng:sstfs & eng:em;
