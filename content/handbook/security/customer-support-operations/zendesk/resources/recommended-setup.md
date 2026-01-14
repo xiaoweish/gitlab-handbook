@@ -1,7 +1,9 @@
 ---
-title: Recommended Setup
-description: Operations documentation on the recommended setup
-canonical_path: "/handbook/security/customer-support-operations/recommended-setup/"
+title: 'Recommended setup'
+description: 'Documentation on team recommended setup'
+date: 2026-01-07
+aliases:
+- '/handbook/security/customer-support-operations/docs/recommended-setup/'
 ---
 
 {{% alert title="Note" color="primary" %}}
@@ -20,14 +22,13 @@ These are all recommendations. Some of this might be required for doing your job
 | Homebrew | This is super useful for installing things on macOS |
 | nodenv | We work with a lot of projects that use a variety of node versions. This tool helps you switch between them very quickly. |
 | Okta browser plugin | You are going to be logging into things. This is helpful to have handy |
-| Openshot Video editor | We often make videos for training/documentation/etc. Having a solid video editor handy is useful. Openshot is easy to use and open source. |
 | rbenv | We work with a lot of projects that use a variety of ruby versions. This tool helps you switch between them very quickly. |
 | Slack | How a good portion of the company communicates |
-| Visual Studios Code | You are going to need a code editor. This one aligs with the gitlab WebIDE |
+| Visual Studios Code | You are going to need a code editor. This one aligns with the GitLab Web IDE |
 | Zendesk Global Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
 | Zendesk Global Sandbox Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
-| Zendesk US Federal Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
-| Zendesk US Federal Sandbox Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
+| Zendesk US Government Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
+| Zendesk US Government Sandbox Token | You are going to be using the Zendesk API a good bit. Having your own admin token will be very useful |
 | Zoom | What we use 99% of the time for meetings |
 
 ### Homebrew
@@ -53,6 +54,8 @@ Once you have this setup, we recommend the following commands be used to install
 - `rbenv install 3.0.1`
 - `rbenv install 3.2.2`
 
+We then recommend you install the [bundler gem](https://rubygems.org/gems/bundler) on your ruby versions using the command `gem install bundler`. As most of our projects use a `Gemfile`, this means you can download the needed gems for a project by running the command `bundle`.
+
 #### macOS setup for rbenv
 
 This is easily done using [Homebrew](#homebrew). The command for this is:
@@ -71,10 +74,10 @@ You can use a package manager (such as `apt`) for this, however we would recomme
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init - bash)"' >> ~/.bashrc
-source ~.bashrc
+source ~/.bashrc
 mkdir -p "$(rbenv root)"/plugins
 git clone https://github.com/rbenv/ruby-build.git "$(rbenv root)"/plugins/ruby-build
-source ~.bashrc
+source ~/.bashrc
 curl -fsSL https://github.com/rbenv/rbenv-installer/raw/main/bin/rbenv-doctor | bash
 ```
 
@@ -98,7 +101,7 @@ There are two ways to go about this:
 
 {{% alert title="Note" color="primary" %}}
 
-This is for macOS only. There is a Linux varient, however it does not currently work properly.
+This is for macOS only. There is a Linux variant, however it does not currently work properly.
 
 {{% /alert %}}
 
@@ -150,10 +153,10 @@ You can use a package manager (such as `apt`) for this, however we would recomme
 git clone https://github.com/nodenv/nodenv.git ~/.nodenv
 echo 'export PATH="$HOME/.nodenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(nodenv init -)"' >> ~/.bashrc
-source ~.bashrc
+source ~/.bashrc
 mkdir -p "$(nodenv root)"/plugins
 git clone https://github.com/nodenv/node-build.git "$(nodenv root)"/plugins/node-build
-source ~.bashrc
+source ~/.bashrc
 curl -fsSL https://github.com/nodenv/nodenv-installer/raw/master/bin/nodenv-doctor | bash
 ```
 
@@ -166,34 +169,6 @@ cd ~/.nodenv/plugins/node-build
 git pull
 ```
 
-### Openshot Video Editor
-
-This one is only really needed if you need a video editor and do not have a preference. Several of us at GitLab use this and find it very simple to use.
-
-#### macOS setup for Openshot
-
-This is easily done using [Homebrew](#homebrew). The command for this is:
-
-```bash
-brew install --cask openshot-video-editor
-```
-
-If you ever need to upgrade it, you simply would do:
-
-```bash
-brew upgrade --cask openshot-video-editor
-```
-
-#### Linux setup for Openshot
-
-As this is not part of normal package repositories, you'll need to install a PPA first:
-
-```bash
-sudo add-apt-repository ppa:openshot.developers/ppa
-sudo apt-get update
-sudo apt-get install openshot-qt
-```
-
 ### .bashrc/.bash_profile/.zshrc setup
 
 What exactly you put in this file it really up to you, but to help ensure all the scripts and the like we use work properly, we would at least recommend doing the following:
@@ -202,7 +177,7 @@ What exactly you put in this file it really up to you, but to help ensure all th
 # us fed ZD instance
 export US_ZD_URL='https://gitlab-federal-support.zendesk.com/api/v2'
 export US_ZD_USERNAME='YOUR_EMAIL_ADDRESS'
-export US_ZD_TOKEN='ZENDESK_US_FEDERAL_ADMIN_TOKEN'
+export US_ZD_TOKEN='ZENDESK_US_GOV_ADMIN_TOKEN'
 
 # main ZD instance
 export ZD_URL='https://gitlab.zendesk.com/api/v2'
@@ -217,7 +192,7 @@ export ZD_SB_TOKEN='ZENDESK_GLOBAL_SANDBOX_ADMIN_TOKEN'
 # us fed sandbox
 export US_SB_ZD_URL='https://gitlabfederalsupport1585318082.zendesk.com/api/v2'
 export US_SB_ZD_USERNAME='YOUR_EMAIL_ADDRESS'
-export US_SB_ZD_TOKEN='ZENDESK_US_FEDERAL_SANDBOX_ADMIN_TOKEN'
+export US_SB_ZD_TOKEN='ZENDESK_US_GOV_SANDBOX_ADMIN_TOKEN'
 
 # GitLab token
 export GL_TOKEN='YOUR_GITLAB_TOKEN'
@@ -332,7 +307,7 @@ I will preface this by stating this is solely how I prefer to do it. This is all
 
 Firstly, I made a folder in my home directory named `dev`
 
-I think begin making child folders to match the namespace pathing of all the repos I deal with.
+I begin making child folders to match the namespace pathing of all the repos I deal with.
 
 Since I'm often working out of our namespace and the gitlab-com namespace, I made two folders in `dev`:
 
@@ -360,7 +335,7 @@ Once I had everything cloned and setup, I then made a script to update my repos 
 ```bash
 #!/bin/bash
 
-echo 'Updating Customer Support Operations repos...'
+echo 'Updating Support Readiness repos...'
 CWD=$PWD
 find /home/jason/dev/gitlab-support-readiness -type d -name .git | while read dir; do
   path=$(echo $dir | sed s_/".git$"__)
@@ -372,6 +347,22 @@ find /home/jason/dev/gitlab-support-readiness -type d -name .git | while read di
     echo "    Branch issue: $(git branch|grep '*')"
   fi
 done
+find /home/jason/dev/support -type d -name .git | while read dir; do
+  path=$(echo $dir | sed s_/".git$"__)
+  echo "  Updating $path"
+  cd $path
+  git submodule update --remote --quiet 2>/dev/null
+  git pull -q 2>/dev/null
+  if [ $? -eq 1 ]; then
+    echo "    Branch issue: $(git branch|grep '*')"
+  fi
+done
+echo "  Updating /home/jason/dev/gitlab-com/content-sites/handbook"
+cd /home/jason/dev/gitlab-com/content-sites/handbook
+git pull -q 2>/dev/null
+if [ $? -eq 1 ]; then
+  echo "    Branch issue: $(git branch|grep '*')"
+fi
 cd $CWD
 ```
 
@@ -389,10 +380,9 @@ alias cdprocessor='cd /home/jason/dev/gitlab-support-readiness/processors'
 alias cdslack='cd /home/jason/dev/gitlab-support-readiness/slack'
 alias cdteam='cd /home/jason/dev/gitlab-support-readiness/support-team'
 alias cdhandbook='cd /home/jason/dev/gitlab-com/content-sites/handbook'
-alias cdgem='cd /home/jason/dev/gitlab-support-readiness/gitlab_support_readiness_gem'
 ```
 
-I also tweaked my shell to display the branch I am working in on the prompt, mainly to help me keep track of it. This is also done in the .bashrc file (not this is going to be specifically for Linux as that is what I use):
+I also tweaked my shell to display the branch I am working in on the prompt, mainly to help me keep track of it. This is also done in the .bashrc file (note this is going to be specifically for Linux as that is what I use):
 
 ```bash
 ## Show branch info on PS1
