@@ -100,6 +100,7 @@ and the metadata generation will be decoupled from it.
   need to confirm that performing the SHA-256 calculation outside of the control
   plane would be acceptable for SLSA level 3.
 - There are data integrity concerns during transmition to object storage, where
+
   data corruption could alter the file and this is something we would need to
   prevent.
 - We would need to transmit these hashes alongside the zip file, which is not
