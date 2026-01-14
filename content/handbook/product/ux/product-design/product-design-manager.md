@@ -5,15 +5,15 @@ description: "Strategic workflows for Product Design Managers who lead designers
 
 Product Design Managers lead designers who work as strategic partners within [Product Design](/handbook/product/ux/product-design/), part of [Upstream Studios](/handbook/upstream-studios/). This page outlines strategic workflows for enabling designers to think and operate upstream, driving product direction through design excellence and platform-wide thinking.
 
-For operational tasks like managing borrows, team member updates, and administrative processes, see [Product Design Operations](/handbook/product/ux/product-design/operations/).
+For operational tasks like team member updates, and administrative processes, see [Product Design Operations](/handbook/product/ux/product-design/operations/).
 
 ## Enabling strategic partnership
 
-As emphasized in [Upstream Studios' vision](/handbook/upstream-studios/vision-strategy/), strategic partners are upstream—where things begin, where direction gets set. Product Design Managers enable this positioning through how they structure work, coach designers, and collaborate with cross-functional partners.
+As emphasized in [Upstream Studios' vision](/handbook/upstream-studios/vision-strategy/), strategic partners are upstream, where things begin, where direction gets set. Product Design Managers enable this positioning through how they structure work, coach designers, and collaborate with cross-functional partners.
 
 **Key practices:**
 
-- **Create space for vision work**: Ensure designers have time for exploration, experimentation, and strategic thinking—not just execution
+- **Create space for vision work**: Ensure designers have time for exploration, experimentation, and strategic thinking, not just execution
 - **Support design judgment authority**: Back designers when they need to say "no" or "not like this" before engineering starts
 - **Facilitate early involvement**: Work with PM leadership to ensure designers are in Interlock planning from the start
 - **Build designer connections**: Strengthen designer-to-designer relationships through [Design Studios](/handbook/product/ux/product-design/design-studios/), cross-stage collaboration, and peer feedback
