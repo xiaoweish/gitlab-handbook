@@ -398,3 +398,13 @@ If a team member creates an issue or finds an issue where we would be open to a 
 ### Group discussion
 
 We hold group discussions every other week.  We alternate between a milestone kickoff and general discussion format. Everyone is invited to attend, and it's a great forum to ask questions about Vulnerability Management, customer queries, our road map, and what the Security Insights team might be thinking about. You can find the meetings on the [Security Insights calendar](#common-links); take a look at [the agenda](https://docs.google.com/document/d/1nnjYPNKtYzbpdEz16u0U2raDdLcIFY-0ibjxGLltyG0/edit?tab=t.0#heading=h.j80itk3qkjs3) (internal link). We hope to see you there!
+
+## Test projects
+
+To test different Security Insights features, use the following test projects:
+
+* [Security reports](https://gitlab.com/gitlab-examples/security/security-reports): Provides pre-generated security reports for all major scanner types (including SAST, DAST, dependency scanning, and container scanning) to populate vulnerability data and test the vulnerability report, dependency list, pipelines security tab, and security dashboard.
+* [Js Yarn](https://gitlab.com/gitlab-org/secure/tests/js-yarn): Includes some known yarn vulnerabilities for testing purposes.
+* [WebGoat](https://gitlab.com/gitlab-examples/security/mikec-webgoat): A deliberately insecure application. This project includes the GitLab CI/CD configuration.
+* [Test remediations](https://gitlab.com/gitlab-org/govern/demos/sandbox/minac/test-remediations): Provides vulnerabilities with remediations.
+* [SAST](https://gitlab.com/gitlab-com/support/test-projects/ci-examples/sast): Provides SAST vulnerabilities, including some that can be explained and resolved by AI.
