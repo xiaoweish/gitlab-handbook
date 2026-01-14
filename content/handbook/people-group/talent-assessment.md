@@ -525,7 +525,7 @@ Team members who transferred during FY26 should be assessed based on their full 
 **Manager Responsibilities for Recently Promoted/Transferred Team Members**
 
 - Assess the full FY26 performance period across both roles
-Collaborate with previous manager (if applicable) to gather feedback on prior role performance
+- Collaborate with previous manager (if applicable) to gather feedback on prior role performance
 
 - Document achievements and growth trajectory in previous role
 Assess ramping and performance in current role since promotion/transfer
