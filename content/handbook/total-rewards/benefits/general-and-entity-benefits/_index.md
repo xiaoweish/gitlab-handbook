@@ -113,36 +113,36 @@ Comprehensive parental leave to support you during one of life's most important 
 - Use within child's first birthday or first anniversary of adoption
 - Flexible scheduling - take all at once or split into up to three segments
 - Runs concurrently with statutory benefits where applicable
+- Access to [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) to help with coverage planning, transitioning work, and supporting your career through parental leave
 
 **How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
 
 **Returning to Work:**
 
 - 50% capacity option available for 2-4 weeks (discuss with your manager)
-- Access to Your 4th Trimester coaching program
+- Access to [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) support for return to work coaching
 - Support through #intheparenthood Slack channel
 
 For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
 
 </details>
 
-#### Return to Work Coaching Program: Your 4th Trimester
+#### Parental Leave Support: Parentaly
 
-Returning to work after welcoming a new child is a major life transition, and you don't have to navigate it alone. [Your 4th Trimester](https://drive.google.com/file/d/1NOkpt1oBruKunt3IdR6bQuvR0P2ht6Tg/view) is a thoughtful 90-day coaching program designed to support you as you balance your new role as a parent with your professional responsibilities, helping you feel confident and prepared for this important chapter.
+Parentaly helps you build a strong coverage plan, transition work effectively, and return to work with confidence. You’ll gain access to templates, a personalized toolkit and materials, plus 3-9 sessions with a dedicated Parentaly Expert (before and after your leave) who has supported hundreds of others through parental leave. [Learn more and sign up here](https://www.parentaly.com/join/coaching-program/gitlab).
 
 <details markdown="1">
-<summary>4th Trimester program details</summary>
+<summary>Program Details</summary>
 
-**This benefit is currently on hold. We are transitioning to a new vendor and will share more soon!**
+- Open to all team members taking parental leave globally, regardless of gender or method (adoption, surrogacy, birthing, partner giving birth)
+- Participants should sign up before starting their parental leave (though you can also join while already on leave or early upon your return)
+- You’ll be matched with a Parentaly Expert and all your conversations and work will be confidential 
+- You’ll also receive a personalized checklist to build your coverage plan quickly and effectively - setting you and your team up for success
+- Upon return, your Parentaly Expert will help you navigate whatever challenges or priorities are top of mind - whether that is ramping back up, pursuing a promotion, getting to know a new manager, or anything else that comes up in this transition 
+- The program cost is funded under your [Growth and Development benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund)
+- Questions about the program? Email Parentaly at info@parentaly.com
 
-**Program Details:**
-
-- Open to all team members taking parental leave, regardless of gender
-- Participants should sign up before starting their parental leave (though you can also join while already on leave)
-- Barbara from Your 4th Trimester begins working with participants before their leave starts and continues through 30 days before their return
-- The program cost is funded under your [Growth and Development](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund) benefit
-
-**How to Apply:** To participate in this coaching program, email growth-development@gitlab.com and let Total Rewards know you'd like to join.
+**How to sign up:** [Click here to sign up](https://www.parentaly.com/join/coaching-program/gitlab) - your name will be shared with the Benefits team for invoicing purposes, but all other details will be confidential.
 
 </details>
 
@@ -362,11 +362,9 @@ It can be helpful to connect with other team members who are parents or caregive
 - Attending a [Caregivers Team Member Resource Group (TMRG)](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-caregivers/) event or participating in the group.
 - Making a merge request to add contributions to this page.
 
-#### Your 4th Trimester
+#### Parental Leave Support: Parentaly
 
-**This benefit is currently on hold. We are transitioning to a new vendor and will share more soon!**
-
-[Your 4th Trimester](https://drive.google.com/file/d/1NOkpt1oBruKunt3IdR6bQuvR0P2ht6Tg/view) is a 90-day coaching program to help parents transition back to work.
+More information can be found here.
 
 #### Tips for a smoother transition
 

@@ -73,19 +73,17 @@ Visit the [GitLab Team page](/handbook/company/team/) and search for 'Parental L
 
 ## Team Member Tool Kit
 
-- Review our [parental leave benefits/policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- Review our [parental leave benefits/policy](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave)
 - Slack channel to connect with other parents — `#parenting` ([Join Slack channel](https://gitlab.enterprise.slack.com/archives/CHADS8G12) - *for GitLab team members only*)
-- Read the handbook section on [returning from parental leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) with tips for the transition back to work
-- Consider participating in the [**Your 4th Trimester program**](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-coaching-program-your-4th-trimester), a 90-day coaching program to help parents transition back to work.
-- Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)
+- Read the handbook section on [returning from parental leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#return-to-work-resources) with tips for the transition back to work
 - Consider reaching out to a [Parental Leave Reentry Buddy](#parental-leave-reentry-buddies)
-- Watch the video below from [Crucial Conversations](/handbook/leadership/crucial-conversations) entitled `How Working Moms can Do it All`:
+- Read [GitLab's guide to parenting as a remote worker](/handbook/company/culture/all-remote/parenting/)
+- Consider support from [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) to help you build a strong coverage plan, transition your work effectively and return to work with confidence after leave
+- Watch the videos below from Parentaly: 
 
-{{< youtube "IRvsi-zsKvM" >}}
-
-- Watch the video below from [Crucial Conversations](/handbook/leadership/crucial-conversations) entitled `How Working Moms can Ask for Help at Home`
-
-{{< youtube "6CHPChKAsBE" >}}
+1. [Creating a strong career vision through parental leave](https://www.youtube.com/watch?v=HlmubbY64QU)
+1. [When to start the coverage planning process](https://www.youtube.com/watch?v=Dpdh-QLlz_4) 
+1. [Why it's hard for employees to return to work after parental leave](https://www.youtube.com/watch?v=h8vLKiMPBV8) 
 
 ## Parental Leave Policy Feedback
 
