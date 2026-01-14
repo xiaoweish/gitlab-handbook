@@ -535,7 +535,7 @@ Team members who transferred during FY26 should be assessed based on their full 
 
 *Important Principle:* Promotion or transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
 
-### New Hires - TNTR Guidance###
+### New Hires - TNTR Guidance
 
 Team members hired with less than 3 months tenure by January 12, 2026 (hired on/ after October 13, 2025) should be designated as Too New to Rate. While they do not complete a formal talent assessment, managers should still conduct a check-in conversation.
 
