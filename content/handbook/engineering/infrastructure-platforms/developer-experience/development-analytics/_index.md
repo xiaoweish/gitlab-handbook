@@ -118,7 +118,7 @@ flowchart LR
 
 The Development Analytics group develops and maintains metrics to measure engineering productivity, quality, and efficiency. Each metric below is documented with its definition, methodology, current status, and known limitations.
 
-### Defect Escape Rate (DER)
+### Defect Escape Rate
 
 #### Current Status
 
@@ -128,7 +128,7 @@ The Development Analytics group develops and maintains metrics to measure engine
 
 #### What & Why
 
-Defect Escape Rate (DER) measures the percentage of defects that escape to production compared to those caught by automated pipelines and tests across the software development lifecycle. This metric informs the effectiveness of our testing strategy and shift-left practices. A lower rate indicates stronger quality gates preventing defects from reaching customers.
+Defect Escape Rate measures the percentage of defects that escape to production compared to those caught by automated pipelines and tests across the software development lifecycle. This metric informs the effectiveness of our testing strategy and shift-left practices. A lower rate indicates stronger quality gates preventing defects from reaching customers.
 
 The metric supports drill-down by product group, enabling groups to track their own defect detection effectiveness.
 
@@ -142,7 +142,7 @@ We measure "defects" in two ways:
 The formula calculates what percentage of total defects made it to production:
 
 ```plaintext
-DER = Defects Escaped / (Defects Escaped + Defects Caught)
+Defect Escape Rate = Defects Escaped / (Defects Escaped + Defects Caught)
 ```
 
 **What We Count as "Defects Escaped":**
@@ -168,13 +168,13 @@ For `gitlab-foss`: Only direct failures (push, schedule, merge_request_event sou
 
 **Important Context on Measurement Precision:**
 
-The current implementation uses "failed pipeline" as a proxy for "defect caught," which includes all pipeline failures (infrastructure issues, timeouts, linting errors, etc.), not just test failures indicating functional defects. This broad definition results in DER values around 5-10%.
+The current implementation uses "failed pipeline" as a proxy for "defect caught," which includes all pipeline failures (infrastructure issues, timeouts, linting errors, etc.), not just test failures indicating functional defects. This broad definition results in Defect Escape Rate values around 5-10%.
 
-Future iterations measuring only test failures (functional defects) will likely show DER values around 20-40%. This increase reflects that many pipeline failures catch non-functional issues (infrastructure, configuration) rather than code defects that would affect customers. The higher percentage doesn't indicate worse quality - it shows a more precise measurement of test effectiveness at catching functional defects.
+Future iterations measuring only test failures (functional defects) will likely show Defect Escape Rate values around 20-40%. This increase reflects that many pipeline failures catch non-functional issues (infrastructure, configuration) rather than code defects that would affect customers. The higher percentage doesn't indicate worse quality - it shows a more precise measurement of test effectiveness at catching functional defects.
 
-**Group-Level DER:**
+**Group-Level Defect Escape Rate:**
 
-DER can be filtered by product group using MR `group::` labels. The underlying assumption is that engineers from a given group primarily generate defects in code they're responsible for - defects their test suite should catch.
+Defect Escape Rate can be filtered by product group using MR `group::` labels. The underlying assumption is that engineers from a given group primarily generate defects in code they're responsible for - defects their test suite should catch.
 
 Specifically:
 
@@ -194,28 +194,28 @@ Future iterations would ideally use test ownership (`feature_category`) for attr
 - ops.gitlab.net pipeline data not available in ClickHouse or current Snowflake (legacy data stopped Aug 2025)
 - ClickHouse is our platform of choice for this metric, but we currently lack most required data (issues, merge requests, E2E pipelines). We plan to add this data in Q1 2026.
 
-**Global DER Limitations:**
+**Global Defect Escape Rate Limitations:**
 
 - Current version counts all pipeline failures (infrastructure, timeouts, linting) not just functional test failures
   - More precise test-only measurement would ideally be implemented in ClickHouse once data is available
 
 **Group Attribution Limitations:**
 
-- Group-level DER only includes MR pipeline failures (Master/E2E failures cannot be attributed without group labels on those pipelines)
-- Group DER percentages will be higher than global DER due to smaller denominator (MR-only vs. all SDLC stages)
+- Group-level Defect Escape Rate only includes MR pipeline failures (Master/E2E failures cannot be attributed without group labels on those pipelines)
+- Group Defect Escape Rate percentages will be higher than global Defect Escape Rate due to smaller denominator (MR-only vs. all SDLC stages)
 - MR label attribution assumes engineers primarily create defects in their own code areas - may not hold for cross-functional work
 - MRs and issues don't always have group labels
 
 **Metric Variability:**
 
-DER is inherently variable and can be influenced by factors unrelated to actual quality improvements:
+Defect Escape Rate is inherently variable and can be influenced by factors unrelated to actual quality improvements:
 
-- **Master-broken incidents** temporarily inflate "defects caught" (master failures spike), artificially lowering DER
-- **Infrastructure issues** causing pipeline failures inflate denominator, lowering DER without reflecting better testing
+- **Master-broken incidents** temporarily inflate "defects caught" (master failures spike), artificially lowering Defect Escape Rate
+- **Infrastructure issues** causing pipeline failures inflate denominator, lowering Defect Escape Rate without reflecting better testing
 - **Flaky tests** causing spurious failures inflate "defects caught," creating false appearance of improvement
 - **CI capacity constraints** may reduce pipeline execution, potentially masking defects
 
-Until we can filter these confounding factors, month-to-month DER changes should be interpreted cautiously. Sustained trends over multiple months are more meaningful than single-month variations.
+Until we can filter these confounding factors, month-to-month Defect Escape Rate changes should be interpreted cautiously. Sustained trends over multiple months are more meaningful than single-month variations.
 
 #### Planned Improvements
 
