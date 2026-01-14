@@ -29,7 +29,7 @@ When engaging with product teams on Pajamas-related work, the Design System team
 - **48-hour response**: Every request receives an initial response within 48 hours.
 - **One-week path forward:** Within one week, teams receive clear direction on how their problem will be addressed.
 - **Two-week decisions:** Decisions are time-boxed to a maximum of two weeks. If something is complex, it is intentionally broken into phases.
-- **Transparent communication:** If the Design System team cannot help within these timeframes, we explain why and provides alternative paths forward.
+- **Transparent communication:** If the Design System team cannot help within these timeframes, we explain why and provide alternative paths forward.
 
 ## Collaboration guidelines
 
