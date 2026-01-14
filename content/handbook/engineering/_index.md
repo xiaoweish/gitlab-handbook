@@ -280,11 +280,12 @@ Each week teams from the engineering division report on incidents and key metric
 
 ### Feature Change Locks
 
-A Feature Change Lock (FCL) is a process to improve the reliability and availability of the GitLab platform. We enact an FCL anytime these three criteria are met:
+A Feature Change Lock (FCL) is a process to improve the reliability and availability of the GitLab platform. FCLs are enacted for all S1 and S2 severity incidents on any GitLab Platform (GitLab.com or Dedicated) including the License App, Customers Dot, and Versions.
 
-- An S1 or S2 severity incident occurs on any GitLab Platform (GitLab.com or Dedicated) including the License App, CustomersDot, and Versions
-- Public facing impact
-- The incident is determined to be caused by an engineering division change
+All exceptions must be approved by a VP of Engineering. Reasons for an FCL exception may include:
+
+- The incident had no public facing impact
+- The incident was not caused by an engineering division change
 
 The [team](/handbook/company/structure/#organizational-structure) involved is the owner of the service or feature. The team is responsible for both the coordination and completion of the FCL. The manager of the team is responsible for:
 
@@ -292,8 +293,6 @@ The [team](/handbook/company/structure/#organizational-structure) involved is th
 - Plan and execute the FCL.
 - Inform their manager (e.g. Senior Manager / Director) and Product counterpart that the team will focus efforts towards an FCL which may impact capacity planning.
 - Provides updates at the [SaaS Health Review](/handbook/engineering/infrastructure-platforms/saas-health-review).
-
-If the team believes there does not need to be an FCL, approval must be obtained from either a VP of Engineering.
 
 Direct reports involved in an active [borrow](/handbook/product/product-processes/pm-procedures/#borrow) should be included if they were involved in the authorship or review of the change.
 
