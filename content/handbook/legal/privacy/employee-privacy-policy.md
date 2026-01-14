@@ -16,7 +16,7 @@ While this Privacy Policy is intended to describe the broadest range of our data
 
 For personal data collected under this Privacy Policy, the controller will be the GitLab entity that employs you or is a party to your employment contract or contract for services. You can find a list of the GitLab entities (collectively, "GitLab") that act as a controller for your personal data [here](https://about.gitlab.com/company/visiting/).
 
-If you are employed by a Professional Employment Organization ("PEO(s)"), your personal data may be processed according to both this Privacy Policy and any separate privacy policies published by your PEO as your Employer of Record.
+If you are employed by a Professional Employment Organization ("PEO(s)"), your personal data may be processed according to both this Privacy Policy and any separate privacy policies published by your PEO as your Employer of Record or Agency of Record.
 
 GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc., its affiliate entities and its subsidiaries participate in group-wide Information Technology ("IT") systems in order to harmonize GitLab's IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize the People Group processes within the company, GitLab Inc. in the U.S. is responsible for these systems.
 
