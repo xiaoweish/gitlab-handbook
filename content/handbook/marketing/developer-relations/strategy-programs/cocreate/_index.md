@@ -466,12 +466,12 @@ Gather this information before reaching out:
 
 ##### Step 1: Identify the Right Product Manager
 
-Use the [GitLab Product Categories page](https://handbook.gitlab.com/handbook/product/categories/) to find the PM responsible for the relevant area.
+Use the [GitLab Product Categories page](/handbook/product/categories/) to find the PM responsible for the relevant area.
 
 **Quick lookup process:**
 
 1. Identify the GitLab feature area (e.g., "Package Registry", "CI/CD Pipelines", "Security Scanning")
-2. Navigate to the [Product Categories](https://handbook.gitlab.com/handbook/product/categories/) page
+2. Navigate to the [Product Categories](/handbook/product/categories/) page
 3. Find the Stage → Group → Category that matches
 4. Note the PM listed for that category
 
