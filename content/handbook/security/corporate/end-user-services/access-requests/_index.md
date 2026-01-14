@@ -24,7 +24,7 @@ If you have any access requests related questions, please reach out to #it_help 
 All open and closed ARs can be found in the [access-requests project](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/), and you can create a new issue [here](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new).
 
 When creating a new AR, you'll be given the option to chose from various templates to help you figure out exactly what additional information is needed to fulfil your request and if additional approvals are required.
-**We made sure to add all the required lables for each issue type, it's possible that we missed something so please make sure to double check your request before submitting it**
+**We made sure to add all the required labels for each issue type, it's possible that we missed something so please make sure to double check your request before submitting it**
 
 While there are a large number of templates available, they typically fall into one of the categories below.
 
