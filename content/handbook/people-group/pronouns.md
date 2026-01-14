@@ -48,10 +48,7 @@ as in this example from [Wikipedia](https://en.wikipedia.org/wiki/Singular_they)
 
 > Somebody left their umbrella in the office. Could you please let them know where they can get it?
 
-More recently, "they" has seen an increase in usage as a singular pronoun for known individuals who do not identify as
-a man or woman. Simply use "they" as you normally would in a sentence when referring to someone who uses **they/them**
-pronouns, and you're all set! If you ever get stuck, Grammarly has a great write-up on
-[singular they](https://www.grammarly.com/blog/parts-of-speech/use-the-singular-they/).
+More recently, “they” has been increasingly used as a singular pronoun for individuals who do not identify as a man or woman. Use “they” as you normally would when referring to someone who uses they/them pronouns. If you need help with examples, you can also use approved AI tools like Claude or Gemini to check sentence structure.
 
 ### Multiple pronouns
 

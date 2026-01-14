@@ -102,9 +102,7 @@ Keep in mind that some of the notes and writing tools make use of cloud servers 
 
 ### LanguageTool
 
-As an alternative to Grammarly, we can combine LanguageTool in the browser
-with a local LanguageTool server .
-This ensures that spell and grammar checking remains both convenient and confidential:
+As an alternative writing-assistance option, you can combine LanguageTool in the browser with a local LanguageTool server. This setup ensures that spell and grammar checking remains both convenient and fully confidential:
 
 1. Install the [LanguageTool browser extension](https://languagetool.org/#firefox_chrome).
 1. Either install [LanguageTool as a Homebrew service](https://formulae.brew.sh/formula/languagetool),
