@@ -552,7 +552,6 @@ Document early achievements and what they've learned during onboarding or rampin
 
 While TNTR team members will not receive a task in Workday to complete their self evaluaton nor receive a formal 9-box rating, they should still have a development-focused conversation with their manager around strengths demonstrated so far, areas for continued growth, and support needed for success.
 
-
 ## Best Practices for Communicating Performance/Growth Potential Factors
 
 ## Communication
