@@ -38,10 +38,12 @@ Pajamas is effective only through collaboration between the Design System team a
 ### Ownership and quality expectations
 
 UI quality depends on clear roles and mutual accountability.
+
 - The Design System team provides accessible, tested, and documented foundations, along with guidance on appropriate usage.
 - Product teams are responsible for applying those foundations thoughtfully and ensuring the resulting experience is cohesive, usable, and high quality within their domain.
 
 When building together or contributing back:
+
 - Product teams bring the use case, context, and initial solution.
 - The Design System team brings system knowledge, refinement, and integration.
 - Both parties work together to make the result usable by others.
