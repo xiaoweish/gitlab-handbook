@@ -1,7 +1,6 @@
 ---
 title: Pajamas Design System
-description: "The goal of Pajamas is to be the single source of truth for the robust library of UI components that
-we use to build the GitLab product"
+description: "Ownership, collaboration, and expectations for the Pajamas Design System"
 ---
 
 The [Pajamas Design System](https://design.gitlab.com/) is GitLab’s shared foundation for designing and building the core product experience. It provides design tokens, components, patterns, and guidance that help teams create cohesive, accessible, and high-quality experiences efficiently and at scale.
