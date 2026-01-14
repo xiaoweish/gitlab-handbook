@@ -16,7 +16,7 @@ The GitLab Runner, Workhorse, and Gitaly are all supported by GDK in this way, f
 
 **Cloud-native Services:** These services can be run from pre-built container images. The GitLab Runner is one such example.
 
-**Third-party Services:** These services are exclusively run from binaries. PostgreSQL, ElasticSearch, and Redis are examples of third-party services.
+**Third-party Services:** These services are exclusively run from binaries. PostgreSQL, Elasticsearch, and Redis are examples of third-party services.
 These services are generally not modified on a code level, and they are integrated into GDK mostly for the convenience of developers.
 
 To improve the development workflow, especially the runtime of `gdk update`,
@@ -116,7 +116,7 @@ Follow a hybrid approach where **individual components** can be configured to st
 
 Ideally, because the highest change-rate is in the monolith, the default configuration should provide for a result, where
 
-1. All Third-party services (PostgreSQL, ElasticSearch) are not compiled from source.
+1. All Third-party services (PostgreSQL, Elasticsearch) are not compiled from source.
 2. The monolith is managed as a source-based service.
 3. All optional services are managed as a non-source-based service.
 
