@@ -1917,8 +1917,7 @@ Once the team member is informed, expectations will be:
 - Month 2: 75-90% attainment + adherence to [Our Three Pillars](/handbook/marketing/sales-development/#our-three-pillars)
 - Month 3 and beyond: 100% attainment + adherence to [Our Three Pillars](/handbook/marketing/sales-development/#our-three-pillars)
 
-Should the team member fall short of the targets above, a formal warning will be issued.
-After the formal warning is issued if the team member falls short of targets again, additional disciplinary action could be taken up to and including termination.
+Should the team member fall short of the targets above additional coaching and support will be provided, should they continue to fall short despite this, a formal warning may be issued. As part of a formal process the company would continue to support the team member to be successful through additional coaching and/or training. If the team member continues to fall short  of targets, additional disciplinary action could be taken up to and including termination.
 
 #### Stage 3 Net ARR
 
