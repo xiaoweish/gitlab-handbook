@@ -705,6 +705,10 @@ We should ship what brings value to our customers, not what is easy to ship. Sta
 1. You might still prefer to validate the first "milestone" before getting into delivery.
 1. It's totally fine to never ship the initial vision and refine the vision after every iteration. A feature not built is much more valuable than a feature that is built but never used.
 
+#### Maturity Plans
+
+For each feature or category, we recommend tracking the improvements required to advance to the next [development stage](https://docs.gitlab.com/policy/development_stages_support/).
+
 #### Planning and OKRs
 
 Product groups may choose to have [OKRs](/handbook/company/okrs/).
