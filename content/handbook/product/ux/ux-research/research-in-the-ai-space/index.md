@@ -124,7 +124,7 @@ To effectively evaluate the usability of our AI capabilities and track progress 
 
 ### What to measure
 
-We have leveraged the existing [Category Maturity Scorecard grading system](/handbook/product/ux/category-maturity/category-maturity-scorecards/#calculating-the-cm-scorecard-score) and focused on 3 pieces of data to be measured for AI capabilities:
+We have focused on 3 pieces of data to be measured for AI capabilities:
 
 - [Effectiveness](/handbook/product/ux/ux-research/usability-testing/#effectiveness) (pass/fail)
 - [Efficiency](/handbook/product/ux/ux-research/usability-testing/#efficiency) (Single Ease Question)
@@ -146,27 +146,9 @@ It's at the designer and the product team's discretion to regard a change as sig
 
 The full description of GA Scope and Definition of Done for Duo capabilities is [here](https://gitlab.com/gitlab-org/gitlab/-/issues/444274#ga-scope--definition-of-done) (internal access only).
 
-### How to measure
+### How to measure and the acceptance criteria
 
-Follow the [steps for running a Category Maturity Scorecard study](/handbook/product/ux/category-maturity/category-maturity-scorecards/#steps-for-running-a-category-maturity-scorecard-study), and only make the following adaptations:
-
-- Recruit 5 external participants for the study;
-- When a participant has completed a scenario, ask the [Efficiency](/handbook/product/ux/ux-research/usability-testing/#efficiency) and [Satisfaction](/handbook/product/ux/ux-research/usability-testing/#satisfaction) questions only. You won't need to ask the UMUX Lite question, as it doesn't entirely pertain to our usablity focus.
-
-### Acceptance criteria
-
-Similar to the Category Maturity Scorecard scoring (Figure 1), the calculated AI Usability score will be a number between 1.00 - 5.00. This is intended to give some granularity to the scores as regression/progression occurs. If need be, the score is translatable to an A-F grade scale.
-
-| ![Scoring rubric from our Category Maturity Scorecard process](/images/product/ux/ux-research/research-in-the-ai-space/AI_usability_metric_chart.png)  |
-|------------------------------------------------------------------------------------------------|
-| **Figure 1: Borrowing the existing scoring rubric from our Category Maturity Scorecard process** |
-
-A new Google Sheet is located [here](https://docs.google.com/spreadsheets/d/1LeBsDFgE_UTinRLG4IVatSfzPB1bz9yIYP3ZaWhU58Q/edit?gid=1157931099#gid=1157931099), which will calculate the AI Usability score for you.
-
-The quality bar for AI capabilities is just as high as our other experiences within GitLab. That translates to
-
-- a pass rate of 4/5 or 80%
-- AND, a score range of 3.63-3.94, or a 'B' grade.
+Follow the [steps for running a rapid validation](/handbook/product/ux/ux-research/rapid-validations) for both concepts and designs.
 
 ### Other considerations
 
