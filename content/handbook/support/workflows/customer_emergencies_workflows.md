@@ -700,6 +700,40 @@ We're expecting, broadly that emergencies will fall into one of five categories:
 - **a widespread incident causes multiple, successive PagerDuty alerts**
   - Success here means tagging and bulk responding to the issues pointing to the [GitLab.com Status Page](https://status.gitlab.com) and production issue.
 
+#### Out of org requests 
+
+**Scenario**
+
+An emergency request is submitted by a user who meets all of the following conditions:
+
+- Email address belongs to a customer domain
+- User account does not exist in the organization
+- User is not a member of any groups with active subscriptions
+
+##### Response Procedure
+
+- Acknowledge receipt of the emergency request with the user
+- Tag the on-call manager in the Slack thread for awareness and confirmation to downgrade form emergency status
+- Identify and contact the customer's assigned CSM
+- Request CSM to verify with the customer:
+
+    - Whether the requestor is authorized to receive support
+    - Include relevant details: requestor name, email, request summary, ticket number
+    - Preferred method for receiving information (In the ticket, to an user they decide on)
+
+**Await verification**
+
+Do not proceed with fulfilling the request until CSM confirmation is received
+
+
+Fulfill request
+
+Once CSM confirms authorization, proceed according to the customer's specified delivery preferences
+Document the authorization in the ticket notes
+
+
+Rationale: This workflow ensures data security and compliance by verifying that unpprovisioned users are authorized before receiving potentially sensitive information.
+
 #### Broken Functionality
 
 If a customer is reporting that behaviour has recently changed, first check [GitLab.com Status](https://status.gitlab.com) and `#incidents` for any on-going incidents. If there's no known incident:
