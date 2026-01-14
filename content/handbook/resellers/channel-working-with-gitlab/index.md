@@ -268,9 +268,12 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 
 - Up to 10 Ultimate users per license type (20 total: 10 Self-Managed, 10 SaaS)
 
-**[AWS DevOps Competency Partners**](https://aws.amazon.com/devops/partner-solutions/?blog-posts-cards.sort-by=item.additionalFields.createdDate&blog-posts-cards.sort-order=desc&partner-case-studies-cards.sort-by=item.additionalFields.sortDate&partner-case-studies-cards.sort-order=desc&ams%23interactive-card-vertical%23pattern-data--1779552283.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-536548140.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-1402826068.filter=%257B%2522filters%2522%253A%255B%255D%257D):
+**Duo Agent Platform Credits**:
 
-- Up to 25 GitLab Duo with Amazon Q users
+- Open and Select Partners in good standing may request 1,000 monthly GitLab Credits for Duo Agent Platform
+- Credits must be attached to an NFR subscription (SaaS or Self-Managed)
+- Partners with both SaaS and Self-Managed subscriptions may split the 1,000 credits (e.g., 500 each)
+- NFRs for GitLab Duo Agent Platform Self-Hosted are not available at this time
 
 #### Eligibility Requirements
 
