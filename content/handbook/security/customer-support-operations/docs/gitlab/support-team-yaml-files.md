@@ -10,7 +10,7 @@ canonical_path: "/handbook/security/customer-support-operations/docs/gitlab/supp
 
 This is an information page for the Support team YAML files.
 
-If you are looking for information about managing them, please see [workflows](../../workflows).
+If you are looking for information about managing them, please see workflows.
 
 {{% /pageinfo %}}
 

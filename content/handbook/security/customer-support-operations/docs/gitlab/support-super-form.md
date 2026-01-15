@@ -10,11 +10,11 @@ canonical_path: "/handbook/security/customer-support-operations/docs/gitlab/supp
 
 This is an information page for the Support Super form.
 
-If you are looking for information about managing it, please see [workflows](../../workflows).
+If you are looking for information about managing it, please see workflows.
 
 {{% /pageinfo %}}
 
-This form enables the submissions for many types of requests. For information on how each of the requests, please see [Support Super Form Processor](../support-super-form-processor)
+This form enables the submissions for many types of requests. For information on how each of the requests, please see Support Super Form Processor
 
 ## How it works
 
