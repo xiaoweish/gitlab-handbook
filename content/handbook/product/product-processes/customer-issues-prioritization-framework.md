@@ -4,7 +4,7 @@ title: "Customer Issues Prioritization Framework"
 
 ## Context
 
-The Customer Prioritization Framework was developed by the [Issue Prioritization Framework Working Group](/handbook/company/working-groups/issue-prioritization-framework/) as a way to improve the efficiency of the feedback loops among Sales, Customer Success, and Product. It provides a comprehensive system to categorize and measure customer, and prospective customer, demand for capabilities within GitLab. This page covers how the first iteration of the model works and how to interact with and interpret, the [not public, internal-only](/handbook/communication/confidentiality-levels/#not-public) dashboards that it powers.
+The Customer Prioritization Framework was developed by the [Issue Prioritization Framework Working Group](/handbook/company/working-groups/issue-prioritization-framework/) as a way to improve the efficiency of the feedback loops among Sales, Solutions Architecture, Customer Success, and Product. It provides a comprehensive system to categorize and measure customer, and prospective customer, demand for capabilities within GitLab. This page covers how the first iteration of the model works and how to interact with and interpret, the [not public, internal-only](/handbook/communication/confidentiality-levels/#not-public) dashboards that it powers.
 
 The outcomes the framework is aimed at providing:
 
@@ -12,11 +12,27 @@ The outcomes the framework is aimed at providing:
 1. **Efficiency:** Increase the efficiency of GitLab team members by leveraging a single model to replace many manual, tedious, and time-consuming processes such as maintaining the Top ARR Spreadsheet, Customer Success Managers tracking customer requests in issue descriptions within collaboration projects or external spreadsheets, and product managers scouring dozens issues and many external sources to gather information about customer priorities.
 1. **Results:** Establish a fair "influence economy" across all customers and prospects to help keep the focus on delivering results that are inclusive of all customers. Provide GitLab leadership with simple mechanisms to change the global prioritization of customer issues across R&D depending on the desired growth and retention outcomes.
 
-## Where to provide feedback
+## Quickstart
 
-- [Product Feedback](https://gitlab.com/gitlab-com/Product/-/issues/3546)
-- [Customer Success Feedback](https://gitlab.com/gitlab-com/Product/-/issues/3545)
-- [Sales Feedback](https://gitlab.com/gitlab-com/Product/-/issues/3895)
+#### Add SFDC Account / Opportunity or ZenDesk Ticket
+
+You can copy/paste this to make sure you don't miss anything or [create a comment template](https://docs.gitlab.com/user/profile/comment_templates/#create-comment-templates) for reusability:
+
+```
+The following ~customer is interested in this capability
+
+- Link to request: 
+- Why interested: 
+- Problem they are trying to solve: 
+- Current solution for this problem: 
+- Impact to the customer of not having this: 
+- PM to mention: 
+```
+
+#### View Issues Impacting a Customer
+
+To view a list of requested issues by customer, stage, CSM, or category, visit the [Customer Requested Issues (Product) dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views) and apply the relevant filters.
+
 
 ## Use cases this framework was designed to support
 
@@ -32,11 +48,6 @@ The outcomes the framework is aimed at providing:
 
 > "How can I easily see and track a list of issues requested by my customers without having to manually compile and maintain a list that requires constantly check-in on when solutions are expected to be shipped."
 
-## Quickstart
-
-1. To add an account or opportunity to a Work Item, follow the process outlined below in ["Customer Links"](/handbook/product/product-processes/customer-issues-prioritization-framework/#customer-links).
-1. To view a list of requested issues by customer, stage, CSM, or category, visit the [Customer Requested Issues (Product) dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views) and apply the relevant filters.
-1. Optionally, watch the [walk-through (10m 20s)](https://www.youtube.com/watch?v=ZUxIxp_Pv5k&list=PL05JrBw4t0KrKoeXjf5Bdtapu9Cl3T7gI&index=17&pp=sAQB).
 
 ## Framework Inputs and Outputs
 
@@ -48,15 +59,6 @@ The model is re-calculated on a daily basis to incorporate the dynamic nature of
 
 The framework is powered by a model that consists of several key components:
 
-- Customer links
-- Priority points
-- Priority point value
-- Retention score
-- Growth score
-- Combined Score
-- Priority Score
-- Weighted priority score
-
 ### Customer links
 
 To link an account, opportunity, or support ticket to an issue or epic, [use the feedback template and Salesforce/Zendesk link](/handbook/product/product-management/#feedback-template) to add a comment to the issue or epic in `gitlab-org` or any project or sub-group within this top-level namespace (ex: `/gitlab-org/gitlab`). For best results, only include one Salesforce or Zendesk link per comment. If you want to "unlink" an account from an issue or epic, simply remove the Salesforce or Zendesk link from the respective comment(s) on the issue or epic.
@@ -67,11 +69,6 @@ Supported link types:
 - **Salesforce Opportunity (Growth):** Use the link of a Salesforce opportunity when the opportunity represents net new ARR. Typically this would map to the following order types in Salesforce: `1. New - First Order`, `2. New - Connected`, and `3. Growth`. This will map the issue or epic to the Net ARR in the linked opportunity.
 - **Salesforce Account (Retention):** Use the link of a Salesforce account for all other use cases that don't directly correlate to net new ARR. This will map the issue or epic to the customer's `CARR (total)`
 
-#### Changelog
-
-- **2026-01-05**: `~customer priority::` no longer has any meaningful utilization
-- **2026-01-05**: `~customer priority::` no longer has any meaningful utilization
-- **2026-01-05**: Age of comment matters! 
 
 #### Edge cases worth highlighting
 
