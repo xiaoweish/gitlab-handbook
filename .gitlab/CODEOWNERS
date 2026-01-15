@@ -499,6 +499,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 ^[product-dev-flow]
 /content/handbook/product-development/ @manav-gl @bill_staples
 /content/handbook/product-development/how-we-work/product-development-flow/ @timzallmann @maw @marin @fzimmer @manav-gl @jonahsterling @vkarnes @bill_staples
+/content/handbook/product-development/r-and-d-pmo/ @mgrabovac @pallavingitlab @kimwaters @lyle
 
 [product-dev-flow required]
 /content/handbook/product-development/how-we-work/product-development-flow/_index.md @timzallmann @maw @marin @fzimmer @gitlab-com/egroup @gitlab-com/content-sites @manav-gl @johnhope @izzychu @gweaver @vkarnes @bill_staples
