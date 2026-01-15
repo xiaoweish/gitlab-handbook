@@ -10,7 +10,6 @@ dris: ["@pravar"]
 toc_hide: true
 ---
 
-{{< engineering/design-document-header >}}
 
 ## Summary
 
