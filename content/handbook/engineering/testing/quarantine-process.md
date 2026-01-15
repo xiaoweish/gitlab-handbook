@@ -13,7 +13,7 @@ The quarantine process helps maintain pipeline stability by temporarily removing
 | 🚨 **I need to quarantine a test**        | [Quarantine types](#quarantine-types)                                                |
 | ✅ **I want to dequarantine a test**      | [Follow the dequarantine process](#dequarantine-a-test)                              |
 | 🔍 **How do tests get quarantined?**      | [Automated detection & manual process](#how-tests-become-quarantined)                |
-| 📊 **Where's the data?**                  | [Flaky test tracking systems](#flaky-test-failure-tracking-systems)                  |
+| 📊 **Where's the data?**                  | [Flaky test detection and tracking](#flaky-test-detection-and-tracking)              |
 | 🆘 **I need help**                        | [Slack channels & support](#get-help)                                                |
 
 ## You've been assigned a quarantine merge request
