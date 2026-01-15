@@ -6,8 +6,8 @@ title: "Static Reachability"
 status: implemented
 creation-date: "2025-10-01"
 authors: [ "@nilieskou" ]
-coaches: [ "@mbenayoun " ]
-dris: [ "@joelpatterson ", "@nilieskou" ]
+coaches: [ "@mbenayoun" ]
+dris: [ "@joelpatterson", "@nilieskou" ]
 owning-stage: "~devops::secure"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
@@ -34,7 +34,7 @@ KEV (Known Exploited Vulnerabilities): Catalog of actively exploited CVEs
 
 While valuable, these metrics tell only part of the story. A critical vulnerability in an unused library poses significantly less risk than a medium-severity vulnerability in a heavily-used dependency. Without this contextual insight, teams waste time investigating and remediating vulnerabilities that have minimal actual impact on their applications.
 
-By introducing reachability data we enable teams to filter noise, focus effort, reduce time-to-remediation and improve security postrure. 
+By introducing reachability data we enable teams to filter noise, focus effort, reduce time-to-remediation and improve security posture.
 Reachability analysis is increasingly expected in modern security tools. By implementing this feature, GitLab strengthens its competitive position in the Application Security Testing market and delivers tangible value to customers managing complex dependency ecosystems.
 
 ### Goals
@@ -163,7 +163,7 @@ graph TB
 | **Reachable: Not Found** | Analysis could not find evidence that the dependency is imported |
 | **Reachable: Not Available** | Reachability analysis data are missing |
 
-The design intentionally avoids a "Not Reachable" status to prevent false negatives. If analysis cannot confirm usage, it defaults to "Not Foound" rather than incorrectly marking a dependency as unused.
+The design intentionally avoids a "Not Reachable" status to prevent false negatives. If analysis cannot confirm usage, it defaults to "Not Found" rather than incorrectly marking a dependency as unused.
 
 ### Metadata Scraper Infrastructure
 
@@ -286,9 +286,9 @@ If the property is absent, it indicates that Static Reachability analysis did no
 
 **Why We Rejected It**:
 
-- A dependency is imported an automatically some init code is executed. 
+- A dependency is imported and automatically some init code is executed.
 - Decided to implement it as part of function level static reachability
-- Simplifing the whole flow
+- Simplifying the whole flow
 
 **Decision**: We scoped the feature to **import-level reachability only** (is the library imported?). This provides the majority of the value with less complexity.
 
@@ -309,7 +309,7 @@ If the property is absent, it indicates that Static Reachability analysis did no
 **Why We Rejected It**:
 
 - **Job orchestration complexity**: Managing dependencies between jobs introduced fragility
-- **Opeartional complexity**: Due to heavy CI/CD customer customisations, operational failures could not be avoided. 
+- **Operational complexity**: Due to heavy CI/CD customer customisations, operational failures could not be avoided.
 - **User experience**: Multiple jobs made CI/CD templates harder to understand and configure
 
 **Decision**: We consolidated all functionality into a **single Dependency Scanning job** that handles:
@@ -355,7 +355,7 @@ This eliminated job orchestration complexity and provided a cleaner user experie
 
 **Why We Considered It**:
 
-- Leveraged proven propertiery analysis engine
+- Leveraged proven proprietary analysis engine
 
 **Why We Rejected It**:
 
