@@ -169,3 +169,12 @@ To better combat this, we will:
 
 
 #### focus area2: warehouse access paradigm
+
+`#todo
+
+
+#### focus area3: query optimization
+
+The team needs to spend time, not just one or two people, but every X period where the team is dedicating time to performance tuning models, there are just too many models running for too long.
+
+If we truly care about cost, then staff hours need to be allocated to this
