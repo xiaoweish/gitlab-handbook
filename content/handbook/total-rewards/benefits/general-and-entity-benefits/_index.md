@@ -336,6 +336,13 @@ Log into Bereave via [Okta](https://gitlab.okta.com/app/UserHome).
 </details>
 
 <details markdown="1">
+<summary>Resources</summary>
+
+- [Bereave FAQs](https://docs.google.com/document/d/1kdud9Z6GpamFcufdhKCPHzVuNHTuo3t71yUmODg79LA/edit?usp=sharing)
+
+</details>
+
+<details markdown="1">
 <summary>Contact Details</summary>
 
 For support, contact Bereave directly at help@bereave.io or through the platform's messaging feature.
