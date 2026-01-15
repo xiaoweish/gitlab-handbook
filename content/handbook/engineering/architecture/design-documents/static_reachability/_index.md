@@ -16,14 +16,12 @@ toc_hide: true
 
 ## Summary
 
-
 Static Reachability is a feature within GitLab's Dependency Scanning that determines whether a dependency is actively used (imported) by the application code. 
 This contextual information enriches vulnerability findings, enabling users to prioritize remediation efforts by focusing on vulnerabilities in dependencies that are actually reachable from their codebase, 
 rather than treating all vulnerabilities equally regardless of their actual impact.
 
 The feature supports Java, JavaScript/TypeScript, and Python projects, integrating seamlessly into the existing Dependency Scanning pipeline workflow. 
 Reachability data is surfaced in the Vulnerability Report and Vulnerability Details pages, with filtering capabilities to help security teams triage findings more effectively.
-
 
 ## Motivation
 
@@ -237,6 +235,7 @@ graph TB
 ```
 
 Python metadata is scraped weekly from pypi.org through a GitLab pipeline job that: 
+
 - Retrieves all PyPI package names from PMDB 
 - Downloads the latest distribution for each package from pypi.org
 - Extracts the mapping between library names and module (import) names
@@ -273,21 +272,106 @@ The reachability property supports two values: `in_use` and `not_found`.
 During SBOM report ingestion, these values are mapped to `Yes` and `Not Found` respectively in the reachability field. 
 If the property is absent, it indicates that Static Reachability analysis did not run, and the field displays `Not Available`.
 
-
 ## Alternative Solutions
 
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
+### 1. Import + Usage Analysis 
 
-"Do nothing" and its pros and cons could be included in the list too.
--->
+**Approach**: Initially, the design included not just detecting if a dependency was **imported**, but also verifying that the imported library was **actually called/used** in the application code .
 
+**Why We Considered It**:
 
-----
+- More precise than import-only detection
+- Filters out dependencies that are imported but never invoked
+- Reduces false positives by confirming actual code execution
 
-- The fact that initially we were also checking usage but we removed that
+**Why We Rejected It**:
 
-- SR as a separate job predecending DS. Was not good so we went for being part of DS
-- Experiment status required a docker image from the client. We solved this issue by chosing to have a scrapper. 
+- A dependency is imported an automatically some init code is executed. 
+- Decided to implement it as part of function level static reachability
+- Simplifing the whole flow
 
+**Decision**: We scoped the feature to **import-level reachability only** (is the library imported?). This provides the majority of the value with less complexity.
+
+**Key Insight**: A dependency that is imported but not called is still a risk if it has a supply chain vulnerability. Import-level detection is sufficient for the primary use case of prioritizing remediation efforts.
+
+**Reference**: [Epic #15780 - Static Reachability Analysis - GA](https://gitlab.com/groups/gitlab-org/-/epics/15780#note_2558241464)
+
+### 2. Static Reachability as a Separate Preceding Job
+
+**Approach**: During the Beta phase, Static Reachability was implemented as a **separate CI job that ran before the Dependency Scanning job**, with explicit job dependencies.
+
+**Why We Considered It**:
+
+- Clear separation of concerns. Static reachability was performed by the SCA-to-sarif-matcher codebase.  
+- Easier to debug individual components
+- Allows independent scaling of each job
+
+**Why We Rejected It**:
+
+- **Job orchestration complexity**: Managing dependencies between jobs introduced fragility
+- **Opeartional complexity**: Due to heavy CI/CD customer customisations, operational failures could not be avoided. 
+- **User experience**: Multiple jobs made CI/CD templates harder to understand and configure
+
+**Decision**: We consolidated all functionality into a **single Dependency Scanning job** that handles:
+
+1. SBOM generation
+2. Static Reachability analysis (if enabled)
+3. SBOM enrichment
+
+This eliminated job orchestration complexity and provided a cleaner user experience.
+
+**Reference**: [Spike #525958 - Monolithic vs Composable Architecture](https://gitlab.com/gitlab-org/gitlab/-/issues/525958), [Enabling Static Reachability as part of the pipeline](https://gitlab.com/gitlab-org/gitlab/-/work_items/523358)
+
+### 3. Client-Provided Docker Image (Experiment Phase)
+
+**Approach**: During the Experiment phase, Static Reachability required users to provide a **Docker image containing their application code** to the `SCA-to-sarif-matcher` tool for analysis. This was required to find the mapping between library names and import paths/names.
+
+**Why We Considered It**:
+
+- Simplified initial implementation
+- Leveraged existing Oxeye/Lightz-aio analysis engine
+- Reduced infrastructure requirements
+
+**Why We Rejected It**:
+
+- **User friction**: Requiring users to provide a Docker image was a significant barrier to adoption
+
+**Decision**: We implemented a **metadata scraping approach** where:
+
+1. We pre-scrape library-to-module mappings from PyPI and Maven Central
+2. Store this metadata in the SR-metadata Git repository
+3. Bundle metadata into the DS analyzer Docker image
+
+**Benefits of This Approach**:
+
+- No user-provided Docker images required
+- Cleaner separation between data collection and analysis
+
+**Reference**: [Issue #520509 - Static reachability should be able to run without requiring a docker image](https://gitlab.com/gitlab-org/gitlab/-/issues/520509)
+
+### 4. Analysis Engine Migration: Lightz-aio to semgrep-core
+
+**Approach**: Initially, Static Reachability used the **Lightz-aio analysis engine** to perform cross-file call graph analysis. This required a separate `sca-to-sarif-matcher` tool for the SBOM enrichment.
+
+**Why We Considered It**:
+
+- Leveraged proven propertiery analysis engine
+
+**Why We Rejected It**:
+
+- **Performance bottleneck**: Lightz-aio's cross-file capabilities made it very slow (40+ minutes for large Python projects like OpenAPI)
+- **Limited flexibility**: Difficult to integrate into the DS analyzer pipeline without job orchestration
+
+**Decision**: We migrated to **semgrep-core** (open-source Semgrep) as the analysis engine and **integrated it directly into the DS analyzer**. This approach:
+
+1. **Eliminated `sca-to-sarif-matcher`**: Removed the intermediary tool entirely, reducing complexity
+2. **Consolidated analysis**: All Static Reachability logic now lives in the DS analyzer
+3. **Improved performance**: Single-file analysis is orders of magnitude faster than cross-file analysis
+4. **Simplified integration**: No separate job dependencies or tool orchestration needed
+
+**Trade-offs**:
+
+- **Accepted limitation**: We may miss imports where the import statement and usage are in different files (rare edge case)
+- **Benefit**: Pipelines complete in minutes instead of hours, making the feature practical for real-world CI/CD workflows
+
+**Reference**: [Issue #537156 - Spike: Investigate opengrep/semgrep as an alternative for Lightz-aio](https://gitlab.com/gitlab-org/gitlab/-/issues/537156)
