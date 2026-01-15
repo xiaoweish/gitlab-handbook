@@ -25,7 +25,7 @@ The default method for programmatic access to Okta at GitLab is the [API Service
   - If a custom role is used, the role must be unique.
   - If a custom role is used, the role must be limited to necessary scopes only.
   - If a custom role is used, the resource set must be limited to necessary resources only.
-- Demonstrating Proof of Possession (DPoP) enable and configured when possible.
+- Demonstrating Proof of Possession (DPoP) enabled and configured when possible.
 - Non-interactive token-exchange disabled when possible.
 - A network zone with a restricted list of IP addresses must be configured and assigned to the app.
 
