@@ -56,7 +56,7 @@ Reachability analysis is increasingly expected in modern security tools. By impl
 
 Static Reachability requires package metadata to function correctly across different programming languages. For instance, in Python, the package name listed in an SBOM may differ from the name used in import statements. In Java, imports reference specific paths within a library rather than the library name itself. To perform Static Reachability analysis, we need mappings that connect package names to their corresponding import identifiers—whether that's the actual import name in Python or the internal import paths in Java.
 
-The SR-metadata repository maintains up-to-date PyPI and Java package metadata, refreshed weekly through language-specific scrapers. This metadata is bundled into the DS analyzer's Docker image to support offline usage.
+The [SR-metadata](https://gitlab.com/gitlab-org/security-products/static-reachability-metadata/-/tree/v1?ref_type=heads) repository maintains up-to-date PyPI and Maven package metadata, refreshed weekly through language-specific scrapers. This metadata is bundled into the DS analyzer's Docker image to support offline usage.
 
 Static Reachability runs as part of Dependency Scanning within CI/CD pipelines and is available in the new DS analyzer. The analyzer first generates SBOMs, then attempts Static Reachability analysis for each supported language when the feature is enabled. Since SR can extend execution time, it's disabled by default. The analysis uses semgrep-core to identify import statements and cross-references them with SR-metadata to determine which SBOM components are actively used. Reachability information is embedded in the SBOM reports and ingested when the Dependency Scanning job completes. Vulnerabilities include a reachability field that appears in both the vulnerability report and detail pages, allowing users to filter by reachability state.
 
@@ -248,7 +248,7 @@ Java metadata follows a similar weekly scraping schedule. However, Java Static R
 - Vulnerable packages with known security advisories. Source is the GitLab Advisory DB.
 - The most popular Java packages 
 
-This targeted approach covers the majority of customer packages while keeping data manageable. Additionally, we employ a Radix tree structure to optimize storage efficiency.
+This targeted approach covers the majority of customer packages while keeping data manageable. Additionally, we employ a Radix tree structure to optimize storage efficiency, as Java import paths share long common prefixes that compress well with this data structure.
 
 ### SBOM Enrichment Process
 
