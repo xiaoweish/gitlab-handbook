@@ -94,7 +94,7 @@ There are several ways to create and share learning content in LevelUp:
 
 ---
 
-## Creating Content Natively in LevelUp
+## Creating content natively in LevelUp
 
 LevelUp allows you to create content directly within the platform using three main content types: **SmartCards**, **Pathways**, and **Journeys**.
 
@@ -170,7 +170,7 @@ Journeys combine multiple Pathways and SmartCards into comprehensive, multi-phas
 
 ---
 
-## Creating Content with Articulate Rise
+## Creating content with Articulate Rise
 
 For more sophisticated e-learning courses, the Talent Development team can work with you using **Articulate Rise**, a professional authoring tool for creating interactive, mobile-responsive courses.
 
