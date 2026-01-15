@@ -44,11 +44,11 @@ We leverage automatic monitors in `MonteCarlo` for monitoring the freshness of t
 
 ### Key principles
 
-1. **Start with `dev_xs` by default** for all development work across all environments (Snowsight, Tableau, local dbt development, etc.). Only size up when a specific query or workflow requires it.
+1. **Start with `XS` by default** for all development work across all environments (Snowsight, Tableau, local dbt development, etc.). Only size up when a specific query or workflow requires it.
 
-1. If your queries run on a warehouse **larger than XS** but complete in **under 30 seconds**, you're likely over-provisioned and wasting credits.
+2. **Key signal for over-provisioning**: If your queries run on a warehouse larger than XS but complete in under 30 seconds, you're likely wasting credits.
 
-### Warehouse Sizing Reference
+### Warehouse Sizing Quick Reference
 
 | Warehouse | Use Case | Partitions Scanned | Rough Row Count | Target Query Time |
 |-----------|----------|-------------------|-----------------|-------------------|
@@ -57,13 +57,16 @@ We leverage automatic monitors in `MonteCarlo` for monitoring the freshness of t
 | **Medium (M)** | Standard analytics, moderate complexity joins, typical dbt models | 4,000-16,000 | 500M-3B records | 30 sec - 3 min |
 | **Large (L)** | Heavy analytics, complex transformations, large table scans | 8,000-32,000 | 1B-5B records | 1-10 minutes |
 | **XLarge (XL)** | Very large data processing, complex ETL, multi-table joins | 16,000-64,000 | 2B+ records | 2-30 minutes |
-| **4XL+** | Massive transformations for production workloads (e.g., Snowplow backfills) | 128,000+ | 5B+ records | 10+ minutes |To run code, enable code execution and file creation in Settings > Capabilities.
+| **4XL+** | Massive transformations for production workloads (e.g., Snowplow backfills) | 128,000+ | 5B+ records | 10+ minutes |
 
- **Note:** Row count ranges are rough guidelines. `partitions_scanned` is a better heuristic, but is not as intuitive (requires you to run [`explain`](https://www.chaosgenius.io/blog/snowflake-explain-guide/) command).
+**Note:**
+
+- Row count ranges are **extremely rough guidelines that often overestimate** warehouse size. A 3B-row table filtered to 1 week may only need `XS`, not `M`. We provide them only as a quick starting reference.
+- For more accurate sizing, use `partitions_scanned` (ranges provided by Snowflake Solutions Architects), visible via the [`explain` command](https://www.chaosgenius.io/blog/snowflake-explain-guide/), i.e `explain select * from my_table where my_filter;`
 
 ### Decision Framework: When to Size Up
 
-> All 3 variables below are equally important, do not just use one variable.
+For a more accurate warehouse selection, please consider the following 3 variables:
 
 #### 1. Table Size (Starting Point)
 
@@ -114,7 +117,9 @@ Time-based predicates are typically the most selective for time-series data:
 
 </details>
 
-### Real Examples: `*_behavior_structured_event`
+### Real Examples: `mart_behavior_structured_event`
+
+These examples show that even for one of our largest tables, a `XS` can be sufficient:
 
 <details>
 <summary>Example 1: XS Suffices (With Narrow Time Range)</summary>
@@ -172,7 +177,7 @@ LIMIT 10000;
 
 </details>
 
-### Snowflake Warehouse monitoring
+### Snowflake Warehouse usage monitoring
 
 Starting next quarter, 2027-Q1, we will monitor individual warehouse usage to identify mis-provisioned warehouses.
 
