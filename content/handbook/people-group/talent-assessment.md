@@ -500,16 +500,57 @@ Aligned with the [timeline](#timeline), managers can see final assessments for e
 
 ## Promotions or Transfers During Assessment Cycle
 
-The cut-off date to determine whether to assess team members as Too New to Rate based on recent promotion/transfer for the FY26 Talent Assessment cycle is based on their time in role prior to the start of the Talent Assessment cycle. Please note, that a "transfer" constitutes as a change to one or multiple of the following things: job family, department, division, or job grade. A change in job title specialty and manager alone would not constitute as a transfer.
+The FY26 Talent Assessment evaluates performance from February 2025 through January 2026. Team members who were promoted during this period should be assessed based on their full year of performance across both roles, not designated as Too New to Rate solely due to promotion timing.
 
-Guidelines are as follows:
+### Assessment Approach for Promoted Team Members
 
-1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-13), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
-1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-13) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
+Managers should assess team members who were promoted during FY26 by evaluating:
 
-It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
+- Performance in previous role for the time worked at that level during FY26
 
-While a recent promotion resets the performance factor evaluation, and a job transfer is internal mobility that may be a lateral job level, there are  soft skills and technical skills that are most likely transferable. When assessing team members who have transferred teams or changed roles throughout the year, managers should gather feedback from the previous manager on performance as well and take that into account when evaluating and documenting performance to reflect performance for the entire year. Managers should also provide the team member feedback on how they're doing in their current role to ensure they're set up for success, and aware of feedback moving forward in their current position.
+- Ramping and early performance in new role since promotion
+
+- Combined assessment reflecting the full year of contributions
+
+*Example:* A team member promoted from Senior Software Engineer to Staff Software Engineer November 1, 2025 performed in the Senior role for 9 months of FY26 (February-October) and in the Staff role for 3 months (November-January). The manager should assess the full year, recognizing performance in both roles and documenting the promotion timing in the written commentary.
+
+### Transfers
+
+A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.)
+
+Team members who transferred during FY26 should be assessed based on their full year of performance. Managers should collaborate with the previous manager to gather feedback on prior role performance and combine it with assessment of current role performance.
+
+**Manager Responsibilities for Recently Promoted/Transferred Team Members:**
+
+- Assess the full FY26 performance period across both roles
+
+- Collaborate with previous manager (if applicable) to gather feedback on prior role performance
+
+- Document achievements and growth trajectory in previous role
+- Assess ramping and performance in current role since promotion/transfer
+
+- Provide combined assessment in written commentary noting the transition timing
+
+- Consider growth potential based on demonstrated trajectory across the full year
+
+*Important Principle:* Promotion or transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
+
+### New Hires - TNTR Guidance
+
+Team members hired with less than 3 months tenure by January 12, 2026 (hired on/ after October 13, 2025) should be designated as Too New to Rate. While they do not complete a formal talent assessment, managers should still conduct a check-in conversation.
+
+**Self-Assessment for TNTR Team Members**
+
+Team members designated as Too New to Rate are not required to complete a self-assessment. However, completing one can provide value as a structured reflection tool and catalyst for development conversations.
+
+TNTR team members who choose to complete a self-assessment can use it to:
+
+- Reflect on their first months at GitLab or in their new role
+Document early achievements and what they've learned during onboarding or ramping
+
+- Frame a check-in conversation with their manager about how they're doing, what support they need, and what expectations look like moving forward
+
+While TNTR team members will not receive a task in Workday to complete their self evaluaton nor receive a formal 9-box rating, they should still have a development-focused conversation with their manager around strengths demonstrated so far, areas for continued growth, and support needed for success.
 
 ## Best Practices for Communicating Performance/Growth Potential Factors
 
