@@ -66,96 +66,57 @@ This document covers:
 
 ### High-Level Migration Architecture
 
-```
-┌─────────────────────────────────────────────────────────────────────────────────────────┐
-│                              CROSS-CLOUD MIGRATION ARCHITECTURE                          │
-│                                     Cohort 1 - Full Load                                 │
-└─────────────────────────────────────────────────────────────────────────────────────────┘
+```mermaid
+sequenceDiagram
+    participant RDS as AWS RDS
+    participant DMS as AWS DMS
+    participant VPN as AWS Large Bandwidth VPN/TGW
+    participant Patroni as GCP PostgreSQL Patroni Replica
+    participant GCPVPN as GCP HA-VPN
 
-┌────────────────────────────────────┐              ┌────────────────────────────────────┐
-│       Legacy Cell (GCP)            │              │       Protocell (AWS)              │
-│            (Source)                │              │          (Target)                  │
-│                                    │              │                                    │
-│  ┌──────────────────────────────┐  │              │  ┌──────────────────────────────┐  │
-│  │   Production Primary         │  │              │  │     RDS PostgreSQL        │  │
-│  │     Patroni cluster          │  │              │  │        (Target)              │  │
-│  │                              │  │              │  │                              │  │
-│  │   [NOT USED FOR MIGRATION]   │  │              │  │  - db.r6g.4xlarge            │  │
-│  └──────────────────────────────┘  │              │  │  - Multi-AZ enabled          │  │
-│                                    │              │  │  - ~1TB storage              │  │
-│  ┌──────────────────────────────┐  │              │  └──────────────▲───────────────┘  │
-│  │   Patroni Replica            │  │              │                 │                  │
-│  │   (Migration Source)         │  │              │                 │                  │
-│  │                              │  │              │  ┌──────────────┴───────────────┐  │
-│  │  - Point-in-time snapshot    │  │              │  │      AWS DMS Instance        │  │
-│  │  - ~600GB data               │  │              │  │                              │  │
-│  │  - Read-only                 │  │              │  │  - dms.r6i.4xlarge           │  │
-│  │  - Isolated from prod traffic│  │              │  │  - Multi-AZ enabled          │  │
-│  └──────────────┬───────────────┘  │              │  │  - Full Load Only            │  │
-│                 │                  │              │  │  - 16 parallel tables        │  │
-│                 │                  │              │  └──────────────▲───────────────┘  │
-│                 │                  │              │                 │                  │
-│  ┌──────────────▼───────────────┐  │              │  ┌──────────────┴───────────────┐  │
-│  │        VPC Network           │  │              │  │        VPC Network           │  │
-│  │    (gitlab-production)       │  │              │  │     (cells-prod-vpc)         │  │
-│  │     CIDR: 10.x.0.0/16        │  │              │  │     CIDR: 10.y.0.0/16        │  │
-│  └──────────────┬───────────────┘  │              │  └──────────────┬───────────────┘  │
-│                 │                  │              │                 │                  │
-└─────────────────┼──────────────────┘              └─────────────────┼──────────────────┘
-                  │                                                   │
-                  │                                                   │
-┌─────────────────▼───────────────────────────────────────────────────▼──────────────────┐
-│                           CROSS-CLOUD VPN CONNECTIVITY                                  │
-│                                                                                         │
-│     ┌─────────────────────────┐                    ┌─────────────────────────┐         │
-│     │    GCP HA VPN Gateway   │◄──────────────────►│   AWS Transit Gateway   │         │
-│     │                         │    4 x IPsec       │                         │         │
-│     │  - 2 interfaces         │     Tunnels        │  - VPN Attachment       │         │
-│     │  - BGP ASN: 65001       │                    │  - VPC Attachment       │         │
-│     │  - ECMP enabled         │    ~5 Gbps         │  - BGP ASN: 64512       │         │
-│     └─────────────────────────┘   Aggregate        └─────────────────────────┘         │
-│                                                                                         │
-└─────────────────────────────────────────────────────────────────────────────────────────┘
+    VPN->>GCPVPN: Establish HA-VPN connection
+    DMS->>Patroni: Request data migration from readonly replica
+    DMS->>RDS: Start data transfer to RDS
+    Patroni-->>DMS: Configure data migration
+    RDS-->>DMS: Acknowledge data receipt
+    DMS->>Patroni: Finish data migration process
+    Patroni-->>RDS: Confirm data migrated successfully
 ```
+
+
 
 ### Cross-Cloud VPN Architecture
 
-The VPN infrastructure provides secure, high-bandwidth connectivity between GCP and AWS:
+```mermaid
+sequenceDiagram
+    participant CR as GCP Cloud Router<br/>BGP ASN: 65001
+    participant IF0 as HA VPN<br/>Interface 0
+    participant IF1 as HA VPN<br/>Interface 1
+    participant CGW1 as AWS Customer<br/>Gateway 1
+    participant CGW2 as AWS Customer<br/>Gateway 2
+    participant TGW as AWS Transit Gateway<br/>BGP ASN: 64512
 
-```
-┌─────────────────────────────────────────────────────────────────────────────────────────┐
-│                              VPN TUNNEL CONFIGURATION                                    │
-└─────────────────────────────────────────────────────────────────────────────────────────┘
+    Note over CR,TGW: Cross-Cloud VPN Architecture<br/>4 IPsec/IKEv2 Tunnels | ~5 Gbps Aggregate
 
-           GCP                                                      AWS
-    ┌──────────────────┐                                    ┌──────────────────┐
-    │  HA VPN Gateway  │                                    │  Transit Gateway │
-    │                  │                                    │                  │
-    │  ┌────────────┐  │         Tunnel 0                   │  ┌────────────┐  │
-    │  │ Interface 0│──┼────────────────────────────────────┼──│   CGW-1    │  │
-    │  │            │──┼────────────────────────────────────┼──│            │  │
-    │  └────────────┘  │         Tunnel 1                   │  └────────────┘  │
-    │                  │                                    │                  │
-    │  ┌────────────┐  │         Tunnel 2                   │  ┌────────────┐  │
-    │  │ Interface 1│──┼────────────────────────────────────┼──│   CGW-2    │  │
-    │  │            │──┼────────────────────────────────────┼──│            │  │
-    │  └────────────┘  │         Tunnel 3                   │  └────────────┘  │
-    │                  │                                    │                  │
-    └──────────────────┘                                    └──────────────────┘
+    CR->>IF0: Advertise routes
+    CR->>IF1: Advertise routes
 
-    ┌─────────────────────────────────────────────────────────────────────────┐
-    │                        TUNNEL SPECIFICATIONS                             │
-    ├─────────────┬────────────────┬────────────────┬─────────────────────────┤
-    │   Tunnel    │  GCP Interface │  AWS CGW       │  Per-Tunnel BW          │
-    ├─────────────┼────────────────┼────────────────┼─────────────────────────┤
-    │   tunnel-0  │  interface-0   │  cgw-1         │  1.25 Gbps              │
-    │   tunnel-1  │  interface-0   │  cgw-2         │  1.25 Gbps              │
-    │   tunnel-2  │  interface-1   │  cgw-1         │  1.25 Gbps              │
-    │   tunnel-3  │  interface-1   │  cgw-2         │  1.25 Gbps              │
-    ├─────────────┴────────────────┴────────────────┴─────────────────────────┤
-    │   AGGREGATE THROUGHPUT: ~5 Gbps (ECMP load balancing)                   │
-    │   PROTOCOL: IPsec/IKEv2 with BGP dynamic routing                        │
-    └─────────────────────────────────────────────────────────────────────────┘
+    IF0->>CGW1: Tunnel 0 (1.25 Gbps)
+    IF0->>CGW2: Tunnel 1 (1.25 Gbps)
+    IF1->>CGW1: Tunnel 2 (1.25 Gbps)
+    IF1->>CGW2: Tunnel 3 (1.25 Gbps)
+
+    CGW1->>TGW: VPN Attachment
+    CGW2->>TGW: VPN Attachment
+
+    Note over IF0,CGW2: ECMP Load Balancing across all tunnels
+
+    TGW-->>CGW1: BGP route exchange
+    TGW-->>CGW2: BGP route exchange
+    CGW1-->>IF0: Encrypted response path
+    CGW2-->>IF0: Encrypted response path
+    CGW1-->>IF1: Encrypted response path
+    CGW2-->>IF1: Encrypted response path
 ```
 
 **Key VPN Configuration Details:**
@@ -168,48 +129,38 @@ The VPN infrastructure provides secure, high-bandwidth connectivity between GCP 
 
 ### AWS DMS Migration Flow
 
+```mermaid
+sequenceDiagram
+    participant Patroni as Legacy Cell<br/>GCP Patroni Archived Replica
+    participant GCPVPC as GCP VPC<br/>gitlab-production
+    participant HAVPN as GCP HA VPN<br/>Gateway
+    participant Tunnels as IPsec Tunnels<br/>(4x 1.25 Gbps)
+    participant TGW as AWS Transit<br/>Gateway
+    participant AWSVPC as AWS VPC<br/>cells-prod-vpc
+    participant DMS as AWS DMS<br/>dms.c5.9xlarge
+    participant RDS as Protocell<br/>AWS RDS PostgreSQL
+
+    Note over Patroni,RDS: Full Load Migration Flow (~600GB)
+
+    DMS->>AWSVPC: Request data from source
+    AWSVPC->>TGW: Route to GCP
+    TGW->>Tunnels: Encrypted IPsec/IKEv2
+    Tunnels->>HAVPN: BGP ECMP routing
+    HAVPN->>GCPVPC: Route to Patroni
+    GCPVPC->>Patroni: SELECT query
+
+    Patroni-->>GCPVPC: Return rows
+    GCPVPC-->>HAVPN: Route response
+    HAVPN-->>Tunnels: Encrypted response
+    Tunnels-->>TGW: ~5 Gbps aggregate
+    TGW-->>AWSVPC: Route to DMS
+    AWSVPC-->>DMS: Data payload
+
+    DMS->>RDS: Bulk INSERT
+    RDS-->>DMS: Acknowledge
+
+    Note over DMS,RDS: Parallel load: 16 tables<br/>Throughput: 7-8 MB/s
 ```
-┌─────────────────────────────────────────────────────────────────────────────────────────┐
-│                            DMS FULL LOAD MIGRATION FLOW                                  │
-└─────────────────────────────────────────────────────────────────────────────────────────┘
-
-    ┌─────────────────────────────────────────────────────────────────────────────────┐
-    │                           DMS REPLICATION INSTANCE                               │
-    │                                                                                  │
-    │   Instance: dms.r6i.4xlarge  │  vCPUs: 16  │  Memory: 128 GB                    │
-    │   Multi-AZ: Yes  │  Storage: 500 GB                                             │
-    │                                                                                  │
-    │   ┌─────────────────────────────────────────────────────────────────────────┐   │
-    │   │                      FULL LOAD TASK                                      │   │
-    │   │                                                                          │   │
-    │   │   ┌─────────────┐      ┌─────────────┐      ┌─────────────┐             │   │
-    │   │   │   Source    │      │    DMS      │      │   Target    │             │   │
-    │   │   │  Endpoint   │─────►│   Engine    │─────►│  Endpoint   │             │   │
-    │   │   │             │      │             │      │             │             │   │
-    │   │   │ GCP Replica │      │ - Extract   │      │   AWS RDS   │             │   │
-    │   │   │   Patroni   │      │ - Transform │      │  Protocell  │             │   │
-    │   │   │             │      │ - Load      │      │             │             │   │
-    │   │   └─────────────┘      └─────────────┘      └─────────────┘             │   │
-    │   │                                                                          │   │
-    │   │   Migration Type: full-load (NO CDC)                                     │   │
-    │   │   Parallel Tables: 16                                                    │   │
-    │   │   LOB Mode: Limited (64KB)                                               │   │
-    │   │   Batch Apply: Enabled                                                   │   │
-    │   │                                                                          │   │
-    │   └─────────────────────────────────────────────────────────────────────────┘   │
-    │                                                                                  │
-    └─────────────────────────────────────────────────────────────────────────────────┘
-
-    ┌─────────────────────────────────────────────────────────────────────────────────┐
-    │                         EXPECTED PERFORMANCE METRICS                             │
-    │                                                                                  │
-    │   Data Volume:        600 GB                                                    │
-    │   Throughput:         8-9MB/s sustained                                         │
-    │   Duration:           12-18 hours                                               │
-    │                                                                                  │
-    └─────────────────────────────────────────────────────────────────────────────────┘
-```
-
 ---
 
 ## Design and Implementation Details
