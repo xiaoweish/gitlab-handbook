@@ -541,7 +541,7 @@ emergency.
 
 To escalate to a subject matter expert, refer to
 the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
-for the appropriate team and escalation criteria.
+for the appropriate team and [escalation criteria](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#escalation-criteria).
 
 You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
 
