@@ -15,7 +15,7 @@ These four labels form the foundation of our cost allocation and resource attrib
 - **`gl_product_category`** - GitLab Product Category
 - **`gl_resource_type`** - Cloud Resource Type
 
-These labels are being applied across GCP to start with, and we will develop a full label taxonomy to replace the existing [Infrastructure Labels and Tags standard](/handbook/company/infrastructure-standards/labels-tags/) as we go along.
+These labels are being applied across GCP to start with, and we will expand this subset into a full label taxonomy that builds upon the existing [Infrastructure Labels and Tags standard](/handbook/company/infrastructure-standards/labels-tags/) as we go along.
 
 ### Why These Labels?
 
@@ -64,10 +64,10 @@ gl_env_type: 'gprd'
 
 | Value         | Description                                                             |
 |---------------|-------------------------------------------------------------------------|
-| `gprd`         | This is for a production or production-like environment for tools/etc that would have major impact if powered off. |
-| `gstg`         | This is for a staging environment for tools/etc that would have major impact if powered off. |
-| `experiment`  | This is for individual user experiments are not impacted if powered off by infrastructure or security team, or data lost due to systems change. |
-| `test`        | This is for experiments that affect multiple users (ex. customer proof-of-concept or load testing) and would have disruptive impact if powered off. |
+| `gprd`         | Production or production-like environment with major impact if powered off. |
+| `gstg`         | Staging environment with major impact if powered off. |
+| `experiment`  | Individual user experiments with no impact if powered off or data lost. |
+| `test`        | Multi-user experiments (POCs, load testing) with disruptive impact if powered off. |
 | `other`       | As a last resort, you can use the other category. These are subject to periodic review. |
 
 ## GitLab Product Category (`gl_product_category`)
@@ -79,12 +79,12 @@ This label is required. If not applicable, set to `shared`
 This label maps resources to GitLab product capabilities and feature categories that the resource supports directly. If there is no direct relationship between a resource and a category, label with `shared`.
 
 ```terraform
-gl_product_category: gitaly
+gl_product_category: 'gitaly'
 ```
 
 ### Expected Values
 
-Product categories should match one of the categories defined in [`categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml) in the handbook: <https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml>
+Product categories should match one of the categories defined in [`categories.yml`](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/categories.yml) in the handbook.
 
 By providing this value, costs can be directly mapped back to a specific set of features, as well as a set of owners within both Product and Engineering.
 
