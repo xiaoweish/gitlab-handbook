@@ -9,12 +9,12 @@ The following is a guide to go over the basics of what is recommended for instal
 
 - Not everything listed here may apply to your use case.
 - This document will not cover the customization desired for your own personal configuration and setup of your desktop/window manager/etc.
-- This guide is intended to be very generic. Be aware package names listed here may be named differently on your distro of choice.
+- This guide is intended to be very generic. Be aware package names listed here may be have been renamed.
 - And as always, there are multiple ways to do many things, so if you have a better preference or are more familiar with another method, feel free to do so and contribute back to this document.
 
 ## Basic Setup
 
-Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. Currently, the corporate standard for a Linux laptop is Dell running Ubuntu, and the installation is discussed in detail in the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow these instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
+Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. The corporate standard for a Linux laptop is a company-provided Dell running the latest Ubuntu LTS version, and the installation is discussed in detail in the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow those onboarding installation instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
 
 ## General Applications
 
@@ -53,7 +53,7 @@ Java(TM) SE Runtime Environment (build 16.0.1+9-24)
 Java Hotspot(TM) 64-Bit Server VM (build 16.0.1+9-24, mixed mode, sharing)
 ```
 
-Most systems will be running either the OpenJDK version or Java will not be installed. If Java is not installed and you wish to install OpenJDK, follow the instructions for installation you received after running the `$ java -version` command. If you are running the Oracle Java version, follow the instructions [here](https://linuxhint.com/uninstall-java-ubuntu/) for Ubuntu, and for other distributions follow the instructions for package deletion and installation for your specific distribution.
+Most systems will be running either the OpenJDK version or Java will not be installed. If Java is not installed and you wish to install OpenJDK, follow the instructions for installation you received after running the `$ java -version` command. If you are running the Oracle Java version, follow the instructions [here](https://linuxhint.com/uninstall-java-ubuntu/) for Ubuntu.
 
 ## Dell and Nvidia
 
@@ -89,12 +89,11 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `libssl-dev`
   - `make`
   - `zlib1g-dev`
-  - `libereadline-dev` # Prior to Ubuntu 20.04
 - Abide by our [security practices](/handbook/security/):
 
 ## Production engineering
 
-- As a Production Engineer, we'll need some common tooling
+- If you're a Production Engineer, consider the following:
   - [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
   - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
   - [Docker](https://docs.docker.com/get-started/get-docker/)
@@ -114,13 +113,13 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `asdf plugin-add ruby`
   - `asdf plugin-add terraform`
 - Then you'll need to find out which version of the above needs to be installed
-  - Check the appropriate repos or ask someone:
+  - Check the appropriate repos or ask someone (versions listed are examples):
   - `asdf install ruby 2.4.4`
   - `asdf install terraform 0.11.5`
 
 ## Development
 
-- In development, we'll probably need the following packages installed:
+- In development, you'll probably need the following packages installed:
   - `cmake`
   - `g++`
   - `krb5`
@@ -135,7 +134,7 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `asdf plugin-add postgres`
   - `asdf plugin-add ruby`
 - Then you'll need to find out which version of the above needs to be installed
-  - Check the appropriate repos or ask someone:
+  - Check the appropriate repos or ask someone (versions listed are examples):
   - `asdf install ruby 2.4.4`
   - `asdf install nodejs 8.11.3`
 
@@ -203,6 +202,4 @@ Here's a list of common situations that prove to be problematic on Linux.
   - Audio through various types of headphones
   - Video capturing - Zoom video and Zoom screen sharing
   - Display - screen resolution or video card related issues
-- When having problems with Okta under Linux, make sure to:
-  - To use the latest Chrome (not Chromium) and your Yubi-Key or a phone without a custom ROM
-  - Install SentinelOne and DirectStrike after your start as soon as possible
+- When having problems with Okta under Linux, make sure to use the latest Chrome (not Chromium) and your Yubi-Key or a phone without a custom ROM
