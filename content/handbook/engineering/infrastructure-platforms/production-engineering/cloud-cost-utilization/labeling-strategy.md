@@ -20,6 +20,7 @@ These labels are being applied across GCP to start with, and we will expand this
 ### Why These Labels?
 
 These four labels provide the essential information needed for:
+
 - **Cost allocation** - Understanding which services, products, and environments are driving costs
 - **Resource attribution** - Identifying ownership and operational responsibility
 
@@ -116,4 +117,3 @@ Whenever possible, use values from the above list and add to this list as deemed
 ## Related Documentation
 
 For the complete infrastructure labels and tags standard, including additional labels and realm-specific requirements, see the [Infrastructure Labels and Tags](/handbook/company/infrastructure-standards/labels-tags/) handbook page.
-
