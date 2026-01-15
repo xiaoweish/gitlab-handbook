@@ -40,7 +40,7 @@ Access LevelUp through Okta by searching for the "LevelUp" tile. Once you log in
 
 You can access LevelUp on your mobile device by downloading the **Cornerstone mobile app** (search "Cornerstone Galaxy" in the App Store or Google Play). This allows you to complete learning assignments, browse courses, and discover new content from anywhere.
 
-For detailed instructions on setting up mobile access, including Okta Verify prerequisites, see our [Mobile Access Guide](#).
+For detailed instructions on setting up mobile access, including Okta Verify prerequisites, see our [Mobile Access Guide](https://docs.google.com/document/d/1LucZq30Jwy3HSfT35JVX5yJ9QsBOnJAY/edit).
 
 ### Your Learning Dashboard
 
@@ -148,6 +148,7 @@ Journeys combine multiple Pathways and SmartCards into comprehensive, multi-phas
 **Note:** You'll need permissions from the Learning and Development team to create Journeys. Request access in #learninganddevelopment.
 
 **Types of Journeys:**
+
 - **Self-Paced** - All sections accessible immediately
 - **Progressive Unlocking** - Complete one section to unlock the next
 - **Time-Based** - Content released on a schedule over 1-12 weeks
@@ -174,6 +175,7 @@ Journeys combine multiple Pathways and SmartCards into comprehensive, multi-phas
 For more sophisticated e-learning courses, the Talent Development team can work with you using **Articulate Rise**, a professional authoring tool for creating interactive, mobile-responsive courses.
 
 **When to use Articulate Rise:**
+
 - You need robust completion tracking and reporting
 - The course will be assigned to a large group of users
 - You want interactive elements like branching scenarios, knowledge checks, and assessments
@@ -195,6 +197,7 @@ For more sophisticated e-learning courses, the Talent Development team can work 
 5. **Publishing** - The course is published in LevelUp with full completion tracking and reporting
 
 **What you'll need to provide:**
+
 - Clear learning objectives
 - Subject matter expertise and/or source materials
 - Feedback at review milestones
@@ -209,6 +212,7 @@ Courses built in Rise offer enhanced interactivity, professional design, and rel
 If you're working with a content partner or vendor that offers integration capabilities with learning management systems, we may be able to integrate their content directly into LevelUp.
 
 **Current content partners include:**
+
 - O'Reilly
 - Hone
 - Masterclass
@@ -234,12 +238,14 @@ Direct integrations provide seamless access for team members and better tracking
 ### System Transcript
 
 Your **System Transcript** is your complete learning record in LevelUp. It shows:
+
 - All courses and content you've completed
 - Completion dates and status
 - Earned badges and certifications
 - Hours of learning completed
 
 **To access your transcript:**
+
 1. From any page in LevelUp, click **More** in the top navigation
 2. Select **System Transcript**
 3. Use filters to view specific types of content or date ranges
@@ -249,6 +255,7 @@ This is especially useful when you receive compliance training notifications and
 ### Progress Tracking
 
 LevelUp tracks your progress through learning content. However, note that:
+
 - Some courses only report completion, not ongoing progress
 - Your progress bar may show 0% until you complete the entire course
 - This is normal behavior for certain content types - your progress isn't lost
@@ -261,16 +268,19 @@ LevelUp tracks your progress through learning content. However, note that:
 Managers have access to additional tools in LevelUp for supporting their team's development:
 
 **Access the Manager Dashboard:**
+
 1. Click **More > Manager Dashboard**
 2. View your team's learning activity, assigned content, and progress
 
 **What you can do:**
+
 - **Assign content** - Recommend or require specific learning for your team members
 - **Track progress** - See who has completed assigned learning and who might need a nudge
 - **View team skills** - Understand the skills your team has developed through their learning
 - **Discover content** - Find learning resources relevant to your team's goals
 
 **Best practices for managers:**
+
 - Have career development conversations and recommend relevant Pathways or Journeys
 - Assign learning with context - explain why you're recommending specific content
 - Follow up on assigned learning and discuss applications on the job
@@ -285,6 +295,7 @@ Managers have access to additional tools in LevelUp for supporting their team's 
 Compliance training is mandatory training that all team members (or specific groups) must complete to meet legal, regulatory, or company policy requirements.
 
 **Common compliance topics include:**
+
 - Code of Conduct
 - Security awareness
 - Anti-harassment and discrimination
@@ -294,12 +305,14 @@ Compliance training is mandatory training that all team members (or specific gro
 ### Compliance Notifications
 
 When compliance training is assigned to you, you'll receive:
+
 - **Email notification** with the course name and due date
 - **In-app notifications** when you log into LevelUp
 - **Reminder emails** as the due date approaches
 - **Overdue notices** if training is not completed by the deadline
 
 **Standard notification cadence:**
+
 - Initial assignment notification
 - Reminders at 7 days before due date
 - Reminder at 3 days before due date
@@ -318,6 +331,7 @@ These notifications may be customized for individual training courses and assign
 5. Check your System Transcript to verify completion
 
 **Important notes:**
+
 - Compliance training is mandatory and must be completed by the due date
 - Your completion is tracked and reported
 - Failure to complete may result in follow-up from your manager or People team
@@ -332,6 +346,7 @@ These notifications may be customized for individual training courses and assign
 **Channels** are topic-based collections of content that help you discover learning materials on specific subjects. Think of them like YouTube channels - curated collections focused on particular themes.
 
 **How to use Channels:**
+
 - Browse available channels to find topics that interest you
 - **Follow** channels to get notifications when new content is added
 - Channels might include topics like "Leadership Development", "Technical Skills", "Product Knowledge", etc.
@@ -342,12 +357,14 @@ These notifications may be customized for individual training courses and assign
 **Groups** are communities of learners organized around teams, departments, or shared interests. Groups allow content to be shared with specific audiences and enable collaborative learning.
 
 **Benefits of Groups:**
+
 - Connect with colleagues learning similar topics
 - Share resources and recommendations
 - Access content specifically created for your team or department
 - Participate in group discussions and learning activities
 
 **Joining Groups:**
+
 - You may be automatically added to groups based on your role or department
 - You can search for and request to join other groups that align with your interests
 - Some groups are private and require approval to join
@@ -363,6 +380,7 @@ If you'd like to create a specific group to share learning with, reach out to th
 LevelUp runs on the Cornerstone platform, and you can access it on your mobile device using the Cornerstone mobile app (Cornerstone Galaxy). This allows you to learn anytime, anywhere.
 
 **Features available on mobile:**
+
 - Complete assigned learning
 - Browse and search the content catalog
 - Save content to your favorites
@@ -455,6 +473,7 @@ A: First, check your **Assigned Learning** section on your LevelUp dashboard. If
 **Q: I want to create a learning course for my team. Where do I start?**
 
 A: It depends on what you're trying to create:
+
 - **Simple resource sharing** - Create a SmartCard
 - **Structured learning program** - Create a Pathway or Journey
 - **Formal course with tracking** - Contact #learninganddevelopment to discuss using Articulate Rise
