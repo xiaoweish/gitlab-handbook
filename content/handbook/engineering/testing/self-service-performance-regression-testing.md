@@ -53,17 +53,20 @@ flowchart TD
     %% Nodes
     Prep["Preparation<br/>(Define Test & Success, Choose Architecture)"]
     Setup["Setup<br/>(GCP, GET Config, Deploy, Seed Data)"]
-    baseline{Need Baseline?}
+    baseline{Need<br>Baseline?}
     Baseline_test["Baseline Test<br/>(Run Test, Capture Results)"]
     Upgrade_test["Upgrade & Test<br/>(Upgrade, Run Test, Capture Results)"]
     Analysis["Analysis<br/>(Compare, Document, Cleanup)"]
+    Upgrade{Need<br>Upgrade Test?}
 
     %% Map
     Prep --> Setup
     Setup --> baseline
     baseline -->|Yes| Baseline_test
     baseline -->|No| Upgrade_test
-    Baseline_test --> Upgrade_test
+    Baseline_test --> Upgrade
+    Upgrade -- Yes -->Upgrade_test
+    Upgrade -- No --> Analysis
     Upgrade_test --> Analysis
 
     %% Links
