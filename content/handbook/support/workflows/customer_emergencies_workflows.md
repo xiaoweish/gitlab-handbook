@@ -732,7 +732,7 @@ Once CSM confirms authorization, proceed according to the customer's specified d
 Document the authorization in the ticket notes
 
 
-Rationale: This workflow ensures data security and compliance by verifying that unpprovisioned users are authorized before receiving potentially sensitive information.
+Rationale: This workflow ensures data security and compliance by verifying that unprovisioned users are authorized before receiving potentially sensitive information.
 
 #### Broken Functionality
 
