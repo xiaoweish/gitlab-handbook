@@ -399,6 +399,7 @@ LevelUp runs on the Cornerstone platform, and you can access it on your mobile d
 3. **Follow the setup guide:** [LevelUp Mobile Access Guide](https://docs.google.com/document/d/1LucZq30Jwy3HSfT35JVX5yJ9QsBOnJAY/edit)
 
 **Mobile learning tips:**
+
 - Enable Touch ID or Face ID for quick access
 - Download content for offline viewing when possible
 - Use commute time or downtime for bite-sized learning
