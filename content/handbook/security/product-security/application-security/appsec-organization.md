@@ -18,8 +18,8 @@ The Application Security team maintains several key repositories that support [o
 
 ### Team organization and planning
 
-**Purpose**: Central repository for team operations, issue tracking, and cross-team collaboration  
-**Location**: [appsec-team tracker](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team)  
+**Purpose**: Central repository for team operations, issue tracking, and cross-team collaboration
+**Location**: [appsec-team tracker](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team)
 **Key Uses**:
 
 - Track team initiatives and operational improvements
@@ -28,8 +28,8 @@ The Application Security team maintains several key repositories that support [o
 
 ### Application Security reviews
 
-**Purpose**: Repository to request and perform AppSec reviews  
-**Location**: [appsec-team reviews](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/)  
+**Purpose**: Repository to request and perform AppSec reviews
+**Location**: [appsec-team reviews](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/)
 **Key Uses**:
 
 - Feature design reviews
@@ -39,23 +39,23 @@ Learn more about our security review process in our [dedicated page](appsec-revi
 
 ### Security Tools & Automation
 
-**Purpose**: Houses our automation tooling  
-**Location**: [Tooling repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling)  
+**Purpose**: Houses our automation tooling
+**Location**: [Tooling repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling)
 **Key Uses**:
 
 - Automation scripts
 
 ### Threat Modeling Resources
 
-**Purpose**: Templates and documentation for threat modeling activities  
-**Location**: [Threat modeling repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models)  
+**Purpose**: Templates and documentation for threat modeling activities
+**Location**: [Threat modeling repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models)
 **Learn More**: [Threat Modeling Process](./threat-modeling/)
 
 ### PSIRT Operations
 
-**Purpose**: Central repository for PSIRT team operations and issue tracking.  
-**Location**: `gitlab-com/gl-security/product-security/appsec/psirt`  
-**Learn More**: [PSIRT Services](./appsec-operations/psirt-services/)
+**Purpose**: Central repository for PSIRT team operations and issue tracking.
+**Location**: `gitlab-com/gl-security/product-security/psirt-group/psirt`
+**Learn More**: [PSIRT Services](../psirt/)
 
 ## Useful Information For External Customers
 
@@ -67,7 +67,7 @@ Learn more about our security review process in our [dedicated page](appsec-revi
   - Our Bug Bounty HackerOne program policy
 - [GitLab Release and Patch Releases Process](/handbook/engineering/releases/)
   - Consult our Handbook page dedicated to our Release and Patch Release Process
-  
+
 ### Documentation
 
 - [How to Secure our Application Using GitLab Application Security Features](https://docs.gitlab.com/ee/user/application_security/secure_your_application.html)
