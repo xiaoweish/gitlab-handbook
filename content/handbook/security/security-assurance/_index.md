@@ -61,11 +61,7 @@ There are four teams in the Security Assurance department.
             <li><a href="/handbook/security/security-assurance/security-risk/"> Security Risk Team Page </a></li>
         </ul>
       </td>
-      <td>
-        <ul>
-            <li> Security Program Management Team Page </li>
-        </ul>
-      </td>
+    
   </tr>
 </table>
 
@@ -115,15 +111,7 @@ The Security Assurance sub department utilizes a variety of tools to carry out d
 - Quality oversight (limited scope)
 
 All other actions are the responsibility of the assigned DRI.
-
-| System Name | System Description | Admin | DRI |
-|---------|-------------|---------------|---------|
-| [Hyperproof](/handbook/business-technology/tech-stack/#hyperproof) | Key system utilized for initiating, tracking/documenting, and completing Governance, Risk, and Compliance related activities.  | [Donovan Felton](https://gitlab.com/dfelton) | Security Compliance - [Madeline Lake](https://gitlab.com/madlake)<br>Security Risk - [Ty Dilbeck](https://gitlab.com/tdilbeck) |
-| [Authomize](https://delinea.com/authomize) | Key system utilized by Security Compliance for [User Access Reviews](/handbook/security/security-assurance/security-compliance/access-reviews) | [Alex Frank](https://gitlab.com/alexfrank09) | Platform - [Alex Frank](https://gitlab.com/alexfrank09)<br>Custom Connectors - [Byron Boots](https://gitlab.com/byronboots) |
-| [Safebase](/handbook/business-technology/tech-stack/#safebase) | Trust center solution to host security collateral for customers to request. | [Donovan Felton](https://gitlab.com/dfelton) | [Joe Longo](https://gitlab.com/jlongo_gitlab) |
-| [ProofPoint](/handbook/business-technology/tech-stack/#proofpoint) | Key system utilized for the creation and distribution of our security training and phishing simulations to provide ongoing testing for adherence of various compliance frameworks. | [Donovan Felton](https://gitlab.com/dfelton) | [Joe Longo](https://gitlab.com/jlongo_gitlab) |
-| [BitSight](/handbook/security/security-assurance/field-security/independent_security_assurance/) | BitSight is used to assess and monitor software vendors as part of our Security Third Party Risk Management Program. | [Ryan Lawson](https://gitlab.com/rlawson1) | [Ty Dilbeck](https://gitlab.com/tdilbeck) |
-| [GitLab](/handbook/business-technology/tech-stack/#gitlab) - Security Assurance Projects | Primarily used to engage stakeholders via issues, updates to Security Assurance related handbook pages, etc. | Security Assurance Senior Director | Each Team is responsible for their Projects, but everyone can contribute |
+See the internal handbook page [here](https://internal.gitlab.com/handbook/security/)
 
 ## <i id="biz-tech-icons" class="fas fa-users"></i>Contacting the Team
 
