@@ -46,7 +46,7 @@ We leverage automatic monitors in `MonteCarlo` for monitoring the freshness of t
 
 1. **Start with `dev_xs` by default** for all development work across all environments (Snowsight, Tableau, local dbt development, etc.). Only size up when a specific query or workflow requires it.
 
-2. If your queries run on a warehouse **larger than XS** but complete in **under 30 seconds**, you're likely over-provisioned and wasting credits.
+1. If your queries run on a warehouse **larger than XS** but complete in **under 30 seconds**, you're likely over-provisioned and wasting credits.
 
 ### Warehouse Sizing Reference
 
@@ -57,7 +57,7 @@ We leverage automatic monitors in `MonteCarlo` for monitoring the freshness of t
 | **Medium (M)** | Standard analytics, moderate complexity joins, typical dbt models | 4,000-16,000 | 500M-3B records | 30 sec - 3 min |
 | **Large (L)** | Heavy analytics, complex transformations, large table scans | 8,000-32,000 | 1B-5B records | 1-10 minutes |
 | **XLarge (XL)** | Very large data processing, complex ETL, multi-table joins | 16,000-64,000 | 2B+ records | 2-30 minutes |
-| **4XL+** | Extreme workloads, full table reprocessing, massive transformations | 128,000+ | 5B+ records | 10+ minutes |
+| **4XL+** | Massive transformations for production workloads (e.g., Snowplow backfills) | 128,000+ | 5B+ records | 10+ minutes |To run code, enable code execution and file creation in Settings > Capabilities.
 
  **Note:** Row count ranges are rough guidelines. `partitions_scanned` is a better heuristic, but is not as intuitive (requires you to run [`explain`](https://www.chaosgenius.io/blog/snowflake-explain-guide/) command).
 
@@ -95,8 +95,8 @@ Time-based predicates are typically the most selective for time-series data:
 
 ##### Other Selective Filters
 
-- **Highly selective** (e.g., `event_action`, `namespace_id`, `user_id`): Excellent for partition pruning
-- **Weakly selective** (e.g., `is_deleted`, boolean flags): Minimal impact on scan size
+- **Highly selective** (e.g., `event_action`, `app_id`): Excellent for partition pruning; boolean flags can also be good for pruning
+- **Weakly selective** (low cardinality fields like `user_id`, `event_id`): Minimal impact on scan size
 - **Clustering key filters** (e.g., `behavior_at`): Most effective when aligned with table clustering
 
 **Pro tip:** Add a `LIMIT` clause during development to avoid full result set materialization.
