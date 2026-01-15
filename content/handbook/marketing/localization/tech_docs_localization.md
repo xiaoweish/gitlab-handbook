@@ -103,6 +103,23 @@ Integration points:
 - [Argo-Phrase integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95) sends files to Phrase for translation and retrieves translated files
 - [The Argo Asset dashboard](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) helps us track translation assets and their status. It enables us to track the translation history and identify new our updated English assets for translation by comparing update dates between the GitLab docs projects and the and Argo.
 
+#### Slack notifications for Translation MRs
+
+The GitLab-Slack integration has been enabled in all projects within the [tech-docs-forked-projects/prod](https://gitlab.com/groups/gitlab-com/localization/tech-docs-forked-projects/prod) group to improve team coordination and response times for translation work.
+
+**Configuration details:**
+
+- **Slack channel**: #localization-alerts
+- **Events triggering notifications**: Merge requests with the ~"gitlab-translation-service" label that are created, merged, closed, or reopened
+- **Integration status**: Active across all six localization projects (GitLab Chart, GitLab Docs, GitLab Operator, GitLab, gitlab-runner, and omnibus-gitlab)
+- **Purpose**: Enables the team to be notified when a new Translation MR is created, allowing team members to jump in and assign themselves for reviewing and merging Translation MRs on the fork as quickly as possible so that they can, later, be pushed to the upstream docs projects.
+
+**Current limitations:**
+
+- MR review assignment is not automated; team members voluntarily review Translation MRs based on their capacity
+- There isn't yet a clear set of instructions on how to review Translation MRs. The localization team will keep reviewing Translation MRs and curate a thoughtful and efficient review instructions.
+- Future work: Automating the assignment process with clear instructions on how to review Translation MRs is planned for future iterations
+
 #### `argo_translation.yml` configuration file
 
 The [`argo_translation.yml` configuration file](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/blob/main/doc/en-US/argo_translation_yaml.md) is added at the root of every project containing translatable files. It configures the Argo-GitLab integration by defining which files and file types should be translated, what target languages to translate them into, and where the translated files should be placed.
