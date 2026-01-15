@@ -96,9 +96,13 @@ When we are in decision mode, lead with the recommendation or decision, then pro
 **Async preferred**
 
 Slack or email works well for most topics. Please include:
+
 - the context or problem we are solving
+
 - a clear narrative of what is happening and why it matters
+
 - the specific ask or decision needed
+
 - timing and urgency
 
 **Synchronous for nuance**
