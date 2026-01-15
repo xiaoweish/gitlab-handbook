@@ -4,12 +4,11 @@ status: proposed
 creation-date: "2025-01-15"
 authors: [ "@pravar" ]
 coach: "@jarv"
-approvers: [ "@jarv", "@luciezhao"" ]
+approvers: [ "@jarv", "@luciezhao" ]
 owning-stage: "~devops::tenant scale"
 dris: ["@pravar"]
 toc_hide: true
 ---
-
 
 ## Summary
 
@@ -82,8 +81,6 @@ sequenceDiagram
     DMS->>Patroni: Finish data migration process
     Patroni-->>RDS: Confirm data migrated successfully
 ```
-
-
 
 ### Cross-Cloud VPN Architecture
 
@@ -161,6 +158,7 @@ sequenceDiagram
 
     Note over DMS,RDS: Parallel load: 16 tables<br/>Throughput: 7-8 MB/s
 ```
+
 ---
 
 ## Design and Implementation Details
