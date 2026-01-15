@@ -62,8 +62,8 @@ flowchart TD
     %% Map
     Prep --> Setup
     Setup --> baseline
-    baseline -->|Yes| Baseline_test
     baseline -->|No| Upgrade_test
+    baseline -->|Yes| Baseline_test
     Baseline_test --> Upgrade
     Upgrade -- Yes -->Upgrade_test
     Upgrade -- No --> Analysis
