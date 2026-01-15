@@ -12,8 +12,6 @@ Our team is responsible for delivering on the following categories:
 - [Secrets Management](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/secrets_management/)
 - [Artifact Security](https://about.gitlab.com/direction/software_supply_chain_security/pipeline_security/artifact_security/)
 
-The current and planned category maturity can be found on the [Maturity page](https://about.gitlab.com/direction/#maturity).
-
 ## Mission
 
 Our mission is to give organizations features which enable secure pipeline operations, in an operationally efficient and highly secure way at scale.

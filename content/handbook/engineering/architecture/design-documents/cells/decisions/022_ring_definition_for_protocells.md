@@ -12,7 +12,7 @@ The definition of rings and responsibility for ownership over deployments to the
 
 1. Ring 0 will contain only the QA cell
 1. Ring 1 will contain one (or more) cells where we will import data for the first few cohorts of users
-1. Changes will be deployed to Ring 0 in parallel with `gstg-cny`
+1. Changes will be deployed to Ring 0 before the deployment to `gprd-cny`
 1. Changes will be deployed to Ring 1 in parallel with `gprd`
 1. Success of the QA job in Ring 0 will be a prerequisite for a package to be deployed to Ring 1
 1. [Release managers](../../../../deployments-and-releases/_index.md#release-managers) will be responsible for ensuring the continuous deployment of changes in the GitLab and related codebases to Ring 0 and Ring 1 as part of the [Auto-deploy process](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md). Specifically, this includes changes to the tenant model fields `prerelease_version` and `gitlab_custom_helm_chart.version`

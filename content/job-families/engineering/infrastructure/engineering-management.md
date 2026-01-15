@@ -61,23 +61,12 @@ In addition to the same requirements, responsibilities, and performance indicato
 
 ### Manager, Infrastructure (Production Engineering)
 
-The Manager, Infrastructure (Production Engineering) leads an engineering team composed of [SREs](/job-families/engineering/infrastructure/site-reliability-engineer/), primarily focused on the operational reliability and core infrastructure services of GitLab SaaS offerings.
+The Manager is responsible for ensuring, and evolving the team mandate described in the [team handbook](/handbook/engineering/infrastructure-platforms/production-engineering/), and leading the team that consists of [Site Reliability Engineers](/job-families/engineering/infrastructure/site-reliability-engineer/) and [Backend Engineers](/job-families/engineering/backend-engineer/).
 
 In addition to the same requirements, responsibilities, and performance indicators defined above for the Manager, Infrastructure, the Production Engineering specialty requires:
 
 - Ensuring Incident Response, Change Management, and Disaster Recovery
 - Experience and general knowledge of networking and cloud infrastructure
-
-### Manager, Infrastructure (Scalability)
-
-The Manager, Infrastructure (Scalability) leads the engineering team responsible for GitLab and GitLab.com at scale, working on the highest priority scalability items in the application in close coordination with all teams in Engineering, and providing feedback to other Engineering teams so they can become better at scalability as well.
-
-The Manager is responsible for ensuring, and evolving the team mandate described in the [team handbook](/handbook/engineering/infrastructure/team/scalability/), and leading the team that consists of [Site Reliability Engineers](/job-families/engineering/infrastructure/site-reliability-engineer/) and [Backend Engineers](/job-families/engineering/backend-engineer/).
-
-In addition to the same requirements, responsibilities, and performance indicators defined above for the Manager, Infrastructure, Scalability specialty requires:
-
-- Driving scalability initiatives for GitLab and GitLab.com, and coordinate with the Development Department through the [Availability and Scalability Board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?&label_name[]=gitlab.com&label_name[]=infradev)
-- Improving the scalability of the product
 
 ### Manager, Infrastructure (Environment Automation)
 

@@ -168,6 +168,7 @@ If there's a channel not listed below, please add in alphabetical order with an 
 | [`#loc_houston`](https://app.slack.com/client/T02592416/CTBQNC693) |  |
 | [`#loc_hungary`](https://app.slack.com/client/T02592416/CCKUZEX39) | For folks living in or visiting Hungary |
 | [`#loc_iceland`](https://app.slack.com/client/T02592416/CMFJ0BZNZ) | GitLab team members in Iceland |
+| [`#loc_idaho`](https://gitlab.enterprise.slack.com/archives/C0A7PB855D1) | GitLab team members in Idaho |
 | [`#loc_india`](https://app.slack.com/client/T02592416/CDKF2QND7) | Indians at GitLab |
 | [`#loc_indianapolis`](https://app.slack.com/client/T02592416/C01071LFT3J) | Local Indiana/Indianapolis GitLab team members |
 | [`#loc_ireland`](https://app.slack.com/client/T02592416/CFN507G9H) |  |

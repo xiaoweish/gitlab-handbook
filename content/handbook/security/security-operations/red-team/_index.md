@@ -64,7 +64,7 @@ Depending on what we find, we can either raise an incident ourselves, or continu
 Purple Team represents a collaborative exercise between the Red Team and Blue Team (our defensive teams, usually [SIRT](../sirt/) or [Signals Engineering](../signals-engineering)). These can be:
 
 - flash operations, which are 1-2 week exercises triggered by [Threat Intelligence Flash Reports](../threat-intelligence/#flash-reports) to rapidly test our defenses against emerging threats, or
-- longer-term collaborations such as [Atomic Testing](purple-teaming/atomic-testing)
+- longer-term collaborations
 
 [Read more...](purple-teaming/)
 

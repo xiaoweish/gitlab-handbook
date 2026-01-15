@@ -1,6 +1,7 @@
 ---
 title: "AI usage in UX"
 description: "How to use AI for UX activities. Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper."
+date: 2026-01-13 # last meaningful change
 ---
 
 This page shows how to **use AI for user experience (UX) activities**.
@@ -10,10 +11,11 @@ If you want to know how to **work on AI experiences**, see [these resources](/ha
 
 ## Getting started
 
-First, read the general guidance in our internal handbook:
+First, read the general guidance in our handbooks:
 
-- [AI usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs)
-- [General purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/)
+- [AI usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs) (internal)
+- [General purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/) (internal)
+- [Communicating when using generative AI tools](/handbook/communication/#communicating-when-using-generative-ai-tools)
 
 The information on this page adds to that general guidance with advice for anyone doing UX activities.
 
@@ -271,10 +273,13 @@ AI can create many variations, but teams often don't use this ability.
 ### Review
 
 **Problem**: Even with context, AI results can be incorrect, inappropriate, or incomplete.
-AI explanations can actually make people rely more on AI recommendations instead of strengthening human judgment.
+These tools can also generate lengthy and repetitive content.
+AI explanations can actually make people rely more on AI instead of strengthening human judgment.
 
 **Best practices**:
 
+- Own the output before you share it.
+- Edit for brevity and clarity.
 - Fact-check all claims and ask for sources.
 - Double-check counts, percentages, and other numbers.
 - Compare with established UX principles.
@@ -291,6 +296,7 @@ This creates recommendations that aren't representative or that put specific gro
 **Best practices**:
 
 - Do an "inclusivity check" on all AI outputs.
+- Use [inclusive language](/handbook/values/#inclusive-language--pronouns).
 - Ask: Could any group be misrepresented or hurt by this?
 - Ask for diversity when creating personas or user scenarios.
 - Test outputs with diverse user groups.
@@ -309,6 +315,7 @@ This lack of openness can also create ethical concerns about hidden AI involveme
   Examples:
   - "Analysis for these interviews was done using Claude, checked by @username"
   - "UI text variations created by Figma, reviewed and edited by @username"
+- Mention AI use to add value, not excuse poor quality and avoid responsibility.
 - Keep copies of successful prompts in shared documentation.
 - Share both AI successes and failures with the team to build group knowledge.
   See [documentation and knowledge sharing](#documentation-and-knowledge-sharing).

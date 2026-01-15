@@ -166,6 +166,7 @@ Customers can apply through our [Co-Create landing page](https://about.gitlab.co
 
 ### GitLab Engineering
 
+1. Refine the Engineering effort and align on contribution scope with Product
 1. Identify appropriate engineers for on-site assignments
 1. Provide deep technical expertise during on-site week
 1. Conduct code reviews and provide feedback
@@ -180,7 +181,7 @@ Customers can apply through our [Co-Create landing page](https://about.gitlab.co
 1. Validate contribution alignment with product roadmap
 1. Provide strategic context for contributions
 1. Curate suitable issues for Co-Create program
-1. Approve final contribution scope
+1. Collaborate with Engineering to approve final contribution scope
 
 ## Resources & Support
 

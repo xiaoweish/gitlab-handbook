@@ -69,7 +69,7 @@ The release management plan helps the IT EntApps team to:
 
 ### Release Calendar
 
-![it-pmo](/images/handbook/entapps/2release-calendarfy26.png)
+![it-pmo](/images/handbook/entapps/release-calendarfy27.png)
 
 ## <i class="fas fa-bullhorn" id="biz-tech-icons"></i> How We Work
 

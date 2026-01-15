@@ -41,14 +41,6 @@ Currently there are two main uses for the .org environment:
 
 This is a critical piece of infrastructure that is always growing in size due to build artifacts. There are discussions to make a new build server where nightly CE/EE builds can be deployed or to move the infra repos to a new host that would be a separate (not gitlab.com) EE instance. Although the environment has dev in its domain name, don't refer to it as dev, since that could be confused with a local development environment.
 
-### Review Apps
-
-| **Name** | **URL** | **Purpose** | **Deploy** | **Database** | **Terminal access** |
-| ---- | --- | ------- | ------ | -------- | --------------- |
-| Review apps | various | Test proposal | on commit | Fixture | Review app owner |
-
-Ephemeral app environments that are created dynamically every time you push a new branch up to GitLab, and they're automatically deleted when the branch is deleted. Single container with limited access.
-
 ### Ops
 
 | **Name** | **URL** | **Purpose** | **Deploy** | **Database** | **Terminal access** |

@@ -3,7 +3,7 @@ title: "UX Researcher pairings"
 description: "An opt-in offering for UX Researchers to pair up with another UX Researcher where they can provide and receive feedback from each other."
 ---
 
-Inspired by the [Product Designer pairing program](/handbook/product/ux/how-we-work/design-pair-rotation), UX Researchers can take part in their own pairing offering: **UX Research pairings**.
+Inspired by the [Product Designer pairing program](/handbook/product/ux/product-design/design-pair-rotation), UX Researchers can take part in their own pairing offering: **UX Research pairings**.
 
 ## UX Research pairings
 

@@ -365,7 +365,6 @@ When creating your content for a Release Post item you'll need to determine if i
 
 A feature should be `primary` if the feature:
 
-- Matures a category (post release you'd update the `category maturity` for the category your feature lives within)
 - Is **new**, or a significant improvement - it adds key functionality that did not exist previously or significantly changes existing functionality
 - Has high demand from customers or the wider community (measured by discussion or upvotes on an epic/issue)
 - Feature ties into a current Marketing narrative or campaign
@@ -388,7 +387,6 @@ PM Director/Group Manager, PMM, and Product Design reviews are highly recommende
 As PMM reviews are not required, but recommended - and Product Leader and Product Design reviews are optional - PMs should consider a few things when determining which content blocks to request a review for:
 
 - Does the feature contribute to a Group or Stage's overall Direction?
-- Does the feature contribute to increasing a Category's maturity?
 - Does the feature increase our ability to compete in the market?
 - Does the feature have considerable customer demand?
 - Does the feature represent a significant UX improvement?
@@ -444,7 +442,7 @@ To edit a content block:
 
    To remove the feature block, remove the file in your MR. Or to announce it in the next release post, move the file to the `data/release_posts/unreleased` folder.
 
-1. For review and approval, assign the current cycle's [Release Post Manager](/handbook/marketing/blog/release-posts/managers/) a Reviewer.
+1. For review and approval, assign the current cycle's [Release Post Manager](/handbook/marketing/blog/release-posts/managers/) as Reviewer.
 
 To edit a deprecation, follow [Editing a deprecation announcement entry](#editing-an-announcement-entry).
 
@@ -696,7 +694,7 @@ Product Designers [DRIs](/handbook/people-group/directly-responsible-individuals
 Product Designers should collaborate on release post items and review:
 
 - **JTBD**: Ensure that the messaging encapsulates how the item supports a user's [Job to be Done](/handbook/product/ux/jobs-to-be-done/).
-- **MVC messaging**: Articulate any design vision or future iterations if applicable. This is especially important when considering items that are [under construction](/handbook/values/#under-construction), or contribute toward a Category's maturity.
+- **MVC messaging**: Articulate any design vision or future iterations if applicable. This is especially important when considering items that are [under construction](/handbook/values/#under-construction), or contribute toward maturing that product area in a significant level.
 - **Artifacts**: Validate that UI elements (screenshots, GIFs) included in the post are up to date and reflect all design changes. Ensure that no mocks are used.
 
 ## Engineering Managers
@@ -954,13 +952,15 @@ For the subscription tier where the feature is available, use `available_in` wit
 
 ##### Offering
 
-Features must be specified as available on GitLab.com, GitLab Self-Managed, or GitLab Dedicated using the following fields:
+Features can be made available on GitLab.com, GitLab Self-Managed, GitLab Dedicated,
+and GitLab Dedicated for Government using the following fields:
 
-| Field | Description | Default |
-|----|----|---|
-| `gitlab_com` | Controls availability on GitLab.com. | `true` |
-| `self_managed` | Controls availability on GitLab Self-Managed. | `true` |
-| `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
+| Field                             | Description                                               | Default |
+| --------------------------------- | --------------------------------------------------------- | ------- |
+| `gitlab_com`                      | Controls availability on GitLab.com.                      | `true`  |
+| `self_managed`                    | Controls availability on GitLab Self-Managed.             | `true`  |
+| `gitlab_dedicated`                | Controls availability on GitLab Dedicated.                | `false` |
+| `gitlab_dedicated_for_government` | Controls availability on GitLab Dedicated for Government. | `false` |
 
 Common scenarios:
 
@@ -970,6 +970,7 @@ Common scenarios:
     gitlab_com: true
     self_managed: false
     gitlab_dedicated: false
+    gitlab_dedicated_for_government: false
   ```
 
 - For features available only on GitLab Self-Managed:
@@ -978,6 +979,7 @@ Common scenarios:
     gitlab_com: false
     self_managed: true
     gitlab_dedicated: false
+    gitlab_dedicated_for_government: false
   ```
 
 - For features available for GitLab.com and GitLab Self-Managed:
@@ -986,6 +988,7 @@ Common scenarios:
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: false
+    gitlab_dedicated_for_government: false
   ```
 
 - For features available only on GitLab Dedicated:
@@ -994,20 +997,45 @@ Common scenarios:
     gitlab_com: false
     self_managed: false
     gitlab_dedicated: true
+    gitlab_dedicated_for_government: false
   ```
 
-- For features available in all offerings:
+- For features available only on GitLab Dedicated for Government:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: false
+    gitlab_dedicated_for_government: true
+  ```
+
+- For features available on both GitLab Dedicated offerings:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: true
+    gitlab_dedicated_for_government: true
+  ```
+
+- For features available on all offerings:
 
   ```yaml
     gitlab_com: true
     self_managed: true
     gitlab_dedicated: true
+    gitlab_dedicated_for_government: true
   ```
 
 ##### Legacy configurations using `available_in`
 
-NOTE:
-While the following configurations still work for backwards compatibility, we recommend using the explicit offering flags shown above for clearer and more maintainable configuration.
+{{< alert type="note" >}}
+
+While the following configurations still work for backwards compatibility,
+you should use the explicit offering fields described in the previous section.
+The explicit fields make it clear which offerings support each feature without needing to interpret tier combinations.
+
+{{< /alert >}}
 
 For features available on GitLab.com only, use `available_in:` with:
 

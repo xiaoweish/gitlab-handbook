@@ -352,9 +352,8 @@ Watch our team in action on YouTube!
 
 ### Things we don't do
 
-1. **Content changes**. You can do these yourself using our CMS, Contentful:
-   1. [Here's a quick video](https://www.youtube.com/embed/6pdXijDzYkg?si=8JbdUBmzPHcWgzTk) on how to search for and edit existing content for the marketing site. For completely new pages, please fill out an [issue](/handbook/marketing/digital-experience/#issue-template-to-submit-an-idea-to-drive-our-business-goals)
-   1. Want to learn more about our Contentful CMS? [Here's the documentation](/handbook/marketing/digital-experience/contentful-cms)
+1. **Content changes, updates, or moving content**. You can do these yourself by editing the page in our [repo](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com), or by clicking on "Edit this page" at the bottom of any page on about.gitlab.com:
+   1. If you are requesting a new or updated page fill out an issue (/handbook/marketing/digital-experience/#issue-template-to-submit-an-idea-to-drive-our-business-goals)
 2. **Create content**. You can collaborate with our excellent [Global Content team](/handbook/marketing/brand-and-product-marketing/content/) for these needs.
 3. **Create branded assets, custom graphics, illustrations**. Our [Brand design team](/handbook/marketing/brand-and-product-marketing/design/) is so good at this, you definitely want their expertise.
 

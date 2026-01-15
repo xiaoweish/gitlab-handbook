@@ -63,3 +63,31 @@ Incoming requests that we work on should be linked to the quarterly Incoming Req
 **But I'm working on something else...**
 
 It's likely that you can add this to the KTLO epic, but please ask your manager how to allocate the work if you aren't sure.
+
+### Engagement with Incidents
+
+The Production Engineering team members often have specialized knowledge that is helpful in resolving incidents. Some team members are also SREs who are part of the on-call rota. We follow the guidelines below when contributing to incidents.
+
+For an on-call SRE:
+
+* follow the [ordinary incident management procedures for EOC](/handbook/engineering/infrastructure-platforms/incident-management/#engineer-on-call-eoc-responsibilities)
+* at the end of your shift, if there are active incidents or corrective actions in progress, inform the EM who will help you to prioritize the remaining work
+
+For an Incident Manager:
+
+* follow the [ordinary incident management procedures for IM](/handbook/engineering/infrastructure-platforms/incident-management/#incident-manager-on-call-imoc-responsibilities)
+* handover should occur as normal, but inform the EM if there are active incidents you are still working on
+
+If you are not EOC or an Incident Manager when an incident occurs:
+
+* For S1 incidents
+  * the priority is to get GitLab.com up and running and getting back to a stable state takes priority over project work
+  * when the system is stable, contribute to determining the root cause and writing up the corrective actions
+  * the IM or Infrastructure EM will delegate corrective actions
+  * work with the Production Engineering EM to prioritize any work that arises from an S1
+* For all other incidents
+  * if you are called into an incident, the priority is to enable others to resolve the problem
+  * the expectation is to be hands-off, giving guidance where necessary, and returning to project work as soon as possible
+
+The reason for this position is that our project work prevents future large S1 incidents from occurring.
+If we try to participate in and resolve many incidents, our project work is delayed and the risk of future S1 incidents increases.

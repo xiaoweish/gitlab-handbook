@@ -394,8 +394,9 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 19.2| July 2026 | TBD | TBD | {{< member-by-name "Achilleas Pipinellis" >}} |
-| 19.1| June 2026 | TBD | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
+| 19.3| August 2026 | TBD | TBD | {{< member-by-name "Fiona Neill" >}} | 
+| 19.2| July 2026 | TBD | {{< member-by-name "Fiona Neill" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
+| 19.1| June 2026 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
 | 19.0| May 2026 | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
 | 18.11| April 2026 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
 | 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |

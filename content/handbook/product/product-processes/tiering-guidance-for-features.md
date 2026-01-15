@@ -28,7 +28,7 @@ Please indicate the applicable tier for an issue by applying the label associate
 
 #### Leverage open source to drive early usage
 
-When early in a category's maturity, it is recommended to start with functionality in the open source version to drive broad awareness and adoption.  Early adoption translates into open source contributions, which can help accelerate maturity in a new area of the product.
+When early in maturity, it is recommended to start with functionality in the open source version to drive broad awareness and adoption.  Early adoption translates into open source contributions, which can help accelerate maturity in a new area of the product.
 
 #### Have a laddered tiering strategy that leverages all three tiers
 

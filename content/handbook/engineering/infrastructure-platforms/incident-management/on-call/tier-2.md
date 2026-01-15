@@ -54,6 +54,15 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Primary Slack Channel: #s_fulfillment_engineering
 - [More Information](/handbook/engineering/development/fulfillment/#escalation-process-for-incidents-or-outages)
 
+### Authn/Authz/Pipeline Security
+
+- Rotation Leader: Adil Farrukh
+- Coverage: 24x5 (Monday-Friday, with APAC being best effort)
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01KBH1JNFC4M00T7KDJ4BCFRDD)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01KBH1JNFC4M00T7KDJ4BCFRDD)
+- Primary Slack Channel: ##s_software-supply-chain-security (or #g_sscs_authentication, #g_sscs_authorization, #g_sscs_pipeline_security)
+- [More Information](/handbook/engineering/development/sec/software-supply-chain-security/oncall/)
+
 ### Dev Escalation
 
 - This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.
@@ -116,6 +125,8 @@ Tier 2 rotations are for subject matter experts. On average, they should know mo
 See the [general information about how to set up an on-call rotation](_index.md#how-to-set-up-an-on-call-rotation).
 
 Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-tier2-oncall) to set up a new Tier 2 rotation.
+
+Rotations in the process of being created and onboarded can be viewed in the [On Call Rotation Onboarding board](https://gitlab.com/groups/gitlab-com/-/boards/9981508?label_name%5B%5D=On%20Call%20Rotation).
 
 ## When does Tier 2 get paged?
 

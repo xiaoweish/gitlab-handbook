@@ -215,6 +215,19 @@ Episodes generally run for 30 minutes and feature 4-5 panelists and a moderator 
 - Please engage with people who commented on the broadcast.
 - Please re-share the event video with your network.
 
+## Archived Projects
+
+### Community newsletter
+
+- Goal: Share developer-focused content, keep community members informed about upcoming events, and promote contributions within the community. The target audience for this newsletter is aspiring and existing GitLab contributors in our community. This newsletter will not be used to drive or generate leads.
+- Duration: 2022-2024
+- [Organization epic](https://gitlab.com/groups/gitlab-com/-/work_items/1821)
+- Maintainer: @sugaroverflow
+- Archive:
+  - [FY23 Newsletter Epic.](https://gitlab.com/groups/gitlab-com/-/epics/1915)
+  - All other past newsletter issues can be found using the [label `Da-Type-Content::newsletter`](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/?sort=updated_desc&state=closed&label_name%5B%5D=DA-Type-Content::newsletter&first_page_size=20) and searching for closed issues.
+  - [Newsletter issue PDFs (internal)](https://drive.google.com/drive/folders/1w086j7mTDRCUEtINm2AVivkxfctMQT2J)
+
 ## Learning Collections
 
 ### Our Work Environments

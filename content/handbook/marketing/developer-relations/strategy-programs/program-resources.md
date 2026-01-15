@@ -30,7 +30,8 @@ Program e-mails:
 
 1. [opensource@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/opensource): GitLab for Open Source Program
 1. [education@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/education): GitLab for Education Program
-1. [contributors@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/contributors): Used for the Co-create and Notable Contributor programs (this is a shared inbox for all contributors' requests).
+1. [contributors@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/contributors): Used for the Co-create and Notable Contributor programs (this is a shared inbox for all contributors' requests)
+1. [strategy-programs@gitlab.com](https://groups.google.com/a/gitlab.com/g/strategy-programs): Used for direct communication with the team (internal/external)
 
 #### Outreach campaigns
 

@@ -188,7 +188,7 @@ For a full list of conditions where the header will be applied, see [this config
 Our [Cloudflare runbook](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/cloudflare/) contains more detail on configuring this layer of our infrastructure.
 
 Changes to Cloudflare rate limits require a [Change Request](../change-management.md/#change-request-workflows), and should
-be discussed with the [Production Engineering::Foundations](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting) SRE team before implementing.
+be discussed with the [Production Engineering::Networking & Incident Management](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?issuable_template=request-rate-limiting) SRE team before implementing.
 
 ### HAProxy
 

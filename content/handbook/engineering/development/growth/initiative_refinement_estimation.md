@@ -36,7 +36,7 @@ Note: The Growth team currently operates as a single, unified team following a k
 **Refinement** (`~"workflow::refinement"`)
 
 - PM moves the Epic to the refinement phase labelling the Epic with `~"workflow::refinement"`
-- Triage-bot automatically generates a refinement thread titled "🚧 Epic Refinement"
+- Triage-bot generates a refinement thread titled "🚧 Epic Refinement" daily at 00:00 UTC. Will switch to reactive generation after labelling when [Epic webhook payload issue](https://gitlab.com/gitlab-org/gitlab/-/issues/584285) is resolved. To see the automations in action, check out this [demo](https://youtu.be/EfjPzFI2bT0?si=GiuJ7mbYxy3yuosq).
 - Team evaluates technical approach, identifies risks, and surfaces dependencies in the thread
 - Engineers may volunteer to become the Engineering DRI at any time during refinement by self-assigning the Epic
 - If refinement uncovers significant complexity, technical constraints, or timeline conflicts with existing commitments, engineers must surface these immediately and collaborate with PM/Design to adjust scope, approach, or timeline before proceeding. Product Management and Engineering must acknowledge and address these concerns before the Epic can advance

@@ -187,7 +187,7 @@ The microservice project setup can be improved by [Multi-Project Deployment Pipe
 - Environments can be created within the application projects. It gives more visibility of environments for developers.
 - Deployment Project can be managed under Operator group. More segregation of duties.
 - Users don't need to set up [RBAC to restrict CI/CD jobs](https://docs.gitlab.com/ee/user/clusters/agent/ci_cd_workflow.html#restrict-project-and-group-access-by-using-impersonation).
-- This is especially helpful for [dynamic environments](https://docs.gitlab.com/ee/ci/environments/index.html#create-a-dynamic-environment) like review apps.
+- This is especially helpful for [dynamic environments](https://docs.gitlab.com/ee/ci/environments/index.html#create-a-dynamic-environment).
 
 ```mermaid
 flowchart LR

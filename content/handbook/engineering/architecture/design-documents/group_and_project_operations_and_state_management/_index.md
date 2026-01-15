@@ -115,6 +115,7 @@ See [005: Migration Strategy and Backward Compatibility](decisions/005_migration
 - [003: State Inheritance Model](decisions/003_state_inheritance_model.md)
 - [004: State Changes Audit Integration](decisions/004_state_changes_audit_integration.md)
 - [005: Migration Strategy and Backward Compatibility](decisions/005_migration_strategy_and_backward_compatibility.md)
+- [006: State Preservation](decisions/006_state_preservation.md)
 
 ## Risks and mitigations
 

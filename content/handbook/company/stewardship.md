@@ -103,7 +103,7 @@ GitLab the product [plays well with others](/handbook/product/categories/gitlab-
 
 **Community Is Devalued.**
 Community is seen as a marketing tool instead of as participants working to make the product better together. -
-We care deeply about our community and depend on all GitLabbers to help us improve our [category and stage maturity](https://about.gitlab.com/direction/#maturity).
+We care deeply about our community and depend on all team members to help us improve our product.
 We have [Merge Request Coaches](/job-families/expert/merge-request-coach/) who help contributors get their merge requests to meet the [contribution acceptance criteria](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#contribution-acceptance-criteria),
 and [wider community contributions per release](/handbook/marketing/developer-relations/performance-indicators/#wider-community-merged-mrs-per-release) is [a GitLab KPI](/handbook/company/kpis/#gitlab-kpis).
 

@@ -1,6 +1,6 @@
 ---
 title: User Experience SLIs
-status: ongoing
+status: implemented
 creation-date: "2025-02-03"
 authors: [ "@hmerscher" ]
 coaches: [ "@reprazent", "@andrewn" ]

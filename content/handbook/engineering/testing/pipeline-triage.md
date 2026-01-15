@@ -135,8 +135,8 @@ The general triage steps are:
 After triaging failed tests, possible follow up actions are:
 
 - [Fixing tests](#fixing-the-test)
-- [Quarantining tests](test-governance/detailed-quarantine-process.md)
-- [Dequarantining tests](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
+- [Quarantining tests](./quarantine-process.md)
+- [Dequarantining tests](./quarantine-process.md#dequarantine-a-test)
 
 ### Report the failure
 
@@ -271,11 +271,18 @@ The failure was caused by a bug in the application code.
 - If the problem adheres to the definition of a [transient bug](/handbook/product-development/how-we-work/issue-triage/#transient-bugs), apply the ~"bug::transient" label as well.
 - If there is an issue open already for the bug, use this issue instead and apply the above steps.
 - Communicate the issue in the corresponding Slack channels.
-- [Quarantine](test-governance/detailed-quarantine-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
+- [Quarantine](./quarantine-process.md) the test right after the bug issue has been created. Leave a note on the bug issue with the link to the quarantined test and mention that it should be un-quarantined with the fix.
 - When the reason for quarantining a test is because of a low severity bug in the code which will not be fixed in the upcoming couple of releases, add the `~"quarantine"` , quarantine with type and `~"failure::bug"` labels to the test failure issue(s).
 - When the bug is fixed, the related quarantined tests should be unquarantined and verified as well. The bug issue and all related test failure issues should be closed out together.
 
-**Note**: GitLab maintains a [daily deployment cadence](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/880) so a breaking change in `master` reaches Canary and Production fast. Please communicate broadly to ensure that the corresponding [Product Group](/handbook/product/categories/#devops-stages) is aware of the regression and action is required. If the bug is [qualified for dev escalation](/handbook/engineering/development/processes/infra-dev-escalation/process/#scope-of-process) (example: `priority::1/severity::1` issue that blocks the deployment process), consider involving [On-call Engineers](/handbook/engineering/development/processes/infra-dev-escalation/process/) in the [`#dev-escalation`](https://gitlab.slack.com/archives/CLKLMSUR4) channel. To find out who's on-call follow the links in the channel subject line.
+**Note**: GitLab maintains
+a [daily deployment cadence](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/880)
+so a breaking change in `master` reaches Canary and Production fast. Please
+communicate broadly to ensure that the
+corresponding [Product Group](/handbook/product/categories/#devops-stages) is
+aware of the regression and action is required. For `priority::1/severity::1`
+issues that block the deployment process, consider escalating to the
+appropriate [Tier 2 On-Call team](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/).
 
 To find the appropriate team member to cc, please refer to the [Organizational Chart](https://comp-calculator.gitlab.net/org_chart).
 
@@ -305,9 +312,15 @@ that have caused us flakiness include:
 For more details, see the list with example issues in our
 [unhealthy tests](https://docs.gitlab.com/ee/development/testing_guide/unhealthy_tests.html) documentation.
 
-See [Quarantine Process - Quick Reference](quarantine-process.md)
+**Automated Flaky Test Detection**
 
-For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
+The most impactful flaky tests are automatically detected and reported directly to the Engineering Manager of the team which owns the `feature_category` of the test.
+
+See [Automated Reporting of Top Flaky Test Files](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files).
+
+To see which tests already have been identified as a top flaky test, view all [top flaky test file issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) in the `test-failure-issues` project.
+
+When you identify a flaky test during pipeline triage that hasn't already been auto-detected, follow the quarantine process in [Test Quarantine Process](./quarantine-process.md)
 
 #### Failure due to test environment
 
@@ -393,13 +406,11 @@ If the test was in quarantine, [remove it from quarantine](#dequarantining-tests
 
 ### Quarantining Tests
 
-See [Quarantine Process - Quick Reference](quarantine-process.md)
-
-For detailed quarantine workflows, see the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
+For detailed quarantine workflows, see the [Test Quarantine Process](./quarantine-process.md)
 
 ### Dequarantining Tests
 
-Please see the Dequarantine section in [Quarantine Process](test-governance/detailed-quarantine-process.md#dequarantine-a-test)
+Please see the Dequarantine section in [Test Quarantine Process](./quarantine-process.md#dequarantine-a-test)
 
 ## Training videos
 

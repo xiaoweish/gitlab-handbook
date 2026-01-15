@@ -226,9 +226,9 @@ graph TD
     class DataInsights,KGService services;
     class Omnibus,KGS clusters;
 
-    classDef rails fill:#FCA32,stroke:#E24329,stroke-width:3px,color:#ffffff,rx:15,ry:15;
-    classDef postgres fill:#6E49CB,stroke:#5C3CAB,stroke-width:3px,color:#ffffff,rx:15,ry:15;
-    classDef services fill:#FC6D26,stroke:#E24329,stroke-width:2px,color:#ffffff,rx:15,ry:15;
+    classDef rails fill:#FCA32,stroke:#E24329,stroke-width:3px,rx:15,ry:15;
+    classDef postgres fill:#6E49CB,stroke:#5C3CAB,stroke-width:3px,rx:15,ry:15;
+    classDef services fill:#FC6D26,stroke:#E24329,stroke-width:2px,rx:15,ry:15;
     classDef clusters fill:none,stroke:#6E49CB,stroke-width:2px,rx:10,ry:10;
 ```
 

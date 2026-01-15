@@ -510,7 +510,7 @@ Multipass is a tool to generate cloud-style Ubuntu VMs quickly on Linux, macOS, 
 
 It can be [installed using brew](https://canonical.com/multipass/docs/install-multipass) or the [package installer](https://canonical.com/multipass/docs/install-multipass).
 
-NOTE: Some Mac users may experience a [long standing bug](https://github.com/canonical/multipass/issues/2387) where the MacOS firewall prevents Multipass from functioning consistently. Use macOS 13.3.1 or above to avoid this issue.
+NOTE: Some Mac users on older operating systems may experience a [long standing bug](https://github.com/canonical/multipass/issues/2387) where the MacOS firewall prevents Multipass from functioning consistently. MacOS 15 and newer should no longer have this issue.
 
 Once installed, use `multipass help` to get an idea of what it can do. The general format is `multipass <command> <name>`.
 
@@ -533,9 +533,9 @@ For a solution that uses multipass see [GitLab-in-a-VM](https://gitlab.com/gitla
    export GITLAB_ROOT_PASSWORD="your_root_password"
    export EXTERNAL_URL="$(hostname -I | awk '{print $1}')"
    echo $EXTERNAL_URL
-   echo "Please enter the GitLab version (ex. 15.1.1):"
+   echo "Please enter the GitLab version (ex. 15.1.1-ee.0):"
    read GL_VERSION
-   apt install -y "gitlab-ee=$GL_VERSION-ee.0"
+   apt install -y "gitlab-ee=$GL_VERSION"
    ```
 
    ***Please note:*** You need to replace the above password entry "your_root_password" with an alphanumeric password which is not a series of words and phrases otherwise you will encounter the error message "Password must not contain commonly used combinations of words and letters".
@@ -585,29 +585,39 @@ For a solution that uses multipass see [GitLab-in-a-VM](https://gitlab.com/gitla
 1. Create a script called `install-es.sh` inside of `~/mp_mount` (or your preferred mount directory) with the following content:
 
     ```bash
-    #!/bin/bash
+   #!/bin/bash
 
-    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
-    sudo apt-get install apt-transport-https
-    echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-7.x.list
-    sudo apt-get update && sudo apt-get install elasticsearch
-    sudo /bin/systemctl daemon-reload
-    sudo /bin/systemctl enable elasticsearch.service
-    sudo systemctl start elasticsearch.service
-    cat << EOF > /etc/elasticsearch/elasticsearch.yml
-    path.data: /var/lib/elasticsearch
-    path.logs: /var/log/elasticsearch
-    network.host: $(hostname -I | awk '{print $1}')
-    http.port: 9200
-    discovery.seed_hosts: ["$(hostname -I | awk '{print $1}')", "elasticsearch"]
-    EOF
-    sudo systemctl restart elasticsearch.service
+   wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
+   sudo apt-get install apt-transport-https
+   echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/9.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-9.x.list
+   sudo apt-get update && sudo apt-get install elasticsearch
+
+   sudo /bin/systemctl daemon-reload
+   sudo /bin/systemctl enable elasticsearch.service
+
+   # Configure with security disabled (DEVELOPMENT ONLY)
+   sudo tee /etc/elasticsearch/elasticsearch.yml > /dev/null <<EOF
+   path.data: /var/lib/elasticsearch
+   path.logs: /var/log/elasticsearch
+   network.host: $(hostname -I | awk '{print $1}')
+   http.port: 9200
+   discovery.seed_hosts: ["$(hostname -I | awk '{print $1}')"]
+   cluster.initial_master_nodes: ["$(hostname -I | awk '{print $1}')"]
+
+   # Disable security (NOT for production!)
+   xpack.security.enabled: false
+   xpack.security.enrollment.enabled: false
+   xpack.security.http.ssl.enabled: false
+   xpack.security.transport.ssl.enabled: false
+   EOF
+
+   sudo systemctl start elasticsearch.service
     ```
 
 1. Create a new instance:
 
     ```bash
-    multipass launch --cpus 2 --memory 8G --disk 5G --name gitlab-es && multipass mount ~/mp_mount/ gitlab-es:/mp_mount && multipass exec gitlab-es -- sh -c 'sudo sh /mp_mount/install-es.sh'
+    multipass launch --cpus 2 --memory 4G --disk 5G --name gitlab-es && multipass mount ~/mp_mount/ gitlab-es:/mp_mount && multipass exec gitlab-es -- sh -c 'sudo sh /mp_mount/install-es.sh'
     ```
 
 1. Use `multipass shell gitlab-es` to access your instance. You can use `multipass ls` to get the IP address and connect to it in your browser at port `:9200` to verify it is working. Alternatively, run `curl ip_address:9200` from your GitLab Omnibus instance to confirm you can reach your Elasticsearch instance.

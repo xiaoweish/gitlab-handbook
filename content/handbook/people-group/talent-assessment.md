@@ -8,7 +8,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 ### Quick Start: What You Need to Know Now
 
-- [What's happening with the FY26 Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
+- [What's happening this Talent Assessment cycle?](/handbook/people-group/talent-assessment/#fy26-talent-assessment--q2-promotion-cycle)
 
 - [What are the key dates I need to remember?](/handbook/people-group/talent-assessment/#timeline)
 
@@ -24,7 +24,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [What is the 9-box?](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)
 
-- [What if I'm new here or just got promoted?](/handbook/people-group/talent-assessment/#too-new-to-rate)
+- [What if I'm new here or just got promoted (Too New To Rate - TNTR)?](/handbook/people-group/talent-assessment/#too-new-to-rate)
 
 ### Your Role in the Process
 
@@ -50,7 +50,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [How does GitLab identify key talent?](/handbook/people-group/talent-assessment/#key-talent)
 
-- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#key-talent-and-single-points-of-failure-spof)
+- [What is a Single Point Of Failure (SPOF)?](/handbook/people-group/talent-assessment/#single-point-of-failure)
 
 - [What is succession planning and how does it work?](/handbook/people-group/talent-assessment/#succession-planning)
 
@@ -72,7 +72,9 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - **December 2025:** Get ready - [assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) template and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available to start drafting
 
-- **January 12-30, 2026:** Assessment and promotion nomination window
+- **January 12-23, 2026:** Team members complete self-assessment in Workday
+
+- **January 26-30, 2026:**  Managers complete "Assess My Team" in Workday including promotion nominations
 
 - **February 2-27, 2026:** Leadership calibration sessions
 
@@ -300,14 +302,14 @@ After assessing team member growth potential based on the four pillars outlined 
 
 #### Developing
 
-"Developing" growth potential generally refers to a team member who is not working at full growth potential against the roles and responsibilities outlined in their Job Family. There could be a variety of reasons for this, including:
+"Developing" growth potential means a team member is not currently showing readiness or interest in taking on significantly greater scope, complexity, or responsibility in the near term (next 12-18 months). This is often because:
 
-- They are new to their role and did not have the time to demonstrate willingness and/or ability aligned with the pillars of growth potential
-- Lack of motivation to take on new projects
-- Motivated to do what is needed in current job, not in what is required in a higher level
-- Not expressing interest or demonstrating desire to continuously learn new skills
+- They are too new to the role or company to have demonstrated sustained growth capacity
+- They have clearly communicated they are happy in their current role and don't want more responsibility
+- They are focused on deepening expertise in their current scope rather than expanding
+- They haven't demonstrated interest in or capacity for the four growth potential pillars: Adaptability, Expandability, Consistency, and Self-Awareness
 
-Please note that "developing" growth potential *does not* equate to "developing" performance, but correlates with the pillars of growth potential outlined in the "measuring growth potential" section below.
+Note: "Developing" growth potential *does not* reflect on current job performance. A team member can be "Exceeding" in performance while "Developing" in growth potential.
 
 Examples:
 
@@ -441,20 +443,17 @@ Note that different departments may have additional due dates built into the hig
 
 - **December:** Offline versions of [self-assessment](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) and [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?tab=t.0#heading=h.2e6gejn4suka) available for early drafting
 
-- **January 12:** Assessment tool opens in Workday for all team members
-
-- **January 12-30:** Assessment and promotion nomination window
-*Note*: Self-assessments automatically advance to managers upon submission. Managers can begin their reviews and ratings immediately without waiting for the mass-advance on January 23.
+- **January 12:** Self-assessment opens in Workday for all team members (due: January 23).  *Note*: Self-assessments automatically advance to managers upon submission. Managers can begin their reviews and ratings immediately without waiting for the mass-advance on January 23.
 
 - **January 23:** Incomplete self-assessments are mass-advanced to managers
 
-- **January 30:** Manager Talent Assessment ratings and promotion nominations due in Workday
+- **January 26-30:** Manager Talent Assessment ratings and promotion nominations due in Workday (via "Assess My Team")
 
 - **February 2-27:** Leadership calibration sessions
 
 - **February 27:** Calibration window closes, all ratings and nominations finalized
 
-- **March 13:** Manager finalizes and submits team member assessment form
+- **March 13:** Manager finalizes and submits team member assessment form in Workday
 
 - **March:** Annual Compensation Review (ACR)
 
@@ -501,16 +500,57 @@ Aligned with the [timeline](#timeline), managers can see final assessments for e
 
 ## Promotions or Transfers During Assessment Cycle
 
-The cut-off date to determine whether to assess team members as Too New to Rate based on recent promotion/transfer for the FY25 Talent Assessment cycle is based on their time in role prior to the start of the Talent Assessment cycle, **2025-01-27**. Please note, that a "transfer" constitutes as a change to one or multiple of the following things: job family, department, division, or job grade. A change in job title specialty and manager alone would not constitute as a transfer.
+The FY26 Talent Assessment evaluates performance from February 2025 through January 2026. Team members who were promoted during this period should be assessed based on their full year of performance across both roles, not designated as Too New to Rate solely due to promotion timing.
 
-Guidelines are as follows:
+### Assessment Approach for Promoted Team Members
 
-1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
-1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
+Managers should assess team members who were promoted during FY26 by evaluating:
 
-It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
+- Performance in previous role for the time worked at that level during FY26
 
-While a recent promotion resets the performance factor evaluation, and a job transfer is internal mobility that may be a lateral job level, there are  soft skills and technical skills that are most likely transferable. When assessing team members who have transferred teams or changed roles throughout the year, managers should gather feedback from the previous manager on performance as well and take that into account when evaluating and documenting performance to reflect performance for the entire year. Managers should also provide the team member feedback on how they're doing in their current role to ensure they're set up for success, and aware of feedback moving forward in their current position.
+- Ramping and early performance in new role since promotion
+
+- Combined assessment reflecting the full year of contributions
+
+*Example:* A team member promoted from Senior Software Engineer to Staff Software Engineer November 1, 2025 performed in the Senior role for 9 months of FY26 (February-October) and in the Staff role for 3 months (November-January). The manager should assess the full year, recognizing performance in both roles and documenting the promotion timing in the written commentary.
+
+### Transfers
+
+A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.)
+
+Team members who transferred during FY26 should be assessed based on their full year of performance. Managers should collaborate with the previous manager to gather feedback on prior role performance and combine it with assessment of current role performance.
+
+**Manager Responsibilities for Recently Promoted/Transferred Team Members:**
+
+- Assess the full FY26 performance period across both roles
+
+- Collaborate with previous manager (if applicable) to gather feedback on prior role performance
+
+- Document achievements and growth trajectory in previous role
+- Assess ramping and performance in current role since promotion/transfer
+
+- Provide combined assessment in written commentary noting the transition timing
+
+- Consider growth potential based on demonstrated trajectory across the full year
+
+*Important Principle:* Promotion or transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
+
+### New Hires - TNTR Guidance
+
+Team members hired with less than 3 months tenure by January 12, 2026 (hired on/ after October 13, 2025) should be designated as Too New to Rate. While they do not complete a formal talent assessment, managers should still conduct a check-in conversation.
+
+**Self-Assessment for TNTR Team Members**
+
+Team members designated as Too New to Rate are not required to complete a self-assessment. However, completing one can provide value as a structured reflection tool and catalyst for development conversations.
+
+TNTR team members who choose to complete a self-assessment can use it to:
+
+- Reflect on their first months at GitLab or in their new role
+Document early achievements and what they've learned during onboarding or ramping
+
+- Frame a check-in conversation with their manager about how they're doing, what support they need, and what expectations look like moving forward
+
+While TNTR team members will not receive a task in Workday to complete their self evaluaton nor receive a formal 9-box rating, they should still have a development-focused conversation with their manager around strengths demonstrated so far, areas for continued growth, and support needed for success.
 
 ## Best Practices for Communicating Performance/Growth Potential Factors
 
@@ -614,7 +654,7 @@ The Talent Assessment involves all team members and managers.
 
 - **Does this mean I am automatically getting an X% increase in the upcoming Annual Compensation Review?**
 The Performance/Growth Potential Factor is one of the factors considered in the [Annual Compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/). The recommended increases displayed in the handbook are there to ensure company wide consistency. The factors taken into account for the Annual Compensation Review are:
-  - Your hire date (new hires hired after October 31st are ineligible for compensation review)
+  - Your hire date (new hires hired on/before October 13, 2025 are ineligible for compensation review)
   - Other compensation increases received over the last year
   - Timing of promotion and/or role changes
   - Your current placement within the compensation band
@@ -809,10 +849,11 @@ The succession planning process might vary slightly for different areas of the b
 
 | Resource | Purpose |
 | ------ | ------ |
-| [Workday: Self Assessment & Manager Evaluation Template](https://docs.google.com/document/d/1bdGDq85nY3uLRFLrmKV5RDyQpGkPmnvGAI1pN_RRNto/edit?usp=sharing) | Team members and managers can leverage this template to begin thinking through and documenting the optional self-assessment and the manager evaluation for the Talent Assessment. Please note that this template is for team members who would like to get an early start ahead of Workday launching the Talent Assessment cycle, however, all assessments will need to be transferred over to Workday for formal documentation and calibration.  |
-| [Workday Job Aid: How to Complete My Annual Self Evaluation](https://docs.google.com/document/d/1xLsiB6RljJUQGT9EWbNOMqCVL-Kb8dS1PivriVjgz5E/edit?usp=sharing) | Team member instructions for how to complete their annual Self-Evaluation task in Workday. |
-| [Workday Job Aid: How to Complete the Manager  Evaluation and Assess Growth Potential](https://docs.google.com/document/d/11wq7xkWi0O6a_YXtkH8RSy7DX5Rvxx1j7muWkaFIym0/edit?usp=sharing) | Manager instructions for how to complete their Manager Evaluation task and Assess Growth Potential task in Workday. |
-| [Workday Job Aid: How to Complete Talent Calibration](https://docs.google.com/document/d/1rcHLTE3cvmh_zglHO789uqaN25vYhvGSFRBbHMg8tJk/edit?usp=sharing) | Manager instructions for how to complete their Talent Calibration in Workday. |
+| [Workday: Self Assessment & Manager Evaluation Template](https://docs.google.com/document/d/18HPDkzpiWFtCv__lIz-ci8MDFnx5mbv0RF323-WK-Ug/edit?usp=sharing) | Team members and managers can leverage this template to begin thinking through and documenting the optional self-assessment and the manager evaluation for the Talent Assessment. Please note that this template is for team members who would like to get an early start ahead of Workday launching the Talent Assessment cycle, however, all assessments will need to be transferred over to Workday for formal documentation and calibration.  |
+| [Workday Job Aid: How to Complete My Annual Self Evaluation](https://docs.google.com/document/d/1OzSKkQYOIxUieNBJP4YWaGcAa3jZ1iKtLDDPSscl0Hw/edit?usp=sharing) | Team member instructions for how to complete their annual Self-Evaluation task in Workday. |
+| [Workday Job Aid: How to Complete the Manager Evaluation](https://docs.google.com/document/d/1_K_Nqu7-n7xChYIV1uaM6qLQHFwcCk3tgcgoXGNlNkI/edit?usp=sharing) | Manager instructions for how to complete their Manager Evaluation task. |
+| [Workday Job Aid: Assess My Team in Workday](https://docs.google.com/document/d/12yz8vekBOD0UnRuEa1Vbqvy6e9R6Ceeyhpj8REqhoQI/edit?usp=sharing) | Manager instructions for how to complete the Assess My Team's Potential task in Workday. |
+| [Workday Job Aid: How to Complete Talent Calibration](https://docs.google.com/document/d/1t5Pmu-_2uIC8r_LK8Ly_uK7aVvIyzhD9-VC8SozVzE0/edit?usp=sharing) | Manager instructions for how to complete their Talent Calibration in Workday. |
 | [Workday Job Aid: How to Facilitate Calibration - PBPs](https://docs.google.com/document/d/1NZWGjhwGnRDcP2ANnyg8PLsNY-tRSlH5V8sEoSCE1Dc/edit) | PBP instructions for how to facilitate calibration sessions in Workday.|
 | [Workday Calibration Video Tutorial](https://drive.google.com/file/d/1WiX6qawWqscJGMYR3IaxiCUycWwrrl-U/view?usp=share_link) | Manager instructions for how to complete their Talent Calibration in Workday. |
 | [Talent Assessment Calibration Agenda Doc](https://docs.google.com/document/d/1zrlZSfdNXpSZ09uvDM71KxH42RWBJxa6U1QTCTw05iI/edit#heading=h.q1ptlqi506at) | This template can be used by managers to ensure similar pre-work, structure, and context to generate alignment ahead of live calibration sessions. The agenda is also recommend to ensure rationale behind potential assessment changes during calibration are recorded. |
@@ -827,100 +868,65 @@ The succession planning process might vary slightly for different areas of the b
 
 ### Key Talent Criteria
 
-Key Talent makes up roughly ~10% of the population. Key Talent represents team members who have a significant impact on GitLab's present and future success. They deliver quality results that are instrumental in moving critical company initiatives forward and do so consistently in alignment with our values. These team members are often recognized as experts in their current role. Team members, at any level, can be considered Key Talent.
+Key Talent makes up roughly ~10% of the population. Key Talent represents team members who have a significant impact on GitLab's Key Talent represents approximately 10% of our workforce—team members who consistently exceed performance expectations in their current role AND demonstrate strong potential for greater scope and responsibility. They deliver measurable results that advance critical company initiatives while aligning with our values. Team members at any level can be Key Talent.
 
-Team members identified as Key Talent typically have knowledge, skills, and experience that:
+#### Characteristics of Key Talent
 
-- Substantially impacts the company’s ability to achieve significant milestones and results
-- Demonstrates consistently strong performance
-- Demonstrates growth potential; the ability and desire to assume increasingly more broad or complex responsibilities and learn new skills.
+Team members identified as Key Talent:
+
+- Consistently surpass performance expectations with valuable contributions beyond requirements
+- Substantially impact the company's ability to achieve significant milestones
+- Demonstrate growth potential and desire to assume broader or more complex responsibilities
 - Has an outsized, measurable impact on business performance
-- Has a significant impact to the operation of a critical functional area
+- Significantly impact critical functional areas
 - Has demonstrated the ability to scale with the organization
 
 ### Key Talent, Performance, and Growth Potential
 
-Team members identified as key talent must be assessed at minimum Performing and Growing (Box 4) in the [Talent Assessment process](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix).
+Key Talent should typically be assessed as "Exceeding and Growing" or higher [(Boxes 1, 2, or 3)](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix). In rare cases, "Performing and Growing" [(Box 4)](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix) may qualify with strong justification showing exceptional impact AND clear trajectory toward exceeding expectations. Box 4 should be the exception, not the norm.
 
-Although Performance and Growth Potential are a consideration in the Key Talent selection process, they are not the only criteria used to determine the designation and should not be used in isolation. It is important to look holistically at the Key Talent Criteria outlined above when determining who qualifies as Key Talent on your team.
+Team members with less than 3 months tenure ("TNTR" - Too New to Rate) cannot be considered Key Talent.
 
-"TNTR" (Too New to Rate) team members can be considered key talent but this would be an exception. In order for a "TNTR" team member to be identified as key talent they must meet the criteria above and be ramping successfully in their new role.
+**Examples of Key Talent:**
 
-We exclude team members rated "TNTR" when we calculate our Key Talent distribution across the company. E.g. Team members designated Key Talent during Calibration *divided by* Talent Assessment eligible team members (excluding TNTR) = Key Talent Distribution %
+- A Staff Engineer who consistently exceeds delivery expectations while driving architectural decisions across multiple teams, led platform improvements reducing system latency by 40%, established technical standards adopted across engineering, mentored three engineers into senior roles, and proactively solved scaling challenges.
+- An Account Executive consistently achieving 130-150% of quota while expanding deal sizes by 35% year-over-year, closed strategic reference accounts contributing to enterprise market expansion, developed a discovery methodology now used organization-wide, and mentored two junior AEs who exceeded ramp targets.
+- A Senior Manager consistently delivering above team targets while completing two director-level stretch assignments, built scalable processes improving team efficiency by 25%, and developed two direct reports who were promoted.
 
-Below are a few examples to help managers think through Key Talent designations as they relate to Performance and Growth Potential:
+**NOT Key Talent**
 
-1. A team member that has a performance assessment of "Exceeding" is not automatically indentified as Key Talent. Perhaps they are doing exceptionally well in their role, but the impact on business performance may not be significant enough to meet the definition above.
-1. A team member that is new to the role due to recent promotion and rated "TNTR" could be identified as Key Talent if they are ramping successfully in their role and have a high impact on the ability for the company to achieve results.
+- A Principal Engineer who is the only expert in a critical system but performs at "Performing" level with no demonstrated growth potential (This may signal a ‘single point of failure’ issue requiring succession planning, not Key Talent)
+- An Account Executive with deep, hard-to-replace customer relationships but performs at "Performing" level with no interest in increased scope (retention issue, not Key Talent)
+- A Manager with 10+ years and institutional knowledge but performs at "Performing" level and is content with current scope (retention strategy needed, not Key Talent)
 
-*Note: Intentionally hoarding knowledge is in direct conflict with our [transparency value](/handbook/values/#transparency) and is viewed as a performance issue as we measure performance based on alignment with our values.*
+Note: "Exceeding" performance alone doesn't automatically qualify someone as Key Talent. They must also demonstrate ability and desire for broader responsibilities, outsized business impact, and significant impact on critical functional areas.
 
-### Key Talent and Single Points of Failure (SPOF)
+### Single Point of Failure
 
-Single Points of Failure (SPOF) refers to a single person whose absence would significantly impact the ability of an area of the company to function.
+A Single Point of Failure (SPOF) is any person whose failure or absence would cause significant operational disruption, prevent critical work completion, or result in substantial knowledge loss that cannot be readily covered by others.
 
-Team members that are identified as Key Talent can also be SPOF, as the definition of SPOF overlaps with a few of the Key Talent Criteria outlined above, however, a team member who is identified as SPOF is not also Key Talent by default.
+**CRITICAL DISTINCTION:** Being a SPOF does NOT automatically make someone Key Talent. Key Talent requires surpassing performance expectations AND readiness for greater scope, not only possessing unique knowledge, relationships, or capabilities critical to operations.
 
-A few key differences between Key Talent and SPOF include: team member's performance and growth potential, risk mitigation plans, and support/development strategies.
+### Process to Determine Key Talent
 
-Four scenarios exist in the context of our Talent Assessment:
-
-- Team member identified as Key Talent
-- Team member identified as SPOF
-- Team member identified as Key Talent and SPOF
-- Team member identified as neither one
-
-To review the SPOF definition in more detail along with a few examples, please review our [Organizational Design](https://internal.gitlab.com/handbook/people-group/people-business-partners/organizational-design/) handbook page.
-
-## Process To Determine Key Talent
-
-It is important to have a holistic view of all team members when determining who meets the key talent criteria, which is why we require a certain scope when calibrating key talent and making final recommendations in the organization. There are several factors that can help determine the level at which key talent should be assessed, including things like reporting lines and span of control. As a general rule, if a people manager meets the following requirements, key talent calibrations should start at their level:
-
-- Senior Manager level or above
-- 20+ direct and indirect reports
-
-The process to determine Key Talent is as follows:
-
-1. Direct managers make initial key talent recommendations in Workday. The direct manager should include the key talent recommendation along with the Performance and Growth Potential recommendation. The [key talent criteria](/handbook/people-group/talent-assessment/#key-talent-criteria) that is met should be noted in Workday.
-1. During sub-department calibration sessions, Senior Managers+ should calibrate on the initial key talent recommendations and make adjustments as appropriate, keeping in mind both [key talent criteria](/handbook/people-group/talent-assessment/#key-talent-criteria), and number of individuals identified as key talent, as key talent makes up only ~10% of team members company-wide.
-1. The Senior Manager (if applicable), Director, Senior Directors, VP, and People Business Partner (PBP) discuss and calibrate the Key Talent nominations at the department level calibration sessions.
-1. A final proposal goes to the E-Group member who adds in their Key Talent and reviews for final approval on Division level.
+1. Direct managers make initial Key Talent recommendations in Workday during talent assessment (also indicating Performance and Growth Potential assessment and SPOF status)
+1. Leaders discuss and calibrate recommendations during divisional calibration sessions
+1. E-Group member provides final approval at the divisional level
 
 ## Organizational Value
 
-A very small portion of our business (roughly ~10% of the population) is considered to be key talent. As such, a team members' value in the organization should not be determined based on whether or not they are identified as key talent.
-
-While some team members are identified as key talent, this does not mean the rest of our team is not valued and important to our organization's success. Aligned with our [expected performance distribution](/handbook/people-group/talent-assessment), approximately 60-65% of our team are core performers (or ["performing"](/handbook/people-group/talent-assessment/#performing). Core performers are responsible for keeping things consistently moving forward. This group comprises the largest population in companies across the board for a reason and is an essential part of any organization's success.
+A team member's organizational value should not be determined solely by Key Talent designation. While Key Talent represents ~10% of our workforce, approximately 60-65% are core performers ("Performing") who keep things consistently moving forward. This group is essential to organizational success.
 
 ## Impact of Being Identified as Key Talent
 
-We want to make sure we use engagement tools to retain Key Talent. A few of our primary engagement tools are: [Learning & Development](/handbook/people-group/learning-and-development), growth opportunities and compensation.
+We use several engagement tools to retain Key Talent:
 
-- **Learning & Development:** We want to support the growth of Key Talent and their competencies, skills, and knowledge by providing them with the tools they need and the opportunities to progress their own personal and professional development goals. As a people manager it's your priority to identify [L&D opportunities](/handbook/people-group/learning-and-development) for your team.
-- **Growth Opportunities:** As a people manager, it's important to have career conversations and identify growth opportunities with your team members. For Key Talent, it's especially important to discuss their motivation and ambitions. Growth opportunities can be both horizontal and vertical. Examples of growth opportunities are: expanding the scope within a team member's current role, a lateral move to a new role, or a promotion to the next level.
-- **Compensation:** At GitLab, compensation = cash + equity + benefits. We have a [market-based approach](/handbook/total-rewards/compensation/#market-based-approach) and differentiate pay based on performance. Our Annual Compensation Review Cycle and Annual Equity Refresh program allow us to differentiate compensation based on performance and for Key Talent.
-- **Succession Planning:** As team members identified as Key Talent are critical to roles that have a high impact on the company's success, it is important that we identify successors to mitigate risk in the organization.
+- **Learning & Development:** Support Key Talent growth by providing tools and opportunities for personal and professional development.
+- **Growth Opportunities:** Discuss motivation and ambitions with Key Talent. Opportunities include expanding scope within current role, lateral moves, or promotions.
+- **Compensation:** Our market-based approach differentiates pay based on performance through Annual Compensation Review Cycle and Annual Equity Refresh programs.
+- **Succession Planning:** Identify successors for Key Talent roles to mitigate organizational risk.
 
-**Note that being considered or designated as a key talent one year, does not mean or guarantee that a team member will be considered or designated as a key talent moving forward.**
-
-## Key Talent Program
-
-Supporting Key Talent at GitLab is a critical element of business scalability and organizational development and growth. Our Key Talent are often individuals that can be looked to for mentorship and guidance by others, but it is also important that we invest in the development of this group and ensure that key knowledge is shared. A couple of key ways we can support our Key Talent is through regular discussions and the development of [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/).
-
-Below are suggestions for getting started, resources for managers, a [Key Talent Engagement Discussion template](https://docs.google.com/document/d/1ZMDkD8TE7mAcB1IUuHjNi5VeuXDbvsEsqKnGFXUqxsc/edit#heading=h.akod5o3a8i5q), and a recommended cadence.
-
-### Key Talent Engagement Discussion
-
-One way to set up a structure and regular cadence for touchpoints with our Key Talent population is through Key Talent Engagement Discussions. We recommended these discussion focus areas are: Overall Engagement, Growth/Challenge, and Support Needed. The main goals for check-ins with this group include:
-
-1. Get a pulse on overall engagement
-1. Uncover potential risks for business continuity and implement plans to mitigate
-1. Identify areas of support needed
-1. Identify opportunity for stretch projects and continued growth
-1. Use this discussion as a starting point to partner with team members to get [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) in place
-1. Leverage this data to identify key themes and potential actions across our Key Talent pool with the goal of improving engagement (leaders can work with their aligned [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) on this piece)
-
-Managers can leverage [this template](https://docs.google.com/document/d/1ZMDkD8TE7mAcB1IUuHjNi5VeuXDbvsEsqKnGFXUqxsc/edit#heading=h.akod5o3a8i5q) to help facilitate consistency in Key Talent Engagement Discussions.
+**Note: Key Talent designation in one year does not guarantee designation in subsequent years.**
 
 ### Individual Growth Plans (IGPs)
 
@@ -933,14 +939,4 @@ Key Talent Engagement Discussions can be a great starting point to start thinkin
 - Cross-functional/leadership exposure plan
 - Cross learning plan with other roles within their division
 
-### Cadence
-
-We recommend that managers perform Key Talent Engagement Discussions twice per year, roughly every 5-6 months. Discussion timing is at manager discretion, as we want to ensure these discussions are held at the most relevant and impactful time for each team member. Key Talent Engagement Discussions are more geared towards stay interview format, and should not replace ongoing informal check-ins, regular feedback, and growth discussions that happen more regularly in 1:1s.
-
-A couple of options for Key Talent Engagement Discussions that managers can consider are:
-
-1. **Before Mid-Year check-in**: Before our company-wide [Mid-Year check-ins](/handbook/people-group/talent-assessment/#mid-year-check-in). This cadence would be 1) Key Talent Engagement Discussions, 2) Mid year check-in discussion, 3) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). Touching base with Key Talent ahead of Mid-year check-ins can help provide an insightful baseline and level of insight before going into more performance-focused discussions.
-
-1. **After our [Talent Assessment cycle](/handbook/people-group/talent-assessment/#fy26-talent-assessment)**: This cadence would be 1) Self-assessment, 2) Talent Assessment performance review discussion, 3) Key Talent Engagement Discussion, 4) [Individual Growth Plans (IGPs)](/handbook/people-group/learning-and-development/career-development/igp-guide/) (*if applicable*). We recommend that Key Talent Engagement Discussions occur *after* Talent Assessments as opposed to before to ensure we have the most recent group of key talent calibrated and confirmed before Key Talent Engagement Discussions occur.
-
-As mentioned above, Key Talent Engagement Discussions can be done at any point during the year, it is not necessary that they are coupled with our Mid year check-in process.
+Key Talent Engagement Discussions can be done at any point during the year, it is not necessary that they are coupled with our Mid year check-in process.

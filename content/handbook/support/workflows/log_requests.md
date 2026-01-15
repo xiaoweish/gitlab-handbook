@@ -17,6 +17,8 @@ If required, you can escalate the ticket/issue by following our [escalation proc
 
 You can consider using the [kibana workflow](/handbook/support/workflows/kibana/) page for tips on retrieving logs for requests within the last 30 days. Log requests beyond a summary (similar to the examples below) or where logs are not readily available on Kibana should be handled according to the process outlined in the handbook page dedicated to [providing assistance to GitLab.com customers during customer-based security incidents](/handbook/security/customer-requests/). GitLab's Security Incident Response Team handles complex, extensive requests according to an internal [runbook](https://internal.gitlab.com/handbook/security/cross_functional_runbooks/customer_security_incidents/) for customer response operations.
 
+If the customer has raised an emergency request for logs in relation to a security incident, first verify that the customer has revoked or changed any potentially affected tokens and passwords to prevent any additional unintended access. In most cases, the emergency ticket should be downgraded to high priority and handled with the [providing assistance to GitLab.com customers during customer-based security incidents](/handbook/security/customer-requests/) process. Review with the [Support Manager on Call](/handbook/support/on-call/#engaging-the-on-call-manager) if the customer requests a more urgent response.
+
 ### Who can make a request
 
 #### Paid Subscriptions

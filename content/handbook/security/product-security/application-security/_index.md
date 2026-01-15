@@ -60,7 +60,7 @@ The [Product Security Incident Response Team's](appsec-operations/psirt-services
 
 - [SBOM production](/handbook/security/security-assurance/security-compliance/sbom-plan/)
 - Container Scanning
-- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/)
+- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests.md)
 - [Security Compliance](/handbook/security/security-assurance/)
 
 ## Application Security Organization
@@ -171,7 +171,7 @@ Learn more about the [GitLab AppSec Inventory](/handbook/product/ux/navigation/i
 
 ## Responding to customer scan review requests
 
-Please see the [Responding to customers security scanners review requests page](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/).
+Responsibility for responding to customer scan review requests has been moved to the Vulnerability Management team. Please see their [Responding to customers security scanners review requests page](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests/).
 
 ## Reproducible Vulnerabilities
 

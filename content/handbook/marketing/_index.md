@@ -154,12 +154,6 @@ To request a newsletter to be sent to an audience outside the [newsletter subscr
 
 Newsletter requests should be submitted no less than 5 business days before the intended send date to ensure there is enough time for Content and Marketing Programs Manager's (MPM) review and set up workflow.
 
-**Community Newsletter**
-
-The community newsletter is managed by the [Developer Relations](/handbook/marketing/developer-relations/) team, dedicated to sharing relevant developer content, highlighting contribution opportunities, and updating community members on upcoming events. We aim to keep our contributors involved and connected with the wider community. This newsletter will not be used to drive or generate leads.
-
-To submit to the newsletter, please follow the [handbook instructions](/handbook/marketing/developer-relations/developer-advocacy/community-newsletter/#submissions).
-
 ### Sponsorship
 
 We are happy to sponsor events and meet-ups where a marketing benefit exists, subject to approval by [Regional Marketing](/handbook/marketing/field-marketing/) Managers. These sponsorships may be in cash or in kind, depending on individual circumstances.

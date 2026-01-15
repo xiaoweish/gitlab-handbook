@@ -70,6 +70,18 @@ Status: **To Be Scheduled**
 
 Status: **To Be Scheuled**
 
+### Snowplow Standardization
+
+Status: **To Be Scheduled**
+
+The goal of this work is to provide all developers with the ability to lean on our Snowplow setup in a standard, consistent way.
+
+We currently have a few fragmented approaches to set up Snowplow for capturing events, GDK being one of them. The ideal outcome of this project is that
+any internal team can lean on a generic setup should they need.
+
+**Note:** Some work is [ongoing](https://gitlab.com/gitlab-org/labkit/-/merge_requests/259) to add an initial snowplow client to the LabKit Go repository, however, a wider effort will be needed to ensure that
+we're catering for any and all internal use cases.
+
 ### Standardised health, liveliness and readines checks
 
 Status: **To Be Scheduled**

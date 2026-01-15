@@ -71,7 +71,7 @@ _No. Our Snowplow user identifiers are anonymized, while our GitLab.com user ide
 - Monthly active users (MAU)
   - Examples: MAU per stage, per group, per section
 - Performance indicators (PI)
-  - Examples: MAU, conversion rate, category maturity advancement
+  - Examples: MAU, conversion rate
 - User segments
   - Examples: Geo Region, # of seats, industry vertical
 - Product tiers

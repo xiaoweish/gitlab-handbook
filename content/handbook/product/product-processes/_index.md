@@ -316,12 +316,14 @@ See the [Cross-Functional Prioritization page](/handbook/product/product-process
 
 {{% include "includes/engineering/engineering-allocations.md" %}}
 
-{{% include "includes/engineering/feature-change-locks.md" %}}
-
 Please also note the corresponding [Engineering handbook section](/handbook/engineering/development/principles/#prioritizing-technical-decisions) about the relative importance and prioritization of availability, security, and feature velocity. To ensure we're providing an appropriate focus on security, data loss, and availability, PMs should consider:
 
 - **tracking the appropriate labels for each prioritization category**: Use a standing item to discuss these issues with an engineering manager and ensure you understand the impact of related issues in your area before planning a release.
 - **optimizing for quality once a merge request is ready for review**: This means ensuring that Engineering has sufficient time to meet our [definition of done](https://gitlab.com/gitlab-org/gitlab-foss/blob/master/doc/development/contributing/merge_request_workflow.md#definition-of-done) - including a [high-quality code review](/handbook/engineering/workflow/code-review/) - without cutting corners to get something into production.
+
+##### Feature Change Locks (FCLs)
+
+A feature change lock shifts a team's focus to reliability work for a timeboxed duration following high severity incidents. When an FCL is enacted, it has potential of impacting existing priorities. The FCL process is driven by engineering. See the detailed process in the [engineering page](/handbook/engineering/#feature-change-locks)
 
 #### Prioritization sessions
 
@@ -647,8 +649,6 @@ You should link to your category strategy from your stage strategy page.
 For categories that have already shipped, and that have a marketing
 product page, `categories.yml` should link to the product page.
 
-Inside of the `categories.yml` file there are dates assigned for either achieved or anticipated maturity achievement. These should be kept inline with communicated dates for achievement and updated as required.
-
 If the category has developed a [UX Roadmap](/handbook/product/ux/product-design/ux-roadmaps/) we recommend the product designer to create a merge request to incorporate UX Roadmap themes into the category direction page roadmap. Assign the MR to the PM for review and merge.
 
 ##### Navigating cross-stage or cross-section direction pages
@@ -707,9 +707,7 @@ We should ship what brings value to our customers, not what is easy to ship. Sta
 
 #### Maturity Plans
 
-For each category, we recommend tracking the improvements required to advance to the next level of [maturity](https://internal.gitlab.com/handbook/product/investment/maturity/). You are welcome to track maturity plans either with `~maturity::...` labels or maturity issues.
-
-Maturity plans are highly encouraged - but not required - for non-marketing categories.
+For each feature or category, we recommend tracking the improvements required to advance to the next [development stage](https://docs.gitlab.com/policy/development_stages_support/).
 
 #### Planning and OKRs
 
@@ -1262,7 +1260,7 @@ new features that we release, and help them to adopt all our own features.
 
 ### USAT+ Responder Outreach
 
-Twice a year, we reach out to [User Satisfaction (USAT+)](/handbook/product/ux/performance-indicators/usat) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
+Twice a year, we reach out to [User Satisfaction (USAT+)](/handbook/product/ux/performance-indicators/usat-plus/) survey responders who opted-in to speak with us. This is a fantastic opportunity to build bridges with end users and for Product Managers and Product Designers to get direct feedback for their specific product area. If a user has taken the time to share a verbatim with us and offered to have a conversation, they deserve to be followed up with - especially if that user is dissatisfied with GitLab.
 
 When we speak to users directly during this workflow, we must be mindful of [Product Legal guidance](/handbook/product/product-processes/product-safe-guidance/) and the [SAFE framework](/handbook/legal/safe-framework/), just as we would be with any other documentation or communication within Product.
 

@@ -12,7 +12,7 @@ The objective of this process is to reduce the amount of time it takes to import
 1. A [google drive folder](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv?usp=share_link) has been created for list import uploads. This folder is listening for any new CSV that is created.
 1. Once a CSV is created, it is processed through one of our systems and each record is individually validated to ensure data integrity. Certain corrections are applied like transforming country and state codes to country and state names, deleting white spaces, converting well known mistaken values to their correct form, etc.
 1. The process will activate the `Interesting Moments` campaign in the Marketo program so that the Interesting Moment is correctly applied.
-1. Each record is added to the Marketo program according to the program status specified in the import file.
+1. Each record is added to the Marketo program according to the [program status](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) specified in the import file.
 1. At the end, a slack alert is sent on the #event_list_upload channel with a report containing information regarding created, updated and failed leads.
 1. If you have a list size of over 1000 records, please open an [issue](/handbook/marketing/marketing-operations/list-import/) and assign to the marketing operations team. Please note that you will still need to clean the list, and add the relevant information (campaign member status, LIM) before handing over to Marketing Ops.
 
@@ -33,6 +33,8 @@ Please note, the `Last Interesting Moments` and the `My Tokens` associated with 
 ### Step 2 - Add your lead data to the spreadsheet
 
 Go to the import template [Google Sheet](https://docs.google.com/spreadsheets/d/143REaMQLyIy7to-CFktL45TTTLZxBQRJUDIOMCA3CVo/edit#gid=257616838) and make a copy of the document. This spreadsheet template allows for quick edits and faster data checks, refer to the [below instructions](#data-cleaning-instructions) for data cleanup advice. It is the responsibility of the person submitting the list to clean the list utilizing the import cleaning template.
+
+Please review the [campaign member statuses](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) listed by campaign type - these statuses are CRITICAL to routing and follow up. Please do not use `Follow Up Requested` unless the prospect specifically asked for follow up. All member statuses correlate to scoring and automated follow up depending on the lead score, high priority status and/or white glove. If you have any quetions at all, please reach out to #mktgops and the team can help you.
 
 <details>
   <summary markdown="span"> Click to expand screenshot</summary>
@@ -108,10 +110,6 @@ DO NOT MAKE CHANGES TO THE ORIGINAL SPREADSHEET OR INPUT DATA INTO IT. MAKE A CO
 The list upload spreadsheet includes a protected range on the header. Changes to the header may break the bot. All spreadsheet changes need to be through Marketing Ops, with the following individuals having edit access: Bryce, Amy, Jameson, Rob and Jenny.
 {{% /panel %}}
 
-<details>
-
-<summary  markdown="span"> Click to expand data cleaning instructions</summary>
-
 The following data cleanup is required for any list prior to upload or sending it to the Marketing Operations team for a manual upload. **If your spreadsheet/data does not meet these guidelines, it will error in the list upload.**
 
 **Steps (also documented in _How it Works_ tab of the spreadsheet):**
@@ -141,6 +139,7 @@ The following data cleanup is required for any list prior to upload or sending i
      - `Job Title` **remove** "self", "me", "n/a", etc
      - `Phone` **remove** obvious junk numbers 0000000000, 1234567890, etc
      - `State` should be empty unless `country` equals `United States`, `Canada`, `Australia`. [Additional countries allow for state values](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values), but you must follow specific spellings for them, and state does not impact routing for them.
+     - Internal GitLab employees, or hosts that we will not be following up with
 
 1. `Washington DC` is a `State` value and is not to be split up between `City` `State`.
 
@@ -181,8 +180,6 @@ The following data cleanup is required for any list prior to upload or sending i
 
      - If there are any records who have opted out of contact for any reason, define that on the spreadsheet by selecting `Opt-in = FALSE`
      - Leave `Opt-In` empty if no other option is available
-
-</details>
 
 | Field Name             | Required                                  | Accepted Values                                                                                                                           | Notes                                                                                                                                                                                                                                                                   |
 | ---------------------- | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

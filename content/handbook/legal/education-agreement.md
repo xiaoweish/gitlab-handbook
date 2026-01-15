@@ -16,7 +16,7 @@ This Education Program Agreement ("Agreement") is between GitLab Inc. with offic
 
 "Community Edition Software" means the publicly available, community-developed open-source software and components which may be provided with the Software.
 
-"Educational Institution" means a degree-granting academic facility that: (i) has been accredited by an authorized governmental agency within its applicable local, state, provincial, federal or national government and has the primary purpose of teaching its enrolled students, (ii) is a non-for-profit institution.
+"Educational Institution" means an organization that: (i) has been accredited or officially recognized by an authorized governmental agency within its applicable local, state, provincial, federal or national government; (ii) has the primary purpose of providing structured, formal education and training to its enrolled students or participants; (iii) issues recognized credentials, which may include degrees (such as associate, bachelor's, or graduate degrees), diplomas, certificates, or similar formal qualifications; and (iv) is a non-profit organization.
 
 "GitLab for Education Program" means the program guidelines and overview as found at <https://about.gitlab.com/solutions/education/join/> as updated from time to time, which include directions, rules and requirements for participation.
 

@@ -241,8 +241,8 @@ The EOC Coordinator will work closely with the Ops Team on core on-call and inci
 
 ### Other escalations
 
-Further support is available from the Scalability and Delivery Groups if required.
-Scalability leadership can be reached via PagerDuty [Scalability Escalation](https://gitlab.pagerduty.com/escalation_policies#PDJ160O) (further [details available on their team page](/handbook/engineering/infrastructure/team/scalability/#emergency-escalation-during-s1s2-incidents)).
+Further support is available from the Infrastructure Platforms teams if required.
+Infrastructure Platforms leadership can be reached via PagerDuty [Infrastructure Platforms Escalation](https://gitlab.pagerduty.com/escalation_policies#PDJ160O) (further [details available on their team page](/handbook/engineering/infrastructure-platforms/)).
 Delivery leadership can be reached via PagerDuty. See the [Release Management Escalation](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#release-management-escalation) steps on the Delivery group page.
 
 ### Incident Mitigation Methods - EOC/Incident Manager

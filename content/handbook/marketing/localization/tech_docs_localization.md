@@ -190,6 +190,7 @@ Localization team members:
 - Review the translated file structure and format by viewing the Changes tab
 - Run a new pipeline in the upstream Translation MR
   - Verify pipeline status. Pipelines typically pass as issues are resolved on forks.
+  - **Pipeline warnings to ignore (on forks)**: Container scanning job warnings about missing `gl-sbom-*.cdx.json` and `gl-container-scanning-report.json` files are expected and **safe to ignore**. The fork lacks upstream's Docker archive images, but the job is configured to allow failure and doesn't affect translation quality.
   - If pipelines fail, investigate root cause and engage localization engineers for resolution
 
 - Always follow the communication best practices:

@@ -10,6 +10,7 @@
 {{- $twTeam := slice }}
 {{- $twmTeam := slice }}
 {{- $csTeam := slice }}
+{{- $sreTeam := slice }}
 {{- $arTeam := slice }}
 {{- $remTeam := slice }}
 {{- $legalTeam := slice }}
@@ -173,18 +174,8 @@
 {{- $pmTeam = append $pmTeam ($team_data.Get . | default slice) }}
 {{- end }}
 
-{{- /* Combine all engineers from team tags */ -}}
 {{- $allEngineers := slice }}
-{{- with $section_data.be_team_tag }}
-{{- $allEngineers = append $allEngineers ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.fe_team_tag }}
-{{- $allEngineers = append $allEngineers ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.sre_team_tag }}
-{{- $allEngineers = append $allEngineers ($team_data.Get . | default slice) }}
-{{- end }}
-{{- with $section_data.set_team_tag }}
+{{- with $section_data.eng_ic_team_tag }}
 {{- $allEngineers = append $allEngineers ($team_data.Get . | default slice) }}
 {{- end }}
 
@@ -215,6 +206,9 @@
 {{- end }}
 {{- with $section_data.cs_team_tag }}
 {{- $csTeam = append $csTeam ($team_data.Get . | default slice) }}
+{{- end }}
+{{- with $section_data.sre_team_tag }}
+{{- $sreTeam = append $sreTeam ($team_data.Get . | default slice) }}
 {{- end }}
 {{- with $section_data.ar_team_tag }}
 {{- $arTeam = append $arTeam ($team_data.Get . | default slice) }}
@@ -371,6 +365,22 @@
     </td>
 </tr>
 {{- end }}
+{{- with $sreTeam  }}
+<tr>
+    <th>Infrastructure</th>
+    <td>
+        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end }}
+    </td>
+</tr>
+{{- end }}
+{{- with $remTeam  }}
+<tr>
+    <th>Infrastructure Leadership</th>
+    <td>
+        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
+    </td>
+</tr>
+{{- end }}
 {{- with $csTeam  }}
 <tr>
     <th>Customer Success</th>
@@ -382,14 +392,6 @@
 {{- with $arTeam  }}
 <tr>
     <th>Analyst Relations</th>
-    <td>
-        {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
-    </td>
-</tr>
-{{- end }}
-{{- with $remTeam  }}
-<tr>
-    <th>Infrastructure</th>
     <td>
         {{- range . -}}{{ partial "member/with-team-link" . -}}&nbsp;{{- end -}}
     </td>

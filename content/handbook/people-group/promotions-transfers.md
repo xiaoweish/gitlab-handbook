@@ -118,29 +118,29 @@ Responses are visible only to the Engineering Leadership team (CTO direct report
 
 ### Twice Annual Process
 
-Below is the timeline for FY26:
+Below is the timeline for FY27:
 *Please note that the Calibration timeline for Senior Director+ promotions will differ slightly from the timelines indicated above, as Senior Director+ promotions are calibrated twice per year at the [E-group offsite](/handbook/company/offsite/#schedule).*
-
-### FY26-Q4 (Nov 1)
-
-Below are the dates for the FY26-Q4 promotion cycle:
-
-- Aug 1-15: Team members prepare & submit [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing)
-- Aug 18-29: Managers review team member promotion document & conducts discussion with team member
-- Sep 1: **DEADLINE** - All manager promotion nominations must be submitted in Workday
-- Sep 2-30: Promotion calibration sessions and promotion approvals
-- Oct 3: Compensation grid opens in Workday (promotion approval required prior to opening process in Workday)
-- Oct 3-10: Dir+ enters compensation amount in grid
-- Oct 13-20:  eGroup / PBP comp approvals
-- Oct 21-27:  Final approvals + statement generation in Workday
-- Oct 28-31: Team member communication window
-- Nov 1: Promotions go live! 🎉
-
-Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q2 (May 1)
 
-Status: Dates are to be determined and posted.  Check back!
+Below is the timeline for the FY26-Q2 promotion cycle:
+
+**PROMOTION NOMINATION PREPARATION & SUBMISSION**
+
+- **Jan 12-30**: Managers and team members meet to discuss promotion readiness; if aligned on business need and individual readiness, collaborate to prepare [promotion document](https://docs.google.com/document/d/1oXH9HzdO8gjqdeosstQRC1Mqt_5lCaN1U2kaF9Av-Ec/edit?usp=sharing) form for manager submission by Jan 30
+- **Jan 30**: DEADLINE - All manager promotion nominations must be submitted in Workday
+- **Feb 2-27**: Promotion calibration sessions and promotion approvals
+
+**COMPENSATION/ ACR PLANNING (tentative schedule)**
+
+- **Week of Mar 23**:  ACR opens to planners (promotion approval required prior to opening process in Workday)
+- **Mar 23 - April 3**: Planners enters compensation amount in grid
+- **April 9-13**: eGroup / PBP comp approvals
+- **April 21**: Statement generation in Workday
+- **April 21-30**: Team member communication window
+- **May 1**: Promotions go live!
+
+*Note: All dates are subject to minor adjustments. Any changes will be communicated in advance.
 
 ### FY27-Q4 (Nov 1)
 
@@ -356,12 +356,14 @@ Giving and receiving feedback is a critical part of building high performing tea
 
 The steps below outline the process promotion candidates should follow to request feedback as part of our bi-annual promotion process, key due dates, and helpful resources for both promotion candidates and feedback providers to review.
 
+**Note: For the FY27 Q1 cycle, we will be combining Talent Assessment calibration with promotion calibration for efficiency. Department Heads need to have both Talent Assessment calibration complete at the department level and promotion documents and feedback documents analyzed and prepped ahead of the CISO Directs calibration session.**
+
 1. Team members aligns with manager on promotion readiness and candidacy
     - Ahead of requesting feedback, team members should have a conversation on promotion readiness with their manager. If there is alignment on readiness for the upcoming promotion cycle between both manager and team member, the team member qualifies as a "promotion candidate". Managers should ensure that the CISO direct in their leadership chain is also aware and supportive of the promotion candidacy before kicking off the process. This also creates space for early feedback.
-    - **Due date: 2025-08-01**
+    - **Due date: 2026-01-09**
 2. Team member completes their [promotion document](/handbook/people-group/promotions-transfers/#promotion-document)
     - The promotion document completion should be team member driven with manager support, review, and feedback. Ahead of requesting feedback, the promotion document should be complete, as it will serve as the baseline to provide feedback. Team members should ensure their manager has reviewed their promotion document and is aligned with the content ahead of requesting feedback.
-    - **Due date: 2025-08-08**
+    - **Due date: 2026-01-16**
 3. Team member makes a copy of feedback form template
     - This [Google Form](https://docs.google.com/forms/d/1h-_ZOQS8Hug168P76qgdO5Coj2rfPceLHZ6xjjLPWjQ/edit) provides a template for promotion feedback collection across the Security division to ensure consistency in the format and questions to facilitate more consistent and equitable [calibration process](/handbook/people-group/promotions-transfers/#calibration). This process focuses specifically on feedback related to the business results section of the promotion document to ensure feedback is consistently tied back to key deliverables that demonstrate next level performance.
     - *Each promotion candidate should make a copy of this form to use to collect feedback from their respective feedback providers.*
@@ -374,27 +376,27 @@ The steps below outline the process promotion candidates should follow to reques
         - Feedback providers should be at or above the target promotion level (I.E. if a Security Engineer is targeting a Senior Security Engineer promotion, the feedback provider's level should be Senior Security Engineer or higher). Feedback providers can be individual contributors or people managers at or above the target promotion level. The reason we require feedback providers to be at or above the target promotion level is to ensure they are able to speak to business results and collaboration in the context of next level expectations as team members who are already operating at the next level.
     - You can reference our [job grades](/handbook/total-rewards/compensation/compensation-calculator/#job-grades) for a refresh on the people management and individual contributor corresponding job levels, [GitLab Job Frameworks](https://docs.google.com/spreadsheets/d/1A46wqVK0ZdhmN7HT7G3QrBbExJw6vZJrSCFIiFd9T7U/edit?gid=0#gid=0) for an overview of key differences by level company-wide, and our [job families](/job-families/security/) as a resource for Security-specific differences in expectations by level.
     - If you need assistance meeting these requirements for selecting feedback providers, please discuss with your manager for support.
-    - **Due date: 2025-08-15**
+    - **Due date: 2026-01-21**
 5. Team member sends out feedback form copy to feedback providers
     - This references the form promotion candidates made a copy of in Step 3.
     - Team members can leverage this as a structure to include in the feedback request if helpful: *Hi [team member name], I am currently under consideration for a promotion to [next level job title]. I would really appreciate your feedback on our work together, specifically on results and our collaboration related to [name business result]. Please complete this feedback form by [insert due date]. You can read more about the feedback process [link this handbook section].*
     - For promotion candidates requesting feedback and for team members providing feedback, we recommend that you review our [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/) ahead of the process kicking off. The [S-B-I model](/handbook/people-group/guidance-on-feedback/#s-b-i-model) can be a helpful framework in ensuring feedback is structured in a clear and digestible way.
-    **Feedback will be ongoing from 2025-08-15 through 2025-08-29. If team members are prepared to send out the feedback form to stakeholders prior to 2025-08-15 they may do so. All feedback needs to be obtained by 2025-08-29.** <br>
-    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1) all promotion nominations must be submitted in Workday by 2025-09-01. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
+    **Feedback will be ongoing from 2026-01-21 through 2026-02-04. If team members are prepared to send out the feedback form to stakeholders prior to 2026-01-21 they may do so. All feedback needs to be obtained by 2026-02-04.** <br>
+    - *Note: Aligned with the company-wide [timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1) all promotion nominations must be submitted in Workday by 2026-01-30. Please submit promotion nominations for your teams during this window despite the fact that the feedback process is still ongoing. Promotion nominations are just nominations, and are not fully approved until after calibration and processing.*
 6. Team member and manager analyze feedback
     - Team member shares the feedback obtained with their manager and they discuss and analyze themes and trends
     - Team member and manager compile themes to share with CISO direct. Leverage [this template](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for theme compilation and analysis to ensure consistency. Analysis should focus on key themes and feedback provided in the Google Form.
     - CISO direct has the opportunity to review, provide feedback, and ask any clarifying questions to ensure they are able to represent the feedback in the CISO directs [calibration session](/handbook/people-group/promotions-transfers/#calibration).
-    - **Due date: 2025-09-05**
+    - **Due date: 2026-02-10**
 7. CISO direct adds feedback summary to calibration spreadsheet
     - CISO direct is responsible for adding the promotion feedback analysis compiled in Step 6 to the CISO directs promotion calibration spreadsheet to ensure visibility ahead of the calibration session. The spreadsheet is titled `Security Promotion Projections` for reference.
     - Add the complete [feedback analysis](https://docs.google.com/document/d/11w4fI2iJj0-GRgtQxRGgRMiUyt60Z1Xv1w19UkC2ubE/edit) for each promotion candidate to column J and ensure that the CISO, CISO directs, and the Security [People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) have access.
-    - **Due date: 2025-09-12**
+    - **Due date: 2026-02-12**
 8. Calibration session occurs
-    - Calibration is scheduled for the week of 2025-09-22 where CISO directs calibrate promotion candidates across the division.
+    - Calibration will be scheduled the week of 2026-02-16, where CISO directs calibrate promotion candidates across the division.
     - CISO direct is responsible for following up with the promotion candidate's manager to provide feedback and key takeaways from the calibration session.
 9. Managers communicate promotion status
-    - Promotions are effective 2025-11-01 and the communication window is 2025-10-28 to 2025-10-31 aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy26-q4-nov-1)
+    - Promotions are effective 2026-05-01 and the communication window is between 2026-04-27 and 2026-04-30, aligned with the [company-wide timeline](/handbook/people-group/promotions-transfers/#fy27-q2-may-1)
     - Managers will communicate successful or unsuccessful promotion with team members directly. For unsuccessful promotions, clear feedback should be provided to the team member.
 
 #### Feedback Confidentiality
