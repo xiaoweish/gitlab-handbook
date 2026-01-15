@@ -290,12 +290,10 @@ With the project created, we need to manually adjust the settings to the followi
 
 After adjusting the settings for your new project, you need to invite the correct groups as members to it. Due to our inheritance setup, project _access_ is handled automatically through group membership. So this is really about what the [CODEOWNERS file](https://docs.gitlab.com/user/project/codeowners/) will use (for merge request approvals).
 
-
 - For projects pertaining to subjects that require Customer Support Operations leadership, you would invite [gitlab-support-readiness/cust_support_ops_critical_access](https://gitlab.com/gitlab-support-readiness/cust_support_ops_critical_access)
 - For projects _requiring_ US citizenship, you would invite [gitlab-support-readiness/cust_support_ops_team_us_citizens](https://gitlab.com/gitlab-support-readiness/cust_support_ops_team_us_citizens)
   - **NOTE** We should strive to not need a project to require any specific citizenship. If your project is requiring it, it indicates some form of output within the project (the code, CI/CD, etc.) involves citizenship protected data. While this is not always avoidable, you should _always_ aim to NOT have citizenship protected data within gitlab.com.
 - For anything else, you would invite [gitlab-support-readiness/cust_support_ops_team](https://gitlab.com/gitlab-support-readiness/cust_support_ops_team)
-
 
 If you are ever unsure of what group(s) to invite, speak to the team for assistance.
 
