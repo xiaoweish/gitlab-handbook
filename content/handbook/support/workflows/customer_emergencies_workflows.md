@@ -537,11 +537,13 @@ the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/inci
 to get the needed developer input from subject matter experts. Keep in mind that
 even with specialized expertise, it may take time for the on-call engineer to
 get up to speed on the specific aspect of GitLab that is the focus of the
-emergency.
+emergency. 
 
-To escalate to a subject matter expert, refer to
+To escalate to a Subject Matter Expert (SME), refer to
 the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
 for the appropriate team and [escalation criteria](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#escalation-criteria).
+
+Most Tier 2 SME rotations provide 24x5 coverage (Monday-Friday). Weekend escalations may have limited availability. Always check the specific team's [coverage](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/#active-tier-2-rotations) details before escalating.
 
 You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
 
