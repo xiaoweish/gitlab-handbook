@@ -59,6 +59,45 @@ Tests are identified for quarantine through automated detection and manual ident
 
 Pipeline DRIs or other team members identify repeated failures and use the associated issue from the [Test Failure Issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues) project to manually quarantine the test.
 
+## Urgency-based timelines
+
+Flaky tests are automatically classified by urgency based on their impact on pipeline blocking. The urgency tier determines how quickly a test should be quarantined if it cannot be fixed.
+
+### Urgency tiers
+
+Tests reported by the [automated flaky test detection system](#2-top-flaky-tests-using-ci-alerts-and-clickhouse) are classified into three urgency tiers:
+
+| Urgency Tier | Indicator | Timeline to Fix or Quarantine | Severity Label | Description |
+|--------------|-----------|-------------------------------|----------------|-------------|
+| Critical | 🔴 | 48 hours | `~"severity::1"` | Tests with the highest share of blocked pipelines (top ~10% by impact) |
+| High | 🟠 | 1 week | `~"severity::2"` | Tests with significant pipeline impact |
+| Medium | 🟡 | 2 weeks | `~"severity::2"` | Tests with moderate pipeline impact |
+
+### How urgency is calculated
+
+Urgency is determined by a test file's share of total blocked pipelines across all top flaky tests:
+
+- **Critical**: Test accounts for ≥20% of blocked pipelines (when analyzing top 10 tests)
+- **High**: Test accounts for ≥10% of blocked pipelines (when analyzing top 10 tests)
+- **Medium**: All other tests in the top flaky test list
+
+Thresholds scale inversely with list size to maintain consistent relative urgency. For example, with 50 tests, Critical threshold is ≥4% and High is ≥2%.
+
+### Timeline expectations
+
+**If you can fix the test within the timeline:**
+
+- Fix the test and close the issue
+- No quarantine needed
+
+**If you cannot fix within the timeline:**
+
+- Quarantine the test immediately to prevent blocking other developers
+- Continue working on a permanent fix
+- Follow the [quarantine process](#quarantine-types) below
+
+The urgency tier is shown in automated flaky test issues and helps teams prioritize their work.
+
 ## Prerequisites
 
 Before you quarantine a test, you must have a relevant issue. Test failure and flaky issues are created automatically when a test fails on a scheduled pipeline. Issues such as bug defects may have been manually created.
