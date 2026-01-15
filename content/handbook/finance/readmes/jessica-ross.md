@@ -21,7 +21,7 @@ I’m a finance leader by trade and a growth-minded change leader at heart.
 
 My career has been shaped by building and scaling teams, strengthening fundamentals, and helping organizations navigate complexity while staying focused on what matters most. I’m energized by learning, by hard problems, and by environments where curiosity and accountability coexist.
 
-I tend to think long-term, move with intention, and bring structure to ambiguity. I believe finance is at its best when it combines rigor with creativity. When it delivers insight, not just numbers, and acts as a true strategic partner to the business.
+I tend to think long-term, move with intention, and bring structure to ambiguity. I believe finance is at its best when it combines rigor with the art of the possible. When it delivers insight, not just numbers, and acts as a true strategic partner to the business.
 
 You’ll experience me as transparent, collaborative, and direct. I care deeply about ownership.  Owning outcomes, decisions, and our collective success, and I work hard to create clarity so teams can move confidently.
 
