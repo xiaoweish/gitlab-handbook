@@ -3,7 +3,7 @@ title: "Jessica Ross - CFO - READ ME"
 description: "Learn more about working with Jessica Ross, chief financial officer at GitLab."
 ---
 
-# Jessica Ross - READ ME
+## Jessica Ross - READ ME
 
 ## Why I’m at GitLab
 
