@@ -51,9 +51,11 @@ Tests are identified for quarantine through automated detection and manual ident
 
 ### Automated processes
 
-1. **Test Failure Issues** - Our [test failure tracking system](#1-test-failure-issues) automatically creates and updates GitLab issues when tests fail in CI pipelines. It manages labels based on failure thresholds and provides the foundation for quarantine tracking.
+1. **Test Failure Issues** - Automatically creates and updates GitLab issues when tests fail in CI pipelines.
 
-2. **Automated flaky test detection** - Our [ci-alerts system](#2-top-flaky-tests-using-ci-alerts-and-clickhouse) analyzes ClickHouse data to identify the most impactful flaky test files. It creates quarantine merge requests automatically and assigns them to Engineering Managers based on `feature_category` metadata.
+2. **Automated flaky test detection** - Identifies the most impactful flaky test files and creates quarantine merge requests automatically, assigned to Engineering Managers based on `feature_category` metadata.
+
+For details on how these systems work, see [Flaky Tests: Detection and Tracking](./flaky-tests/).
 
 ### Manual identification
 
@@ -66,6 +68,45 @@ Flaky tests are automatically classified by urgency based on their impact on pip
 ### Urgency tiers
 
 Tests reported by the [automated flaky test detection system](#2-top-flaky-tests-using-ci-alerts-and-clickhouse) are classified into three urgency tiers:
+
+| Urgency Tier | Indicator | Timeline to Fix or Quarantine | Severity Label | Description |
+|--------------|-----------|-------------------------------|----------------|-------------|
+| Critical | 🔴 | 48 hours | `~"severity::1"` | Tests with the highest share of blocked pipelines (top ~10% by impact) |
+| High | 🟠 | 1 week | `~"severity::2"` | Tests with significant pipeline impact |
+| Medium | 🟡 | 2 weeks | `~"severity::2"` | Tests with moderate pipeline impact |
+
+### How urgency is calculated
+
+Urgency is determined by a test file's share of total blocked pipelines across all top flaky tests:
+
+- **Critical**: Test accounts for ≥20% of blocked pipelines (when analyzing top 10 tests)
+- **High**: Test accounts for ≥10% of blocked pipelines (when analyzing top 10 tests)
+- **Medium**: All other tests in the top flaky test list
+
+Thresholds scale inversely with list size to maintain consistent relative urgency. For example, with 50 tests, Critical threshold is ≥4% and High is ≥2%.
+
+### Timeline expectations
+
+**If you can fix the test within the timeline:**
+
+- Fix the test and close the issue
+- No quarantine needed
+
+**If you cannot fix within the timeline:**
+
+- Quarantine the test immediately to prevent blocking other developers
+- Continue working on a permanent fix
+- Follow the [quarantine process](#quarantine-types) below
+
+The urgency tier is shown in automated flaky test issues and helps teams prioritize their work.
+
+## Urgency-based timelines
+
+Flaky tests are automatically classified by urgency based on their impact on pipeline blocking. The urgency tier determines how quickly a test should be quarantined if it cannot be fixed.
+
+### Urgency tiers
+
+Tests reported by the automated flaky test detection system are classified into three urgency tiers:
 
 | Urgency Tier | Indicator | Timeline to Fix or Quarantine | Severity Label | Description |
 |--------------|-----------|-------------------------------|----------------|-------------|
@@ -113,43 +154,18 @@ The issue must include:
 - The stack trace and failure pattern.
 - The `~"failure::flaky-test"` label.
 
-## Flaky Test Failure Tracking Systems
+## Flaky test detection and tracking
 
-We currently have two approaches to identifying tests that are flaky.
+Before quarantining a test, it must be identified as flaky or failing. GitLab uses automated systems to detect and track test failures.
 
-### 1. Test Failure Issues
+For complete information about how flaky tests are detected, tracked, and reported, see the [Flaky Tests handbook page](./flaky-tests/).
 
-- **Data:** GitLab issues
-- **Data pushed from:** CI test jobs
-- **Code lives in:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling
+**Key systems:**
 
-**How it works:**
+- **Test Failure Issues**: Automatically creates and updates issues when tests fail in CI pipelines
+- **Automated Flaky Test Reporting**: Identifies the most impactful flaky test files and creates quarantine merge requests
 
-Takes an RSpec JSON report, parses it, and creates/updates a test failure issue with new test case failures found in the JSON report. It manages the labels it adds to the issue when certain test case failure thresholds are crossed (e.g., flakiness labels, or group/category labels). Those issues are closed after 30 days of inactivity by triage-ops.
-
-See [Flaky tests tracking for non-E2E tests issue](https://gitlab.com/gitlab-org/quality/engineering-productivity/team/-/issues/581) for more information.
-
-### 2. Top Flaky tests using ci-alerts and ClickHouse
-
-- **Data:** ClickHouse test execution metrics
-- **Data pushed from:** CI test jobs
-- **Data collection:** https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling (RSpec formatter)
-- **Issue automation:** https://gitlab.com/gitlab-org/quality/analytics/ci-alerts
-
-**How it works:**
-
-Test case failures are pushed to ClickHouse from CI jobs via an RSpec formatter. The ci-alerts automation fetches test failure data from ClickHouse, classifies them (flaky vs master-broken), and creates issues for the top flaky test files.
-
-**This powers the [Automated Flaky Test Reporting](./flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) system** that assigns [top flaky test issues](https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues?sort=created_date&state=opened&label_name%5B%5D=automation%3Atop-flaky-test-file&first_page_size=100) to Engineering Managers weekly.
-
-A long-term quarantine merge request is created and assigned to an appropriate DRI (Engineering Manager or code owner based on the `feature_category` metadata).
-
-**Data visualizations:**
-
-- [Flaky Tests Overview dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview) - Overall flaky test metrics
-- [Example Single Test File Failure Overview](https://dashboards.devex.gitlab.net/d/63bbf393-7426-403b-a4ec-1ej4280efb6b/single-test-file-failure-overview) - Deep dive into individual test files
-
-For more details on this process, see [Flaky Tests: Automated Reporting](./flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files)
+These systems provide the foundation for the quarantine process by identifying which tests need attention.
 
 ## Quarantine types
 
@@ -403,10 +419,9 @@ Fast quarantine applies to all stable branches also but should only be used to u
 
 The [fast-quarantine](https://gitlab.com/gitlab-org/quality/engineering-productivity/fast-quarantine) repository automates merge request creation for immediate quarantine.
 
-### Data visualizations
+### Flaky test tracking and dashboards
 
-- [Flaky Tests Overview dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview) - Overall flaky test metrics
-- [Single Test File Failure Overview](https://dashboards.devex.gitlab.net/d/63bbf393-7426-403b-a4ec-1ej4280efb6b/single-test-file-failure-overview) - Deep dive into individual test files
+For information about flaky test tracking systems, metrics, and dashboards, see the [Flaky Tests handbook page](./flaky-tests/).
 
 ## Glossary
 
