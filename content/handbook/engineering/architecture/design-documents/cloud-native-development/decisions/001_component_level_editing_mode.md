@@ -153,7 +153,7 @@ As mentioned in the overall blueprint, we want to refactor GDK to separate the c
 For the time being, component definitions will remain in the GDK repository but use `CODEOWNERS` to assign maintenance responsibility to component teams.
 These centralized definitions ensure atomic updates and simplified dependency management.
 
-We envision a documentation guide on how to integrate new services with GDK. Existing services would likely be ported to the new model by our team initially, with component teams taking over maintenance after the migration.
+We envision a documentation guide on how to integrate new services with GDK. Existing services would likely be ported to the new model by Development Tooling initially, with component teams taking over maintenance after the migration.
 
 ### Components in Development Mode
 
@@ -171,7 +171,7 @@ The hybrid model decided upon will make it much easier and faster to integrate n
 as they know best how to build the necessary artifacts.
 
 At the same time, this model will encourage teams to contribute to the respective service definitions, as they gain confidence that their changes would not have unintended consequences in GDK itself and errors would be compartmentalized.
-Teams owning their service definitions inside GDK would also reduce the need for our team to approve these changes.
+Teams owning their service definitions inside GDK would also reduce the need for Development Tooling to approve these changes.
 The rationale here is similar, teams know their services better than us.
 
 Additionally, consolidating streamlining the configuration should encourage users to have higher confidence in optimizing it for their use case,
