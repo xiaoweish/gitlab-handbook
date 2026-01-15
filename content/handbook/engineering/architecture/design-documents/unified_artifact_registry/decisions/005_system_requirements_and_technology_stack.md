@@ -18,6 +18,11 @@ The registry must support:
 - **Distributed caching** for frequently accessed data, rate limiting, and session management
 - **Event-driven architecture** for real-time notifications and platform integration
 
+In addition, some tooling is required to support the implementation:
+
+- **Distribution** to deploy the feature in all GitLab platforms, including GitLab.com, dedicated and self-managed.
+- **Data migrations** to have ways to apply storage changes consistently and in way that doesn't require downtime.
+- **Data background migrations** to have ways to migrate existing data in an efficient manner. 
 These components must align with GitLab's existing infrastructure, operational practices, and architectural patterns to minimize operational overhead and leverage existing expertise.
 
 ## Decision
