@@ -112,12 +112,13 @@ The GitLab-Slack integration has been enabled in all projects within the [tech-d
 - **Slack channel**: #localization-alerts
 - **Events triggering notifications**: Merge requests with the ~"gitlab-translation-service" label that are created, merged, closed, or reopened
 - **Integration status**: Active across all six localization projects (GitLab Chart, GitLab Docs, GitLab Operator, GitLab, gitlab-runner, and omnibus-gitlab)
-- **Purpose**: Enables the team to be notified immediately when a new Translation MR is created, allowing team members to jump in and assign themselves as quickly as possible
+- **Purpose**: Enables the team to be notified when a new Translation MR is created, allowing team members to jump in and assign themselves for reviewing and merging Translation MRs on the fork as quickly as possible so that they can, later, be pushed to the upstream docs projects.
 
 **Current limitations:**
 
-- MR assignment is not automated; team members voluntarily review Translation MRs based on their capacity
-- Future work: Automating the assignment process is planned for future iterations
+- MR review assignment is not automated; team members voluntarily review Translation MRs based on their capacity
+- There isn't yet a clear set of instructions on how to review Translation MRs. The localization team will keep reviewing Translation MRs and curate a thoughtful and efficient review instructions.
+- Future work: Automating the assignment process with clear instructions on how to review Translation MRs is planned for future iterations
 
 #### `argo_translation.yml` configuration file
 
