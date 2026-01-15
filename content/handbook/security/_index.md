@@ -131,19 +131,6 @@ We invest heavily in [device trust, identity management, and infrastructure gove
 
 #### Other groups and individuals
 
-##### Security Program Management
-
-Security Program Management is responsible for complete overview and driving security initiatives across Product, Engineering, and Business Enablement. This includes the tracking, monitoring, and influencing priority of significant security objectives, goals, and plans/roadmaps from all security sub-departments.  [Security Program Manager Job Family](/job-families/security/security-program-manager/)
-
-###### Security Program areas of focus
-
-- Drive Accountability & Visibility for Program Objectives & Goals
-- Drive, Gather, & Examine Program Needs & Opportunities through Intra & Inter Organizational Collaboration
-- Provide Insights & Suggestions Impacting Program Strategy & Roadmap
-- Assist in Gathering & Prioritizing Program Risks, Requirements, & Alignment to Influence Remediation
-- Drive & Define Acceptance Criteria, Value Proposition, Milestones to Visualize and Communicate Program Effectiveness
-- Develop Repeatable, Scalable, Efficient, Effective, Processes & Procedures
-
 ### Product development
 
 In keeping with our [core values](/handbook/values/) and the belief that [everyone can contribute](/handbook/company/mission/#contribute-with-gitlab), the Security Division is committed to [dogfooding](/handbook/values/#dogfooding) and contributing to the development of the GitLab product.
