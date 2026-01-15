@@ -361,11 +361,18 @@ hugolint:
     - |
       # Compare with target branch when running as a merge request pipeline.
       if [ "${CI_PIPELINE_SOURCE}" == "merge_request_event" ]; then
-        hugolint codequality latest --project "42817607" --artifact 'linkcheck.json' >'latest.json'
-        # additional JSON file to populate MR comment in post_comment_on_failure job
+        # Initialize new_broken_links.json with empty array
         echo '[]' > new_broken_links.json
-        jq -s '.[1] - .[0]' latest.json linkcheck.json > new_broken_links.json
-        hugolint codequality diff --exit-code 'latest.json' 'linkcheck.json'
+        
+        # Try to fetch artifacts from target branch
+        if hugolint codequality latest --project "42817607" --artifact 'linkcheck.json' >'latest.json' 2>/dev/null; then
+          echo "Successfully retrieved target branch artifacts, performing comparison..."
+          jq -s '.[1] - .[0]' latest.json linkcheck.json > new_broken_links.json
+          hugolint codequality diff --exit-code 'latest.json' 'linkcheck.json'
+        else
+          echo "Warning: Could not retrieve target branch artifacts (commit may not have run hugolint or artifacts expired)"
+          echo "Skipping comparison - only validating current branch linkcheck results"
+        fi
       fi
   artifacts:
     when: always
