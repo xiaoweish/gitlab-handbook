@@ -320,7 +320,7 @@ After finishing the content delivery, it is recommended to upload all video file
 
 ##### Screen Studio Recording specifications
 
-Please follow the settings detailed in bullet 3 in the [Video Guidelines section](/handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.
+Please follow the settings detailed in in the [Video Guidelines section](/handbook/marketing/developer-relations/developer-advocacy/content/#video-guidelines) of this page.
 
 #### Recording with OBS
 
