@@ -54,7 +54,11 @@ Reachability analysis is increasingly expected in modern security tools. By impl
 
 ## Proposal
 
-Static Reachability requires package metadata to function correctly across different programming languages. For instance, in Python, the package name listed in an SBOM may differ from the name used in import statements. In Java, imports reference specific paths within a library rather than the library name itself. To perform Static Reachability analysis, we need mappings that connect package names to their corresponding import identifiers—whether that's the actual import name in Python or the internal import paths in Java.
+Static Reachability requires package metadata to function correctly across different programming languages. 
+For instance, in Python, the package name listed in an SBOM may differ from the name used in import statements. 
+In Java, imports reference specific paths within a library rather than the library name itself. 
+To perform Static Reachability analysis, we need mappings that connect package names to their corresponding import identifiers—whether that's the actual import name in Python or the internal import paths in Java. 
+JavaScript and TypeScript do not require this metadata because package names in npm registries match the import names used in code, eliminating the need for translation mappings.
 
 The [SR-metadata](https://gitlab.com/gitlab-org/security-products/static-reachability-metadata/-/tree/v1?ref_type=heads) repository maintains up-to-date PyPI and Maven package metadata, refreshed weekly through language-specific scrapers. This metadata is bundled into the DS analyzer's Docker image to support offline usage.
 
@@ -271,6 +275,7 @@ Reachability data are stored in the SBOM report using the  `gitlab:dependency_sc
 The reachability property supports two values: `in_use` and `not_found`. 
 During SBOM report ingestion, these values are mapped to `Yes` and `Not Found` respectively in the reachability field. 
 If the property is absent, it indicates that Static Reachability analysis did not run, and the field displays `Not Available`.
+This can happen if static reachability analysis is not enabled or failed to execute or if the language is not supported.
 
 ## Alternative Solutions
 
@@ -375,3 +380,36 @@ This eliminated job orchestration complexity and provided a cleaner user experie
 - **Benefit**: Pipelines complete in minutes instead of hours, making the feature practical for real-world CI/CD workflows
 
 **Reference**: [Issue #537156 - Spike: Investigate opengrep/semgrep as an alternative for Lightz-aio](https://gitlab.com/gitlab-org/gitlab/-/issues/537156)
+
+## Future Work
+
+### Function-Level Static Reachability (FLSR)
+
+**Vision**: Extend Static Reachability beyond import detection to **function-level analysis**, determining not just whether a dependency is imported, but whether the specific vulnerable function within that dependency is actually called.
+
+**Approach**:
+
+- Track dependency functions are called from the application code
+- Only flag vulnerabilities in packages that are demonstrably used and a vulnerable function is called
+- Offline analyze vulnerable packages with a solution to identify the vulnerable function
+
+**Benefits**:
+
+- **Precision**: Eliminates false positives from unused functions within imported libraries
+- **Risk accuracy**: Provides the most accurate risk assessment possible. A vulnerable libray doesn't automatically means that the application code is affected. 
+- **Remediation prioritization**: Enables even more granular prioritization of security work
+
+**Scope Limitations**:
+To maintain practical performance and complexity, FLSR will focus on **first-layer transitive dependencies only**:
+
+- ✅ **Direct dependencies**: Analyze functions called from the application code
+- ✅ **First-layer transitive dependencies**: Analyze functions called by direct dependencies
+- ❌ **Second-layer and beyond**: Do not analyze deeper transitive chains (dependency of a transitive dependency)
+
+**Rationale for Scope**:
+
+- **Complexity explosion**: Analyzing arbitrarily deep dependency chains creates exponential complexity
+- **Performance**: Limiting scope keeps analysis time reasonable for CI/CD pipelines
+- **Maintainability**: Reduces the surface area for bugs and edge cases
+
+**Reference**: [Epic #16844 - Function Level Static Reachability](https://gitlab.com/groups/gitlab-org/-/epics/16844)
