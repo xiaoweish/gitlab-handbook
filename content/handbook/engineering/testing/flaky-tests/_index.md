@@ -4,6 +4,8 @@ title: "Flaky tests"
 
 ## Introduction
 
+This page describes GitLab's organizational process for detecting, reporting, and managing flaky tests. For technical guidance on debugging and fixing flaky tests, see [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/). For quarantine procedures and syntax, see [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/) and [Quarantine Process](../quarantine-process/).
+
 A flaky test is an unreliable test that occasionally fails but passes eventually if you retry it enough times. Flaky tests can be a result of brittle tests, unstable test infrastructure, or an unstable application. We should try to identify the cause and remove the instability to improve quality and build trust in test results.
 
 ### Manual flow to detect flaky tests
@@ -24,6 +26,16 @@ graph LR
 - Flaky tests undermine test results, leading to engineers disregarding test failures as flaky.
 - Manual retries to try to get flaky tests to pass, and the effort needed to investigate flaky tests as failures are a significant waste of time.
 - Managing flaky tests by quickly fixing the cause or removing the test from the test suite allows test time and costs to be used where they add value.
+
+## Urgency Tiers and Response Timelines
+
+Flaky tests are categorized by urgency based on their impact on pipeline stability:
+
+- 🔴 **Critical**: 48 hours - Tests blocking critical workflows or affecting multiple teams
+- 🟠 **High**: 1 week - Tests with significant pipeline impact
+- 🟡 **Medium**: 2 weeks - Tests with moderate impact
+
+These timelines guide when a test should be quarantined if it cannot be fixed. For quarantine procedures and technical implementation, see [Quarantine Process](../quarantine-process/) and [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/).
 
 ## Automated Reporting of Top Flaky Test Files
 
@@ -62,7 +74,7 @@ If you've been assigned a top flaky test file issue:
    - Merge the provided quarantine MR to unblock pipelines while investigating, or
    - Request more time if actively working on a fix
 
-For guidance on quarantining tests, see the [quarantine handbook guide](/handbook/engineering/testing/pipeline-triage/#quarantining-tests).
+For guidance on quarantining tests, see the [Quarantine Process](../quarantine-process/) and [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/).
 
 ### What About Other Flaky Test Reporting Systems?
 
@@ -103,5 +115,5 @@ For questions or support:
 
 - [Detailed Quarantine Process](../quarantine-process.md) - Overall process for quarantined tests at GitLab
 - [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical reference for debugging and reproducing flaky tests
-- [Flaky tests technical documentation](https://docs.gitlab.com/ee/development/testing_guide/flaky_tests.html)
+- [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/) - Technical reference for quarantine syntax and implementation
 - [Flaky tests dashboard](https://dashboards.devex.gitlab.net/d/ddjwrqc/flaky-tests-overview)
