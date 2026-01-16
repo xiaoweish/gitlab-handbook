@@ -182,19 +182,14 @@ Note: "RBCT" is also used as an "environment" to help differentiate controls tha
 **Classification**
 
 - Indicates why the control is in scope and what types of systems or requirements the control applies to
-- Multiple classifications can be applied to a single control (e.g., a control may apply to both External certifications and Red systems)
 - Helps prioritize control testing and resource allocation based on risk and compliance drivers
 - Values:
 
 | Value | Description |
 |-------|-------------|
 | `External` | Control is in-scope for external certifications and attestations |
-| `Red` | Control applies to systems with access to sensitive data (RED data classification) |
-| `Orange` | Control applies to systems with access to moderately sensitive data (ORANGE data classification) |
-| `Tier 1` | Control applies to mission-critical systems |
-| `Tier 2` | Control applies to business-critical systems |
+| `Internal` | Control is risk-driven, either system-specific (based on data sensitivity or criticality) or addresses risks identified through organizational risk assessments | |
 
-- Control classifications are determined by whether the control is in-scope for external certifications or identified through risk assessment
 - Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard.md)
 - System criticality tiers (Tier 1, Tier 2) are defined in the [Critical System Tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems.md) methodology
 
