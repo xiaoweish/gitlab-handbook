@@ -16,7 +16,7 @@ tags:
 
 As new GitLab security controls are identified that need to be implemented by the Security Compliance Teams for compliance or regulatory reasons, these controls follow an established process in order to make that implementation successful.
 
-These lifecycle phases are managed via GitLab's governance, risk and compliance (GRC) application.
+These lifecycle phases are managed in GitLab's governance, risk and compliance (GRC) application.
 
 ## Scope
 
