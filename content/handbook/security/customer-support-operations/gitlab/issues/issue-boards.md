@@ -64,7 +64,7 @@ This is the primary board the Customer Support Operations team works from. It sh
     - Label: `Stage::Deployment`
     - Work in progress limit: None
   - `Stage::Validation`
-    - Label: `Stage::Deployment`
+    - Label: `Stage::Validation`
     - Work in progress limit: None
   - `Stage::Implementation`
     - Label: `Stage::Implementation`
@@ -98,7 +98,7 @@ This is a less used board by Customer Support Operations. It shows all non-close
     - Label: `Customer::Support`
     - Work in progress limit: None
   - `Customer::ETA`
-    - Label: `Customer::Security`
+    - Label: `Customer::ETA`
     - Work in progress limit: None
   - `Customer::Security`
     - Label: `Customer::Security`
