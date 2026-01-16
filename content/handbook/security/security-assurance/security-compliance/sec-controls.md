@@ -12,7 +12,7 @@ Security controls are a way to state our company's position on a variety of secu
 
 ## GitLab Control Framework (GCF)
 
-We have taken a comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements. 
+We take a comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements.
 
 To address this, we developed a common controls framework called the **GitLab Control Framework (GCF)**. This approach can be visualized as follows:
 
@@ -136,7 +136,7 @@ GitLab operates multiple product deployments (GitLab.com on GCP, GitLab Dedicate
 
 - Current state of the control
 - Values: `In Existence` or `Gap`
-- Indicates whether the control is operational or represents a control deficiency that requires remediation
+- Indicates whether the control is operational or represents a confirmed or potential control deficiency that requires remediation
 
 **Implementation Details**
 
@@ -155,6 +155,8 @@ GitLab operates multiple product deployments (GitLab.com on GCP, GitLab Dedicate
 - Entity or product/service offering the control addresses
 - Values: `Entity` (organization-wide), `GitLab.com` (multi-tenant SaaS), `GitLab Dedicated` (single-tenant)
 - Defines control applicability across different deployment models
+
+Note: "RBCT" is also used as an "environment" to help differentiate controls that are not tested for compliance purposes.
 
 </details>
 
@@ -190,7 +192,7 @@ GitLab operates multiple product deployments (GitLab.com on GCP, GitLab Dedicate
 
 - Degree of automation in control execution
 - Describes how the control operates in practice
-- Values: 
+- Values:
 
 | Value | Description |
 |-------|-------------|
@@ -304,16 +306,13 @@ graph TD
 ```
 
 **How It Works:**
-
 - **Level 1 (1 control):** Organizational policy - defines WHAT must be done
   - Example: IAM-4 - "Administrator access is granted based on job roles and responsibilities and limited authorized personnel."
-  
 - **Level 2 (Few controls):** Product/environment implementation - defines HOW it's done per offering
   - Example: IAM-4-GitLab.com - "Shared admin access process for systems supporting GitLab.com"
   - Example: IAM-4-Dedicated - "Shared admin access process for systems supporting Dedicated"
   - Example: IAM-4-Entity - "Shared admin access process for entity-level systems"
   - Note: All entity-level controls (ELC) are Level 2 controls
-  
 - **Level 3 (Many controls):** Asset-specific configuration - WHERE it's actually enforced
   - Example: IAM-4-GitLab.com-GCP - "Admin access for GCP"
   - Example: IAM-4-GitLab.com-Bastion - "Admin access to bastion hosts"
@@ -383,7 +382,7 @@ graph TD
 
 ## Control Ownership
 
-**Control Owner** 
+**Control Owner**
 
 - Accountable for the overall control and the risk it mitigates
 - Responsible for remediation of control deficiencies and audit findings to bring the control into a state of audit-readiness
