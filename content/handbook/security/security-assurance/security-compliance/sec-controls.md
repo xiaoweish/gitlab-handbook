@@ -12,10 +12,6 @@ tags:
 
 Security controls are safeguards and countermeasures implemented to reduce or mitigate risks to organizational assets and data.
 
-## What Are Security Controls?
-
-Security controls are safeguards and countermeasures implemented to reduce or mitigate risks to organizational assets and data.
-
 **Control Statements:**
 
 A control statement is a clear, concise description of a security requirement. Well-written control statements follow a standard structure:
@@ -188,8 +184,9 @@ Note: "RBCT" is also used as an "environment" to help differentiate controls tha
 | Value | Description |
 |-------|-------------|
 | `External` | Control is in-scope for external certifications and attestations |
-| `Internal` | Control is risk-driven, either system-specific (based on data sensitivity or criticality) or addresses risks identified through organizational risk assessments | |
+| `Internal` | Control is risk-driven, either system-specific (based on data sensitivity or criticality) or addresses risks identified through organizational risk assessments |
 
+Internal control risk factors are defined through:
 - Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard.md)
 - System criticality tiers (Tier 1, Tier 2) are defined in the [Critical System Tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems.md) methodology
 
@@ -317,14 +314,18 @@ graph TD
 ```
 
 **How It Works:**
+
 - **Level 1 (1 control):** Organizational policy - defines WHAT must be done
+
   - Example: IAM-4 - "Administrator access is granted based on job roles and responsibilities and limited authorized personnel."
 - **Level 2 (Few controls):** Product/environment implementation - defines HOW it's done per offering
+
   - Example: IAM-4-GitLab.com - "Shared admin access process for systems supporting GitLab.com"
   - Example: IAM-4-Dedicated - "Shared admin access process for systems supporting Dedicated"
   - Example: IAM-4-Entity - "Shared admin access process for entity-level systems"
   - Note: All entity-level controls (ELC) are Level 2 controls
 - **Level 3 (Many controls):** Asset-specific configuration - WHERE it's actually enforced
+
   - Example: IAM-4-GitLab.com-GCP - "Admin access for GCP"
   - Example: IAM-4-GitLab.com-Bastion - "Admin access to bastion hosts"
   - This is the most granular level where controls are tested and evidence is collected
