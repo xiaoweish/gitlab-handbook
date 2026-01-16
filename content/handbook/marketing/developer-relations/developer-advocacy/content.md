@@ -275,7 +275,7 @@ Demo environments setup:
 
 Additional guidance can be found in the internal handbook: [dev environments](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/dev-environments)
 
-#### Checklist for content requests that will be published for external audiences
+#### Checklist for external content requests
 
 1. Video should include audio voice-over, or text-only voice-over script.
 1. Which output artifact should be provided (default: mp4).
