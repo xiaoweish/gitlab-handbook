@@ -41,7 +41,9 @@ The objective of these is to either delete files no longer in use or to raise is
 - If you want to create a "simple" macro, use the Zendesk internal form for the corresponding Zendesk instance:
   - [Zendesk Global](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22784239213084&tf_22783439650716=custsuppops_ir_category_create_macro)
   - [Zendesk US Government](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826926738708&tf_41825819758484=custsuppops_ir_category_create_macro)
-  - **NOTE** If a managed content file is needed (as you selected a `Public` or `Internal` comment would be used), the automations will create a placeholder file for you (if said file does not exist). For the quickest resolution, it is best to *not* create the managed content file before your ticket submission.
+  - **NOTE**
+    - New macro names should follow the format as seen in Zendesk using `::`. For example, `Support/SaaS/GitLab.com/Abuse/Identity Verification Request` Accepts would be `Support::SaaS::GitLab.com::Abuse::Identify Verification Request Accepts`.
+    - If a managed content file is needed (as you selected a `Public` or `Internal` comment would be used), the automations will create a placeholder file for you (if said file does not exist). For the quickest resolution, it is best to *not* create the managed content file before your ticket submission.
 - If you want to create an "advanced" macro, create a feature request to the Customer Support Operations team via [this template](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature)
   - **NOTE** It is required you create the managed content file before filing the request to avoid significant delays
 - To discuss a macro (but not actually action on anything), use a support-team-meta issue.
