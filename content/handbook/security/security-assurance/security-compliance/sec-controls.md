@@ -141,8 +141,7 @@ Our goal is to identify systems that enable security controls (e.g., access mana
 Identification of systems typically happens in one of the following ways:
 
 1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment).
-2) Changes to the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml): As part of the [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness.md) process, newly developed systems are added to the tech stack.
-3) Directly tagged in a Production Readiness Review MR
+2) Directly tagged in a [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness.md) MR
 
 ### 2. System Assessment
 
