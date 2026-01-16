@@ -153,6 +153,35 @@ Everything in the Staff Product Designer role, plus:
 
 A Principal Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while [fostering a culture of ownership of personal performance](/handbook/values/#results-competency).
 
+### Distinguished Product Designer
+
+A Distinguished Product Designer operates at the highest level of individual contribution, serving as a strategic design leader who shapes GitLab's product direction and represents design excellence both internally and externally.
+
+#### Distinguished Job Grade
+
+The Distinguished Product Designer is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+
+#### Distinguished Responsibilities
+
+Everything in the Principal Product Designer role, plus:
+
+- **Product knowledge:** Possess comprehensive knowledge across GitLab's entire product surface and deep expertise in multiple domains. Partner with executives and senior leadership to shape product strategy, ensuring user-centered design is foundational to company direction.
+- **Research:** Champion a culture of evidence-based design across the organization. Synthesize research across multiple domains to identify patterns, opportunities, and strategic insights that inform company-wide decisions. Partner with UX Research leadership to define research strategy.
+- **Deliverables:** Lead design on the most complex, ambiguous, and strategically important initiatives—those that span multiple stages, require significant organizational alignment, or represent new product territories. Create compelling Northstar narratives that connect product vision with brand direction through high-quality artifacts including video, motion, and visual explorations. Define multi-year design visions that connect product experiences to GitLab's mission and market position.
+- **Communication:** Communicate design vision and strategy to executives and external stakeholders with clarity and conviction. Develop vision materials tailored for distinct audiences–customer validation, executive alignment, product team consumption, marketing inspiration, and Board review. Represent GitLab's design perspective in executive-level discussions, influencing company direction and investment priorities.
+- **Craft:** Set and evolve the quality bar for design excellence across GitLab. Establish frameworks, principles, and criteria that guide design decisions organization-wide. Drive innovation in design practice, introducing approaches that elevate the entire design team's capabilities.
+- **Design system:** Provide strategic direction for the Pajamas Design System evolution, ensuring it scales with product complexity and supports long-term experience goals. Identify systemic experience patterns that should become platform capabilities.
+- **Thought leadership:** Represent GitLab as a recognized voice in the design industry through keynotes, publications, and community engagement. Shape industry conversations on topics relevant to GitLab's mission. Build GitLab's reputation as a destination for world-class design talent.
+- **Cross-stage collaboration:** Build strong partnerships with VPs and Directors across Product, Engineering, Brand, and other functions. Navigate complex organizational dynamics to drive alignment on experience-critical initiatives. Represent design in cross-functional forums.
+- **Mentoring:** Partner with design leadership on organizational strategy, team structure, and capability development. Mentor Principal and Staff designers, accelerating their growth and expanding their impact. Cultivate a healthy design culture that attracts and retains exceptional talent.
+- **Vision:** Anticipate market shifts and emerging user needs, translating foresight into strategic design initiatives. Identify and unite multiple problem areas across the stages and domains into coherent possibilities. Lead speculative design initiatives that inform long-term product strategy. Balance near-term execution needs with investment in future-focused design exploration.
+- **Brand integration:** Partner with Brand to identify opportunities where brand expression strengthens product experiences. Apply GitLab's brand identity within Northstar visions and product direction where it reinforces the user experience.
+- **Goal setting:** Partner with executives to define experience-level goals that drive company results. Ensure design initiatives are measurable and connected to business outcomes.
+
+#### Distinguished Requirements
+
+A Distinguished Product Designer is expected to meet the [base requirements](#base-requirements-for-all-roles) and execute their responsibilities while driving a culture of accountability across the organization and coaching others to achieve ambitious goals.
+
 ## Foundations Specialty
 
 In addition to embedding in [groups](/handbook/product/categories/#hierarchy) that focus on a specific product area, we also have a Foundations team that works on building a cohesive and consistent user experience across platform experiences like navigation, both visually and functionally. You'll be responsible for leading the direction of the experience design, visual style, and technical tooling of the GitLab product. You'll act as a centralized resource, helping to triage large-scale experience problems as the need arises.
@@ -186,21 +215,39 @@ Everything in the various levels of product designer roles, plus:
 
 ## Hiring Process
 
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/PJxw-O4POyU" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-
 Candidates for this position can expect the hiring process to follow the order below, although it can change depending on calendar availability. Please keep in mind that candidates can be declined from the position at any stage of the process. To learn more about someone who is conducting your interview, you can find their job title on our [team page](/handbook/company/team/).
 
-- Selected candidates will be invited to schedule a 30-minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with a member of our hiring team. In this call, we will discuss your experience, understand what you are looking for in a product design role, talk about your work and approach to product design, discuss your compensation expectations and reasons why you want to join GitLab, and answer any questions you have.
-- Next, if a candidate successfully passes the screening call, they will have two 1-hour interviews: One with a product designer and another with the hiring product design manager.
-  - During these interviews you'll be asked several situational questions to help us learn how you have responded or would respond in certain scenarios.
-  - You should be prepared to discuss your design and research process, details about how you collaborate, and how you approach your role.
-  - You'll also have an opportunity to talk through a [case study](/job-families/product/product-designer/#case-studies) in your portfolio. We'll look for you to walk through a project so we can understand your process, approach, and philosophy to design, the size and structure of the team you were a part of, the goals of the project, your low-fidelity design work, your high-fidelity design skills, how you approached research, how you synthesized research data to inform design decisions, what design standards and guidelines you worked within, and how you collaborated with a wider team. We are looking for you to give some real insight into a problem you solved, ideally in a project with similar challenges, goals, or context to the type of work you'll find in the [stage group](/handbook/product/categories/#devops-stages) you're interviewing for. Be prepared to discuss your project with your interviewer throughout your walk through. You can expect to spend about 30 minutes discussing your case study.
-  - Towards the end of each interview, you'll be given some time to ask questions.
-- If you successfully pass the previous interviews, you'll meet with a senior manager of product design for a 50-minute interview. This interview will focus on assessing your research, strategy, and design skills. The interviewer will want to understand how you have incorporated research into your work and get a feel for your understanding of the fundamentals of research and UX methodology. Be prepared to answer questions around the soft skills product designers need, and be prepared to talk to the interviewer about how you apply these skills in the real world.
-- The final interview will be with a product manager and engineering manager. They'll focus on your ability to collaborate with product and engineering teams and determine how well your skills align with the needs of a specific stage group.
-- Successful candidates will subsequently be made an offer through a video call or phone call.
+### Screening Call
+
+Selected candidates will be invited to schedule a 30-minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with a member of our hiring team. In this call, we will discuss your experience, understand what you are looking for in a product design role, talk about your work and approach to product design, discuss your compensation expectations and reasons why you want to join GitLab, and answer any questions you have.
+
+### Interview Process
+
+The interview panel will vary based on the role level and reporting structure:
+
+#### For roles reporting to a Product Design Manager or Senior Product Design Manager
+
+**Interview with a Product Designer (1 hour):** This interview focuses on your design experience, process, and approach. You'll be asked situational questions about how you've handled specific scenarios in your work. You should be prepared to discuss your design and research process, how you collaborate with others, and how you approach your role. You'll also walk through a [case study](/job-families/product/product-designer/#case-studies) from your portfolio for approximately 30 minutes. We'll want to understand your process, the size and structure of your team, the project goals, your low and high-fidelity design work, how you approached and synthesized research, what design standards you worked within, and how you collaborated. Choose a project that demonstrates how you solved a problem, ideally with similar challenges or context to the [stage group](/handbook/product/categories/#devops-stages) you're interviewing for. Be prepared to discuss your project throughout the walkthrough. You'll have time at the end to ask questions.
+
+**Interview with the Hiring Product Design Manager (1 hour):** This interview follows a similar format to the peer interview, with situational questions and discussion of your design process, collaboration style, and approach to your work. You may present the same case study or a different one. You'll also have the opportunity to ask questions about the role and team.
+
+**Interview with a Director of Product Design or Senior Director of Product Design (50 minutes):** This interview assesses your research, strategy, and design skills. The interviewer will want to understand how you've incorporated research into your work and your grasp of UX research fundamentals and methodology. Be prepared to discuss the soft skills product designers need and how you apply them in practice.
+
+**Interview with a Product Manager and Engineering Manager (1 hour):** This interview focuses on your ability to collaborate with product and engineering teams and evaluates how well your skills align with the needs of a specific stage group.
+
+### For Staff, Principal, and Distinguished roles reporting to the Senior Director of Product Design
+
+**Interview with a Staff+ Product Designer (1 hour):** This interview focuses on your design expertise, strategic thinking, and ability to work at a senior level. You should be prepared to discuss your case study and demonstrate how you approach complex design challenges. The interviewer will be evaluating your ability to drive design direction, mentor others, and balance user needs with business goals and technical constraints.
+
+**Interview with the Hiring Manager (1 hour):** This interview assesses your strategic design thinking, leadership capabilities, and alignment with team goals. The conversation will focus on how you drive design point of view, interact with peers and stakeholders, handle challenges, and what you've learned from your work.
+
+**Interview with Product Management and Engineering Leadership (1 hour):** This interview evaluates your ability to partner with and influence senior product and engineering leaders across the organization.
+
+**Interview with the Chief Design Officer (50 minutes):** This conversation focuses on your vision for design, strategic thinking at the organizational level, and how you can contribute to GitLab's design excellence.
+
+### Offer
+
+Successful candidates will subsequently be made an offer through a video call or phone call.
 
 ### Preparing for your interviews
 

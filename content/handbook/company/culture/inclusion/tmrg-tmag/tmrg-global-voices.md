@@ -22,7 +22,7 @@ The Global Voices TMRG has determined the three main objectives to generate impa
 
 ## Executive Sponsors
 
-[Sabrina Farmer](https://gitlab.com/sabrinafarmer), CTO.
+TBC
 
 ## Current Goals
 

@@ -38,7 +38,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 - 100% premium coverage for Dependents
   - Spouse/ Domestic Partner
   - 4 dependent children, up to 25 years of age
-  - 2 dependent parents / In-law up to the age of 80yrs
+  - 2 dependent parents / In-law up to the age of 80yrs (Cross combination not allowed for parents.)
 
 </details>
 
@@ -59,9 +59,11 @@ Team members and their dependents are covered through GitLab’s Group Health In
 <summary>How to Enroll/Access</summary>
 
 1. Team members will be prompted to fill out a benefit onboarding form on their first day
-2. Membership details arrives within 3 weeks of start date
+2. Total Rewards will send these details by the 5th of each month. Membership details arrives within 3 weeks of this date.
+        Example: Team Member starts on January 10, enrollment details will be sent on February 5th, membership details arrive by end of February
+        Example 2: Team Member starts on March 4, enrollment details will be sent on March 5th, membership details will arrive by end of March
 3. If team members need access to coverage prior to receiving membership details, please contact Vijay Gupta: Vijay.Gupta@wtwco.com
-4. To add or remove dependents during life events (marriage, birth, death), complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd_q5OFt2kvhV4SvR8aghgGdpG_WzhEf8Jdb81I1PYnlRzSMA/viewform?usp=sharing&ouid=115600862362829120699). You must request to enter the plan within 30 days of the event.
+4. To add or remove dependents during life events (marriage, birth, death), complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd_q5OFt2kvhV4SvR8aghgGdpG_WzhEf8Jdb81I1PYnlRzSMA/viewform?usp=sharing&ouid=115600862362829120699). You must submit your request within 15 days of the life event to ensure the People Team can process your enrollment within the plan's 30-day policy window. Requests submitted after 15 days may not be processed in time, and you'll need to wait until the November open enrollment period to make changes.
 
 </details>
 
@@ -74,7 +76,7 @@ Team members and their dependents are covered through GitLab’s Group Health In
 
 #### Annual Health Check Ups
 
-GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care.
+GitLab provides all GitLab India team members with an annual Health Screening (Premium Scan) through Connect and Heal. This comprehensive screening helps you stay on top of your health with preventive care. See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
 
 <details markdown="1">
 
@@ -94,6 +96,8 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 4. Booking confirmation within 48 hours, post health check reports available inapp under order summary
 5. See full instructions on slides 31-35 of the [India Benefit Deck](https://drive.google.com/file/d/1sqHJEL28ZFwDYq3Y5B5TIqTLIGkf7Z8Z/view)
 
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
+
 </details>
 
 <details markdown="1">
@@ -103,6 +107,8 @@ GitLab provides all GitLab India team members with an annual Health Screening (P
 - Pranav Ramakanthan: `pranav.ramakanthan@connectandheal.com`
 - Dr Mansi Pandit:  `mansi.pandit@connectandheal.com`
 - Escalations: Vijay Gupta - `Vijay.Gupta@wtwco.com`
+
+See the [Connect and Heal Handbook](https://drive.google.com/file/d/11cQaIjfByusKfPI2f0o6JhUF3Z4QgAzU/view?usp=sharing) for more details. 
 
 </details>
 
@@ -210,6 +216,10 @@ Please refer to the [Internal handbook Payroll Page](https://internal.gitlab.com
 - Team members can access their payslips through OKTA.
 - Leavers can access their payslips through their personal email address for a period of 90 days.
 
+#### Compensation Structure Details
+
+Your compensation structure consists of Basic Salary, Leave Travel Allowance, House Rent Allowance, and Conveyance Allowance. For those under the old tax regime, please see the [Tax-Savings Details Document](https://docs.google.com/document/d/1Vg2vT4cMZze0nLa-asyoQxb1AYHM2aZcPBoGrbTH-gY/edit?tab=t.0) on how to avail the LTA, HRA, and conveyance allowance pieces. 
+
 ### Working hours
 
 Normal working hours are on a full-time basis, and the work hours can be flexible based on the Company’s requirements.
@@ -222,9 +232,9 @@ _Team members must enter all scheduled time off at least 30 days prior to the st
 
 #### Statutory Leave Entitlement
 
-<details markdown="1">
+**Annual Leave**: Team members are entitled to 18 days of Earned Leave per year. Team members accrue 1.5 days (or 12 hours) per month.
 
-Team members are entitled to 18 days of Earned Leave for every twelve months of service after completion of one year in continuous service.
+<details markdown="1">
 
 <summary>Maternity Leave</summary>
 
@@ -266,6 +276,15 @@ To initiate your parental leave, submit your time off by selecting Parental Leav
 </details>
 
 <details markdown="1">
+
+<summary>India Sick and Casual Leave</summary>
+
+- **India Sick Leave**: 12 days annually. The time can be taken intermittently or continuously and will be applied concurrently with [GitLab's Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time) policy.
+- **India Casual Leave**: 3 days annually. The time can be taken intermittently or continuously.
+
+You can request either of these leaves by selecting it from the Leaves or Intermittent Leaves drop-down in Workday. The request will route to the Absence Management team for review, and we will follow-up with you with more details.
+
+</details>
 
 <summary>Other Leave Policies</summary>
 

@@ -205,7 +205,7 @@ There is no specific limit on the number of seats that Core Team members can req
 
 ### JetBrains license
 
-To support their code contributions to GitLab, Core Team members can [request a JetBrains license for development purposes](/handbook/tools-and-tips/other-apps/#jetbrains).
+To support their code contributions to GitLab, Core Team members can [request a JetBrains license for development purposes](/handbook/tools-and-tips/editors-and-ides/jetbrains-ides/).
 
 > Disclaimer: Due to applicable trade control law, reimbursement cannot be provided to the following countries: Cuba, Iran, North Korea, Syria, Ukraine, Russia, and Belarus. This list is subject to change without notice.
 
@@ -213,10 +213,10 @@ To support their code contributions to GitLab, Core Team members can [request a 
 
 - Raise a request in the `#core` team slack channel.
 - Once approved, purchase the relevant license.
-- Email `ap@gitlab.com` cc `nveenhof@gitlab.com` and `rnalen@gitlab.com` including:
+- Email `ap@gitlab.com` cc `nveenhof@gitlab.com` including:
   - A copy of your receipt.
   - Your international bank details for reimbursement.
-  - @nick_vh and @rnalen should reply with their approval.
+  - @nick_vh should reply with their approval.
   - AP will proceed with the reimbursement process.
 
 ### Sponsored access to GitLab events

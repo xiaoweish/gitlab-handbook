@@ -24,6 +24,7 @@ description: "Contributor Success Team"
 | **A Contributor's User Journey** | [User Journey](/handbook/marketing/developer-relations/contributor-success/user-journey) |
 | **Community pairing sessions** | [Community pairing sessions](/handbook/marketing/developer-relations/contributor-success/community-pairing-sessions) |
 | **Innovation Pitch Competition** | [Innovation Pitch Competition](/handbook/marketing/developer-relations/contributor-success/innovation-pitch-competition) |
+| **Showcase Your Contributions** | [Showcase Your Contributions](/handbook/marketing/developer-relations/contributor-success/showcase-your-contributions) |
 
 ---
 

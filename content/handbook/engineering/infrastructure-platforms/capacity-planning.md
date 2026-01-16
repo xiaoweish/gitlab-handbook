@@ -27,7 +27,7 @@ GitLab's Capacity Planning strategy is based on the following technologies:
 graph TD
     A[Saturation Monitoring Configuration] -->|pushed| B[Prometheus]
     B --> C[Mimir]
-    B --> |alerts for imminent saturation|D[Pager Duty]
+    B --> |alerts for imminent saturation|D[incident.io]
     C --> |historical saturation data|E[Tamland]
     E --> |generates|F[Tamland Report]
     E --> G[Capacity Planning Issue Tracker]

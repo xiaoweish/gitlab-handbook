@@ -22,7 +22,6 @@ Support Pod for focus on all the aspects of Upgrading GitLab.
 - {{< member-by-name "Justin Farmiloe" >}} (`@jfarmiloe`)
 - {{< member-by-name `Amaury "Mau" Yacksmith` >}} (`@myacksmith`)
 - {{< member-by-name "Wade Jenkins" >}} (`@wwjenkins`)
-- {{< member-by-name "Manuel Grabowski" >}} (`@manuelgrabowski`)
 - {{< member-by-name "Olivier Némoz Saint-Dizier" >}} (`@onemoz`)
 
 ## Collaboration channels

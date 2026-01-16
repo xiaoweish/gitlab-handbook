@@ -138,10 +138,13 @@ Use the following searches to track completed style-related issues:
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
-To learn more about translation and internationalization at GitLab, visit the Import and Integrate direction page and Manage stage Category Direction page on [Internationalization](https://about.gitlab.com/direction/foundations/import_and_integrate/internationalization/).
-For a step-by-step guide to translation contributions, read [Translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
+To learn more about translation and internationalization at GitLab, see
+[internationalization](/handbook/marketing/localization/category_internationalization/).
+For a step-by-step guide to translation contributions, see [translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
 
-The [docs.gitlab.com](https://docs.gitlab.com/) site is not included in the community efforts to internationalize GitLab. Discussion on translating documentation into other languages is included in [this issue](https://gitlab.com/gitlab-org/gitlab/-/issues/15471#note_214823504).
+The [docs.gitlab.com](https://docs.gitlab.com/) site is available in English and Japanese.
+To learn more about the localization process, see
+[product documentation localization](/handbook/marketing/localization/tech_docs_localization/).
 
 ## Assignments
 
@@ -317,10 +320,10 @@ The Technical Writing team gets assistance with the `docs-gitlab-com` project fr
 
 The technical writing team tracks documentation performance across three key areas: satisfaction, findability, and usefulness. We use a combination of metrics, including user surveys, Google Analytics, user feedback, content audits, and site availability.
 
-We track statistics in the five primary projects: GitLab, Omnibus, Charts, Operator, and Runner:
+We track statistics in the six primary projects: GitLab, Omnibus, Charts, Operator, Runner, and CLI:
 
-- There are over 2,700 documentation pages and 3,800,00 words in the documentation projects.
-- Since May 2020, the page count has increased by over 132%, and the word count by over 220%.
+- There are over 3,800 documentation pages and 4,800,00 words in the documentation projects.
+- Since May 2020, the page count has increased by over 229%, and the word count by over 249%.
 - The majority of pages (over 30%) and words (over 30%) are in the **Use GitLab** section of the left navigation.
 
 GitLab team members can view additional documentation metrics on the [doc metrics page](https://internal.gitlab.com/handbook/product/ux/technical-writing/metrics-kpis/)
@@ -391,11 +394,13 @@ that need to be regularly completed:
 
 | Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
-| 19.1| June 2026 | TBD | TBD | {{< member-by-name "Uma Chandran" >}} |
-| 19.0| May 2026 | TBD | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
+| 19.3| August 2026 | TBD | TBD | {{< member-by-name "Fiona Neill" >}} | 
+| 19.2| July 2026 | TBD | {{< member-by-name "Fiona Neill" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
+| 19.1| June 2026 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
+| 19.0| May 2026 | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
 | 18.11| April 2026 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
 | 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
-| 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
+| 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Evan Read" >}} |
 | 18.8 | January 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Marcel Amirault" >}} |
 | 18.7 | December 2025 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Marcel Amirault" >}} | {{< member-by-name "Ashraf Khamis" >}} |
 | 18.6 | November 2025 | {{< member-by-name "Marcel Amirault" >}} | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} |

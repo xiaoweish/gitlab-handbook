@@ -20,16 +20,7 @@ The competitive intelligence team brings timely and insightful analysis of compe
 - We use strategic information to proactively inform senior leadership across the company to help guide company strategy, and to ensure GitLab is a market and thought leader as the DevSecOps platform of choice
 - We take timely information from the market and use it to guide our assessment of how GitLab should act, react and consider our competitors
 
-## Comparison Assets - Externally-facing
-
-All our comparison assets - pages that compare other vendor products with GitLab are found in the **[DevOps Tools Landscape page](https://about.gitlab.com/why-gitlab/)** and the **[DevOps Maturity Comparison chart](https://about.gitlab.com/why-gitlab/)**
-
-These assets have two different purposes:
-
-- The DevOps Tools Landscape visualizes how we consider ourselves in each stage, ranking GitLab compared to the Best In Class competitors for each stage.
-- The DevOps Maturity Comparison Chart visualizes how we compare on a category level to each of the Best In Class competitors in each stage.
-
-## Comparison Assets - Internal Competitive Assets
+## Comparison Assets
 
 ### Crayon
 
@@ -114,7 +105,7 @@ In order to mitigate the risk associated with Win/Loss communications, the follo
 
 At GitLab, anyone can contribute to the Competitive Intelligence process.   We strive to meet the following goals.
 
-1. **Fair**:  For any CI process to be credible it has to be fair.  That's a reason why we use the **[DevOps Category Maturity](https://about.gitlab.com/direction/#maturity)** as a guideline for our comparisons.  This ensures that there's common basis of understanding of each stage in the end to end DevOps lifecycle and it is not a cherry picket set of criteria just to make a vendor look good or bad.
+1. **Fair**:  For any CI process to be credible it has to be fair.
 2. **Accurate**: We strive to be as accurate as possible by taking input from websites, product documentation, demo videos, trails where allowed, information from customers, and even competitors.  For example, recently a Product Manager from a competitor reached out to us about a correction to the analysis, which we quickly made.
 3. **Easily consumable**:  We make the information easily consumable by making it available on the website.
 

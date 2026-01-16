@@ -88,3 +88,7 @@ On occasion we hold virtual team days or meetings to take a break and participat
 - [Growth opportunities](https://gitlab.com/gitlab-org/growth/product/-/issues)
 - [Growth meetings and agendas](https://drive.google.com/drive/search?q=type:document%20title:%22Growth%20Weekly%22) (GitLab internal)
 - [GitLab values](/handbook/values/)
+
+## CustomersDot Trials Collaboration
+
+For information about collaborating with the Fulfillment/Provision team on CustomersDot trials work, see our [CustomersDot Trials Collaboration Framework](customersdot-collaboration.md). This framework defines when Growth contributes independently versus when to engage the Provision team, along with escalation paths for priority conflicts.

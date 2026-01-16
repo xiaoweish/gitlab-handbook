@@ -279,14 +279,14 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR-004: One VPC per Cell, with Private Service Connect for internal communication between Cells](decisions/004_vpc_subnet_design.md)
 - [ADR-005: Cells use Flexible Reference Architectures](decisions/005_flexible_reference_architectures.md)
 - [ADR-006: Use Geo for Disaster Recovery](decisions/006_disaster_recovery_geo.md)
-- [ADR-007: Cells 1.0 for internal customers only](decisions/007_internal_customers.md)
+- [ADR-007: Cells 1.0 for internal customers only (obsolete)](decisions/007_internal_customers.md)
 - [ADR-008: Cluster wide unique database sequences](decisions/008_database_sequences.md)
 - [ADR-009: Initial Cell Sizes](decisions/009_cell_initial_sizing.md)
 - [ADR-010: HTTP Router uses static rules and HTTP-based caching mechanism](decisions/010_http_router_rules_and_cache.md)
 - [ADR-011: Cell Specific Configuration](decisions/011_cell_specific_configuration.md)
 - [ADR-012: Cell Unique Identifier](decisions/012_cell_unique_identifier.md)
 - [ADR 013: Use the same Cell ID for restoring a Cell from backup](decisions/013_cell_restore_from_backup.md)
-- [ADR 014: No clusterwide syncing in Cells 1.0](decisions/014_clusterwide_syncing_in_cells_1_0.md)
+- [ADR 014: No clusterwide syncing for Protocells](decisions/014_clusterwide_syncing_in_cells_1_0.md)
 - [ADR 015: Cloud Spanner Region Configuration for Topology Service](decisions/015_spanner_multiregional.md)
 - [ADR 016: Cross Cloud Dependencies](decisions/016_cross_cloud_dependecies.md)
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
@@ -295,6 +295,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 020: Cloud spanner backup strategy selection for Topology Service](decisions/020_spanner_backup_strategy.md)
 - [ADR 021: Topology Service Claims In Database Transactions](decisions/021_claims_in_database_transaction.md)
 - [ADR 022: Ring definition for Protocells](decisions/022_ring_definition_for_protocells.md)
+- [ADR 023: Database Configuration for Cells](decisions/023_database_configuration.md)
 
 ## Links
 

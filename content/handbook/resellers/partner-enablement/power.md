@@ -11,6 +11,8 @@ For new partners, the intended usage is to go from top to bottom, following the 
 
 Resources that every GitLab partner should be familiar with.
 
+**Finding what you need**: to search some of the websites below faster, you can potentially make use of [LLM system prompts](/handbook/resellers/partner-enablement/llm-system-prompts).
+
 * [**Official website**](https://about.gitlab.com/)
 
   The public-facing website of GitLab. A lot of useful, non-technical information.
@@ -125,6 +127,10 @@ GitLab is a complex product in the highly competitive market of development tool
 
   There’s also a shorter, more concise [summary version](https://partners.gitlab.com/prm/api/objects/v1/asset/696818/_view) too that you can use to quickly refresh your memory.
   Due to their sensitive nature, these documents are not downloadable and only available for viewing on the Partner Portal.
+
+* [**Proof of Value (POV)**](/handbook/solutions-architects/tools-and-resources/pov/)
+
+  A collection of resources for conducting POVs. These are the same ones GitLab's own Solution Architects use in their day-to-day jobs. If some links lead you to a login screen, reach out to your [Ecosystem Solutions Architect](/job-families/sales/solutions-architect/#ecosystem-solutions-architect) for access.
 
 * [**The DevSecOps Story: Official Customer Deck**](https://partners.gitlab.com/px/-/gitlab-platform-overview)
 

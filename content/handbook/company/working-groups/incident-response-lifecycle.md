@@ -49,7 +49,7 @@ description: "The Incident Response Lifecyle working group is intended to docume
    - [GitLab SIRT On-Call Guide](/handbook/security/security-operations/secops-oncall/)
 1. [On-call](/handbook/engineering/on-call/)
 1. Reliability
-   - [Incident Management](/handbook/engineering/infrastructure/incident-management/)
+   - [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 1. Support
    - [How to Perform CMOC Duties](/handbook/support/workflows/cmoc_workflows/)
    - [Contacting Customers](/handbook/support/internal-support/#contacting-users-about-gitlab-incidents-or-changes)

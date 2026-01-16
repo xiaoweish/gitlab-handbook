@@ -38,8 +38,8 @@ Self Managed (SM) and Dedicated will only have a single Organization for now.
 With a single Organization the Organization experience is a transparent one and
 their experience will remain the same as today.
 
-The Admins within SM and Dedicated will also be the Organization Owners of the
-Default Organization, though both the Organization Owner role and the Default
+The Admins within SM and Dedicated will also be the Organization Owners of this
+single Organization, though both the Organization Owner role and the 
 Organization will remain transparent to customers.
 
 ### How this affects GitLab.com

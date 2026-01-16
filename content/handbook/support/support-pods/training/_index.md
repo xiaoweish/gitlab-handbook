@@ -18,7 +18,6 @@ Ensure Support training modules and up-to-date, and meeting the needs of Support
 
 - Co-lead: {{< member-by-name "Matthew Badeau" >}} (`@mbadeau`)
 - Co-lead: {{< member-by-name "John Gaughan" >}} (`@jgaughan`)
-- {{< member-by-name "Manuel Grabowski" >}} (`@manuelgrabowski`)
 - {{< member-by-name "Cleveland Bledsoe Jr" >}} (`@cleveland`)
 - {{< member-by-name "Jackson Bigelow" >}} (`@jbigelow`)
 - {{< member-by-name "Michael Gibson" >}} (`@mgibsongl`)

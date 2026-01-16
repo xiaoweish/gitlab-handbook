@@ -11,7 +11,7 @@ Team members that live in these countries can be serviced via the IT Laptop Orde
 North America, most of the EU, the UK, Thailand, Japan, Philippines, Singapore, Australia, New Zealand, India, Israel, Costa Rica, South Korea.
 
 We are adding supported countries as we expand our vendor relationships globally.
-We currently cannot procure laptops for Brazil, Chile, Armenia, or Ukraine.
+We currently cannot procure laptops for Brazil, Chile, Kenya, Armenia, or Ukraine.
 
 If a team member's country is not listed above or for any general laptop procurement questions please contact laptops@gitlab.com or your Candidate Experience Specialist to discuss alternate options.
 If the team member requires financial assistance to purchase the hardware, the Company can advance the funds to help facilitate the purchase (see Exception Processes below).

@@ -63,7 +63,7 @@ Note: Setting the `gitlab_canary` cookie to `false` can help avoid targeting Can
 
 - Runs smoke E2E test suite at each deployment
 
-**Access:** 
+**Access:**
 
 You may already have an account since Production accounts are automatically brought to Staging. Create an access request in the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) and assign to your manager for approval.
 
@@ -95,7 +95,7 @@ You may already have an account since Production accounts are automatically brou
 
 No tests are running at deploy time.
 
-**Access:** 
+**Access:**
 
 Go to staging-ref.gitlab.com and use your GitLab Google account. For Admin access, Sign in with Admin credentials from 1Password Engineering vault, then promote your user in Admin Area. To access SSH/Rails console request access to `gitlab-staging-ref` project via `#staging-ref` Slack channel or through the [access-request project](https://gitlab.com/gitlab-com/team-member-epics/access-requests).
 
@@ -171,7 +171,7 @@ Your GitLab account.
 |------|--------|----------|-----|-----------|---------|--------|
 | Permanent | Active | GitLab.com | [dev.gitlab.org](https://dev.gitlab.org) | Infrastructure Team | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | Production and build team |
 
-**Purpose:** Tools for GitLab.com infrastructure. Critical infrastructure hosting builds and repositories needed when GitLab.com is offline. 
+**Purpose:** Tools for GitLab.com infrastructure. Critical infrastructure hosting builds and repositories needed when GitLab.com is offline.
 
 **Key Features:**
 
@@ -265,27 +265,11 @@ Your GitLab account.
 
 - Automated E2E smoke testing after deployments (blocking step in stable branch pipeline on Helm deployments)
 
----
+**Access:**
 
-### Review Apps
+You can login to the web interface using your Google account.
 
-| Type | Status | Platform | URL | Owner/DRI | Project | Cells | Access |
-|------|--------|----------|-----|-----------|---------|-------|--------|
-| Ephemeral | N/A | GitLab.com | N/A (per MR) | Development Teams | [Infrastructure Environments](/handbook/engineering/infrastructure-platforms/environments/) | Not Enabled | Auto-created per MR |
-
-**Purpose:** Per-MR testing environments
-
-Ephemeral app environments created dynamically for each branch push, automatically deleted when branch is deleted.
-
-**Key Features:**
-
-- Automatically provisioned on every commit to a new branch
-- Single container with limited access
-- Fixture database
-- Available to review app owner
-- Deleted automatically when branch is deleted
-
-[More details about Review Apps](/handbook/engineering/infrastructure-platforms/environments/#review-apps)
+For gaining admin access, access to the Rails Console or Kubernetes infrastructure follow the [instructions in the runbook](https://gitlab.com/gitlab-org/release/docs/-/blob/master/runbooks/release-environment/get/connect-to-instance.md#connect-to-a-release-environment-instance).
 
 ---
 
@@ -359,7 +343,7 @@ Tests compliance requirements for U.S. Federal agencies and regulated industries
 - Uses [RAT](https://gitlab.com/gitlab-org/distribution/reference-architecture-tester) for environment provision
 - Nightly FIPS Omnibus package builds
 
-**Automated Testing:** 
+**Automated Testing:**
 
 - Non-blocking, runs on nightly builds or manual EE pipeline triggers
 - Any scheduled FIPS E2E pipelines results available at `#e2e-run-fips`

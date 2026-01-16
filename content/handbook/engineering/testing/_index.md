@@ -130,11 +130,16 @@ our established request process:
 #### Documentation and Guides
 
 - [GitLab Testing Guide](https://docs.gitlab.com/development/testing_guide) - Guidelines for automated testing in the GitLab project
-- [Testing Levels, Tooling, and Strategy](https://docs.gitlab.com/development/testing_guide/testing_levels/) -
-  Detailed technical implementation guide
+- [Testing Levels, Tooling, and Strategy](https://docs.gitlab.com/development/testing_guide/testing_levels/) - Detailed technical implementation guide
 - [Testing Best Practices](https://docs.gitlab.com/development/testing_guide/best_practices/) - Everything you should know about how to write good tests in the GitLab project
-- [Code Review Guidelines](../../engineering/workflow/code-review/) - Mandatory review process for all merge requests
+- [Code Review Guidelines](../../engineering/workflow/code-review.md) - Mandatory review process for all merge requests
+
+#### Test Health and Pipeline Stability
+
+- [Flaky Tests](flaky-tests/_index.md) - Automated detection and reporting
+  - [Automated Reporting for the most flaky tests](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) - Weekly assignments for high-impact flaky tests
 - [Product Engineer guide to E2E test failure issues](guide-to-e2e-test-failure-issues.md)
+- [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical debugging reference for GitLab contributors
 - [🪄 Debug MR Test Failures with Duo](using-duo-to-debug-test-failures-in-mrs.md) - Use Duo to quickly diagnose and fix test failures in your MR
 
 #### 📹 GitLab End-to-End Testing Overview (Video)

@@ -337,6 +337,20 @@ authentication mechanism is discussed.
 
 ![Workflow Auth](/images/engineering/architecture/design-documents/duo_workflow/diagrams/duo_workflow_auth.png)
 
+#### Token Types and Time-To-Live (TTL)
+
+Duo Workflow uses two primary token types for authentication:
+
+1. **GitLab OAuth token** (2 hour TTL) - Used for authenticating requests from the Workflow service to GitLab Rails API. This token grants access to read and write workflow data, create checkpoints, and perform other GitLab API operations. The 2-hour TTL ensures tokens are rotated regularly while providing sufficient time for long-running workflows.
+
+2. **Cloud Connector JWT** (1 hour TTL) - Used for authenticating connections from the Workflow executor to the Duo Workflow Service via gRPC. This JWT is user-scoped and cryptographically signed. The 1-hour TTL provides a shorter expiration window for service-to-service communication, reducing the attack surface if a token is leaked. This token only grants access to the LLM API through the Workflow service and does not provide access to user or project data.
+
+**Security considerations:**
+
+- The short TTLs (1-2 hours) significantly reduce the attack window if tokens are leaked
+- The Cloud Connector JWT's limited scope (LLM API access only) minimizes potential data exposure
+- OAuth tokens can be revoked if needed, providing additional security control
+
 #### Local Workflow executor -> Workflow service
 
 When a workflow starts, the Workflow executor must connect to the

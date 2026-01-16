@@ -5,7 +5,7 @@ description: Find answers to your questions about GitLab's compensation framewor
 
 ## Job Architecture Project Update
 
-GitLab is currently undergoing a Job Architecture project to modernize our compensation framework. As part of this initiative, the compensation calculator was retired on May 30, 2025. All handbook information related to compensation is subject to change when the new framework is implemented in the August/September timeframe.
+GitLab is currently undergoing a Job Architecture project to modernize our compensation framework. As part of this initiative, the compensation calculator was retired on May 30, 2025. All handbook information related to compensation is subject to change when the new framework is implemented in the March 2026 timeframe.
 
 ### What's Changing
 

@@ -30,7 +30,8 @@ Program e-mails:
 
 1. [opensource@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/opensource): GitLab for Open Source Program
 1. [education@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/education): GitLab for Education Program
-1. [contributors@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/contributors): Used for the Co-create and Notable Contributor programs (this is a shared inbox for all contributors' requests).
+1. [contributors@gitlab.com](https://groups.google.com/a/gitlab.com/forum/#!forum/contributors): Used for the Co-create and Notable Contributor programs (this is a shared inbox for all contributors' requests)
+1. [strategy-programs@gitlab.com](https://groups.google.com/a/gitlab.com/g/strategy-programs): Used for direct communication with the team (internal/external)
 
 #### Outreach campaigns
 
@@ -107,8 +108,8 @@ We use this process for:
 ## Contributor Success requests
 
 The Strategy Programs team requests specific tasks from the wider Contributor Success team.
-Open a new issue in the [Contributor Success team-task project](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues),
-which will ping the Contributor Success team to triage.
+Apply the `~"strategy-engineering-request"` label to a new or existing issue within the `gitlab-org` group and ping `@gitlab-org/developer-relations/contributor-success` to notify the Contributor Success team.
+The Contributor Success team monitor the requests in the [Contributor Success Attention Required](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/work_items/960) issue.
 
 ## License grants
 

@@ -42,6 +42,12 @@ The current headcount number will be updated each quarter following our quarterl
 
 These awards and lists recognize GitLab's unique culture and help us spread the word about why this is such a great place to work. Here are the latest:
 
+<details><summary>2026</summary>
+
+- [Best Remote Places to Work, Builtin, 2026](https://builtin.com/awards/remote/current/best-places-to-work)
+
+</details>
+
 <details><summary>2025</summary>
 
 - [Best Workplaces in Technology, Large, Fortune, 2025](https://www.greatplacetowork.com/best-workplaces/technology/2025?mkt_tok=NTIwLUFPTy05ODIAAAGc2A0jAuYcVMT7S0eSQFGmV2QovNef0zfWT7ulCiXZoN37OCTJqSvO0xvVlJuuz3bgw-eOP1FQLoASJB5NiJWQEbv2TJ5gBHlF0VVsMRQuEhm-U-0)
@@ -119,6 +125,7 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Articles/Blogs/Features | Category |
 | ------ | ------ |
+| [What It's Like to Build a Career at GitLab in a Fast-Changing DevSecOps World](https://builtin.com/articles/what-its-build-career-gitlab-fast-changing-devsecops-world) | Culture / Sales |
 | [How the Creation of GitLab’s AI-Native Platform Reflects an Innovative and Collaborative Company Culture](https://builtin.com/articles/how-creation-gitlabs-ai-native-platform-reflects-innovative-and-collaborative-company-culture) | Culture / Product Management |
 | [How a Culture of Learning Unlocks Innovation on These Engineering Teams](https://builtin.com/articles/how-culture-learning-unlocks-innovation-these-engineering-teams#GitLab) | Culture / Engineering |
 | [At GitLab, ‘You’re Not Just Another Number’](https://builtin.com/articles/gitlab-youre-not-just-another-number) | Culture / Sales |

@@ -17,39 +17,17 @@ Tier 3 risks or observations identified at the information system or business pr
 
 | Role | Responsibility  |
 | ---- | ------ |
-| Observation Manager | Responsible for being the observation DRI through the observation lifecycle including verifying and fine tuning recommended remediation plans in order to meet legal and regulatory requirements. |
+| Finding Coordinator | Responsible for being the observation DRI through the observation lifecycle including verifying and fine tuning recommended remediation plans in order to meet legal and regulatory requirements. |
 | Remediation Owner | Validates observation, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined [remediation SLA's](/handbook/security/security-assurance/observation-management-procedure/#remediation-sla). |
 | Managers to Executive Leadership | Responsible for escalation as necessary and resource allocation for remediation activity. |
 
 ## Procedure
 
-### Lifecycle Overview
+Observations are one risk source within the broader Unified Risk Management (USRM) procedure. For a comprehensive overview of the program structure and workflow, refer to the [USRM handbook page](/handbook/security/security-observations-risk-management/#procedure). This page focuses on the unique aspects of observations and how they may deviate from the standard procedure.
 
-```mermaid
-graph TD;
-  A[Identified] --> B[Validated];
-  B --> C[In Progress];
-  B --> D[Stalled];
-  B --> G[Blocked];
-  C --> E[Remediated];
-  E --> F[Remediation Accepted];
-  B --> H[Risk Accepted];
-```
+### Unified Risk Management (USRM) Workflow Labels
 
-### Observation Workflow Labels
-
-These workflow labels indicate the observation issue within the lifecycle.
-
-| Label | Description |
-| ------ | ------ |
-| Observation Workflow:: Identified | Initial review to determine validity of observation     |
-| Observation Workflow:: Validated| Remediation owner has been assigned, but remediation has not started |
-| Observation Workflow:: In Progress| Remediation owner has been assigned and remediation is underway |
-| Observation Workflow:: Remediated| Remediation owner indicates the [remediation step](/handbook/security/security-assurance/observation-management-procedure/#observation-remediation) is complete|
-| Observation Workflow:: Remediation Accepted| Indicated that the observation manager has reviewed remediation and agrees the issue is closed|
-|Observation Workflow:: Risk Accepted| Observations that no remediation action will be taken and have been risk accepted by the remediation owner. Please tag `@madlake` in these issues.|
-| Observation Workflow:: Blocked| Indicated that the observation is blocked - please indicate why in a comment|
-| Observation Workflow:: Stalled| Indicated that remediation is stalled|
+Please refer to the [USRM handbook page for workflow and required labels](/handbook/security/security-observations-risk-management/#required-labels).
 
 ### Observation Category Labels
 
@@ -62,7 +40,7 @@ Labels in this set are used to categorize issues for metrics and reporting and c
 | RiskRating:: High| Risk rating for security compliance observations - High|
 | RiskRating:: Moderate| Risk rating for security compliance observations - Moderate|
 | RiskRating::Low | Risk rating for security compliance observations - Low|
-| ObservationManager::*** | GitLab team member managing the observation through the [observation phases](/handbook/security/security-assurance/observation-management-procedure/#lifecycle-overview). |
+| Finding Coordinator::*** | GitLab team member managing the observation through the lifecycle. |
 | Blocked:: Awaiting Remediation Owner Input    | This flag indicates the observation manager is waiting for a response from the remediation owner.   |
 | Blocked:: Awaiting Observation Manager Input  | This flags the issue for the observation manager on the SecAssurance team                                                                                       |
 | Blocked:: New tool implementation in progress | This flags the issue for pending completion of the new tool                                                                                                     |
@@ -83,19 +61,6 @@ Observations can be identified through the following channels:
 1. Gap assessment activities
 1. Ad-hoc issues
 
-### Assigning Observations
-
-The observation identifier is responsible for opening an observation in the GitLab Observation Project. The observation identifier fills out all necessary observation information, remediation recommendations and submits the observation to the Remediation Owner for validation. The Observation Manager is responsible for managing the observation through the observation lifecycle. This includes linking the observation to the associated control in GAS, validating the observation with the Remediation Owner, tracking all remediation progress and updating the GitLab issue with current information and status updates. Each observation has both a GitLab Issue (for Remediation Owners) and a GAS record (for Observation Managers). Each observation will be assigned a [risk rating](#risk-ratings), which should drive the priority of remediation.
-
-### Drafting Observation Description Guidance
-
-The Observation description should include the who, what, when, where, why, and how related to the observation. As a review step, if you knew nothing about this observation could you understand the finding, how it was identified, and the effect it has on objectives? Consider leveraging the 4C's model:
-
-1. Condition - current state
-1. Criteria - desired state based on policy, requirement, control, regulation, etc.
-1. Cause - root cause of the observation
-1. Consequence - actual or potential effect on objectives/assets
-
 ### Risk Ratings
 
 Tier 3 information system risk ratings are based on the formula below.
@@ -111,7 +76,7 @@ At GitLab, observations will be rated based on the likelihood the observation ha
 | **4** | **Persistent/Systemic:** The control has recurring observations across multiple years OR the observation stems from a fundamental design flaw in the control. |
 | **3** | **Frequent:** The control has generated multiple observations within the current assessment period (12 months). |
 | **2** | **Occasional:** Inadequate management oversight led to this observation, with potential for recurrence. This is the only observation for this control in the current assessment period.  |
-| **1** |  **Rare:** Isolated incident due to atypical circumstances. Unlikely to recur once addressed. |
+| **1** | **Rare:** Isolated incident due to atypical circumstances. Unlikely to recur once addressed. |
 
 #### Determine the impact of the observation
 
@@ -137,9 +102,9 @@ Once the likelihood and impact scores are determined, the following table can be
 
 ### Observation Remediation
 
-Once all remediation activities have been completed, the Remediation Owner is responsible for tagging the Observation Manager in the observation issue. If there is no Observation Manager assigned, tag `@gitlab-com/gl-security/security-assurance/security-compliance` in the observation issue.
+Once all remediation activities have been completed, the Remediation Owner is responsible for tagging the Finding Coordinator in the observation issue. If there is no Finding Coordinator assigned, tag `@gitlab-com/gl-security/security-assurance/security-compliance` in the observation issue.
 
-It is the responsibility of the Observation Manager to track the milestones, work progress and validation of the remediation activity. The Observation Manager will then validate the remediation activity for completeness, re-test the observation (as applicable) and close the observation issue. If re-testing does not result in a fully effective conclusion, the observation description and remediation recommendations may be updated to reflect the new findings and required remediation tasks.
+It is the responsibility of the Finding Coordinator to track the milestones, work progress and validation of the remediation activity. The Finding Coordinator will then validate the remediation activity for completeness, re-test the observation (as applicable) and close the observation issue. If re-testing does not result in a fully effective conclusion, the observation description and remediation recommendations may be updated to reflect the new findings and required remediation tasks.
 
 ### Remediation SLA
 
@@ -240,6 +205,7 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 
 - [GCF Control Lifecycle](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/)
 - [Observation Management Project](https://gitlab.com/gitlab-com/gl-security/security-assurance/observation-management)
+- [Unified Risk Management](/handbook/security/security-observations-risk-management/#procedure)
 
 ## Contact & Feedback
 

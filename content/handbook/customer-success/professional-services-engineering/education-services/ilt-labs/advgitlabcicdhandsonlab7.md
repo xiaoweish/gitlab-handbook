@@ -61,7 +61,7 @@ Follow these steps to set up and use a feature flag:
 
 1. To test running this, we will test running the script.
 
-1. Open you `.gitlab-ci.yml` file.
+1. Open your `.gitlab-ci.yml` file.
 
 1. Select **Edit > Edit in pipeline editor**.
 

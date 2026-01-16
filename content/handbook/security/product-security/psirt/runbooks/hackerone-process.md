@@ -185,7 +185,7 @@ the responsible engineering team:
     - If the CVSS score is higher on GitLab.com than self-managed, calculate both scores and share them in the Bug Bounty Council issue. If the council agrees that security impact is higher on GitLab.com than self-managed, bounty award will be based on the CVSS for GitLab.com. The CVE and security release blog post will always use the self-managed CVSS.
     - Consider using the "Public description" field in the bug bounty council note. You can use the Duo-generated Public description that was created automatically if it is relevant and does not reveal too many details. This field will be picked up by the [CVE description update automation](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/security-release-tools/-/blob/master/scripts/cve_description_update.rb) and used as the CVE description if present.
   - If you relied on the HackerOne Triage Team's validation of the issue, consider setting time in your calendar to validate it yourself. This will help if you need to validate the fix later.
-  - If full impact is needed to be assessed against GitLab infrastructure, instead of testing in https://gitlab.com, use https://staging.gitlab.com/help to sign in with your GitLab email account
+  - If full impact is needed to be assessed against GitLab infrastructure, instead of testing in <https://gitlab.com>, use <https://staging.gitlab.com/help> to sign in with your GitLab email account
     - If multiple users are needed, use credentials for users `gitlab-qa-user*` stored in 1password Team Vault to access the staging environment
   - If the report is for a bug that can be detected without authentication (in GitLab or anything else we host) consider reaching out to the Red Team or Vulnerability Management to help create a Nuclei template that we can include into our scanning
 - Remember to review the `Pending Disclosure` tab and follow [our disclosure process](#closing-out--disclosing-issues)
@@ -377,7 +377,7 @@ Remediation of this vulnerability happens within the SIRT issue and typically in
   - For documentation updates, an award can be paid immediately
   - For Low and Medium CVSS, an award can be paid after at least one team member reacts with a thumbsup emoji
   - For High and Critical CVSS, two team members must react with a thumbsup emoji on the note
-  - If needed, make a request in `#sec-appsec` when your note has not received enough votes
+  - If needed, make a request in `#sec-appsec-team-only` when your note has not received enough votes
 - After Bug Bounty Council approval:
   - Consider explaining the CVSS score and council discussion points on the canonical issue. This helps teams understand the severity during remediation and, when the issue becomes public, it gives transparency to researchers and customers on how we reached a given score.
   - If 30 days have passed since the issue was triaged, the approved award may be paid in advance of a confirmed fix using the `04 - Bounty Award / Reviewed and Awarded Prior to Fix` common response.

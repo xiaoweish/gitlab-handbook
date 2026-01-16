@@ -15,10 +15,10 @@ This stage consists of the following group:
 
 The [Database Frameworks](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) group manages the rails application code that interfaces and communicates with our database systems.
 
-{{< group-by-slugs praba.m7n irina.bronipolsky jon_jenkins krasio l.rosa mattkasa maximeorefice stomlinson  >}}
+{{< group-by-slugs praba.m7n irina.bronipolsky jon_jenkins krasio l.rosa mattkasa maximeorefice stomlinson allisonbrowne  >}}
 
 ### Database Operations
 
-The [Database Operations](/handbook/engineering/data-engineering/database-excellence/database-operations) group manages the infratstructure and automation that power gitlab.com's postgres databases.
+The [Database Operations](/handbook/engineering/data-engineering/database-excellence/database-operations) group manages the infrastructure and automation that power gitlab.com's postgres databases.
 
-{{< group-by-slugs alexives alexander-sosna bshah11 rhenchen.gitlab vporalla  >}}
+{{< group-by-slugs alexives alexander-sosna bshah11 rhenchen.gitlab vporalla saadullah707  >}}

@@ -8,7 +8,7 @@ Since Application Security is not on-call, we aim to provide this best-effort co
 
 If you need assistance:
 
-- Post in `#sec-appsec` with details
+- Post in `#sec-appsec-team-only` with details
 - Find the AppSec engineer providing coverage - see [Communicating the coverage](#communicating-the-coverage) below
 - Reach out to the team member via Slack `@` mention
 - If urgent or the team member does not respond in a timely manner, reach out via text message or phone call after checking the contact preferences listed on their Slack profile
@@ -32,7 +32,7 @@ Use the [Rotation Management](https://gitlab.com/gitlab-com/gl-security/product-
 
 AppSec's [Triage Rotation](/handbook/security/product-security/application-security/runbooks/triage-rotation/) handbook page has information on the rotations and who is assigned.
 
-The AppSec team will post a Slack message in `#sec-appsec` with information on who is available, when they are available, and how to get in contact if AppSec assistance is urgently needed. This should be cross-posted to te `#security` and `#security-division` channels for extra visibility.
+The AppSec team will post a Slack message in `#security_help` with information on who is available, when they are available, and how to get in contact if AppSec assistance is urgently needed.
 
 Each AppSec team member providing coverage will have their mobile phone number available in their Slack profile.
 

@@ -44,6 +44,20 @@ To learn more on when to use asynchronous and synchronous communication, example
 When working on a problem or issue, communicate directly with the people you need support from rather than working through reporting lines. Direct communication with the people you need to collaborate with is more efficient than working through your manager, their manager, or another intermediary.
 Escalate to management if you are not getting the support you need. Remember that everyone is a [manager of one](/handbook/values/#managers-of-one) and they might have to complete their own assignments and inform the reporting lines.
 
+### Communicating When Using Generative AI Tools
+
+1. **[Own your output](/handbook/values/#have-ownership--accountability)**: You are responsible for the accuracy, appropriateness, and value of any content you share, regardless of how it was created. As the ultimate author, you should read, understand, and refine comments, code or other artifacts before asking others to review.
+   - **Verify before sharing**: AI can generate plausible but incorrect information. Always verify facts, code functionality, and technical details before posting.
+   - **Use [inclusive language](/handbook/values/#inclusive-language--pronouns)**: Review AI outputs for bias and ensure they align with our [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion) value.
+   - **[Keep broadcasts short](/handbook/values/#keep-broadcasts-short)**: AI tools can generate verbose and repetitive content. Edit for brevity and clarity, especially in one-to-many communications. Optimize for [efficiency for the right group](/handbook/values/#efficiency-for-the-right-group). Consider your audience's time when deciding what to share.
+1. **Protect confidential information**: Be aware of [Data Classification Standards](/handbook/security/policies_and_standards/data-classification-standard/) for the data and AI tooling you're using. Use only approved internal tools for sensitive content.
+1. **Maintain authenticity**: Ensure your communications reflect genuine human judgment and align with our [values](/handbook/values/). This is especially important in customer interactions and when [providing feedback](/handbook/values/#give-feedback-effectively).
+1. **Don't use AI disclosure to deflect responsibility**: Consider your intent before mentioning AI use. Transparency should add value, not serve as a disclaimer reducing your accountability. If you're mentioning it to hedge against errors, your content may not be ready to share.
+
+AI tools can enhance [efficiency](/handbook/values/#efficiency), but they don't reduce your responsibility to communicate effectively and professionally.
+
+If you're a recipient of content you think falls short of this guidance (sometimes called "AI slop"), operate on our principles of ["assume positive intent"](/handbook/values/#assume-positive-intent), ["negative feedback is 1-on-1"](/handbook/values/#negative-feedback-is-1-1), and ["give feedback effectively"](/handbook/values/#give-feedback-effectively).
+
 ## Communicating Potentially GitLab Sensitive Topics
 
 (This guidance supplements and overlaps with [GitLab's SAFE Framework](/handbook/legal/safe-framework/), the guidance on the use of [the internal handbook](/handbook/about/handbook-usage/#the-internal-handbook), and the additional guidance on this page. We ask our team members to consider the factors below in their communication. )
@@ -193,6 +207,7 @@ When you ask:
   Different people might look for different things in the same screenshots.
 - Asking in a single channel helps discoverability, duplicated efforts and reduces noise in other channels.
   Please refrain from asking in general purpose channels like [#frontend](https://gitlab.slack.com/messages/C0GQHHPGW/), [#backend](https://gitlab.slack.com/messages/C8HG8D9MY/), [#development](https://gitlab.slack.com/messages/C02PF508L/) or [#questions](https://gitlab.slack.com/messages/C0AR2KW4B/).
+- For critical production issues, check if there is a related ongoing incident in [`#incidents-dotcom`](https://gitlab.enterprise.slack.com/archives/C08FMPK1DDF). If there is none, please [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident).
 
 #### Numbering is for reference, not as a signal
 

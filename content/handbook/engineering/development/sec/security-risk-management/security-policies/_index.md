@@ -162,4 +162,4 @@ The Security Policies group welcomes community contributions. Any community cont
 
 ## Footnotes
 
-[^1]: There are many ways to pass an environment variable to your local GitLab instance. For example, you can create a `env.runit` file in the root of your GDK with the above snippet.
+[^1]: Please refer to the [Environment variables](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#environment-variables) section in the GitLab Development Kit (GDK) configuration page for the up-to-date steps to set up your environment variables.

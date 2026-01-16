@@ -27,3 +27,13 @@ A Gitaly server-side hook would have performance benefits around minimal transfe
 The Ruby Push Check approach follows a clear execution plan to achieve delivery by anticipated timeline and is more closely aligned with the long-term direction of platform-wide scanning. For example, future scanning of issuables will require execution within the trust boundary of the Rails application rather than Gitaly context. This approach, however, has raised concerns around elevated memory usage within the Rails application leading to availability concerns. This direction may also require migrating towards Gitaly's new plugin architecture in the future once the timeline is known.
 
 A standalone service may be considered in the future but requires considerations of a technical approach that should be better informed by data gathered during [pre-production profiling](https://gitlab.com/gitlab-org/gitlab/-/issues/428499).
+
+## Implementation Evolution
+
+The implementation evolved to use diff-based scanning rather than full blob scanning. Instead of fetching entire blob contents, the system now:
+
+1. Calls [`ListAllCommits`](https://gitlab-org.gitlab.io/gitaly/#gitaly.ListAllCommitsRequest) to get new commits
+2. Calls [`FindChangedPaths`](https://gitlab-org.gitlab.io/gitaly/#gitaly.FindChangedPathsRequest) to get changed file paths with their associated commit SHAs
+3. Calls [`DiffBlobs`](https://gitlab-org.gitlab.io/gitaly/#gitaly.DiffBlobsRequest) to get only the diff patches for changed files
+
+This approach reduces the scan surface to only changed lines within each commit, improving performance and reducing memory consumption.

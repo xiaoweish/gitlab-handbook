@@ -20,7 +20,6 @@ and complete the issue.
 * CI infrastructure for CE and EE
   * [GitLab project pipelines](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/)
   * [Testing from CI](https://docs.gitlab.com/ee/development/cicd/)
-  * [Review Apps](https://docs.gitlab.com/ee/development/testing_guide/review_apps.html)
 * Tests statistics
   * [Redash Test Suite Statistics](https://redash.gitlab.com/dashboard/test-suite-statistics)
 * Insights dashboard

@@ -93,4 +93,38 @@ TICKET_ID IN ( #TICKET_ARRAY_GOES_HERE ) ORDER BY TICKET_ID DESC;
 
 Do note that this is not an exhaustive list of the fields available, that the ```CREATED_AT``` and ```SYNCED_AT``` fields _do not_ reflect the date of the ticket, and that Snowflake uses a reasonably standard SQL query format so this query could easily be extended.
 
+#### Use Cases
+
+##### Detailed infrastructure and features report 
+
+You can use Snowflake data with GitLab Duo to create a draft of a report about their architecture and features used. This might be useful when you are onboarding a new customer. Give Duo the exported ticket data as a context with this prompt:
+
+```plaintext
+I am an Assigned Support Engineer at GitLab, and I am onboarding a new customer. I want to use the data about customer tickets to build out a report of used features and their architecture.
+The ticket summaries can be found here: Customers/FILE_WITH_DATA.csv 
+If you run into contradictions, use the data from the ticket with highest ticket ID. If Gitaly Cluster is not mentioned anywhere, it is likely a Sharded Gitaly. Do not make assumptions about license based on features, make sure that license name is specified explicitly. Additionally, give me overview of what features they raise the most tickets about. Be concise. 
+
+EXAMPLE REPORT:
+
+Deployment Platform: On-prem, Fully air-gaped
+GitLab Deploymnet: 3K reference architecture, Omnibus, not Cloud-Native, not Dedicated
+Runners Deployment: Docker executor with Podman.
+Container registry: no
+Package registry: no
+GitLab pages: n/a
+GitLab Kubernetes Agent: n/a
+License: Ultimate with Duo Enterprise
+Which secure features are they using: This customer is not using compliance and secure features, like sast, dast scanners.
+Security scanners they don't use: they don't use any of our security scanners at the moment
+AI features: They are using Duo chat with custom models deployed on vllm. They use both Duo chat, code generation features and code review.
+GEO used: Yes
+Advanced search solution: Zoekt
+Database solution: Highly Available database with Patroni, Consul and PgBouncer as per our 3K reference architecture
+Gitaly deployment type: Gitaly cluster, with TLS enabled, Gitaly cluster deployed in GEO secondary as well
+What integrations are they using: Jira integration
+Are they using GitLab for Plan stage: no
+How do they manage user access to GitLab: LDAP with LDAP group sync
+Zero-downtime upgrade process implemented: yes, zero-downtime is important to them
+```
+
 ## Reports and dashboards for ASEs

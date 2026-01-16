@@ -476,9 +476,9 @@ Delivery specialist is an engineer that focuses on improving the engineering rel
 - Develop monitoring and alerting to measure release process velocity.
 - Identify process bottlenecks and introduce optimizations.
 
-### Scalability
+### Production Engineering
 
-The [Scalability team](/handbook/engineering/infrastructure/team/scalability/) is responsible for optimising GitLab.com
+The [Production Engineering team](/handbook/engineering/infrastructure-platforms/production-engineering/) is responsible for optimising GitLab.com
 performance through improving the reliability, availability and performance of individual GitLab services and the application as a whole.
 
 #### Responsibilities
@@ -489,7 +489,6 @@ performance through improving the reliability, availability and performance of i
 - Work with other engineering stakeholders on resolving larger architectural bottlenecks and participate as a representative of GitLab.com.
 - Provide guidance to other engineering stakeholders on scaling considerations.
 - Work closely with embedded Site Reliability Engineers to prepare and perform production changes.
-- Deliver scaling projects as a [Directly Responsible Individual (DRI)](/handbook/engineering/infrastructure/team/scalability/#project-ownership).
 
 #### Requirements
 

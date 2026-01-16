@@ -23,7 +23,7 @@ If the user is a GitLab team member, have them [contact IT Ops](/handbook/securi
 
 In many cases, users can disable 2FA themselves and regain access to their accounts **without contacting support**. Before opening a support ticket, users should attempt all applicable recovery methods below.
 
-*Note that, as of August 2020, GitLab Support will [not assist with 2FA resets for free users](https://about.gitlab.com/blog/gitlab-support-no-longer-processing-mfa-resets-for-free-users/), if self-service methods do not work for them.*
+*Note that GitLab Support does [not assist with 2FA resets for free users](https://about.gitlab.com/blog/gitlab-support-no-longer-processing-mfa-resets-for-free-users/) unless they purchase a GitLab subscription and successfully pass [identity verification challenges](https://support.gitlab.com/hc/en-us/articles/24875626886556-Two-Factor-Authentication-2FA-Reset-Requirements-for-GitLab-com). If self-service methods do not work for a free user, direct them to contact [GitLab Sales](https://about.gitlab.com/sales/) to purchase a subscription first. Only after they have obtained a subscription and can provide proof of purchase should Support proceed with identity verification for 2FA reset.*
 
 ## Available Recovery Methods
 

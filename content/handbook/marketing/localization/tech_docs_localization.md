@@ -14,6 +14,7 @@ description: Overview of how GitLab's documentation localization infrastructure 
   - [Argo-GitLab integration](#argo-gitlab-integration)
   - [Branch strategy](#branch-strategy)
   - [Translation MRs](#translation-mrs)
+  - [Translated Documentation Push MR Reviews](#translated-documentation-push-mr-reviews)
 - [Translation workflow](#translation-workflow)
   - [AI translation generation](#ai-translation-generation)
   - [Markdown processing for translation](#markdown-processing-for-translation)
@@ -102,6 +103,23 @@ Integration points:
 - [Argo-Phrase integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95) sends files to Phrase for translation and retrieves translated files
 - [The Argo Asset dashboard](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) helps us track translation assets and their status. It enables us to track the translation history and identify new our updated English assets for translation by comparing update dates between the GitLab docs projects and the and Argo.
 
+#### Slack notifications for Translation MRs
+
+The GitLab-Slack integration has been enabled in all projects within the [tech-docs-forked-projects/prod](https://gitlab.com/groups/gitlab-com/localization/tech-docs-forked-projects/prod) group to improve team coordination and response times for translation work.
+
+**Configuration details:**
+
+- **Slack channel**: #localization-alerts
+- **Events triggering notifications**: Merge requests with the ~"gitlab-translation-service" label that are created, merged, closed, or reopened
+- **Integration status**: Active across all six localization projects (GitLab Chart, GitLab Docs, GitLab Operator, GitLab, gitlab-runner, and omnibus-gitlab)
+- **Purpose**: Enables the team to be notified when a new Translation MR is created, allowing team members to jump in and assign themselves for reviewing and merging Translation MRs on the fork as quickly as possible so that they can, later, be pushed to the upstream docs projects.
+
+**Current limitations:**
+
+- MR review assignment is not automated; team members voluntarily review Translation MRs based on their capacity
+- There isn't yet a clear set of instructions on how to review Translation MRs. The localization team will keep reviewing Translation MRs and curate a thoughtful and efficient review instructions.
+- Future work: Automating the assignment process with clear instructions on how to review Translation MRs is planned for future iterations
+
 #### `argo_translation.yml` configuration file
 
 The [`argo_translation.yml` configuration file](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration/-/blob/main/doc/en-US/argo_translation_yaml.md) is added at the root of every project containing translatable files. It configures the Argo-GitLab integration by defining which files and file types should be translated, what target languages to translate them into, and where the translated files should be placed.
@@ -173,6 +191,42 @@ Target projects:
 3. [gitlab-org/omnibus-gitlab](https://gitlab.com/gitlab-org/omnibus-gitlab)
 4. [gitlab-org/charts/gitlab](https://gitlab.com/gitlab-org/charts/gitlab)
 5. [gitlab-org/cloud-native/gitlab-operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator)
+
+### Translated Documentation Push MR Reviews
+
+Translated Documentation Push MRs move translated content from [production forks](#forked-localization-architecture) to upstream [production projects](https://docs.gitlab.com/development/documentation/site_architecture/#source-files). The translations have been checked with the [Tech Docs MR QA Checker](https://gitlab.com/gitlab-com/localization/tech-docs-mr-qa-checker) and [Phrase QA](https://support.phrase.com/hc/en-us/articles/5709703799324-Quality-Assurance-QA-TMS) in Phrase. Human linguists have reviewed and implemented the changes from both checks, and the translations have been pushed into the main-translation branch on the fork by [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration). Localization engineers then use [scripts](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/snippets/4889225) to batch completed translations into upstream Translated Documentation Push MRs, which engineers then manually create in the upstream projects. 
+Localization team members are assigned to review merge requests and GitLab maintainers are assigned to approve and merge the MRs.
+
+Localization team members:
+
+- Assign yourself as Assignee
+- Review the MR description and read all linked content in the MR
+- Review the translation history on forks by reading the comment threads in the corresponding fork Translation MR
+  - Note any unresolved concerns
+  - Verify any unresolved concerns by checking [Argo](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) requests and Phrase projects
+- Review the translated file structure and format by viewing the Changes tab
+- Run a new pipeline in the upstream Translation MR
+  - Verify pipeline status. Pipelines typically pass as issues are resolved on forks.
+  - **Pipeline warnings to ignore (on forks)**: Container scanning job warnings about missing `gl-sbom-*.cdx.json` and `gl-container-scanning-report.json` files are expected and **safe to ignore**. The fork lacks upstream's Docker archive images, but the job is configured to allow failure and doesn't affect translation quality.
+  - If pipelines fail, investigate root cause and engage localization engineers for resolution
+
+- Always follow the communication best practices:
+  - Be specific in your comments
+  - Include links and full-screen screenshots
+  - Use @ to request collaboration
+  - cc relevant vendor team members for visibility
+- [Request a review](https://docs.gitlab.com/user/project/merge_requests/reviews/#request-a-review) from a user with the Maintainer role once the pipelines pass
+
+GitLab maintainers:
+
+Both Technical Writing team maintainers and Localization Engineering maintainers can merge these MRs.
+When assigned a Translated Documentation Push MR:
+
+- Verify that the pipelines pass
+- Confirm the MR structure is complete
+- Approve and merge to upstream production projects
+
+Note: Maintainers do not review language content or translation quality, as this occurs earlier in the translation workflow on forks and in the translation management system (Phrase).
 
 ## Translation workflow
 
@@ -346,6 +400,15 @@ The following features were developed to enable Hugo to support multilingual con
 12. [Anchor ID](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/155) handling for translated content
 13. Automated tech docs [branch maintenance](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork)
 14. [Hugo feature flag configuration](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/252) - Enabled controlled rollout of i18n features through config-based feature flags
+
+### Localized tech docs version releases
+
+The localized GitLab Docs site displays only the latest unreleased version of product documentation. Archived versions are built in English only. This is implemented using a separate config/archive/hugo.yaml that disables Japanese during archive builds. See MR [Disable Japanese for archives with separate config](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/merge_requests/1557). Once localized content reaches parity with English and we have stable versions to archive, we will revisit whether to include localized content in archived versions.
+
+See the following issues for more information:
+
+- [Design versioning and release process for localized product documentation](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/88)
+- [Disable Japanese translations for archived docs versions](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/issues/744)
 
 ### Pipelines for localized product documentation
 

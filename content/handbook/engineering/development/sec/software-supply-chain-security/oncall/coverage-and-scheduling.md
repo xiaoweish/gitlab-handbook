@@ -57,7 +57,7 @@ While you may specialize in one domain, you're expected to provide initial triag
 There are multiple types of rotations:
 
 - **Tier 2 On Call** — Tier 2 SME on Call specific to SSCS
-- **IMOC** — [Incident Manager On Call](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+- **IMOC** — [Incident Manager On Call](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/)
 - **Dev OnCall** — [Dev On Call](/handbook/engineering/development/processes/infra-dev-escalation/process/)
 
 These should NOT be **simultaneous**. If you are in the IMOC rotation you should not be in the Tier 2 rotation and the reverse is also true.

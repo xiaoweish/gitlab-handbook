@@ -1,5 +1,5 @@
 ---
-title: DEX Core Web Vitals 
+title: DEX Core Web Vitals
 description: "This page provides an overview of Core Web Vitals, key metrics for optimizing website performance and user experience, and introduces various tools for monitoring and improving these metrics, including Google Analytics, Google Search Console, ContentKing, and DebugBear."
 ---
 
@@ -47,12 +47,12 @@ When you makes changes that might affect CWV, it is crucial to perform before an
 
 1. **Contact Point:**
 
-    * If you implement changes that could influence CWV metrics, contact [Miracle](https://gitlab.com/mirbanks) or [Hanif](https://gitlab.com/hsmith-watson) within the merge request (MR).
+    * If you implement changes that could influence CWV metrics, contact [Hanif](https://gitlab.com/hsmith-watson) within the merge request (MR).
     * Clearly describe the nature of the change and why it might affect CWV.
 
 2. **Before and After Testing:**
 
-    * [Miracle](https://gitlab.com/mirbanks) or [Hanif](https://gitlab.com/hsmith-watson) will create a set of before and after tests to evaluate the impact of the changes on CWV.
+    * [Hanif](https://gitlab.com/hsmith-watson) will create a set of before and after tests to evaluate the impact of the changes on CWV.
     * Testing will be conducted on **3 URLs** that are representative of the site’s overall content and structure.
     * The tests will be carried out using **DebugBear**, a reliable tool for monitoring CWV. **Lighthouse in DevTools should not be used** as it is known for discrepancies and may not provide consistent or accurate results.
     * The goal is to compare the CWV metrics of these URLs before and after the change.

@@ -59,7 +59,7 @@ Once it is certain that no new JiHu contributions will be added, follow the step
 If a potential S1 or S2 vulnerability is identified in any of the contributions:
 
 1. Comment on the release certification issue with a link to the MR and a description of the vulnerability
-1. Post a message in the `#sec-appsec` Slack channel with a link to the comment
+1. Post a message in the `#security_help` Slack channel with a link to the comment
 1. Ping the appropriate [release manager](https://about.gitlab.com/community/release-managers/) from the delivery team and work with them to remove the MRs from the release
     - If the vulnerable code is removed, continue with the certification process
     - If the vulnerable code cannot be removed, follow the `When a release cannot be certified` steps listed below
@@ -72,4 +72,4 @@ In the event that the release cannot be certified:
 
 1. Write a comment on the release certification issue briefly explaining the reasoning behind choosing not to certify release
 1. Ping security leadership (`@juliedavila` and `@jritchey`) on the release certification issue in a reply to the comment made above
-1. Announce in the `#sec-appsec` Slack channel that the release cannot be certified, link to the release certification issue, and @ mention `@appsec-leadership`
+1. Announce in the `#security_help` Slack channel that the release cannot be certified, link to the release certification issue, and @ mention `@appsec-leadership`

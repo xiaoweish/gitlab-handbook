@@ -195,10 +195,11 @@ Ensure the following before running tests:
 
 * `gdk` is up and running
 * Runner is up and running
-* Set `GITLAB_SIMULATE_SAAS` to 0 inside your `env.runit` in the `gitlab-development-kit` directory:
+* Set `GITLAB_SIMULATE_SAAS` to 0 inside your `gdk.yml` in the `gitlab-development-kit` directory:
 
   ```shell
-  export GITLAB_SIMULATE_SAAS=0
+  env:
+    GITLAB_SIMULATE_SAAS: "0"
   ```
 
 * Ensure EE License is set as an environment variable in your .env file.
@@ -368,8 +369,14 @@ When a feature needs to check the current license tier, it's important to make s
 
 To emulate this locally, follow these steps:
 
-1. Export an environment variable: `export GITLAB_SIMULATE_SAAS=1`
-   * There are many ways to pass an environment variable to your local GitLab instance. For example, you can create a `env.runit` file in the root of your GDK with the above snippet.
+1. Set up an environment variable in `gdk.yml`: 
+
+    ```yaml
+    env:
+      GITLAB_SIMULATE_SAAS: "1"
+    ```
+    
+   * Please refer to the [Environment variables](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#environment-variables) section in the GitLab Development Kit (GDK) configuration page for the steps to set up environment variables.
 1. Within the same shell session run `gdk restart`
 1. Admin > Settings > General > "Account and limit", enable "Allow use of licensed EE features"
 

@@ -11,25 +11,7 @@ The O'Reilly Learning library, contains thousands of books, videos and live lear
 
 ### How to get an O'Reilly license
 
-The Customer Success and Development departments each have a number of licenses available for team-members. If you would like access to O'Reilly, please check Okta for the O'Reilly App.
-
-#### Solutions Architecture
-
-- If you are unable to log in from the Okta O'Reilly App, ask your manager to ensure you are part of the sales-sa google group
-- If you are still unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
-
-#### Customer Success
-
-- If the O'Reilly App isn't listed on Okta, please open an Access Request using instructions on this [handbook page](/handbook/security/corporate/end-user-services/access-requests/).
-- If you are unable to log in from the Okta O'Reilly App, please contact [#it_help](https://gitlab.slack.com/archives/CK4EQH50E) with the AR number you created using the link above.
-
-#### Development
-
-- If the O'Reilly App isn't listed on Okta, please contact Jamie Allen or John Hope via Slack or Email to be added to the corresponding Google Group.
-
-#### Other
-
-If you aren't in Customer Success or Development but would still like access to O'Reilly licenses, please message Jamie Allen or Lauren Cairns for provisioning, who will be able to allocate based on availability.
+If you would like a seat for Google Cloud Skills Boost, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
 
 ### Accessing O'Reilly content
 
@@ -43,15 +25,7 @@ As a GCP Partner, GitLab has a number of seats to Google Cloud's [Skills Boost P
 
 This is a completely self-paced learning platform with a variety of learning formats, including video content and hands-on labs style engagement.
 
-### Sign Up
-
-Any current GitLab team member can gain access to the learning platform by filling out [this form](https://inthecloud.withgoogle.com/partner-training/request-training-resources.html). Required information includes your first and last name, your GitLab email address, a phone number, and your location. While it asks you to identify areas of interest, this is optional, and you are not limited to just the area of interest you've indicated.
-
-Once you've submitted the form, you should receive a welcome email from partner-training@google.com within 1-3 business days with instructions for how to access the learning platform. If you don't receive an email try to sign-in to platform via Google. Once you gain access, all the learning content is available to you, and you can engage as much or as little as suits your individual learning goals and level of interest.
-
-### Certifications
-
-Some learning paths are meant to give you knowledge and experience to pass a certification. To get the voucher code for passing a Google Cloud Certification please reach out to the [#learninganddevelopment](https://gitlab.enterprise.slack.com/archives/CMRAWQ97W) slack channel.
+If you would like a seat for O'Reilly, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
 
 ## Hone Learning
 

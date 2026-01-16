@@ -72,7 +72,7 @@ We empower how people work by providing thought leadership on remote work which 
 
 #### Accelerating tech careers
 
-1. [GitLab for education](https://about.gitlab.com/solutions/education/) has issued 1.6M+ seats of top-tier GitLab to 800+ educational institutions in 65+ countries
+1. [GitLab for education](https://about.gitlab.com/solutions/education/) has issued 2.3M+ seats of GitLab Ultimate to 2,400+ educational institutions in 85+ countries
 1. Collaboration with [The Last Mile](https://about.gitlab.com/blog/2020/11/13/thelastmile-gitlab/)
 1. Guidance and coaching on [how to use open source contributions to build resumes and network](https://thenewstack.io/the-opportunity-of-open-source-to-create-opportunities-for-others/)
 1. Participation in internship programs such as [Outreachy](https://about.gitlab.com/blog/2021/04/15/outreachy-sponsorship-winter-2020/) and [Google of Summer Code](https://summerofcode.withgoogle.com/organizations/4961424868114432/)

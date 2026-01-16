@@ -19,7 +19,7 @@ Once a potential severity::1/priority::1 issue is made known. The appsec enginee
 1. [Engage the Security Engineer on-call](/handbook/security/security-operations/sirt/engaging-security-on-call/) with a link to the issue, a summary of what has happened, and an description of what SIRT may need to do.
 1. Engage the appropriate [engineering manager and product manager of the affected component](/handbook/product/categories/) in both the issue **and** in the appropriate Slack channels.
 1. If help from the GitLab Dedicated team is needed, [follow the runbook to escalate to their engineer on call](https://gitlab-com.gitlab.io/gl-infra/gitlab-dedicated/team/runbooks/on-call.html#escalating-to-an-on-call-person).
-1. Ping `@appsec-leadership` in the `#sec-appsec` Slack channel with a link to the issue. This will help team leadership and other engineers get up to speed, in case they need to step in.
+1. Ping `@appsec-leadership` in the `#security_help` Slack channel with a link to the issue. This will help team leadership and other engineers get up to speed, in case they need to step in.
 1. Create a link to the Bug Bounty Council CVSS discussion in the SIRT incident GitLab issue.
 1. Create a bookmark to the CVSS discussion in the incident specific Slack channel.
 
@@ -102,7 +102,7 @@ Appsec engineers are not on-call. That means when the assigned appsec engineer's
 
 Provide a brief summary of the current status and outstanding or upcoming tasks required of AppSec. Provide useful links like the SIRT issue, comms document, slack links. Ideally also schedule a short synchronous call with the person to whom you're handing over, to discuss and answer questions.
 
-Share that a handover has happened in the incident's Slack channel, and cross-post to other relevant channels like #sec-appsec. A message template like the following may be appropriate:
+Share that a handover has happened in the incident's Slack channel, and cross-post to other relevant channels like `#security_help`. A message template like the following may be appropriate:
 
 > 🤝 AppSec Handover 🤝  I have handed over to `@username` for any AppSec needs, as I am close to the end of my working day. [Include details on how we will continue to deliver on any tasks that AppSec is DRI for].
 
@@ -111,7 +111,7 @@ Share that a handover has happened in the incident's Slack channel, and cross-po
 Apply the correct labels and milestones in the SIRT issue so that we can track the work done in our metrics.
 
 ```text
-/label ~"AppSecWorkType::SIRTandSecurityComms" ~AppSecWeight::<> ~"Application Security Team" ~"AppSecWorkflow::complete" 
+/label ~"AppSecWorkType::SIRTandSecurityComms" ~AppSecWeight::<> ~"Application Security Team" ~"AppSecWorkflow::complete"
 /milestone %<>
 ```
 

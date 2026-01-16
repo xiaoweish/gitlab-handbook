@@ -27,7 +27,7 @@ At GitLab, we believe team member benefits should be simple to understand and th
 
 In addition to the local benefits listed below, all Germany team members have access to the [company-wide benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally.
 
-## Overview
+Currently, GitLab provides the below additional benefits, in addition to mandatory state requirements. [General GitLab benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/) still apply. As part of the [guiding principles](/handbook/total-rewards/benefits/#our-guiding-principles), we will continuously review our benefits design and offerings available through GitLab in Germany.
 
 This guide provides clear information about the total rewards package for all GitLab team members employed through GitLab GmbH (registered at Elsenheimerstra√üe 7, M√ºnchen 80687, Germany).
 
@@ -198,6 +198,37 @@ GitLab does not plan to offer different Life Insurance Benefits because team mem
 
 This section summarizes the leave benefits for Germany team members. For detailed information on each type of leave, **review the [GitLab Germany Leave Policy](https://docs.google.com/document/d/1tSMUArSAGUt3AFdK2qU2PzQSM9KS6MbRJlXAvkDUh34/edit?usp=sharing)**.
 
+### Statutory Leave Protections (Gesetzlicher Schutz)
+
+#### Important: Complete Work Cessation During Protected Leave
+
+**German law requires that during Mutterschutz and Elternzeit, team members are completely released from all work obligations.** This is a statutory protection that cannot be waived.
+
+#### What This Means for Team Members
+
+During Mutterschutz (maternity protection) and Elternzeit (parental leave), you:
+
+* ✅ **Must NOT** log into any GitLab systems (Okta, Workday, Xactly, Slack, etc.)
+* ✅ **Must NOT** respond to work emails, Slack messages, or meeting invites
+* ✅ **Must NOT** approve any documents, compensation plans, or agreements
+* ✅ **Must NOT** meet any work-related deadlines
+* ✅ **Must NOT** attend any work meetings (including "optional" ones)
+* ✅ **Cannot be disadvantaged** for exercising your statutory leave rights (§ 16 BEEG)
+
+> **Legal Basis:** [§ 15 Abs. 4 BEEG](https://www.gesetze-im-internet.de/beeg/__15.html) mandates complete suspension of the employment relationship during Elternzeit unless part-time work (Elternteilzeit) has been explicitly agreed in writing.
+
+#### Prohibition of Disadvantage (Benachteiligungsverbot)
+
+Under [§ 16 BEEG](https://www.gesetze-im-internet.de/beeg/__16.html) and [§ 612a BGB](https://www.gesetze-im-internet.de/bgb/__612a.html), **you cannot suffer any disadvantage** for taking parental leave. This includes:
+
+* No loss of compensation components
+* No missed bonus or incentive opportunities
+* No negative performance implications
+* No pressure to work during protected leave
+* No requirement to meet deadlines set during your leave
+
+**If you receive any communication during your leave requiring action, you are NOT obligated to respond.** Contact the Works Council ([DE-workscouncil@gitlab.com](mailto:DE-workscouncil@gitlab.com)) if you feel pressured.
+
 ### Maternity Protection (Mutterschutz)
 
 <details markdown="1">
@@ -230,6 +261,8 @@ This section summarizes the leave benefits for Germany team members. For detaile
 * No impact on annual bonus or other benefits
 
 </details>
+
+> ⚠️ **Important:** Mutterschutz (maternity protection while on leave protected by statute) counts as active employment (Beschäftigungszeit), not as leave. *All applicable employment benefits available to employees of GitLab GmbH will continue during Mutterschutz.*
 
 **Table for birthing person**
 
@@ -419,6 +452,80 @@ Flexible leave options for caring for family members in need, including emergenc
 3. Coordinate partial pay arrangements if applicable
 
 </details>
+
+## Part-Time Work Options (Teilzeitarbeit)
+
+German law provides several pathways to reduced working hours. These rights are statutory entitlements, not discretionary benefits.
+
+### Statutory Part-Time Rights (§ 8 TzBfG)
+
+Team members employed for 6+ months have the legal right to request permanent reduction of working hours under [§ 8 TzBfG](https://www.gesetze-im-internet.de/tzbfg/__8.html).
+
+#### Eligibility
+
+* Employment relationship of at least 6 months
+* GitLab GmbH employs more than 15 team members (threshold met)
+
+#### How to Request
+
+1. Submit written request to your manager and [leaves@gitlab.com](mailto:leaves@gitlab.com)
+2. Specify desired weekly hours and preferred schedule
+3. GitLab will respond within 4 weeks
+
+#### Important Notes
+
+* GitLab can only refuse for documented operational reasons (betriebliche Gründe)
+* **No automatic right to return to full-time hours**
+* GitLab prioritizes part-time employees for future full-time positions (§ 9 TzBfG)
+
+### Temporary Part-Time / Brückenteilzeit (§ 9a TzBfG)
+
+Team members can request temporary reduction of working hours (1-5 years) with **guaranteed return to original hours**.
+
+#### Eligibility
+
+* Employment relationship of at least 6 months
+* GitLab GmbH employs more than 45 team members (threshold met)
+
+#### How to Request
+
+* Submit written request 3 months before intended start
+* Specify duration (minimum 1 year, maximum 5 years)
+* Contact [leaves@gitlab.com](mailto:leaves@gitlab.com) for process details
+
+### Part-Time During Parental Leave / Elternteilzeit (§ 15 BEEG)
+
+Parents on Elternzeit have the **legal right** to work 15-32 hours per week while on parental leave.
+
+#### Eligibility
+
+* Currently on or planning Elternzeit
+* Work between 15-32 hours per week
+* Child under 8 years old
+
+#### How to Apply
+
+1. Email [leaves@gitlab.com](mailto:leaves@gitlab.com) or submit HelpLab ticket
+2. Include: start date, end date, weekly hours, preferred schedule
+
+#### Notice Periods
+
+| Timing | Required Notice |
+|--------|-----------------|
+| Before child's 3rd birthday | 7 weeks |
+| Between child's 3rd and 8th birthday | 13 weeks |
+
+#### Process
+
+1. GitLab Legal drafts part-time agreement
+2. Agreement sent via DocuSign
+3. Once signed, Workday Data Changes processed
+
+> **Note:** Elternteilzeit is a legal entitlement under [§ 15 BEEG](https://www.gesetze-im-internet.de/beeg/__15.html). GitLab can only refuse within strict legal limits and with Works Council involvement.
+
+### Works Council Involvement
+
+Per [§ 87 Abs. 1 Nr. 2, 3 BetrVG](https://www.gesetze-im-internet.de/betrvg/__87.html), the Works Council has co-determination rights on working time arrangements. Contact [DE-workscouncil@gitlab.com](mailto:DE-workscouncil@gitlab.com) if you have questions about your rights.
 
 ## Time Off Policies
 

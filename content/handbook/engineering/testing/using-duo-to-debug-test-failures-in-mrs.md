@@ -57,13 +57,13 @@ If Duo's analysis does not resolve your issue, follow these steps in order:
    2. **💻 Try reproducing locally** (~10 minutes):
       - Execute the test against your GDK to confirm if it's environment-specific or a genuine issue
    3. **🚧 Request quarantine if needed**:
-      - If the failure is blocking `master` and is unrelated to your changes, consider the [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md)
+      - If the failure is blocking `master` and is unrelated to your changes, consider the [Test Quarantine Process](./quarantine-process.md)
 
 ## 📚 Related Resources
 
 - [Testing Guide](_index.md) - Complete testing overview
 - [GitLab Testing Guide](https://docs.gitlab.com/development/testing_guide) - Technical implementation details
-- [Detailed Quarantine Process](test-governance/detailed-quarantine-process.md) - How to quarantine tests
+- [Detailed Quarantine Process](./quarantine-process.md)) - How to quarantine tests
 - [Guide to E2E Test Failure Issues](guide-to-e2e-test-failure-issues.md) - Product engineer debugging guide
 
 **Need help?** Reach out in [**#s_developer_experience**](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H) or create a [Request for Help issue](https://gitlab.com/gitlab-org/quality/test-governance/request-for-help/-/issues/new)

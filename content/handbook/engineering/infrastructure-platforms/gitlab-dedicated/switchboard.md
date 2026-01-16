@@ -341,6 +341,13 @@ Stale feature flags create technical debt and obscure the intended behaviour of 
 | [External - Tenant Admin](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 | [Internal - Read Only](https://docs.gitlab.com/ee/administration/dedicated/configure_instance.html#add-users-to-an-instance) |  |  |
 
+### User Permissions
+
+| Functionality | Roles with Access | Fleet-Level (Y/N) | Permission Name (set by Engineering) |
+|---------------|-------------------|-------------------|--------------------------------------|
+| e.g. View runner |  |  |  |
+| e.g. Create runner |  |  |  |
+
 ### User experience goal :goal:
 
 

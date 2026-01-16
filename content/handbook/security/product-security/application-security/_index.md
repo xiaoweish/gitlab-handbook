@@ -60,10 +60,10 @@ The [Product Security Incident Response Team's](appsec-operations/psirt-services
 
 - [SBOM production](/handbook/security/security-assurance/security-compliance/sbom-plan/)
 - Container Scanning
-- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/)
+- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests.md)
 - [Security Compliance](/handbook/security/security-assurance/)
 
-## Appliction Security Organization
+## Application Security Organization
 
 Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
 
@@ -74,7 +74,7 @@ Team members can reach the AppSec team by:
 - Finding your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mentioning `@gitlab-com/gl-security/product-security/appsec` on GitLab
 - Submit an issue in the [AppSec Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues)
-- Asking in `#sec-appsec` or mentioning `@appsec-team` on Slack
+- Asking in `#security_help` or mentioning `@appsec-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## FY26 Primary Focus Areas
@@ -171,7 +171,7 @@ Learn more about the [GitLab AppSec Inventory](/handbook/product/ux/navigation/i
 
 ## Responding to customer scan review requests
 
-Please see the [Responding to customers security scanners review requests page](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/).
+Responsibility for responding to customer scan review requests has been moved to the Vulnerability Management team. Please see their [Responding to customers security scanners review requests page](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests/).
 
 ## Reproducible Vulnerabilities
 

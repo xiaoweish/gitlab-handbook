@@ -70,7 +70,7 @@ The Senior Manager of Product Design is a [grade 9](/handbook/total-rewards/comp
 * **Cross-product collaboration:** Actively advocate for product design throughout the organization. Coach product design managers on how to identify large, strategic UX opportunities and how to move them forward.
 * **Design quality:** Use your product knowledge across all stages to have a positive impact in design reviews, UX Forum, and group conversations. Mentor product design managers to be an active participant in monthly milestones to ensure high-quality output.
 * **Research:** Improve research quality and [frequency](/handbook/product/ux/performance-indicators/#average-research-projects-per-product-designer) by helping designers and design managers identify strategic user research initiatives.
-* **UX evangelism:** Ensure UX is prioritized by working with product leadership to identify opportunities for validation and better cross-functional collaboration.
+* **UX evangelism:** Ensure UX is prioritized by working with product/engineering leadership to identify opportunities for validation and better cross-functional collaboration.
 * **UX process:** Improve processes across the organization to ensure that product design is an active participant throughout the entire [product development flow](/handbook/product-development/how-we-work/product-development-flow/). Identify efficiency improvements and scale them across the organization.
 * **Hiring:** Help identify growth opportunities needed to support business goals. Hire and retain a world-class team of product designers and product design managers.
 * **Vision and direction**: Actively influence and guide the experience strategy and vision of the areas you're assigned.
@@ -115,7 +115,7 @@ The Director of Product Design is a [grade 10](/handbook/total-rewards/compensat
 * **Cross-product collaboration:** Actively advocate for product design throughout the organization by ensuring product design responsibilities are reflected in the product development flow.
 * **Product knowledge:** Help drive cross-product workflows by having an awareness of what's happening across all sections through active participation in design reviews, UX Forum, and group conversations.
 * **Goal setting:** Create and execute product design [OKRs](/handbook/company/okrs/) with feedback from the product design team and UX leadership.
-* **UX evangelism:** Ensure UX is prioritized by working with product leadership to identify opportunities for validation and better cross-functional collaboration.
+* **UX evangelism:** Ensure UX is prioritized by working with product/engineering leadership to identify opportunities for validation and better cross-functional collaboration.
 * **Design strategy:** Communicate significant product design strategy decisions to leadership and the wider company.
 * **People management:** Coach product design managers on how to conduct 1:1s and growth conversations with their direct reports.
 * **Skip levels:** Conduct quarterly skip levels with your reports' direct reports.
@@ -154,7 +154,7 @@ The Senior Director of Product Design is a [grade 11](/handbook/total-rewards/co
 
 * **Design strategy:** Define and drive the Product Design strategy that aligns with overall company objectives. Utilize user research, analytics, and feedback to inform and prioritize initiatives.
 * **Design operations:** Manage the Product Design budget, including compensation planning, non-headcount budget allocation, and tradeoff decisions.
-* **Leadership collaboration:** Partner with the VP of UX, UX peers, and product leaders to define and advance the UX vision. Build cross-functional partnerships to advocate for design-led thinking and drive action on initiatives beyond the design team's scope.
+* **Leadership collaboration:** Partner with the VP of UX, UX peers, and product/engineering leaders to define and advance the UX vision. Build cross-functional partnerships to advocate for design-led thinking and drive action on initiatives beyond the design team's scope.
 * **Design quality:** Lead initiatives to measure and improve design quality, including the use of UX (K)PIs and evaluations such as UX Scorecards, to track and improve user satisfaction and experience.
 * **Design advocacy:** Champion Product Design across the organization, ensuring its seamless integration into the Product Development lifecycle and other key workflows. Foster strong cross-functional collaboration to enhance efficiency and drive impactful outcomes.
 * **Design system:** Guide the evolution and advancement of the design system to ensure it scales and supports new and existing product needs.

@@ -365,7 +365,7 @@ rm -f /tmp/NEW-FILES
 
 ## CODEOWNERS checks ##
 printf "%b" "${bold}Checking for broken CODEOWNER entries...${normal}"
-cat .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "s/[[:space:]].*//" | sed "s~^/~./~" | sort | uniq > /tmp/CODEOWNERS
+cat .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "/^!/d" | sed "s/[[:space:]].*//" | sed "s~^/~./~" | sort | uniq > /tmp/CODEOWNERS
 MISSING_FILE_ENTRY=""
 while read ENTRY; do
   # Check if entry contains a wildcard
@@ -470,7 +470,7 @@ fi
 rm /tmp/CODEOWNERS
 
 BROKEN_OWNERSHIP=""
-sed -n '/^\[/,/^$/ p' .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" > /tmp/CODEOWNERS
+sed -n '/^\[/,/^$/ p' .gitlab/CODEOWNERS | sed "/\[*\]/d" | sed "/^#/d" | sed '/^[[:space:]]*$/d' | sed "/^*/d" | sed "/^!/d" > /tmp/CODEOWNERS
 printf "%b" "${bold}Checking if files have broken ownership...${normal}"
 while read LINE; do
   if ! echo $LINE | grep -qE "@gitlab-com/content-sites|@gitlab-com/egroup|@@owner"; then

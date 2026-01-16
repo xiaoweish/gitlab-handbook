@@ -98,65 +98,6 @@ flowchart LR
     click CNG "https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-cng"
 ```
 
-## Custom Tooling and Dogfooding
-
-GitLab [dogfoods](/handbook/values/#dogfooding) extensively. The Development Analytics team builds custom tooling to address GitLab functionality gaps, creating a valuable feedback loop between internal needs and product development.
-
-### The Custom Data ↔ Custom Tooling Loop
-
-Over the years, we've built custom tooling for missing GitLab features (triage-ops, test health management, CI observability, in-job metrics). This custom tooling generates **custom data** that's not part of GitLab's production database.
-
-**By integrating custom tooling as product features, we achieve:**
-
-- Features that benefit customers (if it helps us as customer zero, it likely helps others)
-- Custom data becomes product data, available by default in visualizations
-- Reduced technical debt from maintaining custom solutions
-- Every improvement benefits both customers and internal teams
-
-### Current Custom Tooling
-
-#### CI/CD Pipeline Observability
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **CI Alerts** | Real-time alerting for pipeline failures and performance issues | [ci-alerts](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | High - Could become native pipeline alerting |
-| **CI/CD Pipelines Observability** | Pipeline visualizer, failure categorization, CI log scraping for custom metrics, and comprehensive analytics requiring tests as first-class citizens and runner improvements | [Epic #22](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22), [Pipeline Visualizer](https://pipeline-visualizer-gitlab-org-quality-engineeri-bcf92e4999c4df.gitlab.io/), [Failure Categories](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/doc/failure_categories.md) | Active | High - Requires runner epic and native test concept in product |
-| **Snowflake Observability** | Custom dashboards and analytics for GitLab.com operations and performance | [snowflake-dashboard-sql](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql) | Active | High - Could be integrated directly in product |
-
-#### Triage and Issue Management Automation
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Triage Ops (Reactive)** | Real-time automated issue and MR triage using custom policies and reactive engine | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Advanced real-time triage automation |
-| **Triage Ops (Scheduled)** | Scheduled triage operations including weekly team reports and batch processing | [triage-ops](https://gitlab.com/gitlab-org/quality/triage-ops) | Active | High - Could benefit many customers (for example, weekly team reports) |
-
-#### Review and Code Quality Tools
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **GitLab Roulette** | Intelligent reviewer assignment system that considers domain expertise, availability, and workload | [gitlab-roulette](https://gitlab-org.gitlab.io/gitlab-roulette/) | Active | High - Core developer workflow improvement |
-| **GitLab Danger Files** | Standardized CI-based code review automation and policy enforcement | [gitlab-dangerfiles](https://gitlab.com/gitlab-org/ruby/gems/gitlab-dangerfiles) | Active | High - Demonstrates advanced merge request automation |
-| **Renovate Bot** | Automated dependency management across GitLab projects | [renovate-gitlab-bot](https://gitlab.com/gitlab-org/frontend/renovate-gitlab-bot) | Active | High - Multiple teams built similar solutions, clear product need |
-
-#### Test Health and Quality Management
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Flaky Tests Management** | RSpec report parsing from job artifacts, automated test behavior analysis, GitLab issue creation for test health tracking, and data pipeline to GCS/Snowflake | [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | High - Native test results concept missing from product |
-| **Slow Tests Management** | RSpec profiling and analysis with custom frontend/backend for test performance insights | [RSpec profiling stats](https://gitlab-org.gitlab.io/rspec_profiling_stats/), [gitlab_quality-test_tooling](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling) | Active | Medium - Built but limited team adoption/reaction |
-
-#### Incident and Process Management
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Main Branch Broken Process** | Automated identification, incident management, response, and revert MR handling | [broken main branch workflow](/handbook/engineering/workflow/#broken-master) | Active | High - Critical workflow for maintaining stable main branches |
-
-#### Data and Analytics Infrastructure
-
-| Tool | Purpose | Repository | Status | Product Potential |
-|------|---------|------------|--------|-------------------|
-| **Data Pipelines** | Custom data processing pipelines feeding Snowflake dashboards and analytics | [test_tooling project](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling), various GCS buckets, [internal events](https://docs.gitlab.com/development/internal_analytics/internal_event_instrumentation/), [Snowflake SQL queries](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql), [alerting](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | Medium - Could be integrated directly in product |
-
 ## Dashboards
 
 ### Pipeline Duration Analytics
@@ -172,6 +113,123 @@ Over the years, we've built custom tooling for missing GitLab features (triage-o
 - [E2E Test Analytics](https://dashboards.quality.gitlab.net/)
 
 *Note: Access to these dashboards requires appropriate permissions. Contact team leads for access requests.*
+
+## Metrics
+
+The Development Analytics group develops and maintains metrics to measure engineering productivity, quality, and efficiency. Each metric below is documented with its definition, methodology, current status, and known limitations.
+
+### Defect Escape Rate
+
+#### Current Status
+
+- **Maturity**: Alpha
+- **Updated**: Monthly (manual data collection for E2E environments)
+- **Dashboard**: [Defect Escape Rate (Snowflake)](https://app.snowflake.com/ys68254/gitlab/#/dx-defect-escape-rate-dM9ZOyVDJ)
+
+#### What & Why
+
+Defect Escape Rate measures the percentage of defects that escape to production compared to those caught by automated pipelines and tests across the software development lifecycle. This metric informs the effectiveness of our testing strategy and shift-left practices. A lower rate indicates stronger quality gates preventing defects from reaching customers.
+
+The metric supports drill-down by product group, enabling groups to track their own defect detection effectiveness.
+
+#### How It Works
+
+We measure "defects" in two ways:
+
+- **Defects that escaped**: Production bugs (issues with `type::bug` label)
+- **Defects caught**: Failed pipelines/tests that prevented problematic code from reaching production
+
+The formula calculates what percentage of total defects made it to production:
+
+```plaintext
+Defect Escape Rate = Defects Escaped / (Defects Escaped + Defects Caught)
+```
+
+**What We Count as "Defects Escaped":**
+
+- `type::bug` issues from the `gitlab-org/gitlab` project (canonical scope)
+- Or `type::bug` issues from the `gitlab-org` and `gitlab-com` groups (broad scope)
+
+**What We Count as "Defects Caught":**
+
+We use failed pipelines as a proxy for caught defects, assuming pipeline failures prevented problematic code from progressing further.
+
+Counted across these SDLC stages:
+
+1. **MR pipelines** - Failed pipelines in `gitlab-org/gitlab` and `gitlab-org/gitlab-foss`
+2. **Master pipelines** - Failed pipelines on the master branch  
+3. **Deployment E2E tests** - Failed E2E test pipelines running against deployment environments:
+   - Staging Canary, Staging Ref, Production Canary, Staging, Production, Preprod, Release (from ops.gitlab.net)
+   - Dedicated UAT (from gitlab.com)
+
+Note: E2E metrics track failed test pipelines that validate each environment, not failures from deployment pipelines themselves. These serve as quality gates before customer impact.
+
+For `gitlab-foss`: Only direct failures (push, schedule, merge_request_event sources) are counted. Downstream pipelines (source = `pipeline` or `parent_pipeline`) are excluded to avoid double-counting failures already captured in parent `gitlab-org/gitlab` pipelines.
+
+**Important Context on Measurement Precision:**
+
+The current implementation uses "failed pipeline" as a proxy for "defect caught," which includes all pipeline failures (infrastructure issues, timeouts, linting errors, etc.), not just test failures indicating functional defects. This broad definition results in Defect Escape Rate values around 5-10%.
+
+Future iterations measuring only test failures (functional defects) will likely show Defect Escape Rate values around 20-40%. This increase reflects that many pipeline failures catch non-functional issues (infrastructure, configuration) rather than code defects that would affect customers. The higher percentage doesn't indicate worse quality - it shows a more precise measurement of test effectiveness at catching functional defects.
+
+**Group-Level Defect Escape Rate:**
+
+Defect Escape Rate can be filtered by product group using MR `group::` labels. The underlying assumption is that engineers from a given group primarily generate defects in code they're responsible for - defects their test suite should catch.
+
+Specifically:
+
+- Bugs assigned to groups via `group::` labels on issues  
+- MR pipeline failures assigned to groups via `group::` labels on merge requests
+- Only MR pipeline failures can be attributed (we don't have `group::` labels on Master pipelines or E2E test pipelines)
+
+MRs and issues don't always have group labels set (e.g., 13% of MRs and 6% of issues in Oct-Dec 2025 lacked group labels).
+
+Future iterations would ideally use test ownership (`feature_category`) for attribution, providing direct measurement of which tests failed rather than inferring ownership from MR authorship. This requires adding group ownership data for all test frameworks, not just backend tests.
+
+#### Known Limitations
+
+**Data Collection:**
+
+- E2E pipeline failures retrieved manually via ops.gitlab.net API (not automated)
+- ops.gitlab.net pipeline data not available in ClickHouse or current Snowflake (legacy data stopped Aug 2025)
+- ClickHouse is our platform of choice for this metric, but we currently lack most required data (issues, merge requests, E2E pipelines). We plan to add this data in Q1 2026.
+
+**Global Defect Escape Rate Limitations:**
+
+- Current version counts all pipeline failures (infrastructure, timeouts, linting) not just functional test failures
+  - More precise test-only measurement would ideally be implemented in ClickHouse once data is available
+
+**Group Attribution Limitations:**
+
+- Group-level Defect Escape Rate only includes MR pipeline failures (Master/E2E failures cannot be attributed without group labels on those pipelines)
+- Group Defect Escape Rate percentages will be higher than global Defect Escape Rate due to smaller denominator (MR-only vs. all SDLC stages)
+- MR label attribution assumes engineers primarily create defects in their own code areas - may not hold for cross-functional work
+- MRs and issues don't always have group labels
+
+**Metric Variability:**
+
+Defect Escape Rate is inherently variable and can be influenced by factors unrelated to actual quality improvements:
+
+- **Master-broken incidents** temporarily inflate "defects caught" (master failures spike), artificially lowering Defect Escape Rate
+- **Infrastructure issues** causing pipeline failures inflate denominator, lowering Defect Escape Rate without reflecting better testing
+- **Flaky tests** causing spurious failures inflate "defects caught," creating false appearance of improvement
+- **CI capacity constraints** may reduce pipeline execution, potentially masking defects
+
+Until we can filter these confounding factors, month-to-month Defect Escape Rate changes should be interpreted cautiously. Sustained trends over multiple months are more meaningful than single-month variations.
+
+#### Planned Improvements
+
+**Q1 2026:**
+
+- Automate E2E pipeline data ingestion from ops.gitlab.net to ClickHouse
+- Add issue and merge request data to ClickHouse for full automation
+- Construct the dashboard in ClickHouse
+- Refine "defects caught" to count only pipelines that failed due to RSpec or Jest test failures (note: still includes flaky tests and master-broken incidents)
+
+**Future:**
+
+- Filter out infrastructure failures, flaky tests, and master-broken incidents for cleaner measurement
+- Expand test ownership data (`feature_category`) to enable accurate group attribution based on which tests failed
 
 ## How we work
 
