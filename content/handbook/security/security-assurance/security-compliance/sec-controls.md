@@ -12,19 +12,19 @@ tags:
 
 Security controls are safeguards and countermeasures implemented to reduce or mitigate risks to organizational assets and data.
 
-**Control Statements:**
+**Control Description:**
 
-A control statement is a clear, concise description of a security requirement. Well-written control statements follow a standard structure:
+A control description is a clear, concise statement of a security requirement. Well-written control description follow a standard structure:
 
 - **Subject:** What is being controlled (assets, systems, data, people, processes)
 - **Requirement:** What must happen or be in place
 - **Purpose:** What risk is being addressed
 
-This structure ensures controls are actionable, testable, and clearly communicate security requirements to both technical teams and auditors.
+This structure ensures controls are actionable, testable, and clearly communicate security requirements.
 
 ## Control Ownership
 
-For controls to operate effectively, clear ownership and accountability must be established. The GitLab Control Framework defines two key roles responsible for control design, operation, and evidence:
+For controls to operate effectively, clear ownership and accountability must be established. Two key roles are responsible for control design, operation, and evidence collection:
 
 **Control Owner**
 
@@ -207,6 +207,7 @@ Note: "RBCT" is also used as an "environment" to help differentiate controls tha
 | `Internal` | Control is risk-driven, either system-specific (based on data sensitivity or criticality) or addresses risks identified through organizational risk assessments |
 
 Internal control risk factors are defined through:
+
 - Data classification levels (Red, Orange) are defined in the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard.md)
 - System criticality tiers (Tier 1, Tier 2) are defined in the [Critical System Tiering](/handbook/security/security-assurance/security-risk/storm-program/critical-systems.md) methodology
 
