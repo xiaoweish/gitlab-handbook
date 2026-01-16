@@ -43,24 +43,24 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 
 ### Unit Tests
 
-- [ ] The `step-runner` packages MUST have 100% code coverage unless otherwise excluded.
+- [ ] The `step-runner` packages MUST have 80% code coverage unless otherwise excluded.
   See Appendix A for a list of included and excluded packages.
 
 - [ ] The `step-runner` unit tests MUST pass on Linux, Windows and MacOS runners.
 
-- [ ] The `step-runner` pipeline MUST fail if code coverage is not 100% or any operating system fails.
+- [ ] The `step-runner` pipeline MUST fail if code coverage is not 80% or any operating system fails.
 
-- [ ] The `gitlab-runner` packages primarily dedicated to functions (`commands/steps` and `steps`) MUST have 100% code coverage.
+- [ ] The `gitlab-runner` packages primarily dedicated to functions (`commands/steps` and `steps`) MUST have 80% code coverage.
 
-- [ ] The `gitlab-runner` pipeline MUST fail if code coverage is not 100%.
+- [ ] The `gitlab-runner` pipeline MUST fail if code coverage is not 80%.
 
-- [ ] The `gitlab-runner` `common` Golang functions which use step-runner MUST have 100% code coverage.
+- [ ] The `gitlab-runner` `common` Golang functions which use step-runner MUST have 80% code coverage.
   See Appendix A for a list of included functions.
-  Because the `common` package has a lot of non-functions related code we won't enforce 100% coverage in the pipeline.
+  Because the `common` package has a lot of non-functions related code we won't enforce 80% coverage in the pipeline.
 
-- [ ] All `moa` packages MUST have 100% coverage unless otherwise excluded.
+- [ ] All `moa` packages MUST have 80% coverage unless otherwise excluded.
 
-- [ ] The `moa` pipeline MUST fail if code coverage is not 100%.
+- [ ] The `moa` pipeline MUST fail if code coverage is not 80%.
 
 ### Integration Tests
 
@@ -217,194 +217,6 @@ They operate on runner infrastructure created and managed by the Runner Core and
 - [ ] At least one pilot project MUST use a runner deployed via Helm chart.
 - [ ] At least one pilot project MUST use a runner deployed via Runner Operator.
 
-## Appendix A - Unit Test Coverage
+## References
 
-Step Runner included packages and their code coverage as of 2026-01-15:
-
-```plaintext
-  Code Coverage by Package
-  ┌─────────────────────────────────────────────┬──────────┐
-  │                   Package                   │ Coverage │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/fileutil                                │ 100.0%   │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/internal/variables                  │ 89.3%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/proxy                               │ 87.5%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/internal/expression                     │ 85.9%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/internal/promote        │ 85.7%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/expression                          │ 84.6%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/internal/streamer/file              │ 84.1%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/service                             │ 84.1%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ cmd/ci                                      │ 83.3%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/internal/jobs                       │ 81.8%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/internal                │ 81.0%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/di                                      │ 79.2%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/fetch                   │ 78.3%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/build                   │ 78.0%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/internal/syncmap                        │ 77.8%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/cache/git                               │ 77.0%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ schema/v1                                   │ 76.4%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/internal/promote/remote │ 74.5%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ cmd/run                                     │ 71.7%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/promote                 │ 71.4%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/script                           │ 69.2%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/internal/fetch          │ 68.6%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ cmd/bootstrap                               │ 66.7%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/report                                  │ 66.7%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/step/oci/internal/build          │ 65.2%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ dist/steps/script/internal                  │ 62.5%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/runner                                  │ 57.8%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/client/basic                        │ 55.3%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ cmd/serve                                   │ 51.4%    │
-  ├─────────────────────────────────────────────┼──────────┤
-  │ pkg/api/client/extended                     │ 47.0%    │
-  └─────────────────────────────────────────────┴──────────┘
-```
-
-Step Runner excluded packages:
-
-```plaintext
-  1. Entry Points / Framework Code (Trivial)
-  ┌────────────────┬───────┬───────────┬───────────────────────────────────────────────────────┐
-  │    Package     │ Lines │ Functions │                  Why No Tests Needed                  │
-  ├────────────────┼───────┼───────────┼───────────────────────────────────────────────────────┤
-  │ main.go (root) │ 22    │ 1         │ Simple entry point calling cmd.NewRootCmd().Execute() │
-  ├────────────────┼───────┼───────────┼───────────────────────────────────────────────────────┤
-  │ cmd/ (root.go) │ 13    │ 1         │ Creates a Cobra command with hardcoded strings        │
-  └────────────────┴───────┴───────────┴───────────────────────────────────────────────────────┘
-
-  2. Data Structures Only (Trivial)
-  ┌─────────────────┬───────┬───────────┬────────────────────────────────────────────────────────────────┐
-  │     Package     │ Lines │ Functions │                      Why No Tests Needed                       │
-  ├─────────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────┤
-  │ pkg/api/        │ 11    │ 2         │ Simple socket path utilities, no logic                         │
-  ├─────────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────┤
-  │ pkg/api/client/ │ 43    │ 1         │ Enums, constants, and structs with one trivial String() method │
-  ├─────────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────┤
-  │ pkg/precond/    │ 6     │ 1         │ Single MustNotBeNil() panic helper                             │
-  └─────────────────┴───────┴───────────┴────────────────────────────────────────────────────────────────┘
-
-  3. Thin CLI Wrapper (Low Complexity)
-  ┌────────────┬───────┬───────────┬────────────────────────────────────────────────────────────────────┐
-  │  Package   │ Lines │ Functions │                        Why No Tests Needed                         │
-  ├────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────────┤
-  │ cmd/proxy/ │ 24    │ 1         │ Delegates immediately to proxyapi.Proxy() which has 87.5% coverage │
-  └────────────┴───────┴───────────┴────────────────────────────────────────────────────────────────────┘
-
-  4. Test Utilities / Builders (Test Infrastructure)
-  ┌─────────────────────────┬───────┬───────┬───────────────────────────────────────┐
-  │         Package         │ Lines │ Files │          Why No Tests Needed          │
-  ├─────────────────────────┼───────┼───────┼───────────────────────────────────────┤
-  │ pkg/testutil/           │ 101   │ 1     │ Test helper for running steps         │
-  ├─────────────────────────┼───────┼───────┼───────────────────────────────────────┤
-  │ pkg/testutil/bldr/      │ 869   │ 18    │ Builder pattern for test fixtures     │
-  ├─────────────────────────┼───────┼───────┼───────────────────────────────────────┤
-  │ dist/.../testutil/bldr/ │ 580   │ 9     │ OCI image/registry builders for tests │
-  └─────────────────────────┴───────┴───────┴───────────────────────────────────────┘
-  These are the test infrastructure. Their correctness is validated by the tests that use them.
-
-  5. Integration Test Fixtures (Trivial CLI Tools)
-  ┌────────────────────────────────────────┬───────┬───────────────────────────┐
-  │                Package                 │ Lines │          Purpose          │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/copy_file/      │ 47    │ Copies files for tests    │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/echo/           │ 38    │ Outputs JSON for tests    │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/exit/           │ 18    │ Exits with specified code │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/export_env/     │ 37    │ Writes env vars           │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/greeting/       │ 20    │ Simple greeting step      │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/secret_factory/ │ 38    │ Generates test secrets    │
-  ├────────────────────────────────────────┼───────┼───────────────────────────┤
-  │ integration_test/steps/sleep/          │ 26    │ Sleeps for duration       │
-  └────────────────────────────────────────┴───────┴───────────────────────────┘
-  These are test fixtures - minimal binaries used during integration tests. They're tested implicitly.
-
-  6. Generated Code
-  ┌─────────┬───────┬──────────────────────────────────────────────┐
-  │ Package │ Lines │             Why No Tests Needed              │
-  ├─────────┼───────┼──────────────────────────────────────────────┤
-  │ proto/  │ ~2000 │ Auto-generated protobuf code from step.proto │
-  └─────────┴───────┴──────────────────────────────────────────────┘
-  Generated code correctness is guaranteed by the protobuf compiler.
-```
-
-GitLab Runner functions in `common` using step-runner (21 total):
-
-```plaintext
-  ┌───────────────────────────┬──────────┬───────────────────────────────────────────────────────────────────────────────┐
-  │         Function          │ Coverage │                             Direct/Indirect Usage                             │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ newJobInputs              │ 90.9%    │ Direct - uses expression.Sensitive, expression.Input, expression.NewEvaluator │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Expand                    │ 81.8%    │ Direct - uses expression.Sensitive                                            │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Error                     │ 100.0%   │ Indirect - error wrapper                                                      │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ MoaKind                   │ 100.0%   │ Indirect - type conversion                                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ UnmarshalJSON (JobInput)  │ 83.3%    │ Indirect - calls validate                                                     │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ validate                  │ 100.0%   │ Indirect - validates input                                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ UnmarshalJSON (JobInputs) │ 87.5%    │ Indirect - calls newJobInputs                                                 │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ All                       │ 0.0%     │ Indirect - iterates expression.Input slice                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Attr                      │ 80.0%    │ Indirect - accesses expression.Input slice                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Get                       │ 66.7%    │ Indirect - calls Attr                                                         │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Keys                      │ 75.0%    │ Indirect - iterates expression.Input slice                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Len                       │ 100.0%   │ Indirect - returns length of inputs                                           │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ Values                    │ 0.0%     │ Indirect - iterates expression.Input slice                                    │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ WithMarks                 │ 0.0%     │ Indirect - returns JobInputs                                                  │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ ExpandInputs              │ 83.3%    │ Indirect - calls processStruct                                                │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ processStruct             │ 88.5%    │ Indirect - calls Expand                                                       │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ tryExpanderInterface      │ 87.5%    │ Indirect - calls Expand interface                                             │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ expandStringField         │ 77.8%    │ Indirect - calls inputs.Expand                                                │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ expandSlice               │ 85.7%    │ Indirect - calls expand functions                                             │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ expandStringSlice         │ 100.0%   │ Indirect - calls expandStringField                                            │
-  ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
-  │ expandStructSlice         │ 100.0%   │ Indirect - calls processStruct                                                │
-  └───────────────────────────┴──────────┴───────────────────────────────────────────────────────────────────────────────┘
-```
+- Prior art: https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/36787

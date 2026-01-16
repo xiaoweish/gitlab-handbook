@@ -224,6 +224,10 @@ Finally all the compiled inputs and outputs for each step are collected in a ste
 - See the [GitLab Steps ADR 001: Bootstrap Step Runner](decisions/001_initial_support.md).
 - See the [Baseline Step Proto](implementation.md).
 
+### Testing
+
+- [Script-to-Functions Migration Test Plan](migration-test-plan.md)
+
 ## References
 
 - [GitLab Issue #215511](https://gitlab.com/gitlab-org/gitlab/-/issues/215511)
