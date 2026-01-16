@@ -35,8 +35,8 @@ If at any point you are escalating to a higher level and find the target unavail
 
 The severity of an incident is dependend on the highest criticality level and highest impact level. Using these, you can determine the severity level from the table below:
 
-|  | Impacts customers | Breaks workflows | Impaired workflows | Inconvenience |
----|:-----------------:|:----------------:|:------------------:|:-------------:|
+|   | Impacts customers | Breaks workflows | Impaired workflows | Inconvenience |
+|---|:-----------------:|:----------------:|:------------------:|:-------------:|
 | Mission Critical | 1 | 1 | 2 | 2 |
 | Business Critical | 1 | 2 | 2 | 3 |
 | Business Operational | 2 | 2 | 3 | 4 |
