@@ -33,7 +33,7 @@ If at any point you are escalating to a higher level and find the target unavail
 
 ## Severity
 
-The severity of an incident is dependend on the highest criticality level and highest impact level. Using these, you can determine the severity level from the table below:
+The severity of an incident is dependent on the highest criticality level and highest impact level. Using these, you can determine the severity level from the table below:
 
 |   | Impacts customers | Breaks workflows | Impaired workflows | Inconvenience |
 |---|:-----------------:|:----------------:|:------------------:|:-------------:|
@@ -46,12 +46,12 @@ The severity of an incident is dependend on the highest criticality level and hi
 
 The time we set to resolve incidents depends on their severity. This time also determine the time between each escalation.
 
-| Critical level | Target resolution time | When to escalate |
+| Severity level | Target resolution time | When to escalate |
 |----------------|------------------------|------------------|
-| Mission Critical | 1-2 hours | 10 minutes without resolution | 
-| Business Critical | 2-4 hours | 30 minutes without resolution | 
-| Business Operational | 24-48 hours | 8 hours without resolution | 
-| Administrative | 48-72 hours | 24 hours without resolution | 
+| Severity 1 | 1-2 hours | 10 minutes without resolution |
+| Severity 2 | 2-4 hours | 30 minutes without resolution |
+| Severity 3 | 24-48 hours | 8 hours without resolution |
+| Severity 4 | 48-72 hours | 24 hours without resolution |
 
 ## Handling incidents
 
