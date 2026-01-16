@@ -42,7 +42,7 @@ Our operational strategy is [documented in our internal handbook](https://intern
 Teams within Developer Relations are reachable in these Slack channels:
 
 - [#dev-advocacy-team](https://gitlab.slack.com/archives/CMELFQS4B): the [Developer Advocate](/handbook/marketing/developer-relations/developer-advocacy/) team shares content updates, thought leadership & product ideas, and support community responses, CFPs, etc.
-- [#community-programs](https://gitlab.slack.com/archives/C024ZBWK5KJ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
+- [#strategy-programs](https://gitlab.enterprise.slack.com/archives/CB21NTDJQ): for all inquiries regarding [GitLab Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
 - [#contributor-success](https://gitlab.slack.com/archives/C02R0NE6P6C): for all inquiries regarding [Contributor Success](/handbook/marketing/developer-relations/contributor-success/)
 
 ### Email us
@@ -140,7 +140,7 @@ We use team-wide calendars for collective notification and to manage team logist
 
 ### Developer Relations OKRs
 
-Every quarter, we work on [team Objectives and Key Results (OKRs)](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=division%3A%3AMarketing&label_name%5B%5D=OKR&label_name%5B%5D=Department%3A%3ADeveloper%20Relations&first_page_size=20) that align with company OKRs.
+Every quarter, we work on [team Objectives and Key Results (OKRs)](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=Division%3A%3AMarketing&label_name%5B%5D=OKR&label_name%5B%5D=Department%3A%3ADevRel%20%26%20Strategy&first_page_size=20) that align with company OKRs.
 
 OKRs we seek to align with:
 
