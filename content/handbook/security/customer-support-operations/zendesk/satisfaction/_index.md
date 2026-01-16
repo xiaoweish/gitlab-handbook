@@ -6,6 +6,7 @@ aliases:
 - '/handbook/security/customer-support-operations/docs/zendesk/ces/'
 - '/handbook/security/customer-support-operations/docs/zendesk/ssat/'
 - '/handbook/security/customer-support-operations/workflows/zendesk/ssat/'
+- '/handbook/security/customer-support-operations/workflows/zendesk/ces/'
 ---
 
 This guide covers satisfaction tracking at GitLab, including the transition from Zendesk's built-in satisfaction surveys to our custom CES (Customer Effort Score) implementation.
