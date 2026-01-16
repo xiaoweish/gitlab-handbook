@@ -96,7 +96,7 @@ There are four teams in the Security Assurance department.
 - [Security Certifications and Attestations](../security-assurance/security-compliance/certifications/)
 - [User Access Reviews (non-SOX)](/handbook/security/security-assurance/security-compliance/access-reviews/)
 - [Observation management for control failures and Tier 3 (system-level) risks](/handbook/security/security-assurance/observation-management-procedure/)
-- [GitLab Production Readiness: Compliance Assessment](/handbook/security/security-assurance/production-readiness-compliance-assessment/)
+- [Security Assurance System Intake](/handbook/security/security-assurance/security-compliance/sec-controls.md)
 
 ## <i id="biz-tech-icons" class="far fa-newspaper"></i> Core Tools and Systems
 

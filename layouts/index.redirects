@@ -296,6 +296,9 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/mentorship/ /handbook/people-group/learning-and-development/mentor/ 301
 /handbook/engineering/careers/mentoring/ /handbook/people-group/learning-and-development/mentor/ 301
 
+# Consolidated process pages for compliance readiness assessments - remove 2026-03-26
+/handbook/security/security-assurance/production-readiness-compliance-assessment/ /handbook/security/security-assurance/security-compliance/sec-controls/ 301
+
 # AI Engineering new organization - remove 2026-03-31
 /handbook/engineering/ai/code-creation/ /handbook/engineering/ai/ai-coding 301
 /handbook/engineering/ai/code-creation/knowledge-graph /handbook/engineering/ai/context-systems/knowledge-graph 301

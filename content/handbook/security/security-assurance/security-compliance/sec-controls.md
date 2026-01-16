@@ -55,39 +55,121 @@ GCF security controls are assessed at the entity, shared process, or system leve
 Control Owner - Ensures that the design of the control and the control activities operate effectively and is responsible for remediation of any control activities that are required to bring that control into a state of audit-readiness.
 Process Owner - Supports the operation of the control and carries out the process designed by the control owner. The process owner is most likely to be interviewed by an auditor to determine whether or not the process is operating as intended.
 
-## Security System Intake
+## Security Assurance System Intake
 
-To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls/#gitlab-control-framework-gcf) and compliance programs  (e.g., [Security Compliance Program](/handbook/security/security-assurance/#i-classfab-fa-gitlab-fa-fw-stylefont-size85em-aria-hiddentruei-core-competencies) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/sarbanes-oxley/)).
+To assess newly acquired/developed systems that enable security controls OR are/may be in scope for compliance programs for potential inclusion into our [GitLab Control Framework (GCF)](/handbook/security/security-assurance/security-compliance/sec-controls.md/#gitlab-control-framework-gcf) and compliance programs  ([Security Compliance Program](/handbook/security/security-assurance/security-compliance/certifications.md) and [SOX Program](https://internal.gitlab.com/handbook/internal-audit/)), Security Assurance teams work together through the following process.
+
+### Security Assurance System Intake Process Overview
+
+```mermaid
+graph TD
+   subgraph Intake[Intake]
+    Start1[Zip Request]
+    Start2[Tagged in PRR]
+   end
+
+   subgraph Assessment
+     subgraph SecRisk[Security Risk]
+       TPRM[TPRM Assessment]
+       PotentialCertImpact{Potential External Certification Impact?}
+       End1[No additional<br/> procedures needed]
+       Tag[Tag Security Compliance]
+    end
+    subgraph SecComp1[Security Compliance]
+     Review[Review Issue]
+     ConfirmedImpact{Conirmed External<br/>Cert Impact?}
+     HighRisk{High Risk<br/>Implementation or<br/>Significant Change?}
+     end
+    end
+
+   subgraph AddProc[Additional Procedures]
+    subgraph SecComp2[Security Compliance]
+       Scope[Scope and<br/>Walkthrough/Test<br/>Controls]
+     end
+   end
+
+   subgraph Decision[Decision Making <br/>and Documentation]
+     subgraph SecComp3[Security Compliance]
+       Document1[Document Rationale<br/>in Issue]
+       GAS[Document in GAS]
+       Update[Update CCM Schedule/Issues<br/>and External Certification<br/>Technical Scope Wiki]
+     end
+   end
+
+    Start1 --> TPRM
+    Start2 --> Review
+    TPRM --> PotentialCertImpact
+    PotentialCertImpact -->|No| End1
+    PotentialCertImpact -->|Yes| Tag
+    Tag --> Review[Review Issue]
+    Review --> ConfirmedImpact
+    ConfirmedImpact -->|No| HighRisk
+    ConfirmedImpact -->|Yes| Scope
+    HighRisk -->|No| Document1
+    HighRisk -->|Yes| Scope
+    Scope --> GAS
+    GAS --> Update
+
+style Intake fill:#E5E4E2
+style Start1 fill:#fc6d26
+style Start2 fill:#fc6d26
+style Assessment fill:#E5E4E2
+style SecRisk fill:#e1ddee
+style TPRM fill:#fc6d26
+style PotentialCertImpact fill:#fca326
+style End1 fill:#fc6d26
+style Tag fill:#fc6d26
+style SecComp1 fill:#bbb1d8
+style SecComp2 fill:#bbb1d8
+style SecComp3 fill:#bbb1d8
+style Review fill:#fc6d26
+style ConfirmedImpact fill:#fca326
+style HighRisk fill:#fca326
+style AddProc fill:#E5E4E2
+style Scope fill:#fc6d26
+style Decision fill:#E5E4E2
+style Document1 fill:#fc6d26
+style GAS fill:#fc6d26
+style Update fill:#fc6d26
+
+```
 
 ### 1. System identification
 
-Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (e.g., SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Compliance Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
+Our goal is to identify systems that enable security controls (e.g., access management system) OR systems that are (or may be) subject to regulatory (for example, SOX) or compliance requirements (SOC2, PCI) as early as possible. As we develop new features/systems and engage with third parties for services, we assess the use of the system and whether or not it meets the criteria described above. Existing systems can also be ingested into the Security Assurance System Intake process. Examples of these could include systems whose functionality has expanded to support security controls or instances where our understanding of a security control has improved resulting in the identification of a previously uncredited supporting system.
 
-If the system meets the criteria, we open up a new [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform).
+Identification of systems typically happens in one of the following ways:
 
-### 2. Creating Security Compliance Intake Issue
+1) Zip Alerts: Systems that are newly procured that will access red or orange data go through Zip, which triggers the [TPRM Assessment process](/handbook/security/security-assurance/security-risk/third-party-risk-management.md/#what-triggers-a-tprm-assessment).
+2) Directly tagged in a [Production Readiness Review](/handbook/engineering/infrastructure/production/readiness.md) MR
 
-[Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) asks the author to include details related to the system including:
+### 2. System Assessment
 
-- System overview
-- Implemented security controls or impacted regulatory or compliance program
-- Link to TPRM reviews or Production Readiness reviews
-- [Critical System Tier](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) (CST)
-- Key Contact Details
-- Deployment model and implementation status
-- Data classification
-- Regulatory scope (supported by Security Compliance and [Internal Audit](https://internal.gitlab.com/handbook/internal-audit/))
-The author of the issue completes as much of the issue as they can and assigns it to the Security Risk team for completion/triage (if the issue is not originally created by the Security Risk team).
+Based on the intake method, Security Compliance or Security Risk will review the information provided. If the new or changing system will potentially impact an external certification, Security Compliance will assess the system for inclusion in the [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope').
 
-### 3. Security Compliance workflow
+A [Security Compliance Intake Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/security-compliance-intake/-/issues/new?issue[title]=System%20Intake:%20%5BSystem%20Name%20FY2%23%20Q%23%5D&issuable_template=intakeform) may be used to document our assessment and decision, but it is not mandatory.
 
-Once the Security Compliance Intake issue is populated, Security Risk assigns the issue to the Security Compliance team to complete the following tasks to incorporate the system into our Security Compliance Program:
+If Security Compliance determines the system should be in scope, they will perform the following tasks:
 
 - Determine impact (if any) to compliance control environment (for example, determining if applicable to the PCI environment and need for inspecting PCI AoC and Responsibility Matrix documentation)
 - Notify stakeholders and system owners of upcoming testing requirements
 - Incorporate testing requirements (driven by CST and regulatory/compliance requirements) and recommendations into the fiscal year audit schedule
 - Determine when [user access reviews](/handbook/security/security-assurance/security-compliance/access-reviews/) for the new system need to start and communicate to compliance teams
 
+### 3. Security Compliance Additional Procedures
+
+Once the Security Compliance performs the assessment for inclusion in external certification scope, the team may elect to perform walkthroughs or testing of these controls.
+
+Additionally, if the system poses a high risk to the environment (regardless of scoping), the team may also perform additional control testing. The Production Readiness Assessment Template (template being developed) may be used to document this testing.
+
+### 4. Documentation
+
+Security Compliance makes documentation updates as follows:
+
+- GAS - results for any control testing performed are documented in GAS Assessments
+- [External Audit 'Technical Scope'](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/security-compliance/-/wikis/External-Audit-'Technical-Scope') - changes to the scope are reflected in this wiki page
+- Continuous Control Monitoring (CCM) Testing Issues/Schedule - needed updates to the CCM based on scoping changes are made to ensure future testing is performed
+
 ## References
 
-<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance</a>
+<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance Team page</a>

@@ -16,7 +16,7 @@ tags:
 
 As new GitLab security controls are identified that need to be implemented by the Security Compliance Teams for compliance or regulatory reasons, these controls follow an established process in order to make that implementation successful.
 
-These lifecycle phases are managed via GitLab's governance, risk and compliance (GRC) application.
+These lifecycle phases are managed in GitLab's governance, risk and compliance (GRC) application.
 
 ## Scope
 
@@ -77,7 +77,7 @@ Remediation is the phase of the lifecycle where required changes are made to the
 
 Controls that are tested with no observations noted during that testing activity are determined to be in an operational state. This indicates that the design and operating effectiveness of this control are at or above the level required to meet the current needs of the security compliance program.
 
-Controls in an operating state will still need to be re-tested as determined by the risk rating of the control to ensure no substantive changes have occured which would impact the design or operating effectiveness of that control.
+Controls in an operating state will still need to be re-tested as determined by the risk rating of the control to ensure no substantive changes have occurred which would impact the design or operating effectiveness of that control.
 
 ## Exceptions
 
@@ -87,4 +87,4 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 
 - [Controlled Document Procedure](/handbook/security/controlled-document-procedure/)
 
-<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance</a>
+<a href="../security-compliance/" class="btn bg-primary text-white btn-lg">Return to the Security Compliance Team page</a>
