@@ -236,7 +236,7 @@ A breakdown of possible values for our modified version is:
 
 We take the scores from the above values and use the following equation to calculate a RICE score:
 
-(Reach * Impact * Confidence) / Effort
+(Reach × Impact × Confidence) / Effort
 
 You can use [this calculator](https://docs.google.com/spreadsheets/d/1SVIRUJ9UmmMSXl0-WZSBP2KueTzGxJfBH4zir61WTFY/edit?gid=0#gid=0) (requires GitLab Google account access) to quickly generate a RICE score.
 
