@@ -120,10 +120,9 @@ Here the DRI will:
 
 After doing so, the DRI needs to:
 
-- ensure a [priority label](/handbook/content/handbook/security/customer-support-operations/gitlab/labels#priority-labels) is present on the issue
-- ensure a [request type label](/handbook/content/handbook/security/customer-support-operations/gitlab/labels#request-type-labels) is present on the issue
-- ensure a [customer label](/handbook/content/handbook/security/customer-support-operations/gitlab/labels#customer-labels) is present on the issue
-- ensure a [roadmap label](/handbook/content/handbook/security/customer-support-operations/gitlab/labels#roadmap-labels) is present on the issue (if the issue is tied to a roadmap item)
+- ensure a [priority label](/handbook/security/customer-support-operations/gitlab/labels#priority-labels) is present on the issue
+- ensure a [customer label](/handbook/security/customer-support-operations/gitlab/labels#customer-labels) is present on the issue
+- ensure a [roadmap label](/handbook/security/customer-support-operations/gitlab/labels#roadmap-labels) is present on the issue (if the issue is tied to a roadmap item)
 
 With that in place, the DRI will then move the issue to the next stage depending the request type:
 
