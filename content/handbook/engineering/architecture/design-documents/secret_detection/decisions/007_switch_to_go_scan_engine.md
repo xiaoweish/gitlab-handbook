@@ -58,7 +58,7 @@ The proposal was explore other performant languages and regex engines suitable f
 
 ### Conclusion
 
-The [final conclusion](https://gitlab.com/gitlab-org/gitlab/-/issues/526227#note_2491660337) for the language and regex engine came out to be the combination of **Go and Vectorscan (Port)**. 
+The [final conclusion](https://gitlab.com/gitlab-org/gitlab/-/issues/526227#note_2491660337) for the language and regex engine came out to be the combination of **Go and Vectorscan (Port)**.
 
 Results for micro-benchmarking and grpc throughput testing can be found [here](https://gitlab.com/gitlab-org/gitlab/-/issues/526227#note_2460625471). The source code and dataset used for testing can be found [here](https://gitlab.com/vbhat161/regex-performance).
 

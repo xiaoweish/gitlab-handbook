@@ -60,7 +60,7 @@ Touchpoints represent individual marketing interactions or engagements with pros
 
 ### Linear MQLs
 
-Linear MQLs use a fractional attribution model that distributes credit for an MQL across all touchpoints that occurred before the person became an MQL. 
+Linear MQLs use a fractional attribution model that distributes credit for an MQL across all touchpoints that occurred before the person became an MQL.
 
 **How it works:**
 
@@ -139,3 +139,19 @@ The "Cohort Data on" dropdown changes how the entire dashboard calculates and di
 - Use **Touchpoint** for campaign performance analysis and general activity reporting
 - Use **MGP** for pipeline attribution and ROI analysis
 - Use **MQL** for MQL generation campaign analysis
+
+### MQL Selector
+
+The `MQL Type` selector on the Dashboard changes what MQL metric is shown.
+The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales Dev. This default is set to match our Sales Dev Reporting and how Marketing sets MQL targets.
+
+**The Options Are:**
+
+- Worked MQLs - The default, shows Linear MQLs that have been worked by Sales Dev.
+- All MQLs - Shows Linear MQLs, regardless of whether they have been worked by Sales Dev.
+- Member MQLs - Shows all MQLs regardless of when their MQL date occurred, only restricts to the cohort (e.g. Touchpoints) date range. This is a legacy calculation method from the previous dashboard.
+
+**Key differences:**
+
+- Worked/All MQLs use linear attribution and respect the timeline (touchpoint must occur before MQL date)
+- Member MQLs ignore MQL timing and simply count any person with an MQL date who had touchpoints in your selected timeframe

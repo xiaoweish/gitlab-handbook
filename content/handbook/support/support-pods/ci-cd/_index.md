@@ -25,7 +25,6 @@ In the context of "CI/CD" it can be hard to pinpoint where exactly a problem fit
 
 ## Support Pod members
 
-- Lead: {{< member-by-name "Manuel Grabowski" >}} (`@manuelgrabowski`) (Interested in co-leading? Let me know!)
 - {{< member-by-name "Cleveland Bledsoe Jr" >}} (`@cleveland`)
 - {{< member-by-name "Ryan Kelly" >}} (`@rkelly`)
 - {{< member-by-name "Elif Munn" >}} (`@e_munn`)

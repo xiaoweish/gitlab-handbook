@@ -37,9 +37,10 @@ params:
     sidebar_menu_compact: false
     sidebar_menu_foldable: true
     sidebar_cache_limit: 1000
-    sidebar_menu_truncate: 120
+    sidebar_menu_truncate: 125
     navbar_logo: true
     footer_about_disable: true
+    showLightDarkModeMenu: true
   copyright: "GitLab"
   privacy_policy: https://about.gitlab.com/privacy/
   links:
@@ -72,10 +73,6 @@ menu:
       name: GitLab
       url: https://about.gitlab.com/
       pre: '<i class="fab fa-gitlab"></i>'
-    - weight: 2
-      name: TeamOps
-      url: https://about.gitlab.com/teamops
-      pre: '<i class="fa-solid fa-arrows-spin"></i>'
 
 mediaTypes:
   text/netlify:
@@ -95,15 +92,15 @@ markup:
   goldmark:
     renderHooks:
       link:
-        enableDefault: true
+        useEmbedded: fallback
     parser:
       attribute:
         block: true
     renderer:
       unsafe: true
   highlight:
-    style: tango
     tabWidth: 2
+    noClasses: false
   tableOfContents:
     startLevel: 2
     endLevel: 4
@@ -116,10 +113,6 @@ security:
 canonifyURLs: true
 pluralizeListTitles: false
 enableEmoji: true
-
-theme:
-- gitlab.com/gitlab-com/content-sites/docsy-gitlab
-- github.com/google/docsy
 
 module:
   proxy: https://proxy.golang.org
@@ -139,3 +132,5 @@ ignoreErrors:
   # Do not fail to build when we fail to fetch a tweet
   # https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/178
   - error-tweet-failed
+
+timeout: "300s" # Extend hugo timeout

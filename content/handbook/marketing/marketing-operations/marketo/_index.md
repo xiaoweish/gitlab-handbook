@@ -254,19 +254,23 @@ A slide deck of the "why" we use a scoring model, along with a few pointers, can
 
 #### Scoring Model Updates
 
-Working with the Sales Development and Marketing Analytics teams, Marketing Operations updates our lead scoring model during Q4 each fiscal year. Restricting the time we update our model allows us to compare our MQL year-over-year volume fairly. Instead of needing to account for changes throughout the year, we condense them to a smaller timeframe that we can note in our reporting. 
+Working with the Sales Development and Marketing Analytics teams, Marketing Operations updates our lead scoring model during Q4 each fiscal year. Restricting the time we update our model allows us to compare our MQL year-over-year volume fairly. Instead of needing to account for changes throughout the year, we condense them to a smaller timeframe that we can note in our reporting.
 
 To share feedback on our Lead Scoring model during the year, please leave a comment in [this epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/5621), or link an existing issue to that epic. We review this issue often and consider each item when updating our Lead Scoring model, if we consider the change to be a bug fix, we will consider to update it before the Q4 timeframe.
 
 When leaving feedback, it is important to provide effective details regarding why the change is being requested. Without those details, changes will take longer to research and may over time lose the needed context behind their validity. At the minimum, please include:
 
-- A link to an affected SFDC lead - OR for multiple leads a Google sheet including columns useful for analysis OR a SFDC report 
+- A link to an affected SFDC lead - OR for multiple leads a Google sheet including columns useful for analysis OR a SFDC report
 - A summary of the perceived problem and how it is influencing workflows
 - If applicable, list a recent campaign that should have scored more/less
 
 #### Scoring Revamp FY25Q1
 
 For details on the data driven changes made to lead scoring at the beginning of FY25, refer to [this slide deck](https://docs.google.com/presentation/d/14bTq_KOyG7jHJR7vghcUVAZ_tMSOgbAN7hI8auI49eU/edit#slide=id.g1d24c3e4ddd_5_252) and [this slide deck](https://docs.google.com/presentation/d/1B8Q3Rq6O7-641rFoGOJOG6TxKHM_uAU29Ejbzqr2KMI/edit#slide=id.g1d24c3e4ddd_5_252) to review the data set findings.
+
+#### Scoring Logic Documentation
+
+All smart campaigns that **directly** affect scores have been documented and can be found in [this Google Sheet](https://docs.google.com/spreadsheets/d/1A8ip-_e7CODnZjkigwy6zHV9uT6sqzAoeornixaK8IY/edit?gid=0#gid=0). Note this is only available to internal GitLab team members.
 
 #### Auto-MQL
 
@@ -278,15 +282,16 @@ Based on certain criteria, a lead may auto-MQL. Note that any auto-MQL is consid
 
 | Auto-MQL Behavior | Campaign Description | Points Assigned | Schedule/Flow Limit |
 | ------ | ------ | ------ | ------|
-|   Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
-|  Inbound  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
+| Follow Up Requested  | Follow Up Requested, <br> Conference > Meeting Attended   | +100 | Everytime |
+| Inbound - High  | Contact Request, <br> Renewals, <br> [Hand Raise PQL](/handbook/product/product-principles/#a-pql-can-be-further-broken-down-into-two-types-usage-and-hand-raise), <br> In-app Health Check, <br> Duo Requests <br> | +100 | 1/day |
 | [PTP Score](https://internal.gitlab.com/handbook/sales/propensity_models/)  |Newly assigned a 4 or 5 score via the Propensity Model alongside being assigned an `A` or `B` ranking via Lead Score Classification.<br> See [Educational deck](https://docs.google.com/presentation/d/1dxSXekzw-SIF1g4pjNf6QGNBUY1L6euggsqqr9BTHUY/edit#slide=id.g1d24c3e4ddd_5_252) or handbook for details <br>  | +100 | 1/90 days |
 | Web Chat - <br>Qualified  |Web chat interaction or meeting scheduled | +100 | 1/day |
 |* Inbound - Med|Inbound form, not above and excluding Startup applicants |    +100|1/day|
+|MM+ Valuable Trials | MM+ and Valuable Trials (SaaS & Self-Managed) |+100 |1/6 months|
 
 #### Behavior Scoring
 
-Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitues a `success`.
+Behavior scoring is based on the actions that person has taken. The cadence of how often they can be scored is listed below. Behavior scoring is nulled after `Person Score` exceeds `300 pts`. For campaign scoring, there must be a success in order to capture the score, those below are marked with a *. Refer to the [programs page and progression statuses](/handbook/marketing/marketing-operations/campaigns-and-programs) to see what constitutes a `success`.
 
 |**Behavior**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:--------:|:-------:|:-----:|:--------:|
@@ -296,14 +301,16 @@ Behavior scoring is based on the actions that person has taken. The cadence of h
 |* Program Low | Conference > Attended, <br> Paid Social  |+10| Everytime|
 |* Content - High|Analyst Reports| +35|Everytime|
 |* Content - Med|Gated Content|+15|  Everytime|
-|* Content -  Low|Content Syndication|+10| Everytime|
+|* Content -  Low|Content Syndication|+10| 1/30 days|
+| Integrate Content Syndication - Double Tap|Integrate lead downloaded two content syndication assets (additional to regular CS score)|+10|1/30 days|
 |* Survey - Med|(None Defined)    |+30| Everytime|
 |* Survey - Low|Googleforms, <br> Default    |+15|  Everytime|
 |* PathFactory |Consumes PF content|+10| Everytime|
 |Subscription|Fills out Subscription Form    |+5|1/week    |
-|* Trial - Default | SaaS,<br>Subscription Portal   |    +20| 1/day    |
-|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed,<br>Subscription Portal   |    +10|1/day    |
-|* Trial | SaaS,<br>Self-Managed,<br>Subscription Portal   |    +30| 1/day    |
+|* Trial - Default | SaaS  |    +20| 1/day    |
+|* Trial - Personal | Signed up with generic email domain: <br> SaaS,<br>Self-Managed|    +10|1/day    |
+|* Trial | SaaS,<br>Self-Managed  |    +30| 1/day    |
+|Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
 
 ##### Interaction Boosters
 
@@ -312,8 +319,7 @@ Boosts to scores occur when a special action takes place above the traditional a
 |**Interaction Boosters**|Campaign Description|**Points Assigned**|**Schedule/Flow Limit**|
 |:-------------:|:-------:|:-----:|:--------:|
 |Re-MQL Score|    Status is Nurture,user takes an activity that increases behaviour score<br>MQL Counter >0    |+20    |    1/month|
-|Visits Key Webpage|`/pricing/`,<br> `/sales`,<br> `/install`,<br> `/features`,<br> `/direction`,<br> `/solutions/startups/`,<br> `/releases/gitlab-com/`    |+25    |1/week    |
-| [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab | +20| 1/ 3 month|
+| [6QA identified](/handbook/marketing/marketing-operations/6sense/#marketo) | When 6sense's predictive intent data model identifies leads and contacts showing interest in GitLab. Leads that have been pushed to Marketo via Integrate's DAP tool are excluded for 30 days from last Integrate push | +20| 1/ 3 month|
 
 <!--|PF Engagement Booster 2|Engagement Time > 4 minutes|+15|Everytime|
 |PF Engagement Booster 1|Engagement Time >  2 minutes < 4 minutes|+10|Everytime|
@@ -346,7 +352,6 @@ Please note that score decay also applies to scores frozen by the lead being in 
 |Web: Visits Low Value|`/jobs`, `/careers`, `/unsubscribe`|    -10    |1/day|
 |Email:  Bounce    |Email Hard Bounces|    -20|1/month|
 |Email: Unsubscribed|Unsubscribed from Email|    Score Reset based on Demographic score    |1/month|
-
 | **Demographic Decay** |**Campaign Description**|**Points Removed**|**Schedule/Flow Limit**|
 |Generic Domain|[Contains generic email domain](https://docs.google.com/spreadsheets/d/1IO7DAIvhAhvIydkvLjwP-X_g97Zharf8JpkSVIsmiSs/edit?usp=sharing)|    -10    |Once|
 |Seniority - Negative|[Find descriptions here](https://docs.google.com/spreadsheets/d/1EztHU53vE9Y_mmxlb4taQJ5_oo7CatdFvZNxbMklJf4/edit?usp=sharing)|    -10    |    Once|
@@ -364,7 +369,7 @@ The Lead Classification Matrix and the Lead Classification Definitions Table [ex
 
 The lead classification score --and its visual companion matrix-- is designed to help prioritize lead follow-up based on both profile fit and engagement levels. The `demographic fit` of a lead is associated with letters/columns `A`, `B`, `C` and `D`. The `behavior level` of a lead is associated with rows `1`, `2`, `3` and `4`. Both `A` and  `1` are the highest designations while `D` and `4` are the lowest. When looking at the matrix, the lowest classification is the bottom left, `D4`, and the highest classification is the top right, `A1`.
 
-In order to best utilize the lead score classification, read the definition provided on the matrix or via the definitions table below and act appropriately. For instance, a lead classified as `B2` or `A2` is more likely to produce a closed-won opportunity than a lead classified as `D2` because attributes within categories `A` and `B` fit the ideal buyer profile defined by GitLab. A `D2` lead can still lead to a closed-won opporunity due to interest being shown, but with a low `demographic` fit it's likely missing the ideal buyer attributes that often lead to higher conversion and opportunities. As pointed out in [the Lead Scoring educational slide deck](https://docs.google.com/presentation/d/1Xl1xcrOeFsDar2B9kTmMH1Hrw5WKsNx7mDL9xtVeBMs/edit#slide=id.g2b1545a7631_0_1), classification squares green in color signify the _range_ in which a person with ideal buyer persona attributes will `MQL`, with `A1` signifying a definitive `MQL`. 
+In order to best utilize the lead score classification, read the definition provided on the matrix or via the definitions table below and act appropriately. For instance, a lead classified as `B2` or `A2` is more likely to produce a closed-won opportunity than a lead classified as `D2` because attributes within categories `A` and `B` fit the ideal buyer profile defined by GitLab. A `D2` lead can still lead to a closed-won opporunity due to interest being shown, but with a low `demographic` fit it's likely missing the ideal buyer attributes that often lead to higher conversion and opportunities. As pointed out in [the Lead Scoring educational slide deck](https://docs.google.com/presentation/d/1Xl1xcrOeFsDar2B9kTmMH1Hrw5WKsNx7mDL9xtVeBMs/edit#slide=id.g2b1545a7631_0_1), classification squares green in color signify the _range_ in which a person with ideal buyer persona attributes will `MQL`, with `A1` signifying a definitive `MQL`.
 
 |  | D <br> (Demographic - Low) | C | B | A <br> (Demographic - High) |
 | ------ | ------ | ------ | ------ | ------ |
@@ -382,7 +387,8 @@ Marketo segmentations are used similar to a smartlist, but they are permanent an
 The following segmentations that are approved and live.
 
 <details><summary>Buyer Personas - Function</summary>
-[Segmentation in Marketo](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1008A1)
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1008A1)
 
 Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/buyer-persona/#buyer-personas).
 
@@ -401,7 +407,9 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 [Compliant and Emailable](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1016A1)
 
-<details><summary>[Personas - Level](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1018A1)</summary>
+<details><summary>Personas - Level</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1018A1)
 
 - C-Level Executives
 - Executives
@@ -414,7 +422,9 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 </details>
 
-<details><summary>[Sales Segment](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1017A1)</summary>
+<details><summary>Sales Segment</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1017A1)
 
 - Enterprise
 - Mid-Market
@@ -424,9 +434,12 @@ Based off of guidance on [Buyer Persona page](/handbook/marketing/brand-and-prod
 
 </details>
 
-<details><summary>[Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1013A1)</summary>
+<details><summary>Region</summary>
+
 Not recommended for email. `Region` uses the country of the parent account, which might not be the location of the person being emailed. This segmentation is not recommended for email marketing unless the message is meant to be based on Account Demographics.
 
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1013A1)
+
 - AMER
 - EMEA
 - APAC
@@ -435,9 +448,12 @@ Not recommended for email. `Region` uses the country of the parent account, whic
 
 </details>
 
-<details><summary>[Person Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1031A1)</summary>
+<details><summary>Person Region</summary>
+
 Recommended for email lists. `Person Region` uses the country of the lead/contact, not the account. Use `Person Region` when you are offering a local event or are sending messaging for people in-region.
 
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1031A1)
+
 - AMER
 - EMEA
 - APAC
@@ -446,18 +462,23 @@ Recommended for email lists. `Person Region` uses the country of the lead/contac
 
 </details>
 
-<details><summary>[Funnel Stage](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1021A1)</summary>
+<details><summary>Funnel Stage</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1021A1)
 
 - Raw > INQ - `Status = NULL, Inquiry or Raw` OR (`Status = Recycle` AND `Person Score < 75`)
 - INQ > MQL - `Status = MQL, Accepted or Qualifying` OR (`Status = Recycle` AND `Person Score > 74`)
 - MQL > SAO - `Status = Qualified` OR `1 Open Opportunity` OR `Has an Open Opportunity`
-- Customer - `Current Customer = TRUE` OR `Status = Web Portal Purchase` OR `Is Paid Tier = True`
+- Customer - `Is Paid Tier = True` OR `SFDC Type = Customer`
 - Disqualified - Status is `Disqualified` or `Ineligible`
 
 </details>
 
-<details><summary>[Priority Countries](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1024A1)</summary>
+<details><summary>Priority Countries</summary>
+
 Complete list of priority countries as found [here](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/6648).
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1024A1)
 
 - Tier 1
 - Tier 2
@@ -467,7 +488,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Language Preference](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1023A1)</summary>
+<details><summary>Language Preference</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1023A1)
 
 - French
 - Japanese
@@ -481,7 +504,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Personas - Role](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1020A1)</summary>
+<details><summary>Personas - Role</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1020A1)
 
 - Developer
 - DevOps
@@ -503,14 +528,18 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Sales Territories](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1026A1)</summary>
+<details><summary>Sales Territories</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1026A1)
 
 - Currently available for US Public Sector only
 - List of available segments can be found in [this doc](https://docs.google.com/spreadsheets/d/1UAD3JKqe5y-NJBPB5CbjmN5Wq1OObzh_vsLqbuGk9dk/edit#gid=0)
 
 </details>
 
-<details><summary>[Order Type](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1028A1)</summary>
+<details><summary>Order Type</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1028A1)
 
 - First Order
 - Growth
@@ -518,7 +547,9 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 
 </details>
 
-<details><summary>[Product](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1027A1)</summary>
+<details><summary>Product</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1027A1)
 
 - Ultimate
 - Premium
@@ -527,18 +558,47 @@ Complete list of priority countries as found [here](https://gitlab.com/gitlab-co
 - SaaS Trial
 - Free User - with previous trial
 - Free User
+- Previous trial - unknown
 - Default
 
 </details>
 
-<details><summary>[Education Sector](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SG1033A1)</summary>
+<details><summary>Education Sector</summary>
 Documentation describing this segment can be found [here](https://docs.google.com/spreadsheets/d/1Q_TwMimeBOR3rJ8CK4EM6DJ9YWYO56bTLNYevCS8UA0/edit?gid=0#gid=0)
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1033A1)
 
 - Students
 - Teachers
 - Faculty
 - Unrelated Faculty
 - Edu Domain
+
+</details>
+
+<details><summary>Industry</summary>
+
+[Segmentation in Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SG1032A1)
+
+- Aerospace & Defense
+- Automotive
+- Banking
+- Education
+- Energy & Utilities
+- Financial services
+- Healthcare & Life Sciences
+- High tech
+- Insurance
+- Manufacturing
+- Media
+- No industry populated
+- Nonprofit
+- PubSec
+- Retail & Consumer goods
+- Services
+- Telecommunications
+- Travel, Transportation & Hospitality
+- Default
 
 </details>
 

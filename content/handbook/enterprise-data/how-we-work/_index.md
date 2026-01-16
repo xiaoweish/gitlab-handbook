@@ -8,6 +8,7 @@ description: "GitLab Data Team Workflow"
 ### <i class="fas fa-map-marked-alt fa-fw -text-purple"></i>Quick Links
 
 - [Calendar](/handbook/enterprise-data/how-we-work/calendar/)
+- [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 - [MR Roles and Responsibilities](/handbook/enterprise-data/how-we-work/mr-review/)
 - [New Data Source](/handbook/enterprise-data/how-we-work/new-data-source/)
 - [Planning Drumbeat](/handbook/enterprise-data/how-we-work/planning/)
@@ -30,7 +31,7 @@ We're happy to help you achieve your goals with Data. As a central shared servic
 The Data Team strives to spend the majority of its time developing and operating the Enterprise Data Platform and related systems, keeping fresh data flowing through the system, regularly expanding the breadth of data available for analysis, and delivering high-impact strategic projects. We categorize our work using the framework outlined below.
 
 | Work Category | Description| Prioritization Method |
-| --- | --- | --- | 
+| --- | --- | --- |
 | Production Maintenance | Activities required to maintain efficient and reliable data services, including triage, bug fixes, and patching to meet established [Service Level Objectives](/handbook/enterprise-data/platform/#data-sources). | Based on severity and impact |
 | Data Team OKRs | The Data Team identifies strategic-level OKRs in collaboration with partner teams each quarter. | Prioritized through the Data Steering Committee and committed to during our [quarterly planning process](/handbook/enterprise-data/how-we-work/planning/) |
 | Business Operations | Data work and business engagement that is requested on an ad-hoc basis throughout the quarter. Includes foundational work to mature the Enterprise Data Ecosystem. | Prioritized on an ongoing basis and committed to during our [iteration planning process](/handbook/enterprise-data/how-we-work/planning/#twice-weekly-iteration-planning). |
@@ -51,9 +52,15 @@ Here's the process to follow to create a new Data issue:
 4. Leave the **Assignees** blank. The Data Team will process your request as a part of our [Daily Triage](/handbook/enterprise-data/how-we-work/triage/).
 <!--need to review the activities that are part of triage process -->
 
+### Backlog Grooming
+
+Backlog grooming is the ongoing process of reviewing and cleaning up the backlog to keep it healthy and actionable. Regular grooming ensures we're focused on work that still provides business value. This is the collective responsibility of all members of the Data team. Team members should regularly review issues that are assigned to them / that they have created and close items that are no longer needed, have been superseded, are stale (not touched in 365 days with no active business need), or lack sufficient detail. Closing an item doesn't discard the work, if priorities change we can reopen it. Use your judgment and consult your manager or stakeholder when uncertain. Grooming happens throughout the year. 
+
+**Note:** An [automated triage policy](/handbook/enterprise-data/how-we-work/triage/#stale-issue-management) will automatically close issues that have not been modified for 365 days. The bot checks for any (technical) modifications in an issue, so actions like linking to an issue count as an update and will prevent closure.
+
 ### Backlog Management and Prioritization
 
-The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development. 
+The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development.
 
 #### Backlog Definition
 
@@ -132,7 +139,7 @@ Prioritization flexibility works well for business operations initiatives. When 
 
 This approach ensures that stakeholders always have visibility into what's happening and why, even when priorities shift, while recognizing the different coordination requirements for different types of work.
 
-Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors. 
+Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors.
 
 - Individual team member experience and capacity
 - Complexity and type of work
@@ -273,7 +280,7 @@ Our process will have three key components:
 #### 1. Async written updates about the status of the Key Result and Business Operations
 
 Monthly updates, captured in the Key Result or Business Operations issues and epics (this part we are already doing and will not change):
- 
+
 - Status of project work
 - Challenges and proposed solutions
 
@@ -281,14 +288,14 @@ Monthly updates, captured in the Key Result or Business Operations issues and ep
 
 **For Key Result and Business Operations DRIs**
 Each DRI (and team) will record a brief, maximum 5-minute, video update covering:
- 
+
 - Intro/context about the business problem that we addressing in the Key Result or Business Operations
 - Status update
 - Challenges and proposed solutions
 - Business stakeholder feedback and engagement
 - New opportunities identified
 
-Within your KR and Business Operations teams, please develop a plan for these monthly updates. As the DRI, you're accountable for aligning on this approach with your project team. 
+Within your KR and Business Operations teams, please develop a plan for these monthly updates. As the DRI, you're accountable for aligning on this approach with your project team.
 
 **Recording Guidelines:**
   
@@ -315,14 +322,46 @@ This helps verify that numbers are accurate and the original data source and the
 
 ### Incidents
 
-Incidents are times when a problem is discovered and some immediate action is required to fix the issue. When this happens, we make an [Incident Issue](https://docs.gitlab.com/ee/operations/incident_management/incidents.html) in the Data Team Project. The process for working through incidents is as follows:
+Incidents are anomalous conditions that result in—or may lead to—service degradation, data quality issues, or system outages that require immediate human intervention to prevent disruptions or restore operational status. For data systems, this includes:
 
-- Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template
-- Detail the relevant information with appropriate timestamps
-- Tag and assign people on the Data Team and any other teams that need to be informed
-- Review the Security Team's documentation on [Incident Response](/handbook/security/security-operations/sirt/sec-incident-response/) and take any necessary action
+- **Data unavailability or inaccessibility**
+- **Data inaccuracy or corruption**
+- **Data freshness violations** (stale/outdated data)
+- **Unauthorized data exposure or leakage**
 
-Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the main project.
+**Incident Criteria**: Not all technical failures constitute incidents. The key criteria are:
+
+1. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
+2. Whether there is immediate impact on downstream models, business operations or data consumers
+3. Whether immediate action is needed to resolve the incident
+
+The following events typically qualify as incidents; others may also apply:
+
+- **Infrastructure outages**: Snowflake, Tableau, or other critical platform unavailability
+- **Source system failures**: External data sources stopped or corrupted
+- **Access issues**: **Multiple** Users unable to can login into our Data Platform systems to reach essential
+- **Source freshness failures** SLO breaches
+- **dbt model failures** When (downstream) data models are impacted
+- **dbt test failures** Indicating data quality issues
+- **Incorrect data** Report shows incorrect data
+
+**Incident Criteria**. Not all technical failures constitute incidents: The key criteria are:
+
+1. Whether there is immediate impact on data, downstream models, business operations or data consumers
+2. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
+3. Whether immediate action is needed to resolve the incident
+
+For detailed incident definitions, severity levels, and creation procedures, see the [Data Team Incident Management](/handbook/enterprise-data/data-governance/incident-management/) handbook page.
+
+#### Process for working through incidents
+
+- Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template. Alternatively, you can convert an existing issue into an incident if it meets the incident criteria. (Note: this can be done by adding a new line and typing `/incident` in the respective issue).
+  - Note: Incidents related to the [Data Program](https://gitlab.com/gitlab-data/) are always created in the [Analytics project](https://gitlab.com/gitlab-data/analytics/) to maintain centralized incident tracking and management.
+- Detail the relevant information with appropriate timestamps and [severity level](/handbook/enterprise-data/data-governance/incident-management.md#2-incident-severity).
+- Tag and assign people on the Data Team and any other teams that need to be informed.
+- For infrastructure issues requiring SRE collaboration, also use [incident.io](https://incident.io/) while maintaining a corresponding GitLab incident.
+
+Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the Analytics project.
 
 ### Workflow Summary
 
@@ -437,7 +476,7 @@ Other tips:
 The Data Team will work to add KPIs and Performance Indicators to our enterprise database models and BI reports once the following steps have been completed.
 
 - The DRI should ensure the KPI definition, business logic, and calculation steps are documented in the relevant section of the handbook and added to the GitLab KPIs [with all of its parts](/handbook/company/kpis/#parts-of-a-kpi)
-- The handbook definition should be reviewed by the necessary [Consulted & Informed](/handbook/people-group/directly-responsible-individuals/#dri-consulted-informed-dci) cross-functional partners. In some cases, the definition may also require [approval](/handbook/people-group/directly-responsible-individuals/#circumstances-requiring-the-rare-need-for-approvals) from those cross-functional partners
+- The handbook definition should be reviewed by the necessary [Consulted & Informed](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) cross-functional partners. In some cases, the definition may also require [approval](/handbook/people-group/directly-responsible-individuals/#circumstances-requiring-the-rare-need-for-approvals) from those cross-functional partners
 - Once the KPI is ready to be added into our enterprise reporting, the DRI should create an issue using the standard Data Team Issue template on the [GitLab Data Team Issue Tracker](https://gitlab.com/gitlab-data/analytics/issues).
 - The Data team will verify the data sources and help to find a way to automate (if necessary).
 

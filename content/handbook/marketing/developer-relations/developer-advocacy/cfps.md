@@ -19,10 +19,6 @@ Every year, developer advocacy prioritizes key events in our ecosystem for which
 
 <iframe src="https://calendar.google.com/calendar/embed?src=c_7930fcb0c9e4783bdd3d23858ae9af4306f28d976a40c833f50710c7cb86ba82%40group.calendar.google.com&ctz=UTC" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
-### CFP Library
-
-Past submissions for CFPs are stored in the [CFP Library](https://docs.google.com/spreadsheets/d/1KX8uf-4Ov8ybztJibQlGr9HvgH9VobpA8Nv5ecny1N4/edit#gid=0).
-
 ## Requesting a Developer Advocate to submit a CFP
 
 To request that a Developer Advocate submits a CFP to your event, please:
@@ -35,15 +31,13 @@ To request that a Developer Advocate submits a CFP to your event, please:
 
 For every CFP process we are participating in, a [CFP issue](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=cfp-meta) is created with details about the event, requirements for CFP submissions and any other relevant information that might be useful to potential speakers. The issue template contains guide on the necessary steps needed to ensure we keep track of all the submissions for each CFP.
 
-Once a submission has been submitted, the author should add it to the [CFP Library](https://docs.google.com/spreadsheets/d/1KX8uf-4Ov8ybztJibQlGr9HvgH9VobpA8Nv5ecny1N4/edit#gid=0). This will allow us to repurpose CFPs efficiently.
-
 #### Issue Workflow
 
 All submissions, accepted talks, feedback and other result tracking happens in the CFP issue. The CFP workflow uses [scoped labels](/handbook/marketing/developer-relations/developer-advocacy/workflow/#cfp-labels) to transition the issues through different stages. Please follow the [CFP workflow handbook](/handbook/marketing/developer-relations/developer-advocacy/workflow/#cfp-workflow) to apply required labels accordingly.
 
-All issues with the `CFP` label appear on the dedicated [CFP Issue board](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/boards/2415569?&label_name[]=CFP).
+All issues with the `CFP` label appear on the dedicated [CFP Issue board](https://gitlab.com/groups/gitlab-com/-/boards/9701731?label_name%5B%5D=developer-advocacy&label_name%5B%5D=CFP) which provides an overview of open, submitted and accepted CFPs.
 
-## Tips for CFP submissions 
+## Tips for CFP submissions
 
 Writing good conference proposals is both an art and a science. The science is the details of the technical content. The art is presenting it in a way that appeals to the audience - the conference committee.
 

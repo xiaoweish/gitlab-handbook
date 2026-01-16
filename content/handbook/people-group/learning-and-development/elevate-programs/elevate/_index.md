@@ -2,7 +2,7 @@
 title: Elevate
 ---
 
-Elevate is a live virtual leadership development program for GitLab managers, focused on understanding leadership competencies, building emotional intelligence, giving and recieving great feedback, coaching, and recognizing unconscious bias.
+Elevate is a live virtual leadership development program for GitLab managers, focused on understanding leadership competencies, building emotional intelligence, giving and receiving great feedback, coaching, and recognizing unconscious bias.
 
 Managers at GitLab enable our mission that [everyone can contribute](/handbook/company/mission/). We need to equip our people leaders with the skills to lead globally dispersed, all-remote teams to support our business growth at scale.
 
@@ -31,7 +31,7 @@ In Elevate, participants will:
 
 ## How is the program structured?
 
-Elevate is organized into 6 learning modules, including 2 practice labs. Practice Labs are primarily an interactive session in which you'll practice the concepts taught in the previous module, however, every module will include elements of interactivity. Each module is 60 minutes long, and they take place at 2 week intervals. View the infographic below for more details on what's covered in each module. The session dates will be updated for the next cohort beginning in May soon.
+Elevate is organized into 6 learning modules, including 2 practice labs. Practice Labs are primarily an interactive session in which you'll practice the concepts taught in the previous module, however, every module will include elements of interactivity. Each module is 60 minutes long, and they take place at 2 week intervals. View the infographic below for more details on what's covered in each module. The session dates shown are an example of an Elevate group experience.
 
 ![visual displaying the content in each elevate module](/images/handbook/people-group/elevatemoduleoverviewsv2.png)
 
@@ -60,7 +60,7 @@ People Leaders with direct reports who are in a current Elevate cohort could be 
 
 ## Measuring Success
 
-We evaluate the success of Elevate through a combination of surveys, sentiment scoring, feedback, and analyiss of People data.
+We evaluate the success of Elevate through a combination of surveys, sentiment scoring, feedback, and analysis of People data.
 
 As we roll out the new iteration of the program, we are developing our methods for measuring success, and will add more information here soon.
 
@@ -92,7 +92,9 @@ We currently plan for a new group of ~50 people leaders to start this program ev
 
 ### Is there opportunity to participate in the program if I am an aspiring manager?
 
-We're planning to launch ElevatePrep in Q1 of FY26, a program specifically designed for aspiring managers. Please reach out to the Talent and Development team in the #learninganddevelopment if you wish to be considered for the next round. We'll be sharing more details on the program soon.
+We've launched the ElevatePrep program in Q1 of FY26, specifically designed for GitLab individual contributors (ICs) who would like to one day step into a people management role or lead multifaceted, cross-functional projects more effectively. ElevatePrep lays the foundation for strong professional skills that support a variety of goals.
+
+Please reach out to the Talent and Development team in the #learninganddevelopment if you wish to be considered for the next round. We'll be sharing more details on the program soon.
 
 ### What if I get promoted while I'm part of Elevate?
 

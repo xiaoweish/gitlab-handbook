@@ -96,11 +96,8 @@ You should only ever be asked to either add or remove that tag (and it must be v
 You will, from time to time, get a request to deprovision an agent (these will mostly stem from Offboarding tasks). To deprovision an agent, go to that agents's page in Zendesk and do the following:
 
 - Unassign any active tickets (less than Closed) from that agent (assign them to their manager)
-- Remove any of the agent's tags from Tags section
-- Clear out any user fields on the profile
-- Demote the agent's role to that of end-user
-- Suspend the end-user
 - Delete any [Support Team](https://gitlab.com/gitlab-support-readiness/support-team) files attached to the user (if applicable)
+- Delete the user from Zendesk
 - After doing so, do the following on the issue requesting the deprovisioning
   - Check the corresponding boxes on the request issue
 

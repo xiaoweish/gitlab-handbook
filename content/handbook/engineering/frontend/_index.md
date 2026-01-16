@@ -5,8 +5,8 @@ title: "Frontend Group"
 ## Teams
 
 - [Create](/handbook/engineering/frontend/create/)
-- [Monitor](/handbook/engineering/frontend/monitor/)
-- [Plan](/handbook/engineering/devops/dev/plan/)
+- [Analytics](/handbook/engineering/frontend/analytics/)
+- [Plan](/handbook/engineering/devops/plan/)
 - [Secure](/handbook/engineering/development/sec/secure/)
 - [Verify and Release](/handbook/engineering/frontend/verify-release/)
 

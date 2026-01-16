@@ -5,7 +5,7 @@ description: "Who we are, what we do, and who we work with across GitLab to driv
 
 ## **Our Team**
 
-Who we are, what we do, and who we work with across GitLab to drive customer excellence. 
+Who we are, what we do, and who we work with across GitLab to drive customer excellence.
 
 ## **Meet The Team**
 

@@ -23,7 +23,7 @@ Our responsibility includes four of the five Secure Developer Experience (SDX) p
 - [**Threat modeling**](../threat-modeling/_index.md)
 - **Backlog reviews:** When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](../vulnerability-management.md) for more details.
 - [**GitLab AppSec Inventory**](../inventory.md)
-- [**Responding to customers security scanners review requests**](../responding-customers-scan-review-requests.md)
+- [**Responding to customers security scanners review requests**](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests.md)
 - [**Root Cause Analysis for Critical Vulnerabilities**](../../../root-cause-analysis.md)
 
 Learn how to identify or remediate security issues using real examples with GitLab's [Reproducible Vulnerabilities](/handbook/security/product-security/application-security/reproducible-vulnerabilities/).
@@ -43,7 +43,7 @@ Projects without the expected configurations can be found in the [inventory viol
 - Find your Stable Counterpart on the [Product sections, stages, groups, and categories](/handbook/product/categories/) page
 - Mention `@gitlab-com/gl-security/product-security/appsec` on GitLab
 - Submit an issue in the [AppSec Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues)
-- Ask in `#sec-appsec` or mentioning `@appsec-team` on Slack
+- Ask in `#security-help` or mentioning `@appsec-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## Content Review and Updates

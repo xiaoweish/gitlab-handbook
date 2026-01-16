@@ -139,7 +139,7 @@ The following extend the main [requirements](#requirements) for this role.
 
 The Engineering Manager in the Engineering Division is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-### Engineering Manager Machine Learning Responsibilites
+### Engineering Manager Machine Learning Responsibilities
 
 - Leverage their knowledge to lead teams of machine learning engineers and other engineers to tune, train, and create unique ML models, test 3rd party models using decision science, and create/maintain components to apply machine learning to the GitLab product
 - Lead teams at GitLab develop and implement models to support and enable experimental, beta, and generally available AI features in GitLab.
@@ -174,7 +174,7 @@ Machine Learning Engineers have the following job-family performance indicators.
 - [Open MR Review Time (OMRT)](/handbook/engineering/development/performance-indicators/#open-mr-review-time-omrt)
 - [Open MR Age (OMA)](/handbook/engineering/development/performance-indicators/#open-mr-age-oma)
 
-Machine Learrning Managers have the same [engineering manager performance indicators](/job-families/engineering/development/backend/manager/#performance-indicators) as other engineering managers.
+Machine Learning Managers have the same [engineering manager performance indicators](/job-families/engineering/development/backend/manager/#performance-indicators) as other engineering managers.
 
 ## Career Ladder
 

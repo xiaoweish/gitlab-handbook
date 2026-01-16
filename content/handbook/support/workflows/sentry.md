@@ -30,7 +30,7 @@ Use one of the following methods to get a `user.id`:
 
 - Chatops: Run `/chatops run user find <username or email>`
 - Admin account: Navigate to the admin link in the [GitLab User Lookup](/handbook/security/customer-support-operations/docs/zendesk/apps/#gitlab-super-app) Zendesk app
-- [Users API](https://docs.gitlab.com/api/users/#for-normal-users): Search for user using their email or username
+- [Users API](https://docs.gitlab.com/api/users/#as-a-regular-user): Search for user using their email or username
 
 At times a search will turn up a Sentry issue that appears to reference the information (user ID, URL, etc...) of another user and not the one that reported the issue. If this happens and you need to create an issue for that specific reporter, simply click the `Events` tab as seen below to view a list of all users affected by that issue.
 
@@ -69,7 +69,7 @@ to find the error message in [Customers Portal Sentry project](https://new-sentr
 
 In most cases errors in Sentry can be found by searching using `user.id:`, but this won't always be the case. Sometimes, you may need to search Kibana first to locate the correlation ID that can then be searched for in Sentry.
 
-In the following example, the customer is attempting to [change the notification email for one of their groups](https://docs.gitlab.com/user/profile/notifications/#group-notification-email-address) but receives a `500` error when selecting the desired address from the dropdown list. Searching Sentry for their `user.id:` turns up nothing, so we need to do the following to find the `500` in Kibana to get the correlation ID that we'll then provide to Sentry.
+In the following example, the customer is attempting to [change the notification email for one of their groups](https://docs.gitlab.com/user/profile/notifications/#group-notifications) but receives a `500` error when selecting the desired address from the dropdown list. Searching Sentry for their `user.id:` turns up nothing, so we need to do the following to find the `500` in Kibana to get the correlation ID that we'll then provide to Sentry.
 
 1. Add positive filters in Kibana for `json.username` with their GitLab.com username, `json.controller` for `Profiles::NotificationsController`, and `json.status` with `500`.
 1. Using the left-hand side menu add the `json.path`, `json.controller`, `json.status`, and `json.correlation_id` fields to your search results, which should give you results similar to the following if any errors occurred within your set time range.

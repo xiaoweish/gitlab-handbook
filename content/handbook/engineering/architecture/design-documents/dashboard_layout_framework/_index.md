@@ -50,7 +50,7 @@ and use it to meet their business needs.
 However, at GitLab, our dashboards have always been inherently feature-focused, without clear UX guidance or
 common UI framework instructing _how_ to build a dashboard. The result is an inconsistent user experience across GitLab for customers.
 Additionally for development teams, there is no way to easily exchange or reuse
-existing dashboards resulting in increased development time and maintenance cost.
+existing dashboards, resulting in increased development time and maintenance cost.
 
 ~"group::platform insights" is leading the design, development, and implementation of the unified dashboard vision at GitLab.
 This vision began with the [Dashboards Working Group](../../../../company/working-groups/dashboards.md) and in March 2023 culminated in a
@@ -81,7 +81,7 @@ augment our existing offering with clearer visuals and AI integration.
 
 ### Goals
 
-- Clear guidelines on what constitutes a dashboard layout , what functionality it contains, and how to use the framework.
+- Clear guidelines on what constitutes a dashboard layout, what functionality it contains, and how to use the framework.
 - Outline a clear migration path for existing dashboards.
 - Adopt the dashboards framework across GitLab, especially where data is being used for analysis.
 - An agnostic dashboards framework, not tied to any one feature, giving engineers the tools needed to quickly and efficiently set up and use dashboards.
@@ -105,6 +105,14 @@ The structure outlined below describes what this will include, and how they will
 
 ![dashboard_layout_framework_outline](/images/engineering/architecture/design-documents/dashboard_layout_framework/dashboard_layout_framework_outline.png)
 
+### Dashboard layout
+
+The [dashboard layout](https://design.gitlab.com/storybook/?path=/docs/dashboards-dashboards-layout--docs) component provides a structured, opinionated foundation
+for the dashboard experience, following a [convention over configuration](../../../../product/product-principles.md#convention-over-configuration)
+approach to ensure UI consistency across GitLab. While the layout enforces strict conventions for positioning, spacing, and visual hierarchy, its content remains fully
+configurable, allowing feature teams and users to define their own [grid](#the-grid) layout and [panel](#panels) contents within the stuctured framework. This design
+philosophy enables rapid dashboard development while maintaining a cohesive user experience throughout the platform.
+
 ### The grid
 
 In line with our design definition of a [Grid](https://design.gitlab.com/patterns/dashboards/), we require a cross-browser system
@@ -114,7 +122,7 @@ The grid itself will support 12 columns, with an unlimited number of rows. Grid 
 allowing 1–12 panels per row. The height of a panel can be between 1 row and unlimited, enabling it to span any number
 of rows as needed.
 
-Each panel, within the grid, will have a minimum height of `125px`. This minimum height gives space for padding, the title, and basic content.
+The minimum height of each panel in the grid allows for padding, a title, and basic content.
 
 At the [medium breakpoint](https://design.gitlab.com/product-foundations/layout#breakpoints), the grid must collapse down to a singular
 column. This will move every panel to a fully vertical layout. Dropping down to a singular column will give the content of each panel the
@@ -130,7 +138,7 @@ Any grid configuration options to be abstracted to make it easier to migrate if 
 
 ### Panels
 
-[Panels](https://gitlab-org.gitlab.io/gitlab-ui/?path=/docs/dashboards-dashboards-panel--docs) are the wrapping modular container that provides a contextual interface for users to interact with their data.
+[Panels](https://design.gitlab.com/storybook/?path=/docs/dashboards-dashboards-panel--docs) are the wrapping modular container that provides a contextual interface for users to interact with their data.
 Each panel contains:
 
 - A title
@@ -149,31 +157,29 @@ to the content of the visualization, and how the visualization retrieves and pro
 
 Some common examples include:
 
-- ECharts-based visualizations, using the [GitLab UI implementations](https://gitlab-org.gitlab.io/gitlab-ui/?path=/docs/charts-chart--docs)
+- ECharts-based visualizations, using the [GitLab UI implementations](https://design.gitlab.com/storybook/?path=/docs/charts-chart--docs)
   - Visualizations may contain axis, legends, and other clickable elements depending upon the ECharts implementation.
-- Tables, using [GitLab UI](https://gitlab-org.gitlab.io/gitlab-ui/?path=/docs/base-table-table--docs) (or the lite version)
+- Tables, using [GitLab UI](https://design.gitlab.com/storybook/?path=/docs/base-table-table--docs) (or the lite version)
   - Visualizations may contain keyset pagination, sorting, and internal searching.
 - Text or markdown-based content.
 
 ### Filters
 
-Although filtering as a concept is still under [heavy UX exploration](https://gitlab.com/gitlab-org/gitlab/-/issues/521751), we can be assured
-that there will be two slots where filters can be added to the dashboard layout, and used by the user.
+Although filtering as a concept is still under [heavy UX exploration](https://gitlab.com/gitlab-org/gitlab/-/issues/521751), its basic implementation
+is supported and consumers of the framework can make use of filter slots within the [dashboard layout](#dashboard-layout) and [panel](#panels) components.
+While the framework provides slots to place filters in, it is up to the engineer to make sure that filters and their state changes are applied to the
+applicable panels and visualizations.
 
-The first slot is the global filter that is applied to every visualization within the dashboard. This will allow engineers to define the filters
-that will apply to all the panels on the dashboard. It is up to the engineer to make sure that filters are applied appropriately to their visualizations.
-In the event that a filter does not work with a visualization, then the user needs to be notified through the UI. How this notification looks
-is still being discussed.
-⁠⁠
-The second type of filter is a per-panel filter applied to any one individual panel. ⁠At this moment, the dashboard layout framework
-only supports global filters. Per-panel filters will also need to be connected to the visualization by the engineer.
+There are two types and levels of filters:
 
-Applying a filter will automatically send all applied filters to every applicable panel and visualization. For instances where filters need
-to be synced to the URL, engineers can make use of the [`UrlSync` component](https://gitlab.com/gitlab-org/gitlab/blob/master/app/assets/javascripts/vue_shared/components/url_sync.vue).
+- **Dashboard:** Global filters that apply to every panel and visualization within the dashboard. In the event that a filter does not work with a visualization,
+then the user needs to be notified through the UI. How this notification looks is still being discussed.
+- **Panel:** Per-panel filters used to refine the results within the dashboard context. These filters must respect and operate within the constraints set by
+dashboard-level filters. For example, if a dashboard-level filter limits data to the last 7 days, panel-level filters should not allow users to select
+date ranges outside of this boundary. If a panel is limited to a particular filter range, for instance a panel which can only show a visualization of
+data over the past 24 hours, then the panel must visually indicate to the user and explain the restricted.
 
-For engineers developing panels, there is also scope to pre-apply filters to a panel, and then either allow these to be changed by the user or for them
-to be restricted to only those values. If a panel is "locked" to a particular filter value, for instance, a panel which can only show a visualization of
-data over the past 24 hours, the panel will visually indicate to the user that it is "locked" and explain what is restricted.
+Dashboard users may find it useful to bookmark filters. To support this engineers should sync filter with the URL and can use the [`UrlSync` component](https://gitlab.com/gitlab-org/gitlab/blob/master/app/assets/javascripts/vue_shared/components/url_sync.vue).
 
 ### Error handling
 
@@ -196,7 +202,7 @@ For per-panel filters and panel-specific errors, we should use the panel error s
 
 ## Getting started
 
-See the [development documentation](https://docs.gitlab.com/development/fe_guide/dashboard_layout_framework#basic-implementation).
+See the [development documentation](https://docs.gitlab.com/development/fe_guide/dashboard_layout_framework).
 
 ## Migrating existing dashboards
 

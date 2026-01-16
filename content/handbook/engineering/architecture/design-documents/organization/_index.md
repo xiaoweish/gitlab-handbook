@@ -85,6 +85,7 @@ Organization affects other parts of the system.
 - [Settings](settings.md)
 - [Users](users.md)
 - [Login](login.md)
+- [OAuth - GitLab as SP](oauth_client_auth.md )
 
 ## Level Structure
 
@@ -343,6 +344,8 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - [001: Organization context resolution](decisions/001_organization_context_resolution.md)
 - [004: Organization path scope](decisions/004_path_scope.md)
 - [005: Organization login](decisions/005_organization_login.md)
+- [006: Administration and Settings](decisions/006_administration_and_settings.md)
+- [007: Self-managed and Dedicated Single Organization](decisions/007_self_managed_dedicated_single_organization.md)
 
 ## Links
 

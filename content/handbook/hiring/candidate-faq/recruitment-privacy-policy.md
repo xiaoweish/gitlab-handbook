@@ -30,6 +30,7 @@ We may collect and use your personal data for the following purposes:
 
 - To communicate with you about your job application and potential future job opportunities;
 - To administer, support, and manage the job application process;
+- To facilitate any accommodation requests;
 - Where necessary to comply with applicable legal or regulatory requirements;
 - To evaluate and report the demographic makeup of our company's recruitment efforts where allowed by law; and
 - For other purposes as described to you at the time we collect your personal data.
@@ -38,7 +39,7 @@ We may collect and use your personal data for the following purposes:
 
 As part of the recruitment process, GitLab may disclose your personal data in the following circumstances:
 
-- Internally with GitLab team members, contractors, and vendors who require the information to administer and manage the recruitment process;
+- Internally with GitLab team members, contractors, and vendors who require the information to administer and manage the recruitment process or facilitate any accommodation requests;
 - To third-party service providers which process personal data on our behalf to provide certain services, such as background checks and predictive analytics;
 - To third-parties with whom you instruct GitLab to share your personal data;
 - We may share your personal data if we believe it is reasonably necessary to comply with valid legal process (e.g., subpoenas, warrants) or protect the rights, property, or safety, of GitLab, our employees, or users;
@@ -68,15 +69,15 @@ Access to your personal data is controlled and GitLab maintains a comprehensive 
 
 #### Data Retention
 
-Your personal data will be retained until the end of the employment application process plus a reasonable period thereafter. If your job application is successful and you accept a position, the personal data collected during the recruitment process will be added to your human resources file and retained for the duration of your employment.
+Your personal data will be retained until the end of the employment application process plus a reasonable period thereafter. If your job application is successful and you accept a position, the personal data collected during the recruitment process will be added to your personnel file and retained for the duration of your employment.
 
 #### Your Rights and Choices
 
-You may access, correct, or delete your personal data at any time. You may also withdraw your consent, or object to the processing of your personal data when based on our legitimate interests. To submit a deletion request, please complete [this form](https://docs.google.com/forms/d/e/1FAIpQLSe38cv9E08t7hZWpKwiTzudgASHBUKszlEUXrH4ebQ4sx9hmA/viewform?usp=sf_link). To submit an access request, please complete [this form](https://docs.google.com/forms/d/e/1FAIpQLSdlEoArR_hnmKvj08kCDSz31HBN44JF2caQFPpsxnxme4OL9Q/viewform?usp=sf_link). To correct your personal data, withdraw your consent or object to the processing of your personal data please contact us as `recruiting@gitlab.com`.
+You may access, correct, or delete your personal data at any time. You may also withdraw your consent, or object to the processing of your personal data when based on our legitimate interests. To submit a deletion request, please complete [this form](https://docs.google.com/forms/d/e/1FAIpQLSe38cv9E08t7hZWpKwiTzudgASHBUKszlEUXrH4ebQ4sx9hmA/viewform?usp=sf_link). To submit an access request, please complete [this form](https://docs.google.com/forms/d/e/1FAIpQLSdlEoArR_hnmKvj08kCDSz31HBN44JF2caQFPpsxnxme4OL9Q/viewform?usp=sf_link). To correct your personal data, withdraw your consent or object to the processing of your personal data please contact us as `taenablement@gitlab.com`.
 
-Due to a high volume of Candidates, GitLab uses automated decision-making to filter Candidates based on responses to our application questions.  When certain criteria is met regarding visa sponsorship, work permits, hiring country, and other employment restrictions, our software will reject your application.  This is because GitLab cannot legally hire or sponsor workers in a number of jurisdictions, or in certain cases other legal requirements are in place that prevent hiring. We will continually update which responses will result in a rejection of your application as our legal requirements change.  Once rejected, your application will not move forward in our recruitment process.
+Due to a high volume of Candidates, GitLab uses automated decision-making to filter Candidates based on responses to our application questions.  When certain criteria is met regarding visa sponsorship, work permits, hiring country, and other employment restrictions, our software will reject your application. This is because GitLab cannot legally hire or sponsor workers in a number of jurisdictions, or in certain cases other legal requirements are in place that prevent hiring. We will continually update which responses will result in a rejection of your application as our legal requirements change. Once rejected, your application will not move forward in our recruitment process.
 
-Our use of automated decision-making enables us to enter into an employment contract with the selected Candidate by providing a manageable list of possible candidates.  If you object to our use of automated decision-making for the reasons stated above, please contact us at `recruitingops@gitlab.com` to request a separate review of your application by one of our trained recruitment specialists.  After this separate review, we will contact you with an explanation of our decision.
+Our use of automated decision-making enables us to enter into an employment contract with the selected Candidate by providing a manageable list of possible candidates. If you object to our use of automated decision-making for the reasons stated above, please contact us at `taenablement@gitlab.com` to request a separate review of your application by one of our trained recruitment specialists. After this separate review, we will contact you with an explanation of our decision.
 
 #### Policy Changes
 
@@ -90,4 +91,4 @@ The controller of your personal data is the GitLab affiliate who is hiring.
 
 #### Policy Updates
 
-This policy was last updated on `2025-01-30`.
+This policy was last updated on `2025-08-28`.

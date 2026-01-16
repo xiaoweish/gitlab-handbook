@@ -6,11 +6,9 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/zendes
 
 {{% alert title="Note" color="danger" %}}
 
-ZD-SFDC Sync changes are classified as ad-hoc. Once changes are made in the repo, they are then used on future syncs.
+This is an informational page for an older version of the Zendesk-Salesforce sync. It is being kept around for historical purposes at this time.
 
-We rarely directly edit the ZD-SFDC Sync repo itself, as the gitlab_support_readiness gem does most of the heavy lifting here.
-
-Changes to these can cause severe problems if you have not thoroughly tested them. Exercise extreme caution before proceeding.
+If you are looking for information about the current sync, please see [Zendesk-Salesforce sync workflow](/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/)
 
 {{% /alert %}}
 

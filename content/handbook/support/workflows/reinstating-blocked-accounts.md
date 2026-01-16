@@ -9,7 +9,7 @@ This workflow page will describe how to action on **Locked**,  **Blocked** and *
 
 1. The best way to view this information is via the [Zendesk User Lookup app (part of the GitLab Super App)](/handbook/security/customer-support-operations/docs/zendesk/apps#gitlab-super-app), through the `Locked` and `State` fields.
 1. The Admin User UI in `/admin/user/USERNAME` will say `(Locked)`, `(Blocked)` or `(Banned)` next to the name at the top.
-1. The [Users API](https://docs.gitlab.com/api/users/#single-user) through the URL `https://gitlab.com/api/v4/users/<user_id>` in your browser while logged in as an Admin User, also indicates the `locked` and `state` status of the user.
+1. The [Users API](https://docs.gitlab.com/api/users/#get-a-single-user) through the URL `https://gitlab.com/api/v4/users/<user_id>` in your browser while logged in as an Admin User, also indicates the `locked` and `state` status of the user.
 
 Our implementation of [Arkose Protect](https://docs.gitlab.com/integration/arkose/#arkose-protect) does *not* affect account locking, but instead can prevent users from signing in without solving the challenge.
 
@@ -47,7 +47,7 @@ Process:
 1. Follow the locked accounts workflow above and ensure that the user has exhausted all self-serve methods first.
 1. For other cases, [comment or create an issue](/handbook/support/workflows/working-with-issues/) as applicable.
 1. Do an [account ownership verification](/handbook/support/workflows/account_verification/).
-1. [Unlock the account from the admin area](https://docs.gitlab.com/security/unlock_user/#unlock-a-user-from-the-admin-area)
+1. [Unlock the account from the admin area](https://docs.gitlab.com/security/unlock_user/#unlock-user-accounts-from-the-admin-area)
 1. [Add an admin note](/handbook/support/workflows/admin_note/).
 
 Feature request for group owners to self-serve is in [anti-abuse#339](https://gitlab.com/gitlab-org/modelops/anti-abuse/team-tasks/-/issues/339).
@@ -73,7 +73,7 @@ Process:
 
 When a user is unable to complete credit card and/or phone number verification, an exemption can be requested from the [Trust and Safety team](../../security/security-operations/trustandsafety/). This is also sometimes referred to as "identity verification".
 
-Details of the process and instructions are available in the [Internal Handbook](https://internal.gitlab.com/handbook/security/security_operations/trust_and_safety/guides-and-documentation/account-reinstatements/identity-verification-exemption-requests/). 
+Details of the process and instructions are available in the [Internal Handbook](https://internal.gitlab.com/handbook/security/security_operations/trust_and_safety/guides-and-documentation/identity-verification-exemptions-requests/).
 
 ## Blocked Accounts
 
@@ -163,7 +163,7 @@ A request to cancel the deletion of an account may be made by a member of a *pai
 Process:
 
 1. The paid user or top-level owner must successfully pass [account verification](/handbook/support/workflows/account_verification).
-1. Unblock the user and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
+1. [Unblock the user](https://docs.gitlab.com/administration/moderate_users/#unblock-a-user) and leave an [admin note](/handbook/support/workflows/admin_note) on the user stating they were unblocked, with the date and ticket number.
 
 ---
 

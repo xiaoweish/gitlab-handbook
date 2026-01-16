@@ -377,7 +377,7 @@ _For example, if we want to celebrate our alliance partners in a specific month,
 
 <!-- DO NOT CHANGE ANCHOR -->
 
-The Marketing Team OKRs should align to the intitiatives in Project Compass.
+The Marketing Team OKRs should align to the initiatives in Project Compass.
 
 To view the Project Compass Googlesheet, please go to your [Google Drive](https://drive.google.com/drive/u/1/my-drive) and search for `Project Compass: Implementation - Sales & Marketing Levers`.
 

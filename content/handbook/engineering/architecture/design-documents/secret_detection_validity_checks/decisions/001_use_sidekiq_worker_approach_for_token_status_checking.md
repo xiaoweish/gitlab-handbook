@@ -1,5 +1,5 @@
 ---
-title: "GitLab Secret Detection Validity Checks ADR 003: Run scan within subprocess"
+title: "GitLab Secret Detection Validity Checks ADR 001: Use sidekiq worker approach for token status checking"
 ---
 
 ## Summary

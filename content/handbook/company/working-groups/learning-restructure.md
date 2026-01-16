@@ -27,12 +27,12 @@ description: "The GitLab Learning Restructure Working Group aims to create a pla
 
 ### Update /Learn
 
-1. Inventory existing training programs to establish a SSoT ==> Complete, established in [GitLab Learn](https://university.gitlab.com/)
-1. Update <https://university.gitlab.com/> to capture SSoT and provide more clarity on which training is for what ==> Complete
+1. Inventory existing training programs to establish a SSoT ==> Complete, established in GitLab Learn
+1. Update to capture SSoT and provide more clarity on which training is for what ==> Complete
 
 ### Create future coordination processes and plan
 
-1. Document in the Handbook a process that DRIs working on learning content will follow to keep [GitLab Learn](https://university.gitlab.com/)up-to-date, to ensure it remains the SSOT of GitLab-produced learning content. This will include existing content and planned content. ==> Complete, documented and established #gitlab-learn-updates Slack channel for reminders to update and x-team communications.
+1. Document in the Handbook a process that DRIs working on learning content will follow to keep GitLab Learn up-to-date, to ensure it remains the SSOT of GitLab-produced learning content. This will include existing content and planned content. ==> Complete, documented and established #gitlab-learn-updates Slack channel for reminders to update and x-team communications.
 
 ## Roles and Responsibilities
 

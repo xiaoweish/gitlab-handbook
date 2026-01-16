@@ -21,7 +21,7 @@ The Senior Engineering Manager, Development is a [grade 9](/handbook/total-rewar
 
 #### Responsibilities
 
-Senior Engineering Manager, Development responsibilities extend those of [Senior Manager, Engineering](/job-families/engineering/engineering-management/#senior-manager-engineering-responsibilities) with [specific responsibities for the Development role](/job-families/engineering/development/management/senior-manager/).
+Senior Engineering Manager, Development responsibilities extend those of [Senior Manager, Engineering](/job-families/engineering/engineering-management/#senior-manager-engineering-responsibilities) with [specific responsibilities for the Development role](/job-families/engineering/development/management/senior-manager/).
 
 #### Requirements
 
@@ -38,7 +38,7 @@ The  Director, Development is a [grade 10](/handbook/total-rewards/compensation/
 
 #### Responsibilities
 
-Director, Development responsibilities extend those of [Director, Engineering](/job-families/engineering/engineering-management/#director-engineering-responsibilities) with [specific responsibities for the Development role](/job-families/engineering/development/management/director/).
+Director, Development responsibilities extend those of [Director, Engineering](/job-families/engineering/engineering-management/#director-engineering-responsibilities) with [specific responsibilities for the Development role](/job-families/engineering/development/management/director/).
 
 #### Requirements
 

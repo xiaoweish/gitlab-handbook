@@ -47,7 +47,7 @@ There's a [more complete explanation](/handbook/enterprise-data/#how-data-works-
 [Product Data Insights (PDI)](/handbook/product/groups/product-analysis/) – As the name suggests, this team is responsible for helping folks in Product use data to gain insights. Typically, there is a team member assigned to your area of the product (find your partner on the product data insights team [here](/handbook/product/groups/product-analysis/)).
 The Product Data Insights team can take requests (via an [issue](/handbook/product/groups/product-analysis/#issue-intake)) for certain kinds of analysis, they can help you find the data you're looking for and are generally a great resource for asking questions during [Office Hours](/handbook/product/groups/product-analysis/#office-hours) or over [Slack](/handbook/product/groups/product-analysis/#channels). They are well-versed in Tableau.
 
-[Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/) - This group is focused on building out the instrumentation capabilities of GitLab and its team members, including [increased instrumentation coverage](https://gitlab.com/groups/gitlab-org/analytics-section/analytics-instrumentation/-/epics/6) across the product and scaling the instrumentation system we use to handle more use cases. This is a group to contact if you run into a block where something you want to do isn't currently available (or you're not sure and the Product Data Insights team doesn't know).
+[Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/) - This group is focused on building out the instrumentation capabilities of GitLab and its team members, including [increased instrumentation coverage](https://gitlab.com/groups/gitlab-org/analytics-section/analytics-instrumentation/-/epics/6) across the product and scaling the instrumentation system we use to handle more use cases. This is a group to contact if you run into a block where something you want to do isn't currently available (or you're not sure and the Product Data Insights team doesn't know).
 
 The Analytics Instrumentation team members are the DRIs for data collection across both GitLab.com and Self-Managed. They own Service Ping and Snowplow. They are the ones to go to for questions like:
 
@@ -71,7 +71,7 @@ _No. Our Snowplow user identifiers are anonymized, while our GitLab.com user ide
 - Monthly active users (MAU)
   - Examples: MAU per stage, per group, per section
 - Performance indicators (PI)
-  - Examples: MAU, conversion rate, category maturity advancement
+  - Examples: MAU, conversion rate
 - User segments
   - Examples: Geo Region, # of seats, industry vertical
 - Product tiers

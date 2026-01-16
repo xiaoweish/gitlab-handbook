@@ -43,12 +43,6 @@ Refer to the [Category Maturity](https://about.gitlab.com/direction/#maturity) p
 
 Previously completed Category Maturity Scorecards can be found in this [epic](https://gitlab.com/groups/gitlab-org/-/epics/6930).
 
-### How UX Scorecards relate to Category Maturity Scorecards
-
-See how Scorecards relate to Category Maturity Scorecards in the [UX Scorecards](/handbook/product/ux/ux-scorecards/#how-ux-scorecards-relate-to-category-maturity-scorecards) handbook page.
-
-All of the UX Scorecards can be found in this [epic](https://gitlab.com/groups/gitlab-org/-/epics/1714).
-
 ## Steps for running a Category Maturity Scorecard study
 
 ### Step 0: Jobs to be Done (JTBD)

@@ -157,7 +157,7 @@ Once planning for a milestone has been completed (see [**Monday, 5 days before t
 
 These issues will help inform teams as they plan their milestones to ensure the work teams are committed to can be achieved with the staff available, or if there will be a lack of staff to achieve those commitments, to work with team members to see what can be done to achieve the results for our customers.
 
-The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) by making the coordination with the team members manager explicit.
+The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/time-off-and-absence/time-off-types/) by making the coordination with the team members manager explicit.
 
 #### 1. Creating an Engineering coverage issue
 
@@ -169,7 +169,7 @@ It is recommended to work with your manager and other stakeholders when consider
 
 #### 2. Sharing your Engineering coverage issue with your manager
 
-Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) on how much notice is required.
+Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/) on how much notice is required.
 
 Consider whether any new commitments would be affected by your planned PTO. If a team member falls behind on something, they will need to make sure they have a coverage plan in place to ensure success of their commitments.
 
@@ -181,7 +181,7 @@ The manager will make a decision on approval or discuss different arrangements o
 
 #### 4. Communicate your time off
 
-After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/paid-time-off/#communicating-your-time-off) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
+After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/time-off-and-absence/time-off-types/) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
 
 #### 5. Take your time off
 
@@ -189,7 +189,7 @@ Please disconnect and take the time off that you need!
 
 #### 6. Returning from Time Off
 
-Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/paid-time-off/#returning-from-pto).
+Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Engineering Departments
 
@@ -213,7 +213,7 @@ There are five departments within the Engineering Division:
 - [Frequently Used Projects](/handbook/engineering/projects/)
 - [GitLab Innovation Program](/handbook/legal/patent-program/), managed by the GitLab Legal Team
 - [Hiring](/handbook/engineering/hiring/)
-- [Mentorship](/handbook/engineering/mentorship/)
+- [Mentorship](/handbook/people-group/learning-and-development/mentor/)
 - [Pajamas Design System](/handbook/product/ux/pajamas-design-system/)
 - [R&D Tax Credit Applications](/handbook/engineering/tax-credits)
 
@@ -231,7 +231,7 @@ There are five departments within the Engineering Division:
 - [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
 - [Root Cause Analysis](/handbook/engineering/root-cause-analysis/)
 - [Unplanned Critical Patch releases](/handbook/engineering/releases/patch-releases/#patch-release-types)
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/)
+- [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 
 ### GitLab in Production
 
@@ -245,7 +245,7 @@ There are five departments within the Engineering Division:
 
 - [Engineering Career Development](/handbook/engineering/careers/)
 - [Engineering Career Mobility Principles](/handbook/engineering/careers/#mobility-principles)
-- [Emerging Talent @ GitLab](/handbook/hiring/emerging-talent/)
+- [Emerging Talent @ GitLab](/handbook/hiring/)
 - [Engineering Management](/handbook/engineering/management/)
 
 ### Cross-Functional Prioritization
@@ -259,47 +259,112 @@ To maintain high availability, Engineering runs a weekly SaaS Availability stand
 - Review high severity (S1/S2) public facing incidents
 - Review important SaaS metrics
 - Track progress of Corrective Actions
-- Track progress of Feature Change Locks
+- Track progress of [Feature Change Locks](#feature-change-locks)
 
-#### Infrastructure Items
+Similar to Rounds run at a hospital, this meeting is intended to provide engineering leadership with a review of the reliability of all GitLab Platforms and enable coordinating cross-department discussion and decision making.
 
-Each week the Infrastructure team reports on incidents and key metrics. Updating these items at the top of the
-[Engineering Allocation Meeting Agenda](https://docs.google.com/document/d/1Zk3qgbn8iDyJRq0i5C5LPBgEopY6o1tpYEKfdNfA9Bg/edit#heading=h.5t67v3au7sd4)
-is the responsibility of the Engineering Manager for the [General Squad](/handbook/engineering/infrastructure/team/) in Reliability.
+- [SaaS Availability Meeting Agenda](https://docs.google.com/document/d/1OKQZbjmfRcDZImV5Ol_9g-V7kd3hPzf0B7IENrsD6BU/edit?usp=sharing)
+
+Each week teams from the engineering division report on incidents and key metrics:
 
 1. Incident Review
-   - Include any [S1 incidents](https://gitlab.com/gitlab-com/gl-infra/production/-/issues/?sort=created_date&state=all&label_name%5B%5D=incident&label_name%5B%5D=severity%3A%3A1&first_page_size=100) that have occurred since the previous meeting.
-   - Include any incidents that required a [status page](https://status.gitlab.com/) update.
-1. SaaS Metrics Review
-   1. Include screenshots of the following graphs in the [agenda](https://docs.google.com/document/d/164hNObllaLWosG110-A0UouYlcaqOxbPpHATFD38_Gw/edit#heading=h.59wtcja0o8t7).
-     - [Alert Volume Review](https://nonprod-log.gitlab.net/app/dashboards#/view/cca06cf0-cd56-11ec-b3a6-472d0398dd6e?_g=(filters:!(('$state':(store:globalState),meta:(alias:!n,disabled:!f,index:b35d9ca0-6c67-11eb-968b-c18082d502f4,key:type,negate:!f,params:(query:pagerduty),type:phrase),query:(match_phrase:(type:pagerduty))),('$state':(store:globalState),meta:(alias:!n,disabled:!f,index:b35d9ca0-6c67-11eb-968b-c18082d502f4,key:status,negate:!f,params:(query:acknowledged),type:phrase),query:(match_phrase:(status:acknowledged)))),refreshInterval:(pause:!t,value:0),time:(from:now-2M,to:now-1h)))
-     - [Corrective Actions](https://10az.online.tableau.com/t/gitlab/views/DraftInfrastructureEmbeddedDashboard/CAOverviewDashboard)
+   - Page Volume - indicates the stress on our responding teams
+   - High severity incidents (S1/S2) - raises visibility of the challenges faced by all GitLab platforms
+1. [Capacity Planning](/handbook/engineering/infrastructure-platforms/capacity-planning/)
+   - P1 and P2 issues and other highlights from each GitLab platform are raised.
+1. Action Overview
+   - Overdue S1/S2 [infradev issues](/handbook/engineering/workflow/#infradev) from each department
+    Include screenshots of the following graphs in the [agenda](https://docs.google.com/document/d/164hNObllaLWosG110-A0UouYlcaqOxbPpHATFD38_Gw/edit#heading=h.59wtcja0o8t7).
+   - [Feature Change Locks](#feature-change-locks) - each team in an FCL provides an update
+1. Discussions and Deep Dives - specific cross-department discussions
 
-#### Development Items
+### Feature Change Locks
 
-For the core and expansion development departments, updates on current status of:
+A Feature Change Lock (FCL) is a process to improve the reliability and availability of the GitLab platform. FCLs are enacted for all S1 and S2 severity incidents on any GitLab Platform (GitLab.com or Dedicated) including the License App, Customers Dot, and Versions.
 
-1. Error budgets
-1. Reliability issues (infradev)
-1. Security issues
+All exceptions must be approved by a VP of Engineering. Reasons for an FCL exception may include:
 
-Groups under Feature Change Locks should update progress synchronously or asynchronously in the weekly agenda.
-The intention of this meeting is to communicate progress and to evaluate and prioritise escalations from infrastructure.
+- The incident had no public facing impact
+- The incident was not caused by an engineering division change
 
-Feature Change Locks progress reports should appear in the following format in the weekly agenda:
+The [team](/handbook/company/structure/#organizational-structure) involved is the owner of the service or feature. The team is responsible for both the coordination and completion of the FCL. The manager of the team is responsible for:
 
-FCL xxxx - [team name]
+- Form the group of engineers working under the FCL. By default, it will be the whole team, but it could be a reduced group if there is not enough work for everyone.
+- Plan and execute the FCL.
+- Inform their manager (e.g. Senior Manager / Director) and Product counterpart that the team will focus efforts towards an FCL which may impact capacity planning.
+- Provides updates at the [SaaS Health Review](/handbook/engineering/infrastructure-platforms/saas-health-review).
 
-- FCL planning issue: `<issue link>`
-- Incident Issue: `<issue link>`
-- Incident Review Issue: `<issue link>`
-- Incident Timeline: `<link to Timeline tab of the Incident issue>`
-  - e.g. time to detection, time to initiate/complete rollback (as applicable), time to mitigation
-- Cause of Incident
-- Mitigation
-- Status of Planned/completed work associated with FCL
+Direct reports involved in an active [borrow](/handbook/product/product-processes/pm-procedures/#borrow) should be included if they were involved in the authorship or review of the change.
 
-{{% include "includes/engineering/feature-change-locks.md" %}}
+The purpose is to foster a sense of ownership and accountability amongst our teams, but this should not challenge our no-blame culture.
+
+#### Timeline
+
+Rough guidance on timeline is provided here to set expectations and urgency for an FCL.  We want to balance moving urgently with doing thoughtful important work to improve reliability.  Note that as times shift we can adjust accordingly. The DRI of an FCL should pull in the timeline where possible.
+
+The following bulleted list provides a suggested timeline starting from incident to completion of the FCL.  "Business day x" in this case refers to the x business day after the incident.
+
+- Day 0: Incident
+- Business day 1: open the FCL issue and begin planning. Request approval from VP of engineering if an FCL is not believed to be necessary.
+- Business day 2-3: planning time
+- Business days 2-9:  complete planned work
+- Business days 10-11:  closing ceremony, retrospective and report back to the SaaS Health Review
+
+#### Activities
+
+During the FCL, the team(s) exclusive focus is around [reliability work](#scope-of-work-during-fcl), and any feature type of work in-flight has to be paused or re-assigned. Maintainer duties can still be done during this period and should keep other teams moving forward. Explicitly higher priority work such as security and data loss prevention should continue as well. The team(s) must:
+
+- Create a public slack channel called `#fcl-incident-[number]`, with members
+  - The Team's Manager
+  - The Author and their teammates
+  - The Product Manager, the stage's Product leader, and the section's Product leader
+  - All reviewer(s)
+  - All maintainers(s)
+  - The chain-of-command from the manager to the VP (Sr Manager, Sr/Director, VP, etc)
+- Create an [FCL issue](https://gitlab.com/gitlab-com/feature-change-locks/-/issues/new?issuable_template=feature-change-lock) in the [FCL Project](https://gitlab.com/gitlab-com/feature-change-locks/) with the information below in the description:
+  - Name the issue: `[Group Name] FCL for Incident(s) ####`
+  - Links to the incident, original change, and slack channel
+  - FCL Timeline
+  - List of work items
+- Complete the written Incident Review as the first priority after the incident is resolved.  The Incident Review must include completing all fields in the Incident Review section of the issue template. The incident issue should serve as the single source of truth for this information, unless a linked confidential issue is required. Completing it should create a common understanding of the problem space and set a shared direction for the work that needs to be completed.
+- See that not only all procedures were followed but also how improvements to procedures could have prevented it
+- A work plan referencing all the Issues, Epics, and/or involved MRs must be created and used to identify the scope of work for the FCL. The work plan itself should be an Issue or Epic.
+- Daily - add an update comment in your FCL issue or epic using the template:
+  - Exec-level summary
+    - Target End Date
+    - Highlights/lowlights
+- Add an agenda item in the [SaaS Availability weekly standup](/handbook/engineering/#saas-availability-weekly-standup) and summarize status each week that the FCL remains open.
+- Hold an asynchronous `closing ceremony` in the issue and/or slack channel upon completing the FCL to review the retrospectives and celebrate the learnings. Document all learnings in the issue.
+  - All FCL stakeholders and participants shall participate async. Managers of the groups participating in the FCL, including Sr. EMs and Directors should be invited.
+  - Outcome includes [handbook](/handbook/) and [GitLab Docs](https://docs.gitlab.com/ee/) updates where applicable.
+
+##### Scope of work during FCL
+
+After the Incident Review is completed, the team(s) focus is on preventing similar problems from recurring and improving detection. This should include, but is not limited to:
+
+- Address immediate corrective actions to prevent incident reoccurrence in the short term
+- Introduce changes to reduce incident detection time (improve collected metrics, service level monitoring, which users are impacted)
+- Introduce changes to reduce mitigation time (improve rollout process through feature flags, and clean rollbacks)
+- Ensure that the incident is reproducible in environments outside of production (Detect issues in staging, increase end-to-end integration test coverage)
+- Improve development test coverage to detect problems (Harden unit testing, make it simpler to detect problems during reviews)
+- Create issues with general process improvements or asks for other teams
+
+Examples of this work include, but are not limited to:
+
+- Fixing items from the Incident Review which are identified as causal or contributing to the incident.
+- Improving observability
+- Improving unit test coverage
+- Adding integration tests
+- Improving service level monitoring
+- Improving symmetry of pre-production environments
+- Improving the [GitLab Performance Tool](https://gitlab.com/gitlab-org/quality/performance)
+- Adding mock data to tests or environments
+- Making process improvements
+- Populating their backlog with further reliability work
+- Security work
+- Improve communication and workflows with other teams or counterparts
+
+Any work for the specific team kicked off during this period must be completed, even if it takes longer than the duration of the FCL. Any work directly related to the incident should be kicked off and completed even if the FCL is over. Work paused due to the FCL should be the priority to resume after the FCL is over. Items created for other teams or on a global level don't affect the end of the FCL.
 
 ## Engineering Performance Indicator process
 

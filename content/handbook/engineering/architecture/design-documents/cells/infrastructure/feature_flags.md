@@ -302,7 +302,7 @@ This alternative solution is based on two assumptions regarding the Cells archit
 
 Overview of the solution:
 
-1. Mark `feature_gates` and `features` tables as `gitlab_main_clusterwide` instead of `gitlab_main_cell`, so that all cells have all the feature flags data at all time.
+1. Build functionality to replicate the `feature_gates` and `features` tables across all cells.
 1. Introduce a new `Gitlab::Cell` actor.
 1. In `Feature.enabled?`, check if the feature flag is enabled for the current cell as a fallback (that will allow the enablement of a feature flag for a whole cell).
 1. In ChatOps, introduce a new `--cell <cell-id>` or `--cell <cell-name>` option.

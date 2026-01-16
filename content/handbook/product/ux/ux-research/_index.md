@@ -1,65 +1,109 @@
 ---
 title: "UX Research at GitLab"
-description: "The UX Research team delivers key and timely insights to drive user-centric innovation, support and influence decisions from design tactics to product strategy."
+description: "We drive **competitive advantage** by delivering **high-impact** insights **grounded in user needs** to guide data-driven decision making, **differentiate our product**, and directly influence **business outcomes**."
 ---
-{{< youtube "EQ750KX_6nU" >}}
+The UX Research team at GitLab has three functions: User Experience (UX) Research, [Research Operations (ReOps)](/handbook/product/ux/ux-research-coordination/),
+ and [Service Design](/handbook/product/ux/ux-research/service-design/).
 
-### Who the UX Research team works with
+### Our Strategic Principles
 
-We works closely with designers, product managers, and developers to ensure that the product meets user needs and expectations. We serve as a bridge between the user and the product team.
+#### Principle 1: Strategic Focus Over Broad Coverage
 
-### Who we research
+We allocate 100% of our research capacity to strategic business areas that drive **differentiation, growth and retention**, meaning we will only be supporting a selection of initiatives or product teams from the product verticals below:
+
+- Core DevOps Workflow
+- Monetization and Analytics
+- Infrastructure Platforms
+- AI
+- Secure
+- Docs Sites
+
+#### Principle 2: Innovative Insights Over Confirmation Studies
+
+We prioritize research that could reveal game-changing opportunities over studies that confirm what we already suspect with high confidence.
+
+Our research will be hypotheses led, and we prioritize:
+
+- **High-Risk, Low-Confidence Hypotheses**: Questions where being wrong could cost us significantly, but being right could unlock major opportunities
+- **Differentiation Gaps**: Understanding where users struggle in ways our competitors haven't solved
+- **Unmet User Needs**: Discovering problems users can't articulate but would pay to solve
+
+How we work:
+
+- We partner with Product, Engineering, Design, Data, Customer Success and Marketing teams to identify knowledge gaps, and validate them
+- We observe and focus on real user behaviors and needs, and opportunities in core journeys, not edge cases
+
+#### Principle 3: Sustainable Intelligence Over One-Off Studies
+
+We build instrumentation that provides continuous insights with minimal ongoing effort, enabling faster decision-making.
+
+Our instrumentation strategy:
+
+- We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track
+- We identify and report openly and frequently on core UX quality metrics and deep-dives for strategic insights intervention
+- We work with our counterparts to prioritize improvements when metrics drop below defined thresholds
+
+### How We Say No
+
+We decline research that:
+
+- Doesn't connect to strategic business areas
+- Seeks to confirm high-confidence, low-risk assumptions and table-stakes
+- Can be answered through existing data or quick usability tests
+- Addresses edge cases affecting a small percentage of users
+
+Instead we offer:
+
+- Guidance on self-service research methods, see [this section](### How to Work with UX Research) for more information.
+- Data analysis support from our analytics partners
+- Inclusion in future strategic research cycles
+
+### Success Metrics
+
+We know our strategy is working when:
+
+- Business Stakeholders proactively seek our input on strategic decisions
+- Our insights directly contribute to measurable improvements in core KPIs and UX Metrics
+- We can point to **specific competitive advantages** discovered through our research
+
+### We Iterate Quarterly
+
+Every quarter, we assess:
+
+- Resource Allocation: Are we truly focusing our effort on strategic areas?
+- Impact Measurement: Which studies led to the biggest business impact?
+- Principle Refinement: Do these principles need updating based on business changes?
+
+### We Do Research, So Can You
+
+#### Who we research
 
 The UX Research team researches customers, end users, potential users, stakeholders, competitor users, and specialized user groups to ensure the product meets diverse needs and expectations.
 
-### How the UX Research team works
+#### How we research
 
 Using a range of research methodologies (including user interviews, surveys, usability testing, diary studies, and card sorting) we collect raw data on user behaviors, needs, and preferences.
 
 We then apply rigorous data analysis and synthesis to transform this data into valuable insights that inform and shape the design and development of our products.
 
+#### How we help other GitLab team members do research
+
 Note that UX Researchers are **one of the many** GitLab Team Members who conduct user research. Other roles, such as Product Managers and Product Designers, frequently conduct research with guidance from the UX Research team. All Research DRIs are supported by our [UX Research Operations Coordination team](/handbook/product/ux/ux-research-coordination/) to conduct efficient and high-quality research.
 
 If you are planning to lead a research project, you can get started [here](/handbook/product/ux/ux-research/resources-for-research-dris).
 
-### Our two years vision and strategic pillars
+### How to Work with UX Research
 
-Our vision statement consists of two parts:
+#### As a GitLab Customer
 
-- **On our impact and scope**: We deliver key and timely insights to drive user-centric innovation, and support and influence decisions from design tactics to product strategy.
-- **On our methodology and reach**: Our team excels in impactful research that balances rigour and adaptability, democratizing research, and providing accurate and actionable insights to decision makers across GitLab, from Product to Field.
-
-We focus on 3 strategic themes:
-
-- Create a structured, accessible and impact-driven UX Research ecosystem for all, this includes:
-  - Deepen strategic impact of insights
-  - Establish insight repository
-  - Streamline research Operations
-  - Implement global research prioritization
-- Cultivate engaged partnerships across the organization, this includes:
-  - Communicate & evangelize research
-  - Scale research & enable counterparts
-  - Collaborate across divisions, and join up insights and share metrics
-- Encourage a culture of curiosity and experimentation, this includes:
-  - Embrace lean and experimental practices
-  - Establish service design as a new function
-  - Facilitate workshops for innovation
-  - Lead with recommendations
-
-Detailed breakdown of our strategic pillars and our 2 years action plan can be found in [the UXR Vision and Strategy Board](https://www.figma.com/board/ew58pbcIXOGG5Xb2LP9szx/UXR-Vision-and-Strategy-Board?node-id=0-1&node-type=CANVAS&t=hCuDtehJ9pv4q0fM-0) (internal access only).
-
-### Work with UX Research
-
-#### Working with us as a research participant or a research panelist
-
-We want to learn from you! We are always looking for a range of professionals to take part in our studies, and would love to have you sign-up. You can read more about [what to expect as a research participant](https://docs.google.com/presentation/d/1r0WMYS-ZvvEaqRvW3AazdIipCyz8xAynMFnp7PqjDMA/edit#slide=id.g2873bc64769_0_0), and register your interest in [taking part in future research](https://research.rallyuxr.com/gitlab/lp/csmsignup?channel=app).
+Customers: we welcome you to sign up as a research participant or research panelist!  We are always looking for a range of professionals to take part in our studies, and would love to have you sign-up. You can read more about [what to expect as a research participant](https://docs.google.com/presentation/d/1r0WMYS-ZvvEaqRvW3AazdIipCyz8xAynMFnp7PqjDMA/edit#slide=id.g2873bc64769_0_0), and register your interest in [taking part in future research](https://research.rallyuxr.com/gitlab/lp/csmsignup?channel=app).
 
 **What you get in return**:
 
 - **Influence Over Design and Product Decisions**: Your feedback will be heard and considered in future design and product decisions directing anything from feature improvements to product strategy.
 - **Smoother Experience and Better Product**: Your insights will help us shape a product that better fits your day-to-day needs, improving your overall experience and productivity.
 
-#### Working with us as a GitLab internal team
+#### As a GitLab internal team
 
 We’d love to collaborate with you, gather your perspective, and partner with you to engage our customers. If your team interacts with customers and users as part of your daily role or make decisions that influence the customer/user experience of GitLab products, we’d love to hear from you!. Here’s how you can partner with us:
 
@@ -75,7 +119,11 @@ We’d love to collaborate with you, gather your perspective, and partner with y
 
 ### Do you have questions about UX Research?
 
-The UX Research team is here for you! Reach out in the #ux_research Slack channel. Below is a full list of our UX Research team handbook content:
+The UX Research team is here for you! Reach out in the [#ux_research](https://gitlab.enterprise.slack.com/archives/CMEERUCE4) Slack channel to engage with the team on any research-related topic.
+
+Have questions about logistics around recruiting, scheduling participants, accessing research tools or anything else related to Research Operations? The [#ux_research_operations](https://gitlab.enterprise.slack.com/archives/C03SW7KPA1X) channel is the channel for these types of inquiries.
+
+Below is a full list of our UX Research team handbook content:
 
 #### Conducting UX Research at GitLab
 
@@ -88,7 +136,7 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 - [Strategic research at GitLab](/handbook/product/ux/ux-research/strategic-research-at-gitlab/)
 - [UX Research tools/applications](/handbook/product/ux/ux-research/research-tools/)
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)
-- [UX research in the Artifical Intelligence (AI) space](/handbook/product/ux/ux-research/research-in-the-AI-space/)
+- [UX research in the AI space](/handbook/product/ux/ux-research/research-in-the-ai-space/)
 
 #### Research methods we use at GitLab
 
@@ -107,6 +155,7 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 - [Mental modeling studies](/handbook/product/ux/ux-research/mental-modeling)
 - [Kano Model for feature prioritization](/handbook/product/ux/ux-research/kano-model/)
 - [User story mapping](/handbook/product/ux/ux-research/user-story-mapping/)
+- [User journey mapping](/handbook/product/ux/user-journeys/)
 - [Rapid Iterative Testing and Evaluation (RITE)](/handbook/product/ux/ux-research/rite/)
 - [Usability testing](/handbook/product/ux/ux-research/usability-testing/)
 - [Usability benchmarking](/handbook/product/ux/ux-research/usability-benchmarking/)
@@ -164,7 +213,7 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 
 - [Interview Carousel - Becoming a better interviewer 15 minutes at a time](/handbook/product/ux/ux-research/interview-carousel/)
 - [UX Research shadowing](/handbook/product/ux/ux-research/research-shadowing/)
-- [When to conduct UX Research training (internal LevelUp course)](https://university.gitlab.com/learn/course/when-to-conduct-ux-research)
+- [When to conduct UX Research training (internal LevelUp course)](https://levelup.csod.com/ui/lms-learning-details/app/course/2297b41c-3b7c-450a-913e-71f11f6da947)
 
 #### Resources for UX Researchers
 
@@ -174,15 +223,16 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 - [The IP Assignment and when to show it](/handbook/product/ux/ux-research-coordination/ip-assignment/)
 - [How to fill in for a UX Research Operations Coordinator](/handbook/product/ux/ux-research-coordination/research-coordinator-fill-in/)
 - [UX Research growth and development](/handbook/product/ux/ux-research/ux-research-growth-and-development/)
-- [Non-Disclosure Agreements for UX Research](/handbook/product/ux/ux-research-coordination/NDAs/)
+- [Non-Disclosure Agreements for UX Research](/handbook/product/ux/ux-research-coordination/ndas)
 - [How to publish a blog post to encourage community contributions on Actionable Insights](/handbook/product/ux/ux-research/community-contributions-for-actionable-insights/)
 - [How to Conduct UX Research Workshops](/handbook/product/ux/ux-research/how-to-conduct-ux-research-workshops)
+- [How to use AI in UX research](/handbook/product/ux/how-we-work/ai-usage/)
 
 #### Resources for UX Research Operations Coordinators
 
 - [UXR Operations Coordination at GitLab](/handbook/product/ux/ux-research-coordination/)
 - [Recruitment methods](/handbook/product/ux/ux-research-coordination/recruitment-methods)
-- [Research participation gratuities](/handbook/product/ux/ux-research-coordination/incentives)
+- [Research participation gratuities](/handbook/product/ux/ux-research-coordination/participation-gratuities/)
 - [Getting the word out about research insights](/handbook/product/ux/ux-research-coordination/shareouts)
 - [ReOps procurement best practices](/handbook/product/ux/ux-research-coordination/reops-procurement)
 - [Finding SaaS users](/handbook/product/ux/ux-research/finding-saas-users/)
@@ -190,12 +240,10 @@ The UX Research team is here for you! Reach out in the #ux_research Slack channe
 
 #### Measures and processes the UX Research team is responsible for
 
-- [User Satisfaction (USAT) Survey](/handbook/product/ux/performance-indicators/usat//)
-- [System Usability Scale](/handbook/product/ux/performance-indicators/system-usability-scale/)
-  - [System Usability Scale responder outreach](/handbook/product/ux/performance-indicators/system-usability-scale/sus-outreach/)
-- [Assessing Category Maturity](/handbook/product/ux/category-maturity/)
-  - [Category Maturity Scorecards](/handbook/product/ux/category-maturity/category-maturity-scorecards/)
-  - [Category Maturity - Competitor Comparison](/handbook/product/ux/category-maturity/competitor-comparison/)
+- [User Satisfaction Plus (USAT+) Survey](/handbook/product/ux/performance-indicators/usat-plus/)
+  - [System Usability Scale](/handbook/product/ux/performance-indicators/system-usability-scale/)
+  - [USAT+ Responder Outreach](/handbook/product/product-processes/#usat-responder-outreach)
 - [Tracking research velocity](/handbook/product/ux/ux-research/tracking-research-velocity/)
 - [Tracking gold, silver, and bronze UX research projects](/handbook/product/ux/ux-research/tracking-research-projects/)
 - [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/)
+- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/)

@@ -120,7 +120,7 @@ The Director, Data Governance and Quality is a [grade 10](/handbook/total-reward
 
 The Senior Director, Data and Insights is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-### Responsibilites
+### Responsibilities
 
 - **Leadership**: Set the vision, hire, build, coach and manage a highly productive team of analytics professionals and data scientists. Expert management skills, especially at developing talent. Set goals and priorities for the team.
 - **Results**: Deliver analysis and scientific data to answer GitLab's toughest analytical questions. Turn those answers into actionable operational results to drive ARR in the business. Ask the right questions to help leaders think through tough business challenges that can be solved with data.

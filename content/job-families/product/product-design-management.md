@@ -45,19 +45,6 @@ You'll spend your time collaborating with a [cross-functional team](/handbook/pr
 * [Leadership at GitLab](/handbook/leadership).
 * Ability to use GitLab.
 
-#### UX Paper Cuts
-
-The UX Paper Cuts team is responsible for identifying and fixing small but impactful usability issues in the GitLab product. The team occasionally takes on larger efforts that target known challenges users face within the DevSecOps lifecycle. Like the Foundations team, UX Paper Cuts does not work within a specific product area, but across the product as a whole, identifying issues and creating merge requests to continually [improve the user experience](https://papercuts.gitlab.com/).
-
-### UX Paper Cuts Requirements
-
-* Experience leading a group of designers who work on complex products.
-* A clear philosophy about how to successfully hire and manage remote design teams.
-* Experience working in both start-up and enterprise environments.
-* Experience writing CSS/HTML and be comfortable working in Git.
-* Proficiency with software like Figma or Sketch.
-* Strong collaboration skills.
-
 ### Interview Process
 
 Candidates can expect the hiring process to follow the below order, although it can change depending on calendar availability. Please keep in mind that candidates can be declined at any stage of the process.
@@ -68,8 +55,6 @@ Candidates can expect the hiring process to follow the below order, although it 
 * **Interview with hiring manager** In this interview, the interviewer will want to understand the experience you have as a manager, what types of teams you have led, and your management style. The interviewer will also want to understand how you define strategy, how you work with researchers, how you handle conflict, and how you've dealt with difficult situations in the past. Be prepared to talk about your work, experience with Design Systems, and your technical ability.
 * **Interview with a group product manager** In this interview, the interviewer will want to understand how your career experiences will set you up for success at GitLab. They will also look to understand how you work with cross-functional partners, the domains you've worked in previously, and the types of teams you've led.
 * **Interview with senior manager or director of product design** In this interview, the interviewer will want to understand the experience you have as a manager, your experience working remotely, and how these two elements of your career intersect. They will also look to understand your technical skills and the types of products you've worked on previously.
-
-If you are interviewing for the UX Paper Cuts specialty, the hiring process is the same but does not include an interview with a group product manager.
 
 ## Senior Manager of Product Design
 

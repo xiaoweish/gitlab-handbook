@@ -49,7 +49,7 @@ Articles can be created directly from a Support Ticket or directly in the Knowle
 
 ## Submitting article for review
 
-Once you believe the content is ready to be published, it must undergo review.
+Once you have creaeted the content, (or modified content) the article must be **Reviewed** before it can be Published
 
 1. [Assign a reviewer](https://support.zendesk.com/hc/en-us/articles/4408822348186-Assigning-or-reassigning-articles-with-Team-Publishing#topic_ftt_d3c_2db) to the article based on the [listed knowledge champions](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0).
 1. In the comment box "What is the required update?" include:

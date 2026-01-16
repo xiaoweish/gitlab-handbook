@@ -19,7 +19,7 @@ When creating materials:
 - for [external](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) use, refer to the [SAFE Framework](/handbook/legal/safe-framework/), the [Guidelines for Use of Third-party IP in External Materials](/handbook/legal/ip-public-materials-guidelines/), and as a quick-reference guide, the [External Materials Compliance Tips](/handbook/legal/external-materials-compliance-tips).
 - for [internal](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) use, always refer to the [SAFE Framework](/handbook/legal/safe-framework/).
 
-The External Materials Compliance Tips page provides examples of [common legal review feedback](https://docs.google.com/document/d/1LwubBXXsacErxmrE4F_x3AOk2b6V4ZJU_tCLUgTZ1kc/edit?tab=t.0#heading=h.zc4yqghdq4p7) to help creators address compliance issues before submission. 
+The External Materials Compliance Tips page provides examples of [common legal review feedback](https://docs.google.com/document/d/1LwubBXXsacErxmrE4F_x3AOk2b6V4ZJU_tCLUgTZ1kc/edit?tab=t.0#heading=h.zc4yqghdq4p7) to help creators address compliance issues before submission.
 
 ## When to use this process
 
@@ -89,8 +89,8 @@ Follow this process for review of materials containing [material non-public info
 2. For materials related to an ongoing MNPI or internally-confidential initiative:
 
    a. Create an issue within the internally-confidential GitLab Project for the initiative if one exists. If no such GitLab Project for the initiative exists, follow the process above for standalone materials.
-   
-   b. Complete the [Track 1](#track-1-single-material-legal-review-process) issue comment template in that issue to request review. 
+
+   b. Complete the [Track 1](#track-1-single-material-legal-review-process) issue comment template in that issue to request review.
 
 ### External vs Internal use
 
@@ -182,7 +182,7 @@ Follow this process to obtain legal review of a **single piece of material**. A 
    - Google Docs: add the link at the top of the first page of the doc.
    - Google Slides: add the link to the first slide.
    - PDFs: no link required.
-   - Ensure materials shared for review are only accessible to GitLab. If shared with third parties, make a GitLab internal-only copy for the review request. 
+   - Ensure materials shared for review are only accessible to GitLab. If shared with third parties, make a GitLab internal-only copy for the review request.
 
 1. If the review request is subject to [mandatory review](#mandatory-review) for a video not yet produced, review is required in respect of **both** (i) the slide deck, storyboard, and script (as appropriate, and in final form) before recording, **and** (ii) the final cut. Request review at each stage as set out in this process.
 

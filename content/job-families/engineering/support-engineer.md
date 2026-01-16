@@ -143,18 +143,18 @@ We asked some questions of our two first ASEs, Harish and Gerardo, to find out a
 
 OR, Skip to the topics of interest to you:
 
-- [The ASE Role](https://youtu.be/H4352jlI2MQ?t=57)  (0:56)
-- [How Is the ASE Role Different from the SE Role?](https://youtu.be/H4352jlI2MQ?t=113)  (3:00)
-- [Is the Scope of Support Different?](https://youtu.be/H4352jlI2MQ?t=293)  (1:24)
-- [What Is Success for an ASE?](https://youtu.be/H4352jlI2MQ?t=377)  (2:54)
-- [How Will Managers Measure Success?](https://youtu.be/H4352jlI2MQ?t=551)  (1:29)
-- [What Do I Need To Know / How Did I Become an ASE?](https://youtu.be/H4352jlI2MQ?t=640)  (2:30)
-- [What Did You Need to Know?](https://youtu.be/H4352jlI2MQ?t=790)  (5:00)
-- [What Makes for a Good ASE?](https://youtu.be/H4352jlI2MQ?t=1090)  (2:44)
-- [How Do You Balance ASE Work with Normal Queue Work?](https://youtu.be/H4352jlI2MQ?t=1254)  (3:50)
-- [What Do You Like about Being an ASE?](https://youtu.be/H4352jlI2MQ?t=1484)  (5:22)
-- [How Does the Stress Differ Between ASE and SE Roles?](https://youtu.be/H4352jlI2MQ?t=1806)  (3:15)
-- [What Are the Challenges and Dislikes of Being an ASE?](https://youtu.be/H4352jlI2MQ?t=2001)  (9:07)
+- [The ASE Role](https://youtu.be/H4352jlI2MQ?t=57) (0:56)
+- [How Is the ASE Role Different from the SE Role?](https://youtu.be/H4352jlI2MQ?t=113) (3:00)
+- [Is the Scope of Support Different?](https://youtu.be/H4352jlI2MQ?t=293) (1:24)
+- [What Is Success for an ASE?](https://youtu.be/H4352jlI2MQ?t=377) (2:54)
+- [How Will Managers Measure Success?](https://youtu.be/H4352jlI2MQ?t=551) (1:29)
+- [What Do I Need To Know / How Did I Become an ASE?](https://youtu.be/H4352jlI2MQ?t=640) (2:30)
+- [What Did You Need to Know?](https://youtu.be/H4352jlI2MQ?t=790) (5:00)
+- [What Makes for a Good ASE?](https://youtu.be/H4352jlI2MQ?t=1090) (2:44)
+- [How Do You Balance ASE Work with Normal Queue Work?](https://youtu.be/H4352jlI2MQ?t=1254) (3:50)
+- [What Do You Like about Being an ASE?](https://youtu.be/H4352jlI2MQ?t=1484) (5:22)
+- [How Does the Stress Differ Between ASE and SE Roles?](https://youtu.be/H4352jlI2MQ?t=1806) (3:15)
+- [What Are the Challenges and Dislikes of Being an ASE?](https://youtu.be/H4352jlI2MQ?t=2001) (9:07)
 
 ### US Government Support Engineer
 
@@ -162,19 +162,19 @@ Support Engineers with verified US Citizenship may join the GitLab US Government
 
 There are a number of challenges that are unique when it comes to supporting the customer environments that an engineer may encounter in the US Government space. Some of those challenges may include highly sanitized and redacted troubleshooting information, inability to screen share or provide screenshots, etc. You can learn more about working on tickets in the US Government Support portal [here](/handbook/support/workflows/usgovernment_tickets/). If you look forward to the aforementioned challenges and meet the requirements for US Government Support, apply today!
 
-### Support Engineer (Shift)
-
-Responsibilties mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
-
 #### Requirements
 
 In addition to the above requirements for Global Support Engineers, you will need:
 
 - Valid proof of US Citizenship
 
+### Support Engineer (Shift)
+
+Responsibilities mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
+
 ### What it's like to work here at GitLab
 
-The [culture](/handbook/company/culture/) here at GitLab is something we're incredibly proud of. Because GitLab team members are currently located in over 60 different countries, you'll spend your time collaborating with kind, talented, and motivated colleagues from across the globe. Some of the [benefits](/handbook/total-rewards/benefits/) you'll be entitled to vary by the region or country you're in. However, all GitLab team members are fully remote and receive GitLab's [Flexible PTO policy](/handbook/people-group/paid-time-off/), where there is no set limit per year on the amount of paid time off a team member can take. You can work incredibly flexible hours, enabled by our [asynchronous approach](/handbook/communication/) to communication. We'll also help you set up your [home office environment](/handbook/finance/expenses/#equipment), pay for your membership to a co-working space, and contribute to the [travel costs](/handbook/total-rewards/incentives/#visiting-grant) associated with meeting other GitLab employees across the world.
+The [culture](/handbook/company/culture/) here at GitLab is something we're incredibly proud of. Because GitLab team members are currently located in over 60 different countries, you'll spend your time collaborating with kind, talented, and motivated colleagues from across the globe. Some of the [benefits](/handbook/total-rewards/benefits/) you'll be entitled to vary by the region or country you're in. However, all GitLab team members are fully remote and receive GitLab's [Flexible PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/), where there is no set limit per year on the amount of paid time off a team member can take. You can work incredibly flexible hours, enabled by our [asynchronous approach](/handbook/communication/) to communication. We'll also help you set up your [home office environment](/handbook/finance/expenses/#equipment) and pay for your membership to a co-working space.
 
 Also, every year or so, we'll invite you to our [Contribute event](/handbook/company/culture/summit/).
 
@@ -188,7 +188,7 @@ Support career progression is documented in [Engineer Career Development - Suppo
 
 ### Senior Support Engineer
 
-A Senior Support Engineer is a more experienced engineer who continues to contribute as an individual while operating with equal comfort at the level of team enablement. That is, they work at the team level to increase *every member's* ability to contribute. With the wider focus, the specializations of the Intermediate role begin to disappear.
+A Senior Support Engineer is a more experienced engineer who continues to contribute as an individual while operating with equal comfort at the level of team enablement. That is, they work at the team level to increase _every member's_ ability to contribute. With the wider focus, the specializations of the Intermediate role begin to disappear.
 
 #### Job Grade
 
@@ -246,11 +246,11 @@ Candidates for this position can expect the hiring process to follow the order b
 - 30-minute screening call with a Recruiter.
 - 90-Minute [Technical Interview](/handbook/hiring/interviewing/customer-support-interviewing/#4-90-minute-technical-interview-with-a-member-of-the-support-team) with a member of the Support team.
   - The Technical Interview will involve live break-fix/bug-fix scenarios as well as customer scenarios. You will need to have access to a terminal with Bash or similar. You will also need to have an SSH key pair installed locally so you can connect to the server. Windows users must have 'Git Bash for Windows' installed prior to the call. If the Technical Interview is not passed, the Behavioral Interview will be canceled.
-- (optional) Zoom call with a member of the Support team – an opportunity for you to discuss any questions you might have about the role. This optional call has no influence on our decision, this is meant to help *you* clarify whatever you need to make your decision.
+- (optional) Zoom call with a member of the Support team – an opportunity for you to discuss any questions you might have about the role. This optional call has no influence on our decision, this is meant to help _you_ clarify whatever you need to make your decision.
 - 60-Minute Behavioral Panel Interview with a Support Engineering Manager & one other member of the team.
 - 60-Minute Interview with a Senior Manager or Director of Support.
 - Reference Checks.
-- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/erg-guide/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
+- (optional) Zoom call with a member of a [Team Member Resource Group](/handbook/company/culture/inclusion/tmrg-tmag/#definition-of-the-tmrg---team-member-resource-groups). Similarly to the optional call with a Support team member, this is an opportunity for you to learn more about your potential new workplace.
 - Successful candidates will subsequently be made an offer.
 
 Additional details about our process can be found on our [hiring page](/handbook/hiring/).

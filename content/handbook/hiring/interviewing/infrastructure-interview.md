@@ -24,10 +24,8 @@ If you choose to, you can learn even more about the infrastructure department an
 
 - [SaaS Platforms](/handbook/engineering/infrastructure/team/platforms/)
   - [Delivery Group](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
-  - [Scalability Group](/handbook/engineering/infrastructure/team/scalability/)
   - [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/)
-  - Production Engineering group with [Ops](/handbook/engineering/infrastructure-platforms/production-engineering/ops/) and
-  - [Foundations](/handbook/engineering/infrastructure-platforms/production-engineering/foundations/)
+  - [Production Engineering Group](/handbook/engineering/infrastructure-platforms/production-engineering/)
 
 A well-written resume or a detailed LinkedIn profile will increase your chances to be selected for this role. Read the requirements carefully and make sure that some of those specific areas are outlined in your resume/LinkedIn profile. In Infrastructure Engineering, we especially pay attention to your experience/knowledge of:
 
@@ -46,8 +44,7 @@ Now it's time to get excited! Here are some links that might help you understand
 - [Values](/handbook/values/)
 - [GitLab Company Culture](/handbook/company/culture/)
 - [Informal Communication in an all-remote environment](/handbook/company/culture/all-remote/informal-communication/)
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/)
-- [Coding at Scale](/handbook/engineering/infrastructure/team/scalability/#regarding-coding-at-scale)
+- [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 
 ### **2. 30-Minute Screening call with a Recruiter**
 
@@ -66,7 +63,7 @@ The technical interview will require a GitLab account, if you are not yet famili
 
 While not necessary for the interview, the following links will help you to understand a bit more about the responsibilities of the Infrastructure team:
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/)
+- [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
 - [Change Management](/handbook/engineering/infrastructure-platforms/change-management/)
 - [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
 - [Infrastructure Runbooks](https://gitlab.com/gitlab-com/runbooks)

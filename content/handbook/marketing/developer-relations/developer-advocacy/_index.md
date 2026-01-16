@@ -49,7 +49,7 @@ description: "Developer Advocates build GitLab's technical brand with deep, mean
 
 ## <i class="fa fa-map-marker" aria-hidden="true"></i> Mission
 
-To support, grow, and engage the wider [GitLab community](/handbook/communication/#writing-style-guidelines) through collaboration, content, and conversations.
+To inspire and enable every developer to be more productive with GitLab.
 
 ## <i class="fas fa-map-marked-alt"></i> Strategy
 
@@ -62,16 +62,19 @@ Our team focuses on areas aligning with the company's areas of interest includin
 
 ### KPIs
 
-The [FY25 Marketing Strategy](https://internal.gitlab.com/handbook/marketing/fy25-strategy/#marketing--the-customer-journey) (internal only) shows a Customer Journey with five stages: Awareness, Consideration, Conversion, Expansion, and Evangelism.
+The KPIs metrics we use to measure our impact are:
 
-While our team can influence people at each stage, our focus is on Awareness, Consideration, and Evangelism. The KPIs we use to measure our impact on these stages are:
+- Number of developer engagements (i.e. community members who react, post, or respond to our posts) per month vs. goal & Year-over-Year trend
+- Percentage of positive sentiment per month vs. goal & Year-over-Year trend
+
+### Other metrics
+
+The metrics we use to measure our impact are:
 
 - views from content published across owned and earned channels
-- developers engaged through webinars, workshops, and industry events
-- Developer Relations influenced pipeline (pipeline influenced by campaigns that are leveraging DevRel's content) and
-- active community members
+- Developer Relations influenced pipeline (pipeline influenced by campaigns that are leveraging DevRel's content)
 
-We recognize these KPIs don't capture the impact of the diverse range of work that our team does but understand that tradeoffs can be necessary to effectively communicate our impact within GitLab.
+We recognize these KPIs and metrics don't capture the impact of the diverse range of work that our team does but understand that tradeoffs can be necessary to effectively communicate our impact within GitLab.
 
 ### What fits in our strategy
 
@@ -94,12 +97,13 @@ We are members of the [Developer Relations team](/handbook/marketing/developer-r
 | Team member |  Focus areas | Languages | Projects | Technologies | Resources |
 |-------------|--------------|-----------|----------|--------------|-----------|
 | [Cesar Saavedra](/handbook/company/team/#csaavedra1) <br/> Staff Developer Advocate | DevSecOps with a focus on CD, GitOps, Kubernetes, GitLab Flow, Feature flags, GitLab Duo | English, Spanish | [GitLab demos on YouTube](/handbook/marketing/developer-relations/developer-advocacy/content/#youtube-playlists), Analyst relations demos, Competitive Research, CD Overview, Feature Flags, GitLab Flow |  Kubernetes, GitOps, CI/CD, Java, AI |  |
+| [Colleen Lavin](/handbook/company/team/#clavin1) <br/> Developer Advocate | Embedded Systems, GitLab Duo, Community Engagement | English | Event Support, Sales Enablement, Demo Videos, Webinars | Javascript, C++, Embedded |  |
 | [Daniel Helfand](/handbook/company/team/#dhelfand) <br/> Developer Advocate | DevSecOps | English |  | CI/CD, Kubernetes, Go |  |
-| [Fatima Sarah Khalid](/handbook/company/team/#sugaroverflow) <br/> Developer Advocate | Community Engagement, DevSecOps | English | [LinkedIn Live](/handbook/marketing/developer-relations/developer-advocacy/projects/#linkedin-lives-in-collaboration-with-the-social-team), [Community Engagement](/handbook/marketing/developer-relations/developer-advocacy/#community-engagement) | CI/CD, C++, PHP, JavaScript | |
+| [Fatima Sarah Khalid](/handbook/company/team/#sugaroverflow) <br/> Senior Developer Advocate | Community Engagement, DevSecOps | English | [LinkedIn Live](/handbook/marketing/developer-relations/developer-advocacy/projects/#linkedin-lives-in-collaboration-with-the-social-team), [Community Engagement](/handbook/marketing/developer-relations/developer-advocacy/#community-engagement) | CI/CD, C++, PHP, JavaScript | |
 | [Fernando Diaz](/handbook/company/team/#fjdiaz) <br/> Staff Developer Advocate | DevSecOps with a focus on Security and Compliance | English, Spanish | [GitLab demos on YouTube](/handbook/marketing/developer-relations/developer-advocacy/content/#youtube-playlists), Analyst relations demos, [event support](/handbook/marketing/developer-relations/developer-advocacy/#corporate-event-support), [Security and Governance tutorials](https://gitlab.com/gitlab-da/tutorials/security-and-governance) | Security, Kubernetes, CI/CD, Python |  |
 | [Itzik Gan-Baruch](/handbook/company/team/#iganbaruch) <br/> Staff Developer Advocate | DevSecOps with a focus on CI/CD, CI/CD Catalog, Security | English, Hebrew | [Product tours](/handbook/marketing/developer-relations/developer-advocacy/content/#product-tours), [Click-through demos](/handbook/marketing/developer-relations/developer-advocacy/content/#click-through-demos), [CI/CD components](/handbook/marketing/developer-relations/developer-advocacy/projects/#cicd-components-catalog) |  Remote Development, CI/CD, Value Stream Management |  |
 | [John Coghlan](/handbook/company/team/#john-coghlan) <br/> Director, Developer Advocacy | Strategy and Planning in Developer Advocacy | English | | | [Website](https://coghlan.me/) |
-| [Michael Friedrich](/handbook/company/team/#dnsmichi) <br/> Staff Developer Advocate | DevSecOps with a focus on  efficiency with AI | English, German, Austrian | [GitLab Duo Adoption](/handbook/marketing/developer-relations/developer-advocacy/projects/#gitlab-duo-adoption), [CI/CD components](/handbook/marketing/developer-relations/developer-advocacy/projects/#cicd-components-catalog) | DevSecOps, AI, CI/CD, Python, Go, C/C++, Rust | [README](/handbook/marketing/readmes/michael-friedrich/), [Talks](https://dnsmichi.at/talks/), [Portfolio](https://dnsmichi.at/portfolio/) |
+| [Michael Friedrich](/handbook/company/team/#dnsmichi) <br/> Principal Developer Advocate | DevSecOps with a focus on Agentic AI adoption, [Global AI SME](/handbook/solutions-architects/sa-practices/subject-matter-experts/sme-program/)  | English, German | [maintained talks](/handbook/marketing/developer-relations/developer-advocacy/content/#maintained-talks), [workshops](/handbook/marketing/developer-relations/developer-advocacy/content/#workshops), [event strategy](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics?label_name%5B%5D=DevRel-Events), [competitive research](https://internal.gitlab.com/handbook/marketing/developer-relations/developer-advocacy/competitive-research/) | DevSecOps, AI, Embedded, Python, C/C++, Rust | [README](/handbook/marketing/readmes/michael-friedrich/), [Talks](https://dnsmichi.at/talks/), [Portfolio](https://dnsmichi.at/portfolio/) |
 | [William Arias](/handbook/company/team/#waarias) <br/> Staff Developer Advocate | DevSecOps with a focus on AI/ML, Sec and Data | English, Spanish | Support Ticket Sentiment Analysis, Competitive Research, Analyst relations demos, [End-to-end DevSecOps Platform](/handbook/marketing/developer-relations/developer-advocacy/projects/#organisation-structure) | CI/CD, AI/ML, Kubernetes, Security, Python, C |  |
 
 ## <i class="fa fa-tasks" aria-hidden="true"></i> What we do
@@ -130,10 +134,6 @@ The Developer Advocate team is the DRI for questions and strategy on the platfor
 | Discord | A [GitLab Community Discord](https://discord.gg/gitlab) is a place to connect with the community, join pair coding sessions and live streams, and discuss all things GitLab and contribution. | [Community Discord Workflows](/handbook/marketing/developer-relations/workflows-tools/discord/) |
 | Common Room | We use [Common Room](https://www.commonroom.io) to aggregate and review insights from our community engagement. | [Common Room Workflows](/handbook/marketing/developer-relations/workflows-tools/common-room/) |
 
-#### Community Response
-
-Given the Developer Advocate team's understanding of our community and broad knowledge of GitLab, we will engage in the response of situations that require intervention to address urgent and important concerns of our community members. We have a documented process for how we [manage these situations](/handbook/marketing/developer-relations/developer-advocacy/community-response/).
-
 ### Consulting
 
 Developer Advocates serve as consultants and subject matter experts (SMEs), leveraging their expertise and experience to support teams and customers with product features, new SKUs, and other topics.
@@ -141,6 +141,10 @@ Developer Advocates serve as consultants and subject matter experts (SMEs), leve
 Please read the [Consultancy](/handbook/marketing/developer-relations/developer-advocacy/consultancy/) handbook to learn more about consultancy requests, decision matrix, and examples with GitLab Duo / AI adoption.
 
 ### Other activities
+
+#### Community Response
+
+Given the Developer Advocate team's understanding of our community and broad knowledge of GitLab, we will engage in the response of situations that require intervention to address urgent and important concerns of our community members. We have a documented process for how we [manage these situations](/handbook/marketing/developer-relations/developer-advocacy/community-response/).
 
 #### Event support
 

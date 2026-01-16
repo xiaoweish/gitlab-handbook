@@ -25,20 +25,20 @@ A Customer Success Plan should be initiated when:
 
 1. An opportunity has completed Stage-3 Technical Evaluation with a technical win
 2. First Order opportunities for accounts with LAM over $2M in Proposal stage (Stage-4) and beyond
-3. All New or Growth Opportunities over $300k net ARR, in Proposal stage (Stage-4) and beyond
-4. All existing customers with upcoming Renewals, over $300k in ARR basis
+3. All New or Growth Opportunities over $100k net ARR, in Proposal stage (Stage-4) and beyond
+4. All existing customers with upcoming Renewals, over $100k in ARR basis
 
 *Note: SA Managers have discretion for additional opportunities to be included or excluded.*
 
 ## Best practices to create and present the Success Plan
 
-1. **End of Scoping Stage**: The CSP is created and captures information from the discovery (tech stack, current architecture diagram) and the main business objectives. 
-2. **Technical Evaluation Stage**: The activity plan lists the actions that will validate how GitLab responds to the key business objectives (demo, POC, etc.). The activity plan is updated over the course of the evaluation. 
-3. **Technical Evaluation ends and move to Negotiating stage**: The CSP is presented to the customer to confirm the action plan for achieving each objective, the proposed activities post-acquisition (migration, implementation, enablements, etc.). This can be used as a handover to the post-sales teams and introduce the roles of the CSM/CSE, renewal, PS, and support departments.   
+1. **End of Scoping Stage**: The CSP is created and captures information from the discovery (tech stack, current architecture diagram) and the main business objectives.
+2. **Technical Evaluation Stage**: The activity plan lists the actions that will validate how GitLab responds to the key business objectives (demo, POC, etc.). The activity plan is updated over the course of the evaluation.
+3. **Technical Evaluation ends and move to Negotiating stage**: The CSP is presented to the customer to confirm the action plan for achieving each objective, the proposed activities post-acquisition (migration, implementation, enablements, etc.). This can be used as a handover to the post-sales teams and introduce the roles of the CSM/CSE, renewal, PS, and support departments.
 
 ## Documentation Structure
 
-The SA organization maintains a standard schema for Customer Success Plans to ensure consistency and completeness. The schema can be found in the [AccountPlan.schema.json](https://gitlab.com/gl-demo-ultimate-ryappleby/technical-close-plans/generators/-/blob/main/plan-schemas/accountPlan.schema.json) file, which details all required and optional fields along with their descriptions.
+The SA organization maintains a standard schema for Customer Success Plans to ensure consistency and completeness. The schema can be found in the [AccountPlan.schema.json](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/blob/main/plan-schemas/accountPlan.schema.json) file, which details all required and optional fields along with their descriptions.
 
 ## Tracking in Salesforce
 
@@ -83,5 +83,8 @@ For details about post-sales plan management and CSM responsibilities, see the [
 ## Resources
 
 - [Mutual Customer Success Plan Information](https://gitlab.com/gitlab-sales-continuous-planning/gitlab-profile/-/blob/main/README.md)
-- [Account Planning Data Schema](https://gitlab.com/gl-demo-ultimate-ryappleby/technical-close-plans/generators/-/blob/main/plan-schemas/accountPlan.schema.json)
-- [Example Success Plans](https://gitlab.com/gl-demo-ultimate-ryappleby/customer-collab/customers)
+- [Automated Customer Success Plan documentation](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/wikis/home)
+- [Account Planning Data Schema](https://gitlab.com/gitlab-com/customer-success/solutions-architecture/ap-automation/generators/-/blob/main/plan-schemas/accountPlan.schema.json)
+- [Automated Customer Success Plans - AMER](https://gitlab.com/gitlab-customer-success-plans/accounts/amer)
+- [Automated Customer Success Plans - APJ](https://gitlab.com/gitlab-customer-success-plans/accounts/apj)
+- [Automated Customer Success Plans - EMEA](https://gitlab.com/gitlab-customer-success-plans/accounts/emea)

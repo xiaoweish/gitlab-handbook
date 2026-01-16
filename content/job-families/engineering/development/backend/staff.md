@@ -221,7 +221,7 @@ The CI/CD Engineering Manager also does weekly stand-up with a team and product 
 
 [GitLab Geo](https://docs.gitlab.com/ee/administration/geo/) is an enterprise product feature, built to help speed up the development of distributed teams by providing one or more read-only mirrors of a primary GitLab instance. This mirror (a Geo secondary node) reduces the time to clone or fetch large repositories and projects, or can be part of a Disaster Recovery solution.
 
-#### Responsibilties
+#### Responsibilities
 
 - Work with the Product Manager to carefully assess technical feasibility of feature requests.
 - Deliver proof-of-concept proposals to help guide technical discussions.
@@ -434,9 +434,9 @@ Delivery specialist is an engineer that focuses on improving the engineering rel
 - Develop monitoring and alerting to measure release process velocity.
 - Identify process bottlenecks and introduce optimizations.
 
-### Scalability
+### Production Engineering
 
-The [Scalability team](/handbook/engineering/infrastructure/team/scalability/) is responsible for optimising GitLab.com
+The [Production Engineering team](/handbook/engineering/infrastructure-platforms/production-engineering/) is responsible for optimising GitLab.com
 performance through improving the reliability, availability and performance of individual GitLab services and the application as a whole.
 
 #### Responsibilities

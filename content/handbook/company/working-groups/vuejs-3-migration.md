@@ -67,20 +67,20 @@ The final two will be picked up once they're unblocked.
 
 ### Roles and Responsibilities
 
-| Working Group Role | Person              | Title                                                 |
-| ------------------ | ------------------- | ----------------------------------------------------- |
-| Executive Sponsor  | Tim Zallmann        | Senior Director of Engineering                        |
-| Facilitator        | Sam Beckham         | Engineering Manager, Manage:Foundations               |
-| Functional Lead    | Illya Klymov        | Senior Frontend Engineer, Govern:Compliance           |
-| Functional Lead    | Natalia Tepluhina   | Principal Engineer, Plan                              |
-| Functional Lead    | Stanislav Lashmanov | Senior Frontend Engineer, Create: Code Review         |
-| Functional Lead    | Andrew Fontaine     | Senior Frontend Engineer, Deploy:Environments         |
-| Member             | Mark Florian        | Staff Frontend Engineer, Foundations:Design System    |
-| Member             | Andrei Zubov        | Frontend Engineer, Deploy:Environments                |
-| Member             | Artur Fedorov       | Senior Frontend Engineer, Govern:Security Policies    |
-| Member             | Frédéric Caplette   | Senior Frontend Engineer, Verify:Pipeline Authoring   |
-| Member             | Lukas Eipert        | Staff Frontend Engineer, Foundations:Design System    |
-| Member             | Marina Mosti        | Senior Frontend Engineer, Switchboard                 |
-| Member             | Nathan Dubord       | Senior Frontend Engineer, about.gitlab.com            |
-| Member             | Vanessa Otto        | Senior Frontend Engineer, AI-Powered:Workflow Catalog |
-| Member             | Vitaly Slobodin     | Staff Frontend Engineer, Fulfillment                  |
+| Working Group Role | Person              | Title                                                                |
+| ------------------ | ------------------- | -------------------------------------------------------------------- |
+| Executive Sponsor  | Tim Zallmann        | Senior Director of Engineering                                       |
+| Facilitator        | Sam Beckham         | Engineering Manager, Manage:Foundations                              |
+| Functional Lead    | Illya Klymov        | Senior Frontend Engineer, Security Risk Management:Compliance        |
+| Functional Lead    | Natalia Tepluhina   | Principal Engineer, Plan                                             |
+| Functional Lead    | Stanislav Lashmanov | Senior Frontend Engineer, Create: Code Review                        |
+| Functional Lead    | Andrew Fontaine     | Senior Frontend Engineer, Deploy:Environments                        |
+| Functional Lead    | Artur Fedorov       | Senior Frontend Engineer, Security Risk Management:Security Policies |
+| Member             | Mark Florian        | Staff Frontend Engineer, Foundations:Design System                   |
+| Member             | Andrei Zubov        | Frontend Engineer, Deploy:Environments                               |
+| Member             | Frédéric Caplette   | Senior Frontend Engineer, Verify:Pipeline Authoring                  |
+| Member             | Alexander Turinske  | Staff Frontend Engineer, Security Risk Management:Security Policies  |
+| Member             | Marina Mosti        | Senior Frontend Engineer, Switchboard                                |
+| Member             | Nathan Dubord       | Senior Frontend Engineer, about.gitlab.com                           |
+| Member             | Vanessa Otto        | Senior Frontend Engineer, AI-Powered:Workflow Catalog                |
+| Member             | Vitaly Slobodin     | Staff Frontend Engineer, Fulfillment                                 |

@@ -23,7 +23,7 @@ Here are the individuals who work as part of one of the Analytics Section groups
 The section is covered by groups from teams across two primary departments, Engineering and Product. Teams and team members from those departments have their own handbook pages linked below.
 
 - Engineering
-  - [Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/)
+  - [Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/)
   - Product Analytics
   - [UX](/handbook/product/ux/#team-structure)
   - [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)

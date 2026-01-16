@@ -11,7 +11,7 @@ GitLab.com is a unique site and brings with it unique challenges: it is the larg
 
 ## As an SRE you will
 
-- Be on an on-call (PagerDuty) rotation to respond to incidents that impact GitLab.com availability, and provide support for service engineers with customer incidents.
+- Be on an on-call rotation to respond to incidents that impact GitLab.com availability, and provide support for service engineers with customer incidents.
 - Use your on-call shift to prevent incidents from ever happening.
 - Run our infrastructure with Chef, Ansible, Terraform, GitLab CI/CD, and Kubernetes.
 - Build monitoring that alerts on symptoms rather than on outages.
@@ -53,7 +53,7 @@ GitLab.com is a unique site and brings with it unique challenges: it is the larg
 - Configuration management: use Chef and Ansible to effectively manage our infrastructure
 - Infrastructure as code: use Terraform and GitLab CI/CD for automation, containerize our environments (Kubernetes), and leverage cloud technologies to meet our goals
 - Systems: manage, configure and troubleshoot operating system issues, storage (block and object), networking (VPCs, proxies and CDNs), and administer high-availability PostgreSQL and Redis clusters
-- Monitoring and instrumentation: implement metrics in Prometheus, Grafana, log management and related system, and Slack/PagerDuty integrations
+- Monitoring and instrumentation: implement metrics in Prometheus, Grafana, log management and related system, and Slack/incident.io integrations
 - Engineering practices: availability, reliability and scalability, as well as disaster recovery
 - Use and contribute to code to GitLab
 - Work in a variety of languages: Shell, Ruby, GoLang, Python
@@ -94,7 +94,7 @@ The Associate Site Reliability Engineer is a [grade 5](/handbook/total-rewards/c
    1. Terraform basic syntax and GitLab CI/CD configuration, pipelines, jobs
    1. Cloud resources provisioning and configuration through CLI/API
    1. Kubernetes basic understanding, CLI, service re-provisioning
-   1. Provisiong and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
+   1. Provisioning and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
    1. Understanding of how to do basic queries in logs tools for general questions
    1. Operating system (Linux) configuration, package management, startup and troubleshooting
    1. Block and object storage configuration
@@ -129,7 +129,7 @@ The Site Reliability Engineer is a [grade 6](/handbook/total-rewards/compensatio
    1. Terraform basic syntax and GitLab CI/CD configuration, pipelines, jobs
    1. Cloud resources provisioning and configuration through CLI/API
    1. Kubernetes basic understanding, CLI, service re-provisioning
-   1. Provisiong and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
+   1. Provisioning and setup metric in Prometheus, Mimir, and Grafana, alerts and silences
    1. Provision and setup logs and queries for general questions
    1. Operating system (Linux) configuration, package management, startup and troubleshooting
    1. Block and object storage configuration
@@ -280,7 +280,7 @@ In each of these responsibilities, we focus on the long-term mindset required to
 
 ### Gitaly
 
-SREs in [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/) work alongside [Backend Engineers](/job-families/engineering/development/backend/#gitaly) with a focus primarily on improving the availability, reliability and scalability  of the Gitaly fleet on GitLab.com. While the backend engineers approach their responsibilities from a software developer point of view, the SREs approach the same problems from the operational perspective and collaborate closely on finding an optimal solution, in addition to ensuring that new Gitaly features can run at scale and deployed to production safely.
+SREs in [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/) work alongside [Backend Engineers](/job-families/engineering/development/backend/#gitaly) with a focus primarily on improving the availability, reliability and scalability  of the Gitaly fleet on GitLab.com. While the backend engineers approach their responsibilities from a software developer point of view, the SREs approach the same problems from the operational perspective and collaborate closely on finding an optimal solution, in addition to ensuring that new Gitaly features can run at scale and deployed to production safely.
 
 #### Responsibilities
 
@@ -303,10 +303,10 @@ SREs in [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gita
 
 #### On-call Alignment
 
-SREs in Scalability are expected to be part of the on-call rotation.
+SREs in Production Engineering are expected to be part of the on-call rotation.
 
-Further details about Scalability SRE's involvement with incidents is available on
-the [team handbook page](/handbook/engineering/infrastructure/team/scalability/#engagement-with-incidents).
+Further details about Production Engineering SRE's involvement with incidents is available on
+the [team handbook page](/handbook/engineering/infrastructure-platforms/production-engineering/#engagement-with-incidents).
 
 ### Environment Automation
 
@@ -335,7 +335,7 @@ SRE's with Cloud Efficiency Engineering specialization primarily focus on improv
 
 The FinOps SRE specialization focuses on optimizing cloud infrastructure costs by developing tools and processes that offer valuable insights into infrastructure spending. Acting as subject matter experts, they collaborate with compliance assessors on regulatory certifications (e.g. FedRAMP, SOC2, ISO) and support Finance in understanding how system changes impact financial forecasts. Additionally, they work closely with engineering teams to ensure operational readiness across GitLab's infrastructure.
 
-**Note:** The nature of this role means there is limited exposure to the day-to-day operations of GitLab's SaaS Platforms, therefore there is no requirement to be part of the Incident Management [EOC process](/handbook/engineering/infrastructure/incident-management/#engineer-on-call-eoc-responsibilities). However, FinOps SREs are expected to maintain appropriate SLAs of the systems and processes they support.
+**Note:** The nature of this role means there is limited exposure to the day-to-day operations of GitLab's SaaS Platforms, therefore there is no requirement to be part of the Incident Management [EOC process](/handbook/engineering/infrastructure-platforms/incident-management/#engineer-on-call-eoc-responsibilities). However, FinOps SREs are expected to maintain appropriate SLAs of the systems and processes they support.
 
 #### Responsibilities
 

@@ -13,7 +13,7 @@ Hiring is described on the [jobs page](/job-families/engineering/support-enginee
 
 ### Sourcing
 
-If you have open positions on your team, you should join (or arrange) a [source-a-thon](#source-a-thons) on a regular basis to proactively identify candidates our recruiters can reach out to. More information can be found on the general [Sourcing page](/handbook/hiring/sourcing/).
+If you have open positions on your team, you should join (or arrange) a [source-a-thon](#source-a-thons) on a regular basis to proactively identify candidates our recruiters can reach out to. More information can be found on the general [Sourcing page](/handbook/hiring/).
 
 ### Technical questionnaire
 
@@ -100,9 +100,9 @@ For each vacancy there should be a:
 ## Source-a-thons
 
 A source-a-thon is a synchronous or asynchronous activity where one or more individuals gets together to actively look for candidates.
-If you want to participate, make sure you [upgrade your LinkedIn Account](/handbook/hiring/sourcing/#upgrading-your-linkedin-account).
+If you want to participate, make sure you [upgrade your LinkedIn Account](/handbook/hiring).
 
-More general information about this activity is on the [general Source-a-thon page](/handbook/hiring/sourcing/#source-a-thons).
+More general information about this activity is on the [general Source-a-thon page](/handbook/hiring).
 
 ### AMER - Sip 'n Source
 

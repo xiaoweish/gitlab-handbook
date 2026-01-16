@@ -4,7 +4,7 @@ description: GitLab France S.A.S. Remote Work Charter - French and English langu
 ---
 
 {{% panel header="**This is a Secure Document**" header-bg="orange" %}}
-Per the stated [Roles & Responsibilities](/handbook/people-policies/france-sas/#roles--responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
+Per the stated [Roles & Responsibilities](/handbook/people-policies/france-sas/right-to-disconnect-charter/#roles-and-responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
 {{% /panel %}}
 
 ## Français: GITLAB FRANCE S.A.S. CHARTE SUR LE TÉLÉTRAVAIL
@@ -81,7 +81,7 @@ Pendant la période de télétravail, le membre de l'équipe organise librement 
 
 Pour chaque journée de télétravail, le membre de l'équipe effectue le temps de travail de référence qui lui est applicable. Le cas échéant, le télétravail ne peut générer aucune heure supplémentaire, sauf sur demande expresse de la hiérarchie.
 
-Pour les jours de télétravail, le décompte du temps de travail est effectué selon un système auto-déclaratif dont le bilan mensuel doit être soumis sans demande au supérieur hiérarchique à la fin de chaque mois. La politique interne paie fournit plus d'informations à ce sujet: [Payroll - Global Upside France](/handbook/finance/payroll/#global-upside---france).
+Pour les jours de télétravail, le décompte du temps de travail est effectué selon un système auto-déclaratif dont le bilan mensuel doit être soumis sans demande au supérieur hiérarchique à la fin de chaque mois. La politique interne paie fournit plus d'informations à ce sujet: [Payroll - France](https://internal.gitlab.com/handbook/finance/payroll/#france).
 
 5.2 *Modalités de régulation de la charge de travail*
 

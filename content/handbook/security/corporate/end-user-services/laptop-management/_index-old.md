@@ -1,6 +1,6 @@
 ---
 title: "GitLab Laptop Management"
-_build:
+build:
     list: never
     render: never
 ---

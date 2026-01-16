@@ -8,7 +8,7 @@ As discussed in [GitLab's Remote Playbook](/handbook/company/culture/all-remote/
 
 In the finance team, there's a great untapped opportunity for cross-training and relationship building. We are launching our first mentorship pilot program to establish whether mentorship is a good way for the finance team to facilitate learning and development and normalize knowledge sharing in our department.
 
-For reference and guidance, you can refer to the [L&D Mentorship Documentation](/handbook/people-group/learning-and-development/mentor).
+For reference and guidance, you can refer to the [Mentorship Documentation](/handbook/people-group/learning-and-development/mentor).
 
 ## Program Structure
 

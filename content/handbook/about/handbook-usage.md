@@ -277,7 +277,7 @@ Do not grant people maintainer access without an [Access Request](/handbook/secu
 
 The [description templates](https://docs.gitlab.com/ee/user/project/description_templates.html) for issues and merge requests in the various projects are respectively located in the `.gitlab/issue_templates` and `.gitlab/merge_request_templates` directories, and can be edited and changed with a new merge request.
 
-Changes to the default templates in `Default.md` require review by the [Office of the CEO](/handbook/ceo/office-of-the-ceo/) or the [CEO](/handbook/ceo/). See `.gitlab/CODEOWNERS` for the current list of approvers.
+See `.gitlab/CODEOWNERS` for the current list of approvers.
 
 ## The Internal handbook
 
@@ -313,7 +313,7 @@ Remember that, like virtually everything we do, our handbook is [open source](ht
 
 ### Inspired by GitLab
 
-If your company has been inspired by GitLab's handbook, we would love to know what inspired you. Please see our [Inspired by GitLab page](/handbook/company/inspired-by-gitlab/).
+If your company has been inspired by GitLab's handbook, we would love to know what inspired you. Please see our [Inspired by GitLab page](/handbook/).
 
 ### Make it worthwhile
 
@@ -325,7 +325,7 @@ To ensure that people's time is well spent looking at the handbook we should fol
 
 1. Follow the [writing style guide](/handbook/communication/#writing-style-guidelines).
 1. Have a great search function, plus make it public so you can [Google search](/handbook/tools-and-tips/searching/).
-1. Test people on their [knowledge](/handbook/company/culture/all-remote/learning-and-development/) during onboarding.
+1. Test people on their [knowledge](/handbook/company/culture/all-remote/) during onboarding.
 1. Give real examples.
 1. Avoid corporate speak, describe things like you're talking to a friend. For more, see our communications guide on [Simple Language](/handbook/communication/#simple-language).
 

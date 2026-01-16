@@ -35,7 +35,7 @@ When you STAR a ticket, a thread is created in the [#support_ticket-attention-re
 
 1. It is a **business-critical** situation for GitLab where existing or future business is at risk so attention from CSM is needed -> [raise an account escalation](/handbook/customer-success/csm/escalations/#initiating-managing-and-closing-an-escalation)
 1. It is an **emergency** -> Advise the customer to [raise an emergency](https://internal.gitlab.com/handbook/support/workflows/raising-an-emergency) (internal Handbook link, GitLab team members only; only Premium/Ultimate customers are eligible to trigger emergencies)
-1. It is a **SaaS incident** -> [check the GitLab Status Page](https://status.gitlab.com/) or [report an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
+1. It is a **SaaS incident** -> [check the GitLab Status Page](https://status.gitlab.com/) or [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident)
 1. You want to pass additional information to the engineer working on the ticket --> Leave an internal note in the ticket in Zendesk or reach out to the Support Engineer working the ticket in a Slack channel like `#support_gitlab-com` or `#support_self-managed`.
 
 ### Before you STAR a ticket
@@ -59,7 +59,7 @@ Check that the ticket meets basic eligibility for STAR treatment:
       - A log was requested but not provided by the customer.
       - 2FA requests without all the necessary challenges completed.
       - Unanswered questions asked by Support Engineer in the ticket.
-      - [Proof of support entitlement](https://about.gitlab.com/support/managing-support-contacts/#proving-your-support-entitlement)
+      - [Proof of support entitlement](https://about.gitlab.com/support/managing-support-contacts/#proving-support-entitlement)
 
 **Note:** You cannot use the Internal Request Form without a Zendesk account. If you do not have Zendesk access, please [request a Light Agent account](/handbook/support/internal-support/#requesting-a-zendesk-light-agent-account) to obtain it.
 

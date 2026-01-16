@@ -9,9 +9,7 @@ The Security Operations sub-department is collectively responsible for respondin
 - The SIRT (Security Incident Response Team) generally responds to reports of suspicious activities (e.g. Phishing, hacking, social engineering) and security alerts.
 - The Trust & Safety team generally responds to reports of cryptomining, platform SPAM, abuse, bullying and violations of terms of service.
 
-Prior to scheduling planned time off, Security Operations team members should consult with the team to ensure proper coverage will be available.
-
-Security Operations Managers also share in On-Call responsibilities and need to ensure proper coverage for escalations and emergencies. The Security department maintains a series of On-Call escalations to ensure that every reported incident is responded to in a reasonable timeframe.
+Security Operations Managers share in On-Call responsibilities and need to ensure proper coverage for escalations and emergencies. The Security department maintains a series of On-Call escalations to ensure that every reported incident is responded to in a reasonable timeframe.
 
 On-Call scheduling for SIRT is organized in Pager Duty within the `Security Responder` policy.
 
@@ -83,7 +81,7 @@ Security Operations provides weekday On-Call coverage using a follow-the-sun mod
 The Weekend On-Call Security team member will be responsible for covering On-Call responsibilities from AMER Friday evening until APAC Monday morning according to the established On-Call Security Handoff times.
 
 - The Weekend On-Call Security team member is responsible for timely responding to PagerDuty and the incident response process in accordance with the `"Triage Engineer"` role.
-- During the weekend hours, the Weekend On-Call Security team member is not expected to be at their computer working unless they are responding to an incident, triaging alers, or working on a leadership request for critical deliverables. However, they will be asked to acknowledge any Pager Duty incidents via their mobile phone within 15 minutes, and begin triaging the incident within one hour. Priority 3 Severity 3 and below incidents can be handled by the team as weekday tasks.
+- During the weekend hours, the Weekend On-Call Security team member is not expected to be at their computer working unless they are responding to an incident, triaging alerts, or working on a leadership request for critical deliverables. However, they will be asked to acknowledge any Pager Duty incidents via their mobile phone within 15 minutes, and begin triaging the incident within one hour. Priority 3 Severity 3 and below incidents can be handled by the team as weekday tasks.
 - The Weekend On-Call is responsible to acknowledge, and triage all alerts once a day. Resulting incidents should be either worked or delegated according to the triage guidelines. See `"Alert Triage"` for details.
 - When there is a signficant business need, the Weekend On-Call Security team member may be responsible for ensuring continuity of critical deliverables as determined by leadership. Critical deliverables will generally consist of, but are not limited to: threat hunting and mitigation, bug fixes, cryptomining, customer impacting SPAM, or detection and response engineering to protect against credible threats.
 
@@ -104,6 +102,16 @@ When scheduled for the Weekend On-Call Security shift, team members should:
 - If a holiday or Friends and Family day falls on the next business day, time off in lieu can be taken for the subsequent two days.
 - Commit to covering the Weekend On-Call shift. Avoid signing up for weekends you are unable to cover, or otherwise have a conflict.
 - Find replacement coverage if you cannot commit to covering the entire weekend.
+
+### Scheduling Time Off for SIRT
+
+To ensure incidents are not left unattended, SIRT team members must complete the following steps before scheduling planned time off:
+
+- Ensure proper coverage for any on-call shifts during the planned time off
+- Close any incidents that are ready for closure
+- Reassign open incidents to another available team member
+
+**Manager Responsibility**: Managers are accountable for ensuring that all assigned incidents are properly handed over before a team member’s time off. If this process is not completed, managers will ensure coverage for any outstanding incidents.
 
 ## SIRT On-Call Paging
 

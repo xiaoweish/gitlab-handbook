@@ -19,7 +19,7 @@ When prospects interact with GitLab marketing campaigns, they submit their job t
 
 - **Self-Reported Data**: All titles are self-reported by form submitters. This means the data reflects how people describe their own roles, not verified organizational titles.
 - **Free-Form Challenges**: Since title is a free-text field, expect variations in spelling, formatting, and completeness. The mapping logic handles common variations but some edge cases may be uncategorized.
-- **Total Populate**: Before categorization, we exclude persons with missing, empty, or single-character titles. We only include people with touchpoints where the person was created from January 2023 onwards.
+- **Total Populate**: Before categorization, we exclude persons with missing, empty, or single-character titles.
 
 ## Persona Categories
 
@@ -31,7 +31,7 @@ Below are the 14 persona categories with their share of total touchpoints and de
 - **Info Security Management**: Information security leaders who also have management responsibilities, combining security expertise with team leadership roles.
 - **Info Security**: Information security professionals focused on cybersecurity, including security officers, analysts, and engineers without direct management responsibilities.
 
-### Management & Strategy 
+### Management & Strategy
 
 - **Upper Management**: Mid to senior level managers including directors, VPs, heads of departments, and team leads who oversee teams and budgets but aren't C level.
 - **Program Management - Management**: Senior program managers, product managers, and consultants who lead strategic initiatives and manage other PMs.

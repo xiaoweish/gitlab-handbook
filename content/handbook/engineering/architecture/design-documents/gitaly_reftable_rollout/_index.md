@@ -40,6 +40,8 @@ Note: Converting repositories from the 'files' backend to the 'reftable' backend
 
 The rollout will be tracked in its [own epic](https://gitlab.com/groups/gitlab-org/-/epics/14946). Which is further split into [staging](https://gitlab.com/groups/gitlab-org/-/epics/12503) and [production](https://gitlab.com/groups/gitlab-org/-/epics/14942) rollouts to facilitate easier tracking and linking to individual OKRs.
 
+__Current Status: Reftables have been successfully rolled out to staging.__
+
 This is part of a bigger epic to [enable reftables in GitLab](https://gitlab.com/groups/gitlab-org/-/epics/4220), which also contains some non-blocking improvements.
 
 ## Motivation
@@ -94,21 +96,27 @@ You can see how deleting refs has such a high average latency, ~20x of WriteRefs
 
 ## Proposal
 
-The rollout can be broken down into a number of steps:
+With the rollout to Staging completed. This is the current plan to rollout to Production.
 
-1. We dry-run the migration using the Gitaly's transaction manager (dry-run's don't affect the regular flow and will run in the background). This provides some information on:
-  a. Latency of the migration
-  b. Any errors that we didn't consider
-2. Evaluate the metrics and perform any fixes as needed.
-3. For each in _staging, production-canary, production_
-  a. Select a few repositories for dogfooding (possibly gitlab-org/gitaly or gitlab-org/git), backup said repositories using the `gitaly-backup` subcommand.
-  b. Run the migration on the selected repository. On staging, run some stress tests to write refs.
-    1. Compare efficacy of the migrated repositories.
-    2. Check correctness of migrated repositories.
-  c. Slowly toggle the flag to enable reftables for new repositories
-  d. Migrate remaining repositories to reftables
+- Prod Canary
+  - Migrate targeted repositories using the MigrateReferenceBackend RPC (details below).
+  - Evaluate metrics post migrations and watch out for issues/errors.
+  - Enable the opportunistic migrator to migrate existing repositories.
+  - Enable reftable for new repositories.
+- Rest of Production
+  - Post rollout of the WAL, enable the opportunistic migrator to migrate existing repositories and enable reftables for new repositories.
 
-While this lays out the overall plan, in the following sections, we will dive more into the details of each of the steps mentioned here.
+We single out the canary instance since we've had the WAL running on canary for a while and there are no plans to rollback the same.
+
+### Production Canary Repositories to target
+
+For the initial migration, we plan to target the following repositories:
+
+- gitlab-renovate-forks/gitlab
+- gitlab-community/gitlab-org/gitlab
+- gitlab-org/gitlab
+
+These are the top 3 active repositories in Canary. But we don't want to target `gitlab-org/gitlab` first, since it is critical in nature and contains millions of references. We will start the migration with `gitlab-renovate-forks/gitlab`, since this is an internal repository. Once this has been stable for 1 week, we can then target `gitlab-community/gitlab-org/gitlab` followed by `gitlab-org/gitlab`.
 
 ## Design and implementation details
 
@@ -127,23 +135,52 @@ In conclusion, we will first dogfood by migrating few GitLab repositories. Then 
 
 ### New repositories
 
-When creating new repositories in Git, we can specify the reference backend by using the `--ref-format` flag with either `git-init(1)` or `git-clone(1)`. In Gitaly, we do not currently use the `--ref-format` flag, so these commands default to using the `files` backend.
+All new repositories created in Gitaly are either done via `git-clone(1)` or via `git-init(1)`. Both of these commands take a `--ref-format=<backend>` argument which can dictate the reference backend used.
 
-The first [step](https://gitlab.com/gitlab-org/gitaly/-/issues/6309) in enabling the 'reftable' backend for new repositories is to make this explicit. Then, [we use a feature flag](https://gitlab.com/gitlab-org/gitaly/-/issues/6312) to gradually switch the `--ref-format` to use the `reftable` backend.
+To use reftable for new repositories we have to enable the `gitaly_new_repo_reftable_backend` featureflag.
 
 ### Existing repositories
 
-Git provides the necessary tooling for migration via the migrate subcommand of git-refs(1). While this command provides the means for migrating to the reftable backend, it doesn't lock the entire repository during the migration, which can result in an inconsistent state if concurrent writes occur.
+Git provides the necessary tooling for migration via the `migrate` subcommand of `git-refs(1)`. While this command provides the means for migrating to the reftable backend, it doesn't lock the entire repository during the migration, which can result in an inconsistent state if concurrent writes occur. So we rely on the transaction manager as a dependency for the reftable migration. Since the transaction manager provides isolated snapshots
 
-Gitaly is also transitioning to using transactions for its operations. The reftable migration can be performed in a transaction to ensure it either fully succeeds or the repository remains unchanged.
+#### MigrateReferenceBackend RPC
 
-Gitaly is also gaining first-class support for migrations built on transactions, providing the necessary infrastructure to perform the rollout.
+To migrate a specific repository, we provide the `MigrateReferenceBackend` RPC. This RPC migrates a specified repository. This is beneficial to migrate single repositories for testing and to revert them back in case of any performance degradation observed.
 
-For existing repositories, write a migration function that integrates with migration tooling. This function will call `git refs migrate` on the repository to migrate it to the 'reftable' backend. Although the details of the migration tooling are still being developed, we will need support for the following:
+We can find and migrate repositories from the rails console as follows:
 
-- __Support for migration with a feature flag__: This is complex because the current plan is to apply all migrations during repository access, with a background job eventually targeting repositories that users haven't accessed yet. This approach decouples migrations running via the background job from the `request <> response` cycle. To workaround this, we need to ensure that the background job doesn't apply any migration and onward which are linked to a feature flag and that once the feature flag is removed, the background job continues the rollout for remaining repositories.
+```ruby
+project = Project.find_by_full_path('gitlab-org/gitlab-test')
+gitaly_repository_client = Gitlab::GitalyClient::RepositoryService.new(project.repository)
 
-Eventually, we will reach a point where new repositories use the 'reftable' format by default, and all existing repositories are migrated to use the 'reftable' format. This will complete the rollout, allowing us to remove old code related to the 'files' backend, as Gitaly will then use only the 'reftable' backend going forward.
+# Will print the current reference backend used in Git
+gitaly_repository_client.repository_info
+
+# To migrate to the Files backend.
+gitaly_repository_client.migrate_reference_backend
+
+# To migrate to the reftable backend.
+gitaly_repository_client.migrate_reference_backend(to_reftable: true)
+```
+
+#### Opportunistic Migrator
+
+While migration of single repositories is a quick way to test the reftable backend, we require an automated process for a wider rollout. The opportunistic migrator adds a middleware to all incoming RPCs and initiates a migration when:
+
+1. There is an incoming read request
+2. There is a finishing write request
+
+A background goroutine picks up new migrations to perform one at a time and performs them in a new/separate transaction. This ensures that we do not interfere with the RPC itself. The migrator also cancels any ongoing migrations for a repository if there is a new write request for the repository. This ensures we try and avoid as much writes conflict as possible.
+
+If a migration fails (e.g. another incoming write request, causes a conflict), we log the reason and use an exponential backoff mechanism to not overload the system with high activity repositories.
+
+To enable the opportunistic migrator, use the `gitaly_reftable_migration` featureflag.
+
+#### Forced migration
+
+The opportunistic migrator _attempts_ to migrate repositories but doesn't guarantee migration of all repositories. Once we gain enough confidence with reftables, we will want to force the remaining repositories to be migrated. This can be done by adding a blocking migrator.
+
+The WAL provides a framework for adding such migrations, which will be run before any other request for the repository is processed. We can utilize this framework and plug in our existing migration code to ensure that all repositories will be converted to using reftables.
 
 #### Checking for correctness
 
@@ -168,31 +205,52 @@ We will track this information in this [epic](https://gitlab.com/groups/gitlab-o
 
 We also will have E2E running atop reftables possibly also with [GPT](/handbook/support/workflows/gpt_quick_start/), [tracked here](https://gitlab.com/gitlab-org/quality/quality-engineering/team-tasks/-/issues/2432).
 
-### Restore/Rollback
+## Metrics and Logging
+
+- [Grafana Dashboard](https://dashboards.gitlab.net/d/ce1mnfe77u9s0f/reftable-rollout?from=now-30m&orgId=1&timezone=browser&to=now&var-PROMETHEUS_DS=mimir-gitlab-gstg&var-stage=main).
+- [Logs for Opportunisitc Migrator](https://nonprod-log.gitlab.net/app/r/s/iu5RU)
+
+## Reverting
 
 Since we take a multi-step approach of dry-running the migration before rolling out, the chance for errors is highly reduced. Nonetheless there are still unknown unknown's which could occur, which we potentially have to deal with.
 
 There are two broad scenarios which we can categorize the issues into:
 
-#### Unsuccessful migration
+### Unsuccessful migration
 
 A migration is unsuccessful when there is an error during the migration process. This could occur due to number of issues. But since we use Gitaly's transaction manager, any unsuccessful migration is simply rolled back. Since the migration also includes validating before committing, the system rolls back any unsuccessful attempt. There is no intervention required apart from assessing why it was unsuccessful.
 
-#### Successful migration
+### Successful migration
 
 A successful migration is one where the repository is finally using reftables and the validation step of the migration was successful. The migration is then committed. In such scenarios ideally, there shouldn't be a need for rollback, however we should consider the following scenarios:
 
-1. The repository's performance with reftables is not satisfactory. We can solve this by adding a new migration to migrate back to files backend.
+1. The repository's performance with reftables is not satisfactory.
 2. The reftable backend contains bugs, but repository state is okay. Since the repository state is okay, we consider such bugs as Git bugs, and the Git team will address them. They will either patch the bug in the Git version used by Gitaly or apply the fix directly upstream.
 3. The repository has become corrupted over time. If the reftable backend corrupts the repository over time, the only solution is to restore a disk backup. There is some discussions on how effective this would be [here](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/team/-/issues/16#note_2230262996) and the what the future for backups restoration in Gitaly would look like.
+4. Gitaly transaction mode (WAL) is disabled on a node where some repositories have already migrated to reftables. For `.com` this is fine since we don't use Praefect. Reftables would continue to work, if transactions are reverted. However we need to consider this possibility for self-hosted customers using Praefect.
 
-### Blockers
+#### Revert single repository
 
-There are currently some blockers which need to be resolved, before we actually start the rollout:
+For reverting a single repository we can use the `MigrateReferenceBackend` RPC to simply target a given repository and migrate to the files backend.
 
-- [Rollout Git 2.46](https://gitlab.com/gitlab-org/gitaly/-/issues/6300), since it contains the symref-update support. This is required to remove all code from the Gitaly codebase which directly accesses the `HEAD` ref via the filesystem.
-- Rollout the [symref-update feature flag](https://gitlab.com/gitlab-org/gitaly/-/issues/6153). The featureflag will be used to make the switch mentioned above
-- Git patches we need to backport if we rely on Git 2.46. Git 2.47 will be release on October 7th. It makes sense to target Git 2.47 and avoid the mess with backporting patches.
-  - [Allow auto-compaction to take place even if some reftables are locked](https://gitlab.com/gitlab-org/git/-/issues/333). This allows us to compact tables within a single transaction. This ensures that if a transaction has thousands of ref writes, we don't end up with thousands of new reftables.
-- Rollout transaction manager to production. We rely on the transaction manager to run the migration. We'd require it to be on production, before we can also migrate to reftables to production.
-- [Migration tooling support in the transaction manager](https://gitlab.com/gitlab-org/gitaly/-/issues/5758). We require the tooling to migrate existing repositories to the 'reftable' backend.
+#### Reverting Multiple repositories
+
+We can use still use the same approach as the single repository for multiple repository migration. If there is a repository corruption on a large scale, we'll have to restore from backup or tend to a more case-by-case fix. A generic revert solution will not apply here.
+
+With the precursor that reftables rollout will follow the WAL. We should ensure that the WAL is already stable on a given node, before migration of repositories on that node to reftables. In such a case that we forsee a rollback of the WAL, we would need to add custom logic to revert repositories to the files backend. This can follow the recovery logic of the WAL in `internal/gitaly/storage/storagemgr/middleware_recovery.go`.
+
+## Dedicated
+
+TBA
+
+## Self-Hosted
+
+The reftable rollout is dependent on the transaction manager. In non-praefect environments, reftables can work without the WAL. To avoid any confusion, let’s focus solely on a future where we enable the WAL.
+
+However, there is an edge case we must consider. A self-hosted customer running praefect, might enable the WAL, migrate all their repositories to reftable and then eventually decide to rollback to using praefect. This wouldn't work since reftables aren't compatible with praefect. We need to plan and device for such a scenario.
+
+### Reverting the reftable backend when disabling transactions
+
+Gitaly nodes do not know if they're sitting behind a praefect node. So targetting environments where the customers re-enable praefect is hard, but we always know when the customer enables/disables the transaction manager.
+
+When customers disable transactions, we can detect the presense of repositories using reftables

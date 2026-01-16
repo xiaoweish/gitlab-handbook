@@ -34,6 +34,7 @@ Here are some links to get us started:
 * [Issue board](https://gitlab.com/groups/gitlab-org/-/boards/3871464): For all in-flight issues
 * [Team tasks](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues): For all non-product related team issues
 * [Async updates](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/issues/?label_name%5B%5D=async%20update)
+* [Team Wiki](https://gitlab.com/gitlab-org/ai-powered/workflow-catalog/team-tasks/-/wikis/home): For product decisions and useful information
 
 ### DRIs
 
@@ -110,22 +111,22 @@ The Workflow Catalog relies on the
 as a foundational backend service.
 Most Workflow Catalog features require new capabilities to be developed within Workflow Service,
 which means our engineers will need to contribute directly to that codebase in partnership with the
-[Duo Agent Platform team](../duo-agent-platform/_index.md).
+[Agent Foundations team](../agent-foundations/_index.md).
 
 **Collaboration Requirements:**
 
-* All Workflow Service contributions must be developed in close partnership with the Duo Agent Platform team
+* All Workflow Service contributions must be developed in close partnership with the Agent Foundations team
 * Our implementations must align with their service architecture and vision
 * We commit to supporting Workflow Service's broader goals and adhering to their technical standards
 
 **Collaboration Process:**
 
-* Reach out to relevant Duo Agent Platform contacts (listed below) during the planning phase
+* Reach out to relevant Agent Foundations contacts (listed below) during the planning phase
 * Join their [`#g_duo-agent-platform`](https://gitlab.enterprise.slack.com/archives/C07035GQ0TB) channel
 * Follow our [async communication preferences](#communication) by default, but schedule sync meetings
   when needed and ensure key outcomes are documented in GitLab issues
 
-#### Primary Duo Agent Platform contacts
+#### Primary Agent Foundations contacts
 
 | Team Member | Expertise Area |
 | ---      | ---     |

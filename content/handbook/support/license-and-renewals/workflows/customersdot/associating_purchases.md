@@ -60,7 +60,7 @@ If the requester has an existing Customers Portal account, they can ask current 
 
 A customer receives an email with the message:
 
-> <Contact Name> has invited you to manage the GitLab subscription for <Company Name>. 
+> <Contact Name> has invited you to manage the GitLab subscription for <Company Name>.
 > However, your account is already linked to another billing account, and cannot be associated with two billing accounts at the same time. Please contact GitLab Support for assistance.
 
 This happens when a customer is a billing account manager of a separate billing account.
@@ -128,7 +128,7 @@ We need **one** of the following in order to verify eligibility for the subscrip
 1. Copy of last loaded license (Self-Managed only) in text format only.
    - Screenshots are not valid
    - To obtain the license code:
-     - GitLab version 14.2 and newer: Use [license usage export](https://docs.gitlab.com/subscriptions/self_managed/#export-your-license-usage).
+     - GitLab version 14.2 and newer: Use [license usage export](https://docs.gitlab.com/administration/license_usage/#export-license-usage).
      - GitLab version 14.1, run the command `sudo gitlab-rails runner 'print License.current.data'` on the GitLab instance. N.B. this command can take a few minutes to complete.
      - GitLab versions older than 14.1, use `Download license` from the `Admin area > License` page.
    - License file can be decoded in customersDot from `Licenses` -> `Validate License` (`/admin/license/validate_license`)

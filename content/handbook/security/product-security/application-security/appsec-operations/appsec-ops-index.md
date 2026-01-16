@@ -14,7 +14,7 @@ The [**Application Security Subdepartment**](../../application-security/) is mad
 - [**Threat modeling**](../threat-modeling/_index.md)
 - **Backlog reviews:** When necessary a backlog review can be initiated, please see the [Vulnerability Management Page](../vulnerability-management.md) for more details.
 - [**GitLab AppSec Inventory**](../inventory.md)
-- [**Responding to customers security scanners review requests**](../responding-customers-scan-review-requests.md)
+- [**Responding to customers security scanners review requests**](/handbook/security/product-security/vulnerability-management/customer-scan-review-requests.md)
 - [**Root Cause Analysis for Critical Vulnerabilities**](../../../root-cause-analysis.md)
 
 Learn how to identify or remediate security issues using real examples with GitLab's [Reproducible Vulnerabilities](../reproducible-vulnerabilities.md).

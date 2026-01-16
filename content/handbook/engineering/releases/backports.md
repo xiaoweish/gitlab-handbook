@@ -26,7 +26,7 @@ graph TD
 - Backports are delivered according to the [Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html) and backport exceptions out of that policy are delivered on a best-effort basis and not guaranteed
 - Release Managers have the final say on backports that are not covered by the maintenance policy
 - Release Managers will schedule releases containing backports in a way that means customers are not given excessive amounts of upgrades
-- Backport MR authors are responsible for ensuring sufficient test coverages in every fix. If a test scenario cannot be automated within the same MR, the author is responsible for performing manual verification once the fix is merged and deployed to respective Release environments. Use the [Test Governance RFH](/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/#request-for-help-process) process if you need help designing tests. 
+- Backport MR authors are responsible for ensuring sufficient test coverages in every fix. If a test scenario cannot be automated within the same MR, the author is responsible for performing manual verification once the fix is merged and deployed to respective Release environments. Use the [Test Governance RFH](/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/#request-for-help-process) process if you need help designing tests.
 
 ### Backport Process Overview
 
@@ -83,11 +83,11 @@ At GitLab, we backport security fixes and bug fixes according to the [Maintenanc
 
 ### Is that the same as a Patch Release?
 
-No it's not. Backporting is a catch-all term for any activity that applies updates or patches from a newer version of software to an older version. At GitLab we have a specific [Patch Release process](/handbook/engineering/releases/#patch-releases-overview) that is applied according to the [Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html). There is a separate [exception process](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for backports that are outside the scope of our maintenance policy and these are delivered on a best effort basis and not guaranteed.
+No it's not. Backporting is a catch-all term for any activity that applies updates or patches from a newer version of software to an older version. At GitLab we have a specific [Patch Release process](/handbook/engineering/releases/patch-releases/#patch-release-overview) that is applied according to the [Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html). There is a separate [exception process](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for backports that are outside the scope of our maintenance policy and these are delivered on a best effort basis and not guaranteed.
 
 ### How do I get a backport for my bugfix/security issues?
 
-If your backport is a bug or a security fix and covered by the maintenance policy, please follow the [Patch Release Process](/handbook/engineering/releases/#patch-release-process).
+If your backport is a bug or a security fix and covered by the maintenance policy, please follow the [Patch Release Process](/handbook/engineering/releases/patch-releases/#patch-release-process).
 
 For anything outside of the maintenance policy, please follow [the exception process](/handbook/engineering/releases/backports/#what-if-my-backport-is-not-covered-by-the-maintenance-policy)
 

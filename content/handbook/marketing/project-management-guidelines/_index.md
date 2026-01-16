@@ -2,8 +2,6 @@
 title: "Marketing Project Management Guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ### Sub Pages
 
 1. Organization - [Groups and Projects](/handbook/marketing/project-management-guidelines/groups/)
@@ -58,7 +56,7 @@ Each week on Monday, any open MRs and issues still assigned to the previous week
     - [Demand Generation](https://gitlab.com/gitlab-com/marketing/demand-generation)
     - [Corporate Marketing](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing) (includes content, website, corp events, brand, etc. - old location in deprecated group, to be updated)
     - [Marketing Operations](https://gitlab.com/gitlab-com/marketing/marketing-operations)
-    - [Field Marketing](https://gitlab.com/gitlab-com/marketing/field-marketing)
+    - [Regional Marketing](https://gitlab.com/gitlab-com/marketing/regional-marketing)
     - [Account Based Strategy](https://gitlab.com/gitlab-com/marketing/account-based-strategy)
     - [Sales Development Organization](https://gitlab.com/gitlab-com/marketing/sdr)
     - [Digital Advertising](https://gitlab.com/gitlab-com/marketing/digital-advertising) - used for external advertising agency
@@ -112,7 +110,6 @@ Each Department within Marketing can have "additive" labels - meaning they are u
 - [Marketing Programs](/handbook/marketing/integrated-marketing/digital-strategy/)
 - [Operations](/handbook/marketing/marketing-operations/)
 - [Sales Development Organization](/handbook/marketing/sales-development/)
-- [Field Marketing](/handbook/marketing/field-marketing/#field-marketing-labels-in-gitlab)
 - [Account Based Marketing](/handbook/marketing/account-based-marketing/)
 
 ### Default Issue Text

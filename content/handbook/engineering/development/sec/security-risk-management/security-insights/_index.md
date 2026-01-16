@@ -1,7 +1,6 @@
 ---
 title: Security Risk Management, Security Insights
 description: "The Security Insights group at GitLab is charged with developing solutions to enable customers to manage their security risks effectively and efficiently."
-layout: single
 ---
 
 ## Customer outcomes we are driving for at GitLab
@@ -196,10 +195,11 @@ Ensure the following before running tests:
 
 * `gdk` is up and running
 * Runner is up and running
-* Set `GITLAB_SIMULATE_SAAS` to 0 inside your `env.runit` in the `gitlab-development-kit` directory:
+* Set `GITLAB_SIMULATE_SAAS` to 0 inside your `gdk.yml` in the `gitlab-development-kit` directory:
 
   ```shell
-  export GITLAB_SIMULATE_SAAS=0
+  env:
+    GITLAB_SIMULATE_SAAS: "0"
   ```
 
 * Ensure EE License is set as an environment variable in your .env file.
@@ -234,7 +234,7 @@ You can also run a specific RSpec line using <filename>:<line_number> to target 
 
 ```shell
 GITLAB_QA_USER_AGENT=<USER_AGENT> GITLAB_ADMIN_USERNAME=<ADMIN_USERNAME>  GITLAB_ADMIN_PASSWORD=<ADMIN_PASSWORD>
-GITLAB_USERNAME=<USERNAME> GITLAB_QA_ACCESS_TOKEN=<ACCESS_TOKEN> GITLAB_PASSWORD=<GITLAB_PASSWORD> QA_DEBUG=true WEBDRIVER_HEADLESS=true bundle exec bin/qa Test::Instance::All https://staging.gitlab.com <filename/path>
+GITLAB_USERNAME=<USERNAME> GITLAB_QA_ACCESS_TOKEN=<ACCESS_TOKEN> GITLAB_PASSWORD=<GITLAB_PASSWORD> QA_LOG_LEVEL=debug WEBDRIVER_HEADLESS=true bundle exec bin/qa Test::Instance::All https://staging.gitlab.com <filename/path>
 ```
 
 The credentials are to be found in 1Password.
@@ -369,8 +369,14 @@ When a feature needs to check the current license tier, it's important to make s
 
 To emulate this locally, follow these steps:
 
-1. Export an environment variable: `export GITLAB_SIMULATE_SAAS=1`
-   * There are many ways to pass an environment variable to your local GitLab instance. For example, you can create a `env.runit` file in the root of your GDK with the above snippet.
+1. Set up an environment variable in `gdk.yml`: 
+
+    ```yaml
+    env:
+      GITLAB_SIMULATE_SAAS: "1"
+    ```
+    
+   * Please refer to the [Environment variables](https://gitlab-org.gitlab.io/gitlab-development-kit/configuration/#environment-variables) section in the GitLab Development Kit (GDK) configuration page for the steps to set up environment variables.
 1. Within the same shell session run `gdk restart`
 1. Admin > Settings > General > "Account and limit", enable "Allow use of licensed EE features"
 

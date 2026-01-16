@@ -44,7 +44,7 @@ There are a lot of general channels, just to name a few:
 - **[`#thanks`](https://gitlab.slack.com/archives/thanks)**: Where GitLab team-members can [say thanks](/handbook/communication/#say-thanks) to those GitLab team-members who did a great job, helped a customer, or helped you! Also where managers recoginze discretionary bonuses for their teams.
 - **[`#office-today`](https://gitlab.slack.com/archives/office-today)**: GitLab is an [all-remote](/handbook/company/culture/all-remote/) organization. Where's your office today?
 - **[`#remote`](https://gitlab.slack.com/archives/travel)**: To share news, thoughts, feedback and anything else pertaining to remote work! Learn more about [GitLab's approach to remote work](/handbook/company/culture/all-remote/)
-- **[`#travel`](https://gitlab.slack.com/archives/travel)**: A place to discuss all things [travel](/handbook/company/culture/all-remote/people/#travelers)
+- **[`#travel`](https://gitlab.slack.com/archives/travel)**: A place to discuss all things [travel](/handbook/company/culture/all-remote/)
 - **[`#women`](https://gitlab.slack.com/archives/travel)**: Employee resource group for members and allies.
 - **[`#values`](https://gitlab.slack.com/archives/travel)**: Channel to discuss iterations on GitLab values
 - **[`#random`](https://gitlab.slack.com/archives/random)**:  Socialize and share random snippets with your fellow GitLab team-members.
@@ -119,7 +119,7 @@ Group channels (prefixed with a `g_`) correspond to a [DevOps Stage group](/hand
 
 #### Location Channels (loc_)
 
-These channels are used to help GitLab team-members who are in the same general region of the world to talk about get-togethers and other location-specific items. They are also instrumental if you're going to be visiting somewhere else in the world - there might be a GitLab team-member or two nearby! Feel free to join the channel temporarily to chat with GitLab team-members who live there, and see if there is an opportunity to leverage the [visiting grant](/handbook/total-rewards/incentives/#visiting-grant) to add value to your trip.
+These channels are used to help GitLab team-members who are in the same general region of the world to talk about get-togethers and other location-specific items. They are also instrumental if you're going to be visiting somewhere else in the world - there might be a GitLab team-member or two nearby! Feel free to join the channel temporarily to chat with GitLab team-members who live there, and see if there is an opportunity to connect during your trip.
 
 If there's a channel not listed below, please add in alphabetical order with an MR.
 
@@ -168,6 +168,7 @@ If there's a channel not listed below, please add in alphabetical order with an 
 | [`#loc_houston`](https://app.slack.com/client/T02592416/CTBQNC693) |  |
 | [`#loc_hungary`](https://app.slack.com/client/T02592416/CCKUZEX39) | For folks living in or visiting Hungary |
 | [`#loc_iceland`](https://app.slack.com/client/T02592416/CMFJ0BZNZ) | GitLab team members in Iceland |
+| [`#loc_idaho`](https://gitlab.enterprise.slack.com/archives/C0A7PB855D1) | GitLab team members in Idaho |
 | [`#loc_india`](https://app.slack.com/client/T02592416/CDKF2QND7) | Indians at GitLab |
 | [`#loc_indianapolis`](https://app.slack.com/client/T02592416/C01071LFT3J) | Local Indiana/Indianapolis GitLab team members |
 | [`#loc_ireland`](https://app.slack.com/client/T02592416/CFN507G9H) |  |

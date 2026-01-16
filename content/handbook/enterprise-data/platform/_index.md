@@ -19,7 +19,7 @@ Contributing to GitLab's Data Platform is easy and using the platform is intuiti
 
 ### Is Reliable
 
-The data plaform along with the data it delivers is consitent in availability and accuracy
+The data platform along with the data it delivers is consistent in availability and accuracy
 
 * All breaking changes are testable in Dev and/or Staging Environments
 * Automated tests are implemented at every stage of the data delivery process
@@ -29,7 +29,7 @@ The data plaform along with the data it delivers is consitent in availability an
 
 The Data Platform doesn't put people at risk
 
-* Data is only accisible to those authorized by documented approvals
+* Data is only accessible to those authorized by documented approvals
 * The GitLab data team will stick with the [Principle of Least Privilege](https://internal.gitlab.com/handbook/security/access-management-standard/#principle-of-least-privilege) regarding the authorization and authentication
 
 ### Is Maintainable
@@ -70,6 +70,7 @@ This document is limited to describe the Data Platform conceptually. There are o
 * [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/)
 * [Enterprise Data Warehouse](/handbook/enterprise-data/platform/edw/)
 * [Data Pump](/handbook/enterprise-data/platform/#data-pump)
+* [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 * [Jupyter Guide](/handbook/enterprise-data/platform/jupyter-guide/)
 * [Permifrost](/handbook/enterprise-data/platform/permifrost/)
 * [Python Guide](/handbook/enterprise-data/platform/python-guide/)
@@ -101,14 +102,14 @@ Changes are implemented via merge requests, including changes to our pipelines, 
 
 ## <i class="fas fa-exchange-alt fa-fw -text-purple"></i>Extract and Load
 
-We currently use [Stitch](https://www.stitchdata.com) and [Fivetran](https://www.fivetran.com/) for some of our data sources. These are off-the-shelf ELT tools that remove the responsibility of building, maintaining, or orchestrating the movement of data from some data sources into our Snowflake data warehouse. We run a full-refresh of all of our Stitch/Fivetran data sources at the same time that we rotate our security credentials (approx every 90 days). Prior to running a full refresh we will drop all of the tables.
+We currently use [Stitch](https://www.stitchdata.com) and [Fivetran](https://www.fivetran.com/) for some of our data sources. These are off-the-shelf ELT tools that remove the responsibility of building, maintaining, or orchestrating the movement of data from some data sources into our Snowflake data warehouse.
 
 Stitch and Fivetran handle the start of the data pipeline themselves. This means that Airflow does not play a role in the orchestration of the Stitch- and Fivetran schedules.
 
 Other solutions we use to extract data are:
 
 1. [Meltano](https://internal.gitlab.com/handbook/enterprise-data/platform/Meltano-Gitlab/)
-1. Custom pipelines built in [Python](/handbook/enterprise-data/platform/python-guide/) and orchestrated via [Airflow](/handbook/enterprise-data/platform/infrastructure/#airflow)
+1. Custom pipelines built in [Python](/handbook/enterprise-data/platform/python-guide/) and orchestrated via [Airflow](/handbook/enterprise-data/platform/infrastructure/)
 1. Flows built in Tableau Prep and orchestracted by Tableau Cloud
 1. Snowflake [data share](https://docs.snowflake.com/en/user-guide/data-sharing-intro)
 
@@ -170,6 +171,29 @@ Sensitive data is locked down through the security paradigms listed below;
 ### Snowplow Infrastructure
 
 Refer to the [Snowplow Infrastructure page](/handbook/enterprise-data/platform/snowplow) for more information on our setup.
+
+## <i class="fas fa-robot fa-fw -text-blue"></i>AI
+
+We use AI to develop data products and we use AI in our data products.
+
+### Using AI to Develop Data Products
+
+We leverage AI to enhance our data development process by connecting GitLab Duo Agentic Platform (more details in the [internal handbook page](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/gitlab_duo_snowflake_mcp/)), Tableau data sources, and Claude to our Snowflake data warehouse via a Model Context Protocol (MCP) connection. This integration enables us to accelerate development workflows and improve data product quality.
+
+### Building AI Products
+
+Our AI product development is categorized into two main areas:
+
+#### 1. Snowflake Cortex AI
+
+We utilize [Snowflake Cortex AI](https://www.snowflake.com/en/product/features/cortex/) within our Data Platform for native AI capabilities directly in our data warehouse. For detailed implementation guidance and best practices, refer to our [internal handbook page on AI to Data](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/).
+
+#### 2. Federated AI Tools
+
+We implement federated AI tools including:
+
+1. **[Weaviate](https://weaviate.io/)**: A vector database that enables semantic search and AI-powered data retrieval by storing and querying high-dimensional vector representations of our data
+2. **External AI Integration**: We connect external Large Language Models (LLMs) to our vector database infrastructure to enable advanced AI capabilities across our data products
 
 ## <i class="fas fa-clock fa-fw -text-orange"></i>Orchestration
 
@@ -267,6 +291,56 @@ to the new structure:
 
 ### Snowflake support portal access
 
+**Prerequisites:**
+
+* Team member must have a verified email address in Snowflake
+* Email verification can be completed via Settings → My Profile in Snowsight
+
+**Access Options:**
+
+There are three privilege levels for support portal access:
+
+* `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
+* `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
+* `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
+
+**Access Policy:**
+
+Always start with MANAGE USER SUPPORT CASES for individual requests. Higher access levels (MANAGE ACCOUNT or MANAGE ORGANIZATION SUPPORT CASES) require a business justification showing why individual-level access is insufficient.
+
+**Granting Access:**
+
+Only `ACCOUNTADMIN` can grant MANAGE ACCOUNT SUPPORT CASES or MANAGE USER SUPPORT CASES privileges.
+Only `ORGADMIN` can grant MANAGE ORGANIZATION SUPPORT CASES privilege.
+
+Execute the appropriate grant statement:
+
+-- MANAGE USER SUPPORT CASES
+
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE USER SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+-- MANAGE ACCOUNT SUPPORT CASES
+
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE ACCOUNT SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+-- MANAGE ORGANIZATION SUPPORT CASES
+
+```SQL
+USE ORGADMIN;
+GRANT MANAGE ORGANIZATION SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+<role_name> :- This is individual role. Note, users in Snowflake via Okta don't have an user role.
+
+**First-Time Access:**
+When accessing Support for the first time, users must select "Enable Support" in Snowsight.
+
 To get access to snowflake support portal, please follow the below steps.
 
 * When you are in your [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight) instance, open your account (bottom-left corner) and go to the Support option
@@ -300,7 +374,53 @@ Snowflake can be used to perform analyses on the data that is available by writi
 
 ## Additional Access
 
-If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contributing to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+
+### Provisioning Additional Access
+
+When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through permifrost and so [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) must be updated. Please refer to our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm) for more information about how we use permifrost.
+
+<details><summary>instructions</summary>
+
+**Step 1: Check current access state:**
+
+Check to see if the user is already provisioned via permifrost by searching for the username in [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
+If the username is not present in `roles.yml`, you will likely need to create the role and maybe the user in Snowflake.
+
+This state can be verified in Snowflake using the following query, which will return a row for the user and the user role in Snowflake if they exist.
+
+```sql
+SET username = 'username';
+SELECT
+ 'user' AS record,
+ name, created_on,deleted_on,
+ disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.users
+ WHERE LOWER(name) IN ($username)
+UNION
+SELECT
+  'role' AS record,
+  name, created_on, deleted_on,
+  null AS disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.ROLES
+WHERE LOWER(name) IN ($username);
+```
+
+**Step 2: Handle accordingly based on user's current state:**
+
+* ***State:* User already exists in `roles.yml`:**
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* ***State:* User exists in Snowflake, but needs a [user role](/handbook/enterprise-data/platform/#user-roles) created for `roles.yml`:**
+  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* ***State:* User does not exist in Snowflake:**
+  * Create user in Snowflake
+    * via CI job `👥 users_snowflake_provisioning_snowflake`
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+
+</details>
+
+### Additional Access Reminders
 
 * We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
 * When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
@@ -311,6 +431,8 @@ If a user was created in Snowflake either before the implementation of SCIM via 
       * Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
       * To know in all detail what a role entails check the [`roles.yml` file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
       * If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
+
+### Historical Provisioning steps
 
 If for whatever reason a user needs to be provisioned outside of Okta and Lumos we have historically use the following process:
 
@@ -453,7 +575,7 @@ graph LR
     A -->|Member of| C[Privileged Role: securityadmin]
 ```
 
-## Snowflake Provisioning Automation
+## Snowflake CI jobs
 
 In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128).
 
@@ -698,7 +820,7 @@ To use our credit consumption effectively, we try to minimize the amount of ware
 | `transforming_l`     | These are for production dbt jobs                                                               | 240                 |
 | `transforming_xl`    | These are for production dbt jobs                                                               | 180                 |
 | `transforming_2xl`   | For refreshing Snowplow models                                                                  | 120                 |
-| `transforming_4xl`   | This is for the Airflow dag: `dbt_full_refresh`                                                 | 120                 |
+| `transforming_4xl`   | This is for the Airflow dag: `dbt_full_refresh`                                                 | 180                 |
 | `usage_ping`         | This is used for the service_ping and service_ping_backfill load.                               | 120                 |
 
 If you're running into query time limits please check your query for optimisation. A bad performing query in development will result in a bad performing query in production, having impact on a daily basis. Please **always** use the right (size) warehouse. Ground rules of using/selecting a warehouse:
@@ -762,7 +884,7 @@ No dbt models exist for this data and so it may be the case that the data needs 
 
 ##### Snowflake Data Share
 
-Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at Gitlab, is for accessing third-party data sources like ZoomInfo and Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
+Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at GitLab, is for accessing third-party data sources like  Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
 Outbound sharing is when we want to share our data with a third party. This involves creating an outbound share of a snowflake object in their account and granting access to the snowflake object (table, view, database, etc.) that needs to be shared to an external account using either a web interface or SQL.
 
 Snowflake Data Shares can be seen as an extension of the `raw` layer, but sharded (and) in different accounts. We don't see Snowflake Data Shares as a source from which data needs to be copied, but rather we connect directly to Snowflake Data Shares as we do to the `raw` layer (i.e., with dbt). This approach helps avoid creating extra processes and makes the pipeline more efficient.
@@ -894,7 +1016,7 @@ We've identified currently 2 types of unforeseen circumstances:
 
 This can be data manipulation action done by a GitLab Team member or by services with access to the data in Snowflake. Some examples are accidentally dropping/truncating a table or running incorrect logic in a transformation.
 
-The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](https://internal.gitlab.com/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate [Data refresh procedure](/handbook/enterprise-data/platform/infrastructure/#data-refresh).
+The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](https://internal.gitlab.com/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate Data refresh procedure.
 
 However, there are some exceptions to this. Any data in snowflake which is not a result of idempotent processes or that cannot be refreshed in a practical amount of time should be backed up. For this we use Snowflake Time travel. Which includes:
 
@@ -1196,7 +1318,7 @@ This is all orchestrated in the Data Pump [Airflow DAG](https://airflow.gitlabda
 
 ### Adding a Data Pump
 
-**Step 1:** Create a data model [using dbt](/handbook/enterprise-data/platform/dbt-guide/#using-dbt) in `/marts/pumps` (or `/marts/pumps_sensitive` if the model contains [RED or ORANGE Data](/handbook/security/standards/data-classification-standard/#data-classification-levels)), following our [SQL](/handbook/enterprise-data/platform/sql-style-guide/) and [dbt](/handbook/enterprise-data/platform/dbt-guide/#style-and-usage-guide) style and documentation standards. Create an MR using dbt model changes template. Once this is merged and appears in Snowflake in `PROD.PUMPS` or `PROD.PUMPS_SENSITIVE` you are ready for steps two and three.
+**Step 1:** Create a data model [using dbt](/handbook/enterprise-data/platform/dbt-guide/#using-dbt) in `/marts/pumps` (or `/marts/pumps_sensitive` if the model contains [RED or ORANGE Data](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-levels)), following our [SQL](/handbook/enterprise-data/platform/sql-style-guide/) and [dbt](/handbook/enterprise-data/platform/dbt-guide/#style-and-usage-guide) style and documentation standards. Create an MR using dbt model changes template. Once this is merged and appears in Snowflake in `PROD.PUMPS` or `PROD.PUMPS_SENSITIVE` you are ready for steps two and three.
 
 **Step 2:** Add Model to [`pumps.yml`](https://gitlab.com/gitlab-data/analytics/-/blob/master/pump/pumps.yml) using the 'Pump Changes' MR template with the following attributes:
 
@@ -1301,17 +1423,20 @@ To decrease dbt runtime and enhance the efficiency of Snowflake's computing and 
 The deduplication framework consists of two main components:
 
 1. **Airflow**: Airflow consists of 3 deduplication DAG's:
- i. Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
- ii. Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
- iii. Deduplication SCD DAG for CusotmerDot SCD extract.`t_gitlab_customers_db_dbt`
- Since we maintain the list of the tables, we extract data in the manifest file as part of gitab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic.The DAG is scheduled to run weekly.
 
-2. **Snowflake**: In Snowflake, the following activities are carried out:
- i. Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
- ii. A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
- iii. The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
- iv. Temporary tables are dropped after a successful swap.
- v. Delete the backup table older than 7 days.
+   * Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
+   * Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
+   * Deduplication SCD DAG for CustomerDot SCD extract.`t_gitlab_customers_db_dbt`
+
+   Since we maintain the list of the tables, we extract data in the manifest file as part of gitlab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic. The DAG is scheduled to run weekly.
+
+1. **Snowflake**: In Snowflake, the following activities are carried out:
+
+   * Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
+   * A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
+   * The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
+   * Temporary tables are dropped after a successful swap.
+   * Delete the backup table older than 7 days.
 
 ## <i class="fas fa-chart-bar fa-fw -text-orange"></i>Visualization
 
@@ -1348,7 +1473,7 @@ A new user in Stitch should by default be added to the `General` role. This role
 ## Google Data Studio
 
 Much like Google Drive all GitLab team members have access to Google's [Data Studio](https://datastudio.google.com/) which can be used to build dashboards with data from Google Sheets or other Google data sources. Hence there is no access request needed to get access provisioned to Google Data Studio.
-Google Data Studio is especially popular with Marketing with their use of Google Analytics. Though this resides outside of the platform described above, any data managed within Google's Data Studio must adhere to the same [Data Categorization and Management Policies](/handbook/security/standards/data-classification-standard/) as we do in the rest of our platform.
+Google Data Studio is especially popular with Marketing with their use of Google Analytics. Though this resides outside of the platform described above, any data managed within Google's Data Studio must adhere to the same [Data Categorization and Management Policies](/handbook/security/policies_and_standards/data-classification-standard/) as we do in the rest of our platform.
 
 There are 3 types of objects available in Google Data Studio:
 
@@ -1361,7 +1486,7 @@ There are 3 types of objects available in Google Data Studio:
 
 The sharing and access process in Data Studio is comparable to sharing in Google Drive / Google Docs. Google Studio Objects can be shared with individuals in our GitLab organization account or with the Organization as a whole. There are no group or role level permissions available. Given the decentralized quality of managing dashboards and data sources in Data studio it is advised that business critical data and reporting be eventually migrated to Snowflake and Tableau. This is made easy with the use of [sheetload](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#sheetload) or FiveTran, which has a BigQuery connector.
 
-A GitLab Team Member that creates any artifacts in Google Studio owns the owner permissions of that particular object. With the ownership the GitLab Team Member holds responsibility to keep data [SAFE](/handbook/legal/safe-framework/) within GitLab and outside the organization. Google Data Studio currently doesn't provide an admin interface that can take over the ownership. Upon off-boarding any ownership of existing objects should be carried over to ensure business continuity by the respective object owner. Note that [Red Data](/handbook/security/standards/data-classification-standard/#red) should never be stored or transmitted within Google Data Studio.
+A GitLab Team Member that creates any artifacts in Google Studio owns the owner permissions of that particular object. With the ownership the GitLab Team Member holds responsibility to keep data [SAFE](/handbook/legal/safe-framework/) within GitLab and outside the organization. Google Data Studio currently doesn't provide an admin interface that can take over the ownership. Upon off-boarding any ownership of existing objects should be carried over to ensure business continuity by the respective object owner. Note that [Red Data](/handbook/security/policies_and_standards/data-classification-standard/#red) should never be stored or transmitted within Google Data Studio.
 
 ## Sales Analytics Notebooks
 

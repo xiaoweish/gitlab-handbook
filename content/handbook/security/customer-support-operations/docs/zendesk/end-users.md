@@ -30,12 +30,6 @@ For information on suspending an end-user in Zendesk, please see the [Zendesk do
 
 ## Deleting an end-user
 
-{{% alert title="Note" color="warning" %}}
-
-US Government has a Redis sync for its end-users. If you must delete a user from the US Government Zendesk instance, the entry for them must also be removed from the Redis cache.
-
-{{% /alert %}}
-
 For information on deleting an end-user in Zendesk, please see the [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821737498-Deleting-end-users#topic_dr4_r14_x1b).
 
 ## End-user settings

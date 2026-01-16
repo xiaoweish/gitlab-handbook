@@ -52,11 +52,10 @@ If you can't find what you're looking for please reach out to a member of the Sa
 
 | What is your role and ask? | How will the Sales Dev Org help |
 | ------ | ----- |
-| I am Field Marketer, and want to have people invited to my event | We typically work with the FM process outlined on the issue template called `FM-BDR-Collaboration-Template` that can be found [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/new), but are always eager to collaborate in making your events more successful, if your ask is not covered in the template linked above, please write to us on the #sales_dev_global slack channel and we'll jump in to assist. |
-| I am an Account Executive, and want to nominate accounts for outbounding efforts | Our end-to-end outbound process [is here](/handbook/marketing/sales-development/how-tos/#how-to-follow-our-fo-outbound-process). The easiest way to automate your workflow is to find the field BDR Prospecting Status on the SFDC Account record, and select the Queued option from there. The BDR team will then pick it up and research it for their outbound pipeline. |
-| I am an Account Executive, and want to check the state of accounts, or quality of prospects, in my territory | Our BDR team uses a set of [1:1 dashboards](/handbook/marketing/sales-development/#our-sfdc-dashboards) that consolidate all relevant resources in one place. Our BDR team typically uses these on 1:1s with the Sales team to facilitate better account and territory planning. |
-| I am a Field Marketer, or Account Executive, and want to suggest that the SDR or BDR team uses my messaging for reaching out to prospects or clients | We have a [quick process](/handbook/marketing/marketing-operations/groove/#groove-flows-creation) for creating new flows on Groove, our messaging tool. Even though the BDR or SDR are the ones typically creating these requests, we always welcome collaboration with other teams so feel free to log your own request directly if you'd like. |
-| I am a Sales Manager, and want to gauge the quality and progress of the SAOs provided to my team. | We have a robust set of pipeline [progression dashboards](/handbook/marketing/sales-development/#our-sfdc-dashboards) that break down results in a lot of granularity. We also have a structured path for handing off opportunities from the SDR/BDR teams to the AE team that you can use to measure adherence to qualification criteria and next steps. |
+| I am Field Marketer, and want to have people invited to my event | We typically work with the [FM process](/handbook/marketing/sales-development/#field-marketing--bdr-collaboration-process) outlined on the issue template called `FM-BDR-Collaboration-Template` that can be found [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/new), but are always eager to collaborate in making your events more successful, if your ask is not covered in the template linked above, please write to us on the #sales_dev_global slack channel and we'll jump in to assist. |
+| I am an Account Executive, and want to nominate accounts for outbounding efforts | Our end-to-end outbound process [is here](/handbook/marketing/sales-development/#how-to-follow-our-fo-outbound-process). The easiest way to automate your workflow is to find the field BDR Prospecting Status on the SFDC Account record, and select the Queued option from there. The BDR team will then pick it up and research it for their outbound pipeline. |
+| I am an Account Executive, and want to check the state of accounts, or quality of prospects, in my territory | Our BDR team uses a set of [1:1 dashboards](/handbook/marketing/sales-development/#salesforce-and-tableau-dashboards-for-team-members) that consolidate all relevant resources in one place. Our BDR team typically uses these on 1:1s with the Sales team to facilitate better account and territory planning. |
+| I am a Sales Manager, and want to gauge the quality and progress of the SAOs provided to my team. | We have a robust set of pipeline [progression dashboards](/handbook/marketing/sales-development/#salesforce-and-tableau-dashboards-for-leaders) that break down results in a lot of granularity. We also have a structured path for handing off opportunities from the SDR/BDR teams to the AE team that you can use to measure adherence to qualification criteria and next steps. |
 
 ## Our Slack Channels
 
@@ -75,13 +74,22 @@ If you can't find what you're looking for please reach out to a member of the Sa
 | **BDR META TELCO EGC - (Manager - Maroussia Stolarczuk)**          | [`#bdr_emea-egc-meta-telco`](https://gitlab.enterprise.slack.com/archives/C04NA4BQP54) |
 | **BDR APJ - (Manager - Robin Falkowski)**          | [`#apj_sales_dev`](https://gitlab.enterprise.slack.com/archives/C031EGFR5UK) |
 
+### Where To Get Help
+
+| Channel                                             | Use this For                                   |
+| ---------------------------------------------------- | ------------------------------------------------- |
+|[Marketing Operations Team](https://gitlab.enterprise.slack.com/archives/CGL35F20G)      | Reporting [bugs and issues](/handbook/marketing/marketing-operations/#how-to-get-help) around the tools that the MOPs team owns - Cognism, ZoomInfo, UserGems, Outreach, 6Sense |
+| [CorpSec Team](https://gitlab.enterprise.slack.com/archives/CK4EQH50E) | Help around GitLab, Okta, your Laptop and offboarding/onboarding. HelpLab [tickets can also be used directly from here](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=e3812e68ebe5a210725cf4f2bad0cd53) |
+| [Sales Dev Operations Team](https://gitlab.enterprise.slack.com/archives/C2V1KLY0Z) | Reaching out to our in-house team for anything day-to-day that you might need, including ideas for iterations and improvements. Please tag `@Mona`, `@Ed Bao` or `@Panos` |
+| [UserGems Feedback](https://gitlab.enterprise.slack.com/archives/C07Q6GHJ2AV) | Specific to improvements on UserGems |
+| [6Sense Help](https://gitlab.enterprise.slack.com/archives/C04L7EV24PK) | Specific to questions around 6Sense |
+
 ## Our GitLab Projects
 
 | Name                                                                    | Description                                                                   |
 |---------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | [Sales Development Issues](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues) | The list of all issues we currently have on our project.           |
 | [Sales Dev Ops Issue Board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691) | The main Kanban board we use to manage our operational projects, look here to see what we have in the pipeline. |
-| [Flow Creation Board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5540104) | The board we manage all new, and in-flight, Groove Flows and messaging campaigns. |
 | [FM Collaboration Board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5665082) | The board we use to communicate with the Field Marketing team to help support their events. |
 | [PTO Requests Board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/7220707) | The board we use to submit and manage Paid Time Off (PTO) requests.  |
 | [Sales Systems Issues](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues) | This is the Sales Systems issue list, we collaborate closely with them.     |
@@ -89,16 +97,15 @@ If you can't find what you're looking for please reach out to a member of the Sa
 
 ## Our Dashboards
 
-Please find our SSoT in terms of reporting below, for each dashboard you can also review [the additional guidance here](/handbook/marketing/sales-development/#11-account-and-lead-level-dashboard-coaching-guidance) on how to best use them.
+Please find our SSoT in terms of reporting below and please review the additional guidance on how to best use them:
+
+- [1:1 Account and Lead Level Dashboard Coaching Guidance](/handbook/marketing/sales-development/#11-account-and-lead-level-dashboard-coaching-guidance)
+- [Pipeline Dashboard Coaching Guidance](/handbook/marketing/sales-development/#pipeline-dashboard-coaching-guidance)
 
 ### Salesforce and Tableau Dashboards For Team Members
 
 | Name/Link                                                            | Description                                            |
 |-----------------------------------------------------------------------|--------------------------------------------------------|
-| [Action Needed: APJ BDR](https://gitlab.my.salesforce.com/01ZPL000000bkbl) | Dashboard outlining items where immediate action is needed for APJ BDR.          |
-| [Action Needed: EMEA BDR](https://gitlab.my.salesforce.com/01Z4M000000soBO) | Dashboard outlining items where immediate action is needed for EMEA BDR.          |
-| [Action Needed: AMER BDR](https://gitlab.my.salesforce.com/01ZPL00000069v3) | Dashboard outlining items where immediate action is needed for AMER BDR.        |
-| [Action Needed: SDR Global](https://gitlab.my.salesforce.com/01ZPL000000ULrp) | Dashboard outlining items where immediate action is needed for SDR Global.  |
 | [1:1 Dashboards - Accounts: EMEA COMM](https://gitlab.my.salesforce.com/01Z8X000000u7O4) | 1:1 dashboard for accounts in the EMEA COMM segment.    |
 | [1:1 Dashboards - Accounts: AMER COMM](https://gitlab.my.salesforce.com/01ZPL000001I5n3) | 1:1 dashboard for accounts in the AMER COMM segment.    |
 | [1:1 Dashboards - Accounts: ENTG AMER/LATAM](https://gitlab.my.salesforce.com/01ZPL000001I6Ub) | 1:1 dashboard for accounts in the ENG AMER/LATAM segment. |
@@ -109,10 +116,10 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 | [1:1 Report - Tableau Self-Managed Instances Database](https://10az.online.tableau.com/#/site/gitlab/views/FreetoPaidCockpitSSAOfficial/FreeSelf-ManagedInstances?%3Aiid=1) | 1:1 Dashboard that breaks down our database in terms of Self-Managed Free Instances.    |
 | [1:1 Report - Tableau Inbound Lead Database](https://10az.online.tableau.com/#/site/gitlab/views/InboundInterestFeedSSAOfficial/InboundInterestFeed-ProspectLevel?:iid=1) | 1:1 Dashboard that breaks down our database in terms of inbound and existing leads. |
 | [1:1 Report - Tableau Prospecting 360 Database - Master](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage?:iid=2) | The main 1:1 Dashboard that combines multiple datapoints into one consolidation view for you to expand your research. |
-| [1:1 Report - Tableau Prospecting 360 Database - Pursuit or First Order Accounts](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/581358d3-3472-4006-b973-c4db683df21c/dc1a9440-5587-4720-ae06-007bc65299f1) | A pre-saved view of the Prospecting 360 dashboard that identifies accounts with engaged leads in the last thirty days and no open opportunities, giving you a chance to pursue leads that show active interest but haven’t yet been captured in the pipeline. |
+| [1:1 Report - Tableau Prospecting 360 Database - Pursuit or First Order Accounts](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/581358d3-3472-4006-b973-c4db683df21c/dc1a9440-5587-4720-ae06-007bc65299f1) | A pre-saved view of the Prospecting 360 dashboard that identifies accounts with engaged leads in the last thirty days and no open opportunities, giving you a chance to pursue leads that show active interest but haven't yet been captured in the pipeline. |
 | [1:1 Report - Tableau Prospecting 360 Database - Qualifying Surging & On Fire Accounts](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/c06f518d-df0e-4db0-8b98-f5e1a8a45ed3/da2db280-9f02-4a4e-9748-dcef783af2db) | A pre-saved view of the Prospecting 360 dashboard that highlights accounts with new or engaged leads that are Surging and On Fire in Qualified, helping you prioritize the most promising accounts. |
 | [1:1 Report - Tableau Prospecting 360 Database - Qualifying by 6Sense](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/b2fb7cbe-e20f-4e9c-a2ac-eb238b0021a9/UseCase3Qualifiedby6Sense?:iid=7) | A pre-saved view of the Prospecting 360 dashboard that highlights accounts with new or engaged leads that are Surging and On Fire in Qualified, helping you prioritize the most promising accounts. |
-| [1:1 Report - Tableau Prospecting 360 Database - AWA'd last 30 days](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/c58f4573-263b-4ea4-8818-8f1890d3aef8/AccountswithActivelyWorkingStartDateinLast30Days) | A pre-saved view of the Prospecting 360 dashboard that shows Accounts that have been marked as “Actively Working” in the last 30 Days. |
+| [1:1 Report - Tableau Prospecting 360 Database - AWA'd last 30 days](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage/c58f4573-263b-4ea4-8818-8f1890d3aef8/AccountswithActivelyWorkingStartDateinLast30Days) | A pre-saved view of the Prospecting 360 dashboard that shows Accounts that have been marked as "Actively Working" in the last 30 Days. |
 | [Inbound Interest Feed (Company Level)](https://10az.online.tableau.com/#/site/gitlab/views/InboundInterestFeedSSAOfficial/InboundInterestFeed-CompanyLevel?:iid=1) | A pre-saved view of the Inbound Interest Feed dashboard that shows company-level interest and engagement metrics. |
 | [Inbound Interest Feed (Lead Level)](https://10az.online.tableau.com/#/site/gitlab/views/InboundInterestFeedSSAOfficial/InboundInterestFeed-ProspectLevel?:iid=1) | A pre-saved view of the Inbound Interest Feed dashboard that shows lead-level interest and engagement metrics. |
 
@@ -120,21 +127,18 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 
 | Name/Link                                                            | Description                                            |
 |-----------------------------------------------------------------------|--------------------------------------------------------|
-| [Attention Needed: APJ BDR Managers](https://gitlab.my.salesforce.com/01ZPL000000cUJd) | Dashboard outlining items where immediate action is needed for APJ BDR Managers.          |
-| [Attention Needed: EMEA BDR Managers](https://gitlab.my.salesforce.com/01ZPL0000006ABB) | Dashboard outlining items where immediate action is needed for EMEA BDR Managers.          |
-| [Attention Needed: AMER BDR Managers](https://gitlab.my.salesforce.com/01ZPL00000069VF) | Dashboard outlining items where immediate action is needed for AMER BDR Managers.        |
-| [Attention Needed: SDR Global Managers](https://gitlab.my.salesforce.com/01ZPL000000pryL) | Dashboard outlining items where immediate action is needed for SDR Global Managers.        |
-| [High Level Results Dashboard](https://gitlab.my.salesforce.com/01ZPL000000eQob) | The dashboard we use to glance at our bottom-line results. |
-| [Pipeline Progression Dashboard](https://gitlab.my.salesforce.com/01Z8X000000u6mP) | The dashboard we use to measure the progress, or lack of thereof, of opportunities sourced by our org. |
-| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/DraftSalesDevAnalyticsHub/Overview?:iid=2) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Pipeline Dashboard: EMEA](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZQq000005sKjdMAE/view) | This dashboard provides a birds-eye view of all parts of managing pipeline from new leads to existing opportunities for the EMEA region. |
+| [Pipeline Dashboard: APJ](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZQq000005sMFBMA2/view) | This dashboard provides a birds-eye view of all parts of managing pipeline from new leads to existing opportunities for the APJ region. |
+| [Pipeline Dashboard: AMER](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZQq000005shEnMAI/view) | This dashboard provides a birds-eye view of all parts of managing pipeline from new leads to existing opportunities for the AMER region. |
+| [Pipeline Dashboard: Global SDR](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZQq000005uFntMAE/view) | This dashboard provides a birds-eye view of all parts of managing pipeline from new leads to existing opportunities for the global SDR teams. |
+| [Global/Regional Sales Dev Results Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/TargetAttainment?:iid=1) | A Tableau dashboard that breaks down attainment in regions or teams, and current/previous Quarters. |
+| [Global/Regional Sales Dev Activities Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/SalesDevManagerDashboard_17619453269050/RepActivity?:iid=2) | A Tableau dashboard that breaks down the activities of team members in regions or teams, and current/previous Quarters. |
 | [6Sense 6QA Automation Dashboard](https://gitlab.my.salesforce.com/01ZPL000000kAPN) | This dashboard visualizes all the accounts that were automatically imported to SFDC via our 6Sense Automation. |
 | [Global SDR Ops Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL00000255h32AA/view?queryScope=userFolders) | This dashboard shows all of the important activities and opportunities related to the global SDR teams. |
-| [Global Activity KPI Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002KiDR2A0/view?queryScope=userFolders) | This dashboard visualises how each region is tracking against the weekly activity KPIs that we have. | 
-| [FM Events Follow-Up Dashboard](https://gitlab.lightning.force.com/lightning/r/Dashboard/01ZPL000002FOwv2AG/view?queryScope=userFolders) | This dashboard shows the progress of leads associated to Field Marketing events. | 
 
 ### Dashboard/Report Templates
 
-The list of dashboards below are templates that can be cloned and customized for each team. 
+The list of dashboards below are templates that can be cloned and customized for each team.
 
 | Name/Link                                                            | Description                                            |
 |-----------------------------------------------------------------------| ------ |
@@ -145,7 +149,7 @@ The list of dashboards below are templates that can be cloned and customized for
 ## The pages we frequently use
 
 | Resource | Description |
-| :------: | :---------: |
+|----------|-------------|
 | [GitLab LevelUp Training channel](https://levelup.edcast.com/home) | Access to GitLab LevelUp Training channel for additional learning resources. |
 | [Sales handbook page](/handbook/sales/) | Main handbook page for Sales, providing essential information and resources. |
 | [Go to Market page](/handbook/sales/field-operations/gtm-resources/) | Resources related to Go-to-Market strategy for Sales. |
@@ -154,7 +158,7 @@ The list of dashboards below are templates that can be cloned and customized for
 | [Sales Development Enablement Videos](https://www.youtube.com/playlist?list=PL05JrBw4t0KrjbznnEEiCtxUfT8-OV6X8) | Playlist of enablement videos and how-tos for BDRs and SDRs. |
 | [Lead Lifecycle Handbook Page](/handbook/marketing/marketing-operations/lead-lifecycle/) | Handbook page detailing different lead statuses and managing the lead lifecycle. |
 | [Marketing Resource Links](https://docs.google.com/spreadsheets/d/1NK_0Lr0gA0kstkzHwtWx8m4n-UwOWWpK3Dbn4SjLu8I/edit?usp=sharing) | GitLab whitepapers, ebooks, webcasts, analyst reports, and more for Sales & Sales Development education. |
-| [Marketing Events + Gated Content Assets + Webcasts](https://drive.google.com/drive/search?q=%22Events%20Gated%20Content%20Assets%22%20owner:jgragnola%40gitlab.com) | Resources for BDRs and SDRs to understand marketing assets consumed by prospects. |
+| [Marketing Events](https://drive.google.com/drive/search?q=%22Events%20Gated%20Content%20Assets%22%20owner:jgragnola%40gitlab.com) + [Gated Content Assets](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=161086184#gid=161086184) + Webcasts | Resources for BDRs and SDRs to understand marketing assets consumed by prospects. |
 | [GitLab Buyer Personas](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/buyer-persona/) | Resource to help GitLab sellers better understand our buyers and audiences. |
 | [Sales resources page](/handbook/sales/#quick-reference-guide) | Link to the Sales quick reference guide with links to learn more about the various sales teams & initiatives. |
 | [Weekly sales enablement](/handbook/sales/training/sales-enablement-sessions/) | Weekly sessions for sales enablement, open to BDRs/lSDRs every Thursday. |
@@ -184,19 +188,19 @@ You will find the lead views below. These views are split per use-case for your 
 | S1 - High Priority View | These are leads that are marked as High Priority because of some high Propensity To Purchase indication. |
 | S1 View | These are your net new leads that have scored high enough to reach MQL status.                                            |
 | S2 View | This is a view of your existing leads that also have an associated phone call so you can easily reference your callable pipeline. |
-| S3 View | Qualifying leads. These are leads that you are actively qualifying in a back and forth conversation either by email or through phone calls. Each lead needs to either be active in a follow-up Flow, have an active task, or have a future meeting scheduled which can be seen in a future "last activity" date. |
+| S3 View | Qualifying leads. These are leads that you are actively qualifying in a back and forth conversation either by email or through phone calls. Each lead needs to either be active in a follow-up Sequence, have an active task, or have a future meeting scheduled which can be seen in a future "last activity" date. |
 
 #### BDR Lead Views
 
 | View                           | Description|
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | FY26 B1 - My Leads, Action Needed       | Includes any leads that we have committed to follow up on ASAP. These are our highest converting leads and are a mix between High Priority and MQL's PTP is now part of our scoring so there may be leads in there that have MQLd due to PTP so you'll have to click into the lead to see more. High Priority leads belong to a High Priority campaign - you can find which one at the bottom of the page in the campaigns section.                                                                   |
-| FY26 B2 - AWA leads w/ LIM             | Includes leads in your name and that match to your Actively Working Accounts. It's best to sort these by Last Interesting Moment Date and consider the Lead Classification Score when deciding which one to add to Groove Flow. We do not surface leads that were added to Flows in the last 14 days.                                                                                                                        |
+| FY26 B2 - AWA leads w/ LIM             | Includes leads in your name and that match to your Actively Working Accounts. It's best to sort these by Last Interesting Moment Date and consider the Lead Classification Score when deciding which one to add to an Outreach Sequence. We do not surface leads that were added to sequences in the last 14 days.                                                                                                                        |
 | FY26 B3 - Change Owner AWA's (Clone)   |  This view however allows you to see leads that may not have been moved into your name because at the time, they did not meet criteria. These could be bc: the leads were in lead statuses of: Accepted, MQL, or Qualifying when you moved the account into Actively Working since leads with those statuses should stay with the owner currently working them.   |
-| FY26 B4 - My HT Leads W/ Phone         | This view should be used when either you do not have enough daily call tasks in Groove to hit your daily KPI or when your team wants to do a call blitz etc. It allows you to easily pull into Groove and create additional call tasks for your leads currently in high touch flows.                                                                                                                             |
+| FY26 B4 - My HT Leads W/ Phone         | This view should be used when either you do not have enough daily call tasks in Outreach to hit your daily KPI or when your team wants to do a call blitz etc. It allows you to easily pull into Outreach and create additional call tasks for your leads currently in high touch sequences.                                                                                                                             |
 | FY26 B5 - My Qualifying Leads          | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                          |
 | FY26 B6 - 6QA Imported Leads  | leads in your ownership related to accounts that have just hit 6QA status in this view. 6QA means the account has been shown to have high intent signals and has similar signs to other accounts that have purchased from us. We have brought in appropriate titles from ZoomInfo so that when you move the 6QA account into Actively Working, you have some leads all ready for sequencing.|
-| FY26 B7 - AWS Prospecting Last 7 Days  | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                       | 
+| FY26 B7 - AWS Prospecting Last 7 Days  | These are leads in qualifying status which means some sort of two-way engagement happened between you two.                                                                       |
 | FY26 B8 - AWA Leads w/ no LIM  | These are leads in Recycle Queue status with Last Interesting Moment dates older than 12 months which means they were previously engaged but have been inactive for an extended period.                                                                           |
 
 #### Contact Views
@@ -204,9 +208,9 @@ You will find the lead views below. These views are split per use-case for your 
 | View    | Description                                                                                                                                                                                                       |
 |---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | B1 View | Includes MQL's, Hot contacts that require quick follow up. NOTE: Not all of these contacts will be in your Actively Working Accounts list as all contacts where you are BDR Assigned on account are in your ownership, so please ensure that you set the account BDR Prospecting Status to Actively Working if you engage in discussions with the contact so that you can continue working the account and expand your outreach, otherwise any new lead MQLs for the account will route to the SDRs .                                                                                                                                                        |
-| B2 View | Contacts related to Actively working accounts that you can choose to add to Flow                                                                                                                     |
-| B3 View | Active leads in HT Flows that have a phone number - to help with call downs                                                                                                                                      |
-| B4 View | Qualifying leads. Contacts that you are actively qualifying in a back and forth conversation either on email or through phone calls. Each contact in this status needs to either be active in a follow up Groove Flow, have an active task or have a future meeting scheduled which can be seen in a future "last activity" date. |
+| B2 View | Contacts related to Actively working accounts that you can choose to add to sequence                                                                                                                    |
+| B3 View | Active leads in HT sequences that have a phone number - to help with call downs                                                                                                                                      |
+| B4 View | Qualifying leads. Contacts that you are actively qualifying in a back and forth conversation either on email or through phone calls. Each contact in this status needs to either be active in a follow up  Outreach Sequence, have an active task or have a future meeting scheduled which can be seen in a future "last activity" date. |
 
 #### Account Views
 
@@ -240,7 +244,7 @@ As part of your SDR responsibilities, you are expected to perform due diligence 
 
 For leads that connect to companies that operate in the Financial Services (AMER only) and Telecommunications (EMEA only) industries. We have a seperate routing process that supercedes all of our current [Rules of Engagement](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
-Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
+Only named TELCO/FinServe accounts are rolling up to the TELCO/FinServe territories. If a new account is a subsidiary of an existing carved company, regardless of sub-industry, it will need to be assigned to the AE owning the ultimate account. If it is a totally separate entity then it can be allocated to the regional AE. If a lead comes in that is related to a TELCO/FinServe account, it must be assigned to the BDR assigned on the account.
 
 #### Company Address Based Routing Information
 
@@ -290,12 +294,12 @@ Lastly, Every so often you may be assigned a lead that has no value to GitLab an
 
 ### How to action your leads
 
-**1. Determining High-touch or Low-touch Groove Flow usage:**
+**1. Determining High-touch or Low-touch Outreach Sequence usage:**
 
-1. Determine if the lead qualifies for a high touch or low touch Flow.
-   - High touch Flows are for higher-quality leads and require more personalization and touch points, including phone calls and LinkedIn Connect requests. This should be the majority of your pipeline.
-   - Low touch Flows are typically automated and run for a shorter period of time. You can use Low-touch for leads where a phone number cannot be found online or in our databases, or where their contact information is incomplete and cannot be enriched by our tools, or through manual research. Low touch should only be reserved as the last resort.
-1. Research the appropriate Groove collections for relevant collateral to be used. Most typically our High-Touch Collection or Low-Touch collections.
+1. Determine if the lead qualifies for a high touch or low touch sequence.
+   - High touch sequences are for higher-quality leads and require more personalization and touch points, including phone calls and LinkedIn Connect requests. This should be the majority of your pipeline.
+   - Low touch sequences are typically automated and run for a shorter period of time. You can use Low-touch for leads where a phone number cannot be found online or in our databases, or where their contact information is incomplete and cannot be enriched by our tools, or through manual research. Low touch should only be reserved as the last resort.
+1. Research the appropriate Outreach collections for relevant collateral to be used. Most typically our High-Touch Collection or Low-Touch collections.
 
 #### Cold-Calling and Email Checkbox
 
@@ -316,71 +320,21 @@ An unsubscribe link must be included on every email sent by a BDR, including res
 
 Leads with certain criteria will be automatically labeled as **Do Not Call** and or **Do Not Email** shortly after loading into our database. It's understandable this can be frustrating for certain territories. Please keep in mind, the criteria behind this automation has been set in order to follow local law. Please see the [Internal GitLab handbook](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/do-not-contact/?search=do+not+call) for more information on the triggers.
 
-### How to Enroll to Groove by Clari
+### Outreach Handbook Page
 
-[Groove](/handbook/marketing/marketing-operations/groove/) is a tool used to automate emails in the form of flows. Users can track open rates, click-through rates, and response rates for various templates, and update flows based on these metrics. Groove also helps to track sales activities such as calls. All emails/calls/tasks made through Groove are automatically logged in Salesforce with a corresponding disposition. See below for instructions on how to enroll leads in Groove:
+Link to the [Marketing Outreach Handbook Page](/handbook/marketing/marketing-operations/outreach/)
 
-1. Go to your SDR views in Salesforce and select the lead you want to add to a flow.
-2. Press `Add To Groove Flow`.
-3. Work from the Groove extension on Chrome to select the flow you want to enroll the lead in by using the labels feature.
-4. Once the first step of a Groove flow is complete, the lead status will automatically change from `MQL`, `Inquiry`, or `Raw` to `Accepted`, marking that you are actively working on this lead.
-5. When a lead responds to your outreach, their status will automatically change from `Accepted` to `Qualifying`. Manage these leads from your S3 and B5 lead views.
-6. If you are not actively qualifying this lead further, manually change the status to `Recycle`, so the lead is returned to the Marketing recycle pool and isn't stuck in your `My Qualifying` view.
-7. If you speak with the lead by phone and are qualifying them, manually change the status from `Accepted` to `Qualifying`.
-8. When reviewing your `Qualifying` view, add leads with no recent activity, no active tasks, and not currently in a flow into one of our follow-up Groove Flows under the `MOTION: Follow-Up` category.
-9. Tasks and pipeline management can be done via Groove's [Actions View](https://groove.clari.com/actions).
-10. In the Actions View, review the list of leads assigned to you by navigating to the play-icon button for each to start their corresponding action for the day.
-11. If a lead completes a Groove flow without responding, the lead status will automatically change to `Unresponsive` or `Recycle` after seven days of no response.
-12. Manually change the lead status if you do not use a Groove flow to reach out or if you need to disqualify a lead (e.g., for bad data).
-13. If you mark a lead as `Inactive` or a contact as `Inactive`, signifying that this person no longer works at the company, any running Flow will automatically be marked as finished.
-14. If your leads are being reassigned to the `Inquiry Queue`, it’s likely due to a scheduled cleanup job in Traction that updates `Status = Inquiry` to `Inquiry Queue`. To resolve this, add your leads to a Groove flow.
-    - **Note:** The cleanup job runs daily at 10:30 PM EST/EDT.
+#### Sales Dev Sequence Creation Process
 
-#### Groove Labels
+Link to Sales Dev Process can be [found here](/handbook/marketing/marketing-operations/outreach/#sales-dev-sequence-creation-process)
 
-We've organized our **Groove Labels** into key categories like **industry, region, play/motion**, or **language** to help you efficiently retrieve the most appropriate content quickly.
+#### White Glove Event Follow Up sequences
 
-#### How to Use Groove Labels
+For more personal events, such as Executive Roundtables, there may be more detailed Last Event Notes that include a request to involve people who interacted with the prospect at the event. For these situations, we have specialized white glove sequences. These can be found by searching for the tag `MOTION: White Glove`
 
-On the top-hand of the [flows page](https://groove.clari.com/flows), access the filter menu and search per `label`.
+The goal of these sequences is to reach out to the prospect quickly and to include our SAEs/AEs in the conversation.
 
-1. **Industry**: Industry-specific labels that group flows per similar sectors.
-2. **Region**: Flows organized by geographical regions, enabling you to target leads with more region-appropriate cadences based on local business culture.
-3. **Play/Motion**: Each label within this category represents a specific sales play or marketing motion. These labels help you align leads with the appropriate strategy based a company's and customer's identified value-drivers.
-4. **Language**: Language-based labels to ensure that you can easily find non-English collateral for our global audience.
-
-#### Groove Templates
-
-We've organized our **Groove Templates** in the same way as our **Groove Labels** —by **industry, region, play/motion**, and **language**—to streamline your outreach efforts. These templates provide consistency and efficiency, and need to be created regardless if you're sending one-off messages or using templates to structure a flow.
-
-We currently have one master SalesDev folder for saving templates, please ensure that any templates that you create are saved under that folder, and tagged with the appropriate collection as per the logic outlined above.
-
-In both cases, it’s essential to tag your templates with the appropriate collection name to maintain consistency and help others easily locate them for future use.
-
-#### New Groove Flow creation
-
-Please follow the instructions on [the Groove handbook page here](/handbook/marketing/marketing-operations/groove/)
-
-**Implement Measurement Clarity and Decision Velocity**
-
-By dogfooding GitLab we have a structured and simplified cadence of quantifying Flow creation in terms of value and results without limiting agency.
-
-**Maintain Equal Contributions in a Shared Reality**
-By maintaining a Single Source of Truth (SSoT) we give the best possible forum for cross-functional collaboration with specific guidelines
-
-#### Follow Up Groove Flows
-
-For SDRs and BDRs managing leads in their qualifying views, we've created [this video](https://www.youtube.com/watch?v=SbvSCY7mESc) to guide you through using follow-up Groove Flows.
-
-Please visit the Groove Flows page and search for the tag `MOTION: Follow-up` to review your available options.
-
-#### White Glove Event Follow Up Flows
-
-For more personal events, such as Executive Roundtables, there may be more detailed Last Event Notes that include a request to involve people who interacted with the prospect at the event. For these situations, we have specialized white glove Flows. These can be found by searching for the tag `MOTION: White Glove`
-
-The goal of these Flows is to reach out to the prospect quickly and to include our SAEs/AEs in the conversation.
-
-- The first step is to add the prospect to the Flow. Then, customize the first email step to include the individuals mentioned in the Last Event Notes. You can also delay the first email to allow time for feedback from the SAE/AE if needed.
+- The first step is to add the prospect to the sequence. Then, customize the first email step to include the individuals mentioned in the Last Event Notes. You can also delay the first email to allow time for feedback from the SAE/AE if needed.
 - Next, send a screenshot of the first email step to the SAE/AEs who will be CC'd. Explain that this strategy allows them to engage with more personalized messaging if the prospect remains unresponsive.
   - **Note:** There is a generic task on Day 12 to follow up with the SAE/AE if there has been no engagement. The goal is to keep them informed and work together to engage the prospect.
 
@@ -388,11 +342,11 @@ The goal of these Flows is to reach out to the prospect quickly and to include o
 
 A High Priority Lead is a lead that is related to a high priority campaign. Any campaign checked as High Priority will have any members that relate to Actively Working accounts marked as High Priority irregardless of their lead status. These will show up in the BDR's B1 priority view. Check the high priority timestamp and high priority reason fields in salesforce to understand why a lead was marked high priority.
 
-If you need to move a lead out of high prioriy without contacting them you can [use this flow.](https://groove.clari.com/flows/1097000) This flow is one generic task for you to complete that will move the lead to accepted status and remove the high priority check.
+If you need to move a lead out of high prioriy without contacting them you can [use this sequence.](https://web.outreach.io/sequences/239/overview) This sequence is one generic task for you to complete that will move the lead to accepted status and remove the high priority check.
 
-### Translating Groove Flows 
+### Translating Outreach Sequences
 
-For translating flows to different languages, other than English, the Sales Dev Team will be partnering with our GitLab Localization team. Please follow the grid below to see who the Sales Dev DRI for each language is and the level of support that the localization team can provide. The localization team can provide translations for languages outside of their normal range if given a two weeks heads up. The requestor should know that in these cases, the translation quality may not be as accurate as for the localization team's regularly supported languages. When you are ready to request translations from the localization team please create an issue in the [Localization Issue Tracker GitLab Project](https://gitlab.com/gitlab-com/localization/issue-tracker/-/issues).
+For translating sequences to different languages, other than English, the Sales Dev Team will be partnering with our GitLab Localization team. Please follow the grid below to see who the Sales Dev DRI for each language is and the level of support that the localization team can provide. The localization team can provide translations for languages outside of their normal range if given a two weeks heads up. The requestor should know that in these cases, the translation quality may not be as accurate as for the localization team's regularly supported languages. When you are ready to request translations from the localization team please create an issue in the [Localization Issue Tracker GitLab Project](https://gitlab.com/gitlab-com/localization/issue-tracker/-/issues).
 
 | Language   | Sales Dev DRI           | Localization Team Support?          | Localization DRI           | Preferences          |
 |------------------|-------------------------------|-----------------------|-------------------------------|-------------------------------|
@@ -411,7 +365,7 @@ For translating flows to different languages, other than English, the Sales Dev 
 
 #### How to Change your Email Signature
 
-You must change your email signature [in Terminus](/handbook/marketing/marketing-operations/terminus-email-experiences/) in order for your signature to save. If you only change your signature in Groove or Gmail your signature will revert back within 24 hours.
+You must change your email signature [in Terminus](/handbook/marketing/marketing-operations/terminus-email-experiences/) in order for your signature to save. If you only change your signature in Outreach or Gmail your signature will revert back within 24 hours.
 
 **Steps to change your signature**
 
@@ -436,8 +390,9 @@ The FO Outbound process is split in four phases, which should be followed on a w
 | BDR Next Steps         | A space for the BDR to use as working notes for the current status of prospecting the account.                |
 | BDR Account Strategy   | A categorization system that we use to high-level denote what motion or play was used in trying to engage with an account. |
 | BDR Recycle Date       | Automatically populated two months out from the AW date. Can be manually changed if the BDR chooses to continue working an account. |
-| Worked in FY Reason       | Automatically populats when an accounts get moved to Worked in FY prospecting status. If an account needs to be added to this status before it's appopriate date, this field needs to be manually populated with one of the choices provided. |
-| 6QA Acceptance Status and 6QA Dispute Reason. | When an account has been automatically moved to Actively Working and Showing Intent, as per the 6QA project outlined [here](/handbook/marketing/sales-development/#6sense-6qa-automations), you will need to review the account and change this field to Accepted or Disputed within 48 hours. In case of choosing to Dispute the account you will need to choose a Dispute reason. Use `Account in open opportunity` if there is an SDR with an active open opportunity. These accounts will be flagged on the 1:1 Dashboard for you to review with your manager and other collaborators. |
+| Worked in FY Reason       | Automatically populates when an account gets moved to Worked in FY prospecting status. If an account needs to be added to this status before its appropriate date, this field needs to be manually populated with one of the choices provided. |
+| 6QA Acceptance Status and 6QA Dispute Reason | When an account has been automatically moved to Actively Working and Showing Intent, as per the 6QA project outlined [here](/handbook/marketing/sales-development/#6sense-6qa-automations), you will need to review the account and change this field to Accepted or Disputed within 48 hours. In case of choosing to Dispute the account you will need to choose a Dispute reason. Use `Account in open opportunity` if there is an SDR with an active open opportunity. These accounts will be flagged on the 1:1 Dashboard for you to review with your manager and other collaborators. |
+| Days in Actively Working Status | Stamps the count of days that an account was in Actively Working status between a move from `Actively Working` to `Worked in FY` statuses for any scenario. |
 
 #### Planning Phase (4-5 hours/week)
 
@@ -451,11 +406,11 @@ The main objective you should be focusing at is to measure and plan what activit
 
 Research your territory to identify the true First Order (FO) accounts, ensuring no other subsidiaries have licenses, verifying there hasn't been a lost renewal in the past 180 days, and confirming there are no open opportunities. The goal here is to vet your TAM (Total Addresable Market) so that you can start matching cohorts of accounts with the objectives that you've outlined in the previous step. Indicatively, you can export these accounts to a Google Sheet, or other SSoT of your preference, for tracking since these accounts will be marked as Actively Working at a future step further down the process.
 
-Utilizing these accounts, create an outreach strategy and plan for the upcoming month and quarter. This strategy should include considerations such as the number of accounts to include in Flows per week and per month, the quantity of prospects from these accounts to add into Flows weekly, whether you intend to target specific personas, if you plan to employ targeted messaging, whether Flows will be used for high-priority targets, and the messaging approach you will implement. As previously mentioned, knowing your equation is important for your planning here. Please refer to the sheet linked above to determine your exact metrics.
+Utilizing these accounts, create an outreach strategy and plan for the upcoming month and quarter. This strategy should include considerations such as the number of accounts to include in sequences per week and per month, the quantity of prospects from these accounts to add into sequences weekly, whether you intend to target specific personas, if you plan to employ targeted messaging, whether sequences will be used for high-priority targets, and the messaging approach you will implement. As previously mentioned, knowing your equation is important for your planning here. Please refer to the sheet linked above to determine your exact metrics.
 
 #### Account Research Phase (4-5 hours/week)
 
-During your research phase for accounts to include in your Flows, thoroughly investigate and document pertinent information, which may include the below. [You can use the Claude prompt here to help you automate part of this process.](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231#note_2316335988)
+During your research phase for accounts to include in your sequences, thoroughly investigate and document pertinent information, which may include the below. [You can use the Claude prompt here to help you automate part of this process.](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231#note_2316335988)
 
 - Identifying new strategic hires - ZoomInfo Scoops, Company Website or LinkedIn
 - Discovering recent job openings in DevOps - Company Website or LinkedIn
@@ -549,7 +504,7 @@ Please follow the steps below to understand how to research the data provided on
    1. Check their LAM Dev Count
 1. Search for relevant leads on SFDC:
    1. Check for past communication
-   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events
+   1. Check for Last Interesting Moment and how it connects to their title and lead source to determine their compelling events. (For Content Syndication leads, navigate to the Lead Campaign History and click into the campaign to see what asset was downloaded to determine topics of interest)
    1. Check for Web Activity on Marketo and PathFactory to gauge past interest
 1. Cross-reference with External sources
    1. Search LinkedIn Insights for company growth, financials and recent news
@@ -574,7 +529,7 @@ To determine which prospects to enroll per account, please follow the steps belo
 
 You should explore the specific personas you intend to target, such as: VPs, Directors, Developers, Security, Architecture, DevOps, DevSecOps, Procurement Officers, and IT Buyers.
 
-Determine the number of prospects you plan to add to Flows, with a minimum of 25 per day. Utilize LinkedIn Sales Navigator, ZoomInfo or Cognism to identify these personas within your target companies.
+Determine the number of prospects you plan to add to sequence, with a minimum of 25 per day. Utilize LinkedIn Sales Navigator, ZoomInfo or Cognism to identify these personas within your target companies.
 
 In Step 7, compile the selected prospects and create LinkedIn Sales Navigator lists for each persona. Save these lists for future use.
 
@@ -588,35 +543,35 @@ In Step 7, compile the selected prospects and create LinkedIn Sales Navigator li
 
 Use the [format found on this template](https://docs.google.com/document/d/1EN2U8wrUdti4MTxCNceoOlltAmtUt4pqN1GxwRTCnK4/edit)
 Copy-Paste the Structure to the BDR Account Research field and populate accordingly.
-Populate the BDR Next Step Date to be at the end of the account's Flows length (typically one month out)
+Populate the BDR Next Step Date to be at the end of the account's sequence length (typically one month out)
 
 #### 6. Maintaining a clean pipeline, and using BDR fields for cross-functional collaboration
 
 To review your current pipeline, along with any leads with next steps, please refer to your segments dashboards by going to SFDC > Dashboards and searching for Watch and Help.
 
-Team specific variants of these dashboard components will also be found on your team's dashboard. These dashboards will give you a bird's eye view of what actions are required from to maintain a clean pipeline, in terms of: i. Accounts with BDR fields past due ii. <br> Prospects with Flow steps past due <br> iii. Prospects that have been moved to Qualifying status but have not had any outreach since.
+Team specific variants of these dashboard components will also be found on your team's dashboard. These dashboards will give you a bird's eye view of what actions are required from to maintain a clean pipeline, in terms of: i. Accounts with BDR fields past due ii. <br> Prospects with sequence steps past due <br> iii. Prospects that have been moved to Qualifying status but have not had any outreach since.
 
 ### How to Get SAO Credit and Create Opportunities
 
 Qualification criteria is a minimum set of characteristics that a lead must have in order to be passed to sales and become a Sales Accepted Opportunity (SAO), these are split into [Inbound and Outbound Criteria.](/handbook/sales/field-operations/gtm-resources/#opportunities)
 
 As an SDR or BDR, you will work to connect with inbound/outbound leads that you get a response from to obtain the applicable information required. This information is tracked on the qualification criteria on the `LEAD, CONTACT, and OPPORTUNITY` objects in Salesforce. In order to obtain an SAO, you will need to have the `required information` filled out on the opportunity including documented 2-way communication on the Contacts in the Opportunity. Professional Services opportunities are not credited to sales development, these need to be passed straight to the account AEs for them to qualify.
-The full walkthrough of how to create a SFDC opportunity is [listed here](/handbook/sales/field-operations/gtm-resources/#how-to-create-an-opportunity). 
+The full walkthrough of how to create a SFDC opportunity is [listed here](/handbook/sales/field-operations/gtm-resources/#how-to-create-an-opportunity).
 
-Please note that, in addition to the main requirements listed on this link, the Sales Dev org memebers (both SDRs and BDRs) are expected to fullfill the `Initial Engagement Channel` as a mandatory qualification field, before being allowed to create an opportunity. 
+Please note that, in addition to the main requirements listed on this link, the Sales Dev org memebers (both SDRs and BDRs) are expected to fullfill the `Initial Engagement Channel` as a mandatory qualification field, before being allowed to create an opportunity.
 
-The Initial Engagement Channel field is found in the "Lead/Contact Review Admin" section on leads and will be availible when creating an opp for contacts. 
+The Initial Engagement Channel field is found in the "Lead/Contact Review Admin" section on leads and will be availible when creating an opp for contacts.
 
 **When do I create an Opportunity?**
 
 1. **You have scheduled time with AE/SAE to speak with the prospect:**
-If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "required qualification" fields need to be filled in.
+If you are scheduling time with an AE/SAE to speak to the prospect based on a qualifying conversation you have had with the prospect, an opportunity needs to be created and placed in stage 0. On the opportunity, all "Qualification Questions" fields must be completed and also the "Next Steps" Date and details
 
 1. **You have obtained a commitment/willigness from a prospect to discuss further.**
-If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
+If you have a meaningful two-way communication with a prospect, but have not had the required qualification criteria to move to the Sales team, you can create an opportunity under your name so that you better track your warm conversations. On the opportunity, some "Qualification Questions" fields can be completed but the "Next Steps" Date and details must be completed. These opportunities may also be used for better collaboration with your team, as they can be reviewed and brain-stormed upon during team meetings.
 
 1. **If the lead is from a new account confirm their number of employees and HQ location for routing purposes**
-When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is. 
+When you create an opportunity with a new account please confirm the number of employees and headquarters location of the account with the prospect. You can do this through email or in your call notes if you speak to them over the phone. The reason for this is to make sure the newly created contact and account are routed to the correct teams after you convert the lead. Please cross reference the employee count and hq location with one of our data tools (ZI, Cognism, Sales Nav) to make sure what the prospect said was accurate. If the employee count is around 200-300 people be extra dilligent as the new SMB to MM employee cut off is 250 employees. We do not want the Sales teams to have to debate whose opportunity it is.
 
 **Who owns the opportunity at this point?**
 
@@ -655,9 +610,9 @@ If the opportunity is for a new group of users in a Large account where sales is
    1. After making sure that the information is properly reflected on the `Company Address` fields (ie: **Company Address: Street**), please tick the `Company Address Checked` checkbox on the lead level. If this step is not completed, then you will receive a message to remind you on Salesforce when you try to convert the lead.
 
    If unsuccessful, communicate with the Sales Dev Director for assistance in updating account records.
-1. **Schedule IQM**: For booking meetings, use [Groove Meetings](https://clari.my.site.com/customer/articles/Knowledge/Meeting-Scheduler) to expedite the experience for prospects.
-   1. Make sure to give a 24 hour notice to the AEs.
-   1. Having sent a meeting invitation, ask the prospect to accept while on the phone/meeting with them.
+1. **Schedule IQM**:
+   - Make sure to give a 24 hour notice to the AEs.
+   - Having sent a meeting invitation, ask the prospect to accept while on the phone/meeting with them.
 1. **AE Review**: Expect AEs to verify that they reviewed the opportunity beforehand.
    - If needed, review the specifics of the call, responsibilities, and send meeting reminders.
 1. **Attending the IQM**: Please make sure that both AE and SDR show up on time or up to 5 minutes beforehand with Cameras on.
@@ -666,7 +621,7 @@ If the opportunity is for a new group of users in a Large account where sales is
    - Ensure that feedback is shared in writing via Slack/email and added to Salesforce by the AE.
 1. **IQM Notes**: SDR adds IQM notes to the Initiative section in the opportunity Title.
    - Include Attendees, Raw Notes, Questions, Summary, and Next Steps.
-1. **Rebooking no-shows**: The SDR's responsibility lies only in rebooking no-shows using a structured Groove Flow.
+1. **Rebooking no-shows**: The SDR's responsibility lies only in rebooking no-shows using a structured Outreach Sequence.
    - Conduct outreach for 2 weeks. If IQM cannot be rescheduled, AE will unqualify the opportunity.
 
 #### Trial Extensions and Ultimate to Premium Downgrades
@@ -736,7 +691,7 @@ Once you've audited an opp, you will create a task by logging a call, choose "ot
 | Check to see whether opportunity qualification fields are populated. | Marketing and Sales are expected to collaborate to move prospects down the funnel based on specific qualifiers. When it comes to Stage-0 opportunities these are the opportunity qualification fields. | It's common that individuals do not fill these fields in the name of agility. This however does not create accountability in progressing these prospects down the funnel in a predictable manner. |
 | Check the date of opportunity creation. | Creation of the opportunity should occur when you're engaged with the prospect and have begun the qualification process. There will sometimes be a child or related opp that needs to  be created based on needs discovered during the IQM with AE. Should that be the case, the created child/related opp should have the IQM activity as a related task on it. | Explain that creating opps as soon as engagement occurs will lead to better management of a BDRs/SDRs pipeline. |
 | Check to see if there is a contact associated to the opp and that there's meaningful engagement prior to the opp being created. | Our standard process requires that we work specific leads and that we convert the main contact person to a contact/opportunity upon qualification. | Explain that this best practice will help with measuring and moving an opportunity further down the pipeline because of accurately being able to communicate the decision-making team from the prospect's side. |
-| If activity shows up on the record, and the activity is a connected call with notes, verify that the activity matches in Groove. | Activities on SFDC can be edited freely and therefore questioned by our audit team. | Explain that Groove is a SSoT that can be used as irrefutable proof of outreach. Even if other systems fail, Groove is always used as the last back-up. |
+| If activity shows up on the record, and the activity is a connected call with notes, verify that the activity matches in Outreach. | Activities on SFDC can be edited freely and therefore questioned by our audit team. | Explain that Outreach is a SSoT that can be used as irrefutable proof of outreach. Even if other systems fail, Outreach is always used as the last back-up. |
 | If activity matches, check that activity happened in accordance with our Actively Working Rules Of Engagement (RoE). | Team members from both Sales and Marketing are expected to contribute pipeline only within their assigned territory. | Explain that making sure that being aligned to the RoE will not create any contigencies when measuring pipeline. |
 
 #### Typical Red Flags
@@ -751,11 +706,11 @@ _Directors, Ops and JB will select random opps each month to audit and ensure au
 
 #### Best practices to ensure credit for SAO
 
-1. Add all leads to Flows, if you're reaching out to them.
+1. Add all leads to sequences, if you're reaching out to them.
 2. Make sure your activity is logged that shows how you drove the meaningful engagement that led to the opportunity.
 3. Populate all qualification fields
 4. If activity was a phone call or a zoom call, log notes at the time of call
-5. If a meeting was set, make sure you create a stage 0 opportunity prior to the meeting, populate fields during/afterwards. If person will likely web direct, keep opp in your name and update next steps, ensure that prospect is guided to web-direct using the Flow [here](https://groove.clari.com/flows/1097006), as per the conversation [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/817).
+5. If a meeting was set, make sure you create a stage 0 opportunity prior to the meeting, populate fields during/afterwards. If person will likely web direct, keep opp in your name and update next steps, ensure that prospect is guided to web-direct, as per the conversation [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/817).
 6. If engagement is in LinkedIn or Whatsapp, take a picture and attach to chatter/opp
 7. If activity happened at an event, make sure that immediately following the event, you create a stage 0 opportunity and  send follow up email that recaps the conversation that took place
 
@@ -894,7 +849,7 @@ To make sure that the hand-offs maximize internal efficiencies, it is required t
 **BDR steps after discovery call**
 
 - Summarize CoM principles uncovered during the call
-- Schedule next step through Groove while being on the call with the prospect
+- Schedule next step through Outreach while being on the call with the prospect
   - Meeting Type should be a 45' Call and the body of invitation should be adjusted to meet the prospect's needs.
 - Send AE Intro Email
   - For demanding hand-offs, customer-facing agenda may also be copied and attached to intro email.
@@ -911,7 +866,7 @@ To make sure that the hand-offs maximize internal efficiencies, it is required t
 
 **BDR steps before discovery call**
 
-- Schedule next step through Groove while being on the call with the prospect, and schedule straight to the AEs calendar.
+- Schedule next step through Outreach while being on the call with the prospect, and schedule straight to the AEs calendar.
   - Meeting Type should be a 15' Discovery Call.
 - Create SFDC opportunity, and log any pre-determined or relevant information from your past reseearch.
 - Communicate with AE, and create a mutual command plan for the call.
@@ -970,12 +925,6 @@ This complementary table can help structure your thinking around what outbound a
 | - Good Fit Industry / Vertical (High Growth, Technology, Financial, Healthcare, Regulated Business) |
 | - Early Adopters / Innovative IT Shops (Identifiers & Keywords): Kubernetes / Containers, Microservices, Multi-cloud, DevOps, DevSecOps, CICD (and open-source + proprietary tools), SAST / DAST, Digital Transformation |
 | - Current DevOps Adoption (multiple DevOps roles on staff or hiring for multiple DevOps positions) |
-| **Outbound Prospecting Framework** |
-
-| **Priority Level** | **Account Strategy Includes** | **Next Step Date** | **Next Step Notes** |
-| Priority 1 | Priority #, Any Details | Future based next steps | Hyper-personalized, simultaneous outreach, creative, direct mail, ads, groundswell, events |
-| Priority 2 | Priority #, Weekly Plan or Length of Groove Flow | Future based next steps depending on account strategy | Include the weeks outreach and overall strategy |
-| Priority 3 | Priority # | Update Next Step Date to next months outreach | BDR Next Step, What kind of nurture (Product Updates, Events, Ect) |
 
 ### Growth Strategies, Ranking and RoE
 
@@ -1043,9 +992,9 @@ A Professional Services Opportunity will be used to cover any integration, consu
 | Warm Calling              | The method used to strategically incorporate phone calls and voicemails into an outbound prospecting workflow.                                                               |
 | Rules of Engagement (RoE) | Defines ownership of a lead, SAO credit, and collaboration between SDRs and BDRs.                                                                                          |
 | BDR Prospecting Status    | Salesforce status includes Queued, Actively Working, Worked in FY, and Restricted.                                                                                         |
-| Vartopia Partner Account | If populated, the lead/contact is worked by a partner, and Sales Dev should not proceed with outreach.                                                                     |
+| Impartner Partner Account | If populated, the lead/contact is worked by a partner, and Sales Dev should not proceed with outreach.                                                                     |
 | Actively Working Status   | Accounts chosen for strategic outreach based on alignment, news, initiatives, etc. Recycles after 10 weeks if not worked.                                                    |
-| Actively Working Status Requirements | BDR Account Strategy field must be populated. Research and Next Steps notes within 10 days. Minimum 5 people in Flows.                                               |
+| Actively Working Status Requirements | BDR Account Strategy field must be populated. Research and Next Steps notes within 10 days. Minimum 5 people in sequences.                                               |
 | Queued status             | Accounts waiting to be moved into Actively Working. SDRs work MQLs in this status.                                                                                          |
 | Worked in FY status       | Indicates an account went through "Actively Working" this FY. Can be moved back to "Actively Working" later.                                                               |
 | Restricted status          | SAE-indicated restriction on the account. BDRs handle the status change, note the reason, and reroute to assigned BDR.                                                      |
@@ -1066,13 +1015,14 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 #### Claude Sales Dev BDR/SDR User Guide
 
+Please find some [guidance here](https://docs.google.com/presentation/d/1ZwemeDll2Zz4nwhtIFD64edcQCJ6nFYHv6fOPPqV2Hs/edit?slide=id.g3a48b9b62d8_0_18#slide=id.g3a48b9b62d8_0_18) along with a [video walkthrough](https://drive.google.com/file/d/1Gn6BjD6TfRNJ1eDGf3rAUJfA4g7LmCnd/view?usp=sharing)
+
 - [Prompt Library](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) - a place to find prompts the Sales Dev Org is currently using and collaborating on
-- [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c) 
-- [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa) 
+- [Business Development Prospecting Claude Project](https://claude.ai/project/92974b9b-f70e-4d74-9288-20c443617e9c)
+- [Sales Development Personalisation Claude Project](https://claude.ai/project/019a15a5-c78c-71dc-8ce8-f68048ec8e63)
+- [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa)
 - [EMEA Calling Analysis Claude Project](https://claude.ai/project/01961368-cd7e-7652-a1e3-3d2427367998)
-  - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws) 
-- [SAO Audit Claude Prompt](https://claude.ai/project/0197c14a-1a88-711c-8fa8-e28b3444367b)
-  - [Report Template for SAO Audits](https://gitlab.my.salesforce.com/00OPL00000HXTSt)
+  - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws)
 
 Above are some examples of how information can be stored to a pre-made project. Pre-made prompts are also saved and shared on the same project in the Activity tab of this Project. Please feel free to use and/or duplicate this Project and the Saved Prompts for your purposes. We have the #sales_dev_claude_insights Slack channel or the [Prompt Library Issue](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) that you can use to report your wins to the team.
 
@@ -1087,7 +1037,6 @@ Above are some examples of how information can be stored to a pre-made project. 
 - Treat it like you are having a conversation with a highly intelligent robot (ex. C3P0)
 - Always try to ask follow up questions to get better answers
 - You can always have Claude write ideal prompts for you!
-- Because Claude's data cut off is from April you can upload up to date target account's 10Ks, annual reports, and investor letters for up to date research
 - You can use Claude to help you reformat your spreadsheets! It is recommended to upload your data in CSV format.
 
 **Examples of Questions to Ask**
@@ -1124,7 +1073,7 @@ LinkedIn Sales Navigator FAQ:
 1. I am out of InMail credits, can more be purchased?
    1. Additional InMail credits cannot be purchased or renewed early. To understand more about InMail, please see [here](https://www.linkedin.com/help/sales-navigator/answer/a101030) and [here](https://www.linkedin.com/help/sales-navigator/answer/a554514).
 1. I cannot update leads/contact through LISN. Can this functionality be turned on?
-   1. The Marketing Operations and Sales Operations teams have evaluated this functionality and have determined that allowing lead/contact updates through LISN could negatively effect downstream data flows since LISN is not considered a SSoT data provider.
+   1. The Marketing Operations and Sales Operations teams have evaluated this functionality and have determined that allowing lead/contact updates through LISN could negatively effect downstream data sequences since LISN is not considered a SSoT data provider.
 
 #### LinkedIn Training Resources
 
@@ -1199,7 +1148,9 @@ This is where you can find messaging related to GitLab vs some of our competiors
   - Is Focus Account Person
   - Actively Working
   - PubSec, FINS, Telco, BASE or APJ
+
 If false, they will be assigned to SDR.
+
 - The rest of the leads that do not fit these parameters will be routed round-robin to the SDR team.
 - These leads should also be considered as intent data for prospecting an outbound account.
   - Take the time to research accounts for the propensity to purchase and intent signals. Could the tracked contact's hire into that account be a compelling event for you to use?
@@ -1225,14 +1176,14 @@ If false, they will be assigned to SDR.
 - While we are actively working to improve our back-end so that this cohort can be visible on our dashboards, like the use-cases above, we are relying on sending notifications only for these people. In the meantime, you can use the report here to gauge what prospects we have on [this list](https://gitlab.my.salesforce.com/00OPL000007z6XV). We are currently notifying:
   - The Sales team for people that joined or left a stage 3 or beyond opportunity.
   - The Sales and Sales Development teams for people that joined or left a stage 0, 1 or 2 opportunity.
-- These people are not enrolled to a specific flow, since there multiple scenarios on how to best address them, please search Groove for templated messages [like this one](https://groove.clari.com/templates?fId=280305&tId=3285044) that you can use.
+- These people are not enrolled to a specific sequence, since there multiple scenarios on how to best address them, please search Outreach for templated messages.
 
 #### Gem-E FY26 Auto Enrollment
 
-For FY26Q1 we will pilot auto-enrolling UG leads to a dedicated Groove Flow which will make sure of UserGem's AI functionalities.
+For FY26Q1 we will pilot auto-enrolling UG leads to a dedicated Outreach Sequence which will make sure of UserGem's AI functionalities.
 
-- Leads that have no activity, and match the filters on the [SMB report here](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000E1hpG2AR/view) or [MM/ENTG report here](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000E1bYY2AZ/view) will be automatically added to either an [SMB](https://groove.clari.com/flows/1235331?) or [MM/ENTG](https://groove.clari.com/flows/1199739?) flow.
-- These flows will automatically include AI generated customisation. Please review the [slides](https://docs.google.com/presentation/d/1LlIjaRjwVaTI5XbWkU2fIEhhq7rYthuPGh-aaNqJz2o/edit#slide=id.g2d902c263b1_0_581) or the [video presentation here](https://www.loom.com/share/b3bc2eb774064800b8170c245434d17b) for a full walkthrough.
+- Leads that have no activity, and match the filters on the [SMB report here](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000E1hpG2AR/view) or [MM/ENTG report here](https://gitlab.lightning.force.com/lightning/r/Report/00OPL00000E1bYY2AZ/view) will be automatically added to a User Gems Sequence
+- These sequences will automatically include AI generated customisation. Please review the [slides](https://docs.google.com/presentation/d/1LlIjaRjwVaTI5XbWkU2fIEhhq7rYthuPGh-aaNqJz2o/edit#slide=id.g2d902c263b1_0_581) or the [video presentation here](https://www.loom.com/share/b3bc2eb774064800b8170c245434d17b) for a full walkthrough.
 - These leads will be flagged on the dashboards similar to the explanation above and progress can be tracked from there.
 
 #### Gem-E Meeting Assistant
@@ -1242,9 +1193,11 @@ These people will be created as net new contacts and leads in SFDC, using the in
 
 ### Sales Dev Manager Resources
 
+incoming
+
 #### Sales Dev Operations Team Regional Availability
 
-The Global Sales Dev Operations team has the office hours below, so that regional team members can know how to address internally. Please tag the DRI below in the `#sales_dev_global` slack channel to maintain our [shared reality](/teamops/shared-reality/) and other [GitLab TeamOps tenets.](https://about.gitlab.com/teamops/). 
+The Global Sales Dev Operations team has the office hours below, so that regional team members can know how to address internally. Please tag the DRI below in the `#sales_dev_global` slack channel to maintain our [shared reality](/teamops/shared-reality/) and other [GitLab TeamOps tenets.](https://about.gitlab.com/teamops/).
 
 Please do feel free to reach out to anyone in the ops team based on their availability (Out Of Office etc), and your local time (ie. if you're in EMEA after hours and need someone ASAP, Ed in AMER can assist.)
 
@@ -1259,19 +1212,19 @@ The Sales Dev Ops team aims to visit each team's meeting once per month to be of
 
 #### Sales Dev Operations Working Sessions
 
-The Sales Dev Ops team also holds recurring weekly working sessions, with up to four participants per session. These sessions are aligned to the month's theme outlined above, and are designed to collaborate on key operational topics and initiatives. 
- 
+The Sales Dev Ops team also holds recurring weekly working sessions, with up to four participants per session. These sessions are aligned to the month's theme outlined above, and are designed to collaborate on key operational topics and initiatives.
+
 #### Sales Dev Research Desk
 
-Our Sales Dev Ops team can help you with researching our suite of databases (Sales Nav, ZoomInfo, Cognism, 6Sense) to help you manage your actively worked account list. We typically focus on accounts that are not currently available to our database, but can help with other ideas that you may have. Please log an issue to our board [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691) using the template `BDR_Research_Request` 
+Our Sales Dev Ops team can help you with researching our suite of databases (Sales Nav, ZoomInfo, Cognism, 6Sense) to help you manage your actively worked account list. We typically focus on accounts that are not currently available to our database, but can help with other ideas that you may have. Please log an issue to our board [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691) using the template `BDR_Research_Request`
 
 #### Sales Dev Housekeeping Issue
 
-The team has an issue where we consolidate our monthly to-dos (titled `Monthly Housekeeping`). In this issue there's also a section for any feedback that we gathered that month, so we can plan any next steps. If you'd like to add feedback directly please navigate to our [team's board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691), find this month's issue and log any feedback you have there. 
+The team has an issue where we consolidate our monthly to-dos (titled `Monthly Housekeeping`). In this issue there's also a section for any feedback that we gathered that month, so we can plan any next steps. If you'd like to add feedback directly please navigate to our [team's board](https://gitlab.com/gitlab-com/marketing/sales-development/-/boards/5569691), find this month's issue and log any feedback you have there.
 
 #### Manager Tool Certification
 
-We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full video playlist of this training is [on our Unfiltered playlist here](https://www.youtube.com/playlist?list=PL05JrBw4t0KpFZmMd8LLfqkcXr9lotTAb). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://docs.google.com/spreadsheets/d/12YbsXUN6-ZeAFHjQa8YTdL1sNIPKiCh8QJmf__IAZkY/edit?gid=690387328#gid=690387328), along with passing criteria and some more video guides. 
+We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full video playlist of this training is [on our Unfiltered playlist here](https://www.youtube.com/playlist?list=PL05JrBw4t0KpFZmMd8LLfqkcXr9lotTAb). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://docs.google.com/spreadsheets/d/12YbsXUN6-ZeAFHjQa8YTdL1sNIPKiCh8QJmf__IAZkY/edit?gid=690387328#gid=690387328), along with passing criteria and some more video guides.
 
 #### General leadership principles
 
@@ -1280,6 +1233,7 @@ This page will serve as a training resource and operational guide for current an
 - [1-1s](/handbook/leadership/1-1/)
 - [Providing regular feedback](/handbook/leadership/#giving-feedback)
 - [Dealing with underperformance](/handbook/leadership/underperformance/)
+- [Call Coaching Guidelines](/handbook/marketing/marketing-operations/outreach/#call-coaching-best-practices)
 
 #### Manager Onboarding
 
@@ -1312,19 +1266,41 @@ Additionally this [5' video](https://drive.google.com/file/d/1dx57o5nu9xeHsvHUOC
 | ------ | ------- | ------- | ------- |
 | 1:1 Accounts Dashboard | 0. Queued Accounts | **For accounts in AW (Actively Working):** <br> These accounts are to be cleared on a weekly basis by being moved to AWA status or by leaving a clear chatter note as feedback on why the account was not added to a prospecting pipeline. This should include datapoints from intent tools or another other SSoT as supporting evidence.  | Carefully vetting and working accounts that are queued by the Sales team will lead to better collaboration, and mutual accountability. Not only are we expected to timely review these accounts but to keep our counterparts accountable to their account ranking by providing data-driven feedback. |
 | 1:1 Accounts Dashboard | 1. Review Existing Pipeline | **For accounts in AW:** <br> These accounts are currently in the team member's name. The total volume should not be over 125 for Mid-Market BDRs and 75 for Enterprise BDRs. As a priority these should be reviewed weekly and action should be taken accordingly to remove or update these accounts. |  When clicking into the report the team member can screen all the datapoints that can help them gauge the status of their accounts at a glance. Activity and Research fields can be combined with intent datapoints to quickly see which accounts should be reviewed further manually. |
-| 1:1 Accounts Dashboard | 2. Research Accounts to be Recycled | **For accounts in AW:** <br> These reports are nearing their automated recycle date, which by default is two months after their actively started work date. This report acts as a fallback report to the report above. A BDR should have already reviewed these accounts as part of their actively working account screen done in the previous step. This report will act as a second reminder. | In theory an outbound account will have received at least 30 days worth of outreach since most flows we use have at least a 30 day cadence. It's fine to leave an account in a team member's pipeline until it's removed automatically in hopes of getting some inbound MQLs assigned to the BDR. Regardless, there's a business decision to be made about whether expecting inbound MQLs is a sound strategy, based on the team members quota attainment and overall pipeline at the moment, and whether replacing the about to be expired for another account is a better route. |
+| 1:1 Accounts Dashboard | 2. Research Accounts to be Recycled | **For accounts in AW:** <br> These reports are nearing their automated recycle date, which by default is two months after their actively started work date. This report acts as a fallback report to the report above. A BDR should have already reviewed these accounts as part of their actively working account screen done in the previous step. This report will act as a second reminder. | In theory an outbound account will have received at least 30 days worth of outreach since most sequences we use have at least a 30 day cadence. It's fine to leave an account in a team member's pipeline until it's removed automatically in hopes of getting some inbound MQLs assigned to the BDR. Regardless, there's a business decision to be made about whether expecting inbound MQLs is a sound strategy, based on the team members quota attainment and overall pipeline at the moment, and whether replacing the about to be expired for another account is a better route. |
 | 1:1 Accounts Dashboard | 3. Re-evaluate newly added flagged accounts | **For accounts in AW:** <br> These accounts were recently added to a team member's pipeline but at least one of our intent tools flags it as a weak account in terms of intent data. | In the spirit of hyper-targeted results, this account should be empty since all tools we have should agree that this account is good enough to be added to the team member's pipeline. If there are any accounts flagged it is wise to review them and ensure that they should indeed remain with the team member's pipeline. |
 | 1:1 Account Dashboard | 4. Check past opportunities for potential use | **For accounts not in AW:** <br> These are past opportunities that could be reviewed for re-engagement. | Closed: Lost opportunity re-engagement is one of the best converting sources of pipeline for our team. After having reviewed the pressing reports in the first three steps above, the quickest review to make to gauge some low-hanging fruit is this report. |
 | 1:1 Account Dashboard | 5, 6 and 7. Assess high priority individuals | **For accounts not in AW:** <br> These three reports show individuals that connect to actively working accounts in the team member's pipeline. These should be reviewed and any relevant next steps or actions should be made on the account-level bdr notes. | These three reports show individuals with high intent data, engagement in marketing campaigns or recent with interesting moments. While it's not necessary that there has to be action on the specific individuals, their behavior can give significant queues into the current situation within an account. |
 | 1:1 Account Dashboard | 8, 9, 10, 11 and 12. Review High Intent Accounts. |**For accounts not in AWA:** <br> These reports split not-AWA accounts in a few different buckets. While there will be significant overlap, having multiple reports help prioritize how a team member can review their account list for new accounts to add to their pipeline. These reports should be reviewed weekly and the majority of AWA accounts should be sourced from one of these. | These reports all reference our intent based tools, existing RoE around pursuit accounts and should guide the decision-making of team members. Referencing these as a first step should create a lot of internal efficiencies in researching accounts. |
 | 1:1 Account Dashboard | 13. Consider AE-ranked accounts. | **For accounts not in AWA:** <br> This report visualises accounts as per the ranking that the sales team manually gave them. They should be reviewed after the team member has reviewed intent-based tools. | The Sales team does not have access to the same data as us so their manual research can be used a good fallback report to cross-reference against the reports in the previous steps. |
 | 1:1 Account Dashboard | 14 and 15. Review individuals from not actively worked accounts | **For accounts not in AWA:** <br> These reports show individuals from non-actively worked accounts that either have been part of a marketing campaign, or show strong intent signals. | These individuals should be approcah as an indication that the account as a whole should be investigated for outbounding. |
-| 1:1 Account Dashboard | 16. Review individuals in flight. | **For accounts not in AWA:** <br> This report shows a breakdown of prospects currently on a Groove Flow. Should be reviewed for any further actions to be taken. | Consider whether adding more individuals to a flow for a particular account might make sense, or whether the individuals from the top prospect accounts should be getting additional outreach outside of the flow steps. |
+| 1:1 Account Dashboard | 16. Review individuals in flight. | **For accounts not in AWA:** <br> This report shows a breakdown of prospects currently on a Outreach Sequence. Should be reviewed for any further actions to be taken. | Consider whether adding more individuals to a sequence for a particular account might make sense, or whether the individuals from the top prospect accounts should be getting additional outreach outside of the sequence steps. |
 | 1:1 Account Dashboard | 17. Consider past Actively Worked Accounts. | **For accounts not in AWA:** <br> As a final check, this report should accounts that were previously outbounded for the territory, do any of them make sense in terms of re-engagement? | Outbound efforts typically take a long time to convert an account, and reviewing new intent data is a great practice to maintaining a good re-engagememt pipeline. |
 | Tableau Dashboard | Inbound Interest Dashboard | This dashboard is an intuitive way for BDRs to manually screen their database. It should be used as a complementary resource to the account-level dashboards above. | While the account-level dashboards are pre-made, and there to guide the thinking of team members in terms of account research, this Tableau dashboard allows a team member more flexibility into sorting through the database. They can use the filters to replicate the permutations of the account level reports in any way that they please. |
 | Tableau Self-Dashboard | Self-Managed Instances Dashboard | This dashboard allows BDRs to track and manage instances that are self-deployed by prospects or clients. | It helps BDRs understand how self-managed instances are performing and identify any potential opportunities to convert them into fully managed accounts or upsell additional services. |
 | Tableau Self-Dashboard | Self-Managed Instances Dashboard | This dashboard allows BDRs to track and manage instances that are self-deployed by prospects or clients. | It helps BDRs understand how self-managed instances are performing and identify any potential opportunities to convert them into fully managed accounts or upsell additional services. |
 | Prospect 360 | Prospect 360 Dashboard | [This dashboard](https://internal.gitlab.com/handbook/enterprise-data/data-governance/data-catalog/customer-intelligence/#prospect-360) consolidates data from key systems like Salesforce, 6Sense, Qualified, and Marketo, providing BDRs and SDRs with a starting point for account-level prospecting. It can short-listed to identify accounts that| By offering a holistic view of account activities, including engagement history and lead/contact interactions, it helps teams identify and prioritize high-potential accounts for conversion. Watch the [Enablement Video (accessible through GitLab Unfiltered Account)](https://www.youtube.com/watch?v=iYnSiISeXYQ) for a comprehensive overview. |
+
+#### Pipeline Dashboard Coaching Guidance
+
+The table below can help with structuring how you perceive and action the Pipeline Dashboard components. These connect to the KPI page and Our Three Pillars outlined in this handbook page.
+
+| Dashboard | Component | Expectation/Action | Coaching Opportunity |
+|-----------|-----------|-------------------|---------------------|
+| Pipeline Dashboard | 1. Total Activities This Week | Team members should be achieving a minimum of 50 omni-channel activities per day (250 per week). This includes calls, personalized emails, LinkedIn messages, and InMails. Activities should be logged in SFDC and tracked through Outreach. | Consistent daily activity is the foundation of pipeline generation. When clicking into this report, managers can identify team members who may need coaching on time management, activity prioritization, or tool usage. Low activity often correlates with low conversion rates and missed quota. |
+| Pipeline Dashboard | 2. Leads Sequenced This Week |Team members should be continuously adding leads to sequences to maintain pipeline flow. Over 70% of inbound leads should be enrolled in High Touch Sequences. BDRs should be adding 5-10 prospects per actively working account. | Adding leads to sequences demonstrates proactive pipeline building. Low sequencing numbers may indicate the team member is spending too much time on manual one-off outreach rather than leveraging automation, or may suggest hesitation in engaging prospects. This is an early indicator of future pipeline problems. |
+| Pipeline Dashboard | 3. Calls Per Outcome This Week | Team members should be making a minimum of 200 calls per week during Golden Call hours. Calls should result in measurable outcomes (connected, voicemail, no answer, etc.) that are logged in SFDC. | Call volume and outcomes reveal both activity discipline and call quality. High connected rates with low conversion suggest a messaging or qualification issue. Low connected rates may indicate poor timing or contact data quality. This report helps diagnose where coaching is needed in the calling process. |
+| Pipeline Dashboard | 4. Unworked New Lead MQLs | This report should be empty or near-empty at all times. Net new MQLs must be actioned within 2 work hours. Any leads showing in this report represent missed SLA and require immediate attention. Team members should check this report multiple times daily. | This is a critical SLA metric. Leads appearing here indicate a breakdown in the inbound process. Common causes include: taking on too many leads, poor time management, or being unaware of new assignments. Consistent violations require immediate intervention as inbound response time directly impacts conversion rates. |
+| Pipeline Dashboard | 5. Unworked New Contact MQLs | Similar to lead MQLs, contact MQLs must be actioned within 2 work hours. This report should be cleared multiple times per day. Any contacts showing here represent SLA violations and lost revenue opportunity. | Contact MQLs often come from existing accounts and may represent expansion opportunities. Delayed response is particularly damaging as these prospects are often actively evaluating. Team members may need coaching on prioritizing contacts vs. leads, or managing dual queues. |
+| Pipeline Dashboard | 6. Leads In-Flight With Past Due Tasks | No more than 10% of tasks should be pending per day. 90% of tasks must be properly completed, not skipped. Sequence steps should be actioned on the same day they are due. This report should be reviewed daily and cleared. | Past due tasks indicate poor pipeline hygiene and lack of follow-through. When tasks pile up, prospects fall through cracks and conversion rates suffer. This often stems from over-committing on manual tasks rather than using sequences, or poor daily planning. Chronic issues here suggest time management coaching is needed. |
+| Pipeline Dashboard | 7. Overdue UserGems Tracked Leads | UserGems leads should be reviewed and actioned within 48 hours of creation. These are warm leads from job changes and represent high-value opportunities. Standard RoE applies - route to BDR if criteria met, otherwise to SDR. | UserGems leads have a limited window of effectiveness. The longer they sit, the more likely competitors reach them first. Team members may need coaching on recognizing the value of these leads, understanding the UserGems workflow, or prioritizing warm leads over cold outbound. |
+| Pipeline Dashboard | 8. Qualifying Leads Without Next Steps | Every lead in Qualifying status must have either: an active follow-up sequence, an active task, or a future meeting scheduled. This report should be empty or reviewed weekly to ensure all qualifying leads have documented next steps. | Leads in qualifying status represent active opportunities. Leaving them without next steps is leaving money on the table. This suggests either poor qualification (leads that shouldn't be in qualifying), or lack of discipline in scheduling follow-ups. Review with team member why these leads are stalled. |
+| Pipeline Dashboard | 9. Qualifying Contacts Without Next Steps | Same as qualifying leads - every contact in Qualifying must have an active sequence, task, or scheduled meeting. These should be reviewed and cleared weekly to maintain pipeline momentum. | Contacts without next steps often indicate qualification conversations that ended ambiguously. Team members may need coaching on setting clear next steps during discovery calls, using up-front contracts, or being more direct about scheduling follow-ups before ending conversations. |
+| Pipeline Dashboard | 10. Lead SLAs | This report tracks individual compliance with the 2-hour MQL SLA and 8-hour inbound response SLA. Team members should be at 90%+ SLA compliance. Any consistent "Not Met" indicators require coaching and process review. | SLA compliance is non-negotiable and directly impacts company revenue. Low compliance may indicate workload issues, routing problems, notification failures, or time management gaps. Managers should investigate root causes rather than just demanding faster response. |
+| Pipeline Dashboard | 11. Contact SLAs | Same SLA requirements as leads (2 hours for net new, 8 hours for responses). Track individual compliance and address any patterns of missed SLAs immediately. This is a key performance indicator tied to Our Three Pillars. | Contact SLA violations are particularly costly as contacts often come from existing accounts with higher close rates. Team members consistently missing contact SLAs may need coaching on managing their contact queue separately from leads, or understanding the strategic value of contacts. |
+| Pipeline Dashboard | 12. Opportunities In Stage 0 More Than 7 Days | Opportunities should not remain in Stage 0 for more than 7 days. AEs are expected to move opps to Stage 1 within 48 hours of IQM. Opportunities showing here require chatter to AE and manager to understand the delay and drive movement. | Stage 0 opportunities sitting too long indicate either: poor qualification leading to AE hesitation, scheduling delays, or AE pipeline management issues. SDRs/BDRs should be proactive in following up with AEs and attending IQMs to ensure smooth handoffs. This metric affects SAO credit timing. |
+| Pipeline Dashboard | 13. Stage 1 Opportunities Without Activity In The Last 7 Days | While SDRs/BDRs don't own Stage 1+ opps, this report helps track if opportunities they sourced are being actively worked. Use this to inform conversations with AEs about opportunity status and potential support needed. | Stale Stage 1 opps may indicate the SDR/BDR's qualification wasn't strong enough, or the AE needs help re-engaging. This is an opportunity for the SDR/BDR to offer support, provide additional context, or introduce new contacts at the account. It also informs future qualification improvement. |
+| Pipeline Dashboard | 14. Stage 2 Opportunities Without Activity In The Last 7 Days | Similar to Stage 1, this helps SDRs/BDRs understand the health of opportunities they sourced. No direct action required, but can inform account strategy discussions with AEs. | Stage 2 opportunities going dark may present opportunities for SDR/BDR to support by finding additional stakeholders, providing competitive intelligence, or helping with multi-threading. This reinforces the partnership between SDR/BDR and AE teams. |
+| Pipeline Dashboard | 15. [SDR] Opps Per Volume Of Contacts | This report tracks multi-threading effectiveness. Quality opportunities should have multiple contacts attached. Opportunities with only one contact are at higher risk. Team members should aim to add 2-3 relevant contacts per opportunity. | Single-threaded opportunities have lower close rates and higher risk. Team members may need coaching on identifying and engaging multiple stakeholders during qualification, using org charts, or leveraging tools like ZoomInfo to find additional decision-makers. This directly impacts Stage 3+ conversion rates. |
 
 #### General Sales Development Leadership Resources
 
@@ -1379,7 +1355,7 @@ Example:
 
 - **Type**
   - Enablement - (Mandatory, Optional)
-  - Operations -  (Process Change, Tools, Flows, Reports, System Changes/System Updates )
+  - Operations -  (Process Change, Tools, sequence, Reports, System Changes/System Updates )
   - New Event/Initiative/Resource
   - Survey
   - Org Wide Announcement
@@ -1397,9 +1373,9 @@ Example:
 - **Example Sales_Dev_fyi channel post titles**
   - `[All of Sales Development] | [Enablement - Mandatory] | [🚨 Action Required]`
 
-  - `[All BDRs] | [Operations - Groove Flow Process Cleanup] | [🧠 Need to Know ]`
+  - `[All BDRs] | [Operations - Sequence Process Cleanup] | [🧠 Need to Know ]`
 
-  - `[EMEA Enterprise Land] | [Operations - New Groove Event Flows] | [🚨 Action Required ]`
+  - `[EMEA Enterprise Land] | [Operations - New Outreach Event Sequences] | [🚨 Action Required ]`
 
   - `[All of Sales Development] | [Survey - People Group Survey Reminder] | [📊 Feedback Requested ]`
 
@@ -1409,7 +1385,11 @@ Our FM/BDR collaboration process is a method that we follow in the spirit of max
 
 As a BDR Director you will be tagged first in this issue as the primary DRI, while as a BDR Manager you will be involved in this issue on a case-by-case basis by your regional Director. All next steps of this process are clearly mentioned in the template for the issue so please follow each step in turn. The Sales Dev Operations team is also tagged and will be there to monitor progress and offer help if requested.
 
-### Status Related 6Sense Reports
+### Prospecting Reports
+
+The below are a selection of reports and initiatives that can be used for your prospecting efforts.
+
+#### Status Related 6Sense Reports
 
 On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segments/manage), you'll find the templates for the main three categories of accounts that we have. These templates are meant to be cloned and edited for your teams as per the guidelines below and will assist with coaching on 1:1s and team calls, as well as driving more predictable pipeline building.
 
@@ -1421,11 +1401,31 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This report will highlight the best ICP accounts on our existing database, that are not actively being pursued by your team.
 
-**[Greenfield Accounts not in Actively Workin](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
+**[Greenfield Accounts not in Actively Working](https://gitlab.abm.6sense.com/segments/segment/495295/accounts/?mode=edit&segment_type=6sense_network)**
 
 - This report will highlight the best ICP accounts that are NOt currently on our existing database. Please note that due to the complexity of our sales territories, there may be edits required on filter #8 (Address). There are multiple variants for City, Country or Region that can be used to accurately display each team's territory. Please feel free to reach out to the Ops team to help you determine these and generate the best reports possible.
 
-### Sales Dev Territory and Role Reports
+#### Short Sales Cycle Accounts
+
+These reports connect to the [initiative outlined here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1411), which focused on accounts that are more likely to have shorter sales cycles and thus convert to SAO quicker.
+
+**[6Sense Short Sales Cycle Accounts](https://gitlab.abm.6sense.com/segments/segment/2226154/accounts)** <br>
+**[SFDC Short Sales Cycles Accounts](https://gitlab.my.salesforce.com/00OPL00000J9kru)** <br>
+
+#### Churn and Expand Opportunity Reports
+
+These reports connect to the initiative outlined [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/work_items/1583) and aim to identify either accounts that have the danger to churn in their next renewal, or accounts with propensity to expand on their next renewal.
+
+When using these templates:
+
+- Please clone the templates, and change the `Account Demographics: Territory` field to the territory you work with.
+- Use the account health metrics and Propensity To Churn metrics to sort through results. You can find some [further guidance on these data-points here.](https://docs.google.com/presentation/d/184RA89u_vYuSy6xuH9kkiWZUNIjH6BWSOVWfODq_LOc/edit?slide=id.g2f4dd7e9716_0_0#slide=id.g2f4dd7e9716_0_0)
+- Use the `BDR Account Strategy` field values for `Growth - Upgrade` or `Risk Of Churn` to denote what accounts you're targetting.  
+
+**[Expand Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heJp)** <br>
+**[Churn Prospect Accounts](https://gitlab.my.salesforce.com/00OQq000003heGb)**
+
+#### Sales Dev Territory and Role Reports
 
 **[Sales Dev by Salesforce Profile and Role -](https://gitlab.my.salesforce.com/00O8X000008gonx)**
 
@@ -1437,7 +1437,7 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 - This allows you to see what members/roles are associated with each territory. When you need a change in BDR assignment to a territory, please sharethe territory name with Sales Dev Ops, not the name of the account. Search for the account owner name and tell Sales Dev Ops which territory/territories require that BDR to be assigned.
 
-### New Account AE Reports
+#### New Account AE Reports
 
 - Use [this report](https://gitlab.my.salesforce.com/00O8X000008gmAA) to figure out the territory name for the account you are working. Use command F to find the zip/state/country and figure out correct territory name.
 - Then use [this report](https://gitlab.my.salesforce.com/00O8X000008glPn) by plugging in the territory name to figure out who the correct AE is
@@ -1489,7 +1489,7 @@ A organizational change issue is opened the day of the transition date by the Pe
 If an SDR will be out for a prolonged period of time, please follow the proper processes and complete the SDR leave checklist.
 
 - [Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
-- [Emergency Situations](/handbook/people-group/paid-time-off/#communicating-time-off-for-emergency-situations)
+- [Emergency Situations](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [Unpaid leave](/handbook/people-policies/leave-of-absence/us/#which-leave-is-right-for-me)
 
 #### Manager Sales Development Leave Checklist
@@ -1575,7 +1575,7 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 - **Customers**
   - Do Not Work If:
     - A lead/contact is route to you, pass to SMB Team
-    - If there is a need for a renewal, convert to a contact and create a renewal case 
+    - If there is a need for a renewal, convert to a contact and create a renewal case
 - **Prospects**
   - SDR is free to work SMB Prospects
 
@@ -1584,30 +1584,30 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 - **Customers**
   - Do Not Work If:
     - A lead/contact is routed to you, pass to:
-      - BDR assigned if Actively Working 
+      - BDR assigned if Actively Working
       - AE Account Owner if not Actively Working
       - Base BDR if Base territory (AWA or Not)
-      - If the account type is partner pass it to the Account Owner 
-      
+      - If the account type is partner pass it to the Account Owner
+
 - **Prospects**
-  - Can Work If: 
-    - Not an Actively Working Account 
-    - No open Opps 
+  - Can Work If:
+    - Not an Actively Working Account
+    - No open Opps
     - Is not a part of a Base Territory
 
 **2. Large/Enterprise (2.5K+)**
 
 - **Customers**
   - Do Not Work If:
-    - If Actively Working 
+    - If Actively Working
     - If part of a Base Territory  
     - If in an Open Opportunity
       - Pass lead/contact to BDR Assigned if AWA
   - If you work a customer align with the AE before reaching out
-    
+
 - **Prospects**
-  - Can Work If: 
-    - Not an Actively Working Account 
+  - Can Work If:
+    - Not an Actively Working Account
     - Is not a part of a Base Territory
 
 ### Standard BDR Rules Of Engagement (RoE)
@@ -1647,7 +1647,7 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
     **Yes:** It is worked by the BDR Assigned <br>
     **No:** It is worked by the SDR Team.
 
-    **Next Steps:** SDR chatters the BDR Assigned and lets them know you didn't find activity and will go ahead and Flow the lead. FYI's the BDR Manager. BDR Manager will work with the BDR to put the account into the correct BDR Prospecting status. If a BDR is able to relay information that was not picked up in the SDR's research, the SDR should end the Flow if the prospect hasn't engaged and change lead ownership to BDR so the BDR can reach out. If the SDR has engaged with the prospect, there will need to be a coordinated handoff worked out between SDR and BDR. Note: Only activity logged in SFDC will be recognized as activity.
+    **Next Steps:** SDR chatters the BDR Assigned and lets them know you didn't find activity and will go ahead and sequencethe lead. FYI's the BDR Manager. BDR Manager will work with the BDR to put the account into the correct BDR Prospecting status. If a BDR is able to relay information that was not picked up in the SDR's research, the SDR should end the sequence if the prospect hasn't engaged and change lead ownership to BDR so the BDR can reach out. If the SDR has engaged with the prospect, there will need to be a coordinated handoff worked out between SDR and BDR. Note: Only activity logged in SFDC will be recognized as activity.
 
 7. Is the Account in "Queued" Status?
 
@@ -1689,7 +1689,7 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 
     **Yes:** If it's an SMB lead it's worked by the inbound team, if it's a MM/ENTG lead it's passed to the BDR associated with the territory regardless of the rest of the RoE. BDR is expected to follow the outbound actively worked account process as per usual.
 
-If the related SDR relays information that was not picked up in the new SDR's research, the new SDR should end any active Groove Flow if the prospect hasn't engaged and change lead ownership to the team member who has been engaged so they can reach out. If the new SDR has engaged with the prospect, there will need to be a coordinated handoff worked out between the new SDR and the related SDR. Note: Only activity logged in SFDC will be recognized as activity.
+If the related SDR relays information that was not picked up in the new SDR's research, the new SDR should end any active Outreach Sequence if the prospect hasn't engaged and change lead ownership to the team member who has been engaged so they can reach out. If the new SDR has engaged with the prospect, there will need to be a coordinated handoff worked out between the new SDR and the related SDR. Note: Only activity logged in SFDC will be recognized as activity.
 
 #### Routing Workflow Chart
 
@@ -1699,8 +1699,8 @@ If the related SDR relays information that was not picked up in the new SDR's re
 
 #### General Sales Dev Trouble-shooting
 
-**Q:** I can't see certain Groove collections!: <Br>
-**A:** You potentially were added to the incorrect Sales Dev Team in Groove. Please reach out to Sales Dev Operations.
+**Q:** I can't see certain Outreach collections!: <Br>
+**A:** You potentially were added to the incorrect Sales Dev Team in Outreach. Please reach out to Sales Dev Operations.
 
 **Q:** My version of Salesforce seems very basic…: <br>
 **A:** Make sure you are using the Sales version of Salesforce. To check, please go to the top right corner of your Salesforce window and click the blue button with the drop down window. From there select "Sales".
@@ -1748,16 +1748,16 @@ The Operations team and/or Director will review the information and decide wheth
 **A:** Yes, if they email, reply via LI, or call the BDR directly, the BDR will need to check that the lead is in queue ownership. If so, they must move the account back to "Actively Working", so that the lead can be put into their ownership.
 
 **Q:** Why are my leads being reassigned to Inquiry Queue? <br>
-**A:** Marketing Operations has a daily scheduled clean at 10:30 PM EST/EDT that update Status = Inquiry to Inquiry Queue. To prevent the reassignment, you'll want to update the leads from Inquiry to Accepted or add to an Groove Flow.
+**A:** Marketing Operations has a daily scheduled clean at 10:30 PM EST/EDT that update Status = Inquiry to Inquiry Queue. To prevent the reassignment, you'll want to update the leads from Inquiry to Accepted or add to an Outreach Sequence.
 
 **Q:** What should BDRs do when a prospect or contact responds with a complince related question or objects to being contacted? <br>
 **A:** Immediately reach out to the Privacy Team via #privacy-team-help and forward any email from the contact to dpo@gitlab.com.
 
 **Q:** How do I know if a lead is associated to a Partner Account and is being worked by a Partner?
-**A:** Partner leads will not be asigned to BDRs or SDRs as they will be assigned to the Partner Queue. To tell whether a lead is associated to a Partner Account, check their `Vartopia Partner Account` - if it's empty, you are may proceed with outreach.
+**A:** Partner leads will not be asigned to BDRs or SDRs as they will be assigned to the Partner Queue. To tell whether a lead is associated to a Partner Account, check their `Impartner Partner Account` - if it's empty, you are may proceed with outreach.
 
 **Q:** When a partner lead is assigned to Partner, when and how can we recall the lead?
-**A:** Partner lead will be recalled after a certain period of time if they are not accepted by Partners for joint marketing campaigns. They will be initially be recalled with a Recycle status, once they become MQL, they will be assigned to BDRs or SDRs. For more information on this process, see the [Vartopia handbook page](/handbook/marketing/marketing-operations/vartopia/#partner-recall).
+**A:** Partner lead will be recalled after a certain period of time if they are not accepted by Partners for joint marketing campaigns. They will be initially be recalled with a Recycle status, once they become MQL, they will be assigned to BDRs or SDRs. For more information on this process, see the [Impartner Handbook Page](/handbook/marketing/marketing-operations/impartner/#partner-recall).
 
 #### Announcement Common Questions
 
@@ -1800,9 +1800,9 @@ Announcement Channels
 | Ramping 2 | - Timeframe: Month 2 - Parameters: SDR is on 50% quota, leads are set at 100% in Traction, Qualified is off |
 | Ramping 3 | - Timeframe: Month 3 - Parameters: SDR is on 75% quota, leads are set at 100% in Traction, SDR is added to Qualified |
 | Expert    | - Timeframe: Months 4+ - Parameters: SDR is on full quota, leads are set at 100% in Traction, Qualified is on |
-| | - SDR is now able to create their own Groove Flows pending approval.               |
+| | - BDR is now able to create their own Outreach Sequences pending approval.               |
 
-- Managers can update MQL round robin pools in traction. PLease watch these videos on [managing your teams and mql round robin in traction](https://www.youtube.com/watch?v=45uJCxoiP1s) and [updating a reps availibility in traction](https://www.youtube.com/watch?v=TvuKYotFI-Q) 
+- Managers can update MQL round robin pools in traction. PLease watch these videos on [managing your teams and mql round robin in traction](https://www.youtube.com/watch?v=45uJCxoiP1s) and [updating a reps availibility in traction](https://www.youtube.com/watch?v=TvuKYotFI-Q)
 
 #### Sales Development Credit Matrix
 
@@ -1917,8 +1917,7 @@ Once the team member is informed, expectations will be:
 - Month 2: 75-90% attainment + adherence to [Our Three Pillars](/handbook/marketing/sales-development/#our-three-pillars)
 - Month 3 and beyond: 100% attainment + adherence to [Our Three Pillars](/handbook/marketing/sales-development/#our-three-pillars)
 
-Should the team member fall short of the targets above, a formal warning will be issued.
-After the formal warning is issued if the team member falls short of targets again, additional disciplinary action could be taken up to and including termination.
+Should the team member fall short of the targets above additional coaching and support will be provided, should they continue to fall short despite this, a formal warning may be issued. As part of a formal process the company would continue to support the team member to be successful through additional coaching and/or training. If the team member continues to fall short  of targets, additional disciplinary action could be taken up to and including termination.
 
 #### Stage 3 Net ARR
 
@@ -1943,10 +1942,10 @@ After a  formal warning is issued if the team member falls short of targets agai
 | 1. Uphold Daily Activity Metrics   | - Adhere to the two hour MQL SLA                                                                                                                               |
 |                                    | - Complete a minimum of 50 omni-channel activities per day (calls should total 200 per week, made during `Golden Call` hours and LinkedIn/email messages to be personalised)                                                                                          |
 |                                    | - Maintain an minimum of 2 discovery meetings weekly                                                                                       |
-|                                    | - Work lead records within Salesforce by leveraging relevant Flows tags in Groove.                                                                                            |
-|                                    | - Use Business Intelligence platforms like ZoomInfo or LinkedIn to verify the validity of inbound lead datapoints. Take appropriate actions to clean up and assure accuracy and consistency of SFDC/Groove data.                              |
+|                                    | - Work lead records within Salesforce by leveraging relevant sequence tags in Outreach.                                                                                            |
+|                                    | - Use Business Intelligence platforms like ZoomInfo or LinkedIn to verify the validity of inbound lead datapoints. Take appropriate actions to clean up and assure accuracy and consistency of SFDC/Outreach data.                              |
 |                                    | - Maintain SFDC data integrity by following the outbound workflow in researching and prospecting accounts.                                                                             |
-|                                    | - Flow steps to be actioned within the same day of them being due. Move steps to a further date only because of national holidays affecting outreach (i.e., Christmas day).      |
+|                                    | - Sequence steps to be actioned within the same day of them being due. Move steps to a further date only because of national holidays affecting outreach (i.e., Christmas day).      |
 |                                    | - Maintain cross-functional relationships in terms of outbound account planning. Attend each initial qualifying meeting (IQM) with the AE/SAE you work with. Document accurate up-to-date notes in SFDC. |
 | 2. Displaying Business and Sales Acumen | - Display business acumen and sales skills in personalizing inbound/outbound leads, following our CoM email writing principles.                                                          |
 |                                           | - Display business acumen and sales skills in preparing for cold-calls, following our CoM cold-calling principles.                                                                    |
@@ -1962,7 +1961,7 @@ The below apply for all inbound-related leads for both the SDR and BDR teams. Pl
 | Metric                      | Description                                                            |
 |-----------------------------|------------------------------------------------------------------------|
 | Response Time for leads            | - Net New MQLs: 2 work hours <br> - Inbound Responses: 8 work hours |
-| Low vs High Touch Groove Flow Usage    | - Over 70% of inbound leads enrolled to High Touch Flows.        |
+| Low vs High Touch Outreach Sequence Usage    | - Over 70% of inbound leads enrolled to High Touch Sequences.        |
 | Inbound tasks past due per day        | - No more than 10% of tasks pending per day. <br> - 90% of tasks to be properly completed, not skipped. <br>                       |
 | Two way conversations           | - 50 per week.        |
 
@@ -1974,14 +1973,14 @@ In addition to the above, BDR team members are expected to:
 |-----------------------------|------------------------------------------------------------------------|
 | Volume of Actively Working Accounts per Quarter               | **- Enterprise:** <br> - 75 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 25 6QAd accounts per Quarter, per BDR. <br> **- Mid-Market:** <br> - 125 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 25 6QA'd accounts per Quarter, per BDR.  |
 | Research Quality            | >80% usage of Intent tools on AWA'd accounts, with high propensity to purchase indicators showed. |
-| Volume of Prospects per Account | 5-10 prospects added to Groove Flow per account, whose titles and personas match our ICPs. |
+| Volume of Prospects per Account | 5-10 prospects added to Outreach Sequence per account, whose titles and personas match our ICPs. |
 | 6QA Account Review | All automatically 6QA'd accounts to be reviewed, and either accepted or rejected, within 48 hours. |
 
 ### PTO and Flexible Working
 
 #### Sales Development Organization Time Off
 
-In accordance with the [Time Off Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
+In accordance with the [Time Off Policy](/handbook/people-group/time-off-and-absence/time-off-types/), you need give your manager a heads up early of your intended time off so that they can help arrange cover for your tasks, if necessary.
 
 We want to help our team members being able to fully unplug from work during their PTO, while not having to worry about their workload or target attainment. Based on this, we have created this PTO Territory Planning Issue that you can use to strategize your work and be aligned to the GitLab value of being a [Manager of One.](/handbook/leadership/#managers-of-one)
 
@@ -1994,7 +1993,7 @@ At GitLab we have flexible working hours. This means that you can organize your 
 With a prospect-facing role in Sales Development, do keep in mind when you are calling and emailing prospects:
 
 - The best times to call are early and late in the business day, so these may be best blocked for this activity.
-- Groove allows you to schedule emails at set times. For outbound prospecting, the most effective emails are those that come in the early morning and early evening, so you can take advantage of this feature. On the other hand, inbound MQL's must be handled regularly throughout your day as they come in.
+- Outreach allows you to schedule emails at set times. For outbound prospecting, the most effective emails are those that come in the early morning and early evening, so you can take advantage of this feature. On the other hand, inbound MQL's must be handled regularly throughout your day as they come in.
 - Lunchtimes are good for outreach as most prospects have meeting blocks for three hours in the morning and then two hours mid-afternoon.
 - The above blocks you can use for account research and planning, customer meetings, or meetings with your sales reps, manager, peers, and teams.
 - Although you are not expected to start work and end work at the same time every day, please do keep in mind the normal business hours of your prospects, and make sure to schedule your own working hours to ensure you maximize opportunities.

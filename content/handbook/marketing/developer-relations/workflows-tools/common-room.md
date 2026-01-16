@@ -98,11 +98,11 @@ which runs via a scheduled pipeline to injest data.
 
 ### Identifying Opportunities for Open Source Program
 
-**DRI**: [Bryan Behrenshausen](https://gitlab.com/bbehr)
+**DRI**: [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/)
 
 **Description**:
 
-* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/community-programs/open-source-program/).
+* Monitor potential organizations for the [Open Source program](/handbook/marketing/developer-relations/strategy-programs/open-source-program/).
 * Review the activities, trending keywords, and sentiment of existing partners (via segment) to identify potential collaborations.
 
 **KPI**:
@@ -112,24 +112,6 @@ which runs via a scheduled pipeline to injest data.
 **Outcome**:
 
 * Identify potential members and activities for the OSS program.
-* Increase the number and quality of collaborations by proactively identifying opportunities.
-
-### Identifying Opportunities for the Startups Expansion Program
-
-**DRI**: [Alex Karsten](https://gitlab.com/akarsten1)
-
-**Description**:
-
-* Monitor potential organizations for the [Startups program](/handbook/marketing/developer-relations/community-programs/startups-program/).
-* Review the activities, trending keywords, and sentiment of existing partners in Community Programs to identify potential collaborations.
-
-**KPI**:
-
-* Percentage of active participation from existing partner organizations.
-
-**Outcome**:
-
-* Identify potential members and activities based on their activity.
 * Increase the number and quality of collaborations by proactively identifying opportunities.
 
 ### New Member Onboarding (Discord)

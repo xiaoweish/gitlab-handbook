@@ -142,13 +142,13 @@ test linearsearch:
       stage: test
       script:
         - node_modules/.bin/jest --ci --testResultsProcessor=jest-junit binarysearch.test.js
-      <<: [*artifactdef, *cachedef]
+      <<: [ *artifactdef, *cachedef ]
 
     test linearsearch:
       stage: test
       script:
         - node_modules/.bin/jest --ci --testResultsProcessor=jest-junit linearsearch.test.js
-      <<: [*artifactdef, *cachedef]
+      <<: [ *artifactdef, *cachedef ]
     ```
 
     > This change not only reduces the total number of lines of code, but also makes it so if the artifact changes, you only need to change it in one place, rather than multiple locations.
@@ -165,4 +165,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

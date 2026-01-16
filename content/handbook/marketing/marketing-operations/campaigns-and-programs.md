@@ -9,9 +9,11 @@ Campaigns are used to track efforts of marketing tactics - field events, webcast
 
 Marketing Ops partners with the Field Marketing and Corporate Events teams to provide Marketo program set-up and configuration, providing these teams with an internal partner to provide advise on the best technical set-up to reach their goals and streamlining more complex program requirements. Visit the [Marketo Program/Campaign Support page](/handbook/marketing/marketing-operations/campaign-operations/) for additional details.
 
+In the tables below, "Valid for List Import" indicates if this particular status can be used in a [self-service list import](/handbook/marketing/marketing-operations/automated-list-import/). In very rare cases, there are special considerations for an event that require a consultation with MOps and those are flagged in the table.
+
 ### Campaign Cost Tracking
 
-For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/#how-marketing-tracks-campaign-expenses).
+For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/marketing-team-processes/#how-marketing-tracks-campaign-expenses).
 
 ### Campaign Type & Progression Status
 
@@ -29,22 +31,22 @@ For list loads greater than 5,000 `attendees`, Mktgops will need to confer with 
 
 **Bizible:** This is tracked as an _offline_ channel, because we do not host a registration page, and receive a list of booth visitors post-event. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Waitlisted| Holding state if registration is full will be moved to Registered if space opens| |
-| Registered | Registered for event||
-| No Show | Registered but no verification of attendance, presumed no show | |
-| Meeting Requested | Meeting set to occur at conference |  |
-| Meeting No Show | Scheduled meeting at conference was cancelled or not attended |  |
-| Meeting Attended | Scheduled meeting at conference was attended | Yes |
-| Attended| Attended the event| Yes |
-| Visited Booth | Stopped by booth for any reason | Yes |
-| Follow Up Requested | Requested to be followed up with by sales post event | Yes |
-| Attended On-Demand | Watched/consumed conference materials post-event on-demand | Yes|
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Waitlisted| Holding state if registration is full will be moved to Registered if space opens| | No |
+| Registered | Registered for event|| No (ask MOps for special conditions) |
+| No Show | Registered but no verification of attendance, presumed no show | | Yes |
+| Meeting Requested | Meeting set to occur at conference |  | No (ask MOps for special conditions) |
+| Meeting No Show | Scheduled meeting at conference was cancelled or not attended |  | Yes |
+| Meeting Attended | Scheduled meeting at conference was attended | Yes | Yes |
+| Attended| Attended the event, did not engage at booth OR attended expo floor speaking session | Yes | Yes |
+| Visited Booth | Stopped by booth for any reason (most common conference status) | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with by sales post event | Yes | Yes |
+| Attended On-Demand | Watched/consumed conference materials post-event on-demand | Yes| Yes |
 
 #### Content Syndication
 
@@ -52,10 +54,10 @@ White Paper or other content offer that is hosted by a third party.
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Downloaded | Downloaded content | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Downloaded | Downloaded content | Yes | Yes |
 
 #### Direct Mail
 
@@ -99,16 +101,16 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for the event |  |
-| Cancelled | Registered, but cancelled ahead of the event | |
-| No Show | Registered, but did not attend the event |  |
-| Attended | Attended the Event | Yes |
-| Follow Up Requested | Requested follow up during the event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Registered | Registered for the event |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event | | No |
+| No Show | Registered, but did not attend the event |  | Yes |
+| Attended | Attended the Event | Yes | Yes |
+| Follow Up Requested | Requested follow up during the event | Yes | Yes |
 
 #### Gated Content
 
@@ -146,19 +148,19 @@ Any type of inbound request that requires follow up.
 
 #### Live Event
 
-This event type functions similarly to `Owned Event` with the caveat it is only used with the in-person event platform, Accelevents. It will include more statuses as Accelevents grows its product. This is an event that we have created, own registration and arrange speaker/venue (example: GitLab Commit or Meetups). Also considered in this grouping would be 3rd party auxiliary events that are added on to a conference sponsorship (i.e a happy hour or VIP dinner at a conference). 
+This event type functions similarly to `Owned Event` with the caveat it is only used with the in-person event platform, Accelevents. It will include more statuses as Accelevents grows its product. This is an event that we have created, own registration and arrange speaker/venue (example: GitLab Commit or Meetups). Also considered in this grouping would be 3rd party auxiliary events that are added on to a conference sponsorship (i.e a happy hour or VIP dinner at a conference).
 
 **Bizible:** This is tracked as an _online_ and as an _offline_ channel because we manage the registration process through our website. Whenever someone registers, a TP will be created based on that online activity while another  TP is added based on the campaign sync rules, for the campaign members with success statuses.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for event |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended event live| Yes |
-| Canceled| Individual canceled their registration pre-event| |
-| Refunded | Individual was refunded their event related payment pre-event| | 
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  | No |
+| Registered | Registered for event |  | No |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended event live | Yes | Yes |
+| Canceled| Individual canceled their registration pre-event| | No |
+| Refunded | Individual was refunded their event related payment pre-event| |  No |
 
 #### Operational
 
@@ -166,12 +168,12 @@ This is used for non-traditional list uploads in which we are looking to a) avoi
 
 **Bizible:** This is tracked as an _online_ channel because we participated in an event, where applicable.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Registered | Registered (presumably did not attend) |  |
-| Attended | Attended live event |  Yes |
-| Attended Virtually | Attended an event virtually. Attendance can be live or post-event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | MOps only |
+| Registered | Registered (presumably did not attend) |  | MOps only |
+| Attended | Attended live event |  Yes | MOps only |
+| Attended Virtually | Attended an event virtually. Attendance can be live or post-event | Yes | MOps only |
 
 #### Owned Event
 
@@ -181,21 +183,22 @@ This is an event that we have created, own registration and arrange speaker/venu
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Subscribed to Updates | Subcribed to GitLab event updates via form fill |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Declined Invitation | Event nvitation declined by recipient | |
-| Waitlisted | Holding state if registration is full will be moved to `Registered` if space opens |  |
-| Registered | Registered for event |  |
-| Cancelled | Registered, but cancelled ahead of the event |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended event live| Yes |
-| Attended On-demand| Watched/consumed the presentation materials post-event on-demand| Yes |
-| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list import |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Subscribed to Updates | Subcribed to GitLab event updates via form fill |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Declined Invitation | Event invitation declined by recipient | | No |
+| Waitlisted | Holding state for limited attendance events, moved to `Registered` if space opens, `Declined` if not |  | No |
+| Declined | Status for space not available | | No |
+| Registered | Registered for event |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event |  | No |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended event live| Yes | Yes |
+| Attended On-demand| Watched/consumed the presentation materials post-event on-demand| Yes | Yes |
+| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes | Yes |
 
 #### Paid Social
 
@@ -208,15 +211,15 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 
 #### Partner - MDF
 
-This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#mdf-campaigns).
+This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner---mdf).
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Sales Nominated | status for when leads have been sales nominated for the program |  |
-| Responded | Attended event or campaign |Yes|
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | Yes |
+| Sales Nominated | status for when leads have been sales nominated for the program |  | No |
+| Responded | Attended event or campaign |Yes| Yes |
 
 #### Prospecting
 
@@ -224,12 +227,12 @@ This program type is specific to non-event related list uploads, such as partner
 
 **Bizible:** This is not tracked on Bizible.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Uploaded | Status lead is normally transitioned to upon successful upload |  |
-| Do Not Use (Responded) | Not to be used. Included because Marketo requires a `success` step  | Yes  |
-| Member | Indicative of a special member status for this program type. Meaning of "special" is dependent on use case |  |
+| Member Status | Definition | Success | Valid for list uploads |
+| ------------- | ---------- | ------- | ----- |
+| No Action | default starting position for all records |  | MOps only |
+| Uploaded | Status lead is normally transitioned to upon successful upload |  | MOps only |
+| Do Not Use (Responded) | Not to be used. Included because Marketo requires a `success` step  | Yes  | No |
+| Member | Indicative of a special member status for this program type. Meaning of "special" is dependent on use case |  | MOps only |
 
 #### Speaking Session
 
@@ -237,16 +240,16 @@ This campaign type can be part of a larger Field/Conference/Owned event but we t
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Registered | Registered or indicated attendance at the session |  |
-| No Show | Registered but did not attend event |  |
-| Attended | Attended speaking session event | Yes |
-| Follow Up Requested | Had conversation with speaker or requested to be followed up with by sales post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Registered | Registered or indicated attendance at the session |  | No (ask MOps for special conditions) |
+| No Show | Registered but did not attend event |  | Yes |
+| Attended | Attended speaking session event | Yes | Yes |
+| Follow Up Requested | Had conversation with speaker or requested to be followed up with by sales post event | Yes | Yes |
 
 #### Sponsored Webcast
 
@@ -262,15 +265,15 @@ The Maketo Program membership rule creates a "Registration TP" for all program m
 
 1. **Responded Status TPs**, which are created based on the [AMM Channel/Sub-Channel Rules for Offline Touchpoints](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit?gid=92970564#gid=92970564)(Rule on row 19) for responded status campaign members only. The TP Date for these TPs is the `Member First Associated Date` in the associated SFDC Campaign. Please see below the campaign statuses for the Sponsored Webcasts campaign type:
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Nominated | Used by marketing for invitee tracking | |
-| Registered | Registered for webcast |  |
-| No Show| Registered but did not attend event |  |
-| Attended | Attended event | Yes |
-| Follow Up Requested | Requested to be followed up with from GitLab | Yes |
-| Attended On-demand | Watched/consumed the presentation materials post-event on-demand | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Nominated | Used by marketing for invitee tracking | | No |
+| Registered | Registered for webcast |  | No |
+| No Show| Registered but did not attend event |  | Yes |
+| Attended | Attended event | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with from GitLab | Yes | Yes |
+| Attended On-demand | Watched/consumed the presentation materials post-event on-demand | Yes | Yes |
 
 #### Survey
 
@@ -278,13 +281,13 @@ A survey that we or a 3rd party sends out. Tracks respondents and new leads we r
 
 **Bizible:** This is tracked as an _offline_ Bizible channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| Member | default starting position for all records |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Invited | Was invited, but did not participate in survey |  |
-| Filled-out Survey | Filled out survey | Yes |
-| Follow Up Requested | Filled out survey and requested to be contacted by sales | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| Member | default starting position for all records |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Invited | Was invited, but did not participate in survey |  | Yes |
+| Filled-out Survey | Filled out survey | Yes | Yes |
+| Follow Up Requested | Filled out survey and requested to be contacted by sales | Yes | Yes |
 
 #### Trial
 
@@ -305,13 +308,13 @@ Used for campaigns where a third party vendor is organizing one-to-one meetings 
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Registered | Registered for the event |  |
-| No Show | Registered, but did not attend the event |  |
-| Attended | Attended the Event | Yes |
-| Follow Up Requested | Had conversation with speaker or requested additional details to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------ |
+| No Action | default starting position for all records |  | No |
+| Registered | Registered for the event |  | No |
+| No Show | Registered, but did not attend the event |  | Yes |
+| Attended | Attended the Event | Yes | Yes |
+| Follow Up Requested | Had conversation with speaker or requested additional details to be sent post event | Yes | Yes |
 
 #### Webcast
 
@@ -323,17 +326,17 @@ Any webcast that is hosted and held by GitLab. There are a few different groups 
 
 **Bizible:** This is tracked as an _online_ Bizible channel as well as an _offline_ channel. We own the registration process so whenever a person registers to a webcast, a TP will be created based on the Bizible snippet that lives on our landing pages, while another TP is created for campaign members with success/responded statuses.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Registered | Registered through online form |  |
-| No Show | Registered, but did not attend live webcast |  |
-| Attended | Attended the live webcast | Yes |
-| Follow Up Requested | Requested to be followed up with by sales post event | Yes |
-| Attended On-demand | Watched the recorded webcast | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Registered | Registered through online form |  | No (ask MOps for special conditions) |
+| No Show | Registered, but did not attend live webcast |  | Yes |
+| Attended | Attended the live webcast | Yes | Yes |
+| Follow Up Requested | Requested to be followed up with by sales post event | Yes | Yes |
+| Attended On-demand | Watched the recorded webcast | Yes | Yes |
 
 #### Workshop
 
@@ -344,18 +347,18 @@ For logistical setup and more information, go [here](/handbook/marketing/field-m
 
 Program type is included on the smart campaign meant to clear `dietary restriction` related fields. 7 days after an event's program statuses are recorded, the fields are cleared automatically.
 
-| Member Status | Definition | Success |
-| ------------- | ---------- | ------- |
-| No Action | default starting position for all records |  |
-| Sales Invited | Invitation/Information about event sent by Sales/SDR |  |
-| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  |
-| Marketing Invited | Marketing geo-targeted email |  |
-| Waitlisted | Holding state if registration is full will be moved to Registered if space opens |  |
-| Registered | Registered or indicated attendance at the session |  |
-| Cancelled | Registered, but cancelled ahead of the event |  |
-| No Show | Registered, but did not attend event |  |
-| Attended | Attended workshop event | Yes |
-| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes |
+| Member Status | Definition | Success | Valid for list upload |
+| ------------- | ---------- | ------- | ------- |
+| No Action | default starting position for all records |  | No |
+| Sales Invited | Invitation/Information about event sent by Sales/SDR |  | No |
+| Sales Nominated | Sales indicated record to receive triggered event email sent by Marketing |  | No |
+| Marketing Invited | Marketing geo-targeted email |  | No |
+| Waitlisted | Holding state if registration is full will be moved to Registered if space opens |  | No |
+| Registered | Registered or indicated attendance at the session |  | No (ask MOps for special conditions) |
+| Cancelled | Registered, but cancelled ahead of the event |  | No |
+| No Show | Registered, but did not attend event |  | Yes |
+| Attended | Attended workshop event | Yes | Yes |
+| Follow Up Requested | Requested additional details about GitLab to be sent post event | Yes | Yes |
 
 ## SFDC Campaign Instructions
 
@@ -364,6 +367,7 @@ SFDC campaigns have a general set of required fields. This section describes the
 ### Updating SFDC fields
 
 - Now go to Salesforce.com and check the [All Campaigns by create date](https://gitlab.lightning.force.com/lightning/o/Campaign/list?filterName=00B4M000004oVF9) view. Sort by create date and your campaign should appear at the top. You may also search for your campaign tag in the search box. Select the campaign.
+  - If your event is being managed through Accelevents, you must update the name of the SFDC Campaign. This step only applies to Accelevents managed events because all other campaign types will have the correct naming format. Click the "Edit campaign name" icon next to the campaign name and update the name to reflect our naming convention: YYYYMMDD_OwnedEventName_RegionOrCity. Do not change the name in Marketo, only SFDC.
   - Change the `Campaign owner` to your name
   - Confirm that the `Active` box is checked
   - Status should be updated according to the [chart in this section](/handbook/marketing/marketing-operations/campaigns-and-programs/#important-notes). Typically you will use "In Progress"
@@ -393,7 +397,7 @@ SFDC campaigns have a general set of required fields. This section describes the
   - Update `Region` and `Sub-region`, if these are local or targeted to a specific region
   - For all SFDC campaign types run by Corporate Events or Field Marketing, please check the `High Priority` check box on the campaign level.
     - Details on our [pilot](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/6905) we ran with the business development team which led us to add this!
-   
+
     **OR:**
 
     - There were GitLab Dollars spent on the campaign (Field, Digital, Corporate, Community etc.) - can be left blank in the cases when we have campaigns that do not utilize budget; - **NOTE:** By updating the budget holder, we do **NOT** run the risk of double counting touchpoints, however, do keep in mind that since the field is not always filled out, it shouldn't be used for measuring each team's performance.
@@ -414,7 +418,7 @@ Using an integration from Allocadia > Marketo > SFDC, the information you've pro
 
 ### Parent/Child Campaigns Setup
 
-For some tactics, there are mutiple campaigns that occur as a part of a single initiative. Some examples of these could be a conference with speaking session or ancillary event, content syndication, or hybrid events (where in-person and virtual leads will be tracked separately). When this happens, a `parent` campaign should be created in SFDC and have each `child` campaign represent the individual tactics. 
+For some tactics, there are mutiple campaigns that occur as a part of a single initiative. Some examples of these could be a conference with speaking session or ancillary event, content syndication, or hybrid events (where in-person and virtual leads will be tracked separately). When this happens, a `parent` campaign should be created in SFDC and have each `child` campaign represent the individual tactics.
 
 Two important aspects that need to be avoided when it comes when creating/editing parent campaigns are the following:
 
@@ -425,7 +429,7 @@ Two important aspects that need to be avoided when it comes when creating/editin
 
 #### Create a Parent SFDC Campaign
 
-- Create your first child campaign using the [below instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-marketo-programs-and-salesforce-campaigns) 
+- Create your first child campaign using the [below instructions](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-marketo-programs-and-salesforce-campaigns)
 - When finished, go to the top right of the campaign and click `Clone`
 - Edit the campaign name to include _PARENT at the end (example: 20250409_GoogleCloudNext_PARENT)
 - Confirm the `Active` box is checked
@@ -447,7 +451,7 @@ If you are an Allocadia user and you are using our Allocadia > Marketo > SFDC sy
 
 **AWS Summit London - PARENT (No Allocadia ID)**
 
-- AWS Summit Conference/Booth - Individual Line Item ID 
+- AWS Summit Conference/Booth - Individual Line Item ID
 - AWS Summit Speaking Session - Individual Line Item ID
 - AWS Summit Executive Meetings - Individual Line Item ID
 
@@ -487,6 +491,8 @@ The Marketo programs for the corresponding campaign types have been prebuilt to 
 For **LinkedIn Social Ads** follow the instructions documented in [the LinkedIn section](/handbook/marketing/marketing-operations/campaigns-and-programs/#steps-to-setup-linkedin-lead-gen-form)
 
 For **virtual events**, there are additional set up details on this [page](/handbook/marketing/virtual-events).
+
+For **live events using Accelevents**, please follow the Marketo set-up instructions here.
 
 For all other campaign types, follows steps below. All steps are required.
 
@@ -529,11 +535,11 @@ For campaign setup, utilize the Marketo templates available in [Hybrid](/handboo
 Example using Executive Roundtable: `YYYYMMDD_HyperscalerPartner_ExecutiveRoundtable_Topic_Region_EventType`
 
 - When you manage a Hyperscaler Campaign without Funds:
-  - Add the Hyperscaler Partner name after the date: `YYYYMMDD_AWS_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date: `YYYYMMDD_AWS_ExecutiveRoundtable_Topic_Region_EventType`.
 - When you manage a Hyperscaler Campaign with MDF from the Hyperscaler Partner:
-  - Add the Hyperscaler Partner name after the date, and "MDF": `YYYYMMDD_AWS _MDF_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date, and "MDF": `YYYYMMDD_AWS _MDF_ExecutiveRoundtable_Topic_Region_EventType`.
 - When you manage a Hyperscaler Campaign with Credits from the Hyperscaler Partner:
-  - Add the Hyperscaler Partner name after the date and "CR" for Credits: `YYYYMMDD_GCP _CR_ExecutiveRoundtable_Topic_Region_EventType`. 
+  - Add the Hyperscaler Partner name after the date and "CR" for Credits: `YYYYMMDD_GCP _CR_ExecutiveRoundtable_Topic_Region_EventType`.
 
 Special Instructions for Content Syndication Teams: Update the Asset Name in the Marketo token of the Content Syndication Folder to include the Hyperscaler Name
 
@@ -705,11 +711,14 @@ If you need to change an event from registration to waitlist, or you want to sta
 - Deactivate the `01b Registration` Smart Campaign
 - Activate the `01a Waitlist` Smart Campaign
 - Activate the `01c Waitlist to Registered` Smart Campaign
-You have now activated the waiting list processing. If you need to reactivate Registration, you will deactivate the two Waitlist campaigns, and reactivate `01b Registration`.
+- If you would like to send notification to a registrant if they are unable to be accommodated at an event, activate the `01d Waitlist to Declined` Smart Campaign. If no notification is required, you can still use the `Declined` status and no notification will be sent. You must provide email copy to use this option.
+You have now activated the waiting list processing. If you need to reactivate Registration, you will deactivate the Waitlist campaigns, and reactivate `01b Registration`.
 
-### Moving from Waitlist to Registered - Owned Event, Workshop, Webcasts
+### Moving from Waitlist - Owned Event, Workshop, Webcasts
 
-Use these instructions to move people from the waiting list to Registered.
+Use these instructions to move people from the waiting list to Registered or Declined.
+
+Waitlist > Registered
 
 - Click on the Marketo program (the name of the campaign)
 - Click on `Members`
@@ -717,7 +726,19 @@ Use these instructions to move people from the waiting list to Registered.
 - Click on the person/people you would like to move to Registered. They will highlight when they are selected.
 - Click on `Change Status`
 - Select `Registered`
+
 Once you click `Registered`, the status will change and the `01c Waitlist to Registered` Smart Campaign will send the Registration Confirmation email.
+
+Waitlist > Declined
+
+- Click on the Marketo program (the name of the campaign)
+- Click on `Members`
+- Change the filter to `Waitlisted`
+- Click on the person/people you would like to move to Registered. They will highlight when they are selected.
+- Click on `Change Status`
+- Select `Declined`
+
+Once you click `Declined`, the status will change and if activated, the `01d Waitlist to Declined` Smart Campaign will send the notification email. Note that you must provide email copy if you would like a notification to be sent.
 
 ### Post Event Processing for Waitlisted Members - Owned Event, Workshop, Webcasts
 
@@ -726,12 +747,14 @@ In the situations where you have an event that had the waitlist feature turned o
 - Click on the Marketo program (the name of the campaign)
 - Navigate to the `Campaigns Folder`
 - Navigate to the `01c Waitlist to Registered` campaign.
-- Click into the Flow Steps and remove step 1 `Send Email` (Registration Confirmation email) to avoid sending communication.
+- Navigate to "Schedule" and click `Deactivate`
+- Navigate to the `01d Waitlist to Declined` campaign.
+- Navigate to "Schedule" and click `Deactivate`. Only do this if the campiagn is currently active. If the button says `Activate`, do nothing here.
 - Navigate back to the `Member list` for the event.
 - Filter Status to `waitlisted` or click on the person/people you would like to move to Registered. They will highlight when they are selected.
 - Click on `Change Status`
 - Select `Registered`
-Once you click `Registered`, the status will change and the `01c Waitlist to Registered` Smart Campaign will now update the `Interesting Moments` & `behavior score` and NOT send the Registration Confirmation email. After this is complete and they are moved to a registered stats, we can still send them a follow up email, based on the registered status. You will need to complete a no show, attended, and registered (all separate copy) email issues.
+Once you click `Registered`, the status will change and the `Interesting Moments` & `behavior score` will be updated and NO Registration Confirmation email will be sent. After this is complete and they are moved to a registered stats, we can still send them a follow up email, based on the registered status. You will need to complete a no show, attended, and registered (all separate copy) email issues.
 
 ### Setting up a controller Marketo program for a muti-day event
 
@@ -891,7 +914,7 @@ Use these instructions if you are NOT working through Integrate DAP. For the ins
   - IMPORTANT: When you do your list upload, you must use the exact same wording in the `Last Event Notes` field so the automation will trigger. For example, you can say `Downloaded Guide to Software Supply Chain Security` in the Last Events Notes field. In Marketo, you can use `software supply chain` in the choice and the correct Description will trigger. Do not use the same string of words in your choices. You can see an example of the Interesting Moments set-up in the flow of [program](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC21549C3ZN19). Disregard the rest of the processing as our process has changed.
 - `01 Manual upload processing` - this will be activated by MOps if it is required. It will only be used on a manual upload and is not necessary if you use the self-service upload process.
   - When the leads are loaded to the campaign, the leads will immediately have an interesting moment, +15 score, and initial source, person source and person status update as needed.
-- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program. 
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
   - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
   - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
@@ -936,7 +959,7 @@ Interesting Moments for content syndication are global. This means that you only
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
 - Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive).
   - **Finding the Content Code**:
-    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787).
     - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
   - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
   - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
@@ -954,7 +977,7 @@ Interesting Moments for content syndication are global. This means that you only
 ### Step 3: Update Marketo tokens
 
 - Tokens for the asset name and type are handled at the folder level (DAP Content Syndication). The tokens for the SFDC campaigns are handled at the program level (for example: ContentSynd_AMER_Integrate).
-- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value. 
+- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value.
 - To add a new asset, click on the [DAP Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF26194C3) folder. Click "My Tokens".
 - Click and drag the word `Text` into the token area.
 - Under Token Name, name the token `Assetx-Title`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Title`.
@@ -964,10 +987,10 @@ Interesting Moments for content syndication are global. This means that you only
 - Under Token Name, name the token `Assetx-Type`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Type`.
 - Under Value, enter the asset type. The options are `Whitepaper`, `eBook`, `Report`, `Video`, `General`, or `Infographic`
 - Click Save.
-- After you add your asset name and type to the main content syndication folder, click on the program you created for this region/vendor. 
+- After you add your asset name and type to the main content syndication folder, click on the program you created for this region/vendor.
 - Complete the `{{campaign owner email}}`, `{{region}}`, and `{{vendor}}` tokens.
 - In order to complete the `{{my.Assetx-sfdc_campaign}}`, the campaigns must be created in SFDC first and the campaign in SFDC must be marked as `Active`. This token will validate the campaign exists in SFDC in order to populate. Pay close attention to the asset number you are populating. The tokens are not in order.
-- Add the SFDC campaign for each asset you are using for this Region/Vendor pair. 
+- Add the SFDC campaign for each asset you are using for this Region/Vendor pair.
 
 ### Step 4: Modify & Activate Marketo smart campaigns
 
@@ -975,7 +998,7 @@ It is critical that any reference to asset number in Marketo automation (not tok
 
 - If your asset qualifies for an Action Stream, click on the [Check for Action Stream asset (content synd)](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58170A1ZN19) campaign. If your asset does not qualify for an Action Stream, skip this step.
   - **Smart list**: Filter 1 - Add the Asset number (follow the existing format shown in the filter)
-  - **Flow**: Add the Asset number to the relevant Choice. You will see the Action Stream listed in "New Value" 
+  - **Flow**: Add the Asset number to the relevant Choice. You will see the Action Stream listed in "New Value"
 - `01 Processing`
   - **Smart list**: No changes. Confirm that all references to the Marketo program match your program name.
   - **Flow** (confirm that program references match the Marketo program name):
@@ -1008,7 +1031,7 @@ It is critical that any reference to asset number in the upload or send from the
 
 There are a few common errors we see with Content Syndication leads. You can address most of these before sending the first test by working with the vendor to confirm they have the correct values.
 
-- `Employee Bucket` (Employee count): Values [here](/handbook/marketing/marketing-operations/list-import/#required-data-and-recommended-data). These values must be written exactly as shown (using commas and correct spacing).
+- `Employee Bucket` (Employee count): Values [here](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions). These values must be written exactly as shown (using commas and correct spacing).
 - `State`: We only accept [State values](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values) for the United States, Canada, and Australia. The vendor must pass blank values for any other country, otherwise SFDC will reject the lead.
 - `Content Syndication Asset`: Required field. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
 - `Content Syndication Asset 2`: Only required for double touch campaigns. This value should be pushed as blank otherwise. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
@@ -1047,7 +1070,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 - Create the SFDC campaigns directly in Salesforce. Each asset requires a campaign.
 - Format: YYYY_Region_Vendor_ContentCode (examples: 2026_EMEA_Integrate_whitepaper-resilient-sof-dev-practice, 2026_AMER_DZone_ebook-start-devops-automotive)
   - **Finding the Content Code**:
-    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787). 
+    - FY26+ assets: Content Code is listed in column H on the [Content URL builder](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=1807603787#gid=1807603787).
     - Pre-FY26 assets: Use the `url-slug` listed for the asset in the [content_keystone.yaml](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/gitlab_data_yaml/content_keystone.yaml).
   - **Hyperscaler campaigns**: Additional naming requirements apply. See [Hyperscaler Campaign Handbook page](/handbook/marketing/channel-marketing/hyperscalers) and [Special Instructions for Content Syndication Teams](/handbook/marketing/channel-marketing/hyperscalers/#special-instructions-for-content-syndication-teams).
   - You can use the [Content Syndication Salesforce Campaign Name Generator](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit?gid=839155620#gid=839155620) to auto-generate non-hyperscaler campaign names.
@@ -1059,7 +1082,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 ### Step 4: Add new Marketo tokens
 
 - Tokens for the asset name and type are handled at the folder level (DAP Content Syndication). The tokens for the SFDC campaigns are handled at the program level (for example: ContentSynd_AMER_Integrate).
-- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value. 
+- Be sure to reference the [existing asset list](https://docs.google.com/spreadsheets/d/1PY2_uO2qg4vszSFOBrWXoHfIlNIt2qmjdr6A6fBEtcg/edit#gid=161086184) when you complete the tokens. Do not include the `Asset [number] -` in the token value.
 - To add a new asset, click on the [DAP Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF26194C3) folder. Click "My Tokens".
 - Click and drag the word `Text` into the token area.
 - Under Token Name, name the token `Assetx-Title`. Marketo will add the `my.` and brackets. For example, if you are adding asset 18, name the token `Asset18-Title`.
@@ -1079,7 +1102,7 @@ You must keep the same Asset number for existing assets, otherwise the existing 
 
 It is critical that any reference to asset number in the Marketo automation below uses the format `Asset [number] -` ("asset number space -"). For example `Asset 1 -` and `Asset 12 -`. This allows the automation to select the proper asset since we are using "contains" to trigger the automation. Without the `(space) -` after the asset number, both Asset 12 and Asset 1 will be recorded as Asset 1.
 
-- `Interesting Moments` - These are global, but you must add new assets to the `Flow`. Click the global [Interesting Moments - Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58353C3ZN19) executable campaign. 
+- `Interesting Moments` - These are global, but you must add new assets to the `Flow`. Click the global [Interesting Moments - Content Syndication](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58353C3ZN19) executable campaign.
   - Click `Add Choice`.
   - To add the new choice, change it to `Content Syndication Asset contains Asset x -`, `Type: Milestone, Description: Downloaded {{my.Assetx-Type}}-{{my.Assetx-Title}} from 3rd party site: {{my.vendor}}`. Replace the x in the token with the asset number.
   - Move the new asset number to the bottom of the list (to keep the numbers in order).  
@@ -1130,7 +1153,7 @@ The 7 webhook feedback automations we send to Integrate are:
 
 ### Closed Loop Status Resets
 
-- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info. 
+- When a lead is sent into our system by Integrate, they are timestamped by [the Processing for Initial Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64759A1ZN19) smart campaign. If a lead is rejected by the closed loop feedback logic and is eventually returned to us after Integrate corrects the lead's info, the [Processing for Repeat Integrate Closed Loop](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64760A1ZN19) smart campaign resets some lead statuses and their reasons. This way the leads do not re-trip the closed loop logic with outdated info.
 
 ## Steps to Setup Surveys in Marketo and SFDC
 
@@ -1174,7 +1197,7 @@ Note that Direct Mail campaigns require the use of Qualified, Marketo and Brilli
 ### Step 1: Create the Marketo program and Salesforce campaign
 
 - Clone the [#TEMPLATE - FY00_Q0_Brilliant Gifts Direct Mail TEMPLATE](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG24060A1) into the appropriate folder and rename the program. If the intention is to run in ONE region, clone once. If the intention is to run in multiple regions, clone a "parent" program and enough programs for all regions (e.g. AMER, APJ, EMEA) and place in their own folder. Keep the naming convention similar for the regional/child programs but add a region tag at the end of the program name (e.g. `FY00_Q0_Campaign_AMER`). For the parent program, add `_Parent` to the end of the program name to prevent redundant Touchpoints on the SFDC campaign
-- If one program was cloned, sync it to SFDC. If there were multiple programs created, sync them ALL of them to SFDC. 
+- If one program was cloned, sync it to SFDC. If there were multiple programs created, sync them ALL of them to SFDC.
   - DO NOT anchor the regional SFDC campaigns under the parent campaign. The parent campaign is there to sync with Qualified, but once the campaign is _fully_ completed all members of the parent can be removed from the campaign and parent linked to the child campaigns. The parent cannot contain members while having child campaigns
 
 ### Step 2: Set up the Marketo programs
@@ -1184,9 +1207,9 @@ Note that Direct Mail campaigns require the use of Qualified, Marketo and Brilli
 - If the campaign is to take place in a single region and there is only one program, review `01 Processing - Single region campaign` and make sure all fields being updated in the flow steps are up to date with the proper program name
 - If the campaign is taking place in multiple regions, on the `parent` program activate all the regional processing smart campaigns for the involved regions, e.g. `00 Processing - Parent - AMER` and `00 Processing - Parent - EMEA` if there are programs for EMEA and AMER. On each of the regional child programs, activate the `00 Processiong - Child` smart campaign
   - The parent program processes inputs from Qualified, calls the webhook to Brilliant to send the gift redemption email (only if the program status is `Meeting Attended`) and it also relays program status updates to the regional child programs
-- Within the processing smart campaigns, be sure to change the program the smart campaign references to the correct regional child program in the first `if` flow step. If the smart campaign is named `AMER`, the flow step should call to the `AMER` program. 
+- Within the processing smart campaigns, be sure to change the program the smart campaign references to the correct regional child program in the first `if` flow step. If the smart campaign is named `AMER`, the flow step should call to the `AMER` program.
 - Note that this template has been set up for use with multiple regions, so if there are extraneous parts of logic it is okay to remove those pieces to avoid logic errors
-- Activate `03 Change to No Show` on the single or parent program to register `no show` activities * Feature is experimental at the moment 
+- Activate `03 Change to No Show` on the single or parent program to register `no show` activities * Feature is experimental at the moment
 
 ### Step 3: Target lists and loading nominated leads
 
@@ -1197,15 +1220,15 @@ The program template contains multiple target list assets, both static and smart
 - If there are multiple regional programs, proceed with using smart campaign `Load static lists and child programs from target list` to load the target lists into the appropriate regional static list and the regional child programs
   - Leads loaded into the program(s) should have `Nominated` status once loaded
 
-### Step 4: Emailing target list 
+### Step 4: Emailing target list
 
-While the smart campaign `02 Send Sales Nominated Invite` exists in the template, it's possible other methods of outreach will be used. `02a Sales Nominated Invite Sent` exists as a method of changing the program status on leads already emailed. Plug in the correct email asset that was sent to change the program status using this smart campaign - or request a report and MktgOps will assist with processing the report 
+While the smart campaign `02 Send Sales Nominated Invite` exists in the template, it's possible other methods of outreach will be used. `02a Sales Nominated Invite Sent` exists as a method of changing the program status on leads already emailed. Plug in the correct email asset that was sent to change the program status using this smart campaign - or request a report and MktgOps will assist with processing the report
 
 ### Step 5: Brilliant Set Up
 
 This step will require communication to the Brilliant support team and can take up to over a month to fulfill. Reach out to the Brilliant tech owner, who will email (with the requester CC'd) our Brilliant contact. From there, the Brilliant team will ask a series of questions to the requester regarding the intended campaign and discuss set up. A few items that will be decided upon:
 
-- Do we require a new Preferred Gift campaign? 
+- Do we require a new Preferred Gift campaign?
 - Is the Brilliant storefront established and adequate for this campaign's needs?
 - What backend assets in Brilliant need to be updated? e.g., branded gift redemption emails
 
@@ -1224,7 +1247,7 @@ This next step will require the help of the Qualified tech owner. Supply them wi
 
 ### Step 7: Campaign completion
 
-At the end of the campaign, request the Qualified logic be taken down. Updates to Brilliant storefronts and preferred campaigns TBD. For multi-region campaigns, leads can be removed from the parent SFDC campaign/Marketo program. As long the leads have been removed from the parent campaign, the regional campaigns can be added as child campaigns to the parent campaign in SFDC 
+At the end of the campaign, request the Qualified logic be taken down. Updates to Brilliant storefronts and preferred campaigns TBD. For multi-region campaigns, leads can be removed from the parent SFDC campaign/Marketo program. As long the leads have been removed from the parent campaign, the regional campaigns can be added as child campaigns to the parent campaign in SFDC
 
 ## Steps to Setup LinkedIn Lead Gen Form
 
@@ -1384,6 +1407,32 @@ LinkedIn Lead Gen forms can be used to drive event registration without adding a
 7) If your form is only targeting AMER responses, click on the "Flow" steps and at the bottom, add "Change Data Value". Add Choice. If LinkedIn Lead Gen Form name `contains` (name(s) of LI lead gen form). Attribute: Opt-in, New value: True
 8) Test your updates. Details for what to look for can be found in the [Test your Marketo program setup](/handbook/marketing/marketing-operations/campaigns-and-programs/#test-your-marketo-program-setup) - Note that when a person is added to the waitlist, they will not get an autoresponder, but you will see them added to the program.
 9) If you have any questions or just want your set-up checked over, please reach out to Marketing Ops before pushing your campaign live.
+
+## Steps to set-up Marketo programs for Accelevents
+
+1. Create your event in Accelevents using the instructions on the [Accelevents handbook page](/handbook/marketing/marketing-operations/accelevents/).
+1. Submit a test registration through Accelevents. This will create the program in Marketo. DO NOT CHANGE THE NAME OF THE PROGRAM IN MARKETO, this will break the sync.
+1. All Accelevents programs are created in the [Program_Events folder](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF29385A1). Locate your program (it will be named with the URL you used when you set-up the landing page) and click on it.
+1. On the Summary page of the program, select `Salesforce Campaign Sync` and select "Create New". This will create a salesforce.com campaign. You will come back to this later to update it.
+1. Complete the following Marketo tokens. Instructions for what to enter for each token are included in the program.
+     - All tokens that contain the word "event" (example: {{my.event name}}). It is important that all event details related tokens are completed as the “Interesting Moments” Smart Campaigns pushes information to Salesforce based on the tokens. Depending on the campaign, some auto-responders and emails rely on tokens as well. The token for Event Location should be filled in with the City for In-Person events and Virtually for virtual events.
+     - {{my.epic link}} - this can be a link to a GitLab epic or Asana project
+     - {{my.landingpageURL}}
+     - {{my.utm}} - Fill in the utm_campaign value (leave the rest of the utms as-is). You can use the [UTM Generator](/handbook/marketing/utm-strategy/#how-to-create-utms) to create the campaign UTM.
+     - {{my.reply email}}
+     - Partner Campaigns: update the {{my.partner name}} and {{my.CRM Partner ID}}. This is used for Last Interesting Moment and partner lead processing.
+     - If your program qualifies for Action Streams (currently only available for Security), please update the {{my.Action Stream}} token with the relevant type here.
+1. Clone processing campaigns and emails into your program.
+     - Click on the [template](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/ME24226A1) and expand the drop-down.
+     - Select the appropriate processing campaign, right click, select Clone. In the popup, select: Clone to: Programs, Program: Select the program that Accelevents created (where you added the tokens above), Name: 01 Processing. Click Clone.
+     - Select Invitation Email, right click, select Clone. In the popup, Clone to: Different program, Name: Invite Email 1, Program: Select the program that Accelevents created (where you added the tokens above). Click Create.
+     - Select Target List, right click, select Clone Smart List. In the popup, Clone to Marketing Activities, Program: Select the program that Accelevents created (where you added the tokens above), Name: Target List. Click Clone.
+1. Go back to your new program that was created by Accelevents.
+1. Click on 01 Processing
+1. Under Smart List, change the program name to the name of your Marketo program in both filters. This must match exactly (you can select it from the dropdown).
+1. Under Flow, Change the Acquisition program NEW VALUE to the name of your Marketo program.
+1. Under Schedule, click `Activate`. If you have any questions on this program set-up, please contact MOps to review.
+1. Follow the instructions under the [SFDC Campaign section](/handbook/marketing/marketing-operations/campaigns-and-programs/#sfdc-campaign-instructions) to complete your set-up.
 
 ## Raffles
 

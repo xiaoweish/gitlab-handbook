@@ -14,63 +14,47 @@ Develop our technical, diverse and global team to drive results that support our
 
 GitLab's unique way of working asynchronously, handbook first method, utilization of the product we develop and clear focus on our values enables very high productivity. We focus on constantly improving quality, usability and reliability of our product to reach maximum customer satisfaction. Community contributions and customer interactions rely on efficient and effective communication. We are a data-driven, customer experience first, open core organization delivering one secure, reliable, world leading DevSecOps platform. Join us in setting new standards, driving innovation, pushing the boundaries of DevSecOps, and consistently delivering exceptional results for our customers.
 
-### Fostering High-Performing Teams for Efficient Execution
+### We make complex workflows simple and intuitive
 
-In today's competitive landscape, GitLab's success hinges on our ability to build and maintain high-performing teams capable of efficient and rapid execution.
+We **are** the platform advantage -- we deliver unmatched DevOps acceleration and efficiency, like in the case of [Siemens](https://about.gitlab.com/customers/siemens/) bringing together 20,000 fragmented developers and growing that to 40,000 through the application of our product. Our product scales seamlessly from startups with simple needs to enterprises with advanced CI/CD workflows and complex repository management. Our solutions reduce time-to-market and our reliability enables teams to focus on innovation, not maintenance.
 
 #### Key Focus Areas
 
-1. **Team Optimization**
-   - Enhance communication and leadership within groups
-   - Implement efficient processes
-   - Develop situational awareness across teams
-   - Promote continuous upskilling towards group needs and/or the wider engineering division
+1. **Having a rock-solid foundation**
+   - Moving from reactive (bug burndowns) to proactive (pushing scalability boundaries)
+   - Raising the quality bar to deliver Enterprise-grade quality
+   - Optimizing for golden journeys
 
-2. **Streamlined Delivery**
-   - Identify and fix internal and external bottlenecks
-   - Focus on the swift delivery of results meeting acceptance criteria and general quality bar
-   - Look out for improvements in efficiency by enhancing the product and using all its capabilities
+2. **Competitive Displacement**
+   - Targeted competitive wins in high-value areas
+   - Consolidated workflows and reduced operational complexity
+   - Customer-first mindset
 
-3. **Quad Execution**
-   - Clarify responsibilities within quads
-   - Encourage accountability amongst team members and counterparts
-   - Empower quads to execute independently with a clear vision
-
-4. **Innovation and Creativity**
-   - Encourage research and ingenuity by defining clear paths for delivering promising ideas
-   - Tap into the underutilized creative potential within teams
+3. **Innovation and Creativity**: Positioning GitLab as the premier platform for AI-Native software development:
+   - Contributing to company vision of agentic AI
+   - Key differentiators
+   - Platform intelligence
 
 We aim to create an environment where high-performing teams can thrive, innovate and execute efficiently, ultimately driving GitLab's competitive edge in the market.
 
-### Connect the Dots! In the Product and Between Teams
+### Having a rock-solid foundation
 
-One of our product's greatest strengths and selling points is its unified platform approach. While we currently offer multiple functionalities within a single product, we should strive to further enhance this advantage by creating stronger connections between these different areas.
+Our approach to quality will evolve in 3 phases, ultimately targeting ease of use, intuitiveness, and usefulness. Top of mind will be [depth and stability](/handbook/engineering/#expand-customer-focus-through-depth-and-stability) in support of our evolved customer base.
 
-To fully leverage this strength, we need to:
+#### 3-phases to Quality
 
-1. Integrate features more seamlessly across the platform
-2. Develop cross-functional capabilities that highlight the benefits of our unified approach
-3. Ensure a consistent user experience throughout the product
-4. Align and reuse foundational implementations across the whole platform
-
-Additionally, it's crucial to improve collaboration at the team level especially to support this part of our mission.
-
-We should:
-
-1. Increase awareness of ongoing projects and initiatives across teams
-2. Share knowledge about new technologies and innovations and how they are applied today
-3. Promote understanding of functionalities in different product areas
-4. Foster greater collaboration between teams throughout the entire engineering organization
-
-### Product with a Customer Focus
-
-We will continue our strong partnership with Product to make GitLab the best, most complete DevSecOps platform on the planet. This coordination and prioritization requires a lot of work and effort to provide the right data and make the right decisions. We will focus on a variety of factors, but top of mind will be our parent department's direction to be [customer focused](/handbook/engineering/#expand-customer-focus-through-depth-and-stability).
-
-### Usability
-
-Millions of customers use GitLab, so UX improvements can have a huge collective impact across all of these individuals. We support this effort both in the product development as well as in our architecture. This includes continued conversion of [Pajamas components](/handbook/product/ux/pajamas-design-system/) in order to continue to improve the performance experienced by users.
-
-Development team members should also constantly suggest and investigate how to improve the overall user experience of the product. These can range from enhancing performance (actual and perceived), suggesting new technologies, solving user experience issues efficiently, etc.
+1. Moving from reactive to proactive quality management
+    - Stabilizing incident response
+    - Normalizing error budget management
+    - Clearing critical issue backlogs
+2. Raising the quality bar to meet customer expectations
+    - Implementing higher quality standards (99.9% → 8.76 hours of downtime per year)
+    - Delivering the improvements customers have been waiting for
+    - Transitioning from “good enough” to “reliably good”
+3. Optimizing golden journeys and workflows
+    - Identifying and perfecting key user paths
+    - Creating seamless experiences in critical workflows
+    - Organization-wide alignment around experience excellence
 
 ## Organization
 
@@ -79,17 +63,19 @@ Development team members should also constantly suggest and investigate how to i
 * DevOps Engineering
 ** Create
 *** Code Review
-*** Remote Development
 *** Source Code
 *** Import
-** Ops
-*** Deploy
-*** Package
-*** Verify:Runner
-*** Verify:CI Platform
-*** Verify:Pipelines
-**** Pipeline Authoring
-**** Pipeline Execution
+** Package
+*** Container Registry
+*** Package Registry
+** Runner
+*** Environments
+*** Runner Core
+*** CI Functions Platform
+** Verify
+*** CI Platform
+*** Pipeline Authoring
+*** Pipeline Execution
 ** Plan
 *** Product Planning
 *** Project Management
@@ -97,14 +83,7 @@ Development team members should also constantly suggest and investigate how to i
 @endwbs
 ```
 
-The DevOps department is comprised of:
-
-- [Dev](/handbook/engineering/devops/dev/)
-- [Ops](/handbook/engineering/devops/ops/)
-
-To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
-
-**Onboarding**
+### Onboarding
 
 Welcome to GitLab! We are excited for you to join us.
 Here are some curated resources to get you started:
@@ -119,8 +98,14 @@ Here are some curated resources to get you started:
 | **Meeting (Internal Only, limited access)** | **Frequency** | **DRI**  | **Topics**  |
 |-------|--------|-------|----------|
 | [SaaS Availability](/handbook/engineering/#saas-availability-weekly-standup)   | Weekly        | Infrastructure  | Incident corrective actions, Feature Change Lock status, Past Due Infradev, Error Budget, or Security updates    |
-| Core DevOps Meeting     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
+| DevOps Weekly     | Weekly      | Michelle Gill   | Standards discussions, questions, help needed, FYIs, process improvements, collaborating on engineering strategy, event planning, leadership communication dissemination, wider initiative brainstorming, OKRs |
 |[Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh)       | Weekly        | Michelle Gill   | Coordination on shared quality objectives (bug burndown, instrumentation) across groups   |
+| Core DevOps All-Hands | Every other month | Anand, Michelle, Marcel | Look-back at progress made, forecast upcoming vision, calls to action |
+
+### Slack Channels
+
+- [#core_devops](https://gitlab.enterprise.slack.com/archives/CG7FPF4KT)
+- [#devops-principals](https://gitlab.enterprise.slack.com/archives/C09ADSQA22F)
 
 ### Performance Indicators
 
@@ -139,48 +124,26 @@ To better measure our goals and vision, we are tracking [Performance Indicators 
    - [GitLab Performance Testing](/handbook/engineering/testing/performance-tools/)
    - [Getting started with the GraphQL API](https://docs.gitlab.com/ee/api/graphql/getting_started.html)
    - [Database Engineering](/handbook/engineering/development/database/)
-   - [Reliability Training](/handbook/engineering/training/reliability)
 
 ## How We Work
 
+### Planning & Priorities
+
+To better fulfill our goals and vision, we are following [R&D interlock process](/handbook/product-development/how-we-work/r-and-d-interlock).
+
+Core DevOps aligns our work with GitLab's [top 5 company objectives](https://gitlab.com/groups/gitlab-operating-model/-/epics?sort=created_date&state=opened&parent_id=None&label_name%5B%5D=Operating%20Model%3A%3A%201%20-%20Company%20Objective&first_page_size=20), which cascade from the E-Group and [Operating Model](https://internal.gitlab.com/handbook/company/gitlab-operating-model/). Our strategic priorities are tracked transparently in the [Core DevOps Planning Project](https://gitlab.com/gitlab-org/core-devops/planning/issues), including the [Planning Overview](https://gitlab.com/gitlab-org/core-devops/planning/issues/-/work_items/1) which provides a high-level view of company priorities and Core DevOps alignment.
+
 ### Incident Management
 
-Team members in [some job families](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) contribute to incident management directly through an on-call schedule for Incident Managers.
-Team members should [complete onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding) so they can be added to the schedule when needed.
-These [frequently asked questions](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/#frequently-asked-questions) cover exemptions and changing shifts.
+1. [Engineering Managers and Staff+](/handbook/engineering/infrastructure-platforms/incident-management/incident-manager-onboarding/#incident-manager-participants) contribute to incident management directly as Tier 1 (product-wide) Incident Leads (also known as Incident Managers).
+1. All engineers who meet eligibility criteria contribute to incident management through the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
+1. Some Engineering Managers are [Rotation Leaders](/handbook/engineering/devops/oncall/rotation-leader/) for the Core DevOps [Tier 2 on-call process](/handbook/engineering/devops/oncall/).
 
-- [Incident Management](/handbook/engineering/infrastructure/incident-management/) process
-- [Incident Manager On Call onboarding](/handbook/engineering/infrastructure/incident-management/incident-manager-onboarding/)
+We **do not** expect individuals to participate in [multiple rotations](/handbook/engineering/devops/oncall/coverage-and-scheduling/#multiple-rotations).
 
-### Daily Duties for Engineering Directors
+### Availability
 
-The following is a non exhaustive list of daily duties for engineering directors, while some items are only applicable at certain time, though.
-
-1. Review engineering metrics
-    1. DevOps Performance Indicators
-    1. Stage Performance Indicators
-1. Review hiring dashboards
-1. Personal todo list
-1. Personal GitLab board(s) if any
-1. [Working groups](/handbook/company/working-groups/) that the director drives or participates in
-    1. Action items in agenda documents
-    1. Issue boards
-    1. Slack channel
-1. [Infradev triage](/handbook/engineering/workflow/#infradev)
-    1. Follow up open questions and ensure appropriate handling of issues with regard to priority and severity
-    1. [Agenda document](https://docs.google.com/document/d/1wMokFji42Jw4ImfoiQG6dSkHFIWmLVj5Kz6bO3mF948/edit)
-    1. [Infradev board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name%5B%5D=infradev)
-1. [Performance refinement](/handbook/engineering/workflow/#performance-refinement)
-    1. Follow up open questions and ensure appropriate handling of issues with regard to priority and severity
-    1. [Agenda document](https://docs.google.com/document/d/1icG6yrW2oebXz8iXvgfM5JjtMqpsDBCn1v3_VO2ghS0/edit#)
-    1. [Performance board](https://gitlab.com/groups/gitlab-org/-/boards/1233204)
-1. [Infrastructure Development Escalations](/handbook/engineering/workflow/#infradev)
-    1. Triage new issues, enhance Issue details and ensure appropriate handling based on priority and severity
-    1. Sync discussions for infradev Issues are part of the [GitLab SaaS Weekly Meeting](/handbook/engineering/infrastructure)
-    1. [Agenda document](https://docs.google.com/document/d/1fLQQBKt0mShmTk_mJ-BmBM6OFjal63-AH7yKSbMg6_s/edit#)
-    1. [Infradev board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name%5B%5D=infradev)
-1. Holiday Emergency Contact Rotations
-1. [Review and approve security approvals](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/12296) for the GitLab project when required and informing the security engineering team when a security risk is accepted rather than being resolved prior to approval.
+[Error budgets](/handbook/engineering/error-budgets) are tracked weekly and monthly to understand the reliability of a service aligned to [.com availability](/handbook/engineering/error-budgets/#budget-allocation). When a given team's error budget is "in the red" for a period of 2 weeks, it will be reported on in the [FY26 Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh) until enough weeks have passed in the green to stabilize (minimally a full 28-day period).
 
 ### Cross-Functional Collaboration
 
@@ -195,10 +158,6 @@ At times when cross-functional, or cross-departmental architectural collaboratio
 #### Follow the Sun Coverage
 
 When cross-functional collaboration is required across global regions and time zones, it is recommended to adopt the [Follow the Sun Coverage](/handbook/engineering/development/processes/follow-the-sun-coverage/) approach to ensure seamless global collaboration.
-
-#### Decisions requiring approvals
-
-At GitLab we value [freedom and responsibility over rigidity](/handbook/values/#freedom-and-responsibility-over-rigidity). However, there are some technical decisions that will require approval before moving forward. Those scenarios are outlined in our [required approvals](/handbook/engineering/development/required-approvals/) section.
 
 #### Security Vulnerability Handling
 
@@ -249,28 +208,28 @@ The shared services and components below are extracted from the GitLab [product 
 | Email - Outbound | |  | |
 | Elasticsearch  | Centralized with Specific Team | @changzhengliu<br />Global Search | |
 | GitLab K8S Agent  | Centralized with Specific Team | @nicholasklick<br />Configure |  |
-| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/dev/plan/knowledge/) |  |
+| GitLab Pages | Centralized with Specific Team | @vshushlin<br />[Knowledge](/handbook/engineering/devops/plan/knowledge/) |  |
 | GitLab Rails  | Decentralized |  | DRI for each controller is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
-| GitLab Shell | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
-| HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/foundations/) |  |
+| GitLab Shell | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) | [Reference](/handbook/product/categories/#source-code-group-1) |
+| HAproxy  | Centralized with Specific Team |  [Infrastructure](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) |  |
 | Jaeger  | Centralized with Specific Team | @dawsmith<br />Infrastructure:Observability | Observability team made the [initial implementation/deployment](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/210). |
-| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| LFS  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 | Logrotate  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | Mattermost  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) | Distribution team is responsible for packaging and upgrading versions. Functional issues can be directed to the vendor. |
 | MinIO  | Decentralized | | Some issues can be broken down into group-specific issues. Some issues may need more work identifying user or developer impact in order to find a DRI. |
 | NGINX  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
-| Object Storage  | Centralized with Specific Team |  @lmcandrew<br />[Scalability::Frameworks](/handbook/engineering/infrastructure/team/scalability/) |  |
+| Object Storage  | Centralized with Specific Team |  @lmcandrew<br />[Production Engineering](/handbook/engineering/infrastructure-platforms/production-engineering/) |  |
 | Patroni<br />General except Geo secondary clusters | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
 | Patroni<br />Geo secondary standby clusters | Centralized with Specific Team | @luciezhao<br />[Geo](/handbook/engineering/infrastructure-platforms/tenant-scale/geo/) |  |
 | PgBouncer  | Centralized with Specific Team | @plu8<br />[Distribution](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/) |  |
-| PostgreSQL<br />Framework and Tooling | Centralized with Specific Team | @alexives<br />[Database](/handbook/engineering/infrastructure-platforms/data-access/database-framework/) | Specific to the development portion of PostgreSQL, such as the fundamental architecture, testing utilities, and other productivity tooling |
+| PostgreSQL<br />Framework and Tooling | Centralized with Specific Team | @alexives<br />[Database](/handbook/engineering/data-engineering/database-excellence/database-frameworks/) | Specific to the development portion of PostgreSQL, such as the fundamental architecture, testing utilities, and other productivity tooling |
 | PostgreSQL<br />GitLab Product Features | Decentralized |   | Examples like feature specific schema changes and/or performance tuning, etc. |
 | Prometheus  | Decentralized |    | Each group maintains their own metrics.  |
 | Puma  | Centralized with Specific Team | @pjphillips<br />[Cloud Connector](/handbook/engineering/infrastructure/team/cloud-connector/) |  |
 | Redis  | Decentralized |   | DRI is similar to Sidekiq which is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
 | Sentry  | Decentralized |   | DRI is similar to GitLab Rails which is determined by the feature category specified in the class. [app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/controllers) and [ee/app/controllers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/controllers) |
 | Sidekiq  | Decentralized |   | DRI for each worker is determined by the feature category specified in the class. [app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/app/workers) and [ee/app/workers](https://gitlab.com/gitlab-org/gitlab/-/tree/master/ee/app/workers) |
-| Workhorse  | Centralized with Specific Team | @andr3<br />[Create:Source Code](/handbook/engineering/devops/dev/create/source-code/backend/) |  |
+| Workhorse  | Centralized with Specific Team | @andrevr<br />[Create:Source Code](/handbook/engineering/devops/create/source-code/backend/) |  |
 
 ## Supporting Customers
 

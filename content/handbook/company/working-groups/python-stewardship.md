@@ -44,7 +44,7 @@ Examples of existing Python codebases:
 
 | Criteria |  DRI |
 | :---- | :---- | :---- |
-| A non-Python developer has guidance on how to understand and contribute to Python codebase | @mhamda |  
+| A non-Python developer has guidance on how to understand and contribute to Python codebase | @mhamda |
 | Guidelines and templates for Python codebase creation (as described in outcomes) have been merged | @tle_gitlab |
 | Code review and maintainership guidelines for Python codebase have been merged | @brytania |
 | Guidelines for deployment of each of the three application types | @eduardobonet |
@@ -53,27 +53,27 @@ Examples of existing Python codebases:
 
 Documentation and process:
 
-- Training for non-Python developers  
-- Development guidelines  
+- Training for non-Python developers
+- Development guidelines
   - Different types of repositories:
-    - Python services (AIGW, workflow)  
-    - Python utilities (CEF)  
-    - libraries  
-  - Creation of codebase  
-  - Authentication  
+    - Python services (AIGW, workflow)
+    - Python utilities (CEF)
+    - libraries
+  - Creation of codebase
+  - Authentication
   - Testing guidelines
 - Code review and maintainership guidelines
 - Deployment guidelines
-  - Python services (AIGW, workflow)  
-  - Python utilities (CEF)  
-  - libraries  
+  - Python services (AIGW, workflow)
+  - Python utilities (CEF)
+  - libraries
 
 Development experience:
 
-- Extraction of common setup  
-  - Linters  
+- Extraction of common setup
+  - Linters
   - Frameworks
-  - Code Structure  
+  - Code Structure
   - CI for deployment
 
 ## Roles and Responsibilities
@@ -92,7 +92,7 @@ Development experience:
 | Member | Dylan Bernardi | Backend Engineer, Editor Extensions |
 | Member | Shola Quadri | Associate Backend Engineer, Code Creation |
 | Member | Vitali Tatarintev | Senior Backend Engineer, Code Creation |
-| Member | Mikołaj Wawrzyniak | Staff Backend Engineer, Duo Workflow (Borrow) |
+| Member | Mikołaj Wawrzyniak | Staff Backend Engineer, Agent Foundations (Borrow) |
 | Member | Ryan Egesdahl | Senior Distribution Engineer, Distribution Build |
 
 ## Sync Recordings

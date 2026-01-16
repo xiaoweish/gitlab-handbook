@@ -62,7 +62,7 @@ You can also configure Zoom to save to the cloud automatically.
 <div class="w3-panel w3-yellow">
   <h3>Attention!</h3>
   <p>Recordings saved using this method are visible to the entire company. Do not use this for meetings containing private or confidential information.</p>
-</div> 
+</div>
 
 - If the meeting topic in Zoom (editable by logging into <https://zoom.us/>) contains the text `[REC]`, these recordings will automatically be saved to a folder on Google Drive under `GitLab Videos Recorded` (accessible from [Google Hidden shared drives](https://drive.google.com/drive/shared-drives-hidden))
 - The name of the folder will be prefixed by the host's e-mail address. For example, if the host is `someuser@gitlab.com` and the meeting title is `Company Training [REC]`, the folder will appear as `someuser@gitlab.com-Company Training`

@@ -23,7 +23,6 @@ Our ability to support regional teams with localized product documentation, mark
 - [Lauren Barker](https://gitlab.com/laurenbarker), Staff Fullstack Engineer
 - [Noriko Akiyama](https://gitlab.com/nakiyama-ext), Localization Specialist, Japanese*
 - [Emi Kimura](https://gitlab.com/emikimura-ext), English-Japanese Linguist*
-- [Mika Pehkonen](https://gitlab.com/mpehkonen), Senior Technical Program Manager
 
 *temporary service provider
 
@@ -31,6 +30,7 @@ Our ability to support regional teams with localized product documentation, mark
 
 The Localization team is managing the diverse technology stack consisting of several purpose-built solutions, as well as commercial Language Technology Platforms (LTPs) for managing the localization of GitLab product UI, marketing website and GitLab product documentation:
 
+- [GitLab Translation Agent](https://gitlab.com/explore/ai-catalog/agents/532) is our GitLab Duo Chat powered AI translation assistant that is optimized for GitLab's internal localization workflow. GitLab Translation Agent uses the [GitLab Duo Agent Translation Platform](https://gitlab.com/gitlab-com/localization/gitlab-duo-agent-translation-platform) to produce translations for GitLab marketing content, such as website pages and blogs in German, French, Italian, Japanese, Portuguese (Brazilian), and Spanish. The translation output is reviewed and edited by GitLab's localization Content Managers before publication.
 - The [Localization Request Management system](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) and its suite of integrations and microservices, aka Argo
 - The [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/) aka [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)
 - Argo integrations and automations between LTPs (language technology platforms), such as [TranslationOS](https://gitlab.com/groups/gitlab-com/localization/-/epics/92) and [Phrase TMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/95), and GitLab projects and systems, such as [Decap CMS](https://gitlab.com/groups/gitlab-com/localization/-/epics/83)
@@ -54,13 +54,15 @@ The Localization team manages general localization-related, language-specific an
 - `#crowdin_gitlab`: For communication with our technology provider for product UI text localization, [Crowdin](https://crowdin.com/).
 - `#argos_multilingual`: For communication with [Argos Multilingual](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/60), our language services, solutions and technology provider for product and technical documentation.
 - `#terminology`: For communication with our terminology consultant, vendors (Translated and Argos Multilingual) and the technology provider of the terminology management system, [Kaleidoscope](https://kaleidoscope.at/en/).
-- `#japan_localization_gitlab`: For localization questions and collaboration between Japanese-speaking team mates, stakeholders, and [language specialists from Translated](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/125).
-- `#french-localization`: For collaboration between GitLab and language specialists from Translated.
-- `#german-localization`: For collaboration between GitLab and language specialists.
-- `#italian-localization`: For collaboration between GitLab and language specialists.
-- `#portuguese-brazil-localization`: For collaboration between GitLab and language specialists.
-- `#spanish-localization`: For collaboration between GitLab and language specialists.
-- `##french-localization`: For collaboration between GitLab and language specialists.
+
+Channels for collaboration between GitLab stakeholders and Localization team on language-specific initiatives:
+
+- `#japan_localization_gitlab`
+- `#french-localization`
+- `#german-localization`
+- `#italian-localization`
+- `#portuguese-brazil-localization`
+- `#spanish-localization`
 
 ### Labels
 
@@ -103,7 +105,7 @@ The Localization team manages general localization-related, language-specific an
 ## How to submit translation requests to the Localization team
 
 **Primary method**
-Submit an issue through our [Localization Issue Tracker](https://gitlab.com/gitlab-com/localization/issue-tracker/-/issues/new?issuable_template=localization-request) when your content is ready for localization or review. 
+Submit an issue through our [Localization Issue Tracker](https://gitlab.com/gitlab-com/localization/issue-tracker/-/issues/new?issuable_template=localization-request) when your content is ready for localization or review.
 
 Note: While you can contact the Translated or Argos Multilingual team directly via Slack in `#translated-team` or `#argos_multilingual`, we prefer submission through the Issue Tracker.
 
@@ -126,73 +128,8 @@ Our internal reviewers are volunteer GitLab employees. We completely appreciate 
 
 ## Localization of GitLab product documentation site (docs.gitlab.com)
 
-We are working on localizing GitLab product documentation. To learn more, see the [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization) and follow the [Localization of GitLab Product Documentation epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/14).
+We are working on localizing GitLab product documentation. To learn more, go to the [Localization of GitLab Product Documentation](tech_docs_localization.md) Handbook page, see the [Docs Site Localization project](https://gitlab.com/gitlab-com/localization/docs-site-localization) and follow the [Localization of GitLab Product Documentation epic](https://gitlab.com/groups/gitlab-com/localization/-/epics/14).
 
 ## Marketing Localization
 
-Our website is now available in 6 languages. The translated content of our website pages is stored across the [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/tree/main/content) projec, and the [about-gitlab-com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/tree/main/content) project. For further technical details on localizing marketing content, go to the [Digital Experience's Localization best practices team Handbook page](/handbook/marketing/digital-experience/engineering/localization/)
-
-### List of localized websites
-
-| Language | Localized Landing Page | Status |
-| ------ | ------------ | ------ |
-| French | https://about.gitlab.com/fr-fr/ | Live |
-| Japanese | https://about.gitlab.com/ja-jp/ | Live |
-| German | https://about.gitlab.com/de-de/ | Live |
-| Italian | https://about.gitlab.com/it-it/ | Live |
-| Brazilian Portuguese | https://about.gitlab.com/pt-br/ | Live |
-| Spanish | https://about.gitlab.com/es/ | Live |
-
-### International Blogs
-
-GitLab's blog is available in Japanese, French and German, with a dedicated content manager:
-
-| Language | URL | Content Manager |
-| ------ | ------------ | ------ |
-| JA | https://about.gitlab.com/ja-jp/blog/ | [Megumi Uchikawa](https://gitlab.com/muchikawa) |
-| FR | https://about.gitlab.com/fr-fr/blog/ | [Maud Leuenberger](https://gitlab.com/maud-L) |
-| DE | https://about.gitlab.com/de-de/blog/ | [Hendrik Breuer](https://gitlab.com/hbreuer-ext) |
-
-### Translating content for campaigns
-
-The Integrated Marketing team typically drives which translations are required, based on current campaigns and regional need. Localized campaigns currently follow the [integrated campaign process](/handbook/marketing/campaigns/#campaign-planning). The Integrated Marketing team is responsible for content localization for integrated campaigns.
-
-### Language preference segmentation
-
-In order to offer content and events in preferred languages where available, we have a `Language Preference` Segmentation created in Marketo. Only Marketing Ops can edit these segments. Available languages for this segmentation can be found on the [Marketo page](/handbook/marketing/marketing-operations/marketo/#segmentations). A person will be added to a `Language Preference` segment if they complete a form on our website or respond to a campaign that was offered in one of the available languages.
-
-### Translated URL structure
-
-All translated pages live in a sub-folder dedicated to a specific language. These sub-folders use [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
-
-### hreflang tagging
-
-Search engines use the `hreflang` tag to determine a canonical version for translated pages. We'll use `hreflang` on our translated pages.
-
-`hreflang` tags start with declaration `<link rel="alternate"`, adds URL `href={{url}}`, and ends with `hreflang={{language ISO}}`
-
-Example of a hreflang tag for a URL translated to German.
-
-`<link rel="alternate" href="https://about.gitlab.com/de-de/warum/nutze-continuous-integration-fuer-schnelleres-bauen-und-testen/" hreflang="de" />`
-
-The canonical version of our site will the United States English version on `about.gitlab.com`. We need to add all versions of a page under the page title and link to each one with the appropriate language noted. [Google provides this example](https://developers.google.com/search/docs/advanced/crawling/localized-versions?visit_id=637504000817145606-3833240924&rd=1):
-
-```html
-<head>
- <title>Widgets, Inc</title>
-  <link rel="alternate" hreflang="en-gb"
-       href="https://en-gb.example.com/page.html" />
-  <link rel="alternate" hreflang="en-us"
-       href="https://en-us.example.com/page.html" />
-  <link rel="alternate" hreflang="en"
-       href="https://en.example.com/page.html" />
-  <link rel="alternate" hreflang="de"
-       href="https://de.example.com/page.html" />
- <link rel="alternate" hreflang="x-default"
-       href="https://www.example.com/" />
-</head>
-```
-
-It's important to note we need to declare the default page from our repository as the canonical version to avoid penalties across Google properties.
-
-Aleyda Solis maintains a great [tool to build `hreflang` tags](https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/) we can use for reference as well.
+GitLab marketing website is being continuously localized and maintained in 6 languages. GitLab's international blog is available in Japanese, French and German, with a dedicated content manager. To learn more, go to the [Marketing Localization](marketing_localization.md) Handbook page.

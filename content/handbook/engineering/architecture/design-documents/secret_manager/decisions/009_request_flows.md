@@ -116,6 +116,19 @@ sequenceDiagram
 
 and only fetch issuer info when doing authentication or on a manual `jwt/config/verify` endpoint. That should be handled by [openbao#1306](https://github.com/openbao/openbao/pull/1306) and part of v2.3.0.
 
+### Audit Log
+
+```mermaid
+sequenceDiagram
+    OpenBao->>+OpenBao: Enqueue Audit Log
+    OpenBao->>+Puma: Emit Audit Log
+    Puma->>+PostgreSQL: Persit Audit Log
+    Puma->>+Destination: Stream Audit Log
+```
+
+See [audit event streaming](https://docs.gitlab.com/administration/compliance/audit_event_streaming/)
+documentation for more information.
+
 ## Architecture
 
 ### Kubernetes without KMS

@@ -12,4 +12,4 @@ This is a placeholder page for organization and policy management. Please see th
 - [Google Docs and Drive](/handbook/security/corporate/systems/google/drive)
 - [Google Groups](/handbook/security/corporate/systems/google/groups)
 - [Google Mail](/handbook/security/corporate/systems/google/mail)
-- [Google Users](/handbook/security/corporate/systems/google/users)
+- [Google Users](/handbook/security/corporate/systems/google/user/)

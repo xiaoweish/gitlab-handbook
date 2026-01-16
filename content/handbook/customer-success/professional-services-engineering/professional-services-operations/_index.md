@@ -283,7 +283,7 @@ Accurate time tracking records of hours is essential to ensure revenue can be re
 - Notes are not required for the PS Time Tracking - Non Creditable project
 - Notes may be required for customer projects, please confirm with your Project/Program Manager before submitting time
 
-  - PTO should be submitted in the time off feature in Kantata, and also follow the company guidelines, [time off process](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off)
+  - PTO should be submitted in the time off feature in Kantata, and also follow the company guidelines, [time off process](/handbook/people-group/time-off-and-absence/time-off-types/)
   - Holidays along with Family and Friends day are scheduled on the Kantata calendar
 
 - Time is required to round to the nearest quarter hour, example:

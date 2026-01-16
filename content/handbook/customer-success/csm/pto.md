@@ -6,11 +6,11 @@ View the [CSM Handbook homepage](/handbook/customer-success/csm/) for additional
 
 ---
 
-As part of GitLab's [paid time off policy](/handbook/people-group/paid-time-off/), team members are encouraged to take time off. However, as customer-facing team members this can feel difficult, so this page is intended to help guide CSMs to ensure they can regularly take time off, avoid burnout, and keep their customers successful.
+As part of GitLab's [paid time off policy](/handbook/people-group/time-off-and-absence/time-off-types/), team members are encouraged to take time off. However, as customer-facing team members this can feel difficult, so this page is intended to help guide CSMs to ensure they can regularly take time off, avoid burnout, and keep their customers successful.
 
 ## Before you go
 
-To take PTO, please follow the guidelines in the [PTO policy](/handbook/people-group/paid-time-off/) and be sure to enter your time off in Time Off by Deel.
+To take PTO, please follow the guidelines in the [PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/) and be sure to enter your time off in Time Off by Deel.
 
 Before your PTO begins, please follow these additional guidelines:
 
@@ -18,7 +18,7 @@ Before your PTO begins, please follow these additional guidelines:
 1. [Communicate](#communicate-your-time-off-plan-to-colleagues) your time off to colleagues.
 1. [Notify customers](#notify-customers-and-make-necessary-changes) and adjust plans as necessary.
 1. [Set up your email autoresponder](#email-templates).
-1. Review our [PTO communication guidelines](/handbook/people-group/paid-time-off/#communicating-your-time-off).
+1. Review our [PTO communication guidelines](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Establish Coverage
 
@@ -61,7 +61,7 @@ As the East team continues to trial this program, they will share feedback and i
 
 ## Communicate your time off plan to colleagues
 
-In accordance with our ["no ask, must tell"](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) policy, ensure that you are informing the relevant team members of your out-of-office plan. This includes:
+In accordance with our ["no ask, must tell"](/handbook/people-group/time-off-and-absence/time-off-types/) policy, ensure that you are informing the relevant team members of your out-of-office plan. This includes:
 
 - SAE/AE and SA for the accounts you cover
 - [Backup CSM](#backup-csms)

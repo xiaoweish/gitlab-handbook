@@ -29,6 +29,8 @@ Updating an app is done by updating the source code of the app.
 
 You should also do this in a way that creates a MR. Said MR should always be peer reviewed before merging (the MR should enforce this).
 
+When the MR is created/update, you can force deploy that exact code for the app using the pipeline run on the merge request. It contains a manually run job that will deploy it to the sandbox.
+
 ## Deactivating an app
 
 Deactivating an app requires a very manual process. When deactivating an app, you must:
@@ -60,6 +62,6 @@ This will produce the zipfile `application.zip` in the `data` folder of your loc
 
 ## Exception deployment
 
-Some changes, such as bug fixes, warrant an immediate deployment. 
+Some changes, such as bug fixes, warrant an immediate deployment.
 
 To perform an exception deployment for an app, navigate to the app project in question, go to the scheduled pipelines page, and click the play button. This will trigger a sync job for the app.

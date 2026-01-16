@@ -34,7 +34,7 @@ Channel partners are ultimately responsible for the execution of these campaigns
 
 ## Joint Marketing with the Channel
 
-The Channel Marketing Manager works with the Field Marketing team to identify upcoming field marketing events and activities that channel partners can participate in for joint go-to-market activities. Both the Channel Marketing Managers or the Field Marketing Managers can suggest campaigns for marketing-ready channel partner participation. Requirements for this joint marketing can be [found here](/handbook/marketing/field-marketing/#the-field-marketing-team-will-work-with-channel-partners-that-have-successfully).
+The Channel Marketing Manager works with the Field Marketing team to identify upcoming field marketing events and activities that channel partners can participate in for joint go-to-market activities. Both the Channel Marketing Managers or the Field Marketing Managers can suggest campaigns for marketing-ready channel partner participation.
 
 ## Current Service Offerings
 
@@ -67,7 +67,7 @@ The goal is that we eventually have our partners aligned to our planning cycle, 
 2. The CMM builds a strategic plan of campaigns with the Channel partner's marketing contact. The team is expected meet on as frequent of a basis as is needed to support the plan. At least bi-monthly.
 3. In advance of the due date for the plans (due dates listed above), the CMM is expected to add their plan directly into [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Our CMMs need to add their plan into Allocadia as this is where we track our program spend and can run reports based on the various attributes in the Allocadia details panel.
 4. Each campaign run by the CMM should have a [related epic](https://gitlab.com/gitlab-com/marketing/channel-marketing/-/issues/new?issuable_template=MDF_Campaign ) that further details out with the specific campaign entails.
-5. In advance of the quarterly scheduled QBR, which is run in alignment with [Q1, Q2, Q3 & Q4 Field Marketing QBR schedule](/handbook/marketing/field-marketing/#field-marketing-planning), the CMM's will complete this [regional deck](https://docs.google.com/presentation/d/10bUd4Zdk1NmbQB_a-JT_bBE5-fnZ7xZ9mElga4kn3-8/edit#slide=id.g1287bf62b57_0_209). This deck should be shared with the regional channel sales directora as well as the partner account managers (PAMs) and partner territory managers (PTMs).
+5. In advance of the quarterly scheduled QBR, which is run in alignment with Regional Marketing's QBR schedule, the CMM's will complete this [regional deck](https://docs.google.com/presentation/d/10bUd4Zdk1NmbQB_a-JT_bBE5-fnZ7xZ9mElga4kn3-8/edit#slide=id.g1287bf62b57_0_209). This deck should be shared with the regional channel sales directora as well as the partner account managers (PAMs) and partner territory managers (PTMs).
    - Communication about the campaign should happen in the epics, this Google slide deck is for the purpose of the QBR and high-level plan sharing. Allocadia,the epics and issues are the SSOT.
    - While it is our goal to avoid mid-execution timed campaigns, it is possible to submit for approval mid-planning cycle. Should that be the case, you do not need to go back into your QBR deck and add the activity.
 6. On a bi-annual basis (every 6 months) our CMMs are responsible for creating a [scorecard](https://docs.google.com/spreadsheets/d/1MuyKcDYMeIdfIcRGSzfLgy0SmGUG8ASPrhb4W0iHxkk/edit#gid=0&range=A1) with our partners. We have this scorecard in order to align around what's mutually important to the success of both of our business and to help with goal setting for future quarters. This should be built in collaboration with the Marketing-Ready Channel partner.
@@ -138,7 +138,7 @@ GitLab Marketing Ready partners have access to the proposal-based GitLab Marketi
          - partner has an approved business plan with GitLab
          - has a list of focus accounts mapped with GitLab
          - has a dedicated person who manages leads sent to the partner by GitLab (Partner Prospect Admin)
-         - acknowledges the [lead passing and recall process](/handbook/marketing/marketing-operations/vartopia/#partner-recall)
+         - acknowledges the [lead passing and recall process](/handbook/marketing/marketing-operations/impartner/#partner-recall)
          - has a dedicated marketing responsible person to work on the join activities with GitLab
          - has regular calls with the GitLab Channel Marketing Manager
          - acknowledges the [MDF Policy](/handbook/resellers/channel-program-guide/mdf/) and requirements for MDF process (Requests and Claims)
@@ -231,65 +231,83 @@ Responsible for Planning, and MDF allocation of APAC Managed Partners. Works clo
 
 - GitLab Partner Handbook: https://handbook.gitlab.com/handbook/resellers/channel-tools-resources/#gitlab-partner-portal
 
-## Operational set up of Partner Marketing Campaigns
+## Partner Marketing Campaigns
 
-The Channel and Alliance share the same operations/process in Marketo. They both require [CRM Partner ID](/handbook/marketing/channel-marketing/#crm-partner-id) in their [list import](/handbook/marketing/channel-marketing/#list-import-for-partner-leads) and [UTM parameter](/handbook/marketing/channel-marketing/#utm-parameter-url) (form fills).
+Channel and Alliance partners use the same Marketo operations process, both requiring [CRM Partner ID](/handbook/marketing/channel-marketing/#crm-partner-id) for [list imports](/handbook/marketing/channel-marketing/#list-import-for-partner-leads) and [UTM parameters](/handbook/marketing/channel-marketing/#utm-parameter-url).
 
-We have two smart campaigns the filter the CRM Partner IDs by Alliance and Channel Partner lead.
+Two smart campaigns filter leads by partner type:
 
-1. [Channel Partner](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC32767A1) - When CRM Partner ID reflects a Channel Partner Account ID (18), then it will populate the Vartopia Partner Account required to sync to Vartopia, mark the leads as marketing suspended, and additional fields to support the Channel Partner lead workflow.
-1. [Alliance Partner](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC33550A1ZN19) - When CRM Partner ID reflects an Alliance Partner Account ID (18), it doesn't populate the Vartopia Partner Account.
+1. **[Channel Partner](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC32767A1)** - Populates Impartner Partner Account, suspends marketing, sets Channel workflow fields
+2. **[Alliance Partner](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC33550A1ZN19)** - Does not populate Impartner Partner Account
 
-The main difference between Channel vs Alliance partner leads are:
-
-|                        | CRM Partner ID (For list import and form fills) | Passed to Partners via Vartopia | Marketing Suspended | Lead Score | Responsible for Lead Follow Up |
+|                        | CRM Partner ID (For list import and form fills) | Passed to Partners via Impartner | Marketing Suspended | Lead Score | Responsible for Lead Follow Up |
 | ---------------------- | ----------------------------------------------- | ------------------------------- | ------------------- | ---------- | ------------------------------ |
 | Channel Partner leads  | Yes                                             | Yes                             | Yes                 | No         | Partner                        |
 | Alliance Partner leads | Yes                                             | No                              | No                  | Yes        | GitLab S/BDRs                    |
 
-An addition, Interesting Moment also highlights whether a lead participates in a Channel or Alliance campaign.
+Interesting Moments automatically identify partner type:
+> ALLIANCE LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
+>
+> CHANNEL LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}
 
-Example:
-> ALLIANCE LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}. Location: {{my.event location}}
+For Channel Partner CRM IDs critical to the lead flow, click [here](https://gitlab.my.salesforce.com/00O4M000004aSq6). Alliance Partner CRM IDs can be found [here](https://gitlab.my.salesforce.com/00O8X000008mxIb).
 
-and
-> CHANNEL  LEAD with {{my.Partner Name}} visited Booth at {{my.event name}} on {{my.event date}}. Location: {{my.event location}}
+## Channel Campaign Setup Overview
 
-## Channel Marketing Campaigns
+Channel campaigns lead flows from Marketo → SFDC → Impartner via the ["Prospects" tab](/handbook/marketing/marketing-operations/impartner/), including MDF, Joint GitLab and Partner, and Partner Managed campaigns.
 
-This handbook page is to walk through the technical and operational setup of different partner campaign types from Marketo → SFDC → Vartopia, including Marketo and SFDC campaign set up for MDF, Joint GitLab and Partner, and Partner Managed Campaigns.
+General steps:
 
-The general steps required for creating a partner campaign include:
+1. Clone and update Marketo program template
+2. Sync Marketo program to Salesforce
+3. Import partner lead list
 
-1. Clone and update Marketo program template and tokens.
-2. Sync Marketo program to Salesforce - if necessary update campaign info.
-3. Import the partner lead list.
+Partner leads are suspended from GitLab marketing and excluded from [lead scoring](/handbook/marketing/marketing-operations/marketo/#scoring-model) when passed to partners. Marketing communications and lead scoring resume when leads are [recalled](/handbook/marketing/marketing-operations/impartner/#partner-recall) when they aren't actioned after a certain period of time.
 
-## Email Management
+Partner leads still receive operational emails. To exclude them, add `Impartner Partner Account` equals to blank to your smart list. [Read more](/handbook/marketing/marketing-operations/email-management/#partners-and-email-communication).
 
-When a lead is passed to a partner, they will be suspended from GitLab marketing unless they opt-in specifically to GitLab marketing after being passed, or the partner returns the lead to GitLab. Read more on the [email management page](/handbook/marketing/marketing-operations/email-management/#partners-and-email-communication).
+**Note: [SSOT - ALL EMAILABLE](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52996261A1) excludes partner leads.**
 
-Keep in mind, they will still be eligible for `operational` email sends - which includes most follow up emails. If you want to exclude them, you will need to add a parameter to the smart list of that send campaign to say `Prospect Share Status` not equal to `Pending, Sending to Partner, Accepted`.
+## Partner Notifications
 
-Note that the smart list, [SSOT - ALL EMAILABLE](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SL52996261A1) already excludes partner leads.
+Partners receive automated email notifications at two key stages of the partner lead lifecycle: immediately when leads are shared with them through Impartner, and when leads approach their recall deadline after 30 days of inactivity.
 
-## Scoring
+### Notification Types
 
-Leads that are actively being worked by the partner will be excluded from scoring. Once they are no longer being worked by the partner, they will be scored again. More details on the [scoring page](/handbook/marketing/marketing-operations/marketo/#scoring-model).
+#### Partner Lead Notification
 
-## Channel Partner Lead Sharing via Vartopia
+Partners are alerted within 24 hours when new leads are synced to their Impartner portal.
 
-Leads generated from Channel Marketing campaigns are shared to Channel Partner in Vartopia where they can accept, reject and action by Partners. There are specific fields that are required to allow leads to sync, to list a few: `Vartopia Partner Account`, `Prospect Share Status` and `Partner Prospect Status`. Learn more, see the [Vartopia](/handbook/marketing/marketing-operations/vartopia/) handbook page.
+- **Campaign ID**: [34955](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC34955A1ZN19)
+- **Smart List**: [SL53541997 (Within 24 hours leads shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53541997A1LA1)
+- **Timing**: Triggered for leads shared in the previous 24-hour period
 
-Note that Channel Partners refer to Vartopia as `Prospects` in the Partner Portal, as they can only access Vartopia through SSO via the portal.
+#### Lead Recall Notification  
 
-### Partner Recall
+Partners receive advance notice when leads are approaching their 30-day recall deadline due to inactivity.
 
-The recall process is built to be able to pull back partner leads that are not being actioned in Vartopia. Not all partner leads are subject to recall, only Joint GitLab and Partner campaign leads can be recalled. [See the full overview.](/handbook/marketing/marketing-operations/vartopia/#partner-recall)
+- **Campaign ID**: [37430](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC37430A1)
+- **Smart List**: [53542010 (23rd day lead is shared)](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SL53542010A1LA1)
+- **Timing**: Sent on day 23 after initial lead sharing (7 days before 30-day recall)
 
-## CRM IDs for Channel and Alliance Partners
+### Technical Implementation
 
-For a running list of Channel Partners and their CRM IDs, which is critical to the channel partner lead flow, click [here](https://gitlab.my.salesforce.com/00O4M000004aSq6), while the `CRM Partner ID` for Alliance Partners can be found [here](https://gitlab.my.salesforce.com/00O8X000008mxIb).
+#### Workato Integration
+
+All partner notifications are orchestrated through Workato to ensure reliable delivery and prevent duplicate communications. Workato consolidates multiple lead notifications into single, digest-style emails sent to each partner.
+
+#### Required Fields
+
+The notification system depends on two critical Impartner fields:
+
+- **Partner Synced Date**: Timestamp capturing when the lead was first synced to Impartner
+- **Partner Contact Email**: Primary email address for the designated partner contact
+
+#### Notification Logic
+
+- **Daily Processing**: System identifies leads synced within the last 24 hours and sends consolidated notifications to respective Partner Contact Email addresses
+- **Recall Timing**: On day 23 post-sync, partners receive recall reminder notifications
+- **Delivery Method**: One consolidated email per partner, regardless of lead volume
 
 ## Types of Partner Campaigns
 
@@ -297,48 +315,150 @@ Partners have many different type of campaigns that fit into specific categories
 
 - [MDF Campaigns](/handbook/marketing/channel-marketing/#mdf-campaigns)
 - [Joint Campaigns](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns)
-  - Events
-  - Webinar
-  - [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events)
+- [Partner Sponsored Events](/handbook/marketing/channel-marketing/#partner-sponsored-events)
 - [Partner Managed Campaigns](/handbook/marketing/channel-marketing/#partner-managed-campaigns)
-  - Impartner Program
-  - Partner Campaign
-
-### Issue first - Partner Pilot
-
-In an attempt to extend our GitLab [CREDIT](/handbook/values/#credit) values to our partner ecosystem, the EMEA teams have decided to run a pilot with partners where the partner will be invited to collaborate in GitLab issues for joint event execution. More info can be found in the [Partner Pilot Issue.](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/7263)
 
 ### MDF Campaigns
 
-[MDF campaigns](/handbook/resellers/channel-program-guide/mdf/) involve financial support or funds provided by GitLab to the Channel Partners to manage a lead generation campaign. These campaigns follow their own processes not found on the campaigns-and-programs page.
+[MDF campaigns](/handbook/resellers/channel-program-guide/mdf/) involve financial support or funds provided by GitLab to the Channel Partners to manage a lead generation campaign. These campaigns follow their own processes not found on the campaigns-and-programs page. Follow the [MDF Campaign handbook](/handbook/marketing/channel-marketing/mdf-operations-process/) for complete setup steps.
 
-🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/#mdf-campaign)
+ 🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/)
 
-Before starting this steps, note you'll need to have already set up the [Allocadia](/handbook/marketing/strategy-performance/allocadia/#channel-marketing-set-up) subcategory and line item.
+### Joint GitLab and Partner Campaigns
 
-**Step 1: Setup Marketo Program**
+When GitLab and Partners participate in campaigns together including events, webinars and more.
 
-1. Clone Marketo Template and update program name: [YYYYMMDD__MDF_000_Partner_Name_Region_Event_Name](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/PG11842A1).
-1. Select the Program Name on the Summary page, this will unlock a description, where you will update description with the links to the SFDC MDF request, Coupa ID and Allocadia ID (if you have it), then `Save`.
+🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/#joint-partner-campaign)
+
+Use the [campaigns and programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#marketo-program-and-salesforce-campaign-set-up) to select and clone the appropriate Marketo template. Follow the additional instructions below to ensure data integrity for partner campaign tracking.
+
+Update Marketo tokens `{{My.Partner Name}}` only if using token partner forms. Example:  `By registering for this GitLab and {{My.Partner Name}} event....`
+
+#### Online Campaign - Lead Capture via Form/Landing Page
+
+The following instructions is for joint campaign run with one partner, and must be completed prior to launch.
+
 1. Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
+1. Update `Registration Landing Page` to use `FORM 3146: Partner + GitLab Joint Event with Token`
+   - To update the page:
+       - Right click `Registration Landing Page`, edit draft.
+       - Under Elements, find Custom Form and double click on the form.
+       - Update Edit Form Settings, select: `FORM 3146: Partner + GitLab Joint Event with Token` and click `Swap`.
+       - Top right, `Landing page Action` select for the dropdown menu, then click `Approve and Close`.
+1. Processing `Registration` Smart Campaign
+    1. Processing smart campaign's Smart list must reference the landing page used in Program.
+    2. Schedule, `Activate` smart campaign.
+1. Set up asset expiration as [described here](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases), if needed.
+1. (no setup needed) Marketo will process.
+    1. If there is a `CRM Partner ID`,
+        1. Set `Impartner Partner Account`
+        1. Set `Partner Consent` = `True`.
+1. (no setup needed) Interesting moments will dynamically change if there is a partner involved to reflect that.
+1. (no setup needed) [Traction](/handbook/marketing/marketing-operations/traction-lead-complete/#joint-partner-campaign) picks up from there, and the lead is routed accordingly to either GitLab or the Partner in Impartner.
 
-**Step 2: Sync Marketo Program to SFDC**
+##### Running a Joint Campaign with Multiple Partners?
+
+The process above will work for an event with **multiple partners** driving to it. Make sure they have their [UTM Parameter URL](/handbook/marketing/channel-marketing/#utm-parameter-url) correct when sending traffic to the registration page. You can use the `Form 2432: Partners` which doesn't require the use of tokens, and provides a generic partner consent messaging that can apply to all partners.
+
+#### In-Person Campaign - Lead Capture via List Upload
+
+If a form/landing page isn't available to capture registrations, see [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
+
+The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list.
+
+### Partner Sponsored Events
+
+GitLab allows Channel Partners to sponsor our owned events (example - Corporate Events runs an owned event involving partner sponsors). The leads acquired by the Channel Partner will be shared regardless of their `Lead Status` and `BDR Prospecting Status` and will not be applicable to the recall process despite `Lead Source` = `Owned Event` and not `Partner Qualified Lead`.
+
+`Lead Acquisition Source` needs to be manually updated to `Partner Sponsored Event` in the Marketo program flow. To do so, the steps below must be followed.
+
+**Step 1**: Should there be any Partner sponsors, the Partner Marketing team specify to Marketing Operations team which campaign/program and Channel Partners are the sponsors.
+
+**Step 2**: Marketing Ops team will need to update the program flow.
+
+**Step 2a**: Update the smart campaign flow according to the lead creation method:
+
+- For online lead creation via form submission, update `01b - Registration`
+- For offline lead creation via list import, update `02b - Manual Upload Processing`
+
+**Step 2b**: Update the data change value from:
+
+ > If `Impartner Partner Account` is not empty, `Lead Acquisition Source` change value to `Owned Event`
+
+ to
+
+ > If `Impartner Partner Account` is empty, leave blank (Do Nothing).
+
+**Step 2c**: Add Choice: If `Impartner Partner Account` is equal to `Account ID of the Partner Sponsor (s)`, `Lead Acquisition Source` change value to `Partner Sponsored Event`
+
+### Partner Managed Campaigns
+
+Partner managed campaigns are marketing activities organized and leads generated are owned by partners.
+
+#### Partner Campaigns
+
+Note that this type of campaign are not generated by MDF.
+
+**Step 1: Setup in Marketo**
+
+1. Clone the Marketo program template: [YYYYMMDD__Partner_Name_Event_Name_Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/PG16629A1)
+2. Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
+
+**Step 2: Sync to Salesforce Campaign**
 
 1. In the Marketo Program Summary page, in `Salesforce Campaign Sync`, click on `Not Set`.
 1. `Salesforce Campaign Sync` will pop up, with a `Campaign` dropdown, select `Create New`, then `Save`. This will automatically populate the campaign tag, so you do not need to edit anything.
 
-**Step 3: Update SFDC Campaign**
+**Step 3: Update Salesforce Campaign**
 
-1. Under `Vartopia Partner Information`, select the `Partner Account` and check `Sync to Vartopia` for the campaign to sync to Vartopia.
-1. `Budgeted Cost` in SFDC pulls from your plan number, not your forecast number from Allocadia. If you do not have a plan cost in Allocadia then `Budgeted Cost` in SFDC will remain blank. If this is the case, you will want to add in your `Budgeted Cost` manually into your SFDC campaign.
-1. Under `MDF Request`, select the corresponding `MDF Request` to successfuly link to SFDC campaign.
-1. Once Allocadia has updated the SFDC campaign, you will need to double check `Campaign Type` and make sure it still says `Partner - MDF`. If it does not, please update the field.
+1. Update  `Campaign Type Details`
+1. Change the  `Campaign Owner`  to your name
+1. Update  `Start Date`  to the date of launch
+1. Update  `End Date`  to when the campaign concludes
+1. Update  `Budgeted Cost`  - If cost is $0 list 1 in the Budgeted Cost field. - NOTE there needs to be at least a 1 value here for ROI calculations, otherwise, when you divide the pipeline by 0 you will always get 0 as the pipe2spend calculation.
+1. Update  `Region`  and  `Sub-region`  if you have the data available
+1. Update  `Is a Channel Partner Involved?` = `Yes`
+1. Update  `Channel Partner Name`
+1. Click `Save`.
 
-**Step 4: Update List Upload Request Issue**
+**Step 4: List Import**
 
-The list import issue will be automatically be created via [Allocadia - GitLab issue integration](/handbook/marketing/strategy-performance/allocadia/#how-to-create-a-channel-marketing-issues-from-allocadia).
+Follow the steps in [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
 
-Skip to step 2 of the list import [instructions](/handbook/marketing/channel-marketing/#list-import-for-partner-leads) for partner leads.
+## Lead Sharing to non-Reseller Partner
+
+This process applies when sharing webinar leads with co-marketing partners who are not enrolled in GitLab's partner program and therefore cannot access the standard partner portal for lead sharing.
+
+### Required Consent Language
+
+To ensure compliance when sharing leads with non-partner affiliates, the webinar registration form must include both of the following disclaimers:
+
+**Disclaimer 1 (GitLab Consent):**
+
+> I would like to receive emails from GitLab about products, services and events. GitLab will process your personal data in accordance with the GitLab Privacy Statement found at https://about.gitlab.com/privacy/.
+
+**Disclaimer 2 (Affiliate Sharing Consent):**
+
+> I agree to allow GitLab to share my personal data with its webinar affiliates as applicable, who may send you marketing communications in accordance with the affiliate's privacy policy.
+
+### Data Sharing Method
+
+**Approved Tool: Google Drive**
+
+Process:
+
+1. Export the lead data to an appropriate format
+2. Upload the file to Google Drive
+3. Share the file with only the approved recipient using specific email invitation (not link sharing)
+4. Verify the recipient has successfully accessed and downloaded the file
+Remove sharing access after confirmation of receipt
+
+**Security Notes:**
+
+- Google Drive is approved for Orange Data classification
+- Use caution with sharing settings to ensure only the intended recipient has access
+- Do not use public or "anyone with link" sharing options
+- Unshare the file promptly after the recipient confirms they have downloaded it
 
 <!--#### FY25 GitLab Sales Dev Working Partner Leads
 
@@ -397,113 +517,7 @@ This process requires the following platforms: Allocadia, Marketo, Salesforce, T
 5. Marketo -  Leads that are sent back to the partner will be updated with the partner fields ie. Partner Consent, Do Not Email = Partner Lead, Marketing Suspended, etc (Automated).
 -->
 
-### Joint GitLab and Partner Campaigns
-
-When GitLab and Partners participate in campaigns together including events, webinars and more.
-
-🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/#joint-partner-campaign)
-
-**NOTE**: For Vartopia sync, the campaign field, `Is Channel Partner Involved?` = `Yes`.
-
-First, use the general set up, found in [campaigns and programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#marketo-program-and-salesforce-campaign-set-up). The partner steps are nested in the typical Marketo program templates to clone. Once the campaign is cloned, follow the steps below in addition to the other setup steps found on the campaigns and programs page.
-
-All Marketo templates will have 2 tokens added to them that the campaign owner should update, {{My.Partner Name}}.
-
-- Partner Name: Does not need to be official, it will be used on the form consent language and interesting moments, so needs to be customer facing. Example:  `By registering for this GitLab and {{My.Partner Name}} event....`
-- Partner ID: All partner IDs can be [found here](/handbook/marketing/channel-marketing/#crm-ids-for-channel-and-alliance-partners).
-
-#### Online Campaign - Lead Capture via Form/Landing Page
-
-The following instructions is for joint campaign run with one partner, and must be completed prior to launch.
-
-1. Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
-1. Update `Registration Landing Page` to use `FORM 3146: Partner + GitLab Joint Event with Token`
-   - To update the page:
-       - Right click `Registration Landing Page`, edit draft.
-       - Under Elements, find Custom Form and double click on the form.
-       - Update Edit Form Settings, select: `FORM 3146: Partner + GitLab Joint Event with Token` and click `Swap`.
-       - Top right, `Landing page Action` select for the dropdown menu, then click `Approve and Close`.
-1. Processing `Registration` Smart Campaign
-    1. Processing smart campaign's Smart list must reference the landing page used in Program.
-    2. Schedule, `Activate` smart campaign.
-1. Set up asset expiration as [described here](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases), if needed.
-1. (no setup needed) Marketo will process.
-    1. If there is a `CRM Partner ID`,
-        1. Set `Vartopia Partner Account`
-        1. Set `Partner Consent` = `True`.
-1. (no setup needed) Interesting moments will dynamically change if there is a partner involved to reflect that.
-1. (no setup needed) [Traction](/handbook/marketing/marketing-operations/traction-lead-complete/#joint-partner-campaign) picks up from there, and the lead is routed accordingly to either GitLab or the Partner in Vartopia.
-
-##### Running a Joint Campaign with Multiple Partners?
-
-The process above will work for an event with **multiple partners** driving to it. Make sure they have their [UTM Parameter URL](/handbook/marketing/channel-marketing/#utm-parameter-url) correct when sending traffic to the registration page. You can use the `Form 2432: Partners` which doesn't require the use of tokens, and provides a generic partner consent messaging that can apply to all partners.
-
-#### Offline Campaign - Lead Capture via List Upload
-
-If a form/landing page isn't available to capture registrations, see [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
-
-The process above will work for an event with multiple partners driving to it. Make sure they have the partner ID properly appended to each person on the list. You still need to fill out the token, but only one value will be accepted. Please decide ahead of time who the `default` partner is that will receive the leads they did not source.
-
-### Partner Sponsored Events
-
-GitLab allows Channel Partners to sponsor our owned events. The leads acquired by the Channel Partner will be shared regardless of their `Lead Status` and `BDR Prospecting Status` and will not be applicable to the recall process despite `Lead Source` = `Owned Event` and not `Partner Qualified Lead`.
-
-`Lead Acquisition Source` needs to be manually updated to `Partner Sponsored Event` in the Marketo program flow. To do so, the steps below must be followed.
-
-**Step 1**: Should there be any Partner sponsors, the Partner Marketing team specify to Marketing Operations team which campaign/program and Channel Partners are the sponsors.
-
-**Step 2**: Marketing Ops team will need to update the program flow.
-
-**Step 2a**: Update the smart campaign flow according to the lead creation method:
-
-- For online lead creation via form submission, update `01b - Registration`
-- For offline lead creation via list import, update `02b - Manual Upload Processing`
-
-**Step 2b**: Update the data change value from:
-
- > If `Vartopia Partner Account` is not empty, `Lead Acquisition Source` change value to `Owned Event`
-
- to
-
- > If `Vartopia Partner Account` is empty, leave blank (Do Nothing).
-
-**Step 2c**: Add Choice: If `Vartopia Partner Account` is equal to `Account ID of the Partner Sponsor (s)`, `Lead Acquisition Source` change value to `Partner Sponsored Event`
-
-### Partner Managed Campaigns
-
-Partner managed campaigns are marketing activities organized and leads generated are owned by partners.
-
-#### Partner Campaigns
-
-Note that this type of campaign are not generated by MDF.
-
-**Step 1: Setup in Marketo**
-
-1. Clone the Marketo program template: [YYYYMMDD__Partner_Name_Event_Name_Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/PG16629A1)
-2. Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
-
-**Step 2: Sync to Salesforce Campaign**
-
-1. In the Marketo Program Summary page, in `Salesforce Campaign Sync`, click on `Not Set`.
-1. `Salesforce Campaign Sync` will pop up, with a `Campaign` dropdown, select `Create New`, then `Save`. This will automatically populate the campaign tag, so you do not need to edit anything.
-
-**Step 3: Update Salesforce Campaign**
-
-1. Update  `Campaign Type Details`
-1. Change the  `Campaign Owner`  to your name
-1. Update  `Start Date`  to the date of launch
-1. Update  `End Date`  to when the campaign concludes
-1. Update  `Budgeted Cost`  - If cost is $0 list 1 in the Budgeted Cost field. - NOTE there needs to be at least a 1 value here for ROI calculations, otherwise, when you divide the pipeline by 0 you will always get 0 as the pipe2spend calculation.
-1. Update  `Region`  and  `Sub-region`  if you have the data available
-1. Update  `Is a Channel Partner Involved?` = `Yes`
-1. Update  `Channel Partner Name`
-1. Click `Save`.
-
-**Step 4: List Import**
-
-Follow the steps in [List Import for Partner Leads](/handbook/marketing/channel-marketing/#list-import-for-partner-leads).
-
-## Distributor Campaigns
+<!--## Distributor Campaigns
 
 ### Carahsoft
 
@@ -514,155 +528,7 @@ The purpose of this use case is to allow Value-Add campaigns to be available in 
 1. Carahsoft - Add the Event/Activity Name and Campaign Code to the [Carahsoft Marketing Plan spreadsheet](https://docs.google.com/spreadsheets/d/12HTBd4wye-G-Ep6-WKFQ6dtYkambLN2U-OMihzF0NFE/edit)
 1. Gabby - Assign Salina to the Campaign Code column
 1. Salina - Create the SFDC campaign and add Campaign Name and Campaign Code to the [Smartsheet](https://app.smartsheet.com/sheets/Jrr5PhjRjRfH965FqrvCq7GC9p56whHXp22C98m1). This will allow the Campaign Name to be displayed on the Distributor Marketing Campaign.
-1. Salina - Add SFDC Campaign ID, SFDC Campaign Link and confirm the campaign name has been added to the Smartsheet under the `Added to smartsheet` column.
-
-#### Campaigns Worked by Sales Dev
-
-This is not an MDF campaign, as referenced in the name, it's a value-added where the leads will be worked by the Sales Dev team. [Video recording](https://youtu.be/WwWYFCmPs7M) available
-
-1. Setup Allocadia
-    1. Create a subcategory and line item
-    1. Update `Worked by Sales Dev` to `True` on the subcategory (required)
-    1. Open GitLab epic and issues using the GitLab issue - Allocadia integration. The GitLab epic and issues will include an issue template called, [Partner Sales Campaign - BDR Collaboration Template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/Partner_Sales_BDR_Collaboration_Template.md?ref_type=heads). The purpose of this issue is to communicate how the Sales Dev team is expected to follow up with the campaign.
-       1. Tag the Public Sector Business Development & AMER SDR on the Partner Sales Campaign BDR issue for visibility.
-1. Follow the [instructions](/handbook/marketing/channel-marketing/#partner-campaigns) to setup Marketo Program and SFDC Campaign.
-   1. Setup in Marketo
-       1. Clone the appropriate FM program template
-       1. Go to the Program > My Token - Fill out the Tokens
-   1. Sync to Salesforce Campaign
-   1. Update Salesforce Campaign
-       1. Update `Is the Channel Partner Involved?` = Yes (Automated with Allocadia integration)
-       1. Update `Channel Partner Name` with Partner Name (Automated with Allocadia integration)
-       1. Mark campaign as `High Priority`
-1. Spreadsheet - Assign Salina to the [Carahsoft Marketing Plan spreadsheet](https://docs.google.com/spreadsheets/d/12HTBd4wye-G-Ep6-WKFQ6dtYkambLN2U-OMihzF0NFE/edit) to  Add Salesforce Campaign to [Smartsheet](https://app.smartsheet.com/sheets/Jrr5PhjRjRfH965FqrvCq7GC9p56whHXp22C98m1) (Interim process until the next iteration)
-1. Upload lead list via Google Drive
-    1. Include `CRM Partner ID`
-    1. Add `Partner Lead Worked by Sales Dev` = `True` column
-    1. Once imported, if the lead is net new, the source will be changed to `Partner Qualified Lead` (Automated)
-
-## Alliance Marketing Campaigns
-
-This section is to walk through the technical setup of webcasts hosted by GitLab and/or Alliance Partner. Unlike Channel leads, Alliance leads follow the regular [lead and contact statuses](/handbook/marketing/marketing-operations/#lead-and-contact-statuses) and [scoring model](/handbook/marketing/marketing-operations/#lead-scoring-lead-lifecycle-and-mql-criteria).
-
-<!--## Alliance Partner Lead Sharing via Impartner
-
-Leads generated from Alliance Marketing campaigns can be shared to Alliance Partners through Impartner. They will **only** see the lead list of the campaign members - unlike Vartopia, they do not need to accept or reject the leads.
-
-Note, we can only sync lead records on the lead object.
-
-The field requirement for leads to sync to Impartner include:
-1. Partner Account (ImpartnerPRM__PartnerAccount__c)
-2. Partner Contact (ImpartnerPRM__PartnerContact__c)
-
-More information can be found on the [Impartner](/handbook/marketing/marketing-operations/impartner/) page. -->
-
-## Webcast Setup
-
-All Marketo templates will have 2 tokens added to them that the campaign owner should update,`{{My.Partner Name}}`.
-
-The `CRM Partner ID` can be retrieved by identifying the `Account ID (18)` of the Alliance Partner - refer to this [list](https://gitlab.my.salesforce.com/00O8X000008mxIb).
-
-First, use the general set up found in [campaigns and programs page](/handbook/marketing/marketing-operations/campaigns-and-programs/#marketo-program-and-salesforce-campaign-set-up). The partner steps are nested in the typical Marketo program templates to clone. Once the campaign is cloned, follow the steps below in addition to the other setup steps found on the campaigns and programs page.
-
-<!--### On24 Webcast Hosted by GitLab - Lead Capture via Form
-
-GitLab can drive webcasts with Alliance Partners using On24. To incorporate the steps required for partners, follow these additional steps.
-
-**Step 1: Setup in Marketo**
-
- 1. Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
- 1. The registration landing page must have the following:
-    - `FORM 3299: Alliances` with a hidden field that captures  `utm_partnerid`.
-    - The **URL must include the utm parameter with the CRM Partner ID** to the landing page to lead to be associated with the Alliance partner.
- 1. Activate `01a Registration Flow (single timeslot)`
- 1. Activate `00 Interesting Moments` and interesting moments will dynamically change if there is a partner involved to reflect that.
- 1. (no setup needed) Marketo will process.
- 1. If there is a  `CRM Partner ID`
-     1. Set  `CRM Partner ID (Look up)`
-     2. Set  `Partner Type` = `Alliance Partner` (by Salesforce)
-
-**Step 2: Update SFDC Campaign**
-
-1. Update  `Campaign Type Details`
-1. Change the  `Campaign Owner`  to your name
-1. Update  `Start Date`  to the date of launch
-1. Update  `End Date`  to when the campaign concludes
-1. Update  `Budgeted Cost`  - If cost is $0 list 1 in the Budgeted Cost field. - NOTE there needs to be at least a 1 value here for ROI calculations, otherwise, when you divide the pipeline by 0 you will always get 0 as the pipe2spend calculation.
-1. Update  `Region`  and  `Sub-region` if you have the data available
-1. Update  `Budget Holder`
-1. Update  `Is an Alliance Partner Involved?`
-1. Update  `Alliance Partner Name`
-1. Click `Save`.-->
-
-### Webcast Hosted by Alliance Partner - Lead Capture via List Upload
-
-**NOTE:** Upon list import, ensure the Google sheet column for `CRM Partner ID` is populated, this will help associate the partner lead with the Alliance partner.
-
-If a form isn't available to capture registration, follow these additional steps:
-
-**Step 1: Update Tokens in Marketo**
-
-- Update the Marketo tokens: `{{my.Partner Name}}` with Partner Name.
-
-**Step 2: Update SFDC Campaign**
-
-1. Update  `Campaign Type Details`
-1. Change the  `Campaign Owner`  to your name
-1. Update  `Start Date`  to the date of launch
-1. Update  `End Date`  to when the campaign concludes
-1. Update  `Budgeted Cost`  - If cost is $0 list 1 in the Budgeted Cost field. - NOTE there needs to be at least a 1 value here for ROI calculations, otherwise, when you divide the pipeline by 0 you will always get 0 as the pipe2spend calculation.
-1. Update  `Region`  and  `Sub-region` if you have the data available
-1. Update  `Budget Holder`
-1. Update  `Is an Alliance Partner Involved?`
-1. Update  `Alliance Partner Name`
-1. Click `Save`.
-
-**Step 3: Update `CRM Partner ID` Column in Google Sheet**
-
-- In the list upload, include the `CRM Partner ID` value in the [spreadsheet](https://docs.google.com/spreadsheets/d/1dzFqwjoBat8sna0uZu9RSVTsPvAZnJ4Xx4GkZllAUD0/edit#gid=257616838) column. If the lead is not associated with an Alliance partner, leave the column blank.
-
-**Step 4: Update List Upload Request Issue**
-
-- Please follow the [list import criteria and guidelines](/handbook/marketing/marketing-operations/list-import/#import-methods-and-their-sla).
-
-## Webcast Hosted by Alliance Partners - Leads Shared via Labra
-
-**Note**: You need access to the Labra Leads object in Salesforce to be able to view the leads
-
-**Step 1: Setup in Marketo**
-
-1. Clone Marketo Template: [YYYYMMDD_ExternalWebcastVendorName_Topic_Region](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/PG5523A1)
-2. Update the Marketo tokens: {{my.Partner Name}} with Partner Name and {{my.CRM Partner ID}} with [Account ID (18)](/handbook/marketing/channel-marketing/#crm-ids-for-channel-and-alliance-partners).
-
-**Step 2: Update SFDC Campaign**
-
- 1. Update `Campaign Type Details`
- 2. Change the `Campaign Owner` to your name
- 3. Update `Start Date` to the date of launch
- 4. Update `End Date` to when the campaign concludes
- 5. Update `Budgeted Cost` - If cost is $0 list 1 in the Budgeted Cost field. - NOTE there needs to be at least a 1 value here for ROI calculations, otherwise, when you divide the pipeline by 0 you will always get 0 as the pipe2spend calculation.
- 6. Update `Region` and `Sub-region` if you have the data available
- 7. Update `Budget Holder`
- 8. Update `Is an Alliance Partner Involved?`
- 9. Update `Alliance Partner Name`
-10. Click Save.
-
-Step 3: Export Leads from Salesforce
-
-1. Duplicate [Salesforce Labra Leads Report](https://gitlab.my.salesforce.com/00OPL000003D1vp)
-   1. Update `AWS Campaign Name` with the desired campaign name
-   2. Export report as a CSV
-
-**Step 4: List Import**
-
-1. Clone [Google Sheet template](https://docs.google.com/spreadsheets/d/143REaMQLyIy7to-CFktL45TTTLZxBQRJUDIOMCA3CVo/edit#gid=257616838).
-2. Add Labra Leads to the spreadsheet.
-3. Add CRM Partner ID Column in Google Sheet.
-   1. Notes, in the list upload, include the CRM Partner ID value in the spreadsheet column. If the lead is not associated with an Alliance partner, please leave the column blank.
-4. Follow the general [list import criteria and guidelines](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) for the list import spreadsheet.
-   1. Ensure the Countries, States and the Program Member Statuses are an exact match to the picklist values.
-   2. Leads should not be marked as `Opt-In`, unless they specifically opted into **GitLab** emails.
-5. Once the spreadsheet is completed, proceed with [self service list import](/handbook/marketing/marketing-operations/automated-list-import/) steps 3-6.
+1. Salina - Add SFDC Campaign ID, SFDC Campaign Link and confirm the campaign name has been added to the Smartsheet under the `Added to smartsheet` column.-->
 
 ## List Import for Partner Leads
 
@@ -671,11 +537,11 @@ Step 3: Export Leads from Salesforce
    1. For specific instructions related to Partner, here what you need to know:
         1. Ensure the `CRM Partner ID` column is populated with the Account 18 (ID)
         1. Lead should not be marked as `Opt-In`, unless they specifically opted in to **GitLab** emails.
-        1. Phone number is mandatory for Vartopia sync, make sure that field is populated.
+        1. Phone number is mandatory for Impartner sync, make sure that field is populated.
 1. Once spreadsheet is completed, proceed with [self service list import](/handbook/marketing/marketing-operations/automated-list-import/) instructions.
 1. (no setup needed) Marketo will process.
     1. If there is a `CRM Partner ID` that equals to a Channel Partner Account ID (18),
-        1. Set `Vartopia Partner Account` - if CRM Partner ID is associated to a Channel Partner.
+        1. Set `Impartner Partner Account` - if CRM Partner ID is associated to a Channel Partner.
         1. Set `Partner Consent` = `True`
     1. If `CRM Partner ID` equals to a Alliance Partner Account ID (18),
         1. Do nothing.
@@ -697,7 +563,7 @@ You can use the [Partner UTM Builder](/handbook/marketing/utm-strategy/#how-to-c
 
 Below are the glossary of fields used for Channel and Alliance partner campaigns and workflows.
 
-|                                                                                                 | Channel Partner | Channel Partner | Distributor | Distributor | Alliance Partner | Alliance Partner |
+<!--|                                                                                                 | Channel Partner | Channel Partner | Distributor | Distributor | Alliance Partner | Alliance Partner |
 | ----------------------------------------------------------------------------------------------- | --------------- | --------------- | ----------- | ----------- | ---------------- | ---------------- |
 |                                                                                                 | Leads           | Records         | Leads       | Records     | Leads            | Records          |
 | [Alliance Record](https://gitlab.my.salesforce.com/00N4M00000IW0Al?setupid=LeadFields)          |                 |                 |             |             |                  | X                |
@@ -710,9 +576,8 @@ Below are the glossary of fields used for Channel and Alliance partner campaigns
 | [Partner Manager](https://gitlab.my.salesforce.com/00N8X00000HNDnd?setupid=LeadFields)          | X               |                 |             |             |                  |                  |
 | [Partner Type](https://gitlab.my.salesforce.com/00N8X00000HNKlG?setupid=LeadFields)             | X               |                 | X           |             | X                |                  |
 | Subscribe - Partner                                                                             | X               |                 | X           |             | X                |                  |
-| [Vartopia Partner Account](https://gitlab.my.salesforce.com/00N8X00000FnjVo?setupid=LeadFields) | X               |                 |             |             |                  | |
-
-Go to the [Vartopia page](/handbook/marketing/marketing-operations/vartopia/) to review fields that are relevant to Vartopia.
+| [Impartner Partner Account](https://gitlab.my.salesforce.com/00N8X00000FnjVo?setupid=LeadFields) | X               |                 |             |             |                  | |
+-->
 
 ### Alliance Record
 
@@ -745,13 +610,6 @@ This field indicates when a lead has granted consent to allow their information 
 ### Partner Type
 
 This field specifies when a partner lead is associated with a Channel or Alliance Partner account.
-
-### Partner Managed
-
-This field marks when a lead is managed by a Channel Partner via Vartopia. `Vartopia Partner Account` must be populated and their `Prospect Share Status` and `Partner Prospect Status` must have a status that suggests they are being worked on by a Channel Partner.
-
-- Partner Prospect Status = `Qualifying`, `Qualified` or `Converted to DR`, or
-- Prospect Share Status = `Sending to Partner`, `Pending` or `Accepted`.
 
 ### Partner Manager
 

@@ -84,10 +84,6 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
 
 1. Replace the contents of `main.go` with the AI generated code by copying and pasting or using the insert button on the code snippet in the Duo Chat window.
 
-1. We will need to make sure that your runner has access to the Go-Figure dependency. Add the following line as the first line of your `build app` job in your `.gitlab-ci.yml` file:
-
-      ```- go get github.com/common-nighthawk/go-figure```
-
 1. Your `.gitlab-ci.yml` file should now look like this:
 
    ```yml
@@ -100,9 +96,7 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
    build app:
      stage: build
      script:
-       - go get github.com/common-nighthawk/go-figure
        - go run main.go
-
    ```
 
 1. From the left sidebar, select **Source Control**.

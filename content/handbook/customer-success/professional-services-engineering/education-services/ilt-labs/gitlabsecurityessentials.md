@@ -19,8 +19,8 @@ description: "This Hands-On Guide walks you through the lab exercises in the Git
 Here are some quick links that may be useful when reviewing this Hands-On Guide.
 
 * [GitLab Security Essentials Course Description](https://university.gitlab.com/pages/security-training/)
-* [GitLab Security Essentials Certification Details](https://university.gitlab.com/pages/certifications/))
+* [GitLab Security Essentials Certification Details](https://university.gitlab.com/pages/certifications/)
 
 ## Suggestions?
 
-If you wish to make a change to the *GitLab Security Essentials Hands-On Guide*, please submit your changes via Merge Request!
+If you wish to make a change to the labs, please submit your changes via Merge Request.

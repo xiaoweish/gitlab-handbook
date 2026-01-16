@@ -5,7 +5,7 @@ description: "Information on required offboarding documents & notices"
 
 ## GitLab, Inc. & GitLab Federal LLC
 
-Pointing you to this handbook page serves as our mechanism to provide the required notice(s) to you. Please find your specific State (if applicable) to access these notices. For any questions, please contact `people-connect@gitlab.com`.
+Pointing you to this handbook page serves as our mechanism to provide the required notice(s) to you. Please find your specific State (if applicable) to access these notices. For any questions, please contact `people_operations@gitlab.com`.
 
 {{% details summary="GitLab, Inc. & GitLab Federal LLC" %}}
 

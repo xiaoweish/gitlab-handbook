@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/gitlab
 
 {{% alert title="Note" color="primary" %}}
 
-Support Team YAML file changes are classified as ad-hoc. Once changes are merged into the default branch, they are synced to Redis and live.
+Support Team YAML file changes are classified as ad-hoc. Once changes are merged into the default branch, they are live.
 
 This can mean changes can cause severe problems if you have not thoroughly tested them.
 
@@ -36,5 +36,3 @@ Customer Support Operations is not normally the one making the changes. We usual
 {{% /alert %}}
 
 Making the changes would be done by modifying the files within the project. You should also do this in a way that creates a MR. Said MR should always be peer reviewed before merging (the MR should enforce this).
-
-Once the MR is merged, they will then be synced into Redis (and used in our wider systems).

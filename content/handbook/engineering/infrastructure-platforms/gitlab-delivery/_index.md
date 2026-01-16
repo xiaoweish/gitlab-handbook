@@ -28,17 +28,22 @@ GitLab Delivery stage is responsible for ensuring seamless, reliable, and effici
 
 The GitLab Delivery Stage is composed by the following teams:
 
-- [GitLab Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
-- [Operate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/#distribution-deploy-team) (subject to change)
-- [Framework](/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/)
-- [GitLab Release](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#deliveryreleases)
-- [GitLab Deploy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#deliverydeployments)
+- [Build](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/)
+- [Operate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/)
+- [Release & Deploy](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
 
 <!-- to add links to single teams pages -->
 
 ## Performance indicators
 
 TBD
+
+## How We Live Our Values
+
+The Delivery Stage endeavors to embody our CREDIT values through our daily work. Here are a few examples:
+
+- Psychological Safety: We aim to make sure that every member of the Delivery stage can show up to work as their full selves. We do our best to keep the feedback loop as short as possible.
+- Celebrating wins: We take moments to publicly celebrate the hard work our teams do. Whether it's a demo or a few sentences in the #thanks channel, we want to make sure that our gratitude for our team's contributions are made known.
 
 ## On-call duties
 

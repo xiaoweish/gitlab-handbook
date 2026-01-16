@@ -2,8 +2,6 @@
 title: "Milestones project management guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ## Background
 
 There are two concepts of time-based tracking in GitLab.

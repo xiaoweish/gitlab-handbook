@@ -107,7 +107,7 @@ Share our company values, and work in accordance with those values.
 - Extends that of the [Distinguished Engineer](#responsibilities) responsibilities
 - The Senior Distinguished Engineer's minimal sphere of influence is across the Engineering division, representing Infrastructure department interests in the company as well as across the industry
 - Focuses on the long term technical vision for the product, engages and contribute to the most important strategic initiatives in the company
-- Works closely with their management peer to influence changes across the technical, as well as process driven intitiatives
+- Works closely with their management peer to influence changes across the technical, as well as process driven initiatives
 - Acts as a role model for individual contributors by following the established processes and workflows, and ensures that any divergence is recognised timely
 - Identifies risks, and ensures the balance between the immediate and long term impact of a technical direction
 - Drive innovation within their sphere of influence in the industry

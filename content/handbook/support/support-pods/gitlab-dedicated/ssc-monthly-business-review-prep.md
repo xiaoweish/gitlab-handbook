@@ -24,7 +24,7 @@ To ensure reproducibility, follow these steps when assembling metrics for the MB
 
 ### Counting Tenants
 
-When counting tenants, keep in mind the distinction between production, pre-production and internal tenants. When counting what percentage of tenants have an Assigned Support Engineer, we focus only on Production tenants and note that specifically in the MBR slide.
+Refer to this [spreadsheet](https://docs.google.com/spreadsheets/d/1tckSKeZkKHrxOfE2otruH8GrHCDxdPYc7ZJIagisqxk/edit?usp=sharing) and ensure the list is up-to-date with the tenant and ASE sources. When counting tenants, keep in mind the distinction between production, pre-production and internal tenants. When counting what percentage of tenants have an Assigned Support Engineer, we focus only on Production tenants and note that specifically in the MBR slide.
 
 ### 📅 Cutoff Period
 
@@ -103,4 +103,5 @@ Record the **Start Date** and **End Date** that you use when preparing for the M
 | May 2025 | Brie Carranza | `2025-04-28` | `2025-05-16` |
 | June 2025 | Armin Hergenhan | `2025-05-17` | `2025-06-20` |
 | July 2025 | Armin Hergenhan | `2025-06-21`  | `2025-07-18` |
-| August 2025 | TBD | `2025-07-19`  |  |
+| August 2025 | Daphne Kua | `2025-07-19`  | `2025-08-24` |
+| September 2025 | TBD | `2025-08-24`  |  |

@@ -12,7 +12,7 @@ twitter_creator: "@gitlab"
 | DRI            | Role            |
 | -------------- | --------------- |
 | Amy Waller     | Business Owner  |
-|  | Technical Owner |
+| TBD | Technical Owner |
 | Allie Klatzkin | Campaigns Owner |
 
 ## Overview
@@ -41,39 +41,7 @@ graph LR
   Workato API --> Iterable
 ```
 
-**SaaS Trials Event**
-
-The SaaS Trials event in Iterable, represents the action of a user signing up for a GitLab SaaS trial. The trigger is sent from CustomersDot to Workato and then to Iterable. Data fields sent over upon a trial sign-up are used to segment users in Journeys.
-
-| Data Fields             |                          | Data Type |
-| ----------------------- | ------------------------ | --------- |
-| company                 | Fictional Company        | String    |
-| companyNamespace        | true                     | Boolean   |
-| country                 | United States            | String    |
-| employeeBucket          | 1-99                     | String    |
-| firstName               | John                     | String    |
-| lastName                | Doe                      | String    |
-| latest_trial_start_date | 2023-06-11               | Date      |
-| signupReason            | I want to explore GitLab | String    |
-| state                   | OR                       | String    |
-| userRole                | product_designer         | String    |
-
-**SaaS Free Registration**
-
-The SaaS Free registration event in Iterable, represents the action of a user signing up for a free GitLab account. We only capture send this event if the user has chosen to setup their account for a team or company. We are not currently syncing personal signups.
-
-| Data Fields             |                         | Data Type |
-| ----------------------- | ----------------------- | --------- |
-| company                 | Fictional Company       | String    |
-| companyNamespace        | true                    | Boolean   |
-| country                 | United States           | String    |
-| employeeBucket          | 1-99                    | String    |
-| firstName               | John                    | String    |
-| lastName                | Doe                     | String    |
-| latest_trial_start_date | 2023-06-11              | Date      |
-| signupReason            | I want to use GitLab CI | String    |
-| state                   | Alabama                 | String    |
-| userRole                | other                   | String    |
+For more information on the API custom events, visit the internal handbook page.
 
 ## Subscription Preferences
 
@@ -94,33 +62,6 @@ Whenever an `unsubscribe` event occurs in Marketo, an event is sent to Workato a
 
 ## Data Sync
 
-### Hightouch
-
 [Hightouch](/handbook/marketing/marketing-operations/hightouch/) is a data integration platform that specializes in real-time data synchronization, allowing us to leverage the power of Snowflake's data and transfer it to Iterable for personalized and targeted marketing campaigns. It automates the data synchronization process between Snowflake and Iterable, reducing manual effort. Hightouch can handle large datasets and ensure that all data is accurately synced to Iterable, enabling us to scale marketing operations effectively.
 
-Every 24 hours, Iterable is synced with namespace data from Snowflake. Namespace information is stored in a JSON nested object in the `SENSITIVE.POC_PUMP_MARKETING_CONTACT_NAMESPACE_DETAIL` which is then accessed by `Hightouch` to map fields downstream to Iterable and sync events and bulk update information.
-
-**_ NB: Due to storage cost constraints, we are only keeping in sync users whose creation date is two months prior to current day _**
-
-**Namespace information that is currently synced to Iterable:**
-
-| namespace_information     |  example data             |
-| ------------------------- | ------------------------- |
-| ACTIVE_STAGE_COUNT        | 1                         |
-| CREATED_AT                | 2023-06-08 17:31:55.883   |
-| CREATOR_USER_ID           | 123456                    |
-| CURRENT_MEMBER_COUNT      | 1                         |
-| GITLAB_PLAN_IS_PAID       | false                     |
-| GITLAB_PLAN_TITLE         | Ultimate Trial            |
-| GLM_CONTENT               | default-saas-trial        |
-| GLM_SOURCE                | about.gitlab.com/pricing/ |
-| IS_ACTIVE_TRIAL           | true                      |
-| IS_IMPACTED_BY_USER_LIMIT | false                     |
-| IS_NAMESPACE_PQL          | false                     |
-| IS_SETUP_FOR_COMPANY      | false                     |
-| LIST_OF_STAGES            | create                    |
-| NAMESPACE_ID              | 123456                    |
-| TRIAL_START_DATE          | 2023-06-08 00:00:00.000   |
-| USER_ACCESS_LEVEL         | 50                        |
-| USER_ACCESS_LEVEL_NAME    | Owner                     |
-| USER_ID                   | 123456                    |
+For more information on Hightouch models and Iterable, visit the internal handbook page.

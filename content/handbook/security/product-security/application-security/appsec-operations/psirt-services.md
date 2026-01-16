@@ -3,7 +3,7 @@ title: "Product Security Incident Response Team (PSIRT) Services Overview"
 description: Product Security Incident Response Team (PSIRT) Services Overview
 ---
 <!-- markdownlint-disable MD052 -->
-Last updated: May 27, 2025
+Last updated: Sept 4, 2025
 
 ## Product Security Incident Response Team (PSIRT)
 
@@ -17,19 +17,21 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**Root Cause Analysis for Critical Vulnerabilities**](/handbook/security/root-cause-analysis)
 
-[**Application Security Engineer Handling priority::1/severity::1 Issues**](/handbook/security/product-security/application-security/runbooks/handling-s1p1/)
+[**Handling priority::1/severity::1 Issues**](/handbook/security/product-security/psirt/runbooks/handling-s1p1/)
 
-[**Application Security Engineer Working With SIRT**](/handbook/security/product-security/application-security/runbooks/working-with-sirt/)
+[**Working With SIRT**](/handbook/security/product-security/psirt/runbooks/working-with-sirt/)
 
-[**CVSS Calculation**](/handbook/security/product-security/application-security/runbooks/cvss-calculation/)
+[**CVSS Calculation**](/handbook/security/product-security/psirt/runbooks/cvss-calculation/)
 
-[**General process for the application security team in patch releases**](/handbook/security/product-security/application-security/runbooks/security-engineer/)
+[**General process for the application security team in patch releases**](/handbook/security/product-security/psirt/runbooks/security-engineer/)
 
-[**HackerOne Process**](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+[**PSIRT Case Lifecycle**](/handbook/security/product-security/psirt/runbooks/psirt-case-lifecycle/)
 
-[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/)
+[**HackerOne Process**](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
-[**How to handle upstream security patches**](/handbook/security/product-security/application-security/runbooks/upstream-security-patches/)
+[**Handling unintended vulnerability disclosures**](/handbook/security/product-security/psirt/runbooks/unintended-vuln-disclosure/)
+
+[**How to handle upstream security patches**](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/)
 
 Learn how to identify or remediate security issues using real examples with GitLab's [**Reproducible Vulnerabilities**](/handbook/security/product-security/application-security/reproducible-vulnerabilities/).
 
@@ -37,8 +39,8 @@ Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/pr
 
 ## How to Contact the Product Security Incident Response Team
 
-- Mention `@gitlab-com/gl-security/product-security/psirt` on GitLab
-- Ask in `#sec-appsec` and mention `@psirt-team` on Slack
+- Mention `@gitlab-com/gl-security/product-security/appsec/psirt-group` on GitLab
+- Ask in `#security_help` and mention `@psirt-team` on Slack
 - For cross team collaboration improvement opportunities, use [this template for collaboration improvement opportunities](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?issuable_template=cross-team-collaboration-improvement)
 
 ## Content Review and Updates

@@ -205,6 +205,6 @@ Candidates for this position can expect the hiring process to follow the order b
 - Selected candidates will be invited to schedule a screening call with a member of our Recruiting team
 - Next, candidates will be invited to schedule a first interview with the Hiring Manager
 - Next, candidates will be invited to interview with 2 - 4 Team Members
-- Finally, candidates may be invited for a final inteview if applicable to the leveling of the role.
+- Finally, candidates may be invited for a final interview if applicable to the leveling of the role.
 
 Additional details about our process can be found on our [hiring page](/handbook/hiring/)

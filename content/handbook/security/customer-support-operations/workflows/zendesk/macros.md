@@ -21,12 +21,13 @@ A simple macro is one that only would modify the following:
 - Ticket assignment (or removal thereof)
 - Adding tags to the ticket
 - Adding a public or private comment to a ticket
+- Changing the status of a ticket
 
 If a macro would do anything other than those listed items, it is deemed "complex" at this time.
 
 ### Simple macros
 
-For the creation of simple macros, the requester would utilize the Support Super Form. A submission from there will provide the processor all the information it needs to fully create the macro (including a managed content file if required).
+For the creation of simple macros, the requester would utilize the Zendesk internal forms (for the instance the macro is needed for). A submission from there will generate a ticket, which fires off a webhook to the corresponding instance's ticket processor. The script within the corresponding instance's ticket processor will then generate all the needed files and update the ticket.
 
 ### Complex macros
 
@@ -105,3 +106,8 @@ The process to delete a macro is exactly as described in the [macros documentati
 - [Zendesk US Government sync repo](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/macros)
 - [Zendesk Global managed content repo](https://gitlab.com/gitlab-com/support/zendesk-global/macros)
 - [Zendesk US Government managed content repo](https://gitlab.com/gitlab-com/support/zendesk-us-government/macros)
+
+## Form links
+
+- [Create a macro for Zendesk Global](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22784239213084&tf_22783439650716=custsuppops_ir_category_create_macro)
+- [Create a macro for Zendesk US Government](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826926738708&tf_41825819758484=custsuppops_ir_category_create_macro)

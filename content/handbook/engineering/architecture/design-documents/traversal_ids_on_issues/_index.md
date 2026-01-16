@@ -1,6 +1,6 @@
 ---
 title: "Traversal IDs on issues"
-status: draft
+status: ongoing
 creation-date: "2025-04-22"
 authors: ["@dgruzd", "@nicolasdular"]
 coach: ["@ahegyi"]
@@ -13,6 +13,12 @@ participating-stages: []
 
 To further roll out work items, we need to tackle the scaling problems that are inherent to our hierarchy-based approach to querying data.
 Without addressing these performance problems, the product will not be able to scale appropriately for large organizations.
+
+For more details about the active development, see
+
+- [Decompose issue descriptions](https://gitlab.com/groups/gitlab-org/-/epics/18643)
+- [Denormalize namespace_traversal_ids on issues](https://gitlab.com/groups/gitlab-org/-/epics/18644)
+- [Remove unused issue indexes](https://gitlab.com/groups/gitlab-org/-/epics/18704)
 
 ## Problem Statement
 
@@ -259,7 +265,7 @@ For the `traversal_ids`, we need four more indexes (three for `traversal_ids[0]`
 ## Why not partition the issues table?
 
 Even after decomposing the table, the table size of `issues` is still larger than 100GB, which is our limit for large tables.
-So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](/handbook/engineering/infrastructure-platforms/data-access/database-framework/doc/issue-group-search-partitioning/). Assuming we'd partition by `root_namespace_id`:
+So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](/handbook/engineering/data-engineering/database-excellence/database-frameworks/doc/issue-group-search-partitioning/). Assuming we'd partition by `root_namespace_id`:
 
 - Access patterns do not always match the partition key (e.g., assigned work items to a user, or linked work items across hierarchy)
 - Self-Managed instances have fewer root_namespace_ids compared to GitLab.com

@@ -134,8 +134,7 @@ Provide an outstanding, highly efficient and fast contributor experience, from o
 #### Improve contribution tooling
 
 * **Why:** Provide fast and efficient contributor experience via our tooling. Our contributor tooling needs to be optimized for contributor productivity
-* **Epic:** <https://gitlab.com/groups/gitlab-com/quality/-/epics/2>
-* **DRI:** [Developer Tooling team](/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling/)
+* **DRI:** [Development Tooling team](/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling/)
 
 ### Increase Contribution Value
 

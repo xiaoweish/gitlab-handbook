@@ -85,7 +85,7 @@ Other requirements
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process. To learn more about someone who may be conducting the interview, find their job title on our [team page](/handbook/company/team/).
 
-* Qualified candidates will be invited to schedule at least 2 [screening calls](/handbook/hiring/talent-acquisition-framework/req-overview/#screening) with one of our Global Recruiters or Talent Acquisition Partners.
+* Qualified candidates will be invited to schedule at least 2 [screening calls](/handbook/hiring) with one of our Global Recruiters or Talent Acquisition Partners.
 * Then a 50 minute meeting with the CEO/Co-Founder,
 * Next, a round of 3 separate 50 minute interviews with the VP of Recruiting, the Senior Director, People Operations and the Chief Legal Officer,
 * Next, a 80 minute interview with the CEO/Co-Founder,

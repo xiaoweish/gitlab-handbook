@@ -67,7 +67,7 @@ These are:
 The major constraint these POCs were trying to overcome was that there is no standard way in the GitLab application or database to even determine what Organization (or Project or namespace) a piece of data belongs to.
 This means that the first step is to implement a standard way to efficiently find the parent Organization for any model or row in the database.
 
-The proposed solution is ensuring that every single table in the database except for those in `gitlab_main_clusterwide` schema must include a valid sharding key that is a reference to `projects`, `namespaces` or `organizations`. This will mean that all Organization specific data will be directly or indirectly associated with an Organization.
+The proposed solution is ensuring that every single table in the database except for those in cell-local schemas must include a valid sharding key that is a reference to `projects`, `namespaces` or `organizations`. This will mean that all Organization specific data will be directly or indirectly associated with an Organization.
 At first we considered enforcing everything to have an `organization_id`, but we determined that this would be too expensive to migrate large Organizations.
 The added benefit is that more than half of our tables already have one of these columns.
 Additionally, if we can't consistently attribute data to a top-level Group, then we won't be able to validate if a top-level Group is safe to be moved to a new Organization.

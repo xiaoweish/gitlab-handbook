@@ -15,6 +15,8 @@ description: >-
   * Main channel: [`#s_srm`](https://gitlab.enterprise.slack.com/archives/C07QUBQ98S1)
   * Aggregated standup channel: [`#s_srm-standup`](https://gitlab.enterprise.slack.com/archives/C07QX7Y63HQ)
 
+## AI Prompts
+
 ## Teams
 
 ### Security Infrastructure
@@ -27,17 +29,17 @@ EM: {{< member-by-gitlab "ryaanwells" >}}
 
 PM: {{< member-by-gitlab "mclausen35" >}}
 
-EM: {{< member-by-gitlab "nmccorrison" >}}
+EM: {{< member-by-gitlab "ajbiton" >}}
 
-{{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "wandering_person" "sming-gitlab" "subashis" >}}
+{{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "sming-gitlab" "subashis" "hptrs" "uokeadu" >}}
 
 ### Security Platform Management
 
-PM: {{< member-by-gitlab "smeadzinger" >}}
+PM: {{< member-by-gitlab "g.hickman" >}}
 
 EM: {{< member-by-gitlab "or-gal" >}}
 
-{{< member-and-role-by-gitlab "djadmin" "mamos-gl" "rossfuhrman" "ysiev" "ccharnolevsky" "gkatz1" "mfluharty" >}}
+{{< member-and-role-by-gitlab "djadmin" "mamos-gl" "rossfuhrman" "ccharnolevsky" "gkatz1" "mfluharty" "nrotaru" >}}
 
 ### Security Policies
 

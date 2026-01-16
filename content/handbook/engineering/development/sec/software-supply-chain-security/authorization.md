@@ -4,7 +4,7 @@ title: "Authorization Group"
 
 ## Planning
 
-Our [Planning issues](https://gitlab.com/gitlab-org/govern/authorization/team-tasks/-/issues/?label_name%5B%5D=Planning%20Issue) are the SSOT of what we're working on now, and what we're working on next. We also have an [issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/7129613?not%5Bmilestone_title%5D=Backlog&label_name%5B%5D=group%3A%3Aauthorization) to view these from a `workflow` perspective. To maintain the issue lists leadership (EM+PM) will keep the lists triaged.
+Our [Planning issues](https://gitlab.com/gitlab-org/software-supply-chain-security/authorization/team-tasks/-/issues?sort=created_date&state=opened&label_name%5B%5D=Planning%20Issue&first_page_size=50) are the SSOT of what we're working on now, and what we're working on next. We also have an [issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/9750781?milestone_title=Started&label_name[]=group%3A%3Aauthorization) to view these from a `workflow` perspective. To maintain the issue lists leadership (EM+PM) will keep the lists triaged.
 
 ### Workflow
 
@@ -18,7 +18,7 @@ Our [Planning issues](https://gitlab.com/gitlab-org/govern/authorization/team-ta
 
 ## Weekly async issue updates
 
-At the end of every week, each engineer is expected to provide a quick async issue update by commenting on their assigned issues using the following template:
+At the end of every week, each engineer is expected to provide a quick async update on the epic/issue they are working on by commenting on their assigned issues using the following template:
 
 ```markdown
 
@@ -41,17 +41,43 @@ We do this to encourage our team to be more async in collaboration and to allow 
 
 ## Group Members
 
-[Authorization group](https://gitlab.com/groups/gitlab-org/govern/authorization/) can be `@` mentioned on GitLab with `@gitlab-org/govern/authorization`.
+[Authorization group](https://gitlab.com/gitlab-org/software-supply-chain-security/authorization) can be `@` mentioned on GitLab with `@gitlab-org/software-supply-chain-security/authorization`.
 
 The following people are permanent members of the group:
 
 {{< engineering/stable-counterparts role="Software Supply Chain Security:Authorization" >}}
 
+## Team Google Drive
+
+Documents are saved [here](https://drive.google.com/drive/folders/1XGKbOM46ujoZbv9HMWPtx1x2Mp4Ku3bg) for the authorization group.
+
 ## Team Meetings
 
 Our group holds synchronous meetings to gain additional clarity and alignment on our async discussions. We aspire to [record](/handbook/tools-and-tips/zoom/) all of our meetings as our team members are spread across several time zones and often cannot attend at the scheduled time.
 
-We have a weekly team sync meeting with rotating [AMER/APAC](https://drive.google.com/drive/folders/1Hk2v2uBiF5gkfC5INg8tmb5U1DAuUagA?usp=drive_link) and [EMEA/AMER](https://drive.google.com/drive/folders/1gFMDy-Lq0Ycg2pJE7_La0Giln3c4wMJJ?usp=drive_link) friendly time slots: Tues 20:00 UTC and Weds 14:30 UTC.
+We have a weekly team sync meeting with rotating AMER/APAC and EMEA/AMER friendly time slots: Tues 20:00 UTC and Weds 14:30 UTC.
+Relevant [recordings](https://drive.google.com/drive/folders/1_QjpV0TCELapJW2sXzTOViUUWXQyVj3r) and [doc](https://docs.google.com/document/d/1NGfuCaCNtyaN1qQwARhSh9cCNZkCVG-VisdK5GyP_N4/edit?usp=sharing)
+
+## Planning for PTO
+
+We follow the [Engineering process for taking time off](/handbook/engineering/#taking-time-off) and [GitLab team members Guide to Time Off](/handbook/people-group/time-off-and-absence/time-off-types/).
+
+## Group Shared Calendar
+
+The [Authorization Group Shared Calendar](https://calendar.google.com/calendar/embed?src=c_97507fb9234d07c2561c1b1ccc98cab1462bf0364214f2cc4917eee8a86b7cdd%40group.calendar.google.com&ctz=America%2FDetroit) is used to make sure PTO events are visible to everyone on the team. Subscribe to this calendar to see events (OOO and others) associated with AuthZ engineers.
+
+### Syncing your Time Off by Deel entries to the Shared Calendar
+
+Below are the steps to add the calendar to Time Off by Deel:
+
+1. Open Slack
+1. Open app in slack "Time Off by Deel"
+1. Go to tab "Home",
+1. Click on the dropdown "Your Events", and select "Calendar Sync".
+1. Under "Additional calendars to include?", click on "Add calendar".
+1. Add the following calendar ID: `c_97507fb9234d07c2561c1b1ccc98cab1462bf0364214f2cc4917eee8a86b7cdd@group.calendar.google.com`
+
+Great job! 🎉 Your PTO events will be synced to Authorization Group Shared Calendar from now on. 🚀
 
 ## Collaboration
 
@@ -93,17 +119,17 @@ The goal of the refinement process is to:
   - Is the expected functionality clearly articulated?
   - Are there dependencies? On other teams or on other issues?
 - If the issue is not complete:
-  - Tag `@jrandazzo` (PM) or `@jswain` (EM), so they know that the item can not be fully groomed. They can help complete the issue and outline what is needed.
+  - Tag `@jrandazzo` (PM) or `@ajaythomasinc` (EM), so they know that the item can not be fully groomed. They can help complete the issue and outline what is needed.
 - Break down the issue into tasks.
   - If the issue requires both frontend and backend work, then we can create different tasks to divide that work. This will allow different engineers to collaborate on the issue together.
   - If it’s a new or complicated feature, specify what can be delivered in the first iteration, and what can be delivered in future iterations.
 - Outline an implementation plan
   - If the issue requires both frontend and backend work, define the request/response structure of API endpoints to ensure there is minimal computation in the Vue components.
   - If further research is needed to figure out the implementation plan, a spike issue can be created. We can circle back to the issue once we have the findings from the spike.
-- Assign a weight using [t-shirt sizing approach](../../../../business-technology/data-team/how-we-work/planning/#t-shirt-sizing-approach), set the label `~workflow::scheduling` and tag `@jswain` and `@jrandazzo`. If the issue has been broken down into tasks, weights can be assigned to each of the tasks.
+- Assign a weight using [t-shirt sizing approach](../../../../business-technology/data-team/how-we-work/planning/#t-shirt-sizing-approach), set the label `~workflow::scheduling` and tag `@ajaythomasinc` and `@jrandazzo`. If the issue has been broken down into tasks, weights can be assigned to each of the tasks.
 - Once the next steps are clear, update the description of the issue(s) and unassign yourself.
 
 ## Links and resources {#links}
 
 - Our Slack channels
-  - Govern:Authorization [#g_govern_authorization](https://gitlab.slack.com/archives/C0610LVCSAY)
+  - SSCS:Authorization [#g_sscs_authorization](https://gitlab.slack.com/archives/C0610LVCSAY)

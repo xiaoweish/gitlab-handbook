@@ -23,11 +23,11 @@ The Brand & Creative team is here to guide and facilitate, not take over. We’l
 
 #### 1. Create a naming brief
 
-To kick off the project, please fill out a naming brief using [this template](https://docs.google.com/document/d/1f0hJGpWtKqgY4NJfR79w_3-isbgKS8KXecZkMx5gHe0/edit?tab=t.0#heading=h.gh2y4j35hern) (make a copy), and share it with the Brand & Creative team.
+To kick off the project, please open an issue using [this template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-strategy/-/issues/new?description_template=naming).
 
-- Fill out each section thoroughly. This brief will be the single source of truth for the project.
+- Fill out each section of the issue and the naming brief Google Doc thoroughly. This will become the single source of truth for the project.
 - Gather input from all stakeholders prior to submitting the brief to ensure everyone is aligned and there are no gaps.
-- Reach out to Brand & Creative in the #brand Slack channel with any questions about the brief.
+- Once the brief is complete, share it with the Brand & Creative team in the issue to kick off the naming process.
 
 #### 2. Live brainstorm session
 
@@ -76,7 +76,7 @@ It may be helpful to see how other naming projects at GitLab have come to life. 
   - [Brainstorm doc](https://docs.google.com/document/d/1vto7xPOHwvQjIb166nyoa5qTp10zgioCugF52kW4OpY/edit?usp=sharing)
   - [Recommendation](https://docs.google.com/document/d/1zCmxSZiLWwFXJ7mtMICyFCqRY13qNyoIEzXyKEq6aE4/edit?usp=sharing)
 
-### Naming tips and tricks 
+### Naming tips and tricks
 
 As you’re brainstorming and creating a naming recommendation, consider these tips and strategies:
 
@@ -90,4 +90,4 @@ As you’re brainstorming and creating a naming recommendation, consider these t
 
 ### Questions?
 
-We’re here to help! Reach out to the Brand & Creative team in the #brand channel on Slack.
+We’re here to help! Reach out to the Brand & Creative team in the #brand channel on Slack or in the issue associated with your project.

@@ -344,7 +344,7 @@ While our Dovetail projects are currently only accessible by GitLab employees, s
 
 When documenting research insights in Dovetail or research issues, it is **extremely important not to disclose** any [personally identifiable information (PII)](https://dataprivacymanager.net/what-is-personally-identifiable-information-pii/) of participants. This is to ensure their feedback and identity is kept confidential and is only available to those who need to know. For example, when giving a title to a session recording, noting down session summaries or using a quote, instead of referring to a participant by their full name use "participant [number]" or the corresponding user persona.
 
-For more information, please refer to our [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d).
+For more information, please refer to our [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx).
 
 ### Feedback and questions
 

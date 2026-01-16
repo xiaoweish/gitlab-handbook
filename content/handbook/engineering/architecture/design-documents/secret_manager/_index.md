@@ -1,6 +1,6 @@
 ---
 title: "GitLab Secrets Manager"
-status: proposed
+status: ongoing
 creation-date: "2023-08-07"
 authors: [ "@alberts-gitlab", "@iamricecake", "@cipherboy-gitlab" ]
 coach: [ "@grzesiek", "@fabiopitino" ]
@@ -86,6 +86,8 @@ This blueprint does not cover the following:
 - [ADR-008: Redesigning secrets manager without a Rails database table](decisions/008_no_database.md)
 - [ADR-009: Request Flow & Architecture Diagrams](decisions/009_request_flows.md)
 - [ADR-010: Using Rails ActiveRecord for Secret Rotation Metadata](decisions/010_secret_rotation_metadata_storage.md)
+- [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
+- [ADR-012: Separate JWT Domains](decisions/012_jwt_separation.md)
 
 ### Superseded
 
@@ -391,6 +393,8 @@ protections in the URL to allow broad access to any secret for that branch
 or environment), we suggest using `env-` and `branch-` as prefixes.
 
 #### Authentication
+
+For more information on JWT tokens, see [ADR-012: Separate JWT Domains](decisions/012_jwt_separation.md).
 
 Authentication uses three sets of mounts:
 
@@ -860,11 +864,16 @@ tying into an environment-provided secrets manager like in Kubernetes.
 
 OpenBao supports audit logging through file, syslog, or socket mechanisms.
 Because OpenBao will not necessarily be co-located with GitLab Rails or
-our audit logging (into Postgres), it is suggested to either use the syslog
-backend or use a custom audit logging backend.
+our audit logging (into Postgres), it is suggested to either use both the
+file (to `/dev/stdout`) and a custom audit logging backend (to emit
+[streaming audit events](https://docs.gitlab.com/administration/compliance/audit_event_streaming/)
+that customers can consume).
 
 Note that, in the event audit logging goes down, OpenBao will not be able to
 handle any requests until this is fixed.
+
+See [ADR-011: Use Streaming Audit Events for Customer Audit Ingress](decisions/011_http_audit.md)
+for more information.
 
 #### High availability
 
@@ -1110,7 +1119,6 @@ After a restore, restart the OpenBao service to pick up the new data.
 1. How to best implement sharing of secrets between multiple groups in GitLab.
 1. Establish our protocol and processes for incidents that may require sealing the secrets vault.
 1. How to support protected and environment specific rules for secrets.
-1. How to audit secret changes. Do we want to use [audit socket](https://openbao.org/docs/audit/socket/)?
 1. Should the secrets be revoked if a project or subgroup is moved under a different top-level group/organization?
 
 ## Alternative solutions

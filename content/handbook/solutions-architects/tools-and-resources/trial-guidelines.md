@@ -170,7 +170,7 @@ The GitLab Duo add on can only be purchased by paid Premium and Ultimate custome
 New users can trial in GitLab.com after first requesting an Ultimate trial.
 It is not possible to trial Duo in Self Managed instances with Community Edition or Enterprise Edition without a license (Free).
 
-An Ultimate Subscription is required to trial GitLab Duo Enterprise. A Premium Subscription is required to trial GitLab Duo Pro. New or Premium customers can try Duo Enterprise for free by signing up for a GitLab Ultimate trial [here](https://gitlab.com/-/trials/new). Capabilities included in Duo Pro and Duo Enterprise are [listed here](https://about.gitlab.com/gitlab-duo/#pricing).
+An Ultimate Subscription is required to trial GitLab Duo Enterprise. A Premium Subscription is required to trial GitLab Duo Pro. New or Premium customers can try Duo Enterprise for free by signing up for a GitLab Ultimate trial [here](https://gitlab.com/-/trials/new). Capabilities included in Duo Pro and Duo Enterprise are [listed here](https://about.gitlab.com/gitlab-duo/#addons).
 
 | Subscription type | Process |
 | ----------------- | ------- |

@@ -83,14 +83,14 @@ After naming the risks by integrating different Areas and Facets to help brainst
 | Risk Area            | Risk Description                                             | Impact | Impact level | Probability | Priority | Mitigation |
 | -------------------- | ------------------------------------------------------------ | ------ | ------------ | ----------- | -------- | ---------- |
 | Team/Stability       | Burn out                                                     | Low productivity and attrition | 5 | 2 | 10 | |
-| Team/Scaling        | Inefficient team member onboarding                           | Prolonged low productivity | 3 | 2 | 6 | |
+| Team/Scaling        | Inefficient team member onboarding                            | Prolonged low productivity | 3 | 2 | 6 | |
 | Team/Expertise       | Concentration of knowledge                                   | Missed SLO/SLA | 4 | 3 | 12  | |
 | Customer             | Broken promises                                              | Reduced GMAU | 5 | 2 | 10 | |
 | Customer             | Eroded trust with the community                              | Fewer community contributions | 5 | 1  | 5 | |
 | Product/Scope        | Not enough knowledge about how the product is being used     | Reduced [METRIC] | 3 | 3 | 9 | |
 | Product/Scope        | Increase of security vulnerabilities due to having many different areas of the product | Loss of confidence / revenue | 5  | 1 | 5 | |
 | Product/Data         | User metrics and activity metrics are incomplete and hard to track | Inaccurate sensing data | 4  | 3 | 12 | |
-| Quality              | Downgrade quality to meet maturity targets                   | Escaped bugs | 5 | 3 | 15 | |
+| Quality              | Downgrade quality to meet targets                            | Escaped bugs | 5 | 3 | 15 | |
 | Quality              | Uncertain test coverage                                      | Difficult to prioritise test effort | 3 | 3 | 9 | |
 | Feature/Performance  | Low performance due to _____      | Low customer satisfaction, reduced [METRIC] | 5  | 4 | 20 | |
 | Feature/Testability  | Hard to drive real world test scenarios                      | Escaped bugs | 4 | 4 | 16 | |

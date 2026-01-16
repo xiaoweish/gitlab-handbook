@@ -7,7 +7,7 @@ twitter_site: "@gitlab"
 twitter_creator: "@gitlab"
 ---
 
-On this page, we're detailing considerations for both employee and employer as it relates to [remote internships](/handbook/hiring/emerging-talent/) (also referred to as apprenticeships and co-ops).
+On this page, we're detailing considerations for both employee and employer as it relates to [remote internships](/handbook/hiring/) (also referred to as apprenticeships and co-ops).
 
 ## What are the benefits of remote internships?
 
@@ -59,7 +59,7 @@ Like any remote-working situation, remote internships have multiple [advantages]
 
 It is unlikely that an intern will be equipped to be a [manager of one](/handbook/values/#managers-of-one), and companies should expect interns to require a great deal of hand-holding.
 
-Learn more about the importance of clear [communication](/handbook/communication/), intentional [onboarding](learning-and-development/#how-do-you-onboard-new-team-members), and utilizing [asynchronous workflows](asynchronous/) in a Harvard Business School article entitled "[Best practices for creating a successful virtual internship](https://www.hbs.edu/recruiting/insights-and-advice/blog/post/best-practices-for-creating-a-successful-virtual-internship)."
+Learn more about the importance of clear [communication](/handbook/communication/), intentional [onboarding](/handbook/company/culture/all-remote/), and utilizing [asynchronous workflows](asynchronous/) in a Harvard Business School article entitled "[Best practices for creating a successful virtual internship](https://www.hbs.edu/recruiting/insights-and-advice/blog/post/best-practices-for-creating-a-successful-virtual-internship)."
 
 ## What are the best practices for managing a remote internship?
 
@@ -77,13 +77,13 @@ Remote internships are fertile ground for communication breakdowns. Intentionall
 
 ### Creating good communication
 
-There is much to glean from [GitLab's approach to meetings](meetings/), and a well-organized internships will also incorporate communication strategies such as [scheduled AMAs, group conversations, and Key Reviews](learning-and-development/#ask-me-anything-ama-and-key-reviews).
+There is much to glean from [GitLab's approach to meetings](meetings/), and a well-organized internships will also incorporate communication strategies such as [scheduled AMAs, group conversations, and Key Reviews](/handbook/company/culture/all-remote/).
 
 ### Creating psychological safety
 
 In colocated settings, interns can be physically sat beside a mentor, ready and able to answer a stream of questions throughout the internship period. The physical proximity typically creates psychological safety for the intern, enabling them to ask questions as they arise without an overarching fear that they are imposing.
 
-To thrive, remote team members must appreciate and respect autonomy, though this requires a certain sophistication for [self-searching and self-learning](self-service/).
+To thrive, remote team members must appreciate and respect autonomy, though this requires a certain sophistication for [self-searching and self-learning](/handbook/company/culture/all-remote/).
 
 Interns who are inexperienced in the working world may be hesitant to ask questions in a remote setting. Some may feel that a constant stream of Slack pings or Zoom requests are a bother to their mentor. The virtual wall may create a friction point as they assume that everyone is busy and unreachable, and in turn, their blockers cannot be addressed.
 
@@ -96,7 +96,7 @@ Employers should act proactively to address this. **Consider the following**.
 
 ### Hiring remote interns
 
-There are certain [qualities](hiring/#source-for-remote-work-qualities) that [hiring](hiring/) teams look for in remote hires at any level. These include an appreciation for [self-learning and self-service](self-service/), a penchant for [documentation](management/#scaling-by-documenting), and a proven ability to work [asynchronously](management/#asynchronous).
+There are certain [qualities](/handbook/company/culture/all-remote/) that [hiring](/handbook/company/culture/all-remote/) teams look for in remote hires at any level. These include an appreciation for [self-learning and self-service](/handbook/company/culture/all-remote/), a penchant for [documentation](/handbook/company/culture/all-remote/), and a proven ability to work [asynchronously](/handbook/company/culture/all-remote/).
 
 Interns will naturally lack the work experience required to have a great grasp for any of the above; however, hiring teams can ask certain questions that provide insight into how they've operated in remote settings *outside* of the workplace.
 
@@ -172,9 +172,9 @@ Interns must recognize that expectations for self-managing your time will likely
 
 It's important to ask questions during the interview phase to understand the work environment. You'll want to make sure you have a remote mentor or [onboarding buddy](/handbook/people-group/general-onboarding/onboarding-buddies.md) who will be available to answer questions related to working remotely.
 
-Too, consider reading GitLab's [guide to evaluating a remote job](evaluate/) and ask relevant questions as you interview.
+Too, consider reading GitLab's [guide to evaluating a remote job](/handbook/hiring/) and ask relevant questions as you interview.
 
-All-remote forces you to do things that you [should do anyway](management/), but more quickly and more intentionally. That's a great backdrop for remote interns, who stand to gain not only work experience, but experience working in an environment where you're in control of your [space](workspace/), your [time](people/#those-who-value-flexibility-and-autonomy), and your [approach](/handbook/values/#give-agency).
+All-remote forces you to do things that you [should do anyway](/handbook/company/culture/all-remote/), but more quickly and more intentionally. That's a great backdrop for remote interns, who stand to gain not only work experience, but experience working in an environment where you're in control of your [space](workspace/), your [time](/handbook/company/culture/all-remote/), and your [approach](/handbook/values/#give-agency).
 
 ## What are the best ways to stay connected with remote interns?
 
@@ -188,6 +188,6 @@ Don't forget to gather information they are willing to share such as their email
 
 ## Contribute your lessons
 
-GitLab is currently piloting an [engineering internship program](/handbook/hiring/emerging-talent/). We expect to learn a great deal from the experience, while documenting challenges and solutions. If you or your organization has experience offering remote internships which would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.
+GitLab is currently piloting an [engineering internship program](/handbook/hiring/). We expect to learn a great deal from the experience, while documenting challenges and solutions. If you or your organization has experience offering remote internships which would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.
 
 Return to the main [all-remote page](_index.md).

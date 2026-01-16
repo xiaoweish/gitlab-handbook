@@ -136,33 +136,41 @@ The Learning & Development Manager is a [grade 8](/handbook/total-rewards/compen
 - Demonstrated excellence in written and verbal communication, organizational skills, and project management
 - Experience in influencing senior leaders/stakeholders at the director and above levels
 
-## Senior Manager, Learning & Development
+## Senior Manager, Talent Development
 
-The Senior Manager, Learning & Development reports to the [VP, Talent & Engagement](/job-families/people-group/talent-acquisition-leadership/).
+The Senior Manager, Talent Development reports to the **Senior Director, Talent Management & Development**.
 
 ### Job Grade
 
-The Learning & Development Manager is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Talent Development is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
 ### Responsibilities
 
-- Extends the Manager, Learning & Development responsibilities
-- Lead the Learning and Development team of individual contributors and managers while creating quality learning lessons and programs
-- Develop the long term strategy of GitLab's Learning Development programs & learning paths for individual contributors, managers, aspiring managers, and executive leadership
-- Assess current and future business needs to develop a compelling and prioritized roadmap of L&D deliverables that accelerate team members' results
-- Introduce new learning vehicles that reinforce a personalized learning infrastructure that includes curated content, customized content, and eLearning modules
-- Apply adult learning theory best practices and the latest learning trends into GitLab that are handbook first
+- Architect and execute comprehensive talent development ecosystem that accelerates team member career trajectories while driving measurable business impact
+- Craft near and long-term strategic roadmap aligned to company OKRs and workforce insights, translating vision into executable annual plans and quarterly deliverables
+- Lead quarterly business reviews and strategic alignment across People Business Partners, Field Enablement, Engineering, People Tech, DIB, and Analytics teams
+- Establish design excellence standards using Universal Design for Learning (UDL), inclusive design principles, and AI-integration for learning experiences
+- Ship high-impact learning experiences through ADDIE/SAM methodologies enhanced with AI-assisted content creation and adaptive learning systems
+- Re-imagine continuous performance management as innovative assessment approach that replaces traditional annual reviews and integrates personalized growth into performance enhancement
+- Embed AI proficiency into day-to-day productivity across job profiles, GitLab Success Profiles, and career development frameworks
+- Set functional and data strategy for GitLab's talent enablement technology (LMS/LXP and Talent Experience Platform) with planned integration alongside Workday and other People Group technology
+- Partner with DIB, Compensation, and People Analytics to create inclusive learning experiences that link skill development to career progression and compensation
+- Architect development-focused succession planning that identifies high-potential talent and creates targeted acceleration pathways
+- Build comprehensive analytics stack with experimentation frameworks and create executive dashboards that translate learning metrics into business impact
 
 ### Requirements
 
-- Extends the Manager, Learning & Development requirements
-- 9+ years of work experience in the areas of training delivery, instructional design, learning technology, and people management
-- Ability to seamlessly bridge across technical and non-technical groups to achieve an aligned outcome
-- Self-organized with the ability to think strategically about learning design, business needs, strategic priorities, employee development, and employee engagement
-- Experience collaborating across divisions to deliver global solutions at a company level
-- Experience managing a team and potentially managing managers
-- Demonstrated excellence in written and verbal communication, organizational skills, and project management
-- Experience in influencing senior leaders/stakeholders at the director and above levels
+- 10+ years in talent development, performance management, learning experience design, or relevant experience
+- Deep fluency with LXP/LMS ecosystems (Cornerstone, EdCast, Workday or similar platforms)
+- Hands-on experience with AI-enabled learning technologies and adaptive learning systems
+- Mastery of ADDIE, SAM methodologies and adult learning science principles
+- Proven track record designing and shipping learning experiences for global, distributed teams with measurable business impact
+- People leadership experience managing teams and exceptional stakeholder influence across Product, Engineering, Field Enablement, People Analytics, and executive leadership teams
+- Strategic thinking with proven ability to set multi-quarter and multi-year vision and translate into tactical execution
+- Program management excellence delivering complex initiatives on time with ability to manage ambiguity and make sound decisions with incomplete data
+- AI proficiency with willingness to experiment and lead by example in AI integration
+- Advanced analytics skills that turn learning data into executive-level recommendations with experience in A/B testing in learning environments
+- Expert storyteller who translates learning metrics into board-ready narratives with leadership presence to facilitate senior leader discussions and influence executive leadership through data-driven storytelling
 
 ## Director, Talent Development
 

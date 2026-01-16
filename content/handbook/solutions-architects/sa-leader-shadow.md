@@ -43,7 +43,7 @@ Candidates must:
 | FY26 Q2 | [Chloe Cartron](https://gitlab.com/ChloeCartron) | EMEA |  |
 | FY26 Q2 | [Ted Gieschen](https://gitlab.com/tgieschen) | EMEA |  |
 | FY26 Q3 | [Hossam Hamdy](https://gitlab.com/HossamHamdy) | EMEA |  |
-| FY26 Q4 | [Ryan Taylor](https://gitlab.com/crtaylor) | AMER |  |
+| FY26 Q4 |  |  |  |
 | FY27 Q1 |  |  |  |
 | FY27 Q2 |  |  |  |
 
@@ -53,7 +53,7 @@ Candidates must:
 
 As a shadow, you'll have access to confidential information. Specifically, if you chose to shadow an SA leader outside of your Geo (AMER, APJ, EMEA), you will require compliance with the [Designated Insiders process](https://docs.google.com/document/d/1mcBtnfGbv4jSsJUklMQYyj2052MBHe4Lf9RkE-B9yvA/edit?tab=t.0#heading=h.b3pm8ljoip1y) for a period of time. Even after this period is complete, the program's success depends on continually maintaining this trust beyond the duration of the shadow. If you are shadowing an SA leader in your same Geo, there is no need to be added to grow through a specific [Designated Insiders process](https://docs.google.com/document/d/1mcBtnfGbv4jSsJUklMQYyj2052MBHe4Lf9RkE-B9yvA/edit?tab=t.0#heading=h.b3pm8ljoip1y).
 
-:bulb: **NOTE:** the DI review process happens quarterly and DI access lasts at least a quarter (subject to Legal Team evaluation), so the SA Shadow will be added to the DI list for an entire quarter as a minimum. To make sure everything is done in transparency and respect of rules for Gitlab and GitLab employyes, the SA Manager will need to open an SA Shadow onboarding/offboarding issue using this [template](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives/-/blob/main/.gitlab/issue_templates/SA%20Shadow%20template.md?ref_type=heads). The SA Shadown onboarding/offboarding issue has to be opened a quarter in advance from the SA joining the SA Leader Shadow program.
+:bulb: **NOTE:** the DI review process happens quarterly and DI access lasts at least a quarter (subject to Legal Team evaluation), so the SA Shadow will be added to the DI list for an entire quarter as a minimum. To make sure everything is done in transparency and respect of rules for GitLab and GitLab employees, the SA Manager will need to open an SA Shadow onboarding/offboarding issue using this [template](https://gitlab.com/gitlab-com/customer-success/solutions-architecture-leaders/sa-initiatives/-/blob/main/.gitlab/issue_templates/SA%20Shadow%20template.md?ref_type=heads). The SA Shadown onboarding/offboarding issue has to be opened a quarter in advance from the SA joining the SA Leader Shadow program.
 
 ### Getting Ready for Your Shadowing Experience
 
@@ -130,6 +130,7 @@ The shadow experience leading up to, during, and after the 2-week shadow is orga
 - [Leaders Eat Last](https://simonsinek.com/books/leaders-eat-last/)
 - [Multipliers](https://www.amazon.com/dp/B06XXZSZRJ/?bestFormat=true&k=multipliers%20by%20liz%20wiseman&ref\_=nb_sb_ss_w_scx-ent-pd-bk-d_de_k0_1_26&crid=2PPH1IUS27UWF&sprefix=Multipliers%20by%20Liz%20Wiseman)
 - [Necessary Endings](https://www.amazon.com/Necessary-Endings-Henry-Cloud/dp/0061777129/)
+- [Never Split the Difference](https://www.amazon.com/Never-split-difference-Chris-Voss/dp/1847941494)
 - [Radical Candor](https://www.amazon.com/Radical-Candor-Kick-Ass-Without-Humanity/dp/1250103509)
 - [Team Topologies](https://www.amazon.co.uk/gp/product/B09JWT9S4D/ref=kinw_myk_ro_title)
 - [The Art of Leadership](https://a.co/d/j1FKT8C)

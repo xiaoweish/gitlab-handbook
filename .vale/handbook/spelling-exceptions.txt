@@ -5,9 +5,11 @@ ACLs
 actuals
 Adafruit
 adjacencies
+ADRs
 AEs
 Airbnb
 Airtable
+agentic
 Akismet
 Alertmanager
 Algolia
@@ -483,6 +485,7 @@ Gantt
 Gartner
 Gbps
 GCs
+GDK
 gdoc
 Geekbot
 Gemfile
@@ -578,6 +581,7 @@ idmapper
 Iglu
 IGPs
 IIFEs
+IJWTs
 Immer
 iMovie
 impactful
@@ -663,6 +667,7 @@ kubectl
 Kubernetes
 Kubesec
 Kucoin
+Kudoboard
 Kustomization
 Kustomize
 kwargs
@@ -769,6 +774,7 @@ Mmap
 mockup
 mockups
 ModSecurity
+modularization
 Monokai
 monorepo
 monorepos
@@ -918,6 +924,7 @@ Praefect's
 presales
 prebuild
 prebuilds
+precompilation
 precompile
 precompiled
 preconfigure
@@ -946,7 +953,9 @@ Prettifier
 Printfection
 Pritaly
 Priyanka
+Procfile
 profiler
+Protocells
 Prometheus
 Proofpoint
 ProseMirror
@@ -1339,6 +1348,7 @@ Ubuntu
 Udemy
 UIDs
 UIs
+UJWTs
 unapplied
 unapprove
 unapproved

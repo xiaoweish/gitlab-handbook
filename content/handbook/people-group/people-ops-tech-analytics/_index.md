@@ -63,6 +63,6 @@ You can tag the People Operations in GitLab using:
 ### People Operations Team Handbook Navigation
 
 - [People Operations team](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/)
-- [People Engineering Handbook](/handbook/people-group/engineering)
+- [People Engineering Handbook](/handbook/people-group/)
 - [People Compliance](/handbook/people-group/people-compliance)
 - [People Analytics Team](/handbook/people-group/people-ops-tech-analytics/people-analytics/)

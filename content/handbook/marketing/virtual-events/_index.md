@@ -279,7 +279,7 @@ Due to current security concerns, live streaming to YouTube from Zoom has been [
 
 ## Virtual Event Best Practices {#best-practices}
 
-You may also want to review the [GitLab Video Playbook](/handbook/communication/video-playbook/), which offers guidance on creating engaging video content, much of which also applies to virtual events.
+You may also want to review the [GitLab Video Playbook](/handbook/communication/), which offers guidance on creating engaging video content, much of which also applies to virtual events.
 
 ### Event Planner Best Practices {#best-practices-event-planners}
 

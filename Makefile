@@ -27,7 +27,7 @@ docker-build: clean sync-data
 
 .PHONY: view
 view: prep clean sync-data
-	@hugo server
+	@hugo server --navigateToChanged
 
 .PHONY: docker-view
 docker-view: clean sync-data

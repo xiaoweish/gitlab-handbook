@@ -126,13 +126,47 @@ Recommended workflow for anyone running a Mac system.
 
 - Ensure you have the `DBT_PROFILE_PATH` environment variable set. This should be set if you've used the [onboarding_script.zsh](https://gitlab.com/gitlab-data/analytics/-/blob/master/admin/onboarding_script.zsh) (recommened to use this as this latest and updated regularly), but if not, you can set it in your `.bashrc` or `.zshrc` by adding `export DBT_PROFILE_PATH="/<your_root_dir/.dbt/"` to the file or simply running the same command in your local terminal session
 - Ensure that you have updated your `.dbt/profiles.yml` with your specific user configuration
-- Ensure your SSH configuration is setup according to the [GitLab directions](https://gitlab.com/help/ssh/README). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
+- Ensure your SSH configuration is setup according to the [GitLab directions](https://docs.gitlab.com/user/ssh/). Your keys should be in `~/.ssh/` and the keys should have been generated with no password.
   - You will also need access to [this project](https://gitlab.com/gitlab-data/data-tests) to run `dbt deps` for our main project.
 - **NB**: Ensure your default browser is set to chrome. The built-in SSO login only works with chrome
 - **NB**: Ensure you are in the folder where your `/analytics` repo is located. If you installed everything properly `jump analytics` will land you where it is needed in order to run `dbt` commands successfully.
 - **NB**: Before running dbt for the first time run `make prepare-dbt`. This will ensure you have venv installed.
   - This will run a [series of commands](https://gitlab.com/gitlab-data/analytics/-/blob/master/Makefile#L111-114) including downloading and running a `poetry` install script.
   - If you get a certificate error like this `urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1124)>`, follow these [StackOverflow instructions](https://stackoverflow.com/questions/50236117/scraping-ssl-certificate-verify-failed-error-for-http-en-wikipedia-org/53310545#53310545).
+  - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To solve this, configure SSH to use GitLab's alternative SSH service on port 443.
+
+    Steps:
+
+    Update SSH config for GitLab. Change the port in ~/.ssh/config file.
+
+    ```bash
+    nano ~/.ssh/config
+    ```
+
+    Add this configuration:
+
+    ```text
+    Host gitlab.com
+    Hostname altssh.gitlab.com
+    User git
+    Port 443
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_rsa
+    ```
+
+    Test connection
+
+    ```bash
+    ssh -T git@gitlab.com
+    ```
+
+    Accept the host key when prompted
+
+    ```text
+    The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+    Are you sure you want to continue connecting (yes/no/[fingerprint])?
+    ```
+
 - To start a `dbt` container and run commands from a shell inside it, use `make run-dbt`. This command will install or update the dependencies required for running dbt.
 - To start a `dbt` container without the dependency update use `make run-dbt-no-deps`. This command assumes you already have the dbt dependencies installed. When using this command, if you make changes in any of the dependency packages (e.g. data-tests), you will need to run either `dbt deps` (from within the shell) or `make run-dbt` again for these changes to show up in your repository.
 - This will automatically import everything `dbt` needs to run, including your local `profiles.yml` and repo files
@@ -950,7 +984,7 @@ With a sample table the developer creates a table that represents a sub set of t
 Workflow steps:
 
 - Clone the target sample tables
-  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db) ensure that there is a full data table to sample from.
+  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) ensure that there is a full data table to sample from.
 - Configure the sample for each table to be created
   - Samples are configured in the `samples` macro in the `samples_yml` variable
 
@@ -1283,7 +1317,7 @@ Data extraction is loading data from the source system to Snowflake data warehou
 
 Data transformation is downstream transformation via dbt for Dimensions, Facts, Marts and reports models.
 
-### Snapshots {#snapshots}
+## Snapshots
 
 dbt snapshots are [SCD Type 2](https://en.wikipedia.org/wiki/Slowly_changing_dimension#Type_2:_add_new_row) tables, built on top of mutable (SCD Type 1) source tables that record changes to the source table over time.
 
@@ -1291,9 +1325,9 @@ This single snapshot table, due to its SCD Type 2 nature, captures the entire hi
 
 For more on snapshots, including examples, go to [dbt docs](https://docs.getdbt.com/docs/build/snapshots).
 
-Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots-definition).
+Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots).
 
-#### Create snapshot tables with `dbt snapshot`
+### Create snapshot tables with `dbt snapshot`
 
 Snapshot definitions are stored in the [snapshots folder](https://gitlab.com/gitlab-data/analytics/tree/master/transform/snowflake-dbt/snapshots) of our dbt project.
 
@@ -1318,7 +1352,7 @@ The following is an example of how we implement a snapshot:
 {% endsnapshot %}
 ```
 
-#### Snapshot best practices
+### Snapshot best practices
 
 - **Database and Schema Configuration**: Configure the database and schema in `dbt_project.yml`. Use an environmental variable for the database and set the schema to `snapshots`. This ensures consistency and simplifies deployment across environments.
 - **Follow Naming Conventions**: The table name in the data warehouse should follow the `{source_table_name}_snapshots` naming convention.
@@ -1326,7 +1360,11 @@ The following is an example of how we implement a snapshot:
 - **Prefer Timestamp Strategy**: Unless a reliable `updated_at` field is unavailable, prefer the `timestamp` strategy over `check`. However, note that in Salesforce, the `SystemModstamp` field does not capture changes to formula fields. For SFDC snapshots, it’s better to use the `check` strategy and validate all columns to ensure no updates are missed. Refer to the dbt documentation for more details on [snapshot strategies](https://docs.getdbt.com/reference/resource-configs/strategy).
 - **Enable `invalidate_hard_deletes`**: Use the `invalidate_hard_deletes` option for snapshots where it’s critical to track and exclude deleted records. With this setting enabled, records deleted from the source are assigned a valid end timestamp (`dbt_valid_to`) instead of leaving it NULL.
 
-#### Snapshot Model Types
+### Snapshot MR Template
+
+For step-by-step development instructions, use the [`dbt_snapshot_changes.md` MR template](https://gitlab.com/gitlab-data/analytics/-/blob/master/.gitlab/merge_request_templates/dbt_snapshot_changes.md?ref_type=heads).
+
+### Snapshot Model Types
 
 A dbt Snapshot model is designed to capture changes to records for a single table over time, providing a historical view of the data. The table being snapshotted can originate from a source table or an existing table already used for analysis. Snapshots are defined using the {% snapshot table_name %} configuration in a snapshot file, which specifies how changes are tracked and stored.
 
@@ -1367,11 +1405,11 @@ Snapshot models are categorized based on the features and techniques used when w
 |              | X             | X            | X               | [dim_subscription_snapshot_bottom_up](https://gitlab-data.gitlab.io/analytics/#!/model/model.gitlab_snowflake.dim_subscription_snapshot_bottom_up) |
 |              | X             | X            | X               | [dim_user_snapshot_bottom_up](https://gitlab-data.gitlab.io/analytics/#!/model/model.gitlab_snowflake.dim_user_snapshot_bottom_up)   |
 
-#### Testing Snapshots
+### Testing Snapshots
 
 Testing can be performed locally by setting `SNOWFLAKE_SNAPSHOT_DATABASE` to the name of your personal `<USERROLE>_PREP` database in your `zshrc` file during the testing period. This configuration allows you to test new snapshots, and when combined with cloning, enables testing changes to existing snapshots.
 
-#### Snapshots and GDPR
+### Snapshots and GDPR
 
 Sometimes the data team receives requests to delete personal data from the Snowflake Data Warehouse, because of GDPR. To address these deletions, we use `dbt` macros. A macro scans all applicable data that needs to be removed, this also applies to snapshot tables. These maros could be used manually following this [issue template](https://gitlab.com/gitlab-data/analytics/-/blob/master/.gitlab/issue_templates/Data:%20GDPR%20Deletion.md?ref_type=heads) and are also scheduled to be run in Airflow following this [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/gdpr_deletions/gdpr_deletions.md?ref_type=heads) and [handbook page](/handbook/enterprise-data/platform/gdpr-deletions/).
 
@@ -1382,11 +1420,11 @@ There are 2 flavours:
 
 Specific to the second flavour, check when creating a new snapshot model or rename an existing snapshot model, if the `dbt` macro covers the models involved. Check if the filtering in the macro applies to the applicable snapshot tables in case of a GDPR deletions request for GitLab.com only related sources.
 
-#### Make snapshots table available in prod database
+### Make snapshots table available in prod database
 
 We create source models based on snapshots, and we recommend using `ref` instead of `source` for referencing them. Using `ref` ensures that dbt manages dependencies effectively, allowing the DAG to track relationships between models. This ensures the correct build order during dbt runs. By contrast, `source` is more static and bypasses dbt's dependency tracking.
 
-#### Building models on top of snapshots
+### Building models on top of snapshots
 
 Models built on top of snapshots are designed for historical analysis. These models incorporate snapshot data and can include logic to join multiple snapshots or derive new metrics. By combining snapshots and applying business rules, they provide a comprehensive historical view of data. A key feature of these models is **date spining**, which allows for easy analysis of record values for any day in history by generating rows for all dates between `dbt_valid_from` and `dbt_valid_to`. These models are often configured as `incremental` since the underlying dbt snapshots are append-only and not modified. If the structure or logic of a published snapshot model changes, a full refresh may be required.
 
@@ -1410,6 +1448,10 @@ In some cases, tables may need to be retained for historical purposes even after
 
 Here is an [Example MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/6990) that shows Models being deprecated with some of the tables being retained in the database.
 
+### Backing up snapshots
+
+Snapshot data cannot be recovered if lost in Snowflake. On a case-by-case basis, team members should evaluate whether to offload critical snapshot data using the [archive process](./#backups) as a backup measure.
+
 ## Model Efficiency
 
 A model's efficiency is a measure of how well the model uses the Snowflake resources to produce the model. At this time, it is not a measure of the queries used as we have not found a way to procedurally and reliably quantify the actions taken within a query.  The efficiency score of a model can be determined for each model invocation and is a based on three numbers determined from the queries executed by the model.  The component numbers are intended to provide an insight into where to investigate when the overall number does not meet the intend targets.  These scores can be aggregated to show the overall efficiency of a grouping of models, such as a run or day.
@@ -1420,7 +1462,7 @@ For each model the queries executed are first filtered and aggregated. Only the 
 
 #### Local Storage Efficiency
 
-`\\[E_l = min\{\frac{s-S_l}s,0\}\\]`
+\\[E_l = min\{\frac{s-S_l}s,0\}\\]
 
 - Where \\(S_l\\) is the model Bytes Spilled to Local Storage
 - Where \\(E_l\\) is the model Local Storage Efficiency
@@ -1430,35 +1472,37 @@ The metric is calculated as the model bytes scanned less the model bytes spilled
 
 #### Remote Storage Efficiency
 
-`\\[E_r = min\{\frac{s-S_r}s,0\}\\]`
+\\[E_r = min\{\frac{s-S_r}s,0\}\\]
 
-- Where `\\(S_r\\)` is the model Bytes Spilled to Remote Storage
-- Where `\\(E_r\\)` is the model Remote Storage Efficiency
-- Where `\\(s\\)` is the model Bytes Scanned
+- Where \\(S_r\\) is the model Bytes Spilled to Remote Storage
+- Where \\(E_r\\) is the model Remote Storage Efficiency
+- Where \\(s\\) is the model Bytes Scanned
 
 The metric is calculated as the model bytes scanned less the model bytes spilled to remote storage divided by the model bytes scanned and limited to values between 0 and 1. This calculation allows for a number that is independent of other models but still comparable to other models.
 
 #### Partition Scan Efficiency
 
-`\\[E_p = if\ p\ >\ 1\ then\ min\{\frac{p-S_p}p,0\}\ else\ 1\\]`
+\\[E_p = if\ p\ >\ 1\ then\ min\{\frac{p-S_p}p,0\}\ else\ 1\\]
 
-- Where `\\(S_p\\)` is the model Partitions Scanned
-- Where `\\(E_p\\)` is the model Partition Scan Efficiency
-- Where `\\(p\\)` is the model Total Partitions
+- Where \\(S_p\\) is the model Partitions Scanned
+- Where \\(E_p\\) is the model Partition Scan Efficiency
+- Where \\(p\\) is the model Total Partitions
 
 If there is more than one model partition then the metric is calculated as the model total partitions less the model partitions scanned divided by the model total partitions and limited to values between zero and one, otherwise the metric value is set to one.  This calculation allows for a number that is independent of other models but still comparable to other models.  It is expected that most models will not be able to achieve a partitions scan efficiency value of one as some number of partitions will always need to be scanned, but efforts should be made to improve the metric as much as possible.
 
 #### Efficiency Score
 
-`\\[E = [(E_l * w_l) + (E_r * w_r) + (E_p * w_p)]*100\\]`
+<!-- markdownlint-disable MD037 -->
+\\[E = [(E_l * w_l) + (E_r * w_r) + (E_p * w_p)]*100\\]
+<!-- markdownlint-enable MD037 -->
 
-- Where `\\(E\\)` is the model Efficiency Score
-- Where `\\(E_p\\)` is the model Partition Scan Efficiency
-- Where `\\(E_r\\)` is the model Remote Storage Efficiency
-- Where `\\(E_l\\)` is the model Local Storage Efficiency
-- Where `\\(w_p\\)` is the model Partition Scan Efficiency weight
-- Where `\\(w_r\\)` is the model Remote Storage Efficiency weight
-- Where `\\(w_l\\)` is the model Local Storage Efficiency weight
+- Where \\(E\\) is the model Efficiency Score
+- Where \\(E_p\\) is the model Partition Scan Efficiency
+- Where \\(E_r\\) is the model Remote Storage Efficiency
+- Where \\(E_l\\) is the model Local Storage Efficiency
+- Where \\(w_p\\) is the model Partition Scan Efficiency weight
+- Where \\(w_r\\) is the model Remote Storage Efficiency weight
+- Where \\(w_l\\) is the model Local Storage Efficiency weight
 
 The compound score is calculated as the weighted average of the `Local Storage Efficiency`, `Remote Storage Efficiency`, and `Partition Scan Efficiency` metrics. The metric weights are determined arbitrarily by the needs and focus of the business.
 
@@ -1627,7 +1671,7 @@ Increasing the warehouse size will not always mean an increase in performance an
 - If refactoring has not improved the Model Efficiency, an increase to the Warehouse Size may be warranted.
 - If Model Efficiency is Good but the model is reaching the timeout limit for the warehouse then an increase to the Warehouse Size may be warranted.
 
-The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/pipelines/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
+The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
 
 ## Upgrading dbt
 

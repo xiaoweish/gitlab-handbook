@@ -21,7 +21,7 @@ The first step is to ensure it is properly categorized for review by the InfraSe
 
 - Once an issue has been marked as `InfraSec::prioritised` during triage, it moves into the second stage, where the InfraSec team begins actively working on it.
 - At this point, the issue is updated with the label `InfraSec::WIP`, signaling that the team has started addressing the problem or task.
-- The team also estimates the effort required to resolve the issue. This is done by applying an effort estimation label, such as `InfraSecWork::Large`, to indicate the size and complexity of the work involved. For more information, refer to [Infrastructure Security - Capacity Indicators and Workflows](../metrics/capacity/#effort-classification).
+- The team also estimates the effort required to resolve the issue. This is done by applying an effort estimation label, such as `InfraSecWork::Large`, to indicate the size and complexity of the work involved. For more information, refer to [Infrastructure Security - Capacity Indicators and Workflows](/handbook/security/product-security/infrastructure-security/metrics/capacity/#effort-classification).
 - This estimation helps with setting realistic timelines and aligning expectations.
 
 ### Stage 3: Backlog Checks

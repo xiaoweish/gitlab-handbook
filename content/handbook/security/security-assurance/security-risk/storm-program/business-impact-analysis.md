@@ -8,7 +8,7 @@ controlled_document: true
 
 The Business Impact Analysis (BIA) helps determine the systems critical to serving GitLab's Customers.   The output of the BIA is the designation of a [Critical System Tier](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/) (CST) for a new system. The CST aids Security Compliance in Scoping and is also available to help business owners determine the prioritization of system restoration efforts in the event of a disruption.
 
-**Note:** In adjacent to the BIA, questions may be asked to satisfy global privacy regulation requirements pertaining to a system's [Personal Data](/handbook/security/standards/data-classification-standard/#data-classification-definitions) processing.
+**Note:** In adjacent to the BIA, questions may be asked to satisfy global privacy regulation requirements pertaining to a system's [Personal Data](/handbook/security/policies_and_standards/data-classification-standard/#data-classification-definitions) processing.
 
 ## Scope
 
@@ -41,7 +41,7 @@ The output of the BIA (designation of a Critical System Tier for a new system) i
 
 ## Reporting
 
-The output of the BIA is reported when [adding a new system](/handbook/business-technology/tech-stack-applications/#add-new-system-to-the-tech-stack) to GitLab's Tech Stack.  The data field for reporting is: `critical_system_tier`.
+The output of the BIA is now reported when submitting an Add a New System request through the [Tech Stack Update Form](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=7eee5c19ff25e6503691fe34fc4fd9ab) in HelpLab. The field used for reporting this information is: `critical_system_tier`.
 
 ## Exceptions
 
@@ -50,4 +50,4 @@ System Proof of Concepts (POC), Proof of Values (POV), and Pilots are exempt fro
 ## References
 
 - [Critical System Tiering Methodology](/handbook/security/security-assurance/security-risk/storm-program/critical-systems/)
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)

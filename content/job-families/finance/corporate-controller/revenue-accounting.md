@@ -89,7 +89,7 @@ The Senior Revenue Accountant, Team Lead will report to the Manager, Revenue Acc
 
 #### Senior Revenue Accountant, Team Lead Job Grade
 
-The Senior Revenue Accountant, Team Lead is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). This job is the same grade as the Senior Revenue Accountant.  The Senior Revenue Accountant, Team Lead has responsibilty for supporting, training and reviewing the work of team members.
+The Senior Revenue Accountant, Team Lead is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades). This job is the same grade as the Senior Revenue Accountant.  The Senior Revenue Accountant, Team Lead has responsibility for supporting, training and reviewing the work of team members.
 
 #### Senior Revenue Accountant, Team Lead Responsibilities
 
@@ -148,11 +148,11 @@ The Manager, Revenue Accounting is a [grade 8](/handbook/total-rewards/compensat
 
 ### Senior Manager, Revenue Accounting
 
-The Senior Manager, Revenue Accouting reports to the Director, Revenue Accounting or above.
+The Senior Manager, Revenue Accounting reports to the Director, Revenue Accounting or above.
 
 #### Senior Manager, Revenue Job Grade
 
-The Senior Manager, Revenuer Accouting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Revenue Accounting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
 #### Senior Manager, Revenue Accounting Responsibilities
 
@@ -170,7 +170,7 @@ The Senior Manager, Revenuer Accouting is a [grade 9](/handbook/total-rewards/co
 - Subject matter expert and trusted business advisor on revenue and ASC 606
 - Liaise with External auditors, present significant item updates, supporting documentation for the quarterly reviews and year-end audits
 
-#### Senior Manager, Revenue Accouting Requirements
+#### Senior Manager, Revenue Accounting Requirements
 
 - Strong working knowledge of US GAAP principles and financial statements, including ASC 606 and multi-element experience
 - 10-12 years of related accounting experience, public company accounting experience is a plus
@@ -228,7 +228,7 @@ The Senior Director, Revenue Accounting reports to the Principal Accounting Offe
 
 The Senior Director, Revenue Accounting is a [grade 11](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-#### Senior Director, Revenue Accouting Responsibilities
+#### Senior Director, Revenue Accounting Responsibilities
 
 - Guide, mentor and manage the world-wide revenue organization, which includes the revenue accounting, revenue gpo, billing and accounts receivable teams.
 - Trusted advisor to the business on commercial and go to market decisions

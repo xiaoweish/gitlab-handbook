@@ -23,82 +23,7 @@ Asana licenses will be rolled out across the entire Marketing Org.
 
 View Only licenses are available to all GitLab team members. If you would like a view only license, please request access in Lumos (please be sure to select View Only permission).
 
-## User Provisioning Guide
-
-### Overview
-
-GitLab team members can request Asana access through the Lumos app store. This guide outlines the provisioning process for Marketing Operations team members.
-
-### Request Flow
-
-1. **Team Member Request**: GitLab team member submits Asana access request via Lumos app store
-2. **Manager Approval**: Request is automatically sent to the requester's manager for approval
-3. **Marketing Ops Review**: Once approved by manager, request is forwarded to Marketing Operations for provisioning
-
-### Access Entitlements
-
-#### Marketing Team Members
-
-- **Entitled to**: Full Asana license
-- **Provisioning method**: Automatic via SCIM (approve in Lumos)
-
-#### Non-Marketing Team Members
-
-- **Entitled to**: View-only access
-- **Provisioning method**: Manual invitation through Asana admin console and Lumos
-
-### Provisioning Process
-
-#### Step 1: Verify Team Membership
-
-Check if the requester is on the Marketing team to determine their access entitlement.
-
-#### Step 2A: Full License Request (Marketing Team Member)
-
-If the requester is on the Marketing team and requesting a full license:
-
-1. Approve the request in Lumos
-2. User will be automatically provisioned via SCIM
-
-#### Step 2B: Full License Request (Non-Marketing Team Member)
-
-If the requester is NOT on the Marketing team but requested a full license:
-
-1. Comment on the Lumos thread explaining they are only entitled to view-only access
-2. Ask the requester to re-submit their request specifically for view-only access
-3. **Deny the original Lumos request** (requests cannot be edited)
-
-#### Step 2C: View-Only Request (Any Team Member)
-
-For view-only access requests, manual provisioning is required:
-
-##### Manual Invitation Process
-
-1. Navigate to the [Asana admin console](https://app.asana.com/admin/306855239930259/members)
-2. Click **"Invite Members"** in the top right corner
-3. In the invitation dialog:
-   - **Email**: Paste the requester's email address
-   - **Team**: Select `All Marketing` from the "Add to team" dropdown
-   - **Projects**: Optionally select specific projects to add them to
-   - **License**: Select **"View Only"** from the license dropdown
-4. Send the invitation
-5. **Important**: Click **"Confirm Provisioning"** on the Lumos request
-
-### Key Points to Remember
-
-- **Marketing team members** are entitled to full licenses
-- **Non-marketing team members** are entitled to view-only access only
-- **Full license requests** from non-marketing members must be denied and re-submitted as view-only requests
-- **View-only access** always requires both manual provisioning through the Asana admin console and confirmation in Lumos
-- **Always confirm provisioning** in Lumos after completing manual invitations
-
-### Quick Reference
-
-| Requester Team | Request Type | Action |
-|----------------|--------------|--------|
-| Marketing | Full License | Approve in Lumos (auto-provision via SCIM) |
-| Non-Marketing | Full License | Comment, ask to re-submit for view-only, deny request |
-| Non-Marketing | View Only | Manual invitation + Confirm in Lumos |
+Due to the limited number of full-user seats we have available to us, we will be "pausing" users that have not logged in in over a month. To re-activate, you simply need to login. After you are paused for another month, you will be downgraded to "read only" and will need to request access via Lumos to re-gain your license.
 
 ## How to get help with Asana
 
@@ -316,7 +241,7 @@ If you're unsure which tool to use:
 
 Certain GitLab issues auto-create Asana projects and tasks based on a custom built workflow. More details to be added, but currently only available as a part of the Field Marketing workflow from Allocadia > GitLab > Asana. The majority of tasks and requests should live solely in Asana, please utilize the guide above to know when and how to use GitLab vs Asana.
 
-Details about integration (To be documented)
+Details about integration can be found in the [internal handbook](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/gitlab-asana-integration/).
 
 ### Slack
 
@@ -332,12 +257,12 @@ Turn any Slack message into an actionable Asana task with just a few clicks. A f
 
 ### Google Workspace
 
-#### Google Docs & Sheets 
+#### Google Docs & Sheets
 
 Connection will allow you to paste Asana projects/tasks and have them format well within the doc. To create tasks, you must use the Chrome Extension.
 
 #### G-Mail
- 
+
 Turn emails into tasks by syncing email threads into Asana. You can also mark tasks as complete, reply and post comments from notifications sent to your inbox.
 
 #### Google Drive
@@ -380,3 +305,80 @@ Limited integration, but allows you to view live embeds of Figma diagrams and ch
 - Click the place in the Brief you'd like to embed.
 - Paste in the Figma link and a preview will expand below it.
 - You can also click the + icon to the left of the line you're on and choose Insert Media. Paste the Figma link into the box and click Embed link.
+
+## User Provisioning Guide
+
+### Overview
+
+GitLab team members can request Asana access through the Lumos app store. This guide outlines the provisioning process for Marketing Operations team members.
+
+### Request Flow
+
+1. **Team Member Request**: GitLab team member submits Asana access request via Lumos app store
+2. **Manager Approval**: Request is automatically sent to the requester's manager for approval
+3. **Marketing Ops Review**: Once approved by manager, request is forwarded to Marketing Operations for provisioning
+
+### Access Entitlements
+
+#### Marketing Team Members
+
+- **Entitled to**: Full Asana license
+- **Provisioning method**: Automatic via SCIM (approve in Lumos)
+
+#### Non-Marketing Team Members
+
+- **Entitled to**: View-only access
+- **Provisioning method**: Manual invitation through Asana admin console and Lumos
+
+### Provisioning Process
+
+#### Step 1: Verify Team Membership
+
+Check if the requester is on the Marketing team to determine their access entitlement.
+
+#### Step 2A: Full License Request (Marketing Team Member)
+
+If the requester is on the Marketing team and requesting a full license:
+
+1. Approve the request in Lumos
+2. User will be automatically provisioned via SCIM
+
+#### Step 2B: Full License Request (Non-Marketing Team Member)
+
+If the requester is NOT on the Marketing team but requested a full license:
+
+1. Comment on the Lumos thread explaining they are only entitled to view-only access
+2. Ask the requester to re-submit their request specifically for view-only access
+3. **Deny the original Lumos request** (requests cannot be edited)
+
+#### Step 2C: View-Only Request (Any Team Member)
+
+For view-only access requests, manual provisioning is required:
+
+##### Manual Invitation Process
+
+1. Navigate to the [Asana admin console](https://app.asana.com/admin/306855239930259/members)
+2. Click **"Invite Members"** in the top right corner
+3. In the invitation dialog:
+   - **Email**: Paste the requester's email address
+   - **Team**: Select `All Marketing` from the "Add to team" dropdown
+   - **Projects**: Optionally select specific projects to add them to
+   - **License**: Select **"View Only"** from the license dropdown
+4. Send the invitation
+5. **Important**: Click **"Confirm Provisioning"** on the Lumos request
+
+### Key Points to Remember
+
+- **Marketing team members** are entitled to full licenses
+- **Non-marketing team members** are entitled to view-only access only
+- **Full license requests** from non-marketing members must be denied and re-submitted as view-only requests
+- **View-only access** always requires both manual provisioning through the Asana admin console and confirmation in Lumos
+- **Always confirm provisioning** in Lumos after completing manual invitations
+
+### Quick Reference
+
+| Requester Team | Request Type | Action |
+|----------------|--------------|--------|
+| Marketing | Full License | Approve in Lumos (auto-provision via SCIM) |
+| Non-Marketing | Full License | Comment, ask to re-submit for view-only, deny request |
+| Non-Marketing | View Only | Manual invitation + Confirm in Lumos |

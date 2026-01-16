@@ -12,7 +12,7 @@ title: GitLab's Guide to Total Rewards
 {{% /card %}}
 
 {{% card header="**Benefits**" %}}
-**Why:** [Our Benefits Principle](/handbook/total-rewards/benefits/#guiding-principles)
+**Why:** [Our Benefits Principle](/handbook/total-rewards/benefits/#our-guiding-principles)
 
 **What:** [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 
@@ -40,10 +40,8 @@ _\* Compensation at GitLab is currently being updated as part of our Job Archite
 | Charles Reveil | Senior Benefits Analyst |
 | Jackie Grubbs | Senior Absence Management Specialist |
 | Teranay Dixon | Senior Absence Management Specialist |
-| Morgan Wilkins | Manager, Compensation |
 | Shahrukh Talat | Compensation Analyst |
 | Ari Weir | Compensation Partner, GTM |
-| Mike Kitlas | Compensation Partner, R&D |
 
 ## Contact The Team
 

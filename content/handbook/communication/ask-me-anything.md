@@ -22,7 +22,7 @@ They can be initiated by anyone who wants to schedule an AMA, but are typically 
 - [GitLab E-Group Member](/handbook/company/team/?department=executive)
 - Director + Leaders
 - [Board Member](/handbook/board-meetings/#board-of-directors)
-- [GitLab TMRG group](/handbook/company/culture/inclusion/erg-guide/)
+- [GitLab TMRG group](/handbook/company/culture/inclusion/tmrg-tmag/)
 
 AMAs do not need to have a host, but there should be a person or people available to answer questions related to the AMA topic.
 
@@ -62,7 +62,7 @@ The intention of this is to make sure we're enabling asynchronous communication 
 #### E-Group Initiated
 
 - If an E-Group team member would like a Reverse AMA, they or their EBA will contact an associated TMRG. If there isn't an associated TMRG the E-Group member or EBA will broadcast a message through their Slack channel to see if there is a population of members for the AMA.
-- The E-Group member or EBA will create an issue (template to follow) tagging the [TMRG Leads](/handbook/company/culture/inclusion/erg-guide/#how-to-join-current-tmrgs-and-tmags-slack-channels) or a nominated facilitator for a non-tmrg AMA (facilitator group to be determined), a [DIB Team Member](https://gitlab.slack.com/archives/CLLDY3L8P/p1617863963093900), and Stella Treas (Chief of Staff to the CEO)
+- The E-Group member or EBA will create an issue (template to follow) tagging the [TMRG Leads](/handbook/company/culture/inclusion/tmrg-tmag/) or a nominated facilitator for a non-tmrg AMA (facilitator group to be determined), a [DIB Team Member](https://gitlab.slack.com/archives/CLLDY3L8P/p1617863963093900), and Stella Treas (Chief of Staff to the CEO)
 - The TMRG Leads will consult with the TMRG membership and accept or reject the request. If accepted the TMRG leads will provide an ideal timeframe for the AMA, ideally within 4 weeks from the date of the request.
 - Once accepted the EBA will provide a series of times that are suitable
 - The E-Group member or EBA will ensure that there is a Reverse AMA facilitator for the session. (Facilitator Group link to follow)
@@ -143,7 +143,7 @@ The DIB Team and the EBAs will ensure that each Reverse AMA has the correct team
 
 ## Reverse Ask Me Anything
 
-The Reverse AMA format was launched in Sales with our [Black](/handbook/company/culture/inclusion/#definitions) team members. We wanted to start with this with Black team members to show support and to stand in solidarity, in response to domestic events in the US, and globally. One of our core [values](/handbook/values/) is DIB (Diversity, Inclusion and Belonging), and part of embracing that value means being better [allies](/handbook/communication/ally-resources/). These can be scheduled to facilitate meaningful conversations with any underrepresented group.
+The Reverse AMA format was launched in Sales with our [Black](/handbook/company/culture/inclusion/#definitions) team members. We wanted to start with this with Black team members to show support and to stand in solidarity, in response to domestic events in the US, and globally. One of our core [values](/handbook/values/) is DIB (Diversity, Inclusion and Belonging), and part of embracing that value means being better [allies](/handbook/company/culture/inclusion/). These can be scheduled to facilitate meaningful conversations with any underrepresented group.
 
 **Benefits**
 

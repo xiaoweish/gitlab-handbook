@@ -11,7 +11,7 @@ Team members that live in these countries can be serviced via the IT Laptop Orde
 North America, most of the EU, the UK, Thailand, Japan, Philippines, Singapore, Australia, New Zealand, India, Israel, Costa Rica, South Korea.
 
 We are adding supported countries as we expand our vendor relationships globally.
-We currently cannot procure laptops for Brazil, Chile, Armenia, or Ukraine.
+We currently cannot procure laptops for Brazil, Chile, Kenya, Armenia, or Ukraine.
 
 If a team member's country is not listed above or for any general laptop procurement questions please contact laptops@gitlab.com or your Candidate Experience Specialist to discuss alternate options.
 If the team member requires financial assistance to purchase the hardware, the Company can advance the funds to help facilitate the purchase (see Exception Processes below).
@@ -67,7 +67,7 @@ The old laptop must be [wiped](/handbook/security/corporate/end-user-services/la
 
 > **If GitLab discovers that a device has not been wiped according to policy, GitLab may act to enforce a remote lock/wipe without notice.**
 
-After 3 years of use, the team member may retain the laptop at no cost after a wipe has been completed. The option to keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause, any violation of [GitLab’s Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d), as well as other legal or security related inquiries. Please also refer to our [Laptop Buyback Policy](/handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/#laptop-buybacks).
+After 3 years of use, the team member may retain the laptop at no cost after a wipe has been completed. The option to keep a laptop at no cost may be voided where the team member is involved in cases of investigation, misconduct, termination for cause, any violation of [GitLab’s Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx), as well as other legal or security related inquiries. Please also refer to our [Laptop Buyback Policy](/handbook/security/corporate/end-user-services/laptop-management/laptop-offboarding-returns/#laptop-buybacks).
 
 ## Laptop Replacements
 
@@ -83,7 +83,7 @@ Most laptop orders will fall under the standard ordering processes. However, we 
 
 ### Laptops Out of Spec
 
-If a requested laptop is outside the standard specifications listed [here](/handbook/security/corporate/end-user-services/laptop-management/#laptop-specs), approval will be required from the team member's manager as well as the Device Logistics Team before IT will purchase the laptop. Once your manager has approved, please tag `@gitlab-com/gl-security/corp/logistics` for logistics approval. 
+If a requested laptop is outside the standard specifications listed [here](/handbook/security/corporate/end-user-services/laptop-management/#laptop-specs), approval will be required from the team member's manager as well as the Device Logistics Team before IT will purchase the laptop. Once your manager has approved, please tag `@gitlab-com/gl-security/corp/logistics` for logistics approval.
 
 ### Self procurement
 

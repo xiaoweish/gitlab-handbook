@@ -174,7 +174,7 @@
   - Elasticsearch
   use_instead:
   - Global Search with the features Basic Global Search and [Advanced Global Search](https://docs.gitlab.com/ee/user/search/advanced_search.html).
-  - "[Log Search](https://about.gitlab.com/direction/monitor/platform-insights/) for the monitor stage logging feature."
+  - "[Log Search](https://about.gitlab.com/direction/monitor/platform-insights/) for the Analytics Stage logging feature."
   - Issue Search and Merge Request search for filtering and searching in those content areas.
   - "[Elastic log Stack](https://docs.gitlab.com/ee/user/clusters/applications.html#elastic-stack) when referring to Elasticsearch and Filebeat."
   reason: There are many kinds of search in the GitLab application; use complete feature names to describe areas.
@@ -480,7 +480,7 @@
   - PII
   use_instead:
   - Personal Data
-  reason: PII is not the term used in most privacy laws and by definition PII is more narrow that what is legislated under global privacy laws. Personal Data is described in [in the Privacy Handbook](https://handbook.gitlab.com/handbook/legal/privacy/#privacy-terms) and [the GitLab Data Classification Levels](https://handbook.gitlab.com/handbook/security/standards/data-classification-standard.html).
+  reason: PII is not the term used in most privacy laws and by definition PII is more narrow that what is legislated under global privacy laws. Personal Data is described in [in the Privacy Handbook](https://handbook.gitlab.com/handbook/legal/privacy/#privacy-terms) and [the GitLab Data Classification Levels](https://handbook.gitlab.com/handbook/security/policies_and_standards/data-classification-standard/).
   exclude_from_exports: false
 
 - avoid:
@@ -497,4 +497,15 @@
   use_instead:
   - The more specific consumption building block from the [Internal Pricing Handbook](https://internal.gitlab.com/handbook/product/pricing/glossary-of-terms-and-resources/consumption-pricing/#core-consumption-building-blocks)
   reason: Consumption can be defined in multiple ways, and when discussing a particular pricing strategy or product it's important to be specific.
+  exclude_from_exports: false
+
+- avoid:
+  - dark pattern
+  use_instead:
+  - deceptive pattern
+  - inaccessible pattern
+  - confusing pattern
+  - discriminatory pattern
+  - exclusionary pattern
+  reason: The phrase is meant to refer to a design pattern that causes a problem for users. Dark is used to mean bad which can unintentionaly reinforce the idea that dark is associated with negative or undesirable traits. More descriptive terms are better in general and help people understand more about the specific problem encountered.
   exclude_from_exports: false

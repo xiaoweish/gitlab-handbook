@@ -155,7 +155,7 @@ A Portable Backup behaves similar to the existing Rake-task approach. It relies 
 
 A Portable Backup could be executed in all supported installation types and works on both physical and virtual machines.
 
-With Portable Backup, the data is transferred to the machine running the backup context, stored and compressed in a specific location. A metadata file is created and the final archive can be stored locally or in a remote location (including in an Object Storage Bucket).
+With Portable Backup, the data is transferred to the machine running the backup context, stored and compressed in a specific location. A manifest file is created and the final archive can be stored locally or in a remote location (including in an Object Storage Bucket).
 
 Each data type can be backed up in sequence or in parallel. Similarly, each one can be restored in sequence or in parallel.
 
@@ -171,11 +171,11 @@ Portable Backups have inherent limitations in scale, depending on the infrastruc
 
 A Cloud-based Backup relies entirely on a Cloud Provider specific APIs and Services to perform and store the data. It is triggered by the CLI tool which orchestrates the required API calls.
 
-Each time a Backup is started, a JSON file containing the necessary information (Backup Metadata) to find each data type is stored in the Backup Bucket, under the same prefix used to store existing Blobs.
+Each time a Backup is started, a JSON file containing the necessary information (Backup Manifest) to find each data type is stored in the Backup Bucket, under the same prefix used to store existing Blobs.
 
-The Backup Metadata will be used as the SSOT to specify what data is part of a Backup. In order to list or process a Backup, the tool will fetch the JSON files from the Backup Bucket. Based on the IDS and references stored there, the tool will be able to execute the restore-actions in the Cloud Provider API.
+The Backup Manifest will be used as the SSOT to specify what data is part of a Backup. In order to list or process a Backup, the tool will fetch the JSON files from the Backup Bucket. Based on the IDS and references stored there, the tool will be able to execute the restore-actions in the Cloud Provider API.
 
-As we rely on the Backup Metadata, we primarily support listing and restoring data that was created by triggering the Unified Backup tool. This gives us the control and the foundation to build the necessary features and improvements for a Consistent Backup.
+As we rely on the Backup Manifest, we primarily support listing and restoring data that was created by triggering the Unified Backup tool. This gives us the control and the foundation to build the necessary features and improvements for a Consistent Backup.
 
 The tool will *not* rely on Cloud Provider specific scheduled backups functionality. To achieve regular scheduled backups, the tool will need to be invoked by an external service like a Cronjob.
 
@@ -232,7 +232,7 @@ During the implementation phase we will investigate how to support and expose ad
 
 ###### Cloud SQL for Postgres (Restore)
 
-Initial Restore support will be based on On-Demand Backups. We will rely on the IDs stored as part of the Backup Metadata file read from the Backup Bucket.
+Initial Restore support will be based on On-Demand Backups. We will rely on the IDs stored as part of the Backup Manifest file read from the Backup Bucket.
 
 During the implementation phase we will investigate how to support and expose additional options like:
 

@@ -2,6 +2,7 @@
 title: People communications & team member engagement
 description: "Our approach to communications and team member engagement at GitLab"
 twitter_image: "/images/tweets/gitlab-first-look-twitter-card.png"
+date: 2025-09-05
 ---
 
 ## Introduction

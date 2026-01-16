@@ -281,7 +281,7 @@ Be sure to highlight notable incidents in your 1:1 notes doc.
 1. Ask and answer questions in Slack. (We don't have a way to easily make this visible, but feel free to share things you're proud of with your manager in your 1:1 notes doc.)
 1. If you have volunteered to be a [Support Stable Counterpart](/handbook/support/#support-stable-counterpart), collaborate with the group(s) you are assigned to and share knowledge with the Support Team.
 1. There are many other ways you can collaborate. Make a note of your collaborations in your 1:1 notes doc.
-1. Aim for 2-5 pairing sessions per week. 
+1. Aim for 2-5 pairing sessions per week.
 
 ## Create and update issues for bugs and feature requests (Weekly)
 
@@ -297,7 +297,7 @@ Reducing future customer problems is an important part of being a Support Engine
 
 | Level        | How it might look | Metrics |
 | ------------ | ----------------- | ----------------- |
-| Associate    | Collaborate with other support engineers and s with description completed and appropriate labels | 1-2 per month |
+| Associate    | Collaborate with other support engineers and create issues with description completed and appropriate labels | 1-2 per month |
 | Intermediate | Create issues with description completed and appropriate labels | 1-4 per month |
 | Senior       | Additionally drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
 | Staff       | Review [Request for Help issues](/handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team) and drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
@@ -405,7 +405,7 @@ We'd like to make your contributions in this area more visible. Suggestions on h
 
 Ticket reviews for **Senior and Staff** Support Engineers involve adding relevant and quality internal comments on tickets they don't own. This is different from full ticket reviews (which are a manager tool). The goal is to:
 
-- Help other engineers by providing additional technical context   
+- Help other engineers by providing additional technical context
 - Share relevant knowledge and experience
 - Add value to ticket resolution without taking over ownership
 - Foster collaboration and knowledge sharing across the team

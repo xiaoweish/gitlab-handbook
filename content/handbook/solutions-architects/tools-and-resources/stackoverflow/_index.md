@@ -21,7 +21,7 @@ Additionally, it is possible to interact with Stack Overflow using Slack integra
 - `/stack ask How do I do X?` to ask a question directly via Slack
 - `/stack search [search term]` to search for questions and answers
 
-Slack integration also posts notifications about new questions and answers via `#cs-questions` Slack channel for the entire team to stay up to date and boost participation. Adherent to and in support of GitLab's [efficiency value](/handbook/values/#efficiency) team members should first [search for an existing answer](/handbook/company/culture/all-remote/self-service/) and post a question only if an answer is not readily available.
+Slack integration also posts notifications about new questions and answers via `#cs-questions` Slack channel for the entire team to stay up to date and boost participation. Adherent to and in support of GitLab's [efficiency value](/handbook/values/#efficiency) team members should first [search for an existing answer](/handbook/company/culture/all-remote/) and post a question only if an answer is not readily available.
 
 ## How Stack Overflow KB differs from the Docs & Highspot
 

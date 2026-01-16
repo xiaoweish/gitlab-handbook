@@ -5,7 +5,7 @@ description: Contributor Success Fullstack Engineers work on laying down an effi
 
 ## Responsibilities
 
-- Make GitLab contribution process the best and most welcomed in the world.
+- Make the GitLab contribution process the best and most welcoming in the world.
 - Carry out Engineering Contributor Success efforts
 - Improve GitLab's Contribution Efficiency and Merge Request Coaching process.
 - Coach and lead cohorts of community contributors and ensure their success.

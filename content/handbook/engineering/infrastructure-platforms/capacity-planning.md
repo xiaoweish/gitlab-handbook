@@ -27,7 +27,7 @@ GitLab's Capacity Planning strategy is based on the following technologies:
 graph TD
     A[Saturation Monitoring Configuration] -->|pushed| B[Prometheus]
     B --> C[Mimir]
-    B --> |alerts for imminent saturation|D[Pager Duty]
+    B --> |alerts for imminent saturation|D[incident.io]
     C --> |historical saturation data|E[Tamland]
     E --> |generates|F[Tamland Report]
     E --> G[Capacity Planning Issue Tracker]
@@ -67,7 +67,7 @@ The process starts by reading the historical short-term saturation metric data f
 
 ## Data classification
 
-Per the [Data Classification Standard](/handbook/security/standards/data-classification-standard/#orange), Tamland's output data is considered ORANGE data and must remain confidential. This includes forecast plots and information about SLO violations.
+Per the [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/#orange), Tamland's output data is considered ORANGE data and must remain confidential. This includes forecast plots and information about SLO violations.
 
 Therefore, the recommended practice when including Tamland data is:
 

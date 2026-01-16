@@ -30,7 +30,7 @@ See the [dedicated page](/handbook/security/product-security/application-securit
 
 ### HackerOne Process
 
-See the [dedicated page](/handbook/security/product-security/application-security/runbooks/hackerone-process/) to read about our HackerOne process.
+See the [dedicated page](/handbook/security/product-security/psirt/runbooks/hackerone-process/) to read about our HackerOne process.
 
 ### Security Dashboard Review
 
@@ -50,7 +50,7 @@ On the day of the security release several things happen in order:
 - All security patches are pushed to the public repository.
 - The public is notified via the GitLab blog release post, security alerts email, and Twitter.
 
-The GitLab issue should then be closed and - after 30 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/application-security/runbooks/hackerone-process/#closing-out--disclosing-issues).
+The GitLab issue should then be closed and - after 30 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/#closing-out--disclosing-issues).
 
 ### Process for disclosing security issues
 
@@ -62,12 +62,13 @@ At GitLab we value [being as transparent as possible](/handbook/values/#transpar
 1. If an issue does not have `~keep confidential`, remove sensitive information from the description and comments, e.g.
    1. Proof-of-concept videos & screenshots showing researcher account information
    1. Tokens, Access Keys, and other secrets
-   1. Information which our [Data Classification Standard](/handbook/security/standards/data-classification-standard/) and [SAFE framework](/handbook/legal/safe-framework/) say to not disclose
+   1. Information which our [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) and [SAFE framework](/handbook/legal/safe-framework/) say to not disclose
 1. Issues related to personal data leaks are not disclosed since they are not security issues related to the product. If for some reason it needs to be disclosed then consult with Legal and the Corporate Comms team before disclosing.
 1. Identify all issue description changes, click to expand "Compare with previous version" and click the trash icon to "Remove description history"
 1. Optionally mention issue participants to notify them you intend to make the issue public
 1. Optionally add a comment that explains the CVSS.
 1. Edit the Confidentiality of the issue and set it to Public
+1. Remove the `~publication-pending` label, if one exists.
 
 To facilitate this process the [GitLab Security Bot](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator) comments on confidential issues 30 days after issue closure when they are not labeled `~keep confidential`.
 
@@ -125,10 +126,9 @@ the triage process:
     impacts GitLab operations.
   - `~dependency update` if issue is related to updating to newer versions of the dependencies GitLab requires.
   - `~featureflag::` scoped labels if issue is for a functionality behind a feature flag
-- Issues that contain customer specific data, such as private repository contents,
-should be assigned `~keep confidential`. If possible avoid this by linking
-resources only available to GitLab team member, for example, the originating
-ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
+- Some issues should be assigned `~keep confidential`. These issues include:
+  - Issues that contain customer specific data, such as private repository contents, should be assigned `~keep confidential`. If possible avoid this by linking resources only available to GitLab team member, for example, the originating ZenDesk ticket. Label the link with `(GitLab internal)` for clarity.
+  - Issues that contain information or relate to another wider initiative that fixes a larger problem but cannot be disclosed yet
 
 Occasionally, data that should remain confidential, such as the private
 project contents of a user that reported an issue, may get included in an
@@ -136,7 +136,7 @@ issue. If necessary, a sanitized issue may need to be created with more
 general discussion and examples appropriate for public disclosure prior to
 release.
 
-For review by the Application Security team, @ mention `@gitlab-com/gl-security/product-security/appsec`.
+For review by the PSIRT, @ mention `@gitlab-com/gl-security/product-security/appsec/psirt-group`.
 
 For more *immediate* attention, refer to [Engaging security on-call](/handbook/security/security-operations/sirt/engaging-security-on-call/).
 
@@ -164,7 +164,7 @@ a external
 metric that may be evaluated by users as an indication of GitLab's commitment
 to protecting our users and customers. It is also an important measurement that
 security researchers use when choosing to engage with the security team, either
-directly or through our [HackerOne Bug Bounty Program](product-security/application-security/runbooks/hackerone-process.md").
+directly or through our [HackerOne Bug Bounty Program](/handbook/security/product-security/psirt/runbooks/hackerone-process/).
 
 Vulnerabilities must be mitigated and remediated according to specific timelines.
 The timelines are specified in the [Vulnerability Management handbook](/handbook/security/product-security/vulnerability-management/sla/) (a [controlled document](controlled-document-procedure/)).

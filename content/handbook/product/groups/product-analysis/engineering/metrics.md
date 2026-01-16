@@ -143,7 +143,7 @@ Do you have any suggestions to improve these metrics? Feel free to drop us a not
 
 ### Work Type Classification
 
-We use the following type labels to classify our Issues and Merge Requests.
+We use the following type labels to classify our Issues, Epics and Merge Requests.
 
 The 3 types (Bug, Feature & Maintenance) is key to our report to industry analysts. It is important for GitLab to communicate effort spent into a format that is easily understandable widely in the industry. We provide this [metric](https://10az.online.tableau.com/#/site/gitlab/workbooks/2228822/views) to our leadership reporting and improve the accuracy with subtypes categorization. The 3 top level types can be applied without having to apply a sub-category type.
 
@@ -174,7 +174,7 @@ The 3 types (Bug, Feature & Maintenance) is key to our report to industry analys
    * `~"maintenance::release"`: Release management related changes.
 
 If these labels are missing, it will be tracked in the `undefined` bucket instead.
-The Engineering Manager for each team is ultimately responsible for ensuring that these labels are set correctly. If you do not feel the purpose of this issue matches one of the types, you may apply the `~type::ignore` label to exclude it from type tracking metrics and future prompts, this can be good for issues marked `~Planning Issue`.
+The Engineering Manager for each team is ultimately responsible for ensuring that these labels are set correctly. If you do not feel the purpose of this issue or epic matches one of the types, you may apply the `~type::ignore` label to exclude it from type tracking metrics and future prompts, this can be good for issues marked `~Planning Issue`.
 
 Classifying work types may require context. All work to deliver a feature with security, performance and quality meeting the [definition of done](https://docs.gitlab.com/development/contributing/merge_request_workflow/#mr-merge) should be classified as feature work. For example if you are anticipating the performance needs of a feature and implement an application limit as part of the introduction of that feature it should be classified as `feature:addition`. If you discovered an issue scaling an existing feature and implemented an application limit that issue would likely start as a bug and the associated MR would be classified as `bug:performance`.
 

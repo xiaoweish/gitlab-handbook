@@ -41,13 +41,13 @@ The Senior Manager, Global Enablement reviews if all Greenhouse tokens are corre
     - Make a copy of the template and save it to the working documents folder on Google Drive to edit
 1. Once the new contract and cover letter have been created, ping a Candidate Experience Specialist for auditing.
 1. Send the audited created documents and any additional details on the correction to Legal for review.
-1. Once approved by Legal stage the cover letter and new contract in DocuSign and send it for signature first to the [Company signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and subsequently to the team member.
+1. Once approved by Legal stage the cover letter and new contract in DocuSign and send it for signature first to the [Company signatory](/handbook/hiring) and subsequently to the team member.
 1. Upload the signed documents to the team member's documents folder in Workday.
 1. If applicable, make any necessary updates to the team member's Workday profile and email Total Rewards total-rewards@ gitlab.com and Payroll uspayroll@ gitlab.com or nonuspayroll@ gitlab.com to notify them of the changes.
 
 ## Job Change Letter
 
-If a team member changes roles at GitLab and the approval goes through Greenhouse, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter) section on the CES Contract Processes handbook page.
+If a team member changes roles at GitLab and the approval goes through Greenhouse, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/hiring) section on the CES Contract Processes handbook page.
 If a team member changes roles at GitLab and the approval goes through Workday, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/people-group/promotions-transfers/#job-change-letter) section on the Promotions & Transfers handbook page.
 
 For other instances such as a [Relocation](/handbook/people-group/relocation/), the People Operations Team member will create a [Relocation letter](/handbook/people-group/relocation/#once-approved) according to the parameters as listed in the [Relocation within the Same Country](/handbook/people-group/relocation/#once-approved) section on the Relocation handbook page.
@@ -62,13 +62,13 @@ For US team members who are changing from the Federal entity to Inc, or Inc to F
 
 GitLab uses appropriate controls to ensure that its team members, assets, customer relationships, and information are protected. To reduce these risks, GitLab will obtain and review background information of covered prospective, and, as applicable, current team members as allowed by local law.
 
-GitLab currently contracts with Sterling Talent Solutions to provide background screenings. For all candidates being considered for a position at GitLab, an employment history for the last 5 years and/or the three most recent employers will be verified in accordance with applicable local law (if applicable local law limits the review of employment history to fewer years and/or employers, then GitLab follows local law) and screening will be performed against various denied party lists including but not limited to the Office of Foreign Asset Control's Specially Designated Nationals and Blocked Persons List. In jurisdictions where criminal records may be reviewed, criminal records will be requested. Additional screenings may include, where applicable and in accordance with local law, digital or document-based identity verification, a search against the U.S. Department of Health and Human Services Office of Inspector General's List of Excluded Individuals/Entities and/or screening for financial related offenses and credit checks, when relevant to the position. GitLab may use the returned background information to make decisions regarding employment, where allowed by local law. No background screening will be run until a conditional offer has been made, unless local law explicitly requires otherwise.
+GitLab currently contracts with Sterling Talent Solutions (currently migrating to First Advantage) to provide background screenings. For all candidates being considered for a position at GitLab, an employment history for the last 5 years and/or the three most recent employers will be verified in accordance with applicable local law (if applicable local law limits the review of employment history to fewer years and/or employers, then GitLab follows local law) and screening will be performed against various denied party lists including but not limited to the Office of Foreign Asset Control's Specially Designated Nationals and Blocked Persons List. In jurisdictions where criminal records may be reviewed, criminal records will be requested. Additional screenings may include, where applicable and in accordance with local law, digital or document-based identity verification, a search against the U.S. Department of Health and Human Services Office of Inspector General's List of Excluded Individuals/Entities and/or screening for financial related offenses and credit checks, when relevant to the position. GitLab may use the returned background information to make decisions regarding employment, where allowed by local law. No background screening will be run until a conditional offer has been made, unless local law explicitly requires otherwise.
 
 Candidate's are required to complete their background screening before onboarding at GitLab. All necessary steps will be taken to ensure background screenings are completed before a candidate begins their employment and a candidate's start date may be adjusted to satisfy this requirement. Circumstances beyond GitLab's control may serve as exceptions to this requirement such as exigent circumstances that affect access to background information such as natural disasters, public emergencies, significant outages, and other potentially unforeseen circumstances. All exceptions will be reviewed on an individual basis. GitLab will ensure each background screening is completed and satisfactory should a candidate need to onboard before their background screening has completed due to any exception.
 
 GitLab does not currently require subsequent background screenings, or re-screenings, for current team members beyond onboarding/pre-hire requirements. Current team members may opt-in for additional background screenings if requested to work with specific customers.
 
-The Candidate Experience Specialists will [initiate](/handbook/hiring/talent-acquisition-framework/coordinator/#background-screenings) all background screenings for candidates. The Senior Background Check Specialist will initiate any applicable retroactive background screenings or requested enhanced background screenings for current team members.
+The Candidate Experience Specialists will [initiate](/handbook/hiring) all background screenings for candidates. The Senior Background Check Specialist will initiate any applicable retroactive background screenings or requested enhanced background screenings for current team members.
 
 Please contact the Senior Background Check Specialist at `backgroundchecks@gitlab.com` or submit a request in [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=1f5cb781478c069067429ee0026d4392) for additional assistance or questions.
 
@@ -80,7 +80,7 @@ Background screenings will be completed or verified for contractors, contingent 
 
 Candidates (and, as applicable, current team members) will receive an email to fill out the background screening application. The application will ask for personal and professional information. The application process includes signing disclosure and consent forms which explain the rights of an individual undergoing the background screening. The application process is designed to take less than fifteen minutes to complete.
 
-Candidates should gather each previous employer's name, address, position title held, employment start and end dates, manager's name, and contact information. Details for a Human Resources contact can be entered instead of a manager's contact details. Occasionally, and where permitted by law, Sterling will reach out to the candidate to retrieve additional documentation to act as proof of previous employment. Proof of employment can typically be provided in various ways, such as tax returns (e.g. W2s), pay stubs, LLC documentation, official company registrations, etc. In certain circumstances, the Senior Background Check Specialist may also reach out to candidates and/or team members for additional documentation.
+Candidates should gather each previous employer's name, address, position title held, employment start and end dates, manager's name, and contact information. Details for a Human Resources contact can be entered instead of a manager's contact details. Occasionally, and where permitted by law, Sterling (currently migrating to First Advantage) will reach out to the candidate to retrieve additional documentation to act as proof of previous employment. Proof of employment can typically be provided in various ways, such as tax returns (e.g. W2s), pay stubs, LLC documentation, official company registrations, etc. In certain circumstances, the Senior Background Check Specialist may also reach out to candidates and/or team members for additional documentation.
 
 Background screenings will act as an additional mechanism of transparency and will help to build trust with our clients.
 
@@ -177,7 +177,7 @@ any inventions or side projects that should be listed on the PIAA.
 1. If a decision by the manager and Team Member Relations is made to **deny**, the manager will relay this to the team member, and the Team Member Relations team will save any communicatio in the team member's Workday Documents folder.
 1. If the Director/next-level leader feels additional review and approval is needed, they will then add the next level leader (VP or C-level as appropriate) to the email thread. If this is not deemed necessary, the Director/next-level leader will respond indicating their approval.
 *Note: A minimum of two leaders must review all outside projects up to the E-group leader. If the E-group leader is the next level manager, the E-group leader approval or denial is sufficient.  Direct manager and Director-level are the usual levels. If the direct manager is at a Director-level, an additional level must approve or deny.*
-1. If the next level leader (VP or C-level) and Team Member Relations team feels additional review and guidance is needed, they will add the Senior Director of Legal, Employment and any other relevant leader to the thread. Any potential conflict of interest must be disclosed to and approved by the Chief Legal Officer in line with the [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+1. If the next level leader (VP or C-level) and Team Member Relations team feels additional review and guidance is needed, they will add the Senior Director of Legal, Employment and any other relevant leader to the thread. Any potential conflict of interest must be disclosed to and approved by the Chief Legal Officer in line with the [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 1. If a decision is made to approve and all approvals are documented, the People Operations Team member will save the entire thread as a pdf to the team member's Workday Documents folder.
 1. The People Operations Team member will then respond confirming receipt and state that the entire thread has been saved in the team member's Workday profile.
 1. For team members employed in the Netherlands, The People Operations Team member will state the given in the form of the [Authorization Letter](https://docs.google.com/document/d/1sDIRTqZZu46uiX8McOVuyfPKh-26rTDnQ3xBaoWzNjM/edit). This letter must first be sent to the relevant E-group leader for signature, then to the team member. Once signed, this will be saved in the team member's Workday Documents folder.
@@ -186,28 +186,9 @@ For any approved outside activity in which the GitLab team member will use their
 
 ## Annual Code of Business Conduct & Ethics Administration Process
 
-Employees are required to review and acknowledge GitLab's [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) (aka "CoBCE") upon starting employment at GitLab, and annually thereafter, regardless if there are any changes to the code.
+Employees are required to review and acknowledge GitLab's [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) (aka "CoBCE") upon starting employment at GitLab, and annually thereafter, regardless if there are any changes to the code.
 
-The [People Operations Team](/job-families/people-group/people-operations) tracks the Code of Business Conduct & Ethics [signature completion by new hires](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#request-signature-for-code-of-conduct-2021-acknowledgement-of-relocation-2021-consent-to-collect-and-use-data-regarding-race-ethnicity-and-social-media-policy-acknowledgment) during onboarding. The [People Compliance team](/job-families/people-group/people-compliance) oversees and administers the annual signature process, which is tracked and distributed through Workday. The annual signature process usually launches in April if every year. Process steps include:
-
-1. Legal reviews the most current version of the CoBCE. If any changes are suggested, they are incorporated and a most up-to-date version is created and updated to the Investor Relations section of our handbook.
-1. The most current and updated CoBCE is uploaded to Workday and is formatted as to log team member's acknowledgment of the document, as well as the date it was acknowledged.
-1. The People Compliance team crafts communications for the announcement of the process as well as any reminders and escalation. Legal and People leadership will review and approve these communications.
-1. The People Compliance team announces to all team members (in Slack and email) that the annual CoBCE signature process is set to launch, and that the process will have a 30-day due date for 100% signature adherence.
-1. The People Compliance Team creates the distribution list based on those who have not signed a CoBCE within the last three months prior to sending the new CoBCE.
-1. The People Compliance Team launches the CoBCE to all relevant team members from Workday.
-1. At two and three weeks post-launch, reminders from Workday are sent to individual team members who have not yet signed.
-1. At four weeks post-launch, a final reminder email is sent to individual team members who have not yet signed, cc'ing their managers.
-1. The People Compliance team will report weekly on progress and follow the escalation process after the 30 day window closes.
-
-### Code of Business Conduct & Ethics Escalation Process
-
-1. At five weeks post-launch, People Compliance will send an escalation notification from Workday to individual team members who have not signed.
-1. At six weeks post-launch, individual managers of direct reports who have not signed will receive escalation emails.
-1. People Compliance will then follow the additional escalation process as described in the [internal People Operations](https://gl-people-operations.gitlab.io/internal-handbook/people_compliance/code_of_conduct) handbook. All communications templates are also found on this same page.
-
-1. All escalation communication for any team member who has still not signed the CoBCE must be saved in the team member's Workday Documents folder.
-1. Team members must be aware that failure to sign the Code of Business Conduct & Ethics may result in consequences up to and including offboarding, due to values misalignment.
+The [People Operations Team](/job-families/people-group/people-operations) tracks the Code of Business Conduct & Ethics [signature completion by new hires](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#request-signature-for-code-of-conduct-2021-acknowledgement-of-relocation-2021-consent-to-collect-and-use-data-regarding-race-ethnicity-and-social-media-policy-acknowledgment) during onboarding. The [Ethics & Compliance team](/handbook/legal/ethics-compliance-program/#training) oversees and administers the Code of Conduct refresher training, which requires employees to sign the certification on an annual basis. Completion is tracked in the related learning management platform, Level Up. signature process, which is tracked and distributed through Workday. The annual signature process usually launches in April if every year.
 
 ## Contract Renewals
 
@@ -272,7 +253,7 @@ When renewing a contract, if it is to be for 12 months, the timeframes are at be
 - Note: A second [probation period](#probation-period) should only be implemented if the team member's new contract reflects the start of an [entirely new role](https://wsadvocaten.nl/probationary-period-netherlands-dismissal/). If the contract is simply a continuation of employment in the current role, a second probation period should not be applied.
 - Remove any wording regarding certificate of good conduct, as this was already requested as part of their first Netherlands contract.
 
-1. The People Operations team member stages the contract via Docusign for the [GitLab signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and the team member to sign. Add hr@savvy-group.eu to 'Receive a copy' once signed.
+1. The People Operations team member stages the contract via Docusign for the [GitLab signatory](/handbook/hiring) and the team member to sign. Add hr@savvy-group.eu to 'Receive a copy' once signed.
 
 - If another temporary contract is issued follow [these steps](https://gl-people-operations.gitlab.io/internal-handbook/people_connect/lead/#netherlands-renewal-process---temporary-contracts) and include the mentioned message when sending the contract via DocuSign
 
@@ -298,7 +279,7 @@ CXC contracts are issued on a yearly basis, with contracts expiring after one ye
 - Once signed, CXC will send the renewed contract to People Operations.
 - The People Operations Team member uploads the renewed contract to the team member's Workday Contracts & Changes folder and [updates Workday](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing) to reflect the new contract.
 
-Standard practice is to automatically renew CXC contracts. The [offboarding process](/handbook/people-group/engineering/offboarding/) will apply should a team member be terminated voluntarily or involuntarily.
+Standard practice is to automatically renew CXC contracts. The [offboarding process](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854/) will apply should a team member be terminated voluntarily or involuntarily.
 
 ## GitLab Inc Best Practices
 

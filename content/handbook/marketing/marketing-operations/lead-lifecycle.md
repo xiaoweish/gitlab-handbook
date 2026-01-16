@@ -5,9 +5,17 @@ description: "This page is a dedicated resource for information on how GitLab ma
 
 This page is a dedicated resource for all information on how we manage our lead lifecycle. We have two elements covering the lifecyle - The Lead / Contact Status in SFDC, and the Lifecycle Classifications Fields in SFDC.
 
+## FY26 Sales Lead Flowchart
+
+<figure class="video_container">
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQtU0ceaIrrE3u8N7L-FZ8PdWTQ4Tkdp5QsKCGX-F5u3NafGW1D4BLzzJXwUQBnaWSTYR2qp7w2wRux/pubembed" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</figure>
+
+You can also click into the slide with this [link](https://docs.google.com/presentation/d/1jdn5Ba5ipVYoDXkj6rI96WIC82M7IJzd2IkjVPb0imE/edit?slide=id.p#slide=id.p).
+
 ## Lead / Contact Status
 
-We have nine Lead / Contact Statuses to represent where the lead currently sits within our sales cycle in Salesforce. Each `Status` that represents a situation where Sales Development is not actively engaging a lead or contact record has a corresponding queue that owns records until they meet the criteria to be assigned to Sales Development again for reengagement and qualification. This means there are currently "holding" queues for Lead / Contact Statuses with a queue indicated in the third column of the table below. (Note: The renaming or replacement of these queues with ones that match the updated Lead / Contact Statuses is ongoing and this handbook page will be updated with their new names as soon as the queues are created and actively being used in Salesforce.)
+We have nine Lead / Contact Statuses to represent where the lead currently sits within our sales cycle in Salesforce. Each `Status` that represents a situation where Sales Development is not actively engaging a lead or contact record has a corresponding queue that owns records until they meet the criteria to be assigned to Sales Development again for re-engagement and qualification. This means there are currently "holding" queues for Lead / Contact Statuses with a queue indicated in the third column of the table below. (Note: The renaming or replacement of these queues with ones that match the updated Lead / Contact Statuses is ongoing and this handbook page will be updated with their new names as soon as the queues are created and actively being used in Salesforce.)
 
 | Status | Definition | Related Salesforce queue, if applicable |
 |--------|--------|--------|

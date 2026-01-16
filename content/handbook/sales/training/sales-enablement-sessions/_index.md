@@ -19,24 +19,20 @@ Attending the weekly Field Enablement Spotlight session is mandatory, with two o
 
 To see what training is coming soon, view the [Field Enablement Spotlight issue list](https://gitlab.com/groups/gitlab-com/sales-team/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=sales%20enablement%20sessions).
 
-**Summer 2025 Lineup**
+**Winter 2025 Lineup**
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Aug 7 |  Partner Velocity: The New Era of Ecosystem Deals  | Ecosystems & Deal Desk   |
-| Aug 14 | First Order Enablement   |  TBD  |
-| Aug 19 |  Gong <> Best Practices Enablement   |  Sales Tools   |
-| Aug 21 |  GitLab 18.3 Release  |  Product Marketing   |
-| Aug 28 |  New Professional Services Offer  |  Professional Services  |
-| Sep 4 |  Duo Agent Platform: Dedicated Updates  | Product Marketing   |
-| Sep 11 |  GitLab 18.4 Release  |  Product Marketing  |
-| Sep 18 | First Order Enablement    | TBD   |
-| Sep 25 |  TBD  |    |
-| Oct 2  |  TBD  |    |
-| Oct 9 |  GitLab 18.5 Release  | Product Marketing   |
-| Oct 16 |  First Order Enablement  |  TBD  |
-| Oct 23 |  *No session during the last two weeks of the quarter*   |    |
-| Oct 30 |  *No session during the last two weeks of the quarter*   |    |
+| Nov 27  |  **No Session**   |    |
+| Dec 4 |   GitLab 18.6 Release  |  Product Marketing   |
+| Dec 11 |  (Available)   |    |
+| Dec 18/19 |  GitLab 18.7 Release   |  Product Marketing   |
+| Dec 25  |  **No Session**    |    |
+| Jan 1 |   **No Session**   |    |
+| Jan 8 |  (Available)   |    |
+| Jan 19/20 |  GitLab 18.8 Release   |  Product Marketing   |
+| Jan 22 |  *No session during the last two weeks of the quarter*   |    |
+| Jan 29 |  *No session during the last two weeks of the quarter*   |    |
 
 ## Past Sessions
 
@@ -45,6 +41,19 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-11-20  |  **[DAP Monetization Enablement: Putting Usage Pricing into Practice](https://gitlab.highspot.com/items/691f613983a8bbf05bd3fa00)**  |  Private  |
+| 2025-11-18 |  **[DAP Monetization Enablement: Understanding Usage-Based Pricing](https://gitlab.highspot.com/items/691cbc9d5ad89b2b41a4fc65)**   |  Private  |
+| 2025-10-21 |  **[GitLab 18.5 Release Enablement](https://gitlab.highspot.com/items/68f7be2993bdcc0dfdcb4c3a)**  |  Private  |
+| 2025-10-09 | **[Gartner Application Security Magic Quadrant + Critical SFDC Updates](https://gitlab.highspot.com/items/68e7ee9e09da0b5885d6646e)**  |  Private  |
+| 2025-00-30  | **[First Order Competitive Takeout + Gartner DevOps MQ](https://gitlab.highspot.com/items/68dc3823c7989a81fd4776b4)** |  Private  |
+| 2025-09-25 |  **[Gong AI Workflows & Best Practices](https://gitlab.highspot.com/items/68d587162f37e29e87ed94ee)**   |  Private  |
+| 2025-09-23 | **[GitLab 18.4 Release + Gartner AI Code Assistants Magic Quadrant](https://gitlab.highspot.com/items/68d2d0df5e698e6ee5c31e31)**  |  Private  |
+| 2025-09-11 |  **[Mastering the Art of Pipeline Generation](https://gitlab.highspot.com/items/68c3004d1210c2073ae7c8d7)** | Private |
+| 2025-09-04 |  **[Duo Agent Platform: Dedicated Updates](https://gitlab.highspot.com/items/68b9ce4f686bf998ab6dbfc0)**  | Private   |
+| 2025-08-28 |  **[Two New Game Changing Professional Services Offerings](https://gitlab.highspot.com/items/68b096b0b52e064147872ed5)**  |  Private  |
+| 2025-08-21 |  **[GitLab 18.3 Release](https://gitlab.highspot.com/items/68a74fe205c115126bfbb618)**  |  Private   |
+| 2025-08-14 | **[First Order Master Class](https://gitlab.highspot.com/items/689f712f8b2f5fc28a7d72a3)**   |  Private |
+| 2025-08-07 |  **[Partner Velocity: The New Era of Ecosystem Deals](https://gitlab.highspot.com/items/6894dec4130a946fcd0627f1)**  | Private  |
 | 2025-07-17 |  **[GitLab 18.2 Duo Enablement](https://gitlab.highspot.com/items/687935b50bceeadfc5f461d3)**     |  Private  |
 | 2025-07-10 |  **[Maximizing Professional Services Value](https://gitlab.highspot.com/items/686fe4194d23e7ac4fd39622)**     |  Private  |
 | 2025-06-26 |  **[Pipeline Magic: Turning Data into Deals](https://gitlab.highspot.com/items/685d7989eabcc81be123d353)**     |  Private  |
@@ -492,6 +501,7 @@ At the end of each Spotlight session, a zoom survey launches automatically and a
 
 ## Additional Enablement Pages
 
+- [GitLab Duo Agent Platform Release Page](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe)
 - [GitLab CI/CD for GitHub FAQ](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/github-ci-cd-faq/)
 - [Cloud Native Ecosystem](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enablement/cloud-native-ecosystem/)
 - [Enterprise IT Roles](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/enterprise-it-roles/)

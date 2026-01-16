@@ -24,7 +24,6 @@ Steps to uplevel triaging process:
 | People Analytics Triage | `@PeopleAnalyticsTriage` | People Group Analytics Team, G&A Data Fusion Team |
 | Engineering Analytics Triage | `@EngineeringAnalyticsTriage` | Engineering Analytics Team, G&A Data Fusion Team |
 | Data Platform Triage | `@DataPlatformTriage`   | Data Platform Team |
-| Tableau Triage | `@TableauTriage`   | Enterprise Analytics & Insights Team |
 
 ### Enterprise Data GitLab Projects
 
@@ -49,16 +48,16 @@ Steps to uplevel triaging process:
 | `@R&DAnalyticsTriage` | Product Data Insights |  | `@Matthew Petersen` `@Carolyn Braza` | `@Dave Peterson` | `@Emma Neuberger` | `@Nicole Hervas` | `@Neil Raisinghani` |
 | `@PeopleAnalyticsTriage` | People Analytics | |  | | | `@Adrian Pérez` | |
 | `@DataPlatformTriage` | Data Platform | | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation |
-| `@TableauTriage` | Analytics & Insights |  | Weekly rotation  | Weekly rotation | Weekly rotation  | Weekly rotation | Weekly rotation |
+|            | BI Team - Tableau |  | BI Team Member  | BI Team Member | BI Team Member  | BI Team Member | BI Team Member |
 |  `@GTMAnalyticsTriage` `@R&DAnalyticsTriage`  `@PeopleAnalyticsTriage` | Analytics Engineering |  | Weekly rotation  | Weekly rotation | Weekly rotation  | Weekly rotation | Weekly rotation |
 
 #### Data Platform weekly rotation schedule
 
 In FY23-Q4, the data platform team moved to a weekly triage schedule. The schedule is maintained on the Data Program Google Calendar.
 
-#### Tableau weekly rotation schedule
+#### Tableau Support
 
-For days that show `Weekly rotation` on the Tableau triage schedule, i.e. Monday - Friday, the triage responsibilities will be rotated between Enterprise Data Analysts.
+The BI / Tableau Administration team supports requests and ad hoc questions in the #data-tableau channel. There is no individual on triage - any team member can help with Tableau needs. The team also facilitates Tableau Office Hours each week.
 
 #### Analytics Engineering weekly rotation schedule
 
@@ -68,7 +67,7 @@ Beginning on `2025-01-02` Analytics Engineering will move to a weekly triage sch
 
 All triage team members, regardless of their team, share the following responsibilities:
 
-1. Triagers should review Slack messages in #data 
+1. Triagers should review Slack messages in #data
 1. Triagers should respond in Slack threads by linking to relevant handbook pages, dashboards, or pointing team members to others who may have deeper expertise on the topic
 1. If a request requires more than five minutes of investigation from a Data Program team member, triagers should direct the requestor to the channel description. The description includes links to the various Data Program projects where an issue can be created
 1. Triagers should support team members who are new to the issue labeling process by reviewing issues with the `clean-up::review` label and offering guidance on proper labels to use
@@ -81,7 +80,7 @@ Having dedicated triagers on the team helps address the bystander affect. The sc
 
 #### Triage responsibilities by team
 
-Data triagers are the first responders to requests and problems for the Data Program. 
+Data triagers are the first responders to requests and problems for the Data Program.
 
 **Functional Analysts Responsibilities**
 
@@ -109,13 +108,9 @@ The Data Platform triager is responsible for resolving problems with our data pl
 
 **Analytics Engineering Responsibilities**
 
-The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization. 
+The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization.
 
-They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed. 
-
-**BI / Tableau Team Responsibilities**
-
-The BI / Tableau triager is primarily responsible for acting as the primary owner of responses to ad hoc questions in the #data-tableau channel (others will continue to pitch in, but the person on triage will be the DRI) and facilitating Tableau Office Hours that week
+They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed.
 
 **Data Science Responsibilities**
 
@@ -144,72 +139,48 @@ The Central Data Team triager will create [an issue in the Data Team project](ht
 
 Every issue that comes in during a Data Platform Team member's triage week must be resolved as follows:
 
-1. All issues are assigned to triager as starting point. 
+1. All issues are assigned to triager as starting point.
 1. All issues are processed through the combined `triage & validation` stage, where the triager determines both the clarity of the problem statement and whether the work warrants development, then moved to `waiting for prioritization` - following the defined [workflow (criteria)](/handbook/enterprise-data/how-we-work/#workflow-summary). If the triager cannot prepare it adequately:
-   - Assign to a team member with domain expertise, OR
-   - Assign to Director Data Platform if appropriate expertise is unknown
-1. If an issue is **1-2** [issue points](/handbook/enterprise-data/how-we-work/#issue-pointing) they will fully implement the solution. This means moving through all workflow stages up until `workflow::6 - review`) 
-1. If an issue is **3 or more** issue points, the issue will be labelled as `workflow::4 - waiting for prioritization`. 
-   - If an issue is not urgent. Triager unassigns themselves and issue has been placed in the backlog.  
-   - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform. 
+   - **If missing information**: Engage in iterative communication with the stakeholder to clarify requirements and gather needed details. Triaging is a collaborative process that often requires back-and-forth discussion. Label as `workflow::blocked` if the issue is truly blocked and triage cannot continue despite attempts to gather information. When blocked, comment with specific information needed and assign to both the issue reporter and keep the triager assigned to create shared accountability.
+   - **If lacking domain expertise**: Assign to a team member with domain expertise, OR assign to Director Data Platform if appropriate expertise is unknown
+1. If an issue is **1-2** [issue points](/handbook/enterprise-data/how-we-work/#issue-pointing) they will fully implement the solution. This means moving through all workflow stages up until `workflow::6 - review`.
+1. If an issue is **3 or more** issue points, the issue will be labelled as `workflow::2 - waiting for prioritization`.
+   - If an issue is not urgent. Triager unassigns themselves and issue has been placed in the backlog.
+   - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform.
+
+**Note on blocked issues**: If issues remain blocked for an extended period of time (several weeks) and there is no activity from stakeholder, consider closing the issue.
 
 ```mermaid
 flowchart TD
     N[New Issue]
-    A[Assign issue to themself]
-    C{Can complete}
-    R[Assign to other Team Member or Data Platform Team Lead ]
+    A[Assign to triager]
+    T[workflow::1 - triage & validation]
+    C{Can triager complete?}
+    B[workflow::blocked - assign to reporter & keep triager assigned]
+    R[Assign to expert/director]
+    W[workflow::2 - waiting for prioritization]
+    D[workflow::3 - refinement]
+    V[workflow::6 - review]
     U[Unassign]
-
-    1[workflow::1 - triage & validation]
-    2[workflow::2 - waiting for prioritization]
-    3[workflow::3 - refinement]
-    4[workflow::4 - ready to develop]
-    5[workflow::5 - development]
-    6[workflow::6 - review]
+    UB{Issue unblocked?}
+    Close[Close issue]
 
     N-->A
-    A-->1
-    1-->C
-    1 -->|If unable to perform| R
-    R --> U
-    C -->|No and urgent | R
-    C -->|No not urgent | 2
-    2 --> U
-    C -->|Yes | 3
-    3 --> 4
-    4 --> 5
-    5 --> 6
-    6 --> U
+    A-->T
+    T-->C
+    C-->|Missing info|B
+    B-->UB
+    UB-->|Yes|T
+    UB-->|No, extended period|Close
+    C-->|Need expertise|R
+    R-->U
+    C-->|No, not urgent|W
+    W-->U
+    C-->|No, urgent|R
+    C-->|Yes 1-2 pts|D
+    D-->V
+    V-->U
 ```
-
-### Incident
-
-The Data Team follows the [incident definition](/handbook/engineering/infrastructure/incident-management) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages. These events require human intervention to avert disruptions or restore service to operational status.
-
-Service degradation or outages in data can be seen as:
-
-- Data is not available
-- Data is not correct
-- Data is outdated
-- Data leakage
-
-This means the following events (not extensive) are likely to be incidents:
-
-- DBT model failed (and downstream models are skipped)
-- DBT test failure
-- DBT source freshness failure
-- Infrastructural incident (Snowflake not accessible, Tableau not accessible)
-- Data source not available
-- Data pipeline not running
-
-#### Severity
-
-Depending on the nature and impact of the [incident](/handbook/enterprise-data/how-we-work/#incidents) a severity needs to be determined. Currently we don't have a decision matrix in place. To determine the severity, take the following aspects into consideration:
-
-- In case of a data source or data pipeline incident, check the [Data Source Tier](/handbook/enterprise-data/platform/#data-sources).
-- Number of users impacted
-- Impacting Trusted Data models
 
 #### Follow up
 
@@ -225,7 +196,7 @@ Depending on the nature and impact of the [incident](/handbook/enterprise-data/h
 
 The Data Team uses the [GitLab Triage gem](https://gitlab.com/gitlab-org/gitlab-triage) to automate issue management and keep the analytics project organized. The triage policy for the analytics repo is defined in the [.triage-policies.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/.triage-policies.yml?ref_type=heads) file.
 
-### Label Enforcement 
+### Label Enforcement
 
 Triagers use labels to identify and prioritize work within their domain. If you're unsure which labels to apply to an issue, just add the `clean-up::review` label and the team will help with proper labeling. This automation ensures that every issue includes the required scoped labels: `team`, `work category`, `champion`, and `workflow`. Labels like `Documentation`, `Iteration Planning`, and `Discussion` are excluded from this requirement.
 

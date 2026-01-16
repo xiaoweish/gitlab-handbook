@@ -16,20 +16,55 @@ description: "Development Analytics Group under Developer Experience Stage"
 
 ## Mission
 
-Our mission is to enhance developer efficiency by delivering actionable insights, optimizing pipeline performance, and building scalable productivity tools that measurably improve the software development lifecycle.
+Our mission is to enhance developer efficiency by delivering actionable insights, empowering teams with quality, CI and related metrics, and to build scalable tools that measurably improve the software development lifecycle for our teams and customers.
 
 ## Vision
 
-We envision a future where GitLab’s development workflows are seamless, insightful, and empowered by data. The Development Analytics team will:
+Support the establishment and enforcement of the Infrastructure Platforms department KPIs. The team will consolidate metrics and reporting to provide measurable DevEx and Quality information from Engineer to VP+ level
 
-- Establish GitLab as the industry benchmark for measurable developer productivity
-- Improve cycle time to industry-leading standards through tooling and practices
-- Create intuitive, powerful analytics dashboards that drive informed development decisions
-- Deploy AI-powered systems that optimize pipeline performance and resource utilization
+- Enable data visualisation from every test suite, job, and pipeline.
+- Produce and consolidate dashboards and reports to enable Engineering teams to assess and improve on quality e.g. Test coverage, test runtime, flakiness, bug numbers
+- Enable the DevEx section and Platforms with information about test suite effectiveness, bugs identified by engineers and customers, incidents, and other Production-data to guide engineering teams
+- Seek to build solutions into the GitLab product itself, so that our customers can also benefit from what we build.
+
+## FY26-FY27 Roadmap
+
+### Now FY26-Q4
+
+**Focus: Improve visibility and processes to allow Engineering teams to self service access to test health data. Consolidate Devex data and dashboards** (FY26-Q3 to FY26-Q4)
+
+| Epic | Description |
+| ------ | ------ |
+|  [Build CI Failure Signatures for Pattern Detection and Correlation](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/27)| Complete from Q3, add failure categories and signatures to ClickHouse datastore. This will enable real time dashboards and alerts on CI failures, and put in place the data we need to better identify true master broken incidents quickly. This feeds in to pipeline stability improvements as a foundational element.        |
+|  [Build single backend test observability solution across all test levels](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/28)| Complete from Q3, our ClickHouse based Test Observability dashboards. These dashboards will underpin our work on identifying and fix/delete/quarantine flakey tests, and will support deep links into specific flakey test issues we create, giving engineers much improved visibility into the health of their tests.       |
+|  [Improve the quarantine process for flaky tests](https://gitlab.com/groups/gitlab-org/quality/-/epics/259)| Improve Flakey Test detection by moving to ClickHouse based data, and support auto-quarantine system with Test Governance, to drive CI stability. Our success metric here is to drive down the number of flaky tests, and reduce unneeded pipeline failures.     |
+|  [Review CI failures and ensure top infrastructure related reasons that fail pipelines are being addressed](https://gitlab.com/groups/gitlab-org/quality/-/epics/263)| Aligned with our DX survey actions around CI stability, we will review the top reasons for CI failures (such as infx issues or timeouts) and create issues with the responsible teams to work through and resolve the issues. Our success metric here is to reducing the amount of unneeded pipeline failures       |
+|  [Introduce test coverage observability with ClickHouse and Grafana](https://gitlab.com/groups/gitlab-org/quality/-/epics/240)| Engineering teams lack visibility into test coverage trends and patterns across our codebase. While coverage data is generated during CI/CD, it's trapped in short-lived artifacts. This is a foundational component to being able to surface coverage to teams, to allow them understand how quarantined or deleted tests etc impact their coverage.   |
+|  TBD | Support SaaS availability call with dashboards   |
+|  [Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/31)| Migrate CI related Development Analytics snowflake dashboards and data to ClickHouse/Grafana to improve discoverability  |
+|  [Migrate existing Devex Dashboards to new Data Path](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/29)| Support consolidation of Devex dashboards and data to Grafana/ClickHouse |
+
+See also Q4 Planning issue: https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/309
+
+### Next FY27-Q1/Q2
+
+**Focus: Scale out usage of data/dashboards, with improved docs and a centralised landing page for teams. Build product features to improve pipeline telemetry and enable  Engineering teams to improve CI performance** (FY27-Q1 to FY27-Q2)
+
+- Improved master branch broken detection process to improve time to recovery.
+- Docs/training/Office Hours sessions to enable teams to use the dashboards/alerts
+- Build scalable CI job telemetry reporting (into product, via runners)
+- Dogfood Data Insight Platform Dashboarding capabilities (if ready)
+- Triage Ops maintenance and improvements (e.g. Migrate Triage Ops to Runway)
+
+### Later FY27-Q3 and beyond
+
+**Focus: Move from custom tooling to product features**
+
+- Prioritise custom tooling owned by the team to build into the product.
 
 ## Team members
 
-{{< team-by-manager-slug "pjphillips" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Development Analytics(.*)" >}}
 
 ## Core Responsibilities
 
@@ -63,10 +98,6 @@ flowchart LR
     click CNG "https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa/gems/gitlab-cng"
 ```
 
-## Roadmap
-
-As part of our commitment to aligning with GitLab's company goals, our team conducts a thorough review of company-level Roadmap and [Objectives and Key Results (OKRs)](/handbook/company/okrs/) at the beginning of each quarter. This process ensures that our efforts are strategically focused on delivering high-impact results that contribute to the broader organizational objectives. View the [Development Analytics Roadmap for FY26](https://gitlab.com/groups/gitlab-org/-/epics/16026) for detailed insights and upcoming priorities
-
 ## Dashboards
 
 ### Pipeline Duration Analytics
@@ -82,6 +113,123 @@ As part of our commitment to aligning with GitLab's company goals, our team cond
 - [E2E Test Analytics](https://dashboards.quality.gitlab.net/)
 
 *Note: Access to these dashboards requires appropriate permissions. Contact team leads for access requests.*
+
+## Metrics
+
+The Development Analytics group develops and maintains metrics to measure engineering productivity, quality, and efficiency. Each metric below is documented with its definition, methodology, current status, and known limitations.
+
+### Defect Escape Rate
+
+#### Current Status
+
+- **Maturity**: Alpha
+- **Updated**: Monthly (manual data collection for E2E environments)
+- **Dashboard**: [Defect Escape Rate (Snowflake)](https://app.snowflake.com/ys68254/gitlab/#/dx-defect-escape-rate-dM9ZOyVDJ)
+
+#### What & Why
+
+Defect Escape Rate measures the percentage of defects that escape to production compared to those caught by automated pipelines and tests across the software development lifecycle. This metric informs the effectiveness of our testing strategy and shift-left practices. A lower rate indicates stronger quality gates preventing defects from reaching customers.
+
+The metric supports drill-down by product group, enabling groups to track their own defect detection effectiveness.
+
+#### How It Works
+
+We measure "defects" in two ways:
+
+- **Defects that escaped**: Production bugs (issues with `type::bug` label)
+- **Defects caught**: Failed pipelines/tests that prevented problematic code from reaching production
+
+The formula calculates what percentage of total defects made it to production:
+
+```plaintext
+Defect Escape Rate = Defects Escaped / (Defects Escaped + Defects Caught)
+```
+
+**What We Count as "Defects Escaped":**
+
+- `type::bug` issues from the `gitlab-org/gitlab` project (canonical scope)
+- Or `type::bug` issues from the `gitlab-org` and `gitlab-com` groups (broad scope)
+
+**What We Count as "Defects Caught":**
+
+We use failed pipelines as a proxy for caught defects, assuming pipeline failures prevented problematic code from progressing further.
+
+Counted across these SDLC stages:
+
+1. **MR pipelines** - Failed pipelines in `gitlab-org/gitlab` and `gitlab-org/gitlab-foss`
+2. **Master pipelines** - Failed pipelines on the master branch  
+3. **Deployment E2E tests** - Failed E2E test pipelines running against deployment environments:
+   - Staging Canary, Staging Ref, Production Canary, Staging, Production, Preprod, Release (from ops.gitlab.net)
+   - Dedicated UAT (from gitlab.com)
+
+Note: E2E metrics track failed test pipelines that validate each environment, not failures from deployment pipelines themselves. These serve as quality gates before customer impact.
+
+For `gitlab-foss`: Only direct failures (push, schedule, merge_request_event sources) are counted. Downstream pipelines (source = `pipeline` or `parent_pipeline`) are excluded to avoid double-counting failures already captured in parent `gitlab-org/gitlab` pipelines.
+
+**Important Context on Measurement Precision:**
+
+The current implementation uses "failed pipeline" as a proxy for "defect caught," which includes all pipeline failures (infrastructure issues, timeouts, linting errors, etc.), not just test failures indicating functional defects. This broad definition results in Defect Escape Rate values around 5-10%.
+
+Future iterations measuring only test failures (functional defects) will likely show Defect Escape Rate values around 20-40%. This increase reflects that many pipeline failures catch non-functional issues (infrastructure, configuration) rather than code defects that would affect customers. The higher percentage doesn't indicate worse quality - it shows a more precise measurement of test effectiveness at catching functional defects.
+
+**Group-Level Defect Escape Rate:**
+
+Defect Escape Rate can be filtered by product group using MR `group::` labels. The underlying assumption is that engineers from a given group primarily generate defects in code they're responsible for - defects their test suite should catch.
+
+Specifically:
+
+- Bugs assigned to groups via `group::` labels on issues  
+- MR pipeline failures assigned to groups via `group::` labels on merge requests
+- Only MR pipeline failures can be attributed (we don't have `group::` labels on Master pipelines or E2E test pipelines)
+
+MRs and issues don't always have group labels set (e.g., 13% of MRs and 6% of issues in Oct-Dec 2025 lacked group labels).
+
+Future iterations would ideally use test ownership (`feature_category`) for attribution, providing direct measurement of which tests failed rather than inferring ownership from MR authorship. This requires adding group ownership data for all test frameworks, not just backend tests.
+
+#### Known Limitations
+
+**Data Collection:**
+
+- E2E pipeline failures retrieved manually via ops.gitlab.net API (not automated)
+- ops.gitlab.net pipeline data not available in ClickHouse or current Snowflake (legacy data stopped Aug 2025)
+- ClickHouse is our platform of choice for this metric, but we currently lack most required data (issues, merge requests, E2E pipelines). We plan to add this data in Q1 2026.
+
+**Global Defect Escape Rate Limitations:**
+
+- Current version counts all pipeline failures (infrastructure, timeouts, linting) not just functional test failures
+  - More precise test-only measurement would ideally be implemented in ClickHouse once data is available
+
+**Group Attribution Limitations:**
+
+- Group-level Defect Escape Rate only includes MR pipeline failures (Master/E2E failures cannot be attributed without group labels on those pipelines)
+- Group Defect Escape Rate percentages will be higher than global Defect Escape Rate due to smaller denominator (MR-only vs. all SDLC stages)
+- MR label attribution assumes engineers primarily create defects in their own code areas - may not hold for cross-functional work
+- MRs and issues don't always have group labels
+
+**Metric Variability:**
+
+Defect Escape Rate is inherently variable and can be influenced by factors unrelated to actual quality improvements:
+
+- **Master-broken incidents** temporarily inflate "defects caught" (master failures spike), artificially lowering Defect Escape Rate
+- **Infrastructure issues** causing pipeline failures inflate denominator, lowering Defect Escape Rate without reflecting better testing
+- **Flaky tests** causing spurious failures inflate "defects caught," creating false appearance of improvement
+- **CI capacity constraints** may reduce pipeline execution, potentially masking defects
+
+Until we can filter these confounding factors, month-to-month Defect Escape Rate changes should be interpreted cautiously. Sustained trends over multiple months are more meaningful than single-month variations.
+
+#### Planned Improvements
+
+**Q1 2026:**
+
+- Automate E2E pipeline data ingestion from ops.gitlab.net to ClickHouse
+- Add issue and merge request data to ClickHouse for full automation
+- Construct the dashboard in ClickHouse
+- Refine "defects caught" to count only pipelines that failed due to RSpec or Jest test failures (note: still includes flaky tests and master-broken incidents)
+
+**Future:**
+
+- Filter out infrastructure failures, flaky tests, and master-broken incidents for cleaner measurement
+- Expand test ownership data (`feature_category`) to enable accurate group attribution based on which tests failed
 
 ## How we work
 
@@ -135,116 +283,16 @@ We use [an internal rotation](https://gitlab.com/gitlab-org/quality/analytics/in
 
 - Team does not automatically watch every new issue created in each group-owned repository—use the group labels or escalate in Slack to ensure visibility.
 - We highly promote self-served Merge Requests. If one already identified a fix or improvement, we request opening an MR for faster turnaround. The `~group::development analytics` maintainers will review and merge as appropriate.
-- Feature work and bug fixes follow the team’s current priorities.
+- Feature work and bug fixes follow the team's current priorities.
 - Find the version management rituals for `~group::development analytics` owned repositories:
 
 | Repository                             | Release Process                                                                                 |
 |----------------------------------------|-------------------------------------------------------------------------------------------------|
 | **gitlab-roulette**                    | Version updates are not scheduled on a set cadence. A release can be cut whenever a version-update MR is submitted. |
 | **gitlab-dangerfiles**                 | Same as above—no regular cadence; release triggered by a version-update MR.                     |
-| **triage-ops**                         | A new release is initiated after merging a new commit into `master`.                            |
+| **triage-ops**                         | A new release is initiated after merging a new commit into the default branch.                            |
 | **engineering-productivity-infrastructure** | Dependency update MRs are generated by Renovate bot.                                            |
 
 ### Automated Label Migration
 
 For details on label migration, see the [Handbook entry for creating label migration triage policy with GitLab Duo Workflow](https://handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide).
-
-### Our Data Needs
-
-Our team requires flexible and responsive data infrastructure to support **rapid experimentation** and **real-time monitoring**. This section outlines our current platform capabilities and decision-making framework for choosing the appropriate data platform.
-
-#### Current State Analysis
-
-| Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
-|-------------|-----------------|------------------|-----------|-------------------|-------------------|
-| **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 12+ hours for GitLab.com data** | ❌ 12+ hours for GitLab.com data** | ✅ < 5 minutes |
-| **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
-| **Email/Slack Alerts** | Native integration | Automated incident response and monitoring | ❌ Not available (requires Tableau) | ❌ Not available | ✅ Native support |
-| **Flexible Data Sources** | Self-service addition | Quick iteration from idea to experiment | ❌ Data team required | ✅ MR review only | ✅ Self-service |
-| **Programmatic API** | Full API access | Automated data processing and integration | ⚠️ Some friction, high security requirements | ⚠️ Some friction, high security requirements | ✅ Full Ruby client |
-
-*Internal Events is a mechanism to push data to Snowflake through MR reviews rather than data team projects, but the resulting data still suffers from GitLab.com data availability delays and other limitations.
-
-**GitLab.com Data Limitations:** We can ingest data from a GCS bucket quite quickly, including real-time streaming if needed. For GitLab.com, we're constrained by the schedule of when data becomes available to us. More details are available in the [internal handbook](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/saas-gitlab-com/#slo-explaination).
-
-**TLDR:** We receive a snapshot replica twice per day and refresh our Data Platform (Snowflake) data accordingly. This explains the significant delay in data refreshment.
-
-**Project Siphon - Real-time Solution:** We're working on Change Data Capture (CDC) on Postgres to stream data directly to endpoints like Snowflake and ClickHouse. This project is currently in POC phase with 10 tables and will expand beyond that scope.
-
-#### Alternative Data Setup
-
-To address these GitLab.com data availability limitations, we've implemented and validated an alternative setup using:
-
-- **BigQuery** for data storage and querying with partitioned tables and 6-month retention
-- **Grafana** for visualization and alerting with official BigQuery plugin
-- **Ruby components** for data ingestion and programmatic API access
-- **Direct data ingestion** for real-time data feeds (bypassing GitLab.com snapshot dependency)
-
-**Proven Capabilities** (validated through CI cache analytics PoC):
-
-- ✅ **Near-real-time data**: <5 minutes vs GitLab.com snapshot-dependent delay
-- ✅ **Easy alerting**: Grafana dashboard with Slack alerts configured
-- ✅ **Programmatic API access**: Ruby BigQuery client working
-- ✅ **Data aggregation**: SQL analytics and time-series analysis functional
-- ✅ **Cost monitoring**: Built-in BigQuery cost estimation and tracking
-
-This setup enables faster iteration cycles and real-time monitoring capabilities by collecting data directly rather than waiting for GitLab.com snapshot availability.
-
-#### Data Platform Decision Framework
-
-Use this decision tree to determine the appropriate data platform for your use case:
-
-```mermaid
-flowchart TD
-    A[Data Platform Decision] --> B{Need near-real-time data?}
-
-    B -->|YES| C{Need alerting?}
-    B -->|NO| D{Data already in Snowflake?}
-
-    C -->|YES| E[BigQuery + Grafana]
-    C -->|NO| F[BigQuery + Grafana]
-
-    D -->|YES| G{Can accept GitLab.com snapshot delay?}
-    D -->|NO| H{Can accept GitLab.com snapshot delay?}
-
-    G -->|YES| I{Need alerting capabilities?}
-    G -->|NO| J[BigQuery + Grafana]
-
-    H -->|YES| K[Internal Events]
-    H -->|NO| L[BigQuery + Grafana]
-
-    I -->|YES| M[Grafana with Snowflake or BigQuery + Grafana]
-    I -->|NO| N[Snowflake or Internal Events]
-
-    style E fill:#e1f5fe
-    style F fill:#e1f5fe
-    style J fill:#e1f5fe
-    style L fill:#e1f5fe
-    style M fill:#fff3e0
-    style N fill:#e8f5e8
-    style K fill:#e8f5e8
-```
-
-**Legend:**
-
-- 🔵 Blue: BigQuery + Grafana (proven solution)
-- 🟡 Orange: Mixed approach (Snowflake + Grafana)
-- 🟢 Green: Snowflake only (when requirements align)
-
-#### Path to Consolidation
-
-If the GitLab.com data availability constraints are addressed, we should consolidate to a single platform to align with company standards and reduce maintenance overhead.
-
-**Current Improvement Initiatives:**
-
-| Requirement Gap | Initiative | Status | Link |
-|-----------------|------------|--------|------|
-| **GitLab.com Data Latency** | 🚀 **Project Siphon** - Change Data Capture (CDC) on Postgres to stream data directly to Snowflake and ClickHouse | 🔄 In Progress (POC with 10 tables, expanding scope) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
-| **Custom Data Latency** | ⚡ Increase ingestion frequency for non-GitLab.com data sources | 💡 Possible (GCS streaming already supported) | [Issue #156](https://gitlab.com/gitlab-org/quality/analytics/team/-/issues/156#note_2589955872) |
-| **Self-service Access** | 🔓 Enable Snowflake access by default for all GitLab team members | 📝 Proposed | [Issue #22919](https://gitlab.com/gitlab-data/analytics/-/issues/22919) |
-| **Email/Slack Alerts** | 📊 Set up Snowflake as Grafana data source for alerting | 📝 Proposed | [GDK Issue #2795](https://gitlab.com/gitlab-org/gitlab-development-kit/-/issues/2795#note_2653886570) |
-| **Programmatic API** | 🔑 Snowflake service accounts process | ✅ Available | [Handbook Process](https://internal.gitlab.com/handbook/enterprise-data/platform/snowflake/#snowflake-service-accounts-for-other-teams) |
-
-#### When to Reassess
-
-We should evaluate platform capabilities and reassess our data infrastructure decisions **once every quarter**, particularly monitoring the progress of Project Siphon's real-time data streaming capabilities.

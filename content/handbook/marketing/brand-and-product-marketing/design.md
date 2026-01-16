@@ -73,7 +73,7 @@ If you have any questions or concerns about your creative request, feel free to 
 
 Please fill out one of these issue templates to request support. Please note, if these are not filled out we won't have the proper information for us to support your request.
 
-Please note that if a request is submitted through Asana, Slack, or other unofficial channels, you will be asked to resubmit your request using the appropriate intake form. This ensures we have all the necessary information to begin work efficiently and keep everything properly tracked in GitLab. 
+Please note that if a request is submitted through Asana, Slack, or other unofficial channels, you will be asked to resubmit your request using the appropriate intake form. This ensures we have all the necessary information to begin work efficiently and keep everything properly tracked in GitLab.
 
 ### **Brand Design and Video Issue Templates**
 
@@ -176,11 +176,26 @@ Constructive feedback takes into consideration our [values](/handbook/values/) o
 - While outside examples and inspiration are encouraged to help with concepting, it is important to acknowledge that we cannot replicate others’ designs - especially at the expense of our own brand identity.
 - When reviewing work, it is the stakeholder(s)’ responsibility to review for content, including grammar, punctuation, and spelling.
 
+#### Sourcing creative assets
+
+Follow the steps below, in order, to source creative assets for your self-service needs.
+
+1. **Use existing Brand-approved content:** Browse [curated resources](https://design.gitlab.com/resources) for photography, illustrations, icons, graphics, and more. Content in Brand’s libraries can be used without prior approval from Brand.
+1. **Search for content on Adobe Stock:** Review the [photography guidelines](https://design.gitlab.com/brand-design/photography) and then choose something suitable from [Adobe Stock](https://stock.adobe.com/). [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#stock-photography) to review and download your asset.
+1. **Request a net new asset:** Submit an [issue request](/handbook/marketing/brand-and-product-marketing/design/#how-to-submit-a-request) for the Brand team to create custom visual content.
+1. **Generate content using AI:** All AI-generated content must be reviewed and approved by Brand before use and adhere to our [Legal parameters](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images). Ensure images follow the photography and brand guidelines. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#stock-photography) to request approval.
+
+Please note that any high-visibility, business-critical, or external-facing work must be routed through the Brand Creative team for development. These types of assets should not be self-served and must be created or directly supported by our internal designers; please submit a creative request using one of our [issue templates](/handbook/marketing/brand-and-product-marketing/design/#how-to-submit-a-request).
+
 #### Stock photography
 
-When it comes to our brand, photography is a powerful medium that can better contextualize and humanize the complex stories we tell. Our team has gathered approved images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing) that are ready-to-use. If you need images beyond what are in that library (this will be common until the library becomes larger over time), the Brand Design team has a license to download unlimited images from [Adobe Stock](https://stock.adobe.com/) (Note: Premium images are not included in our license).
+Our team has gathered approved, ready-to-use stock images in our [photo library](https://drive.google.com/drive/folders/1VHErs-KSNX1FIIVgXJR3OmIzwU7M4E1M?usp=sharing). 
 
-Review our [photography guidelines](https://design.gitlab.com/brand-design/photography) before searching for new images. For approval, download, and questions, [contact our team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) in Slack or the relevant issue.
+If you need images beyond what are in that library, the Brand Design team has a license to download unlimited images from [Adobe Stock](https://stock.adobe.com/) (Note: Standard media only; Premium and Editorial content is not included in our license).
+
+Review our [photography guidelines](https://design.gitlab.com/brand-design/photography) before searching for new images. For approval, download, or questions, [contact our team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) in Slack or the relevant issue.
+
+Generally speaking, images of real people, objects, and landscapes are easier for viewers to recognize and relate to. If using AI-generated images, please adhere to the [photography guidelines](https://design.gitlab.com/brand-design/photography/) and [Legal parameters](/handbook/legal/ip-public-materials-guidelines/#ai-generated-images).
 
 #### Partnership with third parties
 
@@ -257,9 +272,15 @@ If you have questions, reach out to the Brand Creative and Brand Strategy teams 
 
 ## Canva best practices
 
-Canva enables team members to self-service their design needs and create on-brand assets. Canva is a great tool for items that need a quick-turnaround or that have ever-changing content (like A/B ad testing). Canva supports print and digital designs, as well as video and animation; team members most frequently use it for digital ads and promotional items. For larger projects that require greater detail or concepting, we recommend you submit a design request instead.
+Canva enables team members to self-service design needs and create on-brand assets quickly by leveraging branded design templates. Canva also supports internal brand approvals for team-member submitted designs directly in the platform. Canva is ideal for digital ads and promotional assets, rather than content-heavy or print collateral. For materials that need content frequently updated, alternate versions for A/B testing, or are quick-turn requests that use our core branding, please refer to the steps below and our template library in Canva.
 
-**To get started in Canva, please complete the checklist below:**
+For larger projects requiring print work, detailed concepting, or custom design beyond our core branding, please [submit a design request](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates) instead. This is applicable for the following:
+
+- `GitLab-hosted events:` Events that we host or sponsor that require greater quality
+- `Multi-location events:` Events occurring in multiple cities that require visual consistency
+- `Custom or event-specific branding:` Assets that use a specific look and feel beyond what is provided in the available Canva templates
+
+### To get started in Canva, please complete the checklist below
 
 1. [Request access](/handbook/marketing/brand-and-product-marketing/design/#gitlab-enterprise-access) to the GitLab Enterprise account.
 1. Explore Canva's [help center](https://www.canva.com/help/) and [YouTube channel](https://www.youtube.com/c/canva) for detailed tutorials (their [Canva Pro playlist](https://www.youtube.com/watch?v=50x1QczKuB4&list=PLATYfhN6gQz9kEbAk2d1--dY9ca8vZy1b) is a good place to start).
@@ -274,15 +295,21 @@ We have a limited number of seats available, so we encourage teams to consolidat
 
 **Benefits of working in the GitLab Enterprise account:**
 
-- **Full-functionality:** working within our account gives you access to all of Canva's Pro features.
-- **Visibility:** having all our assets organized in one account offers greater transparency and iteration.
-- **Workflow:** collaborating is made easy with quick access to our brand assets, templates, and design team approvals.
+- **Full-functionality:** working within our account gives you access to all of Canva's Pro features and our branded templates.
+- **Visibility:** having all our assets organized in one account offers greater transparency and streamlines design iteration.
+- **Workflow:** collaborating is made easy with quick access to our brand assets, templates, and Brand team approvals.
 
 **Extra tips:**
 
 - Make sure you are logged in to your GitLab Enterprise account when in Canva, as it is easy to be logged into the wrong one if you have pre-existing logins.
 - You can toggle between your designs (`Projects`) and the team's designs (`GitLab Enterprise`) on the left navigation menu.
 - [Contact the Brand Design team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) if you need to change your [permissions](https://www.canva.com/help/roles-and-permissions/) in Canva. Team members who join the account are automatically set to `member` status, which allows editing and sharing of files.
+
+### Canva Brand review process
+
+All self-service assets require brand review before use. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) at the top right of the file; this will automatically submit the design to our Brand team for review. If you do not see this option, please open a [Brand Review issue](/handbook/marketing/brand-and-product-marketing/design/#1-brand-review-requests) and link your Canva file.
+
+See our [Service Level Agreement (SLA)](/handbook/marketing/brand-and-product-marketing/design/#service-level-agreement-sla-for-requests) for review turnaround times. For expedited requests, please reach out in the `#brand` channel on Slack with a link to the issue or file.
 
 ### Files and folders
 
@@ -353,10 +380,6 @@ To export your design, select `Share` in the upper right corner > `Download` > s
 From the `Share` menu, you can also invite others to collaborate in the file with you.
 Depending on your Canva permissions, you may be able to share the file as a template by selecting `Template` > `Publish Template`.
 
-### Requesting design approval
-
-Always share your work for review. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) in the top right of the file. If you are creating your own design, you can open a Brand Review issue and link your file. For expedited requests, please reach out in the `#marketing-design` channel on Slack with a link to the issue or file.
-
 ## How we work
 
 ### Brand Design team structure
@@ -389,7 +412,7 @@ The team should feel empowered to make the best decisions possible for the GitLa
 - **Medium and large projects:** For larger projects, we assess the request and then propose a timeline. For campaigns or projects with a unique concept, we kick off a brainstorming session either async or on a cross-functional call with the larger team, or whoever has been assigned, and then we pitch the concept(s) to the stakeholders.
 - **Sharing work:** Work should be shared early and often, either in our team calls or async in our private `#brand-design-team` slack channel. Drafts are typically shared async with the stakeholder using the [design tab](https://docs.gitlab.com/ee/user/project/issues/design_management.html) in issues or as a screenshot in comments.
 
-#### Saving work
+### Saving work
 
 We upload and pull work locally from the [Brand Design repository](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design). Confidential projects and large print files are stored in the team [Google Drive](https://drive.google.com/drive/u/0/folders/0AG8nDFLsOkOvUk9PVA), which is organized the same way as the repository. We also have a team [Figma](https://www.figma.com/files/972612628770206748/team/997176040728593838/GitLab-Brand-Design?fuid=816750625196599153) for collaborative work.
 
@@ -397,6 +420,19 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - By default, all source files should be stored in the repository, along with smaller exported files (such as digital ads). For larger exports (such as print-ready files), please store and share them in the team Drive.
 - For folder names, use lowercase, dashes instead of space, and do not include any special characters.
   - *Example:* field-marketing-events
+
+#### Using Terminal for the Brand Design Repository
+
+- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
+- To get started with pushing and pulling our design assets, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
+  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
+  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
+  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
+  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
+  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
+  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
+  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
+  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### File naming conventions
 
@@ -406,19 +442,6 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - If the vendor specs or project requires you to follow a specific naming convention, then that convention overrides ours. No need to rename files once delivered.
 - File names should be lowercase and use hyphens in place of spaces. Include the file dimensions in the file name. [Avoid acronyms](/handbook/communication/#writing-style-guidelines).
 - Both the Google Drive and repository save version history; for that reason, files can be saved over as edits to the file are made.
-
-#### Using git and terminal
-
-- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
-- To get started, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
-  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
-  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
-  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
-  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
-  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
-  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
-  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
-  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### eBooks, whitepapers, and one-pagers
 
@@ -435,28 +458,29 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - Trade Show booths should default to using our general GitLab brand. General events such as these are organized by year within the repository.
 - Recurring events that we host (Sales Kickoff, Contribute, Commit) have a different theme each year, which inspires a new creative direction. These events have their own folder, and are then organized within by year.
 
-#### Brand Guidelines
+### Maintaining the Brand Guidelines on design.gitlab.com (Pajamas)
 
-The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/).
+The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/), with the exception of amending commits.
 
-To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team.
+To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team. To make changes locally or to amend commits, follow these [instructions for Terminal](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?tab=t.qjs7a6jmfyjx).
 
-**Using Web IDE**
+#### Using Web IDE
 
 1. Open [Pajamas](https://design.gitlab.com/) and navigate to the page you need to make updates to.
 1. Scroll to the bottom of the page and select `Open Web IDE`.
 
-**Pajamas structure**
+#### Pajamas content structure in Web IDE
 
-Our Brand Guideline pages are located in the `Contents` folder and organized accordingly:
+Our Brand Guideline pages are located in the `Contents` folder. Make your changes in the corresponding `.md` text file. Here are our related contents:
 
-1. `brand:` This folder contains the Brand Guidelines Overview page.
-1. `brand-design:` This contains pages related to design guidelines.
-1. `brand-logo:` This contains pages relating to logo guidelines.
+1. `brand-design:` This folder contains pages related to our design foundations.
+1. `brand-logo:` This folder contains pages related to our logo guidelines.
+1. `brand-messaging:` This folder contains pages related to our messaging and brand identity.
+1. `brand-introduction.md`, `resources.md`, and `style-guides.md`: These are additional top-level pages on the site related to our Brand Guidelines.
 1. `static` > `img` > `brand:` The `brand` folder is where all media will be stored that links back to the Brand Guidelines.
 1. `nav.json:` This file dictates the structure reflected in the navigation bar on Pajamas.
 
-**Creating a new page**
+#### Adding a new page to Pajamas
 
 1. Right click on the folder where the page will be located. Select `New File`.
 1. Add your file name (this is what will be reflected in the URL path). End with the `.md` extension to denote a new markdown page.
@@ -467,17 +491,17 @@ Our Brand Guideline pages are located in the `Contents` folder and organized acc
 
 **Note:** Pajamas uses markdown and the heading styles match the handbook. Add content as you normally would.
 
-**Optimizing and uploading media**
+#### Optimizing and uploading media
+
+Choose the right file format and optimize it accordingly:
 
 1. `.svg` format is ideal because it scales with the page. Optimize your file before uploading by using [SVGO](https://jakearchibald.github.io/svgomg/).
 1. `.png` or `.jpg` work well for graphics that contain images. [Optimize](https://tinypng.com/) your graphic before uploading.
 1. `.gif` format is not accepted.
-1. Upload all files to `static` > `img` > `brand` folder.
-1. Videos can be embedded (either from Vimeo or YouTube).
+1. Upload all files to the `brand` folder (`static` > `img` > `brand`).
+1. Videos can be embedded either from Vimeo or YouTube.
 
-**Adding media**
-
-Add media using `figures`, which connect the visual with a caption. Here is the breakdown of their structure:
+Add media using `figures`, which connect the visual with a caption. Here is the breakdown of the `figures` format:
 
 1. `aria-label=` This text can be the same as the `fig caption`.
 1. `img class=` This formats the image's display size. `img-50` scales the width down to 50% of the page. `gl-p-5` scales to the full width of the page.
@@ -485,22 +509,25 @@ Add media using `figures`, which connect the visual with a caption. Here is the 
 1. `alt=` This is alternate text that displays in the case that the media does not populate on the page; this should be more descriptive and unique from the `aria-label` and `fig caption`.
 1. `fig caption` This is the descriptive text displayed below the graphic.
 
-**Pushing your merge request**
+#### Pushing your merge request
 
-Smaller commits make collaboration easier.
+Smaller commits make collaboration easier. To keep things organized, only make the smallest changes necessary within a single merge request. For instance, if you need to make updates to both the Typography and the Brand Motion pages, break up the changes into two MRs.
 
-1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The title of your commit can be generic, and the merge request description can be more detailed. `Type:feature` covers most of the updates our team makes.
+1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The commit message needs to start with a capital letter and be under 72 characters in length; the merge request description is where you can add more details.
+   1. **Commit example:** `Feat(BrandMotion): embed video samples`.
+      1. '*Feat*' indicates the '*type*' of commit.
+      1. '*BrandMotion*' identifies the site page the changes were made to.
+      1. '*embed video samples*' describes the changes that were made.
+1. `push` your commit to a `new branch`. Then select `create MR`.
+1. Use the merge request description to add more detail that would be helpful for the reviewer, including the related issue or documentation for the change.
+1. Assign the merge request to yourself.
+1. Assign at least one other person from our team as the `Reviewer`. Ideally this is someone who has already been made aware of the changes needed.
+1. Add the label that reflects the type of commit you made; for our purposes, it will almost always be the `type:feature:` label.
    1. `type:feature:` Effort to deliver new features, feature changes & improvements.
    1. `type:maintenance:` Up-keeping efforts & catch-up corrective improvements that are not Features nor Bugs.
    1. `type:bug:` Defects in shipped code and fixes for those defects.
-   1. **Commit example:** `feat(BrandMotion): embed samples`.
-      1. '*feat*' indicates the '*type*' of commit.
-      1. '*BrandMotion*' identifies the page the changes were made to.
-      1. '*embed samples*' describes the update that was made.
-1. `push` your commit to a `new branch`. Then select `create MR`.
-1. Use the merge request description to add more detail that would be helpful for the reviewer.
-1. Assign the merge request to yourself.
-1. Add the label that reflects the commit type you made.
+1. Attach the [milestone](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) that matches up with your desired timeline.
+1. Under `Merge options`, select the box for *Squash commits when merge request is accepted.*
 1. Select `create merge request`.
 1. Wait for the pipeline to complete, then assign either Jeremy or Taurie as the `reviewer`.
 1. Once the pipeline has passed, check out the `review app` to preview changes.

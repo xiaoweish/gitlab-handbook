@@ -34,7 +34,7 @@ Engineering Analytics Manager manages a team of Engineering Analysts that work o
 - Working knowledge of HTML.
 - Able to thrive in a fully remote organization.
 - Able to use GitLab.
-- BS degree in Computer Science, Finance, Accounting or Economics (MS Prefered)
+- BS degree in Computer Science, Finance, Accounting or Economics (MS Preferred)
 - Confidentiality in handling sensitive organizational information.
 
 ### Nice to haves

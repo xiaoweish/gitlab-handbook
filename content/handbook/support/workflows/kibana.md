@@ -12,6 +12,8 @@ This document provides information on what Kibana is, how to search it, interpre
 
 [Kibana](https://log.gprd.gitlab.net/) is an [open source data visualization plugin](https://www.elastic.co/kibana) for [Elasticsearch](https://en.wikipedia.org/wiki/Elasticsearch). It provides visualization capabilities on top of the content indexed on an Elasticsearch cluster. Support Engineering uses Kibana to both search for error events on GitLab.com and to detect when specific changes were made to various aspects of it by a user.
 
+For non-production environments such as staging (`gstg`), use https://nonprod-log.gitlab.net/
+
 >**Note:** Kibana defaults to the UTC time zone. It does not retain logs older than 30 days. If you're working on a ticket where access to older logs would have been helpful, please flag it via the `Support::SaaS::Log retention period reached` macro (This is an internal macro for tracking purposes only).
 
 ### Parameters
@@ -144,7 +146,7 @@ Kibana can be used to determine who triggered the deletion of a group, subgroup,
 1. Add a positive filter on `json.path` for the path of the project, including the group and subgroup, if applicable. This is `gitlab-silver/test-project-to-delete` in this example.
 1. Add a positive filter on `json.method` for `DELETE`.
 1. Observe the results. If there were any they will contain the username of the user that triggered the deletion in the `json.username` field of the result.
-When a project or a group is first going to pending deletion the log entry will have `json.params.key: [_method, authenticity_token, namespace_id, id]`, compare to when a user is [forcing the deletion](https://docs.gitlab.com/user/project/settings/#delete-a-project-immediately) then the log entry looks like `json.params.key: [_method, authenticity_token, permanently_delete, namespace_id, id]` for project or looks like `json.params.key: [_method, authenticity_token, permanently_remove, id]` for group.
+When a project or a group is first going to pending deletion the log entry will have `json.params.key: [_method, authenticity_token, namespace_id, id]`, compare to when a user is [forcing the deletion](https://docs.gitlab.com/user/project/working_with_projects/#delete-a-project) then the log entry looks like `json.params.key: [_method, authenticity_token, permanently_delete, namespace_id, id]` for project or looks like `json.params.key: [_method, authenticity_token, permanently_remove, id]` for group.
 
 To see a list of projects deleted as part of a (sub)group deletion, in sidekiq:
 
@@ -473,6 +475,23 @@ Here are some suggestions:
 - Use `pubsub-rails-inf-gprd-*` (Rails) with the filters `json.message : "Webhook rate limit exceeded"` and `json.meta.project : "path/to/project"` to identify webhooks that failed to send due to rate limiting.
   - You can filter between Group and Project hooks by using `json.meta.related_class : "GroupHook"` or `json.meta.related_class : "ProjectHook"`.
 
-#### Searching for Service Desk emails
+### Searching for Service Desk emails
 
-  When searching through Kibana for the `json.to_address`, make sure this is the address that appears on the `to:` line in the email, even if this is aliased to the GitLab project email address. If you search for the project email address and the Service Desk mail was sent to an alias of that (`support@domain.ext` for example), it won't show up in the searches.
+When searching through Kibana for the `json.to_address`, make sure this is the address that appears on the `to:` line in the email, even if this is aliased to the GitLab project email address. If you search for the project email address and the Service Desk mail was sent to an alias of that (`support@domain.ext` for example), it won't show up in the searches.
+
+### Searching for identity verification SMS logs
+
+When searching for identity verification SMS logs, use the `pubsub-rails-inf-gprd-*` index and apply the below filters:
+  
+- `json.message: "IdentityVerification::Phone"`
+- `json.username: <username>` - When checking logs for a specific user/customer
+
+You can also use [this saved search link](https://log.gprd.gitlab.net/app/r/s/Ge8yd) with some useful fields pre-selected and the above filters applied.
+
+The key JSON fields to look out for are:
+  
+- `json.telesign_response`
+- `json.telesign_status_code`
+- `json.telesign_reference_id` in cases where we need to check further in Telesign
+
+We expect to see `telesign_response` like `Delivered to handset` with a status code of `200` in a good case where the message was delivered by GitLab. If you can see `Delivered to handset` and the user/customer still has not received the code, it is possible that their device/carrier/messaging app is causing problems.

@@ -52,7 +52,7 @@ If you would like to join the group, please ask anyone in the group to add you. 
 
 Handbook escalation deals specifically with matters relating to the `content-sites` projects.
 If a reported issue relates to the GitLab product or the infrastructure running the handbook, then it should be escalated to the Reliability Engineering team.
-To report an incident follow the instructions on the Incident Management page: <https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/#reporting-an-incident>
+To report an incident follow the instructions on the Incident Management page: <https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident>
 
 ## Common Incidents and Tips
 

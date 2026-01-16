@@ -1,7 +1,12 @@
 ---
 title: "Access Review Procedure"
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_acia
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 ## Purpose
 

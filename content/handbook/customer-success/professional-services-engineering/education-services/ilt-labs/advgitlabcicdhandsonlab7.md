@@ -55,13 +55,13 @@ Follow these steps to set up and use a feature flag:
     }, 1000);
     ```
 
-1. Select **Commit changes**.
+1. Select **Commit changes**, add an appropriate commit message, and select **Commit changes**.
 
     > This code will continually run, attempting to check if the feature flag toggle is enabled or disabled. Since it is enabled for 50% of users, you should see it around half the time when this runs.
 
 1. To test running this, we will test running the script.
 
-1. Open you `.gitlab-ci.yml` file.
+1. Open your `.gitlab-ci.yml` file.
 
 1. Select **Edit > Edit in pipeline editor**.
 
@@ -95,4 +95,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

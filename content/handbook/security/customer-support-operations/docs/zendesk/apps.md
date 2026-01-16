@@ -104,16 +104,14 @@ The current plugins are:
   > This lets you search gitlab.com for a namespace. It then displays information based on the results.
 - **Collaboration Project**
   > This checks the organization for a collaboration project ID. If one exists, it then provides a link to said project.
-- **2FA Helper**
-  > This creates a usable form to checking if a 2FA verification has passed. It calculates the Risk Factor from the Data Classification and modifies it to reflect the passed challenges.
 - **Email Suppressions**
   > This searches mailgun for suppressions from bounces (note it does not do it on complaints or unsubscribes). It will display the results (with the message for the suppression).
   >
   > It also gives the option of removing the suppression (if one if found). Doing so deletes it from mailgun and adds an intenral comment on the ticket with the results of the suppression deletion.
 - **Fieldnotes**
   > This app checks the [Fieldnotes project](https://gitlab.com/gitlab-com/support/fieldnotes/-/issues) for any existing Issues which reference the current Zendesk ticket ID. If no existing Issues are found, then agents are able to create a new Fieldnotes Issue from directly within the Zendesk ticket.
-- **2FA Validator**
-  > This app checks values entered by a support engineer and does a validation check. This effectively acts as the second layer of validation
+- **Account Verification Helper**
+  > This creates a usable form to check if an account verification has passed based on the type of verification selected. It calculates the Risk Factor from the challenges passed and modifies it to reflect the passed challenges. It also allows for posting an internal note of what the form reflects.
 
 App information:
 
@@ -122,6 +120,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found [GitLab Super App project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/gitlab-super-app).
 
 ### GitLab Views
@@ -154,6 +153,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found at [Mechanizer project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/mechanizer)
 
 ### Notifications App
@@ -294,6 +294,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed by Unbabel and is available in the [Zendesk Marketplace](https://www.zendesk.com/marketplace/apps/support/43875/unbabel-for-zendesk-support/).
 
 #### Replying with a Translation
@@ -371,6 +372,7 @@ App information:
   - Support AMER
   - Support APAC
   - Support EMEA
+  - BPO
 - This application was developed in-house and can be found [Zendesk Super App project](https://gitlab.com/gitlab-support-readiness/zendesk-global/apps/zendesk-super-app).
 
 ### ZenDuo
@@ -390,7 +392,7 @@ For each custom prompt, you configure:
 
 - Title: this is shown in the prompt dropdown list
 - Button: the text shown on the action button
-- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content. 
+- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content.
 
 When you run a prompt, the application will send the ticket content (excluding file attachments) to Duo Chat and show its reply.
 
@@ -547,7 +549,7 @@ For each custom prompt, you configure:
 
 - Title: this is shown in the prompt dropdown list
 - Button: the text shown on the action button
-- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content. 
+- Prompt: the actual prompt. Use the `<<ticket-content>>` placeholder, which will be replaced by the ticket content.
 
 When you run a prompt, the application will send the ticket content (excluding file attachments) to Duo Chat and show its reply.
 
@@ -844,3 +846,5 @@ To test your app locally, cd into the app directory on your local computer and t
 #### Via the Sandbox
 
 If your app is using secure parameters, you will need to test via the Sandbox instead.
+
+For more information on deploying it to the sandbox (for existing apps), please see [Apps workflow](../../workflows/zendesk/apps)

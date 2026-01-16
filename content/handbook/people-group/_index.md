@@ -101,7 +101,7 @@ This table lists the aliases to use, when you are looking to reach a specific gr
 
 ## People Group Program Calendar for Managers and Team Members
 
-On [this page](/handbook/people-group/calendars) you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
+On [this page]https://theloop.gitlab.com/home you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
 
 ### Communication on People Programs that require action
 
@@ -145,7 +145,7 @@ Most tasks/requests from the People Business Partners for the People Operations 
 
 ## People Operations Responsibilities & Response Timeline
 
-Please note that the source of truth for role responsibilites is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
+Please note that the source of truth for role responsibilities is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
 
 ### People Operations Team
 
@@ -176,7 +176,7 @@ Other listed processes for the People Operations Team can be found [here](https:
 
 | Responsibility | Response Timeline |
 | -------------- | ----------------- |
-| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) | Annually in Feb/March |
+| [Administration of the signing of our Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) | Annually in Feb/March |
 
 ## Frequently Requested
 
@@ -205,7 +205,7 @@ GitLab does not actively search for LinkedIn profiles that have inaccurate infor
 We use Workday to maintain team member information.  All team members (all contract types) are in Workday.
 Workday is managed and maintained by the People Tools and Technology team.
 
-See our [Workday Guide](/handbook/people-group/workday-guide/) to  learn more about how to use Workday.
+See our [Workday Guide](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) to  learn more about how to use Workday.
 
 ## Using Culture Amp
 
@@ -257,13 +257,13 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### People Operations
 
-- [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 - [Promotions and Transfers](/handbook/people-group/promotions-transfers/)
 - [Employment Solutions (International Expansion)](/handbook/people-group/employment-solutions/)
 - [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/)
 - [Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/)
 - [Onboarding](/handbook/people-group/general-onboarding/)
-- [Offboarding](/handbook/people-group/engineering/offboarding/)
+- [Offboarding](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
 - [Celebrations](/handbook/people-group/celebrations/)
 - [People Operations](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/people_operations_team/)
 - [People Analytics](people-ops-tech-analytics/people-analytics/_index.md)
@@ -276,7 +276,7 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### Learning and Development
 
-- [Learning & Development](/handbook/company/culture/all-remote/learning-and-development/)
+- [Learning & Development](/handbook/company/culture/all-remote/)
 - [Guidance on Feedback](/handbook/people-group/guidance-on-feedback/)
 
 ### Diversity, Inclusion and Belonging
@@ -289,6 +289,5 @@ We encourage everyone to have an ongoing conversation about career growth with t
 - [Underperformance](/handbook/leadership/underperformance/)
 - [Visas](/handbook/people-group/visas/)
 - [Leadership handbook](/handbook/leadership/)
-- [People Group READMEs](/handbook/people-group/readmes)
 - [People Key Performance Indicators](/handbook/people-group/people-success-performance-indicators/#key-performance-indicators)
 - [People Performance Indicators](/handbook/people-group/people-success-performance-indicators/#regular-performance-indicators)

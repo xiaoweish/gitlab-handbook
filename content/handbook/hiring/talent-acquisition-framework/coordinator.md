@@ -3,7 +3,7 @@ title: "Candidate Experience Specialist Responsibilities"
 description: "This page is an overview of the processes, and systems that the Candidate Experience Team is responsible for."
 ---
 
-The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/project/service_desk/) and ModernLoop to track all incoming requests to the CES team. If you are a GitLab team member and you have a request or question for the Candidate Experience team, email `ces@gitlab.com` and an issue will automatically be created within the CES Service Desk. Please see the [alignment page](/handbook/hiring/recruiting-alignment/) to learn more about which CES team member will be working on your requests. Our team leverages ModernLoop for interview scheduling, seamlessly connecting with our existing calendar and ATS.
+The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/project/service_desk/) and ModernLoop to track all incoming requests to the CES team. If you are a GitLab team member and you have a request or question for the Candidate Experience team, email `ces@gitlab.com` and an issue will automatically be created within the CES Service Desk. Please see the [alignment page](/handbook/hiring/) to learn more about which CES team member will be working on your requests. Our team leverages ModernLoop for interview scheduling, seamlessly connecting with our existing calendar and ATS.
 
 #### How the CES Team will run the Service Desk
 
@@ -46,7 +46,7 @@ The CES team utilizes [GitLab Service Desk](https://docs.gitlab.com/ee/user/proj
   - CES will be using the Zoom integration with ModernLoop for interviews
   - After the candidate has provided the availability, as an optional step the CES team members can send the Candidate First Touch Email from Greenhouse if there are scheduling challenges.
 - This email is sent to inform the candidates that their interview scheduling is in the process and to ensure better engagement with the candidates.
-- If CES sees an alert to merge applicant profiles, and those profiles are a match (candidates' email address, phone number, or resume matches), they will merge the applicant profiles. Visit [the Candidate Hygiene section of the home page](/handbook/hiring/#interview-stages) for instructions.
+- If CES sees an alert to merge applicant profiles, and those profiles are a match (candidates' email address, phone number, or resume matches), they will merge the applicant profiles. Visit [the Candidate Hygiene section of the home page](/handbook/hiring/) for instructions.
 - CES will send interview confirmations via ModernLoop
 - CES will not automatically schedule next interviews based off of scorecards
   - The Recruiter or Hiring Manager will need to follow the same scheduling procedures as above in ModernLoop to request scheduling assistance on the next round of interviews.
@@ -109,20 +109,54 @@ This process not only applies to executive requisitions, but any reqs or intervi
 
 #### Candidate accessibility and accommodation request process
 
-At GitLab, we are committed to fostering an inclusive environment where everyone has the opportunity to contribute.
-The following steps outline the workflow for the Candidate Experience team to process any accessibility and accommodation requests submitted by candidates. The accommodation request form is included in the candidate availability email, which recruiters send when transitioning candidates from the screening stage to the initial interview stage.
+At GitLab, we are committed to fostering an inclusive environment where everyone has the opportunity to contribute. The following steps outline the workflow for the team to process any accessibility and accommodation requests submitted by candidates.
 
-If the candidate submits the form, all the CES team members will receive an email stating that a response has been received via the Google form.
+1. **Google Form Submission**
 
-1. Forward the form to CES desk (ces@gitlab.com).
-2. Label the ticket as “accommodation request” and assign to the respective CES. Type in “accesschecktodo” in the comments section of the issue so the next steps are listed.
-3. The CES assigned to the requisition will process the request by reviewing the response and determining the accommodation need. Candidates can submit three types of accommodation requests: Closed captioning for video interviews and Multi-Day interviews.
-4. Schedule the interview based on the recruiter’s scheduling request.
-5. In the interviewer invite, next to “accommodation requested:” use TE snippets "zoomclose" for zoom closed captioning. If the candidate has requested a multi-day interview, please schedule the interviews accordingly.
-6. Please leave a tag—“Project Equispace”—in the candidate's GH profile for easy reference so we can adequately track and address accommodation needs as the candidate progresses through the hiring process.
-7. If CES receives a written request from a candidate for an accommodation not currently listed on our form, CES will notify TMR for advice and respond accordingly with how we can accommodate. CES will follow steps above to ensure interviewer is advised on how to proceed with the interview.
-8. CES will save email communication with candidate in the event they are hired. If so, CES will upload communications into the hires Workday profile.
-9. Close the issue once the scheduling is completed.
+- Candidate submits an accommodation request form from either:
+  - Candidate portal - Accommodation request form access is provided at phone screen stage through the portal and remains available throughout the interview process.
+  - Initial interview availability email.
+
+1. **CES Notification & Initial Review**
+
+CES will receive a notification as soon as the candidate submits the accommodation form. During initial review, CES will use the matrix below to determine if the accommodation is Level 1 or Level 2.
+
+| Category | Level 1 - Standard<br>(CES handles directly - acknowledgment within 24 hours) | Level 2 - Complex<br>(TMR + Legal - acknowledgment within 24 hours - Follow up with decision within 24-48 hours) |
+|----------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| **Technology Accommodations** | ✓ Closed captioning | ✓ Custom software needs |
+| **Interview Accommodations** | ✓ Multi-day interviews<br>✓ Extended time for interviews | ✓ Resource allocation beyond standard offerings |
+| **Other** | Not applicable | ✓ Unique or complex accommodation needs<br>✓ Requests requiring policy interpretation<br>✓ Resource allocation beyond standard offerings |
+
+1. **Send candidate acknowledgement email**
+
+- Within 24 hours and regardless of level, CES will send the candidate the 'Accommodation Request Acknowledgment Email' (select the template from GH based on the level of the request.)
+
+1. **Greenhouse Coordination Transfer**
+
+- In the Candidates GH profile, Set the "Application Coordinator" to the designated accommodation-handling CES. This will ensure Modernloop auto-routes all future scheduling tasks, maintaining consistent support and zero missed accommodations.
+
+1. **Tagging & Documentation**
+
+- CES will then add an accommodation tag in Greenhouse as well as an internal note in ModernLoop (ML) for tracking. Note will be kept generic to maintain candidate privacy.
+
+1. **Standard Accommodation Implementation**
+
+- For Level 1 accommodations, during scheduling, CES will include the accommodation next to "accommodation requested:" in the interviewer's invite using TE snippets, 'zoomclose' for closed captioning and 'adtime' for extended time.
+- If the candidate has requested a multi-day interview, CES will schedule the interviews accordingly.
+- The SLA for overall accommodation implementation is 24 hours.
+
+1. **Non-Standard Request Escalation**
+
+- For Level 2 requests, CES will escalate the request in a dedicated private Slack channel.
+- The team will create an implementation strategy, secures approvals for policy exceptions, documents the decision rationale, and informs the candidate of the final plan via email.
+- If the accommodation can be supported, CES will update the ML interviewer invite as well to reflect the accommodation request and how it will be implemented.
+- The SLA for overall accommodation implementation is 48 hours, including consultation with TMR/Legal and candidate notification.
+
+1. **Interviewer Communication & Confirmation**
+
+- After scheduling, CES will DM interviewers about the accommodation (both Level 1 & 2 if supported) and ensure they have the necessary support to conduct a successful interview.
+
+Note: CES will maintain internal tracking of all interviewer communications and confirmations for accountability and follow-up purposes. The tracking sheet is linked in the CES team repo for reference.
 
 #### ModernLoop
 
@@ -137,19 +171,19 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 
 ## How to schedule interviews via ModernLoop
 
-- Go to 'My Tasks' using the task bar on the left 
+- Go to 'My Tasks' using the task bar on the left
 - In the 'Action required' bucket, click on the candidate who has the label 'ready to Schedule'
 - A side window will open, scroll down and click the 'Schedule now' button.  The page will open to the candidate's availability.  On the right press 'Next: Setup Interviews' button.
 - Check the information for the required interview to schedule (time, interviewer, scorecard etc), then click 'Next: Find Schedules'
-- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card. 
-- To select a schedule option click on 'use schedule'on the top right corner of the option card. 
+- ModernLoop will create a list of interview options.  To see an interviewers calendar you can click on the interviewer or the 'view' option on the top right of the card.
+- To select a schedule option click on 'use schedule'on the top right corner of the option card.
 - The location will be automatically selected as Zoom and a zoom room selected. Please check with the CES team to understand which Zoom room to use. Each CES member is assigned a particular zoom room to use when scheduling to avoid overbooking a room.
 - The calenders section when scheduling in ModernLoop refer to the internal calendars that will populate once an interview is scheduled. The are 'Candidate Interview Calendar' for candidate events and 'Interview calendar' for Internal events. These calendars should auto-populate in this section.
-- Select the Email to candidate template from dropdown list. 
+- Select the Email to candidate template from dropdown list.
 - If the interview requires a brief, you can include this by selecting 'Add attachment'
-- For the interviewer invite, select the correct template from the dropdown list 
-- Review all details and then press 'Confirm and send' 
-- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'. 
+- For the interviewer invite, select the correct template from the dropdown list
+- Review all details and then press 'Confirm and send'
+- If you only wish to send the invites to the interviewers before sending the candidate invite, select 'Send internal only'.  This will send the interviewer invites and move the candidate into the Pending section of My tasks.  When you wish to send the candidate invite you can go into the candidate profile and click 'finish and Send'.
 
 ## How to schedule internal interviews
 
@@ -157,45 +191,45 @@ Please ensure you have the [ModernLoop Chrome Extension](https://modernloop.zend
 - If it is missing, add the "internal candidate" tag to the ModernLoop task yourself for tracking purposes.
 - Unlike with external candidates, recruiters do not request availability from internal candidates via email. Instead, they create a scheduling task for CES to arrange interviews directly, without waiting for candidate-submitted availability.
 - The recruiters will inform the candidate that CES will be making use of their GitLab calendar to schedule the interview.
-- CES should proceed directly to scheduling the calls without waiting for candidate availability submission. 
-- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem. 
+- CES should proceed directly to scheduling the calls without waiting for candidate availability submission.
+- Access the Google Calendar to view both the interviewer's and internal team member's calendars in tandem.
 - Once a suitable time slot has been identified, schedule the interview and send the internal candidate confirmation in ModernLoop.
 
 ## How to add or replace an interviewer for a scheduled interview
 
 - If you wish to replace or add an extra interviewer to a scheduled interview, in 'My tasks' go to scheduled, click on the scheduled interview.  
 - When the side page opens with the interview details, click on the 3 dots on the interview tile and select 'Edit Interview'.  
-- To add an interviewer select 'add interviewer' and type in the name of the new interviewer. 
-- To remove an interviewer select the three dots next to their name and select remove interviewer. 
+- To add an interviewer select 'add interviewer' and type in the name of the new interviewer.
+- To remove an interviewer select the three dots next to their name and select remove interviewer.
 
 ## How to set up Interviewer Modules (Interviewer pools & training plans)
 
 A module in ModernLoop is an interviewer pool, which also allows for trainees to move through shadows/reverse shadows.  
 
-To set up a module take the following steps: 
+To set up a module take the following steps:
 
-- Go to Modules on the task bar on the left 
+- Go to Modules on the task bar on the left
 - Click on 'New Module'
-- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create 
-- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module. 
+- Give the Module a name, select the training plan (typically 2 shadow and one reverse shadow), and select role-by-role, then create
+- Click on add interviewers and then type in the names of the Trained interviewers for the module.  Then select fully trained and the interviewers will be added to the module.
 - To add the trainees click on 'Add interviewers' in the top right corner.  Type in the names of the trainee interviewers and then select 'Trainee'
 
-To delete a Module, click into the Module, then go to settings and delete module. 
+To delete a Module, click into the Module, then go to settings and delete module.
 
-To assign a module to an interview plan: 
+To assign a module to an interview plan:
 
-- Go to jobs and select the job which you want to use the interviewer module for. 
+- Go to jobs and select the job which you want to use the interviewer module for.
 - Select the stage tab and select the interview stage required.  
 - The interview plan will pull up the interviews in this stage from Greenhouse.  Click on 'Add Interviewer' and then in the box type the name of the module you want to use.  
 
 ## How to schedule a technical interview
 
 - If the technical interview requires a interviewer module, check in the job interview plan that the correct interviewer module is selected.  
-- Continue to schedule the interview using the same steps as for a 1:1 interview. 
-- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet. 
-- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers. 
-- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow. 
-- Select finish and send. 
+- Continue to schedule the interview using the same steps as for a 1:1 interview.
+- For the candidate email select the template 'Technical Interview - Candidate confirmation' and add in the technical instructions using the correct text expander snippet.
+- For interviews which have an MR, select the 'Technical Interview with MR' for internal invites for interviewers.
+- If there is a shadow interviewer from a Module, ModernLoop will automatically add in a paragraph to let the interviewers know who is the lead and who is the shadow.
+- Select finish and send.
 
 ## How to update Organization wide settings
 
@@ -311,7 +345,7 @@ In the form, you will find that candidates are required to disclose whether or n
 
 Our hiring process includes an **optional** step where candidates can request to meet with a TMRG team member. We will offer this to a candidate when they complete their interview process before an offer is made. Whether or not the candidate decides to take us up on this offer will have no impact on our overall hiring decision.
 
-All current TMRGs have agreed to take part in this process. You can find the group list [here](/handbook/company/culture/inclusion/erg-guide/).
+All current TMRGs have agreed to take part in this process. You can find the group list [here](/handbook/company/culture/inclusion/tmrg-tmag/).
 
 When a candidate requests to meet with a TMRG team member via the Reference Check Form, the Candidate Experience Specialist will do the following:
 
@@ -325,7 +359,7 @@ When a candidate requests to meet with a TMRG team member via the Reference Chec
 1. Once submitted, the request will ask volunteers to reply with their Calendly link and LinkedIN Profile (optional) for us to share with the candidate.
 1. Once a volunteer has been found the Candidate Experience Specialist will email the candidate the 'TMRG - Reviewed' email template in Greenhouse. The CES will update the template with the Team Members name, Calendly Link and LinkedIN profile if provided and then send to candidate.
 1. If a volunteer has not been found within 24 hours the CES team member will reach out to the TMRG in their dedicated TMRG Slack Channel.
-1. If a volunteer still has not been found within 24 hours of the second request, the CES will reach out to the [TMRG lead(s)](/handbook/company/culture/inclusion/erg-guide/) and request assistance with scheduling. If a volunteer has not been found within 3 business days of the request, the CES will ask the TMRG lead to take part in the conversation.
+1. If a volunteer still has not been found within 24 hours of the second request, the CES will reach out to the [TMRG lead(s)](/handbook/company/culture/inclusion/tmrg-tmag/) and request assistance with scheduling. If a volunteer has not been found within 3 business days of the request, the CES will ask the TMRG lead to take part in the conversation.
 
 As a GitLab team member taking part in these calls, we advise you to start with a short introduction to you and your role here at GitLab. From here, we advise you to let the candidate lead the conversation as the goal is for you to answer their questions and offer insight into how we work.
 
@@ -333,11 +367,11 @@ These calls don't require you to submit a scorecard in Greenhouse. If a candidat
 
 ### Send contract
 
-[See Candidate Experience Specialist Contract Processes section of the handbook](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes)
+[See Candidate Experience Specialist Contract Processes section of the handbook](/handbook/hiring/)
 
 The [Candidate Experience Specialists](/job-families/people-group/candidate-experience) will prepare the contract. While the Candidate Experience Specialist will prioritize a contract above other tasks, the expected turn around on the task is 1 business day. If the contract is time-sensitive, please provide context for the rush. If the Candidate Experience Specialist cannot meet the 1 business day they will inform the recruiter and CES manager via Greenhouse and will provide context.
 
-Recruiters should make themselves familiar with the basic knowledge of the contract processes that can be found on the [CES Contract Processes](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) page and the [Contracts, Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/) page, as well as the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) page in the internal handbook.
+Recruiters should make themselves familiar with the basic knowledge of the contract processes that can be found on the [CES Contract Processes](/handbook/hiring/) page and the [Contracts, Probation Periods & PIAA](/handbook/people-group/contracts-probation-periods/) page, as well as the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/) page in the internal handbook.
 
 1. Check all aspects of the offer:
 
@@ -345,18 +379,18 @@ Recruiters should make themselves familiar with the basic knowledge of the contr
   - Check the candidate’s Reference Check form to confirm their legal name is correctly reflected in GH
   - It is extremely important to enter the team member's full legal name (as much as it is known before visually seeing a legal ID). Full legal name should be provided for the [background screening](/handbook/people-group/contracts-probation-periods/#background-screenings) process. It is important to be as accurate as possible, including the person's full legal name as well as any accents used for their name.
 - Is the new team members' address listed on the details page?
-- What [contract type and entity](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) are required based upon location and offer details?
+- What [contract type and entity](/handbook/hiring/) are required based upon location and offer details?
 - Is all necessary information (start date, salary, location, etc.) up to date?
-- Is the start date one that is not a "no start date" and provides an adequate amount of time for People Operations and IT to have sufficient notice? Ideally, we are providing 10 days notice, but the teams can work with less if we let them know.
-- Has the [signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) been determined by the Candidate Experience Specialist and updated?
+- Is the start date one that is not a "no start date" and provides an adequate amount of time for People Connect and IT to have sufficient notice? Ideally, we are providing 10 days notice, but the teams can work with less if we let them know.
+- Has the [signatory](/handbook/hiring/) been determined by the Candidate Experience Specialist and updated?
 - Has the Entity been selected based on the New Hire's location? If the job title has Federal or PubSec included, please check with the Recruiter if they set up the contract as Inc rather than Federal LLC to confirm.
 
-1. [Generate the contract within Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) using a template based on the details found in the offer package, paying attention to whether OTE, draw, and bonuses are included in the offer details.
+1. [Generate the contract within Greenhouse](/handbook/hiring/) using a template based on the details found in the offer package, paying attention to whether OTE, draw, and bonuses are included in the offer details.
 1. Contact the recruiter or new team member to gather any missing pieces of information (note: candidate’s address can be found in their Reference Check Form).
 1. If the contract was created outside of Greenhouse, ensure that the contract has been reviewed and approved by a member of the Legal team.
-1. [Stage the contract in DocuSign from within Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#ces-contract-processes) to email the correct signing parties. In the “To” field, type the name and select the pre-determined signatory. CC the recruiter and the hiring manager in the CC field.
+1. [Stage the contract in DocuSign from within Greenhouse](/handbook/hiring/) to email the correct signing parties. In the “To” field, type the name and select the pre-determined signatory. CC the recruiter and the hiring manager in the CC field.
 1. **Before marking the candidate as hired** the Candidate Experience Specialist will reject the candidate from any other active roles including roles for which they are a prospect (without sending a rejection email). *NOTE: If this step is skipped, the profile will not be exported to Workday when the candidate is marked as hired.*
-1. **Before marking the candidate as hired** on all candidates, the CES will make sure that the profiles were merged (for internal candidates, this will be indicated if the candidate shows their original `Hired` inactive role). [View candidate merge instructions in the Candidate Hygiene section](/handbook/hiring#interview-stages).  *NOTE: If this step is skipped, it will create problems with privacy and increases the possibility of a new hire seeing their own Greenhouse profile.*
+1. **Before marking the candidate as hired** on all candidates, the CES will make sure that the profiles were merged (for internal candidates, this will be indicated if the candidate shows their original `Hired` inactive role). [View candidate merge instructions in the Candidate Hygiene section](/handbook/hiring/).  *NOTE: If this step is skipped, it will create problems with privacy and increases the possibility of a new hire seeing their own Greenhouse profile.*
 1. **Before marking the candidate as hired** the CES will ping the recruiter and give them 24 hours to contact/reject all other active candidates. Once this is complete, the CES can proceed with hiring in GH (if candidates are still present in req, select the "keep open" option when setting candidate to hired. This will trigger a new opening to ensure candidates are still present in req)
 1. **Before marking the candidate as hired** the CES will verify if the listed Recruiter and Coordinator in the `Details` >  `Source & Responsibility` section of the candidate's profile is correct to ensure accuracy in reporting.
 1. The CES will mark the candidate as "Hired" in Greenhouse: *when prompted, select the option to close the req.* Please note, the new hire's Workday profile will be generated automatically.
@@ -364,22 +398,22 @@ Recruiters should make themselves familiar with the basic knowledge of the contr
 
    - Instructions on the [Laptop Ordering Process](/handbook/security/corporate/end-user-services/laptop-management/laptop-ordering//) are included with this email.
 
-1. Should the start date change after the welcome email is sent please see the required steps [here](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed).
-1. Exception to the start date and onboarding date alignment: If a new team member requires a specific start date for legal reasons (cannot have break in employment) but onboarding on that specific day is restricted (because of Public Holiday, Family & Friends Day, etc.), the Candidate Experience Specialist can notify the People Operations Team in the private Slack channel `#people-ops-ces`. The Contract, Greenhouse and Workday should reflect the same start date regardless of the actual onboarding date.  
+1. Should the start date change after the welcome email is sent please see the required steps [here](/handbook/hiring/).
+1. Exception to the start date and onboarding date alignment: If a new team member requires a specific start date for legal reasons (cannot have break in employment) but onboarding on that specific day is restricted (because of Public Holiday, Family & Friends Day, etc.), the Candidate Experience Specialist can notify the People Connect Team in the private Slack channel `people-connect_ces`. The Contract, Greenhouse and Workday should reflect the same start date regardless of the actual onboarding date.  
 
-The last part of the Candidate Experience Specialist's responsibilities with a candidate is to hire them into the system and pass them on to People Operations. The hire-in process includes more complexities, so CES created the following guidelines to clarify start date exceptions and confidentiality around new hires.
+The last part of the Candidate Experience Specialist's responsibilities with a candidate is to hire them into the system and pass them on to People Connect. The hire-in process includes more complexities, so CES created the following guidelines to clarify start date exceptions and confidentiality around new hires.
 
 **SETTING GREENHOUSE REMINDERS** - CES make use of the due date feature in the GitLab issue to keep track of the start date and maintain consistent communication with the recruiters to ensure the candidates in the requisition are cleared completely. CES can make use of the "Need to hire into Workday" label and set due dates in the GitLab issue to track as well.
 
-The People Operations team has an SLA period of 10 working days to onboard an entity/PEO-based team member. In the event of an exception, the minimum notice required for the People Operations team is 5 working days.
+The People Connect team has an SLA period of 10 working days to onboard an entity/PEO-based team member. In the event of an exception, the minimum notice required for the People Connect team is 5 working days.
 
-**PROACTIVE COMMUNICATION**- It's essential that CES promptly notify in the `#people-ops-ces` Slack channel when they experience a delay or issues with the contracts generated and mark a team member as hired. If there's an urgent hire with less than 10 days to the start date, please use the TE snippet “Itlaprequest” in the `#people-ops-ces` Slack channel to confirm that a laptop can be delivered on time. Only after receiving this confirmation can we confirm the start date with the recruiter.
+**PROACTIVE COMMUNICATION**- It's essential that CES promptly notify in the #peopleconnect-ces slack channel when they experience a delay or issues with the contracts generated and mark a team member as hired. If there's an urgent hire with less than 10 days to the start date, please use the TE snippet “Itlaprequest” in the people-connect_ces channel to confirm that a laptop can be delivered on time. Only after receiving this confirmation can we confirm the start date with the recruiter.
 
 **NEW HIRE EXCEPTIONS** - For any confidential hires that necessitate a public announcement, please inform Alissa Meeks or Melody Patel about the specific scenario. Additionally, loop them in any communication related to the role to keep them in the loop. This will also be considered as an exception.
 
 **VERIFYING GLOBAL HOLIDAYS** - CES should verify whether the proposed start date coincides with a holiday in the new hire's location. It is the responsibility of the recruiter to check with the Hiring Manager to ensure that the new team member has a support/ onboarding buddy on the first day of onboarding.
 
-**START DATE EXCEPTION EMAIL FOR URGENT HIRES** - This email seeks a required explanation and business justification for the proposed changes in the start date. The People Opertions team will review this on a case-by-case basis. Urgent hires refer to situations where the HM requests an earlier start date than the previously agreed upon one, and the new start date does not adhere to the standard 10 working day SLA period for candidate onboarding. **Important**: an exception will not be made without a minimum of 5 working day notice to the People Operations team.
+**START DATE EXCEPTION EMAIL FOR URGENT HIRES** - This email seeks a required explanation and business justification for the proposed changes in the start date. The People Connect team will review this on a case-by-case basis. Urgent hires refer to situations where the HM requests an earlier start date than the previously agreed upon one, and the new start date does not adhere to the standard 10 working day SLA period for candidate onboarding. **Important**: an exception will not be made without a minimum of 5 working day notice to the People Connect team.
 
 Prominent reasons for urgent hires are Critical Skill Gap / New business opportunities, Equity vesting grant options and Unexpected departures or backfills. CES can access this email under the "Email the team" option in the candidates' Greenhouse profile.
 
@@ -390,7 +424,7 @@ Assuming that the [hiring process](/handbook/hiring) went smoothly, now it is ti
 First, be sure to validate the following:
 
 1. The candidate has been moved to the "offer" stage before sending the contract. CES can adjust this, but it's important to inform the Recruiter because this is a step that should be done when they are ready to make their verbal offer.
-1. The start date is not a no-start day, and is more than 10 days from your sent date. People Operations requires at least 5 days to process a new hire, but requests 10 days when possible. Recruiters need to be prepared for the time it takes for both parties to sign the contract as well as reject all remaining candidates and should prepare for this.
+1. The start date is not a no-start day, and is more than 10 days from your sent date. People Connect requires at least 5 days to process a new hire, but requests 10 days when possible. Recruiters need to be prepared for the time it takes for both parties to sign the contract as well as reject all remaining candidates and should prepare for this.
 1. The candidate lives in a country we are able to hire in. The SSOT for all country hiring is [here](https://comp-calculator.gitlab.net/hiring_status/index).
 1. The currency listed in the offer package in Greenhouse should normally be the local currency of the new team member unless approved by Total Rewards. This needs to be confirmed and approved by Total Rewards prior to making the offer, as any changes to the currency will require complete reapproval in Greenhouse, regardless if it is the same amount just in a different currency.
 1. Confirm [through which entity the team member would be employed or contracted](/handbook/people-group/employment-solutions#team-member-types-at-gitlab). If the title of the position includes "Public Sector" and they are located in the US, they may need a Federal contract. The Recruiter should confirm with the PBP if there's any questions.
@@ -403,29 +437,29 @@ This chart reflects the available signatories for each of GitLab's entities. The
 
 | Entity | Signatory |
 |-------- | -----|
-| GitLab Inc | All Recruiting Leads (Jake Foster, Marissa Farris), Jess Dallmar, Other People Group Team Members who are employed by Inc. and of the appropriate grade to sign the document. JCLs can be signed by Morgan Wilkins  |
+| GitLab Inc | All Recruiting Leads (Jake Foster, Marissa Farris), Jess Dallmar, Rob Allen, Other People Group Team Members who are employed by Inc. and of the appropriate grade to sign the document. JCLs can be signed by Morgan Wilkins  |
 | GitLab Federal LLC    |       Bob Stevens     |
 | GitLab BV Belgium, Dutch & English | Marissa Farris, Jake Foster|
 | GitLab BV, Netherlands | Marissa Farris, Jake Foster|
-| GitLab Canada Corp | Simon Mundy |
-| GitLab France S.A.S. | Jake Foster|
-| GitLab GK, Japan | Jess Dallmar & Jack Connors Backup: Simon Mundy|
-| GitLab GmbH | Marissa Farris |
-| GitLab Iberia S.L (Spain) | Jake Foster Backups: Jim Gladen & Simon Mundy |
-| GitLab Ireland LTD | Marissa Farris, Jake Foster, Jack Connors |
+| GitLab Canada Corp | Simon Mundy, Rich Song |
+| GitLab France S.A.S. | Jake Foster, Rob Allen |
+| GitLab GK, Japan | Jess Dallmar, Rob Allen & Jack Connors Backup: Simon Mundy|
+| GitLab GmbH | Marissa Farris, Rob Allen |
+| GitLab Iberia S.L (Spain) | Jake Foster, Rob Allen. Backups: Jim Gladen & Simon Mundy |
+| GitLab Ireland LTD | Marissa Farris, Rob Allen, Jake Foster, Jack Connors |
 | GitLab Israel LTD | Jim Gladen, Simon Mundy|
 | GitLab IT BV | Marissa Farris, Jake Foster, Jack Connors |
-| GitLab PTY Ltd, Australia | Jess Dallmar, Jack Connors. Backup: Jim Gladen|
-| GitLab PTY Ltd, New Zealand | Jess Dallman, Jack Connors. Backup: Jim Gladen|
-| GitLab South Korea | Jess Dallmar, Jack Connors |
-| GitLab Singapore PTE. LTD. | Jess Dallmar, Jack Connors Backup: Simon Mundy |
-| GitLab UK Ltd | Marissa Farris, Jake Foster |
+| GitLab PTY Ltd, Australia | Jess Dallmar & Rob Allen, Jack Connors. Backup: Jim Gladen|
+| GitLab PTY Ltd, New Zealand | Jess Dallman & Rob Allen, Jack Connors. Backup: Jim Gladen|
+| GitLab South Korea | Jess Dallmar, Jack Connors & Rob Allen |
+| GitLab Singapore PTE. LTD. | Jess Dallmar, Jack Connors & Rob Allen. Backup: Simon Mundy |
+| GitLab UK Ltd | Marissa Farris, Jake Foster, Rob Allen |
 | JCLs | Choose signatory from the list above. For the US, Morgan Wilkins can also sign. |
 | PEOs | The Candidate Experience Specialist processing the offer. For JCLs, choose Morgan Wilkins or Marissa Farris |
 
 ### How to add a contract into Greenhouse
 
-1. In the internal GitLab Handbook, you'll navigate to [this link](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) as a SSOT for all contract templates. Only the People Group, Finance, and Legal should have access to this folder.
+1. In the internal GitLab Handbook, you'll navigate to [this link](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/) as a SSOT for all contract templates. Only the People Group, Finance, and Legal should have access to this folder.
 1. Navigate to the correct entity of the contract you're attempting to update on the handbook page.
 1. Click the link to the contract you're wanting to upload and it will open the Google Document.
 1. Navigate to `File`, click `Download` and select `Microsoft Word`.
@@ -437,9 +471,9 @@ This chart reflects the available signatories for each of GitLab's entities. The
     1. Check all of the token/fields to ensure they are formatted correctly (`{{ }}`). For each of the fields with curly brackets (`{ }`) in the template on Google Drive, find and replace that field (including the curly brackets) with the corresponding Greenhouse tokens (including the curly bracket). For example, `{Contributor Name}` in the Drive template will be replaced with `{{CANDIDATE_NAME}}`.
 1. To delete a contract template from Greenhouse, click the three dots `...` to the right of the template name, then click delete and confirm.
 
-The SSOT for the contract templates are on [this handbook page updated by Legal and People Operations](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/). Any updates to contracts will be done there first, and then the talent acquisition team needs to be pinged to be made aware of the changes so they can update the corresponding Greenhouse template.
+The SSOT for the contract templates are on [this handbook page updated by Legal and People Connect](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/). Any updates to contracts will be done there first, and then the talent acquisition team needs to be pinged to be made aware of the changes so they can update the corresponding Greenhouse template.
 
-These steps are executed by the **People Operations and Legal teams** when contracts are being updated, but for reference, if any changes need to be made to the templates, these tasks can be referenced below:
+These steps are executed by the **People Connect and Legal teams** when contracts are being updated, but for reference, if any changes need to be made to the templates, these tasks can be referenced below:
 
    1. Some fields that are not necessarily clear are the compensation fields as there are separate fields for the *vacancy* and for the *candidate*; we want the candidate fields for the contract, so in Greenhouse, the appropriate token for salary is `{{CURRENCY}}`, bonus is `{{BONUS_AMOUNT}}`, and stock options is `{{STOCK_OPTIONS}}`. Another field that is easily confused is the title; the `{{JOB_NAME}}` is the name of the vacancy, which is not always necessarily the same as the title the candidate will have; to make sure it is always correct and includes the appropriate level and specialty for the candidate, use the token `{{FULL_TITLE__INCLUDING_LEVEL_AND_SPECIALTY_}}`.
    1. The one exception to the curly bracket find and replace process is the Belgian contract. The fields that need to be edited are highlighted.
@@ -494,14 +528,14 @@ To change a start date after a **GitLab entity** contract has been signed and th
    - In the "Make a Note" section in Greenhouse state the old start date and the new state date, and tag the person on FP&A (typically the second approver) who approved the offer.
    - Save
 1. Update Entity Payroll Provider (Netherlands) of any changes to the start date via the email templates in Greenhouse.
-1. Update the People Operations Team in Slack Workflow.
+1. Update the People Connect Team in Slack Workflow.
     - Open private Slack channel `#peopleops-alerts-private`
     - Click Shortcuts button in the bottom left corner (looks like a lightning bolt)
     - Click "New Start Date        Workflow"
     - Fill in Team Member Name with the New Hire Name
     - Fill in Original Start Date (YYYY-MM-DD)
     - Fill in New Start Date (YYYY-MM-DD)
-    - Fill in Reason For Change. This is to inform the People Operations Team of the reason for the new date (i.e. Public Holiday, New Hire request, Hiring Manager request, etc.).
+    - Fill in Reason For Change. This is to inform the People Connect Team of the reason for the new date (i.e. Public Holiday, New Hire request, Hiring Manager request, etc.).
     - Optional: Fill in Any other changes.
     - Click Submit
 1. Upload start date change comms into Workday.
@@ -529,14 +563,14 @@ To change a start date after a **PEO** contract has been signed and the new team
    - Save
    - In the "Make a Note" section in Greenhouse state the old start date and the new state date
    - Save
-1. Update the People Operations Team in Slack Workflow.
+1. Update the People Connect Team in Slack Workflow.
     - Open private Slack channel `#peopleops-alerts-private`
     - Click Shortcuts button in the bottom left corner (looks like a lightning bolt)
     - Click "New Start Date        Workflow"
     - Fill in Team Member Name with the New Hire Name
     - Fill in Original Start Date (YYYY-MM-DD)
     - Fill in New Start Date (YYYY-MM-DD)
-    - Fill in Reason For Change. This is to inform the People Operations Team of the reason for the new date (i.e. Public Holiday, New Hire request, Hiring Manager request, etc.).
+    - Fill in Reason For Change. This is to inform the People Connect Team of the reason for the new date (i.e. Public Holiday, New Hire request, Hiring Manager request, etc.).
 1. Upload start date change comms into Workday.
    - Sign into Workday
    - Search the new team member's name
@@ -553,7 +587,7 @@ To change a start date after a **PEO** contract has been signed and the new team
 
 To change a start date after a Job Change Letter (JCL) has been signed and the internal team member has been "hired" in GreenHouse, the Candidate Experience Specialist will complete the following steps:
 
-1. Once the start date change request comes through, CES will advise the recruiter to collaborate with the hiring manager or PBP to raise a HelpLab ticket for the People Operations team to make these changes in Workday.
+1. Once the start date change request comes through, CES will advise the recruiter to collaborate with the hiring manager or PBP to raise a HelpLab ticket for the People Connect team to make these changes in Workday.
 The hiring manager or PBP should provide confirmation of the new start date via the HelpLab ticket.
 1. CES can update GreenHouse:
    - Go to Offer Details
@@ -565,7 +599,7 @@ The hiring manager or PBP should provide confirmation of the new start date via 
 
 ### How to Update a Start Date After a French or Spain contract has been signed
 
-   Please follow the normal start date change [process](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed), thereafter, please follow the following steps:
+   Please follow the normal start date change [process](/handbook/hiring/), thereafter, please follow the following steps:
 
    1. Make a copy of this Start Date Amendment [letter](https://docs.google.com/document/d/1qpxTi6nPrT4KXDi87tDAWm49D9NZNvTS/edit)
    1. Edit all the highlighted details and save the document on your desktop
@@ -574,22 +608,6 @@ The hiring manager or PBP should provide confirmation of the new start date via 
       - 2 - The candidate (sign)
       - 3 - Alessio Spaggiari (copy)
    1. Use the TextExpander ‘StartdateFS’ in the body of the email in Docusign
-   1. Request the signatory in the contracts Slack Channel `#contracts-to-sign` to sign the letter
-   1. Once the document has been signed, load it onto the candidate's profile in WorkDay
-
-### How to Update a Start Date (AND end date) After a Netherlands contract has been signed
-
-Netherlands contracts are issued as 12-month fixed-term contracts which requires an addendum for BOTH the start and end dates after the contract has been signed.
-
-   Please follow the normal start date change [process](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed), thereafter, please follow the following steps:
-
-   1. Make a copy of this Start Date & End Date Amendment [letter](https://docs.google.com/document/d/1rp1rzCRL-L1ezOOc4Gt4WPqp_YFYP19v/edit?usp=sharing&ouid=101374982305306193323&rtpof=true&sd=true)
-   1. Edit all the highlighted details and save the document on your desktop
-   1. In Docusign, create a new envelope and set the signing order as follows:
-      - 1 - GitLab Netherlands Signatory (sign)
-      - 2 - The candidate (sign)
-      - 3 - Alessio Spaggiari (copy)
-   1. Use the TextExpander ‘StartdateNL’ in the body of the email in Docusign
    1. Request the signatory in the contracts Slack Channel `#contracts-to-sign` to sign the letter
    1. Once the document has been signed, load it onto the candidate's profile in WorkDay
 
@@ -616,9 +634,9 @@ There are certain times when a contract needs to get resent to the candidate aft
 1. If the req is already closed, tag the Enablement team in the greenhouse profile explaining the situation and that the req needs to be reopened to resend a contract.
 1. Unhire the candidate in Greenhouse. (If the position is Closed, Enablement will need to assist with this step).
 1. Resend the correct contract and follow standard steps for doing this.
-1. Once you receive the contract back, **before** marking the candidate as hired in Greenhouse - ping the People Operations team in the `#peopleop-alerts-private` slack channel and explain exactly what the change was. The updated details will not update Workday and will need to be manually corrected by the People Operations Team.
+1. Once you receive the contract back, **before** marking the candidate as hired in Greenhouse - ping the People Connect team in the `#peopleop-alerts-private` slack channel and explain exactly what the change was. The updated details will not update Workday and will need to be manually corrected by the People Connect Team.
 1. Upload the new contract to their Workday profile.
-1. Ping the People Operations Team and let them know the contract has been updated and the details in Workday can be corrected.
+1. Ping the People Connect Team and let them know the contract has been updated and the details in Workday can be corrected.
 
 For Talent Acquisition Enablement:
 
@@ -638,16 +656,16 @@ The Candidate Experience Specialist who initiated the contract process is expect
 
 ## Amended Contracts
 
-Contract amendments or modifications are processed by the Candidate Experience Specialist if the team member has not started or by the People Operations Team member if they have.
+Contract amendments or modifications are processed by the Candidate Experience Specialist if the team member has not started or by the People Connect Team member if they have.
 
 ### Amendments prior to starting with GitLab
 
 If an amendment needs to be made and the previous contract was never active, the Candidate Experience Specialist should:
 
-- Ask People Operations in the `people-exp_ces` Slack channel to delete the previous contract from Workday.
+- Ask People Connect in the `people-exp_ces` Slack channel to delete the previous contract from Workday.
 - Upload the updated contract in the Documents section of the team member Workday profile, using the 'Contracts and Changes' document category.
 
-*Note: It is essential that People Operations Team members are informed of all changes, as various fields must be updated in Workday.*
+*Note: It is essential that People Connect Team members are informed of all changes, as various fields must be updated in Workday.*
 
 ### Amendments to contracts for new hires with planned relocations
 
@@ -679,18 +697,18 @@ If an amendment needs to be made and the previous contract was never active, the
 1. Stage contract as normal
 1. Add tokens back in after changing signing order
 1. Send
-1. When the contract is completed, message People Operations to make sure they note the relocation.
+1. When the contract is completed, message People Connect to make sure they note the relocation.
 
 ### Amendments after starting with GitLab
 
 A contractor requests a modification to their contract due to a name change/company incorporation (Example: The individual recently incorporated a company, and would like to invoice GitLab through their company versus individually)
 
-- The People Operations Team member should log the requested change in the Documents section of the team member Workday profile, using the 'Contracts and Changes' document category.
-- The People Operations Team member should draft the new contract using the appropriate template in the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/) internal handbook page. ***Please remember to always make a copy of the template before editing.***
+- The People Connect Team member should log the requested change in the Documents section of the team member Workday profile, using the 'Contracts and Changes' document category.
+- The People Connect Team member should draft the new contract using the appropriate template in the [Employment Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/) internal handbook page. ***Please remember to always make a copy of the template before editing.***
 
 *Important: Employment contracts cannot be backdated. If a team member requests to backdate a contract for invoicing purposes, an addendum should be added to the contract stating: "As the Contractor has not invoiced GitLab for payment since their start date on `contractor start date`, GitLab will pay the Contractor for this period of time in accordance with the Contractor's base compensation". The start date on the new contract should always reflect the date the contract is staged for signatures.*
 
-- The People Operations Team member should stage the contract in DocuSign to be signed by both the team member and the VP of People Operations.
+- The People Connect Team member should stage the contract in DocuSign to be signed by both the team member and the Director of People Operations.
 - Once siged by both parties, the contract should be uploaded to the Documents section of the team member Workday profile, using the 'Contracts and Changes' document category.
 
 ### How to Unhire a Candidate After Contract is Signed
@@ -703,7 +721,7 @@ If they have been hired in Greenhouse and exported to Workday, the team will nee
 1. Ask the Recruiter to reject them in Greenhouse; add reasons in notes, you may add the email that was sent by the candidate. Click 'reject and don't send email'.
 1. Cancel any scheduled emails in Greenhouse.
 1. If they were hired via a PEO, inform the contact person at the PEO of this change immediately, ideally before onboarding starts. If they are in a country that uses outside payroll, we will need to inform the payroll company as well.
-1. Message IT, People Operations, and the Sr. Background Check Specialist in the #people-ops-ces channel to let them know to cancel any laptop orders, onboarding issues, background checks, and remove from Workday.
+1. Message IT, People Connect, and the Sr. Background Check Specialist in the #people-ops-ces channel to let them know to cancel any laptop orders, onboarding issues, background checks, and remove from Workday.
 1. If the Recruiter has not already tagged the FP&A approver in the Greenhouse notes, please tag them to let them know that the candidate has withdrawn.
 1. If the Recruiter has not done so already, add a candidate tag of `Rescinded Acceptance` to the candidate's profile.
 
@@ -730,7 +748,7 @@ When generating a job change letter for a PEO, the steps remains the same as out
 
 The Candidate Experience Specialist needs to merge any additional candidate profiles before marking as hired. If the profiles are not merged, it will create a duplicate and mess with the employment bot sync to Workday. The signed letter is uploaded into Workday under the Contracts and Changes folder on the Documents Tab by the Total Rewards Analyst.
 
-When an internal transition is taking place and the start date for that JCL is amended, please ensure to update the People Operations team via Slack in the `#people-ops-ces` Slack channel of the new start date.
+When an internal transition is taking place and the start date for that JCL is amended, please ensure to update the People Connect team via Slack in the `#people-connect_ces` channel of the new start date.
 
 If a team member goes through a promotion through WorkDay versus Greenhouse, a [Job Change Letter](/handbook/people-group/promotions-transfers/#job-change-letter) is prepared by the Total Rewards team as listed on their handbook page.
 
@@ -767,15 +785,15 @@ A contractor conversion is when a GitLab contractor is moving into a permanent p
 1. **Reference Check Forms:** You will need to ensure the candidate has completed the reference check form. You may need to remind recruiters that this is required when contractors transition to a permanent position. The candidate does not need to provide references again however, they will need to disclose outside work and PIAA.
 1. **Start Dates:** You may find that start dates with contractor conversions have quicker turnaround times so there are no gaps between a contract end date and a new hires' start date (i.e. a request to start in less than 10 business days, or to start on a non-start date).
 1. **Background Checks:** Please check with the Senior Background Check Specialist in the backgroundcheck-ces Slack channel to confirm if you need to initiate a new background check. If there is no gap between the contract and the permanent position, you may not need to initiate a new background check.
-1. **Mark as Hired:** After you mark a candidate as hired in Greenhouse, you will need to leave a comment notifying People Operations in the [peopleops-alerts](https://gitlab.enterprise.slack.com/archives/CLTBQ9XC7) Slack channel that it is a contractor conversion.
-1. **Laptop/IT:** For all contractor conversions, CES will need to confirm with IT Ops via the [#people-ops-ces](https://gitlab.enterprise.slack.com/archives/GJT1K944Q) Slack channel whether the candidate will need a new laptop or not.
+1. **Mark as Hired:** After you mark a candidate as hired in Greenhouse, you will need to leave a comment notifying People Connect in the [peopleops-alerts](https://gitlab.enterprise.slack.com/archives/CLTBQ9XC7) Slack channel that it is a contractor conversion.
+1. **Laptop/IT:** For all contractor conversions, CES will need to confirm with IT Ops via the [people-connect_CES](https://gitlab.enterprise.slack.com/archives/GJT1K944Q) Slack channel whether the candidate will need a new laptop or not.
     - If they do not need a new laptop, CES will remove the "Ordering your laptop" section from the Welcome email to the candidate.
 
 ## Rehires
 
 In the event that a former team member is rehired with the company, they will still go through the normal interviewing process and standard onboarding. Once the contract is signed, CES should ensure that there are no profiles left to merge and that `Former Team Member` is selected as a candidate tag on the right hand side of their profile. They should have their old hire record on their Greenhouse account.
 
-Please let People Operations know in #peopleops-alerts-private if a rehire is happening.
+Please let People Connect know in #peopleops-alerts-private if a rehire is happening.
 
 ## Process for GitLab team-members in the Netherlands
 
@@ -797,7 +815,7 @@ The People Operation Specialist are in charge of [contract renewals](/handbook/p
 
 ## Process for GitLab Team Members in Australia or New Zealand
 
-GitLab has an entity in this location. All team members in this location are employees. 
+GitLab has an entity in this location. All team members in this location are employees.
 Always ensure the start date is on a Monday, unless Monday is a holiday or the non-Monday date is legally required.
 
 ## Process for GitLab Team Members in Ireland, the UK or Singapore
@@ -842,10 +860,10 @@ Once this information has been received, please go onto GH and follow the steps 
 
 ## Creating an Israel offer
 
-When you receive a request to make an offer in Israel, please take the following steps. 
+When you receive a request to make an offer in Israel, please take the following steps.
 
 1. In Greenhouse, click on Job setup, then hiring team, then add Sarah Rogers & Darren Burr to the job granting them the Job Admin: FPA and Legal permissions, then save.
-1. The start dates for Israel team members can be a Sunday, given that their work week is Sunday through Thursday. Please let the People Operations Team know that the start date would be a Sunday.
+1. The start dates for Israel team members can be a Sunday, given that their work week is Sunday through Thursday. Please let the People Connect Team know that the start date would be a Sunday.
 1. Send a message to the Legal Team the in ces_legal_contracts slack channel requesting assistance with the offer. When making the request in the channel, please indicate the candidate’s name, include the link to the GH profile & request them to give the compensation breakdown as well as let you know what contract template to use.
 1. One of the Legal Team members will respond with the following information:
    - The GreenHouse Offer Template that you should use
@@ -1071,7 +1089,7 @@ Kindly note the following when filling in this section:
 | Switzerland | None |
 | Sweden | None |
 
-1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil).
+1. Life Insurance Coverage - For Mexico Hires, Please select "Life/ADD Insurance of 350 MXN (~18 USD)". For more details on benefits for team members who are contracted through Remote. Click [here](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/#brazil-).
 If there are any questions, these should be directed to help@remote.com.
 1. Click on the benefits acknowledgement and continue
 1. You be will be on the 'billing cycle' page.
@@ -1156,7 +1174,7 @@ Once the Labor Contract has been signed by both CIIC and the new hire the indivi
 From 1 January 2025, the wet-ink signature requirement in Germany has been removed, so that offers can be issued with e-signature via DosuSign (steps set out below). Germany payroll are now all processed through Papaya.
 
 1. CES will ensure that the start date is either a Monday, or the 1st or 16th of the month
-1. Please use the signatories listed against the German Entity as per this [table](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories)
+1. Please use the signatories listed against the German Entity as per this [table](/handbook/hiring/)
 1. Send the offer through Greenhouse and DocuSign. Use the "send through Docusign" template and add the RSU information into the body of the email.
 1. Initiate the background check. Please use the Germany Package from the drop down in Sterling.
 
@@ -1187,9 +1205,9 @@ The Intern contract template will be used for both C2C interns and all other int
 
 1. Once the offers are signed by the candidate, CES will send the GitLab Inc Intern Welcome Email. **Note: GitLab will provide laptops to these interns. The Welcome Email asks them to fill out form ASAP**
 1. Once the req is cleared, CES can mark the Intern as hired.
-1. CES will ping People Operations in the #peopleops-alerts slack channel to let them know they just hired in an Intern. **please indicate if they are C2C in your messaging to them**
-1. Once Intern is hired into the system - they will move to the responsibility of People Operations who will create onboarding issues and communicate information about the TaNewKi call.
-1. If you are notified that the C2C intern requires a "youth work permit", please send form over to People Operations. They will be required to fill out the "employer" portion and submit to the intern/guardians.
+1. CES will ping People Connect in the #peopleops-alerts slack channel to let them know they just hired in an Intern. **please indicate if they are C2C in your messaging to them**
+1. Once Intern is hired into the system - they will move to the responsibility of People Connect who will create onboarding issues and communicate information about the TaNewKi call.
+1. If you are notified that the C2C intern requires a "youth work permit", please send form over to People Connect. They will be required to fill out the "employer" portion and submit to the intern/guardians.
 
 ## Employment Agreements for GitLab team members located everywhere else (IT BV contractor agreements)
 
@@ -1236,7 +1254,7 @@ The Intern contract template will be used for both C2C interns and all other int
 
 ### Employment Offboarding
 
-When team members depart GitLab, People Operations will create an offboarding issue. The CES team is responsible for completing tasks under the `@gitlab-com/gl-ces` section. Please note that offboarding issues are time sensitive and should be completed by the due date set on the issue. Completion of these tasks also ensure GitLab remains compliant.
+When team members depart GitLab, People Connect will create an offboarding issue. The CES team is responsible for completing tasks under the `@gitlab-com/gl-ces` section. Please note that offboarding issues are time sensitive and should be completed by the due date set on the issue. Completion of these tasks also ensure GitLab remains compliant.
 
 1. Go to [Employment Issues](https://gitlab.com/gitlab-com/team-member-epics/employment/-/issues) where the offboarding issues can be found. In the search bar, filter issues by the "CES: To Do" label and work on the issues by due date. Once you open up an offboarding issue, navigate to the `@gitlab-com/gl-ces` section and complete the following steps.
 1. Open Google calendar, select the "Interview Calendar", and type in the team member's name in the search bar at the top. Ensure the team member offboarding isn't in any active interviews.If the team member appears in an active interview,advise the respective CES team member to work with their recruiters to replace the interviewer.Any interviews that have been grayed out on the calendar, have passed already.

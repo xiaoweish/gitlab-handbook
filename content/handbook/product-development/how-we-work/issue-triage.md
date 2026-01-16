@@ -10,7 +10,7 @@ Any GitLab team-member can triage issues. Keeping the number of un-triaged issue
 ## Partial Triage
 
 There is not enough capacity to manually triage issues without a group label at present.
-We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml) to have the type and group labels applied. 
+We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/c003f65c94ff55a6b43c0b5c8c8ac0173618c0a5/policies/stages/report/untriaged-issues.yml) to have the type and group labels applied.
 
 ### Partial Triage checklist
 
@@ -30,7 +30,7 @@ We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/q
   - If ~"severity::1" or ~"severity::2": mention the PM/EM from the [group](#group-labels)
 - Assign a [group label](#group-labels).
   - If there is no suitable group label: assign a [stage ("devops") label](https://docs.gitlab.com/ee/development/labels/index.html#stage-labels).
-  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution wihtin the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
+  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution within the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
 - Optionally tag relevant [domain experts](/handbook/company/structure/#expert).
 
 ## Complete Triage
@@ -39,7 +39,7 @@ An issue is considered completely triaged when all of the following criteria are
 
 - It is partially triaged.
 - It has a milestone set.
-- It has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied for `~"type::bug"`, `~"Deferred UX"`, and [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639).
+- Any issue with `~"type::bug"`, `~"Deferred UX"`, or [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) label has a [priority label](https://docs.gitlab.com/ee/development/labels/index.html#priority-labels) applied.
 
 ## Type Labels
 
@@ -66,12 +66,12 @@ The priority label is used to indicate the importance and guide the scheduling o
 
 If you need help estimating severity, reach out in the `#s_developer_experience` channel.
 
-Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure/incident-management/) for details on incident severity.
+Note: These severity definitions apply to issues only. Please see [Severity Levels section](/handbook/engineering/infrastructure-platforms/incident-management/#severities) of the [Incident Management page](/handbook/engineering/infrastructure-platforms/incident-management/) for details on incident severity.
 
-[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type. 
+[Severity labels](https://docs.gitlab.com/ee/development/labels/index.html#severity-labels) help us determine urgency and clearly communicate the impact of a `~"type::bug"`, and `~"type::maintenance"` on users. There can be multiple categories of a type.
 
 For bugs, the presence of bug category labels `~"bug::availability"`, `~"bug::performance"`, `~"bug::vulnerability"`, and `~UX` denotes to use the severity definition in that category. When a `~"type::bug"` correspond to multiple categories, the severity to apply should be the higher, for example, if an issue has a `~"severity::2"` for `~"bug::availability"` and a `~"severity::1"` for `~"bug::performance"` then the severity assigned to the issue should be `~"severity::1"`.
-For maintenance issues, the presence of [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) denotes that severity definition must be specified. 
+For maintenance issues, the presence of [`~"backlog::triage"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) denotes that severity definition must be specified.
 
 Once you've determined a severity for an issue add a note that explains in summary why you selected the severity you did. This will help future team members understand your rationale so they will know how to proceed with acting upon the issue.
 
@@ -139,11 +139,11 @@ To do that, track subsequent activity on issues that you have closed and adjust 
 
 ## Availability
 
-Issues with `~"bug::availability"` label directly impacts the availability of GitLab.com SaaS. It is considered as another category of `~"type::bug"`.
+Issues with `~"bug::availability"` label directly impacts the availability of GitLab SaaS (GitLab.com or a GitLab Dedicated Tenant). It is considered as another category of `~"type::bug"`.
 
-For the purposes of [Incident Management](/handbook/engineering/infrastructure/incident-management/), incident issue severities are chosen based on the `availability` severity matrix below.
+For the purposes of [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/), incident issue severities are chosen based on the `availability` severity matrix below.
 
-We categorize these issues based on the impact to GitLab.com's customer business goal and day to day workflow.
+We categorize these issues based on the impact to the customer's business goal and day to day workflow.
 
 The prioritization scheme adheres to our [product prioritization](/handbook/product/product-processes/#prioritization) where security and availability work are prioritized over feature velocity.
 
@@ -151,10 +151,10 @@ The presence of these severity labels modifies the standard severity labels(`~"s
 
 | Severity | Availability impact | Time to mitigate (TTM)(1) | Time to resolve (TTR)(2) | Minimum priority |
 |-|-|-|-|-|
-| `~"severity::1"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
-| `~"severity::2"` | Problem on GitLab.com blocking the typical user's workflow<br/><br/>Impacts 20% or more of users, but a reasonable workaround is available.<br/><br/>Impacts between 5%-20% of users without an available workaround | Within 24 hrs | Within 7 days |  `~"priority::1"` |
-| `~"severity::3"` | Broad impact on GitLab.com and minor inconvenience to typical user's workflow. No workaround needed.<br/><br/>Impacts up to 5% of users | Within 72 hrs | Within 30 days | `~"priority::2"` |
-| `~"severity::4"` | Minimal impact on GitLab.com typical user's workflow to less than 5% of users <br/><br/>May also include incidents with no impact, but with importance to resolve to prevent future risk| Within 7 days | Within 60 days | `~"priority::3"` |
+| `~"severity::1"` | Problem on GitLab SaaS blocking the typical user's workflow<br/><br/>Impacts 20% or more of users in GitLab.com or a tenant on Dedicated, without an available workaround<br/><br/>**AND/OR**<br/><br/>Any roadblock that puts the [guaranteed self-managed release date](/handbook/engineering/releases/monthly-releases/#timelines) at risk (use ~backstage label)<br /><br/>**AND/OR**<br/><br/>Any data loss directly impacting customers <br/>**AND/OR**<br/> Causes repeated incidents on SaaS hindering our ability to onboard new customers | Within 8 hrs | Within 48 hrs | `~"priority::1"` |
+| `~"severity::2"` | Problem on GitLab SaaS blocking the typical user's workflow<br/><br/>Impacts 20% or more of users on GitLab.com or a tenant on Dedicated, but a reasonable workaround is available.<br/><br/>Impacts between 5%-20% of users on GitLab.com or a tenant on Dedicated without an available workaround | Within 24 hrs | Within 7 days |  `~"priority::1"` |
+| `~"severity::3"` | Broad impact on GitLab SaaS and minor inconvenience to typical user's workflow. No workaround needed.<br/><br/>Impacts up to 5% of users on GitLab.com or a tenant on Dedicated| Within 72 hrs | Within 30 days | `~"priority::2"` |
+| `~"severity::4"` | Minimal impact on GitLab SaaS typical user's workflow to less than 5% of users on GitLab.com or a tenant on Dedicated <br/><br/>May also include incidents with no impact, but with importance to resolve to prevent future risk| Within 7 days | Within 60 days | `~"priority::3"` |
 
 (1) - Mitigation uses non-standard work processes, eg. hot-patching, critical code and configuration changes. Owned by Infrastructure department, leveraging available escalation processes (dev-escalation and similar)
 
@@ -222,7 +222,7 @@ Priority is tied to severity in the following manner:
 **Improving performance**: It may not be possible to reach the intended response time in one iteration.
 We encourage performance improvements to be broken down. Improve where we can and then re-evaluate the next appropriate level of severity & priority based on the new response time.
 
-[^1]: Our current response time targets for APIs, Web Controllers and Git calls are based on the TTFB P90 results of the [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance) being run against a [200 RPS / 10k User reference architecture class environment](https://docs.gitlab.com/ee/administration/reference_architectures/10k_users.html) under lab like conditions. This run happens nightly and results are outputted to the [Reference Architecture project wiki](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k). These targets are owned by the [GitLab Delivery: Framework](/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/) team.
+[^1]: Our current response time targets for APIs, Web Controllers and Git calls are based on the TTFB P90 results of the [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance) being run against a [200 RPS / 10k User reference architecture class environment](https://docs.gitlab.com/ee/administration/reference_architectures/10k_users.html) under lab like conditions. This run happens nightly and results are outputted to the [Reference Architecture project wiki](https://gitlab.com/gitlab-org/quality/performance/-/wikis/Benchmarks/Latest/10k). These targets are owned by the [GitLab Delivery: Operate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/operate/) team.
 
 [^2]: Our current Browser Rendering targets for [Largest Contentful Paint (LCP)](https://web.dev/articles/lcp) and [Total Blocking Time (TBT)](https://web.dev/articles/tbt) are based on results of [SiteSpeed](https://gitlab.com/gitlab-org/quality/performance-sitespeed) being run against a [20 RPS / 1k User reference architecture class environment](https://docs.gitlab.com/ee/administration/reference_architectures/1k_users.html) under lab like conditions. This run happens nightly and results are outputted to the [wiki on the GBPT project](https://gitlab.com/gitlab-org/quality/performance-sitespeed/-/wikis/Benchmarks/SiteSpeed/1k). These targets are owned by the [Developer Experience: Performance Enablement](/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/) team.
 
@@ -230,7 +230,7 @@ We encourage performance improvements to be broken down. Improve where we can an
 
 #### UX bugs
 
-Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularily target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
+Some UX-related issues are known to impact our [System Usability Scale (SUS) score](/handbook/product/ux/performance-indicators/system-usability-scale/), which is a focus in our [three-year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/). We particularly target issues *with* the label `bug::ux`. These issues will have a severity label applied and they follow the [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [SLOs](/handbook/product-development/how-we-work/issue-triage/#severity-slos) for `type::bug` issues.
 
 #### Deferred UX
 
@@ -262,7 +262,7 @@ Severity should be assessed using the following table:
 
 | Severity | Availability impact |
 |-|-|
-| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availablity of GitLab |
+| `~"severity::1"` | Absence of this limit enables a single user to negatively impact availability of GitLab |
 | `~"severity::2"` | Absence of this limit poses a risk to reduced availability of GitLab |
 | `~"severity::3"` | Absence of this limit has a negative impact on ability to manage cost, performance, or availability |
 | `~"severity::4"` | A limit could be applied, but it's absences does not pose availability risk |
@@ -277,7 +277,6 @@ Follow one of these links:
 
 - [GitLab](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
 - [GitLab Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
-- [GitLab.com Support Tracker](https://gitlab.com/gitlab-com/support-forum/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=None&assignee_id=None)
 
 Pick an issue, with preference given to the oldest in the list, and evaluate it with a critical eye, bearing the [issue triage practices](#issue-triage-practices) below in mind. Some questions to ask yourself:
 

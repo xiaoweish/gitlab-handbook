@@ -37,8 +37,6 @@ Our mission is to enable everyone to innovate and succeed on a safe, secure, and
    - Avoiding security jargon
    - Seek opportunities to help others succeed
 
-To help achieve the vision of transparently leading the world to secure outcomes, the Security Division has nominated a [Security Culture Committee](/handbook/security/security-culture/).
-
 ### Division Structure
 
 The Security Division provides essential security operational services, is directly engaged in the development and release processes, and offers consultative and advisory services to better enable the business to function while minimising risk.
@@ -72,7 +70,6 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="product-security/security-platforms-architecture/">Security Platforms and Architecture</a></li>
             <li><a href="product-security/vulnerability-management/">Vulnerability Management</a></li>
             <li><a href="product-security/data-security/">Data Security</a></li>
-            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>
@@ -82,6 +79,7 @@ To reflect this, we have structured the Security Division around four key tenets
             <li><a href="security-operations/red-team/">Red Team</a></li>
             <li><a href="security-operations/threat-intelligence/">Threat Intelligence</a></li>
             <li><a href="security-operations/signals-engineering/">Signals Engineering</a></li>
+            <li><a href="security-operations/security-logging/">Security Logging</a></li>
         </ul>
       </td>
       <td>
@@ -133,19 +131,6 @@ We invest heavily in [device trust, identity management, and infrastructure gove
 
 #### Other groups and individuals
 
-##### Security Program Management
-
-Security Program Management is responsible for complete overview and driving security initiatives across Product, Engineering, and Business Enablement. This includes the tracking, monitoring, and influencing priority of significant security objectives, goals, and plans/roadmaps from all security sub-departments.  [Security Program Manager Job Family](/job-families/security/security-program-manager/)
-
-###### Security Program areas of focus
-
-- Drive Accountability & Visibility for Program Objectives & Goals
-- Drive, Gather, & Examine Program Needs & Opportunities through Intra & Inter Organizational Collaboration
-- Provide Insights & Suggestions Impacting Program Strategy & Roadmap
-- Assist in Gathering & Prioritizing Program Risks, Requirements, & Alignment to Influence Remediation
-- Drive & Define Acceptance Criteria, Value Proposition, Milestones to Visualize and Communicate Program Effectiveness
-- Develop Repeatable, Scalable, Efficient, Effective, Processes & Procedures
-
 ### Product development
 
 In keeping with our [core values](/handbook/values/) and the belief that [everyone can contribute](/handbook/company/mission/#contribute-with-gitlab), the Security Division is committed to [dogfooding](/handbook/values/#dogfooding) and contributing to the development of the GitLab product.
@@ -156,7 +141,7 @@ In keeping with our [core values](/handbook/values/) and the belief that [everyo
 
 #### Reporting vulnerabilities and security issues
 
-For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
+For information regarding GitLab's [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/), and creating and scheduling security issues, please see our [engaging with security](/handbook/security/engaging-with-security/) page and our [Responsible Disclosure Policy](https://about.gitlab.com/security/disclosure/).
 
 #### Reporting an Incident
 
@@ -188,6 +173,7 @@ Many teams follow a convention of having a GitLab group `team-name-team` with a 
 - [Product Security (@gitlab-com/gl-security/product-security)](https://gitlab.com/gitlab-com/gl-security/product-security/)
   - [Product Security Meta](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-meta) For department wide management and planning issues.
   - [@gitlab-com/gl-security/product-security/appsec](https://gitlab.com/gitlab-com/gl-security/product-security/appsec) is the primary group for @'mentioning the Application Security team.
+  - [@gitlab-com/gl-security/product-security/appsec/psirt-group](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/psirt-group) is the primary group for @'mentioning the Product Security Incident Response Team (PSIRT)
   - [@gitlab-com/gl-security/security-research](https://gitlab.com/gitlab-com/gl-security/security-research)
   - [@gitlab-com/gl-security/threatmanagement/vulnerability-management](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management)
 - [Security Operations (@gitlab-com/gl-security/security-operations)](https://gitlab.com/gitlab-com/gl-security/security-operations) Security Operations Department
@@ -285,7 +271,7 @@ For an overview of the communication and response process for a suspected ransom
 
 #### Tokens
 
-The following best practices will help ensure tokens are handled appropriately at GitLab. For detailed requirements regarding the use of tokens at GitLab, please see our [token management standard](/handbook/security/standards/token-management-standard/).
+The following best practices will help ensure tokens are handled appropriately at GitLab. For detailed requirements regarding the use of tokens at GitLab, please see our [token management standard](/handbook/security/policies_and_standards/token-management-standard/).
 
 1. When creating a [Personal Access Token](https://docs.gitlab.com/user/profile/personal_access_tokens/), be sure to choose the appropriate [scopes](https://docs.gitlab.com/user/profile/personal_access_tokens/#personal-access-token-scopes) that only have the permissions that are absolutely necessary.
 1. Oftentimes a [Project Access Token](https://docs.gitlab.com/ee/user/project/settings/project_access_tokens.html) might be sufficient instead of a Personal Access Token. Project Access Tokens have a much more limited scope and should be preferred over Personal Access Tokens whenever possible.

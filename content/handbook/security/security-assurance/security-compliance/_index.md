@@ -26,7 +26,7 @@ Security Compliance maintains GitLab's position as the most trusted DevSecOps pl
 - [Policy-as-code](policy-as-code.md)
 - [Automated evidence collection and control testing](automated-control-testing.md)
 - [User Access Reviews](access-reviews.md)
-- [Risk-based control testing](risk-based-control-testing.md)
+- [Risk-based control testing](risk-based-compliance.md)
 - [PCI Internal Control Review](pci-internal-control-review.md)
 - [FedRAMP Continuous Monitoring](fedramp-compliance.md)
 
@@ -107,8 +107,12 @@ Each immediate child epic under our top-level team epic must include the followi
 ## Exit criteria
 - [ ]
 
-/label ~"FY26-Q1" ~"seccomp-function::gap assessments"  ~"seccomp workflow::triage" ~"team::security compliance" ~"seccomp-roadmap"
+<!--Edit Labels-->
+
+/label ~"FY27-Q1" ~"seccomp-function::gap assessments"  ~"seccomp workflow::triage" ~"team::security compliance" ~"seccomp-roadmap" ~"ciso-workflow::process"
 /health_status on_track
+/due YYYY-MM-DD
+/assign me
 /set_parent &289
 
 -----------

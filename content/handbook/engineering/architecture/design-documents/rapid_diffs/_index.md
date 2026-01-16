@@ -130,7 +130,8 @@ To measure our success, we need to set meaningful metrics. These metrics should 
 1. Meets or exceeds [ATAG 2.0 AA](https://www.w3.org/TR/ATAG20/).
 1. The RRD app loads less than or equal to 300 KiB of JavaScript (compressed / "across-the-wire")<sup>1</sup>.
 1. The RRD app loads less than or equal to 150 KiB of markup, images, styles, fonts, etc. (compressed / "across-the-wire")<sup>1</sup>.
-1. The Time to First Diff (`mr-diffs-mark-first-diff-file-shown`) happens before 3 seconds mark.
+1. The Time to First Diff (`mr-diffs-mark-first-diff-file-shown`) happens before 1.5 seconds mark for diffs of 1000 lines changed or less. 2 seconds above 1000 changed lines.
+1. The metric for Fully Loaded (all diffs rendered) registers 25-40% improvement for diffs up to 20 files and 700 lines changed. See the [improvement formula](#fully-loaded-improvement-formula) for details.
 1. The RRD app can execute in total isolation from the rest of the GitLab product:
    1. "Execute" means the app can load, display data, and allows user interaction ("read-only").
    1. If a part of the application is only used in merge requests or diffs, it is considered part of the Diffs application.
@@ -143,6 +144,34 @@ To measure our success, we need to set meaningful metrics. These metrics should 
 
 ---
 <sup>1</sup>: [The Performance Inequality Gap, 2023](https://infrequently.org/2022/12/performance-baseline-2023/)
+
+### Fully Loaded improvement formula
+
+<details>
+<summary>Click to expand</summary>
+
+The expected progression of the improvements based on the diff lines can be calculated using:
+
+```math
+Improvement(N) = 3 + 5.5 × ln(N)
+```
+
+Where:
+
+- `N` = line numbers of the diff
+- `Improvement(N)` is expressed as a percentage
+- `ln(N)` is the natural logarithm of N
+
+Examples:
+
+- `Improvement(60) => 25.5%`
+- `Improvement(100) => 28.3%`
+- `Improvement(250) => 33.4%`
+- `Improvement(500) => 37.2%`
+- `Improvement(700) => 39.0%`
+- `Improvement(1000) => 41%`
+
+</details>
 
 ### Frontend
 

@@ -26,9 +26,12 @@ Please see the internal [Wiki](https://gitlab.com/gitlab-com/Finance-Division/fi
 - [Karen McKinney](/handbook/company/team/#k.mckinney) - Senior Billing Operations Analyst (AMER)
 - [Ausha Saptouw](/handbook/company/team/#aushas) - Senior Billing Operations Analyst (EMEA)
 - [Laura Robins](/handbook/company/team/#laurarobins) - Senior Billing Operations Analyst (EMEA)
-- [Nicole Ann Garcia](/handbook/company/team/#nicoleannprecilla) - Billing Operations Associate (EMEA/APAC)
+- [Nicole Ann Garcia](/handbook/company/team/#nprecilla) - Billing Operations Analyst (EMEA/APAC)
 - [Christian Willis](/handbook/company/team/#christianwillis) - Senior Billing Operations Analyst (AMER)
-- [Diana Quitevis](/handbook/company/team/#dquitevis) - Billing Operations Specialist (AMER)
+- [Diana Quitevis](/handbook/company/team/#dquitevis) - Senior Billing Operations Analyst (AMER)
+- [Bernie Jones](/handbook/company/team/#berniej) - Billing Operations Analyst (EMEA/APAC)
+- [Francisco da Silva](/handbook/company/team/#franciscodasilva) - Billing Operations Associate (EMEA/APAC)
+- [Joel Javier](/handbook/company/team/#jjavier3) - Billing Operations Analyst (EMEA/APAC)
 
 *The Billing Team works closely with Sales, Deal Desk, Accounts Receivable, and Revenue Operations.*
 
@@ -107,7 +110,7 @@ See also: [Business Operations - Salesforce Reference](/handbook/sales/field-ope
 
 Zendesk is our support queue for customer inquiries. Each case is then converted into a Zendesk ticket and filtered into a `View`, ordered by category. As part of their daily workflow, the Billing Operations Team monitor these views and process tickets through completion.
 
-See also: [Zendesk](/handbook/marketing/developer-relations/workflows-tools/zendesk/)
+See also: [Zendesk](/handbook/security/customer-support-operations/docs/zendesk/)
 
 ## How to get Help
 

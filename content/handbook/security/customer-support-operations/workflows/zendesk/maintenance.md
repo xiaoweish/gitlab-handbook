@@ -29,7 +29,7 @@ To modify this, you would do the following:
     1. Ensure the previously used version number in the `if` block (from point 2) is updated
 - Update the version in the `data/theme/manifest.json` file
 
-This is done in a way to ensure it is enabled on the theme for at least a month prior to the GitLab major release. Refer to [GitLab releases](https://about.gitlab.com/releases/) for more info on upcoming releases. So if the release date is 2025-05-15, you would want to ensure it is done in time for the 2025-04-01 deployment.
+This is done in a way to ensure it is enabled on the theme for at least a month prior to the GitLab major release. Refer to [GitLab releases](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) for more info on upcoming releases. So if the release date is 2025-05-15, you would want to ensure it is done in time for the 2025-04-01 deployment.
 
 ## Disable upcoming version deprecation warning in the themes
 
@@ -98,34 +98,4 @@ Deleting a user removes them from the Zendesk workspace, however it does not act
 Applicable instance:
 
 - Zendesk Global
-- Zendesk US Government
-
-## Purge Redis cache for global_organizations
-
-<sup>Automated in Zendesk Global via [Zendesk Global > Maintenance Tasks](https://gitlab.com/gitlab-support-readiness/zendesk-global/maintenance-tasks) to run every Saturday at 0030 UTC.</sup>
-
-This clears the Redis data within the key `global_organizations`. This is needed from time to time to ensure the Redis cached data isn't stale.
-
-Applicable instance:
-
-- Zendesk Global
-
-## Purge Redis cache for usgov_organizations
-
-<sup>Automated in Zendesk US Government via [Zendesk US Government > Maintenance Tasks](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/maintenance-tasks) to run every Saturday at 0030 UTC.</sup>
-
-This clears the Redis data within the key `usgov_organizations`. This is needed from time to time to ensure the Redis cached data isn't stale.
-
-Applicable instance:
-
-- Zendesk US Government
-
-## Purge Redis cache for usgov_users
-
-<sup>Automated in Zendesk US Government via [Zendesk US Government > Maintenance Tasks](https://gitlab.com/gitlab-support-readiness/zendesk-us-government/maintenance-tasks) to run every Saturday at 0030 UTC.</sup>
-
-This clears the Redis data within the key `usgov_users`. This is needed from from time to time to ensure the Redis cached data isn't stale.
-
-Applicable instance:
-
 - Zendesk US Government

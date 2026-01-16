@@ -44,7 +44,7 @@ The service owner shall:
 - Engage people that were involved in the incident (EOC, IMOC, CMOC, other engineers and stakeholders) in discussion
 - Ask probing questions to gain further insight leading to corrective actions
 - Do the corrective actions ensure a similar issue will not reoccur? If not, keep probing and consider expanding who is involved in the review.
-- Link and potentially create [corrective actions](/handbook/engineering/infrastructure/incident-management/#corrective-actions), [infradev](/handbook/engineering/workflow/#infradev) issues, or any other actions or outcomes from the incident
+- Link and potentially create [corrective actions](/handbook/engineering/infrastructure-platforms/incident-management/#corrective-actions), [infradev](/handbook/engineering/workflow/#infradev) issues, or any other actions or outcomes from the incident
 - Add appropriate labels and remaining metadata to the issue
 - Summarize any conversations that happen in the review comments or in Slack
 - Include a summary of the incident in the [SaaS Availability](https://docs.google.com/document/d/1PYcIrIVlraWUwIETqNzIg8aLziMYpeJVBxGGuXplXUI/edit?usp=sharing) and join sync or async to update on impact and corrective actions.
@@ -80,5 +80,4 @@ There may be some services which do not have a team which owns it.  We are curre
 
 ## Timeline that we expect for reviews to be completed
 
- It is expected that the incidnet review will be complieted **within 5 working days of the incident**.  A reminder will be sent out after 5 days if the incident review issue is still open.
- 
+ It is expected that the incident review will be completed **within 5 working days of the incident resolution**.  A reminder will be sent out after 5 days if the incident review issue is still open. Customers should expect the public RCA to be available within **7 days** of the incident resolution for Severity 1 incidents.

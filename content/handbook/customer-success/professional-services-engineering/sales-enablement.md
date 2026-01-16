@@ -24,7 +24,7 @@ This [sales enablement](/handbook/sales/training/sales-enablement-sessions/) pag
 
 ### What
 
-So you've won a customer's business with a subscription deal to use Gitlab, congratulations! Now you can focus on establishing a foundation of trust to grow the relationship. In order for your customer to get the most out of GitLab consider engaging them with Professional Services.
+So you've won a customer's business with a subscription deal to use GitLab, congratulations! Now you can focus on establishing a foundation of trust to grow the relationship. In order for your customer to get the most out of GitLab consider engaging them with Professional Services.
 
 Our team can help your customer accelerate their GitLab Adoption journey from Onboarding to Source Code Management Consolidation, CI/CD Modernization, DevSecOps Transformation, and Value Stream Management by delivering services to improve operational efficiency, accelerate time to market and reduce risk through GitLab product adoption.
 
@@ -32,9 +32,9 @@ We accomplish these by offering [categories of services](https://about.gitlab.co
 
 #### Migration Services
 
-We offer data and user migration services to enable the customer to come from a variety of legacy systems (both SCM and CI/CD). We work closely with the GitLab import API team and have automation tools to facilitate the migration. We are continuously improving them with every nuanced customer migration service we provide. 
+We offer data and user migration services to enable the customer to come from a variety of legacy systems (both SCM and CI/CD). We work closely with the GitLab import API team and have automation tools to facilitate the migration. We are continuously improving them with every nuanced customer migration service we provide.
 
-Migration services are always custom-scoped because of the variability of level of effort based on the amount of data and number of users in the source system(s), except for our [Migration QuickStart SKU](https://drive.google.com/file/d/1dPs65e23bzlBQ_DxXbAkzZl-6t5OkFzZ/view), which supports a smaller, more controlled migration at a fixed cost. 
+Migration services are always custom-scoped because of the variability of level of effort based on the amount of data and number of users in the source system(s), except for our [Migration QuickStart SKU](https://drive.google.com/file/d/1dPs65e23bzlBQ_DxXbAkzZl-6t5OkFzZ/view), which supports a smaller, more controlled migration at a fixed cost.
 
 #### Implementation Services
 
@@ -54,7 +54,7 @@ We discussed in the migration services about moving data from source CI/CD syste
 
 #### Security Services
 
-With GitLab Ultimate, Professional Services can deliver a [DevSecOps Workshop SKU](https://drive.google.com/file/d/1mZm_DiwPdtssFqBolrDqPooaH6kA5Y5u/view) that allows us to demo key GitLab Ultimate security features and then provide strategy and roadmapping advisory sessions to Customers to ease their adoption of GitLab Ultimate. Additionally, we offer T&M services to help with large scale and/or custom Security transformation efforts. 
+With GitLab Ultimate, Professional Services can deliver a [DevSecOps Workshop SKU](https://drive.google.com/file/d/1mZm_DiwPdtssFqBolrDqPooaH6kA5Y5u/view) that allows us to demo key GitLab Ultimate security features and then provide strategy and roadmapping advisory sessions to Customers to ease their adoption of GitLab Ultimate. Additionally, we offer T&M services to help with large scale and/or custom Security transformation efforts.
 
 ### Why GitLab Professional Services?
 

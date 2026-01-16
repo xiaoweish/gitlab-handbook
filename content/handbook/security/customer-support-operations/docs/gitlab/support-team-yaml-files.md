@@ -24,7 +24,7 @@ They are stored within the [Support Team project](https://gitlab.com/gitlab-supp
 
 ## How are they used
 
-The data within is compiled into an array of hashes that is then stored in Redis. This is done via the [Support Team Redis Sync project](https://gitlab.com/gitlab-support-readiness/support-team-redis-sync).
+Various scripts and projects will use [GitLab Deploy Keys](https://docs.gitlab.com/user/project/deploy_keys/) to clone the repo and then parse the YAML files.
 
 ## Anatomy of a YAML file
 

@@ -1,5 +1,4 @@
 ---
-title: Building Trust
 title: "Building Trust at GitLab"
 description: "On this page, GitLab details considerations for building trust in remote teams. Learn more!"
 twitter_image: "/images/opengraph/all-remote.jpg"

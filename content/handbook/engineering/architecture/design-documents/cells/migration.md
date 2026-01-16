@@ -13,48 +13,83 @@ toc_hide: true
 
 ## Summary
 
-When we reach production and can operate organizations on new [cells](../cells), we need to be able to move [organizations](https://docs.gitlab.com/ee/user/organization/) from GitLab.com into a cell or between any two cells. The Organization Migration project provides tooling and processes to do so.
+All user data will be wrapped in an [Organization](goals.md#organizations)
+which provides isolation and enables moving an organization from one Cell to
+another, especially from the [Legacy Cell](goals.md#legacy-cell).
 
-The first major target is to begin moving easy-to-move organizations from the legacy cell (legacy GitLab.com infrastructure) to "Protocells" in FY27Q1. We know that we cannot finish Organization Migration as a "complete feature" by then, therefore early iterations must use approaches which are more manual and more specific to this first use-case.
+In [Protocells](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1616), we
+will define cohorts consisting of top-level groups that can be moved
+to an organization and then migrated to a Cell.
+
+[Defining](https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/474) the cohorts
+is the first part of work, but we also need to build tooling to move organizations
+from the Legacy Cell to a Cell. The first major target is to begin moving
+easy-to-move organizations to Protocells in FY27Q1.
+
+This design document focuses on the migration tooling that moves an organization
+from source to destination. it only mentions Cohorts and Top Level Group
+migration and doesn't go into implementation detail of those.
 
 ## Motivation
 
-Organization Migration will allow organizations to be moved to our scalable cells architecture, future-proofing our GitLab.com services as GitLab grows. This way, we guarantee that we will be able to deliver a consistently excellent service for our GitLab.com customers with all the advantages that come with the cells architecture.
+Cells is only successful if we meet its primary goal to horizontally scale
+GitLab.com. For us to scale we need to move the existing data we have on Legacy
+Cell to new Cells to permanently remove load before we hit database scaling
+limits. This migration capability is essential for future-proofing our GitLab.com
+services as GitLab grows.
 
 ### Goals
 
-- Move organizations off GitLab.com or between Cells to rebalance them with minimal downtime:
-  - Maximum downtime requirements for moving an organization and cutting it over to the target cell are as follows:
-    - FY27Q1 initial migrations to Protocells - For cohorts of inactive users, there is no hard requirement on maximum downtime. Cohorts can be small initially. We can use a dump and restore approach during organization downtime if needed.
-    - FY27Q1-FY27Q2 - For cohorts with active users: 24 hours maximum. Consider selecting initial cohorts that have long periods of low activity.
-    - FY27Q2 - Minimizing downtime will become a high priority
-    - Long-term vision - Ideally 0. Low enough to not have to coordinate the migration with them.
-  - Reuse Geo code to replicate non-PostgreSQL data continuously for a particular organization.
-  - Implement a reliable and scalable tool to copy all PostgreSQL data for a particular organization from the source database and write it to the target database present in another cell.
-  - Create the Organization Migration orchestrator tool that will:
-    - Set up and manage the replication of non-PostgreSQL data for a particular organization.
-    - Put an organization into a maintenance mode.
-    - Start the PostgreSQL data copy.
-    - Handle tables exempt from sharding.
-    - Rebuild the ElasticSearch and Zoekt data.
-    - Rebuild the ClickHouse data.
-    - Monitor the replication process.
-    - Perform the switchover.
-    - Remove all organization data that has been moved over.
-  - Implement robust error handling and monitoring to quickly identify and resolve any issues in the data synchronization process.
-- Ensure there's no data loss or corruption during the move. The process must ensure that all data at the source cell is copied to the target cell.
-- Ensure the process for moving data from one cell to another is timely and allows for reasonable throughput. Moving many organizations simultaneously shouldn't put undue strain on the infrastructure.
-- Ensure there is no downtime while turning on/off the replication on live systems. Both GitLab.com and the target cell will have live organizations with users consuming services. Therefore, we cannot afford to incur downtime to configure the replication.
+- _Interruptible_: If a migration is interrupted like a compute failure or stopped
+  by an operator it should start where it left off.
+- _Hands Off_: The migration should run in the background, and we shouldn't have
+  a team member laptop running the migration.
+- _Code Reuse_: Geo was built to replicate data from one GitLab instance to
+  another, we are doing the same but it's on a organization level.
+- _No Data Loss_: All data that lives on the source Cell should be available on the
+  destination Cell. This means that we have account for all data types such as
+  Object Storage, Postgres, Advanced Search, Exact Code Search, Git, and Container Registry.
+- _No Cell Downtime_: When migrating an organization the source Cell and
+  destination Cell shouldn't incur any downtime.
+- _No Visible Downtime_: The organization should not realize that we are migrating their
+  data. We will never get zero downtime and we will start with some
+  downtime/read-only but will continuously improve this the higher profile
+  customers we migrate.
+- _Large Organizations Support_: Able to migrate terabytes of data in a
+  timely fashion. This means we have to make our tooling scalable to the data.
+- _Concurrency_: Able to migrate multiple organizations at the same time without
+  affecting one another.
+- _Cell Local_: A migration should happen on the destination Cell to prevent a
+  single point of failure for all migrations.
+- _Minimal Throwaway Work_: We should iterate on the migration tooling instead
+  of re-writing it multiple times.
+- _Observability_: At any point in time we need to know where the migration is
+  at, and if there are any problems.
+- _Cell Aware_: The migration tooling needs to also update information in
+  Topology Service to start routing requests to the correct Cell.
+- _No User Visible Performance Impact_: Migration should not degrade performance for
+  neither the source or destination Cell.
+- _Rollback Capability_: If we need to migrate an organization back to the
+  source destination this should be possible.
+- _Dry Run Support_: Operators should be able to test migrations with validation
+  and time estimates without actually moving data.
+- _Security_: All data in transit should be encrypted, and cross-cell communication
+  must use proper authentication and authorization.
 
 ### Non-Goals
 
 - The decision of which organization lives in which cell.
 - Support for self-hosted installations.
-- Geo may or may not be configured, or partially configured, on GitLab.com. This document does not require a decision at the time of writing.
+- Be a replacement to any disaster recovery tooling.
+
+## Cohort Definitions
+
+Due to SAFE data, cohort definitions will be defined in detail at
+<https://internal.gitlab.com/handbook/engineering/organizations/>.
 
 ## High-Level Proposal
 
-A organization move can be broken down into five distinct high-level phases:
+A organization move can be broken down into six distinct high-level phases:
 
 1. **Continuously replicate an organization's non-PostgreSQL data from the source cell to the target cell.**
 
@@ -118,6 +153,12 @@ A organization move can be broken down into five distinct high-level phases:
     1. Delete organization's stale data from the targer cell:
 
         1. Remove all data from the Geo tracking database.
+
+1. **Rollback.**
+
+    1. If the switchover has not yet started, then rollback is simpler - we simply cancel the migration process.
+
+    1. If the switchover has occurred, we will need to rollback by starting the migration process in the reverse direction.  
 
 ## Implementation Roadmap
 
@@ -311,6 +352,8 @@ This approach repurposes existing Geo replication infrastructure to handle organ
 Unfortunately we must disable Geo configuration in Protocells. Then we can more easily configure the Protocell to act as a secondary Geo site without designing cascading replication or resolving Geo/Organization Migration conflicts. But this tradeoff is acceptable because legacy GitLab.com does not have Geo as a disaster recovery option.
 
 This approach is aligned with the [Long-term vision](#long-term-vision), unlike the [Fully manual migration process](#fully-manual-migration-process). Therefore if it can be achieved in time, it is more efficient overall.
+
+Geo does not support bi-directional replication, which means that we cannot setup the legacy cell as both a Geo primary and a Geo secondary. So this option requires pausing forward migrations when rolling back some organizations.
 
 ```mermaid
 sequenceDiagram
@@ -600,83 +643,3 @@ sequenceDiagram
   end
   SRE ->> PPG: Update container repository metadata
 ```
-
-## Migration approaches at different major iterations of Cells
-
-**This section is out-of-date, as are the phase names Cells 1.0, 1.5, and 2.0.** But this content may still be useful as a point of reference.
-
-As we build out Cells, we need a way to test the functionality at each [major iteration](_index.md#cells-iterations). We want to dog food the new Cells deployment together with Organizations. The first iteration of Cells will have limited functionality, therefore, we cannot move all GitLab top-level groups out of the Legacy Cell to another Cell without severely impacting productivity. The following section outlines our approach to moving select top-level groups off the Legacy Cell into another Cell for dog food purposes, and how we reconcile the top-level group as the Cells development progresses through the iterations.
-
-We will need to adopt different approaches for each major iteration of the Cells evolution based on which technologies are available at each iteration.
-
-As we discuss creating and migrating Organizations, it's important to call out that top-level groups will retain their URL as they move between Organizations. For example, when a customer's top-level group is moved from the [default Organization](../organization/_index.md#glossary) to their own Organization, their method of access remains unchanged. This means bookmarks, Git remote URLs, etc., for projects in these top-level groups remain unchanged and require no action from users or updates to automation after a migration.
-
-### Cells 1.0
-
-Cells 1.0 will use [Direct Transfer (DT)](https://docs.gitlab.com/ee/user/group/import/) to move internal top-level groups to a separate Organization.
-
-We still need to evaluate and address any gaps, but this is the only option available in this time frame.
-
-DT is a `copy` instead of a `move` operation.
-This means that DT will generate new IDs when the data is imported into a new Organization.
-It does not make sense to evolve DT to work as a `move` operation, because its core purpose is to import and export data.
-
-It makes sense for DT to evolve to work with Organizations in time for Cells 1.0. This is not a throwaway effort, because DT will need to be supported when we have Cells and Organizations.
-
-Limitations:
-
-- Only top-level groups can be moved between organizations.
-- New IDs will be generated which will break automation and integrations - This is acceptable since we will only be moving a limited set of internal top-level groups.
-- Public top-level groups cannot be hosted on other Cells, only on the Legacy Cell.
-- Several [features available on GitLab.com are not supported on Cells](iterations/cells-1.0.md#features-on-gitlabcom-that-are-not-supported-on-cells) at this iteration.
-
-We will migrate a few small GitLab internal top-level groups to Organizations on another Cell using direct transfer. There will be migrations of Organizations between Cells for Cells 1.0. The specific top-level groups to be migrated will be identified in due course.
-
-![gitlab-org-migrations-cells-1-0](/images/design-documents/cells/gitlab_org_migrations_cells_1_0.drawio.png)
-
-All existing top-level groups on GitLab.com are part of the `default Organization`.
-A list of all GitLab top-level groups can be found [in this Google doc (internal link)](https://docs.google.com/spreadsheets/d/18JSGNWYXhAofSqPPLCh_wb0dc9wTT9HuOucHegmsYhA/edit#gid=0).
-
-We will create a new temporary Organization (GitLab Inc.) in a Cell (not Legacy Cell).
-
-We will use [direct transfer](https://docs.gitlab.com/ee/user/group/import/)
-or [congregate](https://gitlab.com/gitlab-org/professional-services-automation/tools/migration/congregate) to migrate select top-level groups belonging to GitLab Inc. from the `default Organization` in the Legacy Cell to the GitLab Inc. Organization on the other Cell. If [Org mover](https://gitlab.com/groups/gitlab-org/-/epics/12859) is ready in time, we will use it instead.
-
-All traffic to the top-level groups being migrated will be blocked for the duration of the migration. After the migration is complete, traffic will be resumed and redirected to the other Cell where the groups are located. They will be read/write and fully operational.
-
-### Cells 1.5
-
-At this Cells iteration the focus will be moving top-level groups into Organizations and then migrating those Organizations from the Legacy Cell to other Cells.
-
-We will establish a process for moving top-level groups between Organizations on the same Cell. This functionality is net new and will need to be developed in time for Cells 1.5. It is also a pre-requisite for Org mover to move an Organization between Cells. The work is tracked by [epic 11711](https://gitlab.com/groups/gitlab-org/-/epics/11711).
-
-The solution will need to re-write the org IDs when a top-level group is moved to a new Organization.
-A [new solution](https://gitlab.com/groups/gitlab-org/-/epics/11711) is preferable to using the existing DT, because DT is more complex than re-writing IDs.
-The new solution would also ensure that new IDs are only generated where necessary when a top-level group is moved into a new Organization.
-This improves the experience for users, as it minimizes the changes users have to make to their local repositories, bookmarks, etc. to match the new IDs and paths.
-
-After the top-level groups for a customer are in their own Organization on [Legacy Cell)](goals.md#legacy-cell), the Organization will be put into [maintenance mode](https://gitlab.com/groups/gitlab-org/-/epics/13800) to prevent further changes to the Organization's data while it's being migrated. Org mover then moves the entire Organization from the Legacy Cell to another Cell. After the Org is on the other Cell, traffic routing for the Organization is switched to the other Cell and maintenance mode for the Organization is disabled. The new Organization will not be fully operational on the Other Cell.
-
-Limitations:
-
-- Only top-level groups can be moved between Organizations.
-- It will only be possible to move top-level groups between organizations in the same Cell - This is acceptable because our primary use case involves creating a new Organization for a customer in Cell 1 and moving their top-level groups into this Organization. Groups will not need to be moved across Cells at this iteration.
-- Public top-level groups cannot be hosted on other Cells, only on the Legacy Cell.
-
-Note, GitLab top-level groups cannot be consolidated under a single GitLab Organization on the Cell hosting the GitLab Inc Organization at this point because many GitLab top-level groups are public groups. Public groups are only supported on the Legacy GitLab Cell. This will need to wait until the Cells-2.0 iteration.
-
-### Cells 2.0
-
-At this iteration it is anticipated that we will have a fleet of Cells. Load across these Cells will need to be rebalanced as Organizations grow requiring a mechanism for moving Organizations between Cells. Org mover will be evolved to move Organizations between Cells.
-
-There is also a need to move top-level groups between Organizations that are on different Cells. The primary use case is to support mergers between two customer Organizations. We do not currently have solution for this. We will in due course evaluate whether org mover should be evolved to move top-level groups between Cells and other approaches.
-
-Limitations:
-
-- Only top-level groups can be moved between organizations.
-
-At Cells 2.0, we will consolidate all GitLab top-level groups under the GitLab Organization by merging the top-levels groups that are part of the GitLab Inc Organization with the main GitLab Organization - the long term home for all GitLab top-level groups.
-
-![gitlab-org-migrations-cells-2-0](/images/design-documents/cells/gitlab_org_migrations_cells_2_0.drawio.png)
-
-All remaining top-level groups belonging to GitLab on the Legacy Cell will be moved to the GitLab Organization. The entire GitLab Organization will be moved to the Cell hosting the GitLab Inc Organization using org mover. Following this, the two Organizations (GitLab and GitLab Inc) will be consolidated by moving the top-level groups in the temporary GitLab Inc Organization into the GitLab Organization. The GitLab Inc org will then be deleted.

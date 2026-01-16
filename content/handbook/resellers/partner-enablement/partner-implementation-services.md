@@ -24,9 +24,13 @@ title: "Channel Partner Implementation Services"
 - [Upgrading GitLab](https://docs.gitlab.com/ee/update/)
   - **Upgrades are important to become good at.**  GitLab schedules major releases for May each year, by default.  GitLab releases a minor update on the 3rd Thursday of every month, and has released monthly consistently for more than a decade. Security patches are released more frequently. GitLab.com has updates multiple times per day.
 - [Upgrade Path Tool](https://gitlab-com.gitlab.io/support/toolbox/upgrade-path/)
+  - [Backing repository](https://gitlab.com/gitlab-com/support/toolbox/upgrade-path) - or click on the Tanuki icon in the upper right corner.
   - Plan upgrades with ease. This website generates supported upgrade paths to assist with updating GitLab.
 - [Deprecations and removals by version](https://docs.gitlab.com/ee/update/deprecations.html) and [What's new since?](https://gitlab-com.gitlab.io/cs-tools/gitlab-cs-tools/what-is-new-since/?tab=features)
   - Use these resources to understand what is there and what isn't anymore in a given GitLab version.
+- [GitLab Runbooks](https://runbooks.gitlab.com/)
+  - [Backing repository](https://gitlab.com/gitlab-com/runbooks) - or click on the Tanuki icon in the upper right corner.
+  - You can learn here about how we at GitLab run gitlab.com. Not everything is directly transferable to self-managed installations, since our setup is quite unique and differs from our reference architectures. But a great deal of useful information about troubleshooting GitLab components can still be found here.
 
 ## Implementing GitLab Runners
 

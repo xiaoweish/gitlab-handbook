@@ -4,7 +4,7 @@ description: "Incubation Engineers are experienced Full Stack Software Engineers
 canonical_path: "/job-families/engineering/incubation/engineer/"
 ---
 
-Incubation Engineers are experienced Software Engineers with deep knowledge in a specific domain that are able to work independently to deliver a solution to market.  The goal of an Incubation Engineer is to reach a [Viable](https://about.gitlab.com/direction/#maturity) level of maturity of their respective area within the GitLab project.
+Incubation Engineers are experienced Software Engineers with deep knowledge in a specific domain that are able to work independently to deliver a solution to market.
 
 Incubation Engineers work within the [Incubation Engineering Department](/handbook/engineering/).
 
@@ -79,7 +79,6 @@ The Staff Incubation Engineer is a [grade 8](/handbook/total-rewards/compensatio
 
 Incubation Engineers have the following Performance Indicators
 
-- SEG Category Maturity
 - Community Engagement
 
 ## Career Ladder

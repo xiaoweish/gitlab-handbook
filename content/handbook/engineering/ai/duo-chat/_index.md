@@ -48,7 +48,7 @@ This defines the ownership and maintenance responsibilities for DuoChat integrat
 | JetBrains - Chat Webview (web page)| group: duo chat (support: editor extensions) |
 | JetBrains - Chat Business Logic| group: editor extensions |
 
-#### Responsibilites
+#### Responsibilities
 
 1. Simple Component Updates: The UI component group (group: duo chat) is responsible.
 2. Complex Feature Integrations: The UI component group (group: duo chat) drives the integration, creating stubs for extension communication with dummy data. group: editor extensions supports the integration effort into IDE plugins.
@@ -140,7 +140,7 @@ You may assign a priority label to your request. A Duo Chat team member or the P
 | P2 | Customer problems that are time-sensitive, don’t have a workaround and are persistent. Plus, the problem is significantly blocking decisions or progress to be made on the customer side. | Within 36 hours |
 | P1 | Duo Chat outages (SaaS or SM) | ASAP |
 
-\* Support Response times are based on team member availability during weekdays (excluding holidays) within regular business hours in the time zones where team members are located (AMER, EMEA and APAC). Outages and other urgent matters outside regular ream member availability should be channelled through GitLab's [incident management](/handbook/engineering/infrastructure/incident-management/) processes.
+\* Support Response times are based on team member availability during weekdays (excluding holidays) within regular business hours in the time zones where team members are located (AMER, EMEA and APAC). Outages and other urgent matters outside regular ream member availability should be channelled through GitLab's [incident management](/handbook/engineering/infrastructure-platforms/incident-management/) processes.
 
 ### Support Engineer Pairing
 

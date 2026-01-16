@@ -2,8 +2,6 @@
 title: "Marketing Groups and Projects guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ## Background
 
 GitLab helps to organize teams and work through a hierarchy of [Groups](https://docs.gitlab.com/ee/user/group/) and [Projects](https://docs.gitlab.com/ee/user/project/).

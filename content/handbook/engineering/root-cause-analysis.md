@@ -38,6 +38,10 @@ Root cause analysis findings are useful beyond those participating in the projec
 - [#development Slack channel](https://gitlab.slack.com/messages/C02PF508L)
 - Your team's monthly (or more regular) retrospective(s)
 
+### Expected turnaround time
+
+The public RCA should be available seven business days after the incident is resolved. This applies only to Severity 1 incidents.
+
 ## Notes
 
 The following links expand upon RCAs, what they are, how to perform them, and their value:

@@ -77,24 +77,35 @@ This section provides examples from the many blog posts authored by the Develope
 
 Product tours are a self-guided journey emphasizing the 'What' of a feature, skipping the 'How-to' steps to directly showcase the value aspects.
 
+#### Centralized demo hub
+
+We've created a centralized demo hub that brings together all our product tours in one location. Access demos organized across three key areas: **Duo Agent Platform**, **Security**, and **DevSecOps Platform**.
+
+**[Explore the Demo Zone →](https://dap-demo-hub-dac14a.gitlab.io/)**
+
+[![Demo Hub Screenshot](/images/handbook/marketing/developer-relations/developer-advocacy/content/demohub.png)](https://dap-demo-hub-dac14a.gitlab.io/)
+
 | Title | Area | Last updated | DRI |
 |-------|------|--------------|-----|
-| [GitLab Duo Agent Platform - MCP](https://gitlab.navattic.com/mcp) | GitLab Duo Agent Platform | 2025-08-05 | @iganbaruch |
-| [GitLab Premium and Ultimate with Duo](https://gitlab.navattic.com/gitlab-premium-with-duo) | GitLab Duo Agent Platform | 2025-05-18 | @iganbaruch |
-| [GitLab GitLab Duo with Amazon Q](https://gitlab.navattic.com/duo-with-q) | GitLab Duo Agent Platform | 2025-04-23 | @iganbaruch |
-| [GitLab Duo Agent Platform](https://gitlab.navattic.com/duo-agent-platform) | GitLab Duo Agent Platform | 2025-07-01 | @iganbaruch |
-| [GitLab Duo Self-Hosted](https://gitlab.navattic.com/gitlab-duo-self-hosted) | GitLab Duo Agent Platform | 2025-02-13 | @iganbaruch |
+| [GitLab Duo Agent Platform](https://dap-demo-hub-dac14a.gitlab.io/) | GitLab Duo Agent Platform | 2025-09-14 | @iganbaruch |
+| [GitLab MCP Server with Cursor - Japanese](https://gitlab.navattic.com/gitlab-mcp-server-jp) | GitLab Duo Agent Platform | 2025-12-10 | @nakiyama-ext |
+| [GitLab Duo Agent Platform - MCP - Japanese](https://gitlab.navattic.com/mcp-ja) | GitLab Duo Agent Platform | 2025-10-15 | @nakiyama-ext |
+| [GitLab Duo Self-hosted - japanese](https://gitlab.navattic.com/gitlab-duo-self-hosted-ja) | GitLab Duo Agent Platform | 2025-09-30 | @nakiyama-ext |
+| [GitLab GitLab Duo with Amazon Q - japanese](https://gitlab.navattic.com/duo-with-q-ja) | GitLab Duo Agent Platform | 2025-08-31 | @nakiyama-ext |
+| [Custom Compliance Frameworks](https://gitlab.navattic.com/custom-compliance) | DevSecOps Platform | 2025-10-09 | @iganbaruch |
 | [Compliance Frameworks](https://gitlab.navattic.com/compliance) | DevSecOps Platform | 2025-01-27 | @iganbaruch |
-| [Compliance Frameworks - Japanese](https://gitlab.navattic.com/compliance-ja) | DevSecOps Platform | 2025-05-27 | @iganbaruch |
+| [Compliance Frameworks - Japanese](https://gitlab.navattic.com/compliance-ja) | DevSecOps Platform | 2025-05-27 | @nakiyama-ext |
 | [Idea to MR](https://gitlab.navattic.com/duo-q) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
 | [Java modernization](https://gitlab.navattic.com/duo-q-transform) | GitLab Duo with Amazon Q | 2024-12-03 | @iganbaruch |
 | [Advanced SAST](https://gitlab.navattic.com/advanced-sast) | DevSecOps Platform | 2024-09-22 | @iganbaruch |
-| [AI Impact analytics](https://gitlab.navattic.com/ai-impact) | GitLab Duo Agent Platform | 2024-08-13 | @iganbaruch |
-| [Duo Enterprise](https://gitlab.navattic.com/duo-enterprise) | GitLab Duo Agent Platform | 2024-07-28 | @iganbaruch |
+| [Advanced SAST - Japanese](https://gitlab.navattic.com/advanced-sast-ja) | DevSecOps Platform | 2025-08-31 | @nakiyama-ext |
+| [AI Impact analytics - japanese](https://gitlab.navattic.com/ai-impact-ja) | GitLab Duo Agent Platform | 2025-09-01 | @nakiyama-ext |
 | [Value Stream Management](https://gitlab.navattic.com/vsm) | DevSecOps Platform | 2024-06-25 | @iganbaruch |
+| [Value Stream Management - japanese](https://gitlab.navattic.com/vsm-ja) | DevSecOps Platform | 2025-09-30 | @nakiyama-ext |
 | [Interactive infographic](https://tech-marketing.gitlab.io/static-demos/gitlab-infographic.html) | DevSecOps Platform | 2024-03-24 | @iganbaruch |
 | [Resolving vulnerabilities with GitLab Duo (AI)](https://tech-marketing.gitlab.io/static-demos/pt-explain-vulnerability.html) |GitLab Duo Agent Platform | 2024-02-24 | @iganbaruch |
 | [CI/CD Catalog](https://gitlab.navattic.com/cicd-catalog) | CI/CD | 2024-01-24 | @iganbaruch |
+| [CI/CD Catalog - Japanese](https://gitlab.navattic.com/cicd-catalog-ja) | CI/CD | 2025-08-31 | @nakiyama-ext |
 | [Integrating security to the pipeline](https://gitlab.navattic.com/gitlab-scans) | DevSecOps | 2024-01-24 | @iganbaruch |
 | [Code Suggestions](https://gitlab.navattic.com/code-suggestions) |GitLab Duo Agent Platform | 2024-01-24 | @iganbaruch |
 
@@ -141,6 +152,7 @@ GitLab Unfiltered YouTube channel:
 - [Dev Advocacy: GitLab Duo Agent Platform use cases](https://www.youtube.com/playlist?list=PL05JrBw4t0Ko7aR6sM8e4uXGYtjs4-NqK)
 - [GitLab Duo Coffee Chat](/handbook/marketing/developer-relations/developer-advocacy/projects/#gitlab-duo-coffee-chat), learning sessions with GitLab Duo and AI. (status: inactive)
 - [DevOps with GitLab Duo](https://www.youtube.com/playlist?list=PL05JrBw4t0Krzu4U6gO3tS738hlsQGFz5), learning sessions with GitLab Duo, DevOps and AI. (status: inactive)
+- [Contributor Success AI Catalog / Duo Agent Platform Demos](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq5vFCEQLrowmwGGi5YmCJK), user stories demonstrating the power of the AI catalog and encouraging everyone to contribute
 
 #### Upload Videos to GitLab Unfiltered channel
 
@@ -152,14 +164,22 @@ Starting from July 2025, team members are encouraged to upload videos to `GitLab
 
 ### Maintained talks
 
-These golden talk slide decks provide storytelling for lightning talks at events, speaking engagements, customer workshops, etc. You can use the slide decks for your own talks, workshops, etc. or repurpose specific slides into new stories.
+These talk slide decks provide storytelling for talks at events, speaking engagements, customer workshops, etc. You can use the slide decks for your own talks, workshops, etc. or repurpose specific slides into new stories. Reach out to the DRI in [#dev-advocacy-team](https://app.slack.com/client/T02592416/CMELFQS4B) for questions and feedback.
 
 These talks are maintained:
 
-| Title | Area | Focus | Resources | Last updated | DRI |
-|-------|------|-------|-----------|--------------|-----|
-| Efficient DevSecOps workflows with a little help from My AI Agents | Agentic AI, GitLab Duo | Use cases and problem solving, demos and AMA at [GitLab DACH Roadshow 2025](https://about.gitlab.com/events/dach-roadshow/) | [content task](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/615) | WIP | @dnsmichi |
-| Efficient DevSecOps workflows with a little help from AI | AI, GitLab Duo | Product use cases with Duo | DACH Roadshow FY25 slides: [public](https://go.gitlab.com/JRFMG4), [internal](https://docs.google.com/presentation/d/1Pm8yT46jpcc3kY0PLZqZlG2slIiFyZiQPKFEgyqqstw/edit)  | 2024-11-14 | @dnsmichi |
+| Title | Area | Focus | Resources | Updated | DRI |
+|-------|------|-------|-----------|---------|-----|
+| Efficient DevSecOps workflows with a little help from My AI Agents | Agentic AI, GitLab Duo Agent Platform | Use cases and problem solving, live demos and AMA | GitLab DACH Roadshow 2025 [recording](https://www.youtube.com/watch?v=amJQkKhe5ys), slides: [public](https://dnsmichi.click/efficient-devsecops-ai-agents-gitlab-dach-roadshow-2025), [internal](https://docs.google.com/presentation/d/1YMOQf-5hNzCyfUS2w6yvvDlfu_FqmYebkyxmeFWTyOU/edit), Demo: [Tanuki IoT Platform](https://gitlab.com/gitlab-da/use-cases/ai/gitlab-duo-agent-platform/demo-environments/tanuki-iot-platform) | 2025-12-04 | @dnsmichi |
+| Breaking and Entering (Open Source): AI for Swift Contribution | Contribute and co-create with AI | Learned best practices with AI, highlight contributors.gitlab.com | Bitkom Forum Open Source 2025 slides: [public](https://dnsmichi.click/oss-contributions-ai-bitkom-forum-open-source-2025), [internal](https://docs.google.com/presentation/d/1gqxkzoUiTlajYeI4gwWXGdV8fxC8jQwS3oOeKqQxnxg/edit) | 2025-09-18 | @dnsmichi |
+| Evolving the Edge: AI, CI, and Hardware-in-the-Loop for Embedded | Agentic AI, CI, Embedded | Research with  GitLab CI/CD Runners, LLMs and Agentic AI with MCP on embedded hardware | Container Days 2025 [recording](https://www.youtube.com/watch?v=1DGolO9bEfo), slides: [public](https://dnsmichi.click/evolving-edge-ai-ci-hil-embedded-container-days-2025), [internal](https://docs.google.com/presentation/d/1tcsvvgjCAt4lXc_9vhiTg93Rhgn_K-1DYU5tYsKjmEQ/edit) | 2025-09-10 | @dnsmichi |
+| Learning AI 101: Practical Foundations for Developers | Agentic AI | Learning LLMs, RAG, Tools, Agents, MCP use cases and practical prompts, etc. | Open Source @ Siemens 2025 [recording](https://www.youtube.com/watch?v=6NxSJmpjxfo), slides: [public](https://dnsmichi.click/learning-ai-101-os-siemens-2025), [internal](https://docs.google.com/presentation/d/1PUCUrVzKnzc25md8gbh1jYznz-dUFfQcENvbR9xUJ7k/edit) | 2025-06-03 | @dnsmichi |
+
+Archive:
+
+| Title | Area | Focus | Resources | Updated | DRI |
+|-------|------|-------|-----------|---------|-----|
+| Efficient DevSecOps workflows with a little help from AI | AI, GitLab Duo | Product use cases with Duo | DACH Roadshow 2024 slides: [public](https://go.gitlab.com/JRFMG4), [internal](https://docs.google.com/presentation/d/1Pm8yT46jpcc3kY0PLZqZlG2slIiFyZiQPKFEgyqqstw/edit)  | 2024-11-14 | @dnsmichi |
 
 ### Workshops
 
@@ -210,10 +230,17 @@ For your screen recording:
 1. Tools: We recommend Quicktime, [OBS](#recording-with-obs) or [Screen Studio](#recording-with-screen-studio).
    - Post-editing: Adobe Premiere Pro (video cuts, audio gain boost, etc)
    - Ask @johncoghlan for tool access and create [Access Requests](/handbook/security/corporate/end-user-services/access-requests/).
-1. Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
-   - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
-   - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
-   - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
+1. Video settings to follow:
+   - Aspect Ratio / Resolution: Set window size to an aspect ratio of 16x9.
+       - Common resolution is 1920×1080 (16:9 aspect ratio) or 2880×1750 for screen recordings.
+       - If recording for social, consider square (1:1) for multi-platform compatibility or vertical (9:16).
+       - If you're connected to a 4K monitor, it may be easier to capture from your laptop.
+   - If using Screen Studio for videos that will be used in videos edited by the Brand team, please follow this guidance:
+       - Remove all Zooms in Screen Studio, the brand team will add Zooms as needed.
+       - Set rounded corners and padding to 0% to maximize screen size.
+       - Turn on `Always use pointer cursor`.
+       - Set cursor size to 1.2x, use the left-most `Cursor style` option.
+       - Export as follows: Format - MP4, Resolution - 1080p, and Compression - Web.
 
 Demo environments setup:
 

@@ -1,6 +1,6 @@
 ---
 owning-stage: "~devops::data stores"
-title: 'Cells ADR 007: Cells 1.0 for internal customers only'
+title: 'Cells ADR 007: Cells 1.0 for internal customers only (Obsolete)'
 toc_hide: true
 ---
 

@@ -5,7 +5,7 @@ description: "We have refactored our tech stack into `Identity Kingdoms` (analog
 
 ## Business Kingdom
 
-The [GitLab Tech Stack](/handbook/business-technology/tech-stack-applications/) has a comprehensive list of all of the SaaS applications and vendors that we use. The Business Technology and IT team under the Finance division provide IT governance and procurement management for our [cross-department system owners](/handbook/business-technology/#cross-department-system-owners).
+The [GitLab Tech Stack](/handbook/business-technology/tech-stack-applications/) has a comprehensive list of all of the SaaS applications and vendors that we use. The Business Technology and IT team under the Finance division provide IT governance and procurement management for our [cross-department system owners](/handbook/security/corporate/systems/).
 
 The primary focus for the IT team is on federating most applications with Okta SSO, with a focus on applications used across the organization, and any applications under SOX compliance or related to Finance, Legal, People, and Sales functions.
 

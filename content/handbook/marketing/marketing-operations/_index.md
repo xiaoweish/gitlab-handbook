@@ -29,6 +29,8 @@ Marketing Operations supports the marketing organization to streamline processes
 | [Salina Tran](https://gitlab.com/stran5) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/) |
 | [Jameson Burton](https://gitlab.com/jburton) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Evan Mathis](https://gitlab.com/emathis) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
+| [Abhilash Mohanty](https://gitlab.com/abhilash_mohanty) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
+| [Nish Sharma](https://gitlab.com/nishusha) | [Senior Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#senior-marketing-operations-manager/)  |
 | [Bryce Weatherford](https://gitlab.com/bweatherford) | [Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#marketing-operations-manager-intermediate) |
 | [Esmira Khalilova](https://gitlab.com/ekhalilova) | [Associate Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#associate-marketing-operations-manager) |
 
@@ -92,16 +94,17 @@ If an emergency communication needs to be send out, Marketing Ops will need to a
 
 ### Issue Boards
 
-1. [Asana team Board](https://app.asana.com/0/1208702011967252/1208702155234648) - General and Ad-hoc requests
-2. [Asana team portfolio](https://app.asana.com/0/portfolio/1208916940053448/1208917081724360) - adhoc and projects
+1. [Asana team Board](https://app.asana.com/0/1208702011967252/1208702155234648) - General and Ad-hoc requests (soon to be deprecated)
+2. [Asana team portfolio](https://app.asana.com/0/portfolio/1208916940053448/1208917081724360) - adhoc and projects (soon to be deprecated)
 3. [MktgOps Team (issues by team member)](https://gitlab.com/groups/gitlab-com/-/boards/2629685)
+4. [MktgOps Open Milestone Issues](https://gitlab.com/groups/gitlab-com/-/boards/2629685?milestone_title=Started)
+5. [MktgOps Open Issues w/ Sales Systems](https://gitlab.com/groups/gitlab-com/-/boards/2626681)
 
 ### Issues
 
 The MktgOps team works from issues and issue boards. If you are needing our assistance, please do one of the following:
 
-1. If you are on the Marketing Team, please create a request utilizing this [request form](https://form.asana.com/?k=1i4lL5h0RLzfTqNWBTH84Q&d=306855239930259).
-2. If you do not have Asana access, [open an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) and use the `~MktgOps::00: Triage` label.
+Please create a request, by [opening an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) and use the `~MktgOps::00: Triage` label.
 
 Please do not re-open issues that have been closed in a previous milestone.
 
@@ -124,7 +127,7 @@ Categories
 
 - `MktgOps - FYI`: Issue is not directly related to operations, no action items for MktgOps but need to be aware of the issue
 - `MktgOps - List Import`: Used for list imports of any kind - event or general/ad hoc (do not also use To Be Triaged scoped label)
-- `Marketo`, `Bizible`, `6sensee`, `Qualified`, `LinkedIn Sales Navigator`, `PathFactory`, `ZoomInfo`, `Goldcast`, `Groove`: used to highlight one of our tech stack tools
+- `Marketo`, `Bizible`, `6sense`, `Qualified`, `LinkedIn Sales Navigator`, `PathFactory`, `ZoomInfo`, `Goldcast`, `Outreach-io`, `Iterable`: used to highlight one of our tech stack tools
 - `MktgOps - bug`: A bug issue to be addressed or identified by MktgOps
 - `MktgOps - changelog`: Used to track issues or epics that would need to be logged in the marketing changelog to track major changes across marketing
 - `SMOps/Systems - Changelog`: Used to track changelog issues that will impact Sales Operations or Systems
@@ -143,7 +146,7 @@ Proccess Steps with Sales Systems
 - `MktgOpsPrio::00: Requested`: New issues
 - `MktgOpsPrio::01: In Approved`: Issues that have received business process owner approval
 - `MktgOpsPrio::02: In Queue - Mops`: Issues that are ready for prioritization with Sales Systems
-- `MktgOpsPrio::03: In Queue - Systems`: Discussed in prioritization and added to a temporary milestone
+- `MktgOpsPrio::03: In Queue - Systems`: Being scoped and discussed with Systems team, but not yet assigned a milestone
 - `MtkgOpsPrio::04: Actioned`: Issue is in current or future milestone, not yet ready for UAT
 - `MktgOpsPrio::05: Business Owner UAT`: Issue is in UAT by the business owner, Systems cannot move forward without signoff
 - `MtkgOpsPrio::06: Pending Release`: Issue fully tested and approved in staging. Awaiting deploy by systems team
@@ -161,13 +164,12 @@ Systems Related Labels
 
 Business Impact Labels: What business impact or subject area is driving these changes
 
-- `MktgImpact - Partner Lead Lifecycle` - Impacts to Vartopia and Partner Lead Lifecycle. Such as the Lead Module, Campaign Module and ROI for channel events and lead tracking.
+- `MktgImpact - Partner Lead Lifecycle` - Impacts to Impartner and Partner Lead Lifecycle. Such as the Partner lead, Partner campaign and ROI for channel events and lead tracking.
 - `MktgImpact - Sales Enablement` - Marketing initiatives that will help Sales productivity and efficiency
 - `MktgImpact - Sales Dev Productivity` - Improves productivity of Sales Dev team, such as SLAs, and visibility
 - `MktgImpact - Product Launches` - Issues revolving around a prodct launch or release
 - `MktgImpact - Team Productivity and Efficiency` - General marketing team productivity improvements
 - `MktgImpact - Analytics and Data Quality` - Data updates or analytics needs
-- `MktgImpact - TBD` - New labels will be created for large-cross function projects, like FY25
 
 Type Labels: What type of SFDC work is required
 
@@ -199,10 +201,10 @@ Stage
 
 - `MktgOps::00: Triage`: General label for any issue that needs MktgOps attention, request for work and/or involvement
 - `MktgOps::01: Needs More Information`: Issues awaiting for information from the requester, needs more clarity in requirements, no milestone, and not assigned to MktgOps team member yet
-- `MktgOps::02: Ready for Assignment`: Issues that are acknowledged (in review), gathering requirements, no milestone, and not assigned to MktgOps team membe
-- `MktgOps::03: Assigned`: Issues that are ready to move forward, slotted to a milestone (not current), and assigned to MktgOps team member's queue
+- `MktgOps::02: Ready for Assignment`: Issues that are acknowledged (in review), gathering requirements, no milestone, and not assigned to MktgOps team member
+- `MktgOps::03: Assigned`: Issues that are ready to move forward, slotted to a milestone, and assigned to MktgOps team member
 - `MktgOps::04: In Progress`: Issues that are in the current milestone, assigned to MktgOps team member, and are actively being worked
-- `MktgOps::05: Business Owner Review`: Issues in current milestone that are near the finish line, needs to be reviewed and demoed to the business owner(s) to sign-off
+- `MktgOps::05: Business Owner Review`: Issues in current milestone that needs to be reviewed by the business owner(s) to sign-off
 - `MktgOps::06: Ready to Deploy`: Issues in current milestones, sign-off(s) given by business owner, ready to be deployed by MktgOps team member
 - `MktgOps::07: Blocked`: Issue is blocked and no other actions can be taken by MktgOps. Waiting for someone else/another team to complete an action item before being able to proceed. May also be blocked due to external party such as a vendor to complete an action before closing.
 - `MktgOps::08: Completed`: MktgOps has completed their task on this issue although the issue may not be closed.
@@ -232,38 +234,6 @@ A milestone cannot be closed nor marked complete until the milestone's accompany
 Periodically Marketing Operations and other teams through the marketing org make significant changes to our system and processes that affect overall tools, data and reporting or uncovers significant changes that affected reporting. As such we have a shared [changelog](https://docs.google.com/spreadsheets/d/1FHiKhQukMVfwKsBJDzyrsuzuw2bv97xQFhegvFXTeNQ/edit#gid=0). The MktgOps and Marketing Analytics teams update this document as needed as changes are made. If you are working on an issue or epic that will have a significant impact across marketing, add the label `MktgOps - changelog` so marketing operations can track changes across GitLab.
 
 ## <i class="far fa-handshake" id="biz-tech-icons"></i> Teams We Work Closely With
-
-### Working with Channel Partner Marketing
-
-#### Channel Partner Marketing Expectation
-
-- To open [issues](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) for any new request using the problem statement.
-- Channel Partner Team to respond to mktgops queries on the issue
-- To provide full problem statement on the issue with as much context as possible.
-- Optional - suggested solution for this issue.
-
-#### Marketing Ops Expectation
-
-- To use [labels](/handbook/marketing/marketing-operations/#labeling) to denote where the issue is
-- To use [Milestones](/handbook/marketing/marketing-operations/#milestones) to denote when the work will be done
-- To provide solution options for the problem statement with clear outline of timeline/ potential blockers.
-- To verify possibility of the suggested solution (if there is one).
-
-#### Bi-weekly Meeting
-
- New issues will be prioritized within the bi-weekly meeting where Salina can understand if/what work should be deprioritised to complete the new work.
-
-Salina to
-
-- Add [Priority label](/handbook/marketing/marketing-operations/#labeling)
-- Add [Stage Label](/handbook/marketing/marketing-operations/#labeling)
-- Add milestone to the issue of when she thinks the work will be started
-
-If no new issues- can either discuss issues or skip a week.
-
-#### Milestone MRs
-
-The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
 
 ### Working with Sales Systems for SFDC Updates
 
@@ -311,6 +281,10 @@ Workato is a low-code/no-code tool used to for automations and integrations acro
 **Helpful links**
 
 - [How Integrations Team works](/handbook/business-technology/enterprise-applications/integrations/)
+
+### Milestone MRs
+
+The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
 
 ## Stakeholder Mapping
 
@@ -373,20 +347,20 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Cognism](/handbook/marketing/marketing-operations/cognism/)
 - [Iterable](/handbook/marketing/marketing-operations/iterable/)
 - [Marketo](/handbook/marketing/marketing-operations/marketo)
-- [Groove](/handbook/marketing/marketing-operations/groove)
+- [Outreach](/handbook/marketing/marketing-operations/outreach/)
 - [Goldcast](/handbook/marketing/marketing-operations/goldcast/)
 - [PathFactory](/handbook/marketing/marketing-operations/pathfactory/)
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
 - [Traction](/handbook/marketing/marketing-operations/traction-lead-complete)
 - [ZoomInfo](/handbook/marketing/marketing-operations/zoominfo/)
-- [Vartopia - Lead Sharing Module](/handbook/marketing/marketing-operations/vartopia/)
+- [Impartner - MDF and Lead Sharing](/handbook/marketing/marketing-operations/impartner/)
 
 #### Operational Technology - Tier 2
 
 - [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
 - [Hightouch](/handbook/marketing/marketing-operations/hightouch/)
 - [LinkedIn Sales Navigator](/handbook/sales/training/social-selling/)
-- [OneTrust](/handbook/marketing/digital-experience/onetrust/) (DEX)
+- [OneTrust](/handbook/marketing/digital-experience/onetrust/)
 - [RingLead](/handbook/marketing/marketing-operations/ringlead/)
 - Integrate DAP (Digital Strategy - Campaigns)
 - [Mutiny](/handbook/marketing/marketing-operations/mutiny)
@@ -396,8 +370,9 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 - [Litmus](/handbook/marketing/marketing-operations/litmus)
 - [Brilliant Gifts](/handbook/marketing/marketing-operations/brilliant/)
-- Google Analytics (Search Discovery/Further) (DEX)
+- Google Analytics (Search Discovery/Further)
 - [Terminus Email Experiences](/handbook/marketing/marketing-operations/terminus-email-experiences)
+- [BeeFree](/handbook/marketing/marketing-operations/beefree/)
 
 #### Functional Technology - Tier 4
 
@@ -408,18 +383,16 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - ContentKing
 - Frame.io (Brand)
 - Figma (UX)
-- [Launch Darkly](/handbook/marketing/digital-experience/engineering/engineering-ab-tests/)
+- [Optimizely](/handbook/marketing/digital-experience/optimizely/)
 - [MeetUp](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- Quantum Metric (DEX)
 - [SEMRush](/handbook/marketing/inbound-marketing/search-marketing/seo-strategy/) (Search Marketing)
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
 - [Zendesk Community](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- [Typeform](/handbook/marketing/marketing-operations/typeform/)
 
 ### Requesting access to an existing tool
 
-Most of our tools have been migrated to Lumos for provisioning, so follow that procedure first. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook. 
+Most of our tools have been migrated to Lumos for provisioning. If you cannot find the tool in Lumos, [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/access-requests/) as outlined in the business operations handbook.
 
 If you are working with a contractor or consultant that requires access to a tool in our stack, [please follow the professional services access request process](/handbook/finance/procurement/) as outlined in the procurement handbook.
 
@@ -448,7 +421,7 @@ Click to see dropdown list of available status page URLs.
 - [Litmus](https://status.litmus.com/)
 - [OneTrust](https://status.onetrust.com/)
 - [Hightouch](https://status.hightouch.io/)
-- [Groove](https://status.groovehq.com/)
+- [Outreach](https://status.outreach.io/)
 - [Goldcast](https://status.goldcast.io/)
 
 </details>
@@ -547,77 +520,9 @@ Marketing Ops is responsible for maintaining the email marketing database. Go to
 
 `Initial Source` is the first "known" touch attribution or when a website visitor becomes a known name in our database, once set it should never be changed or overwritten. For this reason Salesforce is set up so that you are unable to update the `Initial Source` field. If merging records, keep the `Initial Source` that is oldest (or set first). `Initial Source` in Marketo is named `Person Source`, and should only update when empty.
 
-The values listed below are the only values currently supported. If you attempt to upload or import leads or contacts into Salesforce without one of these initial sources you will encounter a validation rule error.
+[This sheet is the SSOT for Initial Source](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?usp=sharing). If you attempt to upload or import leads or contacts into Salesforce without one of these initial sources you will encounter a validation rule error.
 
-If you want to add a new Initial Source, please ask someone in Mops to [Add to this sheet](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?gid=2063842207#gid=2063842207). When a new initial source and bucket are added, they will automatically flow through to our reporting.
-
-Status in the table below means:
-
-- Active = can be selected from picklist
-- Inactive = cannot be selected from picklist, but a record may exist with this source
-
-| Source | Source Bucket | Definition and/or transition plan | Status* |
-| ------ | ------------- | --------------------------------- | ------- |
-| CE Download | core | Downloaded CE version of GitLab | Active |
-| CE Usage Ping | core | Created from CE Usage Ping data | Active |
-| CORE Check-Up | core | Created from In-App Contact us (Handraise PQL/In-App Health Check) | Active |
-| Demo | inbound | Filled out form to watch demo of GitLab | Active |
-| Education | inbound | Filled out form applying to the Educational license program | Active |
-| Email Request | inbound | Used when an email was received through an alias (_will be deprecated_) | Active |
-| Email Subscription | inbound | Subscribed to our opt-in list either in preference center or various email capture field on GitLab website | Active |
-| Gated Content - General | inbound | Download an asset that does not fit into the other Gated Content categories | Active |
-| Gated Content - eBook | inbound | Download a digital asset categorized as an eBook | Active |
-| Gated Content - Report | inbound | Download a gated report | Active |
-| Gated Content - Video | inbound | Watch a gated video asset | Active |
-| Gated Content - Whitepaper | inbound | Download a white paper | Active |
-| GitLab.com | inbound | Registered for GitLab.com account | Active |
-| Newsletter | inbound |  | Active |
-| OSS | inbound | Open Source Project records related to the OSS offer for free licensing | Active |
-| Request - Contact | inbound | Filled out contact request form on GitLab website | Active |
-| Request - Professional Services | inbound | Any type of request that comes in requesting to engage with our Professional Services team | Active |
-| Security Newsletter | inbound | Signed up for security alerts | Active |
-| Trial - Enterprise | trial | In-product or web request for self-managed Enterprise license | Active |
-| Trial - GitLab.com | trial | In-product SaaS trial request | Active |
-| Web | inbound |  | Active |
-| Qualified | inbound |  | Active |
-| Request - Community | inbound |  | Active |
-| Request - Public Sector | inbound |  | Active |
-| Other | Other |  | Active |
-| 6Sense | outbound | Acquired from the 6Sense database | Active |
-| AE Generated | outbound | Sourced by an Account Executive through networking or professional groups | Active |
-| LinkedIn | outbound |  | Active |
-| Prospecting | outbound |  | Active |
-| Prospecting - General | outbound |  | Active |
-| SDR Generated | outbound | Sourced by an SDR through networking or professional groups | Active |
-| Zoominfo | outbound | Sourced by SDR/BDR/AE/SAE/ASM | Active |
-| Cognism | outbound | Sourced by SDR/BDR | Active |
-| Conference | paid demand gen | Stopped by our booth or received through event sponsorship | Active |
-| Owned Event | paid demand gen | Events that are created, owned, run by GitLab | Active |
-| Virtual Sponsorship | paid demand gen |  | Active |
-| Purchased List | purchased list |  | Active |
-| Employee Referral | referral |  | Active |
-| Partner Qualified Lead | referral| GitLab partner sourced, previously `partner` or `Channel Qualified Lead`| Active|
-| Web Chat | inbound | Engaged with us through website chat bot | Active|
-| Word of Mouth | referral |  | Active |
-| Existing Client | referral |  | Active |
-| External Referral | referral |  | Active |
-| Webcast | virtual event | Register for any online webcast (not incl `Demo`) | Active |
-| Workshop| virtual event |   | Active|
-| Web Direct | web direct | Created when purchase is made direct through the portal (check for duplicates & merge record if found) | Active |
-| Investor | outbound | Sourced by our investors (i.e. - GV, Khosla, ICONIQ). The `Investor` value is coupled with the `Investor Name` custom field | Active |
-| GitLab DataMart|core| Created by the GitLab Marketing Database data pump. Contains leads from various internal sources|Active|
-| GitLab Subscription Portal|Signed up for customers portal account, but did not upgrade| |Active|
-| Free Registration|core| Sign up via Free User registration|Active|
-| Paid Social|inbound|Sourced from Paid Social Campaigns|Active|
-| Vendor Arranged Meetings|paid demand gen| Registered or attended a vendor arranged meeting|Active|
-| Trust Center | inbound | Requested access to the GitLab [Trust Center](/handbook/security/security-assurance/field-security/trust_center_guide/) | Active |
-| JiffleNow | outbound | Created by JiffleNow integration | Active |
-
-| Source | Source Bucket | Definition and/or transition plan | Status* |
-| ------ | ------------- | --------------------------------- | ------- |
-| Startup Application | inbound |  | Inactive |
-| Consultancy Request | inbound |  | Inactive |
-| Promotion | paid demand gen |  | Inactive |
+If you want to add a new Initial Source, please ask someone in Mops to [Add to this sheet](https://docs.google.com/spreadsheets/d/1s0n1vrcROrG7qjJ55hz3qs5UyOLvSO-ljEx4IT5ENf4/edit?gid=2063842207#gid=2063842207). When a new initial source and bucket are added, they will automatically flow through to our reporting. A sales systems issue is also required to add to SFDC before it can be used.
 
 ## Lead and Contact Statuses
 

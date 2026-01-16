@@ -13,7 +13,7 @@ See [the exhaustive list of projects](#projects) the group maintains.
 
 - Slack channel: [#g_ast-composition-analysis](https://gitlab.slack.com/archives/CKWHYU7U2)
 - Slack alias: @secure_composition_analysis_dev
-- Google groups: composition-analysis-dev@gitlab.com
+- Google groups: <composition-analysis-dev@gitlab.com>
 
 ## How we work
 
@@ -220,7 +220,7 @@ You can search for `SLA::Breached` issues in the issue tracker using the followi
 #### Gemnasium vulnerabilities
 
 Since the new Dependency Scanner analyzer is FedRAMP supported, Gemnasium is no longer FedRAMP supported. Therefore, treat all Gemnasium vulnerabilities as `non-FedRAMP findings` when following SLA exception processes.
-Refer to the [SLA exceptions handbook page](../../../../../security/product-security/vulnerability-management/sla-exceptions.md) for process details.
+Refer to the [SLA exceptions handbook page](/handbook/security/product-security/vulnerability-management/sla-exceptions.md) for process details.
 
 #### Triaging vulnerabilities
 
@@ -313,7 +313,7 @@ You can leverage quick actions to add the necessary labels.
 /label ~"Category:Container Scanning"
 ```
 
-It's important to add the `~security` and `~"bug::vulnerability"` labels as described above, because the [`AppSec Escalation Engine`](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator/-/blob/3a7e8a4baed7b7e54039558f4f76328046543a0c/README.md#L3) will automatically pick up any issues with these labels and add additional labels `~security-sp-label-missing` and `~security-triage-appsec` as well as mention the issue in the `#sec-appsec` Slack channel. At this point, the [Stable Counterpart](/handbook/engineering/development/sec/secure/#stable-counterparts) or [Application Security team](/handbook/security/product-security/application-security/) triage person will pick up the issue and assign a severity as part of the appsec triage rotation.
+It's important to add the `~security` and `~"bug::vulnerability"` labels as described above, because the [`AppSec Escalation Engine`](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator/-/blob/3a7e8a4baed7b7e54039558f4f76328046543a0c/README.md#L3) will automatically pick up any issues with these labels and add additional labels `~security-sp-label-missing` and `~security-triage-appsec` as well as mention the issue in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/). At this point, the [Stable Counterpart](/handbook/engineering/development/sec/secure/#stable-counterparts) or [Application Security team](/handbook/security/product-security/application-security/) triage person will pick up the issue and assign a severity as part of the appsec triage rotation.
 
 Once the issue is created, please add it to [the vulnerability's linked items](https://docs.gitlab.com/ee/user/application_security/vulnerabilities/#link-a-vulnerability-to-existing-issues) for ease of tracking.
 
@@ -412,6 +412,7 @@ Additional notes:
 
 - [container-scanning analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/container-scanning/)
 - [rhsa2ovaloracle](https://gitlab.com/gitlab-org/security-products/rhsa2ovaloracle): generates Oracle advisories used by the analyzer.
+- [multiple-container-scanner](https://gitlab.com/gitlab-org/security-products/analyzers/multiple-container-scanner)
 
 ### License-db
 
@@ -433,6 +434,11 @@ Additional notes:
   - Needed for [Operational Container Scanning](https://docs.gitlab.com/ee/user/clusters/agent/vulnerabilities.html) feature.
 
 The OCS module is part of the [`gitlab-agent`](https://gitlab.com/gitlab-org/cluster-integration/gitlab-agent) project which is maintained by the `Environments` group. The `Composition Analysis` group is responsible for maintaining only the OCS module.
+
+### Dependency Management
+
+- [orchestrator](https://gitlab.com/gitlab-org/security-products/dependency-management/orchestrator)
+- [updater](https://gitlab.com/gitlab-org/security-products/dependency-management/updater)
 
 ### Semver dialects gem
 
@@ -462,7 +468,7 @@ The vulnerabilities reported on the currently used version of the scanner are au
 
 #### Setting up a mirror
 
-1. create a new project in https://gitlab.com/gitlab-org/security-products/dependencies (blank project).
+1. create a new project in <https://gitlab.com/gitlab-org/security-products/dependencies> (blank project).
 2. set up the project repository as [a pull mirror](https://docs.gitlab.com/ee/user/project/repository/mirror/#pulling-from-a-remote-repository) of the upstream repository.
 3. find the git tag that matches the version currently used by our analyzer (usually represented by the `SCANNER_VERSION` variable in the analyzer's `Dockerfile`). Use exact commit if there is no git tag for the corresponding release we use.
 4. create a branch from that ref following naming convention `VERSION-security-checks` where `VERSION` is the version of the upstream scanner we currently use (e.g. `v6.12.0`).
@@ -497,10 +503,20 @@ Before releasing an analyzer with a newer version of its upstream scanner, we mu
 
 Before releasing an analyzer with a newer version of its upstream scanner, we must ensure its license has not changed or is still compatible with [our policy](/handbook/engineering/open-source/#acceptable-licenses).
 
+## FIPS runners
+
+To test FIPS images, we host our own runner instances.
+You can find these by filtering the [VM instances](https://console.cloud.google.com/compute/overview?invt=Ab6F3g&project=group-secure-a89fe7).
+for `sca-fips-runner-`. If you need to provision a new runner, use the
+[provisioning script](https://gitlab.com/gitlab-org/security-products/analyzers/gemnasium/-/blob/6f1125442490f931a61d30f2e24bb31e473a3927/scripts/create_fips_runner.sh)
+and follow the included directions.
+
 ## Monitoring
 
 - [Stage Group dashboard on Grafana](https://dashboards.gitlab.net/d/stage-groups-composition_analysis/stage-groups-group-dashboard-secure-composition-analysis?orgId=1)
 - [Continuous Vulnerability Scanning (background processing on the gitlab.com rails platform)](https://log.gprd.gitlab.net/app/r/s/OBQOB)
+- [Dependency Scanning SBOM scan API](https://log.gprd.gitlab.net/app/r/s/fhYY5)
+- [Dependency Scanning analyzers metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/3648287/views)
 
 ## Runbooks
 
@@ -508,7 +524,7 @@ See our [Composition Analysis Runbooks](runbooks/) page.
 
 ## Slack alerts
 
-The following table presents the various Gitlab projects that can generate slack alerts.
+The following table presents the various GitLab projects that can generate slack alerts.
 Please notice that this doesn't include alerts generated by Sentry.
 If you change the name of any of the Slack channels, please update the integrations in the projects,
 so that the alerts continue to function.

@@ -29,8 +29,8 @@ When these situations occur, the general process for them should go as follows:
 1. The requester asks for an exception deployment
 1. `@dtragjasi` and/or `@jcolyer` will make a comment detailing what the impacts of the exception deployment will be.
    - This is done by reviewing what has been merged and is "queued for deployment" in the various areas the topic entails.
-1. The Sr. Support Engineering Manager - Operations will review the request and impacts to make a decision on the feasibility and acceptance of the request. He will present the consequences, impact, etc. to the requester.
-1. If the requester agrees with the Sr. Support Engineering Manager - Operations statement, they will confirm they still wish to proceed.
+1. A manager of Customer Support Operations will review the request and impacts to make a decision on the feasibility and acceptance of the request. They will present the consequences, impact, etc. to the requester.
+1. If the requester agrees with the manager of Customer Support Operations statement, they will confirm they still wish to proceed.
 
 Should all parties approve the request, we will then perform an exception deployment. The exact means of doing so can vary, so please refer to the specific workflow for the item(s) in question.
 

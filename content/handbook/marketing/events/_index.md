@@ -700,7 +700,7 @@ If you need support, use the #mktgops slack channel.
 
 All information on swag can be found in the [swag process handbook](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/). For event-related swag and tracking purposes, we utilize the tags `swag_corporate` and `swag_community`.
 
-For all details regarding Field Marketing Swag and Event Assets, please visit the Field Marketing page [here](/handbook/marketing/field-marketing/#field-marketing-swag).
+For all details regarding Field Marketing Swag and Event Assets, please visit the Field Marketing page [here](/handbook/marketing/field-marketing/#regional-marketing-swag).
 
 ## Specifics for Developer Relations
 
@@ -717,37 +717,31 @@ GitLab's Developer Relations team reviews and manages our community events (typi
 
 ### QR Codes for Events (Field Marketing and Corporate Events)
 
-Field Marketing utilizes the [QR Code Generator](https://login.qr-code-generator.com/) so that FMMs can follow the instructions below to print and display QR codes at events for raffles, contact info collection, etc. In AMER, tabletop signs to display the QR codes are available in the [Boundless portal](/handbook/marketing/field-marketing/#boundless-portal) under the `Event Assets` section.
+Field Marketing utilizes the [Hovercode](https://hovercode.com/) so that FMMs can follow the instructions below to print and display QR codes at events for raffles, contact info collection, etc.
 
-Corporate Events utilizes [QR Code Generator](https://www.qr-code-generator.com/) to create specific QR Codes to track how many people are visiting CTA weblinks. We  promote through different pieces of collateral passed out at the booth and signage we have created promoting registration for an on-site ancillary or virtual event. Other use cases such as people scanning to attend onsite virtual activities such as coding challenges or UX surveys.
+Corporate Events utilizes [Hovercode](https://hovercode.com/) to create specific QR Codes to track how many people are visiting CTA weblinks. We  promote through different pieces of collateral passed out at the booth and signage we have created promoting registration for an on-site ancillary or virtual event. Other use cases such as people scanning to attend onsite virtual activities such as coding challenges or UX surveys.
 
 #### Login for the QR Code Generator
 
-[QR Code Generator](https://www.qr-code-generator.com/)
+[Hovercode QR Code Generator](https://www.hovercode.com/)
 
-Both Field Marketing and Corporate Events utilize the same login found in the Marketing 1pass vault under `QR Code Generator - Field Marketing and Corporate Events`.
-
-#### Pausing or Deleting QR Codes After an Event
-
-Due to our current account subscription only allowing 50 active QR codes, please proceed to `Pause` or `Delete` the QR Code when the event has concluded or the QR code is no longer in use. To do this, navigate to the `Active` tab, locate the QR code and click `Details`, select the three dots below the `Download` button, and click `Pause` or `Delete`.
+Both Field Marketing and Corporate Events utilize the same login found in the Marketing 1pass vault under `Hovercode`.
 
 #### Steps to Generating a QR Code
 
-For video instructions, [please see here](https://youtu.be/e4X9Dg_1rmA).
-
 1. Make a copy of the GitLab branded [Google Form](https://docs.google.com/forms/d/1zLqYmfC-yfFQagTri4QIOkExu8Z2IN80s-R7tGJB4E4/edit). *Ensure you are logged into your GitLab Google account in order to access the form.*
 1. Proceed to fill in all required information including:
-    - Event title
-    - Event description (optional)
+     - Event title
+     - Event description (optional)
 1. Proceed to fill in all required information you'd like to collect from participants. If you are using the QR code for lead collecting purposes, please include the following fields (remember to make all fields mandatory):
-    - First Name
-    - Last Name
-    - Email Address
-    - Phone Number (optional)
-    - Title
-    - Company
-    - Country
-    - State/Province for US and Canada only (if you are not located in the US or Canada, please respond with n/a)
+     - First Name
+     - Last Name
+     - Email Address
+     - Phone Number (optional)
+     - Title
+     - Company
+     - Country
+     - State/Province for US and Canada only (if you are not located in the US or Canada, please respond with n/a)
 1. If you are collecting addresses for a swag or raffle send, please make sure to add the following verbiage to your form - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 1. Integrate your Google Form with your planning spreadsheet
     - With an established Planning Spreadsheet for your event (preferred method)
@@ -765,41 +759,21 @@ For video instructions, [please see here](https://youtu.be/e4X9Dg_1rmA).
       - Click `Create`
       - Now the newly created spreadsheet will be linked to your Google form
 1. Create your QR Code and link your Google Form
-    - Navigate to the [QR Code Generator](https://login.qr-code-generator.com/) website and log in using the password found in the Marketing 1Pass
-    - In the upper right-hand corner of the screen select `Create QR Code`
-    - Select your QR Code `Type`
-    - Click `Next` at the bottom of the page
-    - Fill out QR Code Title & Description
-1. Create your QR code with the following design specs:
-    - **Frame:** If adding a frame, enter `#171321` ([Charcoal](https://design.gitlab.com/brand-design/color/#primary-color-palette)) for the frame color.
-      - This color ensures proper contrast (other brand approved colors can be used, but no need to get fancy with gradients or anything)
-    - **QR code:** Select `More Options`.
-      - `Code color:` Enter `#171321` for the code color and `#FFFFFF` for the background color.
-      - `Shape style:` Select the dotted code (third selection from left).
-      - `Edges:` Select the option with two curved corners (fourth selection from the left on the top row). Adjust the outer and inner color to `#171321`.
-    - **Logo:** Select the solid Charcoal tanuki. This tanuki has a transparent background and should be the only logo placed for the center of the QR code.
-    - **NOTE:** Keep the design/shape of the QR code within the brand aesthetic (no odd or unorganized shapes).
+    - Navigate to the [QR Code Generator (HoverCode)](https://hovercode.com/) website and log in using the password found in the Marketing 1Password Vault
+    - Insert URL in the `Link` or upload file in the `PDF` destination
+1. Create your QR code
+    - There is an existing GitLab branded template in Hovercode that is ready to use. It has the following design specs:
+    - **Logo:** A single color tanuki is featured in the center with `Logo round` option selected.
+    - **Color:** `Pattern color` and `Eye color` both use our Charcoal color, `#171321`. The background color is set to White, `#FFFFFF`, for optimal contrast.
+    - **Pattern:** The 4th option with the thick dots is selected.
+    - **Eye style:** The 3rd option with the dynamic corner is selected.
     - **NOTE:** When placing the QR code into your collateral, the [design team](/handbook/marketing/brand-and-product-marketing/design/) advises that it should be no smaller than 1" x 1" for efficient scanning.
-    - ![QR code styling](/images/marketing/events/qr-code-handbook.jpg)
-1. Add in URL link to CTA. Example CTAs listed below:
-
-    ```text
-        1. Survey Links
-
-        2. Gated Collateral Piece
-
-        3. GitLab landing pages
-
-        4. Video
-
-        5. Code Challenge landing page
-
-        6. Eventbrite Registration Page for ancillary event
-   ```
-
-1. Generate and save as a PDF, jpg, or ai file
-1. Test QR Code personally and send to at least 1 teammate to confirm the QR Code is live and analytics are being collected in the QR Code Generator portal.
-1. Due to our current account subscription only allowing 50 active QR Codes, please proceed to Pause or Delete the QR Code when the event has concluded or the QR code is no longer in use. To do this, navigate to the Active tab, locate the QR Code and click Details, select the three dots below the Download button, and click Pause or Delete.
+1. Use Tag & Organize Section to add Display Names and Tags to keep organized.
+    - Use Display Name to be able to easily search QR codes
+    - You can also add UTMs to track QR code usage through our reporting (see [UTM Generator]/handbook/marketing/utm-strategy/#how-to-create-utms))
+1. Generate and Download QR code
+1. Test QR Code personally and send to at least 1 teammate to confirm the QR Code is live and analytics are being collected in the Hovercode Dashboard.
+1. To delete the QR Code when the event has concluded or the QR code is no longer in use, navigate to the QR code and click `edit`. Scroll to the bottom and select the `Delete this QR code` text and confirm deletion.
 
 ### AMER Field Marketing Badge and Event Check-In Process
 

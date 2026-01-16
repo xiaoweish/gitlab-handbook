@@ -21,7 +21,11 @@ For more information on the team size and team members, see [Meet Our Team](/han
 
 ## Contact Us
 
-To contact the entire team in a GitLab issue or MR, use `@gl-docsteam`.
+You can contact us through the various Slack channels or the dedicated GitLab
+group aliases. `@gl-docsteam` is a large group. For MR reviews, check the docs page metadata
+and assign or at mention the [designated Technical Writer](#assignments-to-devops-stages-and-groups) directly.
+
+### Slack channels
 
 The team manages general documentation-related and team-specific Slack channels:
 
@@ -32,6 +36,19 @@ The team manages general documentation-related and team-specific Slack channels:
 - `#docs-site-changes-hugo`: Automated messages from the [`docs-gitlab-com`](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project.
 - `#tw-team`: Technical Writing team chat.
 - `#tw-social`: Technical Writing team social chat.
+
+### GitLab group aliases
+
+Some team members are part of specific groups. To contact all the members of
+those groups in a GitLab issue or MR, use the following aliases:
+
+| Alias                                                          | GitLab group                                                                                                                                                                                            | Description |
+|:---------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+| `@gl-docsteam`                                                 | [gl-docsteam](https://gitlab.com/groups/gl-docsteam/-/group_members)                                                                                                                                    | Entire Technical Writing team (leadership, writers, engineers) |
+| `@gitlab-org/tw-leadership`                                    | [gitlab-org/tw-leadership](https://gitlab.com/groups/gitlab-org/tw-leadership/-/group_members?with_inherited_permissions=exclude)                                                                       | Leadership (Managers, Staff technical writers, Staff engineers) |
+| `@gitlab-org/technical-writing/tw-docops`                      | [gitlab-org/technical-writing/tw-docops](https://gitlab.com/groups/gitlab-org/technical-writing/tw-docops/-/group_members?with_inherited_permissions=exclude)                                           | [DocOps](#docops-group) |
+| `@gitlab-org/technical-writing/tw-eng`                      | [gitlab-org/technical-writing/tw-eng](https://gitlab.com/groups/gitlab-org/technical-writing/tw-eng/-/group_members?with_inherited_permissions=exclude)                                           | Engineers |
+| `@gitlab-org/maintainers/gitlab-development-kit/documentation` | [gitlab-org/maintainers/gitlab-development-kit/documentation](https://gitlab.com/groups/gitlab-org/maintainers/gitlab-development-kit/documentation/-/group_members?with_inherited_permissions=exclude) | Technical Writers who review [GDK](https://gitlab.com/gitlab-org/gitlab-development-kit) documentation |
 
 ## Learn GitLab tech writing fundamentals
 
@@ -118,24 +135,16 @@ Use the following searches to track completed style-related issues:
 - [GitLab project style MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=tw-style)
 - [Technical Writing project style issues](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=tw-style)
 
-#### Testing
-
-The Technical Writing team develops and maintains toolkits to test GitLab's documentation (and other technical content) for problems. These toolkits include (but aren't limited) to:
-
-- Text content and writing style: markdownlint, Vale
-- Text formatting: markdownlint, yamllint
-- Link validity: Lychee
-- File permissions and naming: `lint-doc.sh`
-
-Any contributor can suggest changes to our linting rules or tooling by creating an issue or merge request with the [`~tw-testing`](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name[]=tw-testing) label, and then assigning the issue or MR to a Technical Writer in the [DocOps group](#docops-group).
-
 #### Translation and internationalization
 
 Everyone can contribute to the translation of GitLab from English into other languages.
-To learn more about translation and internationalization at GitLab, visit the Import and Integrate direction page and Manage stage Category Direction page on [Internationalization](https://about.gitlab.com/direction/foundations/import_and_integrate/internationalization/).
-For a step-by-step guide to translation contributions, read [Translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
+To learn more about translation and internationalization at GitLab, see
+[internationalization](/handbook/marketing/localization/category_internationalization/).
+For a step-by-step guide to translation contributions, see [translating GitLab](https://docs.gitlab.com/development/i18n/translation/).
 
-The [docs.gitlab.com](https://docs.gitlab.com/) site is not included in the community efforts to internationalize GitLab. Discussion on translating documentation into other languages is included in [this issue](https://gitlab.com/gitlab-org/gitlab/-/issues/15471#note_214823504).
+The [docs.gitlab.com](https://docs.gitlab.com/) site is available in English and Japanese.
+To learn more about the localization process, see
+[product documentation localization](/handbook/marketing/localization/tech_docs_localization/).
 
 ## Assignments
 
@@ -182,6 +191,23 @@ When a Technical Writer [is on PTO](#technical-writer-pto), the whole team acts 
 
 <!-- vale handbook.Spelling = NO -->
 
+### Section leads
+
+Technical Writing Managers are assigned to key [sections](/handbook/product/categories/).
+The designated Manager is the go-to person for their assigned sections. They represent technical
+writing in the leadership group, and act as the point of contact for the team.
+
+{{% product/tech-writing-sections %}}
+
+These sections represent:
+
+| Area                      | Assigned Manager |
+|:--------------------------|:--------------------|
+| AI                        | {{< member-by-name "Sarah Watt" >}} |
+| Analytics & Monetization (incl. Growth and Fulfillment)  | {{< member-by-name "Diana Logan" >}} |
+| Core DevOps               | {{< member-by-name "Michael Belton" >}} |
+| Security & Platforms (incl. Dedicated)      | {{< member-by-name "Robert Landry" >}} |
+
 ### Stage leads
 
 {{< alert type="note" >}}
@@ -225,16 +251,36 @@ issue board to track ongoing and planned documentation enhancements and addition
 [DocOps](https://www.writethedocs.org/guide/doc-ops/) is like DevOps, but for documentation. It's an
 approach to help streamline the creation, management, and deployment of documentation.
 
-Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitlab-org/technical-writing/tw-docops), which is responsible for:
+Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitlab-org/technical-writing/tw-docops),
+which is responsible for:
 
-- Maintaining content quality through testing and linting in CI and on your local machine.
-- Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when those engineers are not online. For example,
-helping with Pages configuration, deployments, scheduled pipelines, and review apps.
+- Maintaining content quality through testing and linting in CI/CD pipelines and on your local machine.
+- Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when
+  those engineers are not online. For example, helping with Pages configuration, deployments, scheduled pipelines, and
+  review apps.
 - Updating dependencies for linting tools, and rolling those updates out in upstream documentation projects.
-The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts. 
-DocOps tasks are [prioritized](#prioritization) below feature work and OKR-related work.
+  The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts.
+  DocOps tasks are [prioritized](#prioritization) below feature work and OKR-related work.
+- Monitoring the [TW: DocOps issue board](https://gitlab.com/groups/gitlab-org/-/boards/9427118?label_name%5B%5D=tw-testing).
 
 Participation in the DocOps group is based on team requirements. To express interest in joining, speak to your manager.
+
+#### Documentation testing
+
+The DocOps group develops and maintains toolkits to test GitLab's documentation (and other technical content) for
+problems. These toolkits include (but aren't limited) to:
+
+- Content and formatting: markdownlint, Vale, yamllint
+- Link validity: Lychee
+- File permissions and naming: `lint-doc.sh`
+
+To suggest changes to our linting rules or tooling:
+
+1. Create an issue or merge request with the
+   [`~tw-testing`](https://gitlab.com/gitlab-org/gitlab/-/issues?label_name[]=tw-testing) label.
+1. Mention [@gitlab-org/technical-writing/tw-docops](https://gitlab.com/gitlab-org/technical-writing/tw-docops) on the issue or MR.
+
+The DocOps group balances this work against other [technical writing priorities](#prioritization).
 
 ### Assignments to other projects and subjects
 
@@ -244,10 +290,10 @@ For collaboration in other projects and subjects:
 |:--------------------------------------------------------------------------------     |:--------------------------|
 | The documentation site                                                               | {{< member-by-name "Diana Logan" >}} |
 | The documentation site backend (code, automation)                                    | {{< member-by-name "Sarah German" >}} |
-| The documentation's information architecture | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} {{< member-by-name "Suzanne Selhorn" >}} |
+| The documentation's information architecture (content restructuring and major changes to left nav) | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} {{< member-by-name "Suzanne Selhorn" >}} |
 | [GitLab Design System ("Pajamas")](https://design.gitlab.com/) information under [`content`](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/tree/main/contents/content) | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} |
 | [Style Guide](#style-guide)                                                          | {{< member-by-name "Fiona Neill" >}} {{< member-by-name "Kati Paizee" >}} |
-| [Testing](#testing) (DocOps/Vale/markdownlint)                                       | {{< member-by-name "Michael Belton" >}} |
+| [Documentation testing](#documentation-testing) (DocOps/Vale/markdownlint)           | {{< member-by-name "Michael Belton" >}} |
 | [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit) | {{< member-by-name "Ashraf Khamis" >}}, {{< member-by-name "Achilleas Pipinellis" >}}, {{< member-by-name "Evan Read" >}}, {{< member-by-name "Jon Glassman" >}}, {{< member-by-name "Lorena Ciutacu" >}}, {{< member-by-name "Marcel Amirault" >}}, {{< member-by-name "Phillip Wells" >}}, {{< member-by-name "Russell Dickenson" >}} |
 
 ### Content not reviewed by TWs
@@ -274,18 +320,18 @@ The Technical Writing team gets assistance with the `docs-gitlab-com` project fr
 
 The technical writing team tracks documentation performance across three key areas: satisfaction, findability, and usefulness. We use a combination of metrics, including user surveys, Google Analytics, user feedback, content audits, and site availability.
 
-We track statistics in the five primary projects: GitLab, Omnibus, Charts, Operator, and Runner:
+We track statistics in the six primary projects: GitLab, Omnibus, Charts, Operator, Runner, and CLI:
 
-- There are over 2,600 documentation pages and 3,800,00 words in the documentation projects.
-- Since May 2020, the page count has increased by over 125%, and the word count by over 220%.
-- The majority of pages (over 30%) and words (over 28%) are in the **Use GitLab** section of the left navigation.
+- There are over 3,800 documentation pages and 4,800,00 words in the documentation projects.
+- Since May 2020, the page count has increased by over 229%, and the word count by over 249%.
+- The majority of pages (over 30%) and words (over 30%) are in the **Use GitLab** section of the left navigation.
 
 GitLab team members can view additional documentation metrics on the [doc metrics page](https://internal.gitlab.com/handbook/product/ux/technical-writing/metrics-kpis/)
 and the docs.gitlab.com [LookerStudio dashboard](https://lookerstudio.google.com/reporting/d6af7a2b-2aaa-4f30-8742-811e62777c93/page/IeVBD). For dashboard instructions, see [Google Analytics](https://internal.gitlab.com/handbook/product/ux/technical-writing/google-analytics/).
 
 ## Technical Writer PTO
 
-When Technical Writers take [paid time off](/handbook/people-group/paid-time-off/), the rest of the team provides coverage for them.
+When Technical Writers take [paid time off](/handbook/people-group/time-off-and-absence/time-off-types/), the rest of the team provides coverage for them.
 These team members may require additional context for requests. Requests are incorporated into the list of stage/group and
 feature priorities for *their* primary groups.
 
@@ -306,7 +352,7 @@ This issue can describe exactly who is providing coverage, for what, and by what
 
 When taking PTO, Technical Writers:
 
-1. Ensure their [out-of-office messaging](/handbook/people-group/paid-time-off/#communicating-your-time-off) reflects the available mechanisms for coverage.
+1. Ensure their [out-of-office messaging](/handbook/people-group/time-off-and-absence/time-off-types/) reflects the available mechanisms for coverage.
    It's important to keep GitLab.com statuses up-to-date to ensure:
 
    - [Reviewer Roulette](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg7&order=-1&visible=maintainer%7Cdocs) can make accurate suggestions.
@@ -321,7 +367,12 @@ When taking PTO, Technical Writers:
 
 ### Merge request queue checks
 
-Before a Technical Writer goes on PTO, the writer or their manager should determine who will check the writer's MR queue. The assigned person should check the queue at least once each day in the [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&mode=show&order=-1&hourFormat24=true&visible=maintainer%7Cdocs).
+Before a Technical Writer goes on PTO, the writer or their manager should determine who will check the writer's MR queue.
+The assigned person should check the queue at least once a day, using one of the following:
+
+- The [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&mode=show&order=-1&hourFormat24=true&visible=maintainer%7Cdocs).
+- The **Merge requests** page for the [`gitlab` project](https://gitlab.com/gitlab-org/gitlab/-/merge_requests), filtered by **Reviewer**.
+- The [merge request queue](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/blob/main/.gitlab/issue_templates/TW_Coverage.md?plain=1#L17) section in the coverage issue.
 
 The assigned writer does not need to do the work. When they check the queue, they can:
 
@@ -333,31 +384,35 @@ The assigned writer does not need to do the work. When they check the queue, the
 Along with Technical Writers' normally assigned work, there are recurring tasks
 that need to be regularly completed:
 
-- **Release Post Structural Check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
-- **Monthly doc version:** At the end of each milestone, a Technical Writer [creates the monthly version for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
+- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. For assignments, see the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) page.
+- **Monthly documentation release:** At the end of each milestone, a Technical Writer [creates the monthly release for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
 - **Docs project maintenance tasks:** Each month, one Technical Writer is assigned to complete maintenance tasks for the documentation site and its content. This involves [creating a new issue using the `tw-monthly-tasks` template](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues/new?issue[title]=Docs%20project%20maintenance%20tasks%2C%20Month%20YYYY&issuable_template=tw-monthly-tasks) in the `technical-writing` project to track maintenance work. If additional work beyond what's described in the maintenance issue is required, the Technical Writer creates merge requests and additional issues as needed.
+
+### Schedule
 
 <!-- vale handbook.Spelling = NO -->
 
-Schedule for Docs project maintenance tasks:
-
-- January 2026: {{< member-by-name "Amy Qualls" >}}
-- December 2025: {{< member-by-name "Ashraf Khamis" >}}
-- November 2025: {{< member-by-name "Zach Painter" >}}
-- October 2025: {{< member-by-name "Lysanne Pinto" >}}
-- September 2025: {{< member-by-name "Isaac Durham" >}}
-- August 2025: {{< member-by-name "Lorena Ciutacu" >}}
-- July 2025: {{< member-by-name "Phillip Wells" >}}
-- June 2025: {{< member-by-name "Achilleas Pipinellis" >}}
-- May 2025: {{< member-by-name "Marcel Amirault" >}}
-- March 2025: {{< member-by-name "Brendan Lynch" >}}
-- February 2025: {{< member-by-name "Emily Sahlani" >}}
+| Version | Month | Release post check | Monthly doc release | Maintenance tasks |
+|---------|-------|------------------------------|---------------------|-------------------|
+| 19.3| August 2026 | TBD | TBD | {{< member-by-name "Fiona Neill" >}} | 
+| 19.2| July 2026 | TBD | {{< member-by-name "Fiona Neill" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
+| 19.1| June 2026 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Uma Chandran" >}} |
+| 19.0| May 2026 | {{< member-by-name "Achilleas Pipinellis" >}} | {{< member-by-name "Kati Paizee" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
+| 18.11| April 2026 | {{< member-by-name "Uma Chandran" >}} | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} |
+| 18.10| March 2026 | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
+| 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
+| 18.8 | January 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Marcel Amirault" >}} |
+| 18.7 | December 2025 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Marcel Amirault" >}} | {{< member-by-name "Ashraf Khamis" >}} |
+| 18.6 | November 2025 | {{< member-by-name "Marcel Amirault" >}} | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} |
+| 18.5 | October 2025 | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} |
+| 18.4 | September 2025 | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Isaac Durham" >}} |
+| 18.3 | August 2025 | {{< member-by-name "Russell Dickenson" >}} | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} |
 
 <!-- vale handbook.Spelling = YES -->
 
 ## Reviews
 
-Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](../../product/product-categories/#devops-stages) or other specialties.
+Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](/handbook/product/categories/#devops-stages) or other specialties.
 
 ### Levels of edit
 
@@ -392,7 +447,6 @@ These items **do not receive** an edit unless it's specifically requested (and i
 
 - In the GitLab repository, the Contribution guidelines (in the `/development` directory).
 - In the GitLab repository, the `doc/solutions` directory. This information is owned by Solutions Architects.
-- In the GitLab repository, the blueprint documentation (everything in the `architecture/blueprints` directory).
 
 These items receive a **light** edit:
 
@@ -403,7 +457,7 @@ These items receive a **light** edit:
 These items receive a **medium** edit:
 
 - Day-to-day product documentation requests:
-  - New feature work (from [stage groups](../../categories/#devops-stages))
+  - New feature work (from [stage groups](/handbook/product/categories/#devops-stages))
   - Improvements
   - Bug fixes
   - Community contributions
@@ -421,7 +475,7 @@ can efficiently perform the necessary verification.
 
 ### Review workflow
 
-To balance [velocity](/handbook/engineering/development/principles/#the-importance-of-velocity) and quality, the Technical Writers use this workflow:
+To balance [velocity](/handbook/engineering/development/principles/#velocity) and quality, the Technical Writers use this workflow:
 
 - When a Technical Writer opens a merge request, another Technical Writer must review and merge.
   - The Technical Writer should not approve or merge their own MR. Instead, they should [request a review](#selecting-a-reviewer) from a peer with Maintainer access. The reviewer merges the MR after the final approval.

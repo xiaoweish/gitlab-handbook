@@ -234,7 +234,7 @@ This was deemed preferable to thoroughly auditing and consolidating the existing
 
 #### Cloud resource hierarchy
 
-The cells tooling (`cellctl`) will be responsible for creating and maintaining a cloud resource hierarchy under the `Gitlab Cells` organization. This hierarchy should reflect the filesystem hierarchy of the definitions in the [`cells-tissue` repository](https://gitlab.com/gitlab-com/gl-infra/cells-tissue).
+The cells tooling (`cellctl`) will be responsible for creating and maintaining a cloud resource hierarchy under the `GitLab Cells` organization. This hierarchy should reflect the filesystem hierarchy of the definitions in the [`cells-tissue` repository](https://gitlab.com/gitlab-com/gl-infra/cells-tissue).
 
 In this hierarchy, every environment will have its own folder, which in turn contains an `Ops` folder, and a `Cells` folder.
 

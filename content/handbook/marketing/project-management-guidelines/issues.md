@@ -2,8 +2,6 @@
 title: "Issues project management guidelines"
 ---
 
-{{< include "includes/marketing/wip-notice.md" >}}
-
 ## Background
 
 [Issues](https://docs.gitlab.com/ee/user/project/issues/) are a core building block in GitLab that enable collaboration, discussions, planning and tracking of work.

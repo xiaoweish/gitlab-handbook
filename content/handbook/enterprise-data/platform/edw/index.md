@@ -6,7 +6,7 @@ title: "Enterprise Data Warehouse"
 
 ### Architectural Overview
 
-The EDW is viewed as a series of layers. With five consecutive layers, where data progresses through the layers, and one development layer where data is explored and developed. Each layer has a purpose in the overall operation and effectiveness of the EDW. All data within the EDW will land in `Landing`. Subsequently all following layers are optional, with the remark that Tableau should [connect](/handbook/enterprise-data/platform/#data-storage) only to `prod` database schemas. 
+The EDW is viewed as a series of layers. With five consecutive layers, where data progresses through the layers, and one development layer where data is explored and developed. Each layer has a purpose in the overall operation and effectiveness of the EDW. All data within the EDW will land in `Landing`. Subsequently all following layers are optional, with the remark that Tableau should [connect](/handbook/enterprise-data/platform/#data-storage) only to `prod` database schemas.
 
 | Layer       | Purpose                                                                                                       | Example Schema             |
 |-------------|---------------------------------------------------------------------------------------------------------------|----------------------------|
@@ -94,7 +94,25 @@ A report table provides the records and columns necessary to answer a single bus
 
 ### Workspace
 
-The workspace is the layer in the data warehouse where development and exploration takes place. There are no specific transformation steps that take place in this layer; any transformation can be explored and evaluated. Once the intended result is identified, the transformation should be migrated to the other standard layers to improve maintenance and scalability. Workspace tables do not need to conform to any standards or patterns found in the other layers, but should not be used to regularly answer business questions.
+The workspace is the layer in the data warehouse where exploration and initial development take place. It’s designed for analysts to experiment with data transformations before committing to formal EDM structures. Think of it as a temporary development area, not a permanent location for production models.
+
+General rule: whenever possible, develop new models directly in the appropriate EDM schema. Doing so ensures consistent naming conventions from the start, avoids future migrations, keeps Tableau workbook lineage clean, and reduces duplicate development efforts. The ultimate purpose of the EDW is to create reports and provide value through structured, reliable data models. While development offers flexibility, the goal should always be to mature valuable models into the appropriate production schemas.
+
+When to use the workspace:
+
+1. Exploring a completely new data source that has never been modeled in the EDW
+2. Creating a temporary analysis that won’t be used for ongoing reporting
+3. Performing experimental transformations that may not meet EDM standards
+4. Testing major changes to existing EDM models that could impact production reports
+
+When not to use the workspace:
+
+1. Joining existing EDM tables with minimal transformations
+2. Creating new reports or dashboards that will be used regularly by the business
+3. Applying standard business logic to EDM sources
+4. Extending existing dimensional models with additional metrics or attributes
+
+Any model that becomes valuable for ongoing reporting should be migrated from the workspace to the appropriate EDM schema. Periodic reviews should flag workspace models that have become essential for business reporting and prioritize their migration to maintain strong data governance.
 
 ## Enterprise Dimensional Model (COMMON Schema)
 
@@ -191,7 +209,7 @@ Mapping/look-up (map_) tables to support dimension tables should be created in t
 
 ## Common Schema
 
-The Common schema is where all of the facts and dimensions that compose the Enterprise Dimensional Model are stored. The Common schema contains a variety of different types of dimensions and facts that create multiple star schemas. The models in this schema are robust and provide the basis for analyzing GitLab's businesses processes. 
+The Common schema is where all of the facts and dimensions that compose the Enterprise Dimensional Model are stored. The Common schema contains a variety of different types of dimensions and facts that create multiple star schemas. The models in this schema are robust and provide the basis for analyzing GitLab's businesses processes.
 
 Our dimensional model revolves around two core components: dimensions (providing context) and facts (measuring events). Understanding each component's role and characteristics is crucial for effective data modeling.
 
@@ -280,7 +298,7 @@ Fact tables record the business events we want to analyze. They contain the quan
 
 ### Key Characteristics
 
-Fact tables capture business events with numeric measures and typically grow continuously as new events occur. They're characterized by many rows (each representing a single event) but relatively few columns. 
+Fact tables capture business events with numeric measures and typically grow continuously as new events occur. They're characterized by many rows (each representing a single event) but relatively few columns.
 
 While most measures in these tables can be aggregated, some can only be partially aggregated (like averages), and others shouldn't be aggregated at all (like percentages). Each fact table represents a specific business process and includes foreign keys that link to dimension tables, providing context to the measures.
 
@@ -288,7 +306,7 @@ While most measures in these tables can be aggregated, some can only be partiall
 
 **Atomic Facts** Fact tables form the foundation of fact-based analysis by capturing business events at their most granular level. Each row represents an individual business event with complete, unfiltered data, preserving the maximum level of detail. By maintaining this granularity, atomic facts enable flexible aggregation options for various analytical needs.
 
-**Derived Facts** Derived facts are specialized views built on top of atomic facts to serve specific analytical needs while maintaining clear data lineage. They improve performance by creating focused subsets of large atomic fact tables. For instance, when analysts typically work with just 10% of a large event table, a derived fact can extract just that portion, improving query speed. These tables also standardize metrics by precomputing commonly used aggregations. 
+**Derived Facts** Derived facts are specialized views built on top of atomic facts to serve specific analytical needs while maintaining clear data lineage. They improve performance by creating focused subsets of large atomic fact tables. For instance, when analysts typically work with just 10% of a large event table, a derived fact can extract just that portion, improving query speed. These tables also standardize metrics by precomputing commonly used aggregations.
 
 Additionally, through "drill across facts", we can combine multiple fact tables through their shared conformed dimensions to create unified analytical views. By using full outer joins on common dimensions, this process creates derived fact tables that link related business processes while maintaining dimensional consistency, enabling analysis across multiple business areas.
 
@@ -333,7 +351,7 @@ The design puts business users first by using familiar business terms for tables
 
 Scaffold tables serve as a foundational structure between fact tables, ensuring comprehensive coverage of all possible dimensional combinations in visualizations and analyses. When working with visualization tools like Tableau, these tables become particularly valuable by filling in gaps and enabling consistent comparisons between actuals and targets. They're especially useful for time-based analysis, where you need to maintain a continuous view even when data points are missing. By providing this complete dimensional framework, scaffold tables help prevent misleading gaps in reports and dashboards, ensuring that analysts can see the full picture, including periods or combinations where no data exists. These scaffold tables reside in the common_mart schema with the rpt_scaffold_ prefix, building on top of fact tables while maintaining complete dimensional combinations.
 
-In our targets vs actuals reporting, we use a scaffold table to ensure data completeness and consistency. This table maintains a comprehensive structure that covers all time periods and attribute combinations, whether or not sales activity occurred. 
+In our targets vs actuals reporting, we use a scaffold table to ensure data completeness and consistency. This table maintains a comprehensive structure that covers all time periods and attribute combinations, whether or not sales activity occurred.
 
 ## Specific Schema
 
@@ -390,6 +408,16 @@ If row level security is to be implented on the `mart_team_member_directory` tab
 Then, using the guidelines outlined in [Tableau Developers Guide](/handbook/enterprise-data/platform/tableau/tableau-developer-guide/#row-level-security), a Data Source and filters would be created.
 
 ## Technical Implementation Details
+
+### Tableau Integration Best Practices
+
+Since Tableau is our primary visualization tool, all EDW models should be designed with Tableau compatibility in mind. This means following consistent naming conventions and planning migrations carefully.
+
+Models should follow our [naming standards](/handbook/enterprise-data/platform/edw/#naming-standards) and use the correct prefixes (`mart_`, `rpt_`, `fct_`, `dim_`, etc) to reflect their purpose and EDW layer. Because Tableau workbooks break when table names change, it’s important to choose stable names from the start. Migrations should be coordinated with stakeholders, scheduled outside of high-usage periods such as month or quarter end, and followed by testing of all dependent reports to ensure continued functionality.
+
+When models need to move between schemas or be renamed, preserving Tableau connections is critical. The preferred approach is to move the model’s SQL to the appropriate schema and delete the existing model from the previous location. In Snowflake, this means the table will exist in its updated location while still present in the previous location (but no longer updated) until stakeholders have repointed their Tableau workbooks. Once all dependencies have been updated, the old table can be dropped. This works best when there are few dependencies, stakeholders can coordinate updates quickly, and a short period of stale data in the original location is acceptable.
+
+In cases where there are many dependencies or uninterrupted access to current data is required, a phased rollout with both old and new versions in parallel can reduce risk. This can be achieved by creating a view with the original name pointing to the new table or using dbt’s `alias` feature to maintain the exposed table name while changing the underlying model or location (example: [MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/12533)).
 
 ### Naming Standards
 

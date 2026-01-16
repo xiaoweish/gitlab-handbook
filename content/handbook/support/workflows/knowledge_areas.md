@@ -9,6 +9,11 @@ category: References
 The following internal pages provide a reference of Support team members who feel that they are knowledgeable and willing to assist with tickets in a particular area.
 
 - [Areas of Focus](https://gitlab-com.gitlab.io/support/team-pages/area-of-focus.html)
+- [Product Category by Person](https://gitlab-com.gitlab.io/support/team-pages/category-by-person.html)
+- [Skills by Product Category](https://gitlab-com.gitlab.io/support/team-pages/skills-by-category.html)
+
+The below pages contain team member's skill areas that are non-specific to GitLab and are not necessarily maintained, but may be useful for finding an engineer with knowledge in a specific area.
+
 - [Skills by Person](https://gitlab-com.gitlab.io/support/team-pages/skills-by-person.html)
 - [Skills by Subject](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html)
 

@@ -1,7 +1,12 @@
 ---
 title: "Information Security and Artificial Intelligence Management System"
 controlled_document: true
+tags:
+  - security_policy
+  - security_policy_caplscsi
 ---
+
+{{< label name="Visibility: Audit" color="#E24329" >}}
 
 ### Purpose
 
@@ -155,10 +160,10 @@ In accordance with ISO 27001:2022 Clause 7.4 and ISO 42001:2023 Clause 7.4, GitL
 
 The [GitLab team handbook](/) is the central repository for how we run the company. Everything at GitLab is handbook first, to include development of company policies, standards and procedures. Key controlled documents that support the management system include:
 
-- [Data Classification Standard](/handbook/security/standards/data-classification-standard/)
+- [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/)
 - [Internal Acceptable Use Policy](/handbook/people-group/acceptable-use-policy/)
 - [Security Policies](/handbook/security/security-and-technology-policies/security-and-technology-policies-management/)
-- [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 - [Infrastructure Change Management Procedure](/handbook/engineering/infrastructure-platforms/change-management/)
 - [Security Operational Risk Management (StORM) Program & Procedures](/handbook/security/security-assurance/security-risk/storm-program/)
 - [GitLab AI Ethics Principles for Product Development](/handbook/legal/ethics-compliance-program/ai-ethics-principles.md)
@@ -182,7 +187,7 @@ GitLab monitors, measures, and improves security controls and AI systems through
 - [Ongoing third party scorecard monitoring (BitSight)](/handbook/security/security-assurance/field-security/independent_security_assurance/#third-party-security-ratings)
 - [Infrastructure Vulnerability scanning](product-security/vulnerability-management/)
 - [Application Vulnerability Scanning](product-security/application-security/vulnerability-management/)
-- [HackerOne bug bounty program](/handbook/security/product-security/application-security/runbooks/hackerone-process/)
+- [HackerOne bug bounty program](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 - [Audit log monitoring](/handbook/security/security-and-technology-policies/audit-logging-policy/)
 - ISMS & AIMS Council (annual management review)
 - Integrated risk management across security and AI domains

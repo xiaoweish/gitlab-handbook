@@ -40,7 +40,7 @@ Employ the following workflows for:
 - For handover tickets prioritize open tickets first then pending tickets.
 - Ensure tickets rehomed from other regions get assigned within the same day.
 - Ensure customers' choice of preferred region is honored or questioned within 8 business hours of ticket creation.
-- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen 
+- Tickets should be taken and self-assigned as they come in by one of the team members responsible for that time segment, regardless of region specified. The first response should happen
   with the goal of targeting 100% FRT SLA achievement during your coverage hours, with a stretch goal of greater than 70% of tickets replied to within half of the FRT SLA clock.
 - The customer contact region should only be considered at the end of the assignee's day, at which point the assignee decides, based on customer input, if the ticket should be handed over or retained.
 
@@ -48,7 +48,7 @@ Employ the following workflows for:
 
 - Assign tickets to yourself using the "Take It" button and update status to `Open` or `Pending`.
 - Please note that the SLA clock continues to run until you've sent a public response to the user.
-- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage. 
+- Keep in mind that the status will change from New `n`, to Open `o`, as soon as you assign the ticket. It won't be obvious that it is still at FRT stage.
 - Manually CC yourself on the ticket so that if it gets reassigned, you can still track it.
 - Hand over tickets to other regions within 2 hours of each region's start of day.
 
@@ -67,7 +67,7 @@ Employ the following workflows for:
 
 ## Managing Zendesk attachments
 
-When working with Zendesk tickets, you may need to download attachments to your laptop. While [our laptops have full disk encryption](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/encryption), we need to be careful with downloaded attachments as they can contain [RED data (customer data)](../../security/standards/data-classification-standard.md#red)):
+When working with Zendesk tickets, you may need to download attachments to your laptop. While [our laptops have full disk encryption](/handbook/security/corporate/end-user-services/laptop-management/laptop-security/encryption), we need to be careful with downloaded attachments as they can contain [RED data (customer data)](/handbook/security/policies_and_standards/data-classification-standard/#red)):
 
 1. Keep downloads in a dedicated folder for easier management, for example with [Zendesk Download Router](https://gitlab.com/gitlab-com/support/toolbox/zd-dl-router)
 1. Automate the deletion of downloaded attachments as soon as possible after resolving the ticket
@@ -138,6 +138,21 @@ Elevate tickets (seeking assistance from a Peer/Senior/Pod/Development – Reque
 
 By following these steps, you ensure a structured approach to ticket handling that can save time and enhance customer satisfaction.
 
+## Working with Internal Requests
+
+Support tickets submitted by GitLab team members will appear in Zendesk under the GitLab organization with the Brand "GitLab - Internal".
+These tickets should be treated like any other ticket. Provide public responses.
+
+**Important:** If you don't provide a public response, the SLA clock will continue to run and may breach.
+
+### Handling the Zendesk Warning
+
+When you attempt to create your first public response on an internal request ticket, Zendesk will display this warning:
+
+> This ticket has no public comments, so the requester can't see it. If you add a public comment, they'll start to be notified (but internal notes will stay private). Do you want to add a public comment?
+
+Click `OK` to proceed with your public response. This warning can be safely ignored.
+
 ## Closure Process
 
 When closing a ticket:
@@ -145,6 +160,7 @@ When closing a ticket:
 - Attempt to gain customer agreement before closing tickets.
 - Provide a **closure summary** outlining steps taken to resolve the ticket.
 - Apply appropriate closure codes when solving tickets.
+- Populate the [Product Category](/handbook/support/workflows/product_category_field.md) field
 - Link tickets to knowledge articles or documentation that helped with resolution.
 - Link tickets to RFH issues, bug issues or feature requests by adding the associated issue URL to the `GitLab Issues` text field.
 - Create or update knowledge articles based on ticket resolutions when appropriate.
@@ -166,28 +182,6 @@ Zendesk as `Account Owner`. During FY26Q1 (Feb25-Apr25), APAC are participating 
    - Post a message in a relevant support channel (`#support_leadership`,
      `#support_gitlab-com`, or `#support-self_managed`).
 
-### Pilot for CSE collaboration - APAC FY26Q2
-
-During Quarter 2 of FY26 (May - July 2025) the CSEs and APAC Support are participating in a pilot to reach out to CSEs for TAM Scale customers, similar to working with CSMs for larger customers.
-
-During this period, if you a Support Engineer in APAC and you are working on a ticket that would benefit from collaboration with the customer success team and the listed CSM in the meta details is `TAM Scale`, please follow the process below.  For more details or to share feedback, please refer to the [planning issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6489).
-
-1. Share the ticket in [#team-cse](https://gitlab.enterprise.slack.com/archives/C04FPTL837S) on Slack and ping `@Bernard Ng` for a CSE review (this is a known single point of failure which will be addressed in following iterations) and `@weimeng` for Support awareness.
-1. If necessary to meet SLA, send a response to the customer letting them know that you have initiated this.
-1. During the pilot, Bernard will respond to let you know if the CSE team can help.  If they can, the CSE team will provide a one-time use Calendly scheduling link for the customer to schedule a call. This scheduling link will be posted as an internal note in the Support ticket.
-1. Once received, send a reply to the customer, sharing the scheduling link.  You can use the following text as a starting point:
-
-    ```text
-    Thank you for writing in. Our Customer Success Engineering (CSE) team would love to speak to you regarding your proposal for <SUBJECT REQUESTED HERE>.
-
-    Please use the following link to schedule a call with the CSE team: <CALENDLY SCHEDULING LINK HERE>
-
-    Do let me know if you run into issues scheduling a call, we'll be happy to assist.
-    ```
-
-1. If the customer didn't have any other questions that need Supports input, the ticket can now be marked as Solved. Use a resolution of `Other`, and add the text `CSE Referral` in the description.
-1. If the discussion in the CSE channel results in the CSE advising they can not help with the ticket, continue to work it as a support ticket.
-
 ### Helping with a ticket that has an Assigned Support Engineer
 
 Some customers have an Assigned Support Engineer (ASE) who will own their
@@ -203,8 +197,8 @@ Over the weekend, Shift engineers will focus on *meeting First Response Times (F
 List of responsibilities to cover during your shift (Hours to cover is the same as the CEOC hours):
 
 1. Meet FRT for high priority Signature and Advanced tickets
-1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Assist the On-call Engineer (CEOC) with their workload
+1. Meet NRT for Signature and Advanced tickets that are at risk of breaching
 1. Document common issues and solutions to build knowledge base
 1. Work on Next Response Times (NRT) for existing tickets adding internal comments (no public replies allowed)
 
@@ -215,7 +209,7 @@ List of responsibilities to cover during your shift (Hours to cover is the same 
 Each week, every Support Engineer should aim at least to meet, and preferably to exceed, [the appropriate baseline](/handbook/support/support-engineer-responsibilities/#ticket-baseline)
 from the following list for the number of first responses:
 
-| Ticket type   | FRT goal   |
+| Ticket type   | Assigned tickets goal   |
 | ------------- | ---------- |
 | Self-managed  | 5 tickets  |
 | SaaS          | 5 tickets  |
@@ -355,7 +349,7 @@ While you can use a tool like GitLab Duo to help when researching and when writi
   - You should double check that any bugs or feature availability identified aligns with the GitLab version/edition/tier/install method that the customer is using
   - You should make sure that you can understand, can explain and have tested any commands or code snippets generated by an LLM and shared with a customer
   - You should not send text from an LLM to a customer verbatim without ***at least*** verifying it for technical accuracy first
-- Be mindful of GitLab's [Data Classification Standard](/handbook/security/standards/data-classification-standard/) and the [kind of input](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/#input) you have in mind when selecting a tool
+- Be mindful of GitLab's [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) and the [kind of input](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/ai-tool-usage-guidelines/#input) you have in mind when selecting a tool
   - When working with customer data, always consider whether you need to anonymize information before sharing with any LLM
   - Take special care with customer screenshots, logs, and configuration files which may contain sensitive or identifying information
 - LLMs can be useful for refining and improving a response you have drafted to a customer (such as checking for clarity, completeness, and tone), however responsibility for the final response always lies with the Support Engineer, not the tool.

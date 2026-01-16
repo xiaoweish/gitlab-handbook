@@ -6,7 +6,7 @@ toc_hide: true
 
 ## Context
 
-HTTP Router is integral part of the Cells 1.0 architecture. The definition of rules and usage
+HTTP Router is integral part of the Cells architecture. The definition of rules and usage
 of cache was a confusing part of the design. This change clarifies the behavior.
 
 ## Decision

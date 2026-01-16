@@ -17,7 +17,7 @@ Learners will review the different roles and user permissions in their GitLab pr
 
 1. Select **Create blank project**.
 
-1. For the **Project name**, enter `Compliance project`. 
+1. For the **Project name**, enter `Compliance project`.
 
 1. Leave all other as default and select **Create project**.
 
@@ -43,4 +43,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Compliance*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

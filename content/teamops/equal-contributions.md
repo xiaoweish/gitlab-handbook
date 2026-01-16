@@ -8,10 +8,6 @@ images:
 
 ![GitLab TeamOps contribution illustration](/teamops/images/teamops-illustration_contribution_purple.png)
 
-{{% alert color="primary" %}}
-This page is about one of the four Guiding Principles of TeamOps: Equal Contributions. To learn more about the other three Principles, return to the main TeamOps page for a [complete overview of TeamOps](/teamops/), or enroll in the free [TeamOps course](https://university.gitlab.com/learn/course/teamops).
-{{% /alert %}}
-
 *Instead of relying on hierarchical management, organizations must create systems and channels where everyone can equally consume and contribute information, regardless of level, function, or location.*
 
 If people don't have the opportunity to contribute because of their background, where they live, or their stage of life, we miss out not only on team members' valuable perspectives but also on the creative solutions and essential productivity each provides.
@@ -55,7 +51,7 @@ Scaled across an organization, this meeting-free approach to making decisions en
 
 In organizations practicing TeamOps, every project or decision has a single [directly responsible individual (DRI)](/handbook/people-group/directly-responsible-individuals/). Assigning this person is crucial. The DRI is the person solely responsible for a project's success or failure. To be clear: that person isn't responsible for doing all of the work; the DRI is simply the ultimate decision-maker.
 
-This decision-making model [combines beneficial dynamics from both hierarchical and consensus-guided organizations](/handbook/company/culture/all-remote/management/#separating-decision-gathering-from-decision-making). It opens decisions to a wider collection of voices and perspectives while avoiding unclear expectations and delays that might result from having too many people involved in reaching a conclusion.
+This decision-making model [combines beneficial dynamics from both hierarchical and consensus-guided organizations](/handbook/company/culture/all-remote/). It opens decisions to a wider collection of voices and perspectives while avoiding unclear expectations and delays that might result from having too many people involved in reaching a conclusion.
 
 Leaders must foster a culture where DRIs are empowered, able to [escalate to unblock](/handbook/values/#escalate-to-unblock), and willing to share their ideas in the open. This unlocks the team's highest potential. A successful DRI should consult and collaborate with all teams and stakeholders and welcome input from a broad range of diverse perspectives as they form their thoughts.
 
@@ -123,7 +119,7 @@ GitLab's Learning and Development team hosted a [livestreamed Group Conversation
 **Quick Start Tips:**
 
 - *Individual:* Design and implement a personal plan for internal networking, such as participating in team member resource groups, scheduling coffee chats, attending local employee events, volunteering for cross-departmental working groups, or asking a mentor or sponsor for introductions.
-- *Team:* Create a field in your project management plan template for listing the project's stable counterparts from other departments. Be sure to include their contact information, time zone, and expected level of contributions. (We recommend the [RACI matrix](/handbook/people-group/directly-responsible-individuals/#dri-consulted-informed-dci).) Also include dates for Key Review Meetings.
+- *Team:* Create a field in your project management plan template for listing the project's stable counterparts from other departments. Be sure to include their contact information, time zone, and expected level of contributions. (We recommend the [RACI matrix](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci).) Also include dates for Key Review Meetings.
 - *Company:* Assign each department director to schedule an open-invitation "Ask Me Anything" meeting (Group Conversation) for every quarter this year.
 
 **Recommended TeamOps Partner:** [Lance Robbins](https://lancehrobbins.com/) (consultant)
@@ -198,10 +194,6 @@ During employee onboarding, [Help Scout](https://www.helpscout.com) teaches new 
 ---
 
 {{< cardpane >}}
-
-{{< panel header="**Home**" header-bg="indigo" >}}
-Return to the <a href="https://about.gitlab.com/teamops/">TeamOps homepage</a>.
-{{< /panel >}}
 
 {{< panel header="**Next**" header-bg="success" >}}
 Continue the learning experience by exploring [TeamOps - Decision Velocity](/teamops/decision-velocity/)

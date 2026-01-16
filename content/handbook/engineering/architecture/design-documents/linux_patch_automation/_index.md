@@ -27,7 +27,7 @@ services running on GitLab.com. The primary fleets being targeted are as follows
 | Service | Owner | Exposure | Maintenance Impact | Automation |
 | ------- | ----- | -------- | :----------------: | :--------: |
 | Runner Managers | scalability:practices | internal | low | no |
-| HAProxy | production_engineering_foundations | external | low | no |
+| HAProxy | production_engineering_networking_and_incident_management | external | low | no |
 | Gitaly | gitaly | internal | high | no |
 | Patroni | reliability_database_reliability | internal | low | no |
 | PGBouncer | reliability_database_reliability | internal | low | no |

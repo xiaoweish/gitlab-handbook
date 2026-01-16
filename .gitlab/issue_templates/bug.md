@@ -2,11 +2,11 @@
 Please read this!
 
 Before opening a new issue, make sure to search for keywords in the issues
-filtered by the "Handbook::bug" label: https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/?label_name%5B%5D=Handbook%3A%3ABug
+filtered by the ~"type::bug" label: https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/?label_name%5B%5D=type%3A%3Abug
 
 and verify the issue you're about to submit isn't a duplicate.
 
-Please do *no* use this for content issues, such as typos.
+Please do *not* use this for content issues, such as typos.
 --->
 
 ## Summary

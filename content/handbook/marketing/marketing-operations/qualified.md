@@ -69,6 +69,14 @@ While Qualfied can create/edit person records, leads are typically created in SF
 
 Qualified also has an integration to view a program in Marketo, within Qualified. We have hundreds of programs, so to reduce visibility, we created a program tag type `UsedWithQualified` = `True` to surface the program to Marketo. You can do this in Marketo's individual program settings under `setup`. This tag is not required, so despite having a `false` value, you can simply not use it if you do not want to surface the program to Qualified.
 
+#### Slack
+
+Qualified is integrated through Slack by adding the Qualified app in a user's Slack instance. The integration allows for notifications to be sent through Slack regarding conversations, meetings booked or meetings offered but not booked. We have enabled a feature for reps to recieve AI notifications when a meeting is booked on their calendar. These notifications have the following information:
+
+- Meeting details — type, duration, time, lead info
+- Lead summary — background, engagement signals, and intent indicators
+- Account summary — company details, tech stack, current stage, and activity history
+
 ### Performance Measurement
 
 The Rep Performance Dashboard helps you understand the metrics that mean the most to your success including:
@@ -83,11 +91,11 @@ The Rep Performance Dashboard helps you understand the metrics that mean the mos
 
 ### Qualified AI SDR
 
-Qualified has an AI offering that they call "Piper". We have chosen to name our AI SDR "GitLab AI Rep". The GitLab AI Rep has the ability to have conversations with website visitors when human reps are not available. This gives us the ability to provide a better visitor experience on the website by easily answering visitor questions, qualifiying visitors and booking meetings with human reps 24/7.
+Qualified has an AI offering that they call "Piper". We have chosen to name our AI SDR "Dev". Dev has the ability to have conversations with website visitors, freeing up human rep bandwidth to focus on more outbound prospecting. This gives us the ability to provide a better visitor experience on the website by easily answering visitor questions, qualifiying visitors and booking meetings with human reps 24/7.
 
-The GitLab AI Rep is enabled to respond to site visitor chat requests. There are two paths a visitor can take when they engage with the chat. "Connect with us" indicates a high intent visitor. They will be qualified by providing a business email and AI will begin the conversation with the visitor. The AI rep will continue the conversation and look for behavior that will trigger one if it's goals. Those goals are to Book a Meeting, Route to a Rep, or provide Support related information. "I have a question" indicates a lower intent visitor. The visitor will not need to provide an email immediately. AI will jump in to handle the conversation. As the conversation continues, AI will monitor for any indication that a goal is met and one of the actions above should be triggered. If a goal is triggered, an email will be collected and the appropriate action will be performed. 
+Dev is enabled to greet visitors on our website. Visitors have an open text box to be able to ask Dev anything they want about GitLab. Dev will continue the conversation and look for behavior that will trigger one if it's goals. Those goals are to Book a Meeting, Route to a Rep, or provide Support related information.
 
-All aspects of how the GitLab AI Rep behaves is controlled in the "AI Studio" on the admin side of Qualified. The "Content" section is where the GitLab AI Rep has indexed the GitLab marketing site, GitLab documentation, and other GitLab resources to be able to converse with and answer visitor questions live. The goals of the AI Rep are to either connect the visitor to a human rep (if one becomes available) or to book a meeting with a human rep.
+All aspects of how Dev behaves is controlled in the "AI Studio" on the admin side of Qualified. The "Content" section is where the GitLab AI Rep has indexed the GitLab marketing site, GitLab documentation, and other GitLab resources to be able to converse with and answer visitor questions live. The goals of the AI Rep are to either connect the visitor to a human rep (if one becomes available) or to book a meeting with a human rep.
 
 We have set certain rules of engagement for the AI Rep to follow which include:
 
@@ -108,12 +116,12 @@ In the Qualified admin settings, navigate to `Experiences` and select `Automatic
 
 Beginning in FY26 Q1 we will be testing Qualified's AI email functionality. Our test includes two use cases.
 
-1. Visitors to the GitLab marketing site who are offered to book a meeting through the Qualified chat and who fail to book that meeting. AI will follow up via email to attempt to re-capture that meeting booking on behalf of the Sales Development rep whose calendar was shown. These leads and contacts will MQL as usual since they have shown enough intent to either explicitly request a meeting or trigger an AI goal to offer a meeting. Once AI reaches out via email the record will move to Accepeted status and on to either Recycle or Qualifiying depending on the outcome of the email campaign. 
+1. Visitors to the GitLab marketing site who are offered to book a meeting through the Qualified chat and who fail to book that meeting. AI will follow up via email to attempt to re-capture that meeting booking on behalf of the Sales Development rep whose calendar was shown. These leads and contacts will MQL as usual since they have shown enough intent to either explicitly request a meeting or trigger an AI goal to offer a meeting. Once AI reaches out via email the record will move to Accepeted status and on to either Recycle or Qualifiying depending on the outcome of the email campaign.
 2. Leads and contacts added to specific content syndication campaigns. These will be earlier in the funnel prospects in an attempt to raise interest earlier and more quickly. The status of these recods in Salesforce will not be updated. Rather we will indicate that these leads are being reached out to by AI with a checkbox on the record. Once the AI email campaign is over, the box will uncheck and the record will continue it's normal lifecycle. The record will need to be routed to a Sales Development rep and if there is a response they will be able to respond back via email and dispostion the lead appropriately.
 
 ### Qualified AI Email Rollback Plan
 
-Just like the AI chat rollback plan, in the Settings section of Qualified an Admin will be able select Email Campaigns in the AI section of the left navigation bar. You will see the various campaigns that are running and the Admin can swith off the campaign by clicking into the campaign and in the top right corner selecting Off. 
+Just like the AI chat rollback plan, in the Settings section of Qualified an Admin will be able to select Email Campaigns in the AI section of the left navigation bar. You will see the various campaigns that are running and the Admin can switch off the campaign by clicking into the campaign and in the top right corner selecting Off.
 
 #### AI Rep Support
 

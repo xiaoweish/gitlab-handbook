@@ -8,7 +8,7 @@ This page answers frequently asked questions about customer product usage [event
 
 - The information in this FAQ only pertains to event collection for **GitLab Self-Managed and Dedicated.**
 - When we refer to event collection in this FAQ, we are talking about product usage events for all features, excluding those related to GitLab Duo. For more information, see our Customer Product Usage Information [page](/handbook/legal/privacy/customer-product-usage-information/).
-- This FAQ is intended to address additional questions that are not already covered in our [documentation](https://docs.gitlab.com/administration/settings/event_data). 
+- This FAQ is intended to address additional questions that are not already covered in our [documentation](https://docs.gitlab.com/administration/settings/event_data).
 For foundational details about event data collection, configuration steps, and privacy practices, please refer to the [documentation](https://docs.gitlab.com/administration/settings/event_data) and the related [blog post](https://about.gitlab.com/blog/2025/03/26/more-granular-product-usage-insights-for-gitlab-self-managed-and-dedicated/).
 
 ## Frequently Asked Questions
@@ -22,7 +22,7 @@ For more on what is and isn’t collected, see our [documentation](https://docs.
 
 ### Q: We need to minimize compliance risks, can event data collection be opt-in?
 
-**A:** While data collection is set as opt-out, we want to ensure customers can manage their data sharing preferences before default sharing begins. 
+**A:** While data collection is set as opt-out, we want to ensure customers can manage their data sharing preferences before default sharing begins.
 
 In GitLab 17.11, customers have the opportunity to disable data sharing proactively. Since version 18.0 is a major version, customers must first upgrade to 17.11 before moving to 18.0. This gives customers the opportunity to turn off data sharing in advance and retain full control over data collection before it starts.  For additional details, see the section on customer controls in our [blog post](https://about.gitlab.com/blog/2025/03/26/more-granular-product-usage-insights-for-gitlab-self-managed-and-dedicated/#you-stay-in-control-of-your-data).
 
@@ -84,4 +84,4 @@ For insights into feature usage, we recommend waiting for our upcoming in-produc
 
 - The instance is on an [offline license](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/);
 - The instance is air-gapped; or
-- The instance has already been approved by either its Sales representative or Customer Support for disablement of [Operational Service Ping Data](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#operational-data). 
+- The instance has already been approved by either its Sales representative or Customer Support for disablement of [Operational Service Ping Data](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#operational-data).

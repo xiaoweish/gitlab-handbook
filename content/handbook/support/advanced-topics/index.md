@@ -25,7 +25,7 @@ Try to pick what the team needs most, thinking back to recent tickets you were n
 - [LDAP](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=LDAP)
 - [High Availability](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Scaled%20And%20High%20Availability)
 - [Git LFS Docs](https://docs.gitlab.com/topics/git/lfs/)
-- [Migrate from SVN to Git Docs](https://docs.gitlab.com/user/project/import/#import-from-subversion)
+- [Migrate from SVN to Git Docs](https://docs.gitlab.com/user/project/import/#import-repositories-from-subversion)
 - [GitLab Pages Docs](https://docs.gitlab.com/administration/pages/)
 
 ### Deep Dives

@@ -5,17 +5,23 @@ description: "This Hands-On Guide demonstrates how to configure rules and Merge 
 
 > Estimated time to complete: 15 minutes
 
+## Preface
+
+After successfully implementing automated builds, your team at Tanuki Enterprises discovered a new problem. Every code commit triggers the entire pipeline—including the release job that creates production releases. This means:
+
+- **Premature Releases**: Experimental features in development branches accidentally trigger production releases
+- **Wasted Resources**: Build and test jobs run on every tiny commit, even on work-in-progress code
+- **No Quality Gates**: Code merges directly to main without running through proper validation in Merge Requests
+- **Pipeline Chaos**: Infinite loops occur when release jobs create tags that trigger more pipelines
+- **Lost Context**: Developers can't easily see which pipeline runs are associated with their Merge Requests
+
 ## Objectives
 
-- Overview of branch, Merge Request, and merged results pipelines
-- Enabling MR pipelines
-- Configuring conditional Merge Request pipelines
-- Differentiate between workflows and pipeline rules
-- Viewing a merged results pipeline
-
-With our build process complete, we can now start making changes to our code. Most changes will take place in a Merge Request. When changes are made to code in a Merge Request, it is ideal to run a pipeline against the Merge Request. This will ensure that all code changes are production ready, making it easier to merge changes into production. Let’s take a look at a few ways to set up and configure a pipeline.
+In this lab, you'll implement workflow rules and Merge Request pipelines to control when and how your CI/CD pipeline executes. You'll learn to differentiate between development workflows and production releases, ensuring that the right jobs run at the right time based on the context of your code changes.
 
 ## Task A. Workflow Rules
+
+With our build process complete, we can now start making changes to our code. Most changes will take place in a Merge Request. When changes are made to code in a Merge Request, it is ideal to run a pipeline against the Merge Request. This will ensure that all code changes are production ready, making it easier to merge changes into production. Let’s take a look at a few ways to set up and configure a pipeline.
 
 Workflow rules allow you to control when a pipeline runs. These rules give you control over the execution flow of your entire CI/CD pipeline. For example, consider our current `.gitlab-ci.yml` file:
 
@@ -57,28 +63,28 @@ Let’s introduce a new job that adds a release based on the current project cod
 1. Add a new job in the release stage below the `run go` job:
 
     ```yml
-    release job:
+    release go:
       stage: release
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
     ```
 
-1. The release job requires a special CLI tool. Copy the code below to specify an image that contains the required tool:
+1. The release job requires a special CLI tool. Add the image that contains the required tool to your release job as per the code below:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
     ```
 
-1. To create a release, you need to provide a `tag_name` and a `description` for the release. To produce a unique version number, we will use the `CI_PIPELINE_IID` built in variable. This variable contains a project level ID of the current pipeline. Add the code below the `image` of your `release job` job.
+1. To create a release, you need to provide a `tag_name` and a `description` for the release. To produce a unique version number, we will use the `CI_PIPELINE_IID` built in variable. This variable contains a project level ID of the current pipeline. Add the release keyword below the `script` of your `release job` job:
 
     ```yml
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'
@@ -87,11 +93,11 @@ Let’s introduce a new job that adds a release based on the current project cod
     The job should now look like this:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'
@@ -119,9 +125,9 @@ Let’s introduce a new job that adds a release based on the current project cod
 
 ## Task B. Merge Request Pipelines
 
-Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit, however, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a Merge Request pipeline.
+Another consideration we have for our new release job is when the job to create a release runs. Currently, this job will run on every commit. However, we ideally only want it to run in commits to the main or default branch. To achieve this, we can implement a Merge Request pipeline.
 
-A Merge Request pipeline will run every time you make a change to a branch in a Merge Request. By controlling the flow for Merge Requests, we can prevent releases from running until they are fully merged.
+A Merge Request pipeline will run every time you make a change to a branch with an open Merge Request. By controlling the flow for Merge Requests, we can prevent releases from running until they are fully merged.
 
 To define a job that runs in a Merge Request, we will add a rules definition to the job. The rule we add will check the `CI_PIPELINE_SOURCE` to see if it is merge_request_event.
 
@@ -171,11 +177,11 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
     The release job should now look like this:
 
     ```yml
-    release job:
+    release go:
       stage: release
       image: registry.gitlab.com/gitlab-org/release-cli:latest
       script:
-        - echo "Generating the latest release!"
+        - echo "Generating the latest Tanuki App release!"
       release: 
         tag_name: 'v0.$CI_PIPELINE_IID'
         description: 'The latest release!'
@@ -213,7 +219,7 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
 
 1. Once complete, select **Source Control > Commit and push**.
 
-1. Select **Go to MR** to return to your Merge Request.
+1. From the pop-up that appears on the bottom right of your screen, select **Go to MR** to return to your Merge Request.
 
 1. Navigate to **Build > Pipelines**.  You will see a new pipeline with the Merge Request label.
 
@@ -223,10 +229,14 @@ To define a job that runs in a Merge Request, we will add a rules definition to 
 
 1. Select your Merge Request. Notice that there is now a section stating Merge Request pipeline. This section will show the progress of the Merge Request pipeline.
 
+## Postface
+
+With workflow rules and Merge Request pipelines in place, you transformed Tanuki Enterprises’ CI/CD process from chaotic to controlled. The workflow rules eliminated the infinite loop problem by preventing pipelines from triggering on release tags, while Merge Request pipelines ensured that build and test jobs only run on active development work—not on every commit to main. Most importantly, the release job now executes exclusively on the main branch, preventing accidental production releases from feature branches.
+
 ## Lab Guide Complete
 
 You have completed this lab exercise. You can view the other [lab guides for this course](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/gitlabcicdhandson).
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

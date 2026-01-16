@@ -21,7 +21,7 @@ Each manager needs to manage the capacity of their team appropriately. If all of
 
 **Can I join a team where I have no experience or skills in that area?**
 
-That's up to the managers involved. It may be that the first step is to spend some time without producing anything in particular - in which case, it's possible that the [Growth and Development Benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund) may be a better fit (or it might not.)
+That's up to the managers involved. It may be that the first step is to spend some time without producing anything in particular - in which case, it's possible that the [Growth and Development Fund](/handbook/people-group/learning-and-development/growth-and-development/) may be a better fit (or it might not.)
 
 **How long does an internship of this nature last?**
 

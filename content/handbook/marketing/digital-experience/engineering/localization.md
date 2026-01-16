@@ -1,7 +1,7 @@
 ---
 title: Localization best practices
 description: >-
-    How to have a smooth translation process on the Buyer Experience project from start to finish, with common pitfalls and tips to make that easy for translators, stakeholders, and engineers.
+    How to have a smooth translation process on the About GitLab project from start to finish, with common pitfalls and tips to make that easy for translators, stakeholders, and engineers.
 ---
 
 ## Purpose
@@ -10,8 +10,9 @@ Now that the Digital Experience team and the [Localization team](/handbook/marke
 
 ## Existing Labels
 
-* `dex-L10N`: issues that involve both teams
+* `dex-L10N`: issues that involve both (Digital Experience/Localization) teams
 * `L10N-attention`: how to raise awareness to localization team to efforts that require their insight
+* `gitlab-translation-service`: MRs that have been translated with Argo
 
 [List of all labels in the Digital Experience group](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/labels?subscribed=&sort=relevance&search=l10n)
 
@@ -28,35 +29,38 @@ All of this has been synthesized by the [following issue comment](https://gitlab
 1. Technology: The engineering review process, and integration with other tools
 1. People: Project management, including flow and organization
 
-### What is Argo? How do I request access to Argo?
+### FAQ
 
-Argo is a translation service used by the localization team to manage files and assets that are to be translated. This epic was created to track onboarding into [Argo](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/156). Here are issues that talk about [assets](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) and [requests](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/174) in the UI. You can request content that lives in YAML, or that [exists in Contentful](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/172)
+#### What is Argo? How do I request access to Argo?
 
-### When should pages become translated? Is it possible to release pages in multiple languages?
+Argo is a translation service used by the localization team to manage files and assets that are to be translated. This epic was created to track onboarding into [Argo](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/156). Here are issues that talk about [assets](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) and [requests](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/174) in the UI. You can request content that lives in YAML.
+
+#### I want to be able to approve content change MRs for my locale, how do I do that?
+
+Make sure you are added to the appropriate `CODEOWNERS` file in the [repository for the appropriate locale](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/CODEOWNERS?ref_type=heads). To do this, ask in `#digital-experience-team`
+
+At a bare minimum, make sure the **check the review app** before pushing to production! As an additional safeguard, we would recommend having another reviewer sanity check content whenever a change is substancial. While that may not always be possible, it helps to prevent regressions especially during the first pass at a page being localized.
+
+#### When should pages become translated? Is it possible to release pages in multiple languages?
 
 We are not in a mature enough spot to release in multiple languages. In our current state, we struggle between the increased lead time for translators, more complex QA processes across languages, and alignment between different teams.
 
 As a rule, we are firing off translation requests _after_ the page is live in English. This is to avoid back and forth between content and localization. This means that we cannot start translating a page until after the English page is released.
 
-### Contentful
-
-#### What are source entries in Contentful?
-
-This content comes from this [issue](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/68), where we define source entries as a relationship between the authored content and the localized version. This is so that updates to the authored content can be correctly changed on the corresponding cloned entry. Whenever an entry in a different language is created, we must link it back to its English equivalent. This is important for the continuous translation process. _This applies to entries created by engineering_.
-
-Every Content Type needs to have a single Entry Reference field so updates to the source content are correctly put onto the corresponding translation Entry when translated. The reference field should only accept the same Content type as its source field, and it should be hidden from the edit view, to prevent users from accidentally changing it.
-
-#### What is the difference between field-level and entry-level localization?
-
-Field-level localization allows content in different locales to exist within the same entry, with each locale being a field of the entry. Entry-level localization is when every different localized content piece is used as unique net-new entries with each locale. One way to think about this is that field-level localization creates more fields, but fewer entries. Entry-level localization creates more entries, but fewer fields.
-
-Per this [comment](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/3683#note_1901051450), we typically use both field and entry-level localization. It is up to the localization team in collaboration with Digital Experience to see which approach makes the most sense. Right now, prioritize using field level over entry-level, as entry-level is a lot more complex both for the Argo integration and engineering.
-
 #### Best practices for content editors adding localized content
 
-Many of our webpages were built using a variety of standards, so some webpages will require a code change the first time they are localized. For this reason, if it's the first time a page is being translated, it's best if a DEx engineer reviews the page first. After any necessary code changes have been made and merged, content editors can edit translated content in Contentful. An exception to this rule is the Homepage and Pricing page - please make your edits then tag a DEx engineer to review and publish. In general, we avoid making changes on Fridays so as to avoid any potential bugs appearing on the weekend - if it's anything other than a small content change or typo, try to avoid publishing changes on Fridays.
+Many of our webpages were built using a variety of standards, so some webpages will require a code change the first time they are localized. For this reason, if it's the first time a page is being translated, it's best if a DEx engineer reviews the page first. After any necessary code changes have been made and merged, content editors can edit translated content. An exception to this rule is the Homepage and Pricing page - please make your edits then tag a DEx engineer to review and publish. In general, we avoid making changes on Fridays so as to avoid any potential bugs appearing on the weekend - if it's anything other than a small content change or typo, try to avoid publishing changes on Fridays.
 
-Known issues: Since many content editors don't have access to Admin features in Contentful, they will not be able to bulk publish. This means that everytime the publish button is clicked, a new pipeline will begin. DEx engineers can help with bulk publishing to avoid this issue. If a change was published more than 30 minutes ago and it's still not visible on the website, please reach out to the digital-experience-team slack channel, so we can investigate if there was a failure.
+#### What type of formatting is available in blog posts?
+
+The body of a blog post accepts any valid markdown: here's a demo of the actual tool we use on the repo -  https://markdown-it.github.io/
+
+* example YML file: [https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob[…]ain/content/en-us/blog/a-tale-of-two-editors.yml?ref_type=heads](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob[…]ain/content/en-us/blog/a-tale-of-two-editors.yml?ref_type=heads)
+* That Blog Page: [https://about.gitlab.com/blog/a-tale-of-two-editors/](https://about.gitlab.com/blog/a-tale-of-two-editors/)
+
+In addition to that, you also have access to a few differente media types like mermaid charts, videos, and code blocks. There are some [examples in the Decap CMS handbook page](/handbook/marketing/digital-experience/decap-cms/#adding-media-to-blog-posts)
+
+Note that this is only available on specific rich properties of the website. If it's not clear whether a certain field supports markdown, please ask!
 
 ### Engineering
 
@@ -70,8 +74,6 @@ The source language's content must be completed for this to go through. Given th
 
 #### Best practices when building marketing pages to support internationalization
 
-* If pages are built in Contentful, **avoid custom JSON**. This is important.
-  * Custom JSON creates delays in the translation process, which slows down the velocity of our progress
 * Make sure to link source entries from different locales to their English version. This is crucial for the continuous translation process. If you create new entries in new locale, please link them to the source entry.
 * Encourage UX and L10n to talk to each other.
   * When net new pages are created, we should use the `i10n-attention` [label](https://gitlab.com/groups/gitlab-com/-/labels?subscribed=&sort=relevance&search=l10n-attention)

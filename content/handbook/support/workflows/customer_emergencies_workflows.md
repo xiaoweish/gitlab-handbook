@@ -67,6 +67,13 @@ We use PagerDuty to keep track of emergencies raised by GitLab customers. For an
 
 **Note:** "Resolved" in PagerDuty does not mean the underlying issue has been resolved.
 
+### Slack Handles
+
+You can use the following Slack handles to reach out to the assigned CEOC engineer.
+
+- **@ceoc** - If you need to reach out to the current on-call engineer.
+- **@ceoc-next** - If you need to reach out to the next on-call engineer. This is useful for scenarios where advanced communication would be beneficial like during warm handovers.
+
 ## Key Responsibilities for Customer Emergency On-Call
 
 When serving as the Customer Emergency On-Call (CEOC) engineer, follow these key principles to ensure clear ownership and accountability:
@@ -117,6 +124,21 @@ NOTE: 💡Solving emergency tickets will count towards your AQC
   - If you plan to take time off, please ensure that you complete any extra steps so that your pending tickets are in good hands 🫶
 - If you had to leave something for later while on-call — do it now
 - Ramp up as quickly as you reasonably can to normal AQC
+
+### Handling repeat, long-running emergencies
+
+Use your best judgment to determine if an emergency falls under this category. Examples are emergencies from the same customer, that have been triggered repeatedly across the three main regions and span over multiple days. This process encourages collaboration to reduce repetitive work and improve coordination.
+
+Any engineer can trigger this process.
+In these cases, consider:
+
+- Creating a dedicated, `#support-escalation-<org>` Slack channel that will be used for collaboration.
+- Using Pairify to summarize previous customer emergency Slack thread conversations, and add the summaries to the new, dedicated Slack channel.
+- Adding the Support Engineers involved so far to help focus on the emergency round-the-clock on weekdays.
+- If the emergency is still ongoing on Friday, give a heads-up to the weekend on-call engineers across all regions to familiarize with the summary.
+- Add engineering team members if they have been involved in the emergency.
+- Leave detailed ticket updates and Slack summaries at the end of your shift, and perform warm handovers to the next region's team
+- Continue to update the primary customer ticket with key developments to ensure a single source of truth.
 
 ## Quick Links
 
@@ -171,14 +193,22 @@ As the CEOC you will work with the customer along with other Support Engineers t
    above, and is therefore entitled to emergency support. If they are not,
    lower the priority of the ticket and inform the customer kindly that their
    subscription does not include emergency support.
-1. Work with the on-call Support Manager to [determine if the situation qualifies as an emergency](#determine-if-the-situation-qualifies-as-an-emergency).
-   1. Create a Public Comment in the ticket acknowledging receipt of the emergency request and communicating according to the qualification determination. Please note that the responding Support Engineer needs to add a Public Comment to ensure that the ticket SLA is "reset".
-1. If the situation does not qualify as an emergency, work on [downgrading the emergency report](#handling-an-emergency-downgrade).
+1. First, [triage](#triage-the-emergency-request) the emergency request. The on-call Support Manager is always available to work with you on this if needed.
+   1. Create a Public Comment in the ticket acknowledging receipt of the
+      emergency request and communicating according to the acceptance
+      determination. Please note that the responding Support Engineer needs
+      to add a Public Comment to ensure that the ticket SLA is "reset".
+1. If we determine the situation can be downgraded, progress to
+   [downgrading the emergency report](#handling-an-emergency-downgrade).
 
 ### Stage 3: Engage
 
-1. Offer a [call](#taking-an-emergency-customer-call) to the customer if appropriate to the reported situation. A SaaS emergency related to a public incident published on the status page, for example, would not warrant a call.
-   - Example of self-managed emergency ticket which was resolved without a call: <https://gitlab.zendesk.com/agent/tickets/148028>
+1. Reach out to the customer on the ticket within the SLA to do one of these:
+   1. Acknowledge the ticket, and let the customer know you are actively working on the emergency
+      - Be sure to let them know what you are doing
+      - Be sure to set a clear expectation that they will hear from you within a specific, short amount of time
+   1. Offer a [call](#taking-an-emergency-customer-call) to the customer if appropriate to the reported situation. A SaaS emergency related to a public incident published on the status page, for example, would not warrant a call.
+      - Example of self-managed emergency ticket which was resolved without a call: <https://gitlab.zendesk.com/agent/tickets/148028>
 1. Only Resolve the PagerDuty alert *after* you have contacted the customer. This means that you are actively handling the emergency now and will see it through.
 1. Use the PagerDuty message in `#support_self-managed` or `#support_gitlab-com` to start a Slack thread. This ensures that everyone coming into the ensuing discussion can easily identify the corresponding emergency ticket.
 1. Start taking notes in the Slack to help others follow along, and help you with your follow-ups after the call.
@@ -191,8 +221,9 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - Feel free to open a new emergency request if the need arises.
 1. In case another emergency comes in while you are still engaged with an ongoing emergency, follow [handling multiple simultaneous emergencies](#handling-multiple-simultaneous-emergencies).
 1. If the emergency was raised due to a GitLab.com Incident, follow [customer emergencies are triggered by a GitLab incident](#customer-emergencies-are-triggered-by-a-gitlab-incident).
+1. Monitor the number of Support Engineers actively participating in the emergency response. If multiple Support Engineers join the call to assist, assess whether all are actively contributing to the resolution. As the DRI, don't hesitate to ask colleagues to step back from active participation if their input isn't currently needed - they can monitor passively and re-engage if circumstances change. Note that Support Engineers [shadowing customer emergencies](#customer-emergency-shadow-pagerduty-schedule) should continue observing as part of their learning process.
 
-**NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#section-manually-trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
+**NOTE:** If you need to reach the current on-call engineer and they're not accessible on Slack (e.g., it's a weekend, or the end of a shift), you can [manually trigger a PagerDuty incident](https://support.pagerduty.com/main/docs/incidents#trigger-an-incident) to get their attention, selecting **Customer Support** as the Impacted Service and assigning it to the relevant Support Engineer.
 
 ### Stage 4: Resolve
 
@@ -216,25 +247,70 @@ As the CEOC you will work with the customer along with other Support Engineers t
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
    to help support engineers identify any areas that can be improved and iterate on it.
+3. For valid emergencies, consider using [Pairify](https://gitlab.com/gitlab-com/support/toolbox/pairify) to help you capture relevant information after the emergency.
+   This includes GitLab URLs, Zendesk URLs, Slack handles, and Slack conversations. This helps ensure nothing gets lost in the shuffle.
+   You can schedule this by using the ![Pairify emoji](/images/support/workflows/assets/pairify.png "Pairify emoji") (`:pairify:`).
 
-#### Determine if the situation qualifies as an emergency
+#### Triage the emergency request
 
-According to our [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1) an emergency exists when a "GitLab server or cluster in production is not available, or otherwise unusable". In the event that the situation does not clearly qualify under the strict definition of emergency, an exception may be granted.
+Our initial task is to determine **quickly** the right path forward for the
+emergency request. In most instances, that will mean either offering a call
+or joining a call the customer has offered. There are occasions when this
+is not the case.
 
-We [assume positive intent](/handbook/values/#assume-positive-intent) and use our [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria) in the [Emergency Exception Workflow](/handbook/support/workflows/emergency_exception_workflow) as a framework for understanding the business impact of situations customers raise. During any crisis, the customer may be stressed and have immense pressure on them. Later, after the crisis, if we've determined that the ticket didn't strictly qualify as an emergency, the CSM for the customer or a Support Manager can discuss that with the customer.
+**Most of the time we will accept the request because we
+[assume positive intent](/handbook/values/#assume-positive-intent), and
+prioritize [results for customers](/handbook/values/#results)**
+
+- Remember you're supporting a person, not just processing a ticket: focus on
+  the individual behind the request and their needs
+- Consider the customer's perspective: reflect on how you would experience
+  this situation if you were in their position
+- Approach each request with the presumption that it's legitimate: begin
+  from a place of trust in the customer and their judgment
+- Focus on qualification rather than disqualification: direct your energy
+  toward understanding the situation rather than finding reasons to decline
+- Prioritize understanding business impact: make the customer's business
+  needs central to your evaluation and decision making
+
+To make this determination, evaluate these questions:
+
+1. Does the request line up so well with our
+   [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1)
+   that it is clearly an emergency?
+   - The heart of that definition is the statement that a "GitLab server or
+     cluster in production is not available, or is otherwise unusable"
+1. Does the request align with any of our
+   [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria)?
+1. Is the problem causing a significant impact to the customer's business?
+   - This question intentionally allows for flexibility
+   - We cannot anticipate every possible emergency scenario, so we remain open to understanding the customer's situation and acting with genuine empathy
+
+Finally, simply consider: "what's the right thing to do for this customer?"
+If you end up making your determination based solely on this question, you'll
+be ok.
+
+Remember that when a customer submits an emergency request, they are likely
+feeling some sense of panic or crisis. They are likely under stress and have
+immense pressure on them. Use your calmness, your empathy, your generosity to
+lead them kindly out of crisis.
+
+Later, after the crisis, if we've determined that the ticket really didn't
+present an emergency, the CSM or a Support Manager can discuss with the customer
+how to use the emergency service more appropriately.
 
 | When you decide the request... | Then apply the Zendesk macro... | and communicate to the customer... |
 | ------------------------------ | ------------------------------- | ---------------------------------- |
 | ...meets the [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1), | `General::Emergency::Strict Definition` | ...your plan to work the emergency. |
-| ...qualifies under one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...that the situation is being treated as an emergency as a courtesy. |
-| ...needs more information to allow us to determine whether it qualifies as an emergency, | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) until that determination can be made. |
-| ...does not meet the criteria for an [emergency](https://about.gitlab.com/support/definitions/#severity-1) or an [exception](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
+| ...aligns with one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...your plan to work the emergency. |
+| ...needs more information to allow us to determine the right path forward | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) for the moment. |
+| ...clearly does not need an emergency response, | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
 
 #### Communicating that you need more info
 
 When an emergency request ticket does not contain information sufficient to
-allow you to determine whether the situation qualifies as an emergency or for
-an exception, send the customer a message through the ticket:
+allow you to determine the appropriate path forward, send the
+customer a message through the ticket:
 
 1. explaining that in order to correctly categorise the situation, you would
    like to understand more about the effect it is having on their ability to
@@ -242,7 +318,9 @@ an exception, send the customer a message through the ticket:
 1. asking for the specific additional context that you require in order to
    understand what problem they are facing and what help they need
 
-Once you have enough information to make a determination, use one of the other macros to tag the ticket with the final qualification determination. Note that the `Needs more info` tag will intentionally remain attached.
+Once you have enough information to make a determination, use one of the
+other macros to tag the ticket with the final qualification determination. Note
+that the `Needs more info` tag will intentionally remain attached.
 
 #### Handling an emergency downgrade
 
@@ -293,7 +371,7 @@ If at any point you would like advice or help finding additional support, [conta
 
 In rare cases, the on-call engineer may experience concurrent emergencies triggered by separate customers. If this happens to you, please remember that you are not alone; you need only take the first step in the following process to ensure proper engagement and resolution of each emergency:
 
-1. **You**: [Contact the on-call Support Manager](/handbook/support/on-call/#paging-the-on-call-manager) to inform them of the new incoming emergency. The Support Manager is responsible for finding an engineer to own the new emergency page.
+1. **You**: [Contact the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) to inform them of the new incoming emergency. The Support Manager is responsible for finding an engineer to own the new emergency page.
 1. **Support Manager**: In Slack, ping the regional support group (*e.g.* `@support-team-americas`) and request assistance from anyone who is available to assist with the new incoming emergency case.
 1. **Second Support Engineer**: Acknowledge and resolve the emergency page to indicate that you are assisting the customer with the case.
 
@@ -340,7 +418,7 @@ If this situation arises during the week:
 If this situation arises during the weekend:
 
 - Handle the page as a `high` priority ticket that requires an immediate response. Work with the customer to try to resolve or mitigate the issue before it becomes an emergency.
-- If you are actively engaged with another emergency, [contact the on-call Support Manager](/handbook/support/on-call/#paging-the-on-call-manager) to request assistance. They will assist the customer or work to find another Support Engineer to handle the ticket as a `high` priority that requires an immediate response.
+- If you are actively engaged with another emergency, [contact the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) to request assistance. They will assist the customer or work to find another Support Engineer to handle the ticket as a `high` priority that requires an immediate response.
 
 See more examples of [situations that might be emergencies](/handbook/support/workflows/emergency_exception_workflow#examples-of-situations-that-might-or-might-not-qualify-for-an-exception) and [situations that are not emergencies](/handbook/support/workflows/emergency_exception_workflow#situations-that-are-not-emergencies).
 
@@ -370,7 +448,7 @@ When the call has ended:
 1. Write post-call notes (using macro [`Support::Customer Calls::Call Completed - Summary`](https://gitlab.com/search?utf8=%E2%9C%93&group_id=2573624&project_id=17008590&scope=&search_code=true&snippets=false&repository_ref=master&nav_source=navbar&search=id%3A+360028010274)) relevant to the customer in a public reply on the ticket.
 1. Add all relevant internal-only information as an internal note on the ticket.
 1. Tag the next on-call engineer in the emergency's Slack thread.
-1. Review the guidance in the general [On-call - Ending your on-call shift](/handbook/support/on-call/index#ending-your-on-call-shift) section and follow the relevant steps.
+1. Review the guidance in the general [On-call - Ending your on-call shift](/handbook/support/on-call/#ending-your-on-call-shift) section and follow the relevant steps.
 
 Remember that as the DRI, you maintain ownership of the ticket until one of these conditions is met:
 
@@ -449,15 +527,29 @@ Remember to say only things that help the customer and that maintain their confi
 
 If you encounter a SaaS emergency at the weekend that you are unable to progress, then consider checking if the [CMOC engineer on call](https://gitlab.pagerduty.com/escalation_policies#PNH1Z1L) is available to offer any help or guidance.
 
-If you are still stuck *and* are having difficulty finding help, contact the [manager on-call](/handbook/support/on-call/#paging-the-on-call-manager).
+If you are still stuck *and* are having difficulty finding help, contact the [manager on-call](/handbook/support/on-call/#engaging-the-on-call-manager).
 
 ### Triggering a Developer Escalation
 
-On rare occasions, you and the manager on-call may decide it's necessary to initiate the [developer escalation process](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process) to get the needed developer input. Keep in mind that the developer who takes the escalation might not be familiar with the aspect of GitLab that is the focus of the emergency, and it can take them time to get up to speed.
+On rare occasions, you and the manager on-call may decide it's necessary to
+escalate to
+the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
+to get the needed developer input from subject matter experts. Keep in mind that
+even with specialized expertise, it may take time for the on-call engineer to
+get up to speed on the specific aspect of GitLab that is the focus of the
+emergency.
 
-To trigger a developer escalation, see [this process outline](/handbook/engineering/development/processes/infra-dev-escalation/process/#process-outline).
+To escalate to a subject matter expert, refer to
+the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
+for the appropriate team and escalation criteria.
 
 You can also refer to the [Engineering Directory](#engineering-directory) to help you identify the relevant teams responsible for the feature or subject area you need help on.
+
+When initiating developer escalations ([including Gitaly EOCs](#for-gitaly-specific-emergencies)), monitor whether their continued active participation remains necessary as the situation evolves. If the issue moves away from their area of expertise, proactively ask if they can disengage from active participation while remaining available for re-engagement if needed. This helps maintain focus and reduces noise for both the customer and Support.
+
+#### For Gitaly specific emergencies
+
+If the emergency requires specialized Gitaly/Gitaly Cluster expertise, you can escalate directly to the Gitaly EOC. See the [Gitaly on-call rotation](../../engineering/infrastructure-platforms/tenant-scale/gitaly/_index.md#on-call-rotation) for the escalation process and coverage details.
 
 ## Other forms of Emergencies
 
@@ -470,8 +562,8 @@ Customer Support provides 24/7 coverage for customers subscribed to GitLab’s A
 
 ### Weekend Coverage
 
-Commencing August, shift engineers will start working on Saturday in all region and provide coverage. 
-`@CEOC`, managed by our existing on-call rotation schedule, will temporarily be responsible for weekend coverage for these tickets on days when the shift engineer is either not onboarded yet or on PTO. Current coverage by region: 
+Commencing August, shift engineers will start working on Saturday in all region and provide coverage.
+`@CEOC`, managed by our existing on-call rotation schedule, will temporarily be responsible for weekend coverage for these tickets on days when the shift engineer is either not onboarded yet or on PTO. Current coverage by region:
 
 |      | Saturday | Sunday  |
 | ---- | -------- | ------- |
@@ -479,7 +571,7 @@ Commencing August, shift engineers will start working on Saturday in all region 
 | EMEA | :white_check_mark: Shift  | :white_check_mark: Shift |
 | AMER | :white_check_mark: Shift  | CEOC    |
 
-This means we have coverage in all regions for Saturdays but not for Sundays. 
+This means we have coverage in all regions for Saturdays but not for Sundays.
 This is Phase 2 of a 3-Phase approach detailed further in [STM#6743 24/7 Shift role and it's implementation](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/6743).
 
 ### PagerDuty Alerts
@@ -601,7 +693,7 @@ We're expecting, broadly that emergencies will fall into one of five categories:
 - **broken functionality due to an inconsistency in data unique to the customer**, for example: a group name used to be able to have special characters in it, and now something broke because our group name has a special character in it.
   - Success may mean reproducing the error, identifying it Sentry/Kibana, escalating to have the specific data corrected (and creating a bug report so our code is better)
 - **GitLab.com access or "performance" degradation to the level of unusability**, for example: no access in a geographical area, CI jobs aren't being dispatched. This is the hardest class, but will generally be operational emergencies.
-  - Success here means making sure it's not actually one of the top two before [declaring an incident](/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack) and letting the SRE team diagnose and correct the root cause.
+  - Success here means making sure it's not actually one of the top two before [declaring an incident](/handbook/engineering/infrastructure-platforms/incident-management/#report-an-incident-via-slack) and letting the SRE team diagnose and correct the root cause.
 
 - **License / Consumption issues are preventing access to the product**
   - Success here means getting the customer into a state where they're unblocked and making sure the license team is equipped to take the handover.
@@ -624,7 +716,7 @@ If a customer is reporting that behaviour has recently changed, first check [Git
 1. Escalate the `~"type::bug"` issue
    - If it's a new bug, or a bug with [S1/S2 severity](/handbook/product-development/how-we-work/issue-triage/#severity) escalate using the [InfraDev Escalation Process](/handbook/engineering/development/processes/infra-dev-escalation/). In most cases we will generate a roll-back patch and apply it to GitLab.com.
    - If it's a feature flag, work with the who turned it on to [disable it through ChatOps](https://docs.gitlab.com/development/feature_flags/controls/#disabling-feature-flags). In some cases, you may need to use the [InfraDev Escalation Process](/handbook/engineering/development/processes/infra-dev-escalation/) to raise a developer.
-1. If this is affecting multiple customers, [declare an incident](/handbook/engineering/infrastructure/incident-management/#report-an-incident-via-slack) to engage the incident response team who will update the status page.
+1. If this is affecting multiple customers, [declare an incident](/handbook/engineering/infrastructure-platforms/incident-management/#report-an-incident-via-slack) to engage the incident response team who will update the status page.
 1. Once the original functionality is restored, update the customer.
 
 ##### Broken functionality due to something specific to the customer
@@ -752,7 +844,7 @@ Emergencies from [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab
 
 Consider using the `@spt_focus-dedicated` Slack handle to ping members of the GitLab Support team who focus on GitLab Dedicated for additional assistance.
 
-As appropriate, you can use the section on [escalating emergency issues](/handbook/support/workflows/dedicated#raise-a-dedicated-incident) to engage the Engineer on Call for GitLab Dedicated.
+As appropriate, you can use the section on [escalating emergency issues](/handbook/support/workflows/dedicated#raise-a-dedicated-incident) to engage the Site Reliability Engineer (SRE) on Call for GitLab Dedicated.
 
 ### Supporting 24/7 Coverage for Customers on the Advanced or Signature Success Tier  - Phase 1
 
@@ -775,9 +867,9 @@ From 2025-05-01 PagerDuty Alerts for High Priority tickets received from custome
 
 We as a company want to treat High Priority tickets, especially from customers with a Success Tier, with urgency and action.
 
-1. When you start your shift take over any emergencies or High priority tickets from the leaving CEOC that needs attention. 
-1. When you get paged on a High priority ticket work with the customer on Solving the pieces that are causing the ticket to be a high priority, by working towards reducing the ticket's priority. 
-1. There is no need to Unassign tickets over the weekend. Ticket that needs ongoing attention should be handed over to the incoming CEOC by using the [PD alert](/handbook/support/on-call/#engaging-the-next-on-call-support-engineer) and tickets in safe state should stay assigned to the CEOC leaving shift. 
+1. When you start your shift take over any emergencies or High priority tickets from the leaving CEOC that needs attention.
+1. When you get paged on a High priority ticket work with the customer on Solving the pieces that are causing the ticket to be a high priority, by working towards reducing the ticket's priority.
+1. There is no need to Unassign tickets over the weekend. Ticket that needs ongoing attention should be handed over to the incoming CEOC by using the [PD alert](/handbook/support/on-call/#engaging-the-next-on-call-support-engineer) and tickets in safe state should stay assigned to the CEOC leaving shift.
 
 ##### Customers with an Assigned Support Engineer (ASE)
 
@@ -793,7 +885,7 @@ This will:
 
 CEOC will need to respond to such tickets, even though it may have been assigned to the ASE. You can view all Unsolved, High Priority tickets for Success Tier customers in the Report: *All Success Tier Customers' Unsolved Severity 2/High Tickets* on the [24-7 Success Tier Coverage](https://gitlab.zendesk.com/explore/studio#/dashboards/06E115D8E3D0A86B89012F8C2FF9C3713331EF2CA24A3B7677CB8B355D061ACE) Zendesk Explore dashboard.
 
-Once the customer ticket has been de-ecalated and is no longer a Severity 2/High Priority issue, [reset the ticket priority](/handbook/support/workflows/setting_ticket_priority/#resetting-ticket-priority), and let the customer know we will continue working with them during standard operating hours. 
+Once the customer ticket has been de-ecalated and is no longer a Severity 2/High Priority issue, [reset the ticket priority](/handbook/support/workflows/setting_ticket_priority/#resetting-ticket-priority), and let the customer know we will continue working with them during standard operating hours.
 
 The Support Manager On-Call is always available to support you. Follow [these steps](/handbook/support/on-call/#engaging-the-on-call-manager) to engage the [Support Manager On-call](/handbook/support/workflows/support_manager-on-call) for assistance.
 
@@ -811,7 +903,11 @@ In the event that an emergency is raised about a compromised self-managed instan
 
 #### GitLab.com SIRT Emergency
 
-For GitLab.com related SIRT emergencies, you can directly raise a SIRT incident by following this [workflow](/handbook/security/customer-requests).
+For GitLab.com related SIRT emergencies, you can directly raise a SIRT incident by following this [workflow](../../security/customer-requests.md). As part of [this process](../../security/customer-requests.md#process-outline), this will create a issue with SIRT.
+
+Once the SIRT issue has been created, review the [prioritization SLAs](https://internal.gitlab.com/handbook/security/security_operations/sirt/operations/incident_response/customer_incident_response/#prioritisation) and inform the customer on when they can expect the logs.
+
+If the customer urgently requires the logs from SIRT, [engage the Support Manager on call](../on-call.md#engaging-the-on-call-manager) to determine if the issue should be escalated with SIRT.
 
 #### Self-managed SIRT Emergency
 
@@ -828,7 +924,7 @@ For Self-managed SIRT emergencies, ask the customer to follow these steps to mit
 1. If the exploit used to compromise this instance is known, then upgrade **the new instance** to a version that contains a fix for it or apply any known patches/workarounds.
    - In the case that public access is required by the organization, remove network access restrictions once the new instance is appropriately secured.
 1. Retain the compromised instance for forensics and additional data recovery.
-1. Inform the Support Manager on-calll on the potential emergency and evaluate if we should raise a [SIRT incident](https://internal.gitlab.com/handbook/security/cross_functional_runbooks/customer_security_incidents/#runbook) for Log Analysis, Consultancy, Forensic Analysis, Incident Response, Detection Engineering.
+1. [Inform the Support Manager on call](../on-call.md#engaging-the-on-call-manager) on the potential emergency and evaluate if we should raise a [SIRT incident](https://internal.gitlab.com/handbook/security/cross_functional_runbooks/customer_security_incidents/#runbook) for Log Analysis, Consultancy, Forensic Analysis, Incident Response, Detection Engineering.
 
 Do not offer or join a call without engaging the Support Manager on-call to align and set expectations with the customer through the ticket.
 

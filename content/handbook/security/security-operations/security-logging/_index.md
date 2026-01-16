@@ -3,19 +3,20 @@ title: "Security Logging Overview"
 description: "Security Logging supports and develops GitLab's security log ingestion platform."
 ---
 
+This page establishes the [Security Logging team's](/handbook/security/security-operations/security-logging/) mission, responsibilities, and operational framework within GitLab's [Security Operations](/handbook/security/security-operations/) organization. The team serves as the cornerstone of GitLab's security observability, ensuring comprehensive logging coverage to protect the company and its customers while maintaining compliance with regulatory requirements. Our work directly supports operational security excellence through reliable, scalable, and accessible security logging infrastructure.
+
 ## <i class="fas fa-rocket" id="biz-tech-icons"></i> Our Vision
 
 Guarantee that GitLab has the logging data coverage required to:
 
 - Perform the threat analysis, alerting and threat detections necessary to protect the company and its customers
-- Ensure compliance with internal policies, standards, internal and external audits, and regulatory requirements.
+- Ensure compliance with internal policies, standards, internal and external audits, and regulatory requirements
+- Enable proactive security operations through comprehensive monitoring and rapid threat detection
+- Support security teams with reliable, accessible, and actionable logging data
 
 ### Our Mission Statement
 
-The team achieves its vision by planing, executing and supporting initiatives
-that improve the coverage and usability of security logging data on GitLab.
-We manage, maintain, design, configure, and document the necessary tools,
-systems and processes to make that happen.
+The [Security Logging team](/handbook/security/security-operations/security-logging/) achieves its vision by planning, executing, and supporting initiatives that improve the coverage and usability of security logging data at GitLab. We manage, maintain, design, configure, and document the necessary tools, systems, and processes to enable comprehensive security observability while continuously evolving our capabilities to serve all security operations teams effectively.
 
 Further details can be found in the [job family description](/job-families/security/security-logging/).
 
@@ -23,168 +24,192 @@ Further details can be found in the [job family description](/job-families/secur
 
 ### Team Members
 
-The Security Logging Team is part of the Product Security sub-department. [See GitLab's organizational chart and meet our team members](https://comp-calculator.gitlab.net/org_chart).
+| | |
+|---|---|
+|Daryn Wilkinson|[Manager, Security Engineering](/job-families/security/security-logging/)|
+|Hiroki Suezawa|[Senior Security Engineer](/job-families/security/security-logging/)|
 
-## Team Responsibilities
+## Core Responsibilities
 
-The Security Logging Team is responsible for security focused logging, monitoring, and alerting.
+### Primary Ownership Areas
 
-### What we are responsible for
+**SIEM Platform Management**
 
-The Security Logging Team is responsible for managing, maintaining, designing, configuring, and documenting the necessary tools, systems and processes to support all security logging, monitoring, and alerting needs. This includes but is not limited to the following examples:
+- Ownership, management, and maintenance of GitLab's SIEM platforms and security logging infrastructure
+- Leading the ongoing migration to Elastic and optimization of our security information and event management capabilities
+- Subject matter expertise regarding SIEM operation and management in support of security operations workflows
+- Capacity planning and forecasting of licensing and infrastructure costs (shared responsibility with InfraSec)
 
-- Designing, managing, and maintaining the security logging and monitoring infrastructure
-- Ensuring reliability and availability of log data for security purposes
-- Owning and maintaining the security logging standard that defines important aspects and requirements of security logging, monitoring, and alerting at GitLab
-- Working with our internal GitLab customers to ensure they have the logging data, and access to this data, needed to successfully accomplish the responsibilities of their roles
-- Working closely with the Infrastructure team ensuring that log aggregation infrastructure is reliable and available to meet the needs of both Infrastructure and Security
-- Building an maintaining a library of logging profiles for various technologies that can used to gather, format, and send logging data to the appropriate log aggregation systems
+**Log Source Integration and Management**
 
-### What we are *not* responsible for
+- Coordinating and executing log source ingestion across GitLab's infrastructure
+- Building and maintaining a library of logging profiles for various technologies that support security operations needs
+- Ensuring reliability and availability of log data for security operations purposes
+- Managing the integration of diverse log sources into searchable, actionable datasets
 
-The Security Logging Team is not responsible for the logging, monitoring, and alerting data or infrastructure supporting non-security focused needs. This includes but is not limited to the following examples:
+**Standards and Documentation**
 
-- Infrastructure or application logging supporting reliability or availability of GitLab systems
-- Responding to or taking action on the security alerts that are generated by the infrastructure and tools owned and maintained by the Security Logging Team
-- Remediation of security vulnerabilities found using the infrastructure and tools owned and maintained by the Security Logging Team
-- The Security Logging Team does not own the logging data aggregated, stored, or contained within the infrastructure and tools owned and maintained by the Security Logging Team
-- The Security Logging Team is not responsible for the endpoint systems from which logging data is gathered
+- Ownership of the Security Logging Standard that defines requirements for security logging, monitoring, and alerting at GitLab
+- Designing, managing, and maintaining security logging and monitoring infrastructure that supports security operations excellence
+- Documenting tools, systems, and processes to support effective security operations
 
-## Working With Us
+**Compliance and Audit Support**
 
-1. [Create an issue](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging/-/issues) in our issue tracker dedicated to Business as Usual (BAU) activities and general inquiries.
-    - It is not necessary to `@mention` anyone. In case you want to mention the whole team, use the @gitlab-com/gl-security/engineering-and-research/security-logging handle on GitLab.com.
-    - You can also chat with us on Slack in the dedicated `#security-logging` channel or by tagging us @security-logging-team.
+- Supporting internal and external audit processes through data extraction, analysis, and reporting from SIEM platforms
+- Collaborating with GRC teams to ensure logging infrastructure meets regulatory and compliance requirements
+- Maintaining data retention policies that support compliance obligations
 
-### How to contact us
+**Internal Customer Support**
 
-The Security Logging Team can be contacted in Slack using the `#security-logging` channel, the `#security` channel, or the `#security-division` channel. You can also contribute, comment, view, or interact with us in our [team repo](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging).
+- Working with internal GitLab security operations teams to ensure reliable access to logging data
+- Supporting security operations teams during platform transitions and capability improvements
+- Managing data migration and ensuring continuity with minimal impact on security operations
 
-## How We Work
+## Collaborative Responsibilities
 
-We are an internal customer focused and customer driven team. Our customers drive our priorities and help us define our responsibilities. We work to balance this with a risk based approach aimed at reducing and minimizing security risk at GitLab. Additionally, we embrace the DevOps model, software defined infrastructures, a cloud first approach, modular decoupled architectures, self-serviceability, and automate when and wherever possible.
+**Cross-Team Coordination Within Security Operations**
 
-### Meetings and Scheduled Calls
+- Working closely with SIRT to ensure log aggregation infrastructure supports incident response workflows
+- Collaborating with security operations teams to identify and address logging gaps
+- Supporting continuous security monitoring and threat hunting through comprehensive log availability
 
-Our preference is to work asynchronously, within our project issue tracker as described in [the project management section](#project-management) below.
+**Compliance and Governance Coordination**
 
-The team does have set of regular synchronous calls:
+- Partnering with GRC team to fulfill audit data requests and compliance reporting requirements
+- Working with Legal team to ensure logging practices align with data protection regulations
 
-- A weekly team sync to discuss progress, blockers, and anything related to the InfraSec team.
-  - Everyone in the company is welcome to join.
-  - The [agenda is public within GitLab](https://docs.google.com/document/d/1kFahDB78MSKpIUJX1XG3i8WkD_tSrg3iVk2TFbLa3cI/edit?usp=sharing) as well.
-- A quarterly team retrospective to reflect on what went well in the previous quarter, and discuss what can be improved going forward.
-- 1-1s between Individual Contributors and the Engineering Manager.
+**Strategic Planning and Optimization**
 
-### Team Pages
+- Overall management and coordination of the security logging program in alignment with security operations objectives
+- Regular assessment of logging sources for volume optimization and cost efficiency
+- Implementation of monitoring frameworks for system health and performance that support security operations SLAs
 
-- This [Handbook Page](/handbook/security/security-operations/security-logging/), which contains general information about the team.
-- The [Security-Logging GitLab Sub-Group](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging), which contains EPICs and repositories
+## Operational Framework
 
-### Project Management
+### Working Methodology
 
-We use Epics, Issues, and Issue Boards to organize our work, as they complement each other:
+We operate as an internal customer-focused and customer-driven team within security operations, balancing stakeholder needs with risk-based approaches to minimize security risk at GitLab. Our methodology embraces:
 
-- The single source of truth for engineering work is the [Security-Logging Sub-Group in GitLab](https://gitlab.com/groups/gitlab-com/gl-security/engineering-and-research/security-logging/-/epics). **All Epics will be collected at this level**.
-- Having all projects at this level allows us to use a single list for prioritization and enables us to prioritize
-work for different services alongside each other.
-- Projects are prioritized in line with [Security Logging Board](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging/-/boards/5041378).
+- DevOps model implementation aligned with security operations practices
+- Software-defined infrastructures
+- Cloud-first approach supporting security operations workflows
+- Modular, decoupled architectures that support scalability and flexibility
+- Self-serviceability principles for security operations teams
+- Automation-first mindset for efficient security operations
 
-#### Team Planning
+### Communication Channels
 
-- For the **long term strategy** of the InfraSec Team, you can refer to:
-  - 📊 Sec-Logging Roadmap (tbd)
-  - 🎯 Sec-Logging OKRs (tbd)
-- From a **tactical point of view**, you can refer to:
-  - 🎯 Sec-Logging Milestones (quarterly) (tbd)
-  - 🗓 Sec-Logging Epics for this quarter (tbd)
-  - 🎛 Sec-Logging Initiatives Board (tbd) (for the tasks we are currently working on)
+**Primary Contact Methods:**
 
-#### Project Ownership
+- Slack: `#security-logging` channel (primary)
+- Slack: `#security_help` channel (secondary)
+- Team mention: `@security-logging-team`
+- GitLab issues: [Security Logging issue tracker](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging/-/issues)
 
-Each project has an owner who is responsible for delivering the project.
+**Project Coordination:**
 
-The owner needs to:
+- Team repo: [Security Logging GitLab Sub-Group](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/security-logging/security-logging)
+- All epics managed at sub-group level for clear prioritization within security operations
 
-1. Regularly update the status in the Epic description and milestones.
-1. Work with others to move project issues through the boards.
+### Meeting Structure
 
-#### Labels
+**Regular Synchronous Activities:**
 
-Please use the following labels for **general work only**:
+- Weekly team sync: Progress discussion, blocker resolution, security operations coordination
+- Bi-annual retrospectives: Team check-in and improvement planning with security operations alignment
+- Individual contributor 1-1s with Engineering Manager
+- Regular coordination with Security Operations leadership on strategic initiatives
 
-| Label                       | Use Case                                                        |
-| --------------------------- | --------------------------------------------------------------- |
-| `~"☁️ SecLog"`             | Team Label (to be included in every project-related issue)      |
-| `~"SecLog::Incoming-Requests"`       | For new issues which need to be triaged                         |
+**Asynchronous Preference:** Primary work conducted through project issue tracker with public documentation accessible to security operations teams
 
-### Design Documents
+## Cross-Team Integration Framework
 
-Before starting a new project, the team is **encouraged**
-to define software designs through design docs.
-These design doc documents the high level implementation strategy and key design decisions with emphasis on the trade-offs that were considered during those decisions.
+### Security Incident Response Team (SIRT) Partnership
 
-To start discussing a new design:
+- **SIRT Responsibilities:**
+  - Adapt incident response workflows to leverage current SIEM capabilities
+  - Document logging gaps using established prioritization procedures
+  - Configure incident response-specific automation and monitoring
+  - Guide Security Logging Standard development through collaboration on requirements that support incident response operations
 
-1. [Create a new issue](https://gitlab.com/gitlab-com/gl-security/security-operations/infrastructure-security/team-charter/-/issues/new?issuable_template=design_doc) in the InfraSec Team Charter repo
-1. Select the `design_doc` template
-1. Fill the data as requested
+### Infrastructure Security (InfraSec) Partnership
 
-## Security Logging Program Roles and Responsibilities
+- **InfraSec Responsibilities:**
+  - Ensure Security Logging Standard adoption in infrastructure
+  - Provide advance notice of infrastructure log format changes
+  - Bridge security logging and infrastructure teams during platform improvements
+  - Shared capacity planning and cost forecasting for security logging platforms
 
-The following roles and responsibilities are specific to the management and execution of the Security Logging Program which is overall the responsibility of the Product Security sub-department.
+### Governance, Risk, and Compliance (GRC) Partnership
 
-### Security Logging is responsible for
+- **GRC Responsibilities:**
+  - Define compliance logging requirements based on regulatory frameworks and internal policies
+  - Coordinate audit planning and timeline communication with Security Logging team
 
-- Ownership of, management, and maintenance of our SIEM
-- Coordinating and executing log source ingestion
-- Overall management and coordination of the security logging program
-- Ownership of the to be developed Security Logging Standard
-- Subject matter experts with regards to the operation and management of the SIEM
-- The data movement and archive of security logging data currently held in Panther
-- Capacity planning and forecasting of licensing and infrastructure costs, as a shared responsibility with InfraSec
+### Broader Security Operations Integration
 
-### AppSec is responsible for
+- **Security Operations Teams Responsibilities:**
+  - Submit logging requests through documented processes that consider current platform capabilities
+  - Provide detection suggestions with high ROI potential that enhance security operations effectiveness
+  - Collaborate on security logging standard implementation that supports security operations workflows
+  - Participate in platform training and adoption initiatives
 
-- Working closely with Development to ensure the Security Logging Standard is adopted and followed
-- Advising SecLogging when log formats will change, prior to the change occurring, if known
-- Advising SIRT on any log sources from the application that they may be interested in and recommend new high-value detection considerations to SIRT for new product features or capabilities
-- Helping to bridge the gap between the Security Logging Team and the software engineering teams
-- Helping to identify logging gaps in the application and proposing solutions to close the gaps
-- Aiding and guiding engineering teams that design, develop, or deploy something new on what to log and how to get the logs into the SIEM. This includes logs that SIRT needs to complete investigations.
+## Project Management and Governance
 
-### InfraSec is responsible for
+### Project Lifecycle Management
 
-- Working closely with Infrastructure to ensure the Security Logging Standard is adopted and followed
-- Advising SecLogging when log formats will change, prior to the change occurring, if known
-- Advising SIRT on any log sources from the infrastructure that they may be interested in and recommending new high-value detection considerations to SIRT for new product features or capabilities
-- Helping to bridge the gap between the Security Logging Team and the Infrastructure teams
-- Helping to identify logging gaps in the infrastructure and proposing solutions to close the gaps
-- Aiding and guiding engineering teams that design, develop, or deploy something new on what to log and how to get the logs into the SIEM. This includes logs that SIRT needs to complete investigations.
-Capacity planning and forecasting of licensing and infrastructure costs, as a shared responsibility with Security Logging
+- **Strategic Planning:** Long-term roadmap alignment with security operations requirements and future consolidation objectives
+- **Tactical Execution:** Quarterly milestones focused on platform improvement and epic management aligned with security operations priorities
+- **Operational Delivery:** Issue board-based work tracking with regular backlog grooming prioritizing security operations needs
 
-### SIRT is responsible for
+### Project Ownership Framework
 
-- The management and ownership of Panther until it is decommissioned
-- Ensuring that they have the logging data needed to effectively and efficiently execute their responsibilities as incident responders
-- Documenting gaps in logs and using the prioritization procedure to ensure prioritization meets the standards set by the procedure
-- Configuring automation, alerting, and monitoring specific to their needs for incident response
-- Guiding and informing the InfraSec and AppSec teams on logging data critical to SIRT through collaboration and maintenance of the development of the Security Logging Standard
-- Reporting to the Security Logging Team when logs:
-  - Are no longer needed
-  - Are incomplete
-  - Need format improvements or corrections
-  - Require more verbosity
-  - Have efficiency opportunities (e.g. we only use a small portion of sizable logs)
+Each project requires a DRI responsible for:
 
-### Everyone else across Security is responsible for
+- Regular status updates in epic descriptions and milestones
+- Cross-functional collaboration for issue resolution with security operations teams
+- Stakeholder communication and delivery coordination aligned with security operations needs
 
-- Making requests of the Security Logging Team for logs that you need to execute your responsibilities, we will have a documented process for this soon
-- Submitting issues to SIRT when you have detection suggestions where we have a high return on investment
+## Success Metrics and KPIs
 
-## Additional Resources
+### Platform Performance Metrics
 
-### Onboarding
+- **System Reliability:** Uptime metrics for log ingestion pipeline supporting security operations SLAs
+- **Logging Pipeline Efficiency:** MTTS (mean time to SIEM) trending with security operations benchmarks
+- **Data Quality:** Log completeness, accuracy, and timeliness metrics
+- **Security Operations Support:** Response time to security team requests and issue resolution
 
-- Infrastructure Security Team [Onboarding Template](https://gitlab.com/gitlab-com/gl-security/security-operations/infrastructure-security/team-charter/-/blob/master/onboarding/onboarding_template.md)
-- [InfraSec Entitlements template](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/blob/master/.gitlab/issue_templates/role_baseline_access_request_tasks/department_security/role_security_engineer_infrastructure_security.md)
+### Compliance and Audit Metrics
+
+- **Data Retention Compliance:** Adherence to regulatory data retention requirements across log sources
+- **Regulatory Coverage:** Percentage of compliance requirements supported by logging infrastructure
+
+### Operational Excellence Indicators
+
+- **Cost Optimization:** Efficient resource utilization and cost management
+- **Performance Improvements:** Query response times, system throughput, and processing efficiency
+- **Stakeholder Satisfaction:** Security operations team feedback on platform experience and capabilities
+
+### Strategic Alignment Metrics
+
+- **Security Coverage:** Percentage of critical assets with appropriate logging supporting security operations monitoring
+- **Cost-Effective Coverage:** Balance of security value (detections, investigations, compliance) to logging costs, ensuring efficient resource allocation
+- **Innovation Impact:** New detection capabilities enabled through logging infrastructure improvements
+
+## Risk Management and Mitigation
+
+### Identified Risk Areas
+
+- **Platform Migration Complexity:** Managing technical challenges during Elastic migration while maintaining operational continuity
+- **Data Loss Prevention:** Ensuring continuity during platform improvements without impacting security operations capabilities
+- **Security Operations Adaptation:** Managing security operations team transitions during platform enhancements
+- **Resource Optimization:** Balancing comprehensive coverage with cost efficiency while meeting security operations requirements
+- **Compliance Data Availability:** Risk of audit findings due to insufficient logging coverage or data retention gaps
+
+### Mitigation Strategies
+
+- **Comprehensive Planning:** Detailed migration and improvement roadmaps with rollback procedures and security operations continuity planning
+- **Stakeholder Communication:** Regular updates through established DCI framework with security operations leadership involvement
+- **Continuous Monitoring:** Proactive identification of system degradation in order to minimize impact on security operations
+- **Cross-Team Collaboration:** Shared responsibility model for critical functions within security operations
+- **Compliance Preparedness:** Proactive audit readiness through regular compliance data validation and retention policy enforcement

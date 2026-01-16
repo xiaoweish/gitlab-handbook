@@ -32,7 +32,7 @@ GitLab security awareness training has been developed by [GitLab Security](/hand
   - [Device Lost or Stolen?!](/handbook/security#reporting-an-incident)
     - Slack: the `/security` Slack command
     - Email (Emergencies-ONLY): panic@gitlab.com
-  - [Data Classification](/handbook/security/standards/data-classification-standard/)
+  - [Data Classification](/handbook/security/policies_and_standards/data-classification-standard/)
   - [No Red Data on Unapproved Locations](/handbook/people-group/acceptable-use-policy/#security-and-proprietary-information)
 
 ### Training Feedback
@@ -68,13 +68,12 @@ There are a few basics to keep in mind. They are as follows:
 - Content for training can consist of numerous items, including handbook entries (obviously), videos on GitLab Unfiltered, blog posts, runbooks, projects, and so on. By creating content in any of those forms, you can create the building blocks for a potential training course.
 - Gathering those individual content building blocks and arranging them together creates a training course.
 - Whenever possible, try to make training courses handbook first.
-- Dealing with GitLab Learn via LevelUp. By taking the [LevelUp Scavenger Hunt](https://university.gitlab.com/learn/course/level-up-scavenger-hunt/main/welcome-to-level-up?client=internal-team-members) course you will learn a lot about the entire process and creating content.
 
 ### Specific to Security
 
 There are a few fundamental differences when creating training material vs non-security training material.
 
-- Review the [GitLab Data Classification Standard](/handbook/security/standards/data-classification-standard/) so you are aware of what is considered public vs non-public data. [GREEN](/handbook/security/standards/data-classification-standard/#green) data can be publicly shareable, any training content that is not GREEN data should not be included in publicly-accessible training material.
+- Review the [GitLab Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/) so you are aware of what is considered public vs non-public data. [GREEN](/handbook/security/policies_and_standards/data-classification-standard/#green) data can be publicly shareable, any training content that is not GREEN data should not be included in publicly-accessible training material.
 - New content created from scratch needs to be reviewed by the Security Department to determine what its classification is.
 - Non-public training content would not go into the handbook, but could be included in a private project or runbook.
 

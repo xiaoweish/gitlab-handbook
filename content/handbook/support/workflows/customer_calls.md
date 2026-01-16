@@ -326,7 +326,7 @@ WebEx allows you to see the customer's desktop and to control it on request. It 
 
 ### If a customer wants to record a support call
 
-Frequently during screen share sessions plaintext secrets or other sensitive information can be displayed. To ensure sure that any recordings that inadvertently contain this information stay within customer's security boundary, you should ask that customers initiate and store any recordings.
+Frequently during screen share sessions plaintext secrets or other sensitive information can be displayed. To ensure that any recordings that inadvertently contain this information stay within customer's security boundary, you should ask that customers initiate and store any recordings.
 
 If a customer wishes to record the session, then transfer the ownership of the call to the customer or ask the customer to invite you to a new call to make sure recording is done by the customer.
 

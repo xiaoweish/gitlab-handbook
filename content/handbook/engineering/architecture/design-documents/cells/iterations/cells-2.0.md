@@ -5,6 +5,8 @@ title: 'Cells: 2.0'
 toc_hide: true
 ---
 
+**NOTE:** The phase names Cells 1.0, 1.5, and 2.0 are replaced by Protocells.** But this content may still be useful as a point of reference.
+
 This document describes a technical proposal for a Cells 2.0 that builds on top of [Cells 1.5](cells-1.5.md).
 
 The Cells 2.0 target is to support a public and open source contribution model in a cellular architecture.

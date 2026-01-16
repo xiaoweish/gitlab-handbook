@@ -150,10 +150,10 @@ Please contact the [Learning & Development team](/handbook/people-group/learning
 
 ## Additional Resources on Organizational Change Management
 
-- Change Management Primer ([Slides](https://docs.google.com/presentation/d/1mEgpymla0iCgfYjA7Vesis3z8ANFBT_sVj7JEPlWv2Y/edit?usp=sharing)) ([Video](https://www.youtube.com/watch?v=Gz6OpHnOGlM&feature=youtu.be)) 
+- Change Management Primer ([Slides](https://docs.google.com/presentation/d/1mEgpymla0iCgfYjA7Vesis3z8ANFBT_sVj7JEPlWv2Y/edit?usp=sharing)) ([Video](https://www.youtube.com/watch?v=Gz6OpHnOGlM&feature=youtu.be))
 - [Change Management Toolkit](https://levelup.edcast.com/channel/change-management-hub/60631)
 - [BRIDGE Framework](https://levelup.edcast.com/insights/quick-guide-bridge-framework)
-- [Change Template](https://levelup.edcast.com/insights/change-template-leadership-organizational-general) 
+- [Change Template](https://levelup.edcast.com/insights/change-template-leadership-organizational-general)
 - [Change Management FAQ](https://levelup.edcast.com/insights/change-management-faq)
 - [Understanding Resistance to Change](https://www.prosci.com/blog/understanding-resistance-to-change)
 

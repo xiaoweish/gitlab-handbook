@@ -58,7 +58,7 @@ Note that everyone's needs are different, so consider the following as a list of
 ### Week 3+
 
 - Remember to review their open modules with them to see:
-  - if they need help with any tasks, and remind them to check out the tasks they finish, and close the modules 
+  - if they need help with any tasks, and remind them to check out the tasks they finish, and close the modules
   - if they have any open modules that don't seem to fit their path at the moment and discuss it with them
 
 - Consider scheduling a regular chat aside from the pairing session(s), or alocate time in your regular meetings to discuss their progress, concerns, and what they need help with.
@@ -67,7 +67,7 @@ Note that everyone's needs are different, so consider the following as a list of
 
 - Introduction to Zendesk and how we use it:
   - Walk them through Zendesk and how to use it
-    - Show them how to use the different macros, and advise them on the most used ones. 
+    - Show them how to use the different macros, and advise them on the most used ones.
     - Show them how to leverage the different apps on Zendesk
   - Answer any questions they have about the [ticket workflow handbook pages](/handbook/support/workflows/)
   - Walk through your own process for choosing and answering tickets

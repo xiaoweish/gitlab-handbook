@@ -50,7 +50,7 @@ The automation will send out an email to the customer letting them know whether 
 
 ### Typo Fix
 
-As of 2023-08-07, unconfirmed users are [deleted after a set number of days](https://docs.gitlab.com/user/gitlab_com/#email-confirmation) on GitLab.com.
+As of 2023-08-07, unconfirmed users are [deleted after a set number of days](https://docs.gitlab.com/user/gitlab_com/#confirmation-settings) on GitLab.com.
 
 #### Free Users
 

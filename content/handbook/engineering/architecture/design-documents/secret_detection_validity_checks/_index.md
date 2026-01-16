@@ -2,15 +2,14 @@
 title: Validity Checks for Secret Detection findings
 status: ongoing
 creation-date: "2025-07-08"
-authors: [ "@craigmsmith" ]
+authors: [ "@craigmsmith, @atiwari71, @ngeorge1" ]
 coach: [ "@theoretick" ]
-approvers: [ "@abellucci", "@amarpatel" ]
-owning-stage: "~devops::application security testing"
-participating-stages: [ "~devops::secure" ]
+DRIs: [ "@craigmsmith, @atiwari71, @abellucci, @amarpatel" ]
+owning-stage: "~devops::secure"
+participating-stages: [ "~devops::application security testing" ]
 toc_hide: true
 ---
 
-<!-- vale gitlab.FutureTense = NO -->
 {{< engineering/design-document-header >}}
 
 ## Summary
@@ -23,28 +22,24 @@ See the [Verify validity/liveness of Secret Detection findings epic](https://git
 
 ### Goals
 
-#### What is it trying to achieve?
-
-- Provide token validity status of detected GitLab and partner tokens to Ultimate customers
-
-#### How will we know that this has succeeded?
-
-- Security teams will spend less time remediating inactive credentials
-
-#### What are other less tangible opportunities here?
+- **Provide token validity status** for both GitLab and partner tokens to Ultimate customers
+- **Enable partner token validation** (AWS, GCP, Postman etc.) with strict rate limit compliance  
+- **Support both SaaS and self-managed** deployments without additional infrastructure
+- **Preserve error budgets** by treating rate limits as expected conditions rather than failures
 
 ### Non-Goals
 
-#### What is out of scope for this blueprint?
-
 - Cross Scanner Integration (extend to DAST)
 - Extending support to other [target types](../secret_detection/#target-types)
+- Building a generic API gateway service
+- Supporting arbitrary third-party validation endpoints  
+- Real-time synchronous validation during scan execution
 
 ## Proposal
 
 We will automate the verification process for tokens discovered during security scans. This feature will:
 
-- Verify token status (Active, Inactive, Unknown) and display results on vulnerability pages
+- Verify token status (Active, Inactive, Unknown) of both GitLab and partner tokens, and display results on vulnerability pages
 - Enable sorting and filtering findings by token status
 - Support GitLab and partner platform tokens
 - Work for cloud and self-managed/air-gapped instances
@@ -55,13 +50,17 @@ Customers can opt in using Security Configurations. Once enabled, discovered tok
 ## Decisions
 
 - [001: Use Sidekiq worker approach for token status checking](decisions/001_use_sidekiq_worker_approach_for_token_status_checking.md)
-- [002: Use REST over gRPC for SDRS communication](decisions/002_use_rest_over_grpc_for_sdrs_communication.md)
+- [002: Use REST over gRPC for SDRS communication](decisions/002_use_rest_over_grpc_for_sdrs_communication.md) *(Obsolete)*
+- [003: Use Secret Detection Response Service](decisions/003_use_sdrs_service.md) *(Superseded)*
+- [004: Use direct partner API calls instead of SDRS](decisions/004_use_direct_partner_api_calls.md)
 
 ## Challenges
 
-- Authentication to Secret Detection Response Service (SDRS): Secure authentication mechanism needed for token status requests to SDRS
-- Refresh endpoint abuse protection: Manual token status refresh functionality must be protected against malicious or excessive usage
-- Feature-level abuse prevention: Overall validity checks feature requires safeguards to prevent abuse, particularly around partner token status checking volume and frequency
+- **Rate limit compliance**: Partner API limits are restrictive (e.g., Postman: 5 req/s)
+- **Error budget preservation**: Must distinguish between rate limiting and actual failures
+- **Refresh endpoint abuse protection**: Manual token status refresh functionality must be protected against malicious or excessive usage
+- **Feature-level abuse prevention**: Overall validity checks feature requires safeguards to prevent abuse, particularly around partner token status checking volume and frequency
+- **Future scalability**: May need dedicated partner endpoints for GitLab.com scale
 
 ## Design and implementation details
 
@@ -100,3 +99,117 @@ The Beta phase focuses on improving user experience and providing customer contr
 ### GA Phase - Partner Integration
 
 The GA phase expands token status verification to include partner platform tokens, providing comprehensive visibility across GitLab and partner services.
+
+### Architecture Overview
+
+```mermaid
+graph LR
+    A[Secret Detection] --> B[UpdateTokenStatusWorker]
+    B --> C[PartnerTokenValidationWorker]
+    C --> D{Rate Limit Check}
+    D -->|Under Limit| E[Partner API Call]
+    D -->|Throttled| F[perform_in with delay]
+    F --> C
+    E --> G{Response}
+    G -->|Success| H[Save to Database]
+    G -->|Network Error| I[Retry with backoff]
+    I --> F
+    
+    style D fill:#e3f2fd
+    style E fill:#fff3e0
+    style H fill:#e8f5e8
+```
+
+### Execution Flow
+
+```mermaid
+sequenceDiagram
+    participant SD as Secret Detection
+    participant UW as UpdateTokenStatusWorker
+    participant PW as PartnerTokenValidationWorker
+    participant RL as ApplicationRateLimiter
+    participant API as Partner API
+    participant DB as Database
+    
+    SD->>UW: Trigger on report ingestion
+    UW->>PW: Schedule validation
+    PW->>RL: throttled?(rate_limit_key)
+    
+    alt Rate Limited
+        RL-->>PW: true (throttled)
+        PW->>PW: perform_in(delay, args)
+        Note over PW: Requeue without exception
+    else Under Limit
+        RL-->>PW: false (proceed)
+        PW->>API: call_partner_api
+        alt Success
+            API-->>PW: Token status
+            PW->>DB: Update finding
+        else Network Error
+            API-->>PW: Error
+            PW->>PW: perform_in(backoff, args)
+            Note over PW: Retry with backoff
+        end
+    end
+```
+
+## Security Considerations
+
+Based on security analysis in [#562364](https://gitlab.com/gitlab-org/gitlab/-/issues/562364), we've identified and mitigated the following risks:
+
+### Denial of Service (DoS) Protection
+
+**Risk:** Malicious users could flood Sidekiq with verification requests by generating `gl-secret-detection-report.json` files with numerous secrets across multiple pipelines.
+
+**Mitigations:**
+
+- Implement per-project rate limiting for token validation requests
+- Add circuit breaker pattern for partner API failures
+- Monitor and alert on unusual validation patterns
+
+### Response Parsing Security
+
+**Risk:** Parsing third-party API responses exposes the monolith to malformed data injection and unexpectedly large responses.
+
+**Mitigations:**
+
+- Strict response size limits (max 10KB per response)
+- Response schema validation before parsing
+- Timeout enforcement on API calls
+- Sanitize all data before storage
+
+### Credential Management
+
+**Risk:** Partner API keys stored in monolith could be exposed in self-managed instances.
+
+**Mitigations:**
+
+- Current partner APIs (AWS, GCP, Postman) use public endpoints - no credentials needed
+- For future private APIs, use encrypted settings with key rotation
+- Implement allowlist of permitted partner endpoints
+- Audit logging for all partner API configuration changes
+
+### Input Validation
+
+**Risk:** Malicious or malformed tokens could exploit partner APIs or our validation logic.
+
+**Mitigations:**
+
+- Token format validation before API calls
+- Length limits on token values (max 4KB)
+- Character set validation
+- Rate limiting per token pattern to prevent enumeration
+
+### Monitoring and Alerting
+
+Implement comprehensive monitoring to detect security issues
+
+## Alternative Solutions
+
+### SDRS Service Approach (Withheld)
+
+Initially proposed separate service architecture. Rejected after discovering:
+
+- All partner APIs are public
+- No protected credentials needed
+- Added infrastructure complexity for self-managed

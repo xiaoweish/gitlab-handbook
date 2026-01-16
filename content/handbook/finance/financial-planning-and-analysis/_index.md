@@ -343,7 +343,7 @@ Financial Planning & Analysis (FP&A) team is the owner of SSOT for GitLab's **Hi
 - Finance owns the Hiring Plan to ensure there is only one Headcount Forecast and Hiring Plan for the business
 - Hiring Plan increases our predictability as a company and streamlines the hiring process
 - Based on historical time to start data, new requisitions released via RLOA in a quarter can be expected to start in the following quarter at the earliest
-- For questions specific to TA's process and REQ creation, please refer to [TA's section of the handbook](/handbook/hiring/talent-acquisition-framework/req-creation/)
+- For questions specific to TA's process and REQ creation, please refer to [TA's section of the handbook](/handbook/hiring/)
 
 ### Position ID (PID)
 
@@ -363,10 +363,10 @@ Position ID is a unique identifier and is the link between approved headcount an
   - PID simplifies and provides transparency on modeled headcount (attrition and backfill)
   - PID is an unique identifier for positions assigned to all current and future approved headcount
 - PIDs are created and assigned by Corporate FP&A (Corporate) when Hiring Plan is finalized or upon change request of existing position(s)
-  - All approved Planned and Backfill positions are assigned with an GHPID (please refer to [TA's section on GHPID](/handbook/hiring/talent-acquisition-framework/req-creation/))
+  - All approved Planned and Backfill positions are assigned with an GHPID (please refer to [TA's section on GHPID](/handbook/hiring/))
   - Not all positions are assigned with GHPIDs
   - Key difference between GHPID and PID
-    - GHPID has 1-to-1 relationship with an Opening ID in Greenhouse (please refer to [TA section on Opening](/handbook/hiring/talent-acquisition-framework/req-creation/))
+    - GHPID has 1-to-1 relationship with an Opening ID in Greenhouse (please refer to [TA section on Opening](/handbook/hiring/))
     - PID has 1-to-1 relationship with an approval headcount
     - Each PID has 1-to-1 relationship with a GHPID at any given time
     - **Illustrative example:** Employee **A** departs and business decides to backfill the same role

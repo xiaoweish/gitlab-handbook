@@ -47,7 +47,7 @@ The CSSA team is repsonsible for supporting the business via a number of differe
 
 GitLab maintains a number of valubale analytics resources for Customer Success and the broader field organization. Reports and Dashboards can be found in Tableau, Gainsight and Salesforce. Below are some of the more critical resources available:
 
-- [Gainsight](/handbook/customer-success/csm/gainsight/_index.md) 
+- [Gainsight](/handbook/customer-success/csm/gainsight/_index.md)
 - [Use Case Adoption Scoring](/handbook/customer-success/product-usage-data/maturity-scoring.md)
 - [Account Landscape](https://10az.online.tableau.com/#/site/gitlab/views/AccountLandscape/Overview)
 - [Customer 360](https://10az.online.tableau.com/#/site/gitlab/views/Customer360_17097388485010/Customer360LandingPage)

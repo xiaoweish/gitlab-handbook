@@ -7,4 +7,4 @@ description: "This page lists down the information about Robotic Process Automat
 
 ## Robotic Process Automation
 
-This is a placeholder as we compose the rest of the content. 
+This is a placeholder as we compose the rest of the content.

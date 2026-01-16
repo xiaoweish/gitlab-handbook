@@ -3,6 +3,8 @@ title: "Transaction management in Gitaly"
 status: ongoing
 creation-date: "2023-05-30"
 authors: [ "@samihiltunen" ]
+coaches: [ "@tkuah" ]
+dris: [ "@jcaigitlab" ]
 owning-stage: "~devops::enablement"
 toc_hide: true
 ---

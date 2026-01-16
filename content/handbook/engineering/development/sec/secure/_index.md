@@ -21,14 +21,16 @@ To support the success of GitLab by developing highly usable, hiqh quality tools
 
 The Application Security Testing team works on GitLab's [Secure stage](https://about.gitlab.com/stages-devops-lifecycle/#secure).
 
+## AI Prompts
+
 ## Sub-department development people leaders
 
 {{< team-by-manager-slug manager="thomaswoodham" team="Manager(.*)Application Security Testing" >}}
 
 To contact Application Security Testing stage development people leaders, use the following aliases:
 
-* GitLab: `@gitlab-org/secure/managers`
-* Slack: `@s_application_security_testing_managers`
+- GitLab: `@gitlab-org/secure/managers`
+- Slack: `@s_application_security_testing_managers`
 
 ## Team Members
 
@@ -150,18 +152,13 @@ See [QA Process](qa_process.html) for more info.
 
 #### Automation
 
-We use the [security-triage-automation](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation) tool in conjunction with [scheduled pipelines in the release project](https://gitlab.com/gitlab-org/security-products/release/-/blob/master/.gitlab/ci/security-triage-automation.yml?ref_type=heads) to handle the following tasks:
+We use [The Vulnmapper tool](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnmapper) to automate our vulnerability lifecycle, it performs these actions for us
 
-1. [Create security issues for FedRAMP vulnerabilities (Container Scanning results only) still detected on the default branch](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation#process-vulnerabilities-for-a-given-project), executed at least once, on the first day of the month to match with FedRAMP compliance report cadence.
-Note that we do not yet automatically create security issues for non-FedRAMP vulnerabilities. Please see the [Non-FedRAMP vulnerabilities section](#non-fedramp-vulnerabilities) for more details.
-1. [Resolve all vulnerabilities (both FedRAMP and non-FedRAMP) no longer detected on the default branch and close their issues](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation#resolve-vulnerabilities-and-close-their-issues), executed every 2 days.
-
-[The Vulnmapper tool](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnmapper) also provides some [automation to vulnerability management](/handbook/security/product-security/vulnerability-management/automation/) like:
-
-1. Adding labels to security issues to further classify the fix availability (fix_available, fix_unavailable, will_not_be_fixed, etc.).
+1. Creating Actionable Tracking issues with appropriate labels to clarify ownership, operating syste ect. This is filtered to FedRAMP Issues only at this stage.
 1. Creating Deviation Request issues for FedRAMP related security issues that should have one.
+1. Updating & Closing Issues when a vulnerability is resolved.
 
-Note: Our goal is to centralize automation for vulnerability management in the [Vulnmapper tool in the nearest future](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnmapper/-/milestones/4#tab-issues) and standardize our processes across the company. However, so far we're following the existing process based on the [security-triage-automation tool](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation).
+VulnMapper does not close vulnerabilities, this is performed by [Auto resolve vulnerabilites](https://gitlab.com/gitlab-org/gitlab-org-security-policy-project/-/blob/main/.gitlab/security-policies/policy.yml?ref_type=heads#L211) security policy at the `gitlab-org` level is configured to resolve vulnerabilities.
 
 #### Automation failures
 
@@ -177,18 +174,9 @@ and follow the manual security triage process outlined below.
 
 On a weekly basis: review the vulnerability report to resolve no longer detected ones and close related issues. Note: It is not necessary to investigate vulnerabilities that are no longer detected.
 
-1. Visit `Vulnerability Report Dashboards` to verify that there are vulnerabilities that can be resolved.
-2. Execute the `security-triage-automation` tool to [resolve vulnerabilities and close their issues](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation#resolve-vulnerabilities-and-close-their-issues). This tool must be executed separately for each project that have vulnerabilities to resolve.
-3. Verify in `Vulnerability Report Dashboards` that vulnerabilities have been resolved.
-
-#### Manually creating security issues for FedRAMP vulnerabilities
-
-Last working day before the 1<sup>st</sup> of the month, create security issues
-for FedRAMP vulnerabilities of the `CONTAINER_SCANNING` type, and `CRITICAL`, `HIGH`,
-`MEDIUM`, `LOW`, and `UNKNOWN` severity levels by executing the `security-triage-automation`
-tool to [process vulnerabilities for a given project](https://gitlab.com/gitlab-org/secure/tools/security-triage-automation#process-vulnerabilities-for-a-given-project)
-(please make sure to adjust CLI options accordingly). This tool must be executed
-separately for each project.
+1. Visit `Vulnerability Report Dashboards` to verify that there are vulnerabilities that can be resolved by the security policy noted above.
+1. Notify Vulnerability management of these vulnerabilities for investigation.
+1. Vulnmapper will automatically close a tracking issue within 24 hours of the linked vulnerability is marked as resolved.
 
 #### Manually creating deviation requests for FedRAMP vulnerabilities
 
@@ -213,10 +201,6 @@ To do so, use the following procedure.
 
 </details>
 
-##### Troubleshoothing
-
-* **`GITLAB_ACCESS_TOKEN` has expired**. The automation relies on API requests to manage vulnerabilities and issues on various projects. This requires specific permissions and authentication is achieved with a Private Access Token generated on the service account `gl-service-security-triage` (credentials available in 1Password). If the token is expired, a new one (with `api` scope) must be generated by signing in with this account on gitlab.com and then the new value must be configured in [the settings](https://gitlab.com/gitlab-org/security-products/release/-/settings/ci_cd) of the `release` project.
-
 ##### FedRAMP vulnerabilities
 
 To ensure compliance, the management of FedRAMP vulnerabilities is handled by [automation](#automation). Please check the manual process fallback for additional details.
@@ -230,10 +214,10 @@ In the meantime, we favor a more specialized approach for these vulnerabilities 
 
 500 errors on gitlab.com are reported to Sentry. Below are some quick links to pull up Sentry errors related to Application Security Testing.
 
-* StoreSecurityReports Worker - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+StoreSecurityReportsWorker&statsPeriod=14d
-* SyncSecurityReportsToReportApprovalRules Worker - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+SyncSecurityReportsToReportApprovalRulesWorker&statsPeriod=14d
-* Vulnerabilities - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+vulnerabilities&statsPeriod=14d
-* On-Demand DAST - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+Dast&statsPeriod=14d
+- StoreSecurityReports Worker - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+StoreSecurityReportsWorker&statsPeriod=14d
+- SyncSecurityReportsToReportApprovalRules Worker - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+SyncSecurityReportsToReportApprovalRulesWorker&statsPeriod=14d
+- Vulnerabilities - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+vulnerabilities&statsPeriod=14d
+- On-Demand DAST - https://sentry.gitlab.net/gitlab/gitlabcom/?query=is%3Aunresolved+Dast&statsPeriod=14d
 
 #### Brainstorming sessions
 
@@ -248,18 +232,18 @@ Brainstorming Sessions Doc (Internal): https://docs.google.com/document/d/179JL5
 
 *Examples of previous brainstorming topics:*
 
-* [Reduce false positives in Security reports](https://gitlab.com/gitlab-org/gitlab/issues/33934)
-* How to manage occurrence uniqueness identification in the common report format? (CompareKey)
-* [One file with syntax errors should not stop SAST and similar kind of jobs from running](https://gitlab.com/gitlab-org/gitlab/issues/7102)
+- [Reduce false positives in Security reports](https://gitlab.com/gitlab-org/gitlab/issues/33934)
+- How to manage occurrence uniqueness identification in the common report format? (CompareKey)
+- [One file with syntax errors should not stop SAST and similar kind of jobs from running](https://gitlab.com/gitlab-org/gitlab/issues/7102)
 
 #### Resources
 
-* [How to triage a QA test pipeline failure](https://docs.gitlab.com/development/testing_guide/end_to_end/debugging_end_to_end_test_failures/)
-* [Beginner's guide to writing end-to-end tests](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/beginners_guide.html)
-* [GitLab QA README](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa)
-* [GitLab QA Scenarios](https://gitlab.com/gitlab-org/gitlab-qa/-/blob/master/docs/what_tests_can_be_run.md)
-* [E2E info for GitLab developers](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/)
-* [Quality training video material](https://www.youtube.com/playlist?list=PL05JrBw4t0KoNUmi5MOeNURxjl_BtUBxH)
+- [How to triage a QA test pipeline failure](https://docs.gitlab.com/development/testing_guide/end_to_end/debugging_end_to_end_test_failures/)
+- [Beginner's guide to writing end-to-end tests](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/beginners_guide.html)
+- [GitLab QA README](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa)
+- [GitLab QA Scenarios](https://gitlab.com/gitlab-org/gitlab-qa/-/blob/master/docs/what_tests_can_be_run.md)
+- [E2E info for GitLab developers](https://docs.gitlab.com/ee/development/testing_guide/end_to_end/)
+- [Quality training video material](https://www.youtube.com/playlist?list=PL05JrBw4t0KoNUmi5MOeNURxjl_BtUBxH)
 
 #### Product Documentation
 
@@ -280,21 +264,21 @@ For that, we rely on the [geekbot](https://geekbot.com/) slack plugin to automat
 
 ##### Standup messages format
 
-* Use the "`description in backquote` + `[link to issue](#)`" format when mentioning issues in your standup report.
-* Prepend CI status icons to the answer lines for `What did you do since yesterday?` to denote the current state:
-  * ![Accomplished](/images/engineering/development/sec/secure/ci-success.svg) for successfully accomplished tasks (`:ci_passing:` emoji)
-  * ![Overdue](/images/engineering/development/sec/secure/ci-failed.svg) for tasks that were due on some period of time but were not accomplished (`:ci_failing:` emoji)
-  * ![In progress](/images/engineering/development/sec/secure/ci-running.svg) for tasks currently in progress (`:ci_running:` emoji)
-  * ![Paused](/images/engineering/development/sec/secure/ci-pending.svg) for paused or postponed tasks (`:ci_pending:` emoji)
-  * any other `:ci_...` icon you find applicable
+- Use the "`description in backquote` + `[link to issue](#)`" format when mentioning issues in your standup report.
+- Prepend CI status icons to the answer lines for `What did you do since yesterday?` to denote the current state:
+  - ![Accomplished](/images/engineering/development/sec/secure/ci-success.svg) for successfully accomplished tasks (`:ci_passing:` emoji)
+  - ![Overdue](/images/engineering/development/sec/secure/ci-failed.svg) for tasks that were due on some period of time but were not accomplished (`:ci_failing:` emoji)
+  - ![In progress](/images/engineering/development/sec/secure/ci-running.svg) for tasks currently in progress (`:ci_running:` emoji)
+  - ![Paused](/images/engineering/development/sec/secure/ci-pending.svg) for paused or postponed tasks (`:ci_pending:` emoji)
+  - any other `:ci_...` icon you find applicable
 
 **Example:**
 
 What did you do since yesterday?
 
-* ![Accomplished](/images/engineering/development/sec/secure/ci-success.svg) Accomplished the `Spotbugs java analyzer compareKey is not unique` [https://gitlab.com/gitlab-org/gitlab-ee/issues/10860](https://gitlab.com/gitlab-org/gitlab-ee/issues/10860)
-* ![In progress](/images/engineering/development/sec/secure/ci-running.svg) Still working on `Allow guests to create an issue from a vulnerability` [https://gitlab.com/gitlab-org/gitlab-ee/issues/7813](https://gitlab.com/gitlab-org/gitlab-ee/issues/7813)
-* ![Overdue](/images/engineering/development/sec/secure/ci-failed.svg) Catch-up on all emails and threads after the vacation
+- ![Accomplished](/images/engineering/development/sec/secure/ci-success.svg) Accomplished the `Spotbugs java analyzer compareKey is not unique` [https://gitlab.com/gitlab-org/gitlab-ee/issues/10860](https://gitlab.com/gitlab-org/gitlab-ee/issues/10860)
+- ![In progress](/images/engineering/development/sec/secure/ci-running.svg) Still working on `Allow guests to create an issue from a vulnerability` [https://gitlab.com/gitlab-org/gitlab-ee/issues/7813](https://gitlab.com/gitlab-org/gitlab-ee/issues/7813)
+- ![Overdue](/images/engineering/development/sec/secure/ci-failed.svg) Catch-up on all emails and threads after the vacation
 
 **Slack Channels:**
 
@@ -326,17 +310,17 @@ In addition to this, each group in Application Security Testing conducts a weekl
 In addition to keeping yourself informed, team members are encouraged to keep others informed as well. Application Security Testing groups have adopted a practice of including the following topics as standing agenda items in their weekly meetings, with example
 topics for each bullet point.
 
-* **Current status**
-  * Work recently achieved against top priorities for that milestone.
-    * Pre-recorded demos are appreciated and encouraged as part of these updates.
-  * Newly discovered scope or dependencies.
-* **Risks**
-  * Issues which are blocked or slowed, impacting whether they can be delivered in the desired timeframe.
-* **Help wanted**
-  * Issues or topics on which the team or individuals on the team are getting stuck and could use some help.
-* **Praise**
-  * Anyone doing a great job and you want to give them kudos?
-  * Any bit of work which has been delivered that's exceptional?
+- **Current status**
+  - Work recently achieved against top priorities for that milestone.
+    - Pre-recorded demos are appreciated and encouraged as part of these updates.
+  - Newly discovered scope or dependencies.
+- **Risks**
+  - Issues which are blocked or slowed, impacting whether they can be delivered in the desired timeframe.
+- **Help wanted**
+  - Issues or topics on which the team or individuals on the team are getting stuck and could use some help.
+- **Praise**
+  - Anyone doing a great job and you want to give them kudos?
+  - Any bit of work which has been delivered that's exceptional?
 
 Engineering Managers are responsible for populating this section of weekly group meetings, though everyone can contribute. In addition to helping the group keep itself informed about what's happening each week, the SEM for Application Security Testing will collect
 this information weekly and broadcast a curated list to the section.
@@ -354,7 +338,7 @@ See [Application Security Testing Engineering Planning](/handbook/engineering/de
 
 The Application Security Testing Team follows the coding standards and style guidelines outlined in the company-wide [Contributor and Development Docs](https://docs.gitlab.com/ee/development/), however, please consult the following guidelines which are specific to the Application Security Testing Team:
 
-* [Application Security Testing Team Go standards and style guidelines](https://docs.gitlab.com/ee/development/go_guide/#secure-team-standards-and-style-guidelines)
+- [Application Security Testing Team Go standards and style guidelines](https://docs.gitlab.com/ee/development/go_guide/#secure-team-standards-and-style-guidelines)
 
 #### Cross group collaboration
 
@@ -390,5 +374,5 @@ Each group's EM or delegated DRI is responsible to prepare and schedule the retr
 
 ## Common Links
 
-* [#s_application-security-testing](https://gitlab.slack.com/archives/s_application-security-testing) in Slack
-* [Security Glossary](https://docs.gitlab.com/ee/user/application_security/terminology/)
+- [#s_application-security-testing](https://gitlab.slack.com/archives/s_application-security-testing) in Slack
+- [Security Glossary](https://docs.gitlab.com/ee/user/application_security/terminology/)

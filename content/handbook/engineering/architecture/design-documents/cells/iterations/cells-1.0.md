@@ -5,6 +5,9 @@ title: "Cells: 1.0"
 toc_hide: true
 ---
 
+**NOTE:** The phase names Cells 1.0, 1.5, and 2.0 are replaced by Protocells.**
+A lot of work done in Cells 1.0 carries over to Protocells as is.
+
 This document describes a technical proposal for a Cells 1.0.
 
 Cells 1.0 is a first iteration of the cellular architecture. The Cells 1.0 target is to deliver a solution
@@ -84,12 +87,11 @@ The following statements describe a low-level development proposal to achieve th
 1. Database properties:
 
     1. Each primary key in the database is unique across the cluster. We use database sequences that are allocated by the Topology Service.
-    1. We require each table to be classified: to be cluster-wide or Cell-local.
+    1. We require each table to be classified: to be Organization, or Cell-local.
     1. We follow a model of eventual consistency:
-        1. All cluster-wide tables are stored in a Cell-local database.
-            1. All cluster-wide tables retain unique constraints across the whole cluster.
-        1. Locally stored cluster-wide tables contain information required by this Cell only.
-        1. The cluster-wide tables are restricted to be modified by the Cell that is authoritative over the particular record:
+        1. All tables are stored in a Cell-local database.
+            1. All cluster-wide attributes retain unique constraints across the whole cluster.
+        1. The cluster-wide attribute are restricted to be modified by the Cell that is authoritative over the particular record:
             1. The user record can be modified by the given Cell only if that Cell is the authoritative source of this record.
             1. In Cells 1.0 we are likely to not be replicating data across cluster,
                so the authoritative source is the Cell that contains the record.
@@ -103,70 +105,6 @@ The following statements describe a low-level development proposal to achieve th
     1. We implement a routing service that performs secret-based routing based on the prefix.
     1. The routing service is implemented as a Cloudflare Worker and is run on edge. The routing service defines a set of rules, and uses Topology Service to classify how to route data.
     1. Cells are exposed over the public internet, but might be guarded with Zero Trust.
-
-### Architecture overview
-
-```plantuml
-@startuml
-
-cloud "Cloudflare" as CF {
-  [Routing Service Worker] as CF_RSW
-}
-
-node "GitLab Inc. Infrastructure" {
-  node "Cell Services" as Cell_Services {
-    [Topology Service] as TS
-    [Cloud Spanner] as TS_CS
-
-    TS --> TS_CS
-  }
-
-  node "A Cell" as Cell {
-    frame "GitLab Rails" as Cell_Rails {
-      [Puma + Workhorse + LB] as Cell_Puma
-      [Sidekiq] as Cell_Sidekiq
-    }
-
-    [Container Registry] as Cell_Registry
-
-    database DB as Cell_DB {
-      frame "PostgreSQL Cluster" as Cell_PSQL {
-        package "ci" as Cell_PSQL_ci {
-          [gitlab_ci] as Cell_PSQL_gitlab_ci
-        }
-
-        package "main" as Cell_PSQL_main {
-          [gitlab_main_clusterwide] as Cell_PSQL_gitlab_main_clusterwide
-          [gitlab_main_cell] as Cell_PSQL_gitlab_main_cell
-        }
-
-        PC_PSQL_main -[hidden]-> Cell_PSQL_ci
-      }
-
-      frame "Redis Cluster" as Cell_Redis {
-        [Redis (many)] as Cell_Redis_many
-      }
-
-      frame "Gitaly Cluster" as Cell_Gitaly {
-        [Gitaly Nodes (many)] as Cell_Gitaly_many
-      }
-    }
-
-    Cell_Rails -[hidden]-> Cell_DB
-  }
-
-}
-
-CF_RSW --> Cell_Puma
-CF_RSW --> Cell_Registry
-CF_RSW --> Cell_Puma
-CF_RSW --> Cell_Registry
-CF_RSW --> TS
-Cell_Puma --> TS
-Cell_Sidekiq --> TS
-
-@enduml
-```
 
 ### Problems
 
@@ -197,8 +135,6 @@ All services supported are described in dedicated documented about [Topology Ser
 
 - The proposal is lean:
   - Each Cell holds only a fraction of the data that is required for the cluster to operate.
-  - The tables marked as `main_clusterwide` that are stored locally can be selectively replicated across Cells following a mesh-architecture.
-    - Based on the assumption that Cells require only a fraction of shared data (like users), it is expected that Cells might need a small percentage of records across the whole cluster.
 - The Topology Service is a single point of failure:
   - Reduced set of features allows to make it highly-available service.
   - Use highly-available database solution (Cloud Spanner).
@@ -209,16 +145,12 @@ All services supported are described in dedicated documented about [Topology Ser
   - The application is responsible to support API compatibility across versions, allowing us to easily support many versions of the application running from day zero.
 - Database migrations.
   - Work out of the box, and are isolated to the Cell.
-  - Because we don't share databases across Cells, the Cell has full ownership of `main_clusterwide` tables.
-  - Fixing all the cross-joins between cluster-wide tables and cell-local tables is a large work.
-        Storing `main_clusterwide` tables locally in each cell allows us to save time for the first iteration.
 
 ## Cons
 
-- We intentionally split data for tables marked as `main_clusterwide` across all cluster cells.
-  - These tables will be selectively replicated (likely) outside of the application to allow Cells to share data.
+- We intentionally split cluster-wide data across all cluster cells.
   - We effectively reinvent database replication to some extent.
-- We are severely limited by how many tables can be made `main_clusterwide`. Exposing many tables is a significant amount of additional code to allow cross-Cell interaction.
+- We are severely limited by how many attributes can be made cluster-wide. Exposing lots of data is a significant amount of additional code to allow cross-Cell interaction.
   - We require all tables to be classified. We want to ensure data consistency across the cluster if records are replicated.
 
 ## Features on GitLab.com that are not supported on Cells
@@ -245,7 +177,7 @@ The table below is a comparison between the existing GitLab.com features, and no
 | Global search | Each cell will have an isolated search cluster. With Cells 1.0, global search will only work within the cell. See the [Cells: Global Search design document](../impacted_features/global-search.md) for more details. |
 | Paid subscription flows | CustomersDot relies on [path based](https://gitlab.com/gitlab-org/gitlab/-/issues/466369) and [OAuth token](https://gitlab.com/gitlab-org/gitlab/-/issues/465811) routing for Single Sign-On and fetching/updating data on GitLab. Without these, all requests from CustomersDot will go to the legacy Cell. |
 | Legacy CI_JOB_TOKEN | The legacy CI_JOB_TOKEN cannot be routed because it does not contain routing information, and can be passed in the request body. Customers will need use the JWT format in order to be able to utilise CI_JOB_TOKEN outside of the legacy cell. |
-| [OAuth Provider](https://docs.gitlab.com/integration/oauth_provider/) [OIDC Provider](https://docs.gitlab.com/integration/openid_connect_provider/) | OAuth/OIDC application provide a mechanism for third party and first party services to integrate to Gitlab. Since cross cell communication is limited in cells 1.0, we can not reliably implement Oauth applications |
+| [OAuth Provider](https://docs.gitlab.com/integration/oauth_provider/) [OIDC Provider](https://docs.gitlab.com/integration/openid_connect_provider/) | OAuth/OIDC application provide a mechanism for third party and first party services to integrate to GitLab. Since cross cell communication is limited in cells 1.0, we can not reliably implement Oauth applications |
 | Group SAML | Group SAML will not be available outside legacy cell [open issue for cell 1.5](https://gitlab.com/gitlab-org/gitlab/-/issues/443478)|
 
 ## Phases
@@ -619,7 +551,7 @@ Details:
 
 1. How would we synchronize `users` across Cells?
 
-    We build out-of-band replication of tables marked as `main_clusterwide`. We have yet to define
+    We build out-of-band replication. We have yet to define
     if this would be better to do with an `API` that is part of Rails, or using the Dedicated service.
     However, using Rails would likely be the simplest and most reliable solution, because the
     application knows the expected data structure.

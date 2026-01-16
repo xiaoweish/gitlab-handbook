@@ -29,7 +29,7 @@ To start, let's create a new project in the lab environment:
 
 1. Select **Create project runner**.
 
-1. Select **Run untagged jobs**, leave all other settings as default, and select **Create runner**.
+1. Add `node` as a tag inside of the tag box, ensure that **Run untagged jobs** remains unchecked, leave all other settings as default, and select **Create runner**.
 
 1. Ensure that Linux is selected as your operating system.
 
@@ -51,7 +51,13 @@ We will manage the association of the runner and deployment of runner configurat
 
 Let's take a look at how this is structured:
 
-1. First, let's add our token securely to our project as a project-level variable. Navigate to **Settings > CI/CD** and expand the **Variables** section. Select **Add variable**. In the pane on the right, type GITLAB_RUNNER_TOKEN into the **Key** field, and paste your runner token into the **Value** field.
+1. First, let's add our token securely to our project as a project-level variable. Navigate to **Settings > CI/CD** and expand the **Variables** section.
+
+1. Select **Add variable**. In the pane on the right, type GITLAB_RUNNER_TOKEN into the **Key** field, and paste your runner token into the **Value** field.
+
+1. Set the **Visibility** of your variable to **Visible**. This will make sure that the value written to the `config.toml` file is not set to **[MASKED]**, which is the value printed out for masked variables.
+
+1. Click **Add variable**.
 
 1. Navigate to your project repository.
 
@@ -162,6 +168,8 @@ When this runner is created, it will have a `config.toml` file that defines the 
           network_mtu = 0
       ```
 
+1. Double check that the `token:` value does not have `[MASKED]`. If it does, Your GITLAB_RUNNER_TOKEN is set to masked and not visible.
+
 1. Make a note of this output, as you will need it in the next task.
 
 ## Task E. Editing your runner configuration
@@ -257,7 +265,7 @@ To make these changes, we will push a `config.toml` file to the runner.
           - ssh-keyscan -t rsa,ed25519 $ip >> ~/.ssh/known_hosts
         script:
           - ssh root@$ip 'gitlab-runner unregister --all-runners'
-          - ssh root@$ip 'gitlab-runner register --non-interactive --url https://ilt.gitlabtraining.cloud --executor "docker" --docker-image alpine:latest  --token your-runner-token'
+          - ssh root@$ip 'gitlab-runner register --non-interactive --url https://ilt.gitlabtraining.cloud --executor "docker" --docker-image alpine:latest  --token '"$GITLAB_RUNNER_TOKEN"'
           - scp config.toml root@$ip:/etc/gitlab-runner/config.toml
           - ssh root@$ip 'gitlab-runner restart'
           - ssh root@$ip 'cat /etc/gitlab-runner/config.toml'
@@ -273,26 +281,20 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
 
 1. Navigate to your `CICD Runner` project.
 
-1. Start by disabling instance level runners to ensure the jobs run on your project runner. To do this, navigate to **Settings > CI/CD**.
-
-1. Click the arrow next to **Runners** to expand the Runners section.
-
-1. Toggle Enable instance runners for this project **off**.
-
 1. Navigate back to your code repository.
 
 1. Select **+ > New file**.
 
 1. For the filename, type `Dockerfile`. Add the following content:
 
-      ```Docker
+      ```Dockerfile
       FROM node:latest
 
       WORKDIR /app
       CMD ["npm", "start"]
       ```
 
-1. Select **Commit changes**.
+1. Commit this file.
 
 1. Select your `.gitlab-ci.yml` file.
 
@@ -321,25 +323,13 @@ To test the runner, let's create a basic Docker in Docker configuration to use f
           - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
           - docker build -t $IMAGE .
           - docker push $IMAGE
+        tags:
+          - node
       ```
 
 1. Select **Commit changes**.
 
 When your pipeline runs, you should see your job succeed using your new Docker runner!
-
-## Task G. Disabling the runner
-
-For future labs, it is best to use the instance runners to ensure consistency in your results. To allow for this, disable your custom runner using the following steps:
-
-1. Navigate to your project.
-
-1. Select **Settings > CI/CD**.
-
-1. Click the arrow next to **Runners** to expand the Runners section.
-
-1. Toggle **Enable instance runners for this project** to **on**.
-
-1. Pause your assigned project runner by selecting the pause button.
 
 ## Lab Guide Complete
 
@@ -347,4 +337,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you wish to make a change to the *Hands-On Guide for GitLab Advanced CI/CD*, please submit your changes via Merge Request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

@@ -56,17 +56,17 @@ Organization members can get access to Groups and Projects in an Organization as
 - A Non-Member: this grants access to public and internal Groups and Projects of
   that Organization. To access a private Group or Project in an Organization, a
   user must become a member. Internal visibility will not be available for
-  Organization in Cells 1.0.
+  Organization initially.
 
 Organization members can be managed in the following ways:
 
 - As [Enterprise Users](https://docs.gitlab.com/ee/user/enterprise_user/index.html), managed by the
   Organization. This includes control over their User account and the ability to
-  block the User. In the context of Cells 1.0, Organization members will
+  block the User. In the context of Protocells, Organization members will
   essentially function like Enterprise Users.
 - As Non-Enterprise Users, managed by the default Organization. Non-Enterprise Users
   can be removed from an Organization, but the User keeps ownership of
-  their User account. This will only be considered post Cells 1.0.
+  their User account. This will only be considered post Protocells.
 
 Enterprise Users are only available to Organizations with a Premium or Ultimate
 subscription. Organizations on the free tier will only be able to host
@@ -77,8 +77,8 @@ Non-Enterprise Users.
 Users are visible across all Organizations. This allows Users to move between
 Organizations. Users can join an Organization by:
 
-1. Being invited by an Organization Owner. Because Organizations are private on
-   Cells 1.0, only the Organization Owner can add new Users to an Organization
+1. Being invited by an Organization Owner. Because Organizations are private for
+   now, only the Organization Owner can add new Users to an Organization
    by iniviting them to create an account.
 
 1. Becoming a Member of a Namespace (Group, Subgroup, or Project) contained
@@ -105,7 +105,7 @@ TBD
 
 ## When can Users see an Organization?
 
-For Cells 1.0, an Organization can only be private. Private Organizations can
+For Protocells, an Organization can only be private. Private Organizations can
 only be seen by their Organization members. They can only contain private Groups
 and Projects.
 
@@ -221,7 +221,7 @@ There are two charts as the flow is different for each:
 
 ## How can Users switch between different Organizations?
 
-For Organizations in the context of Cells 1.0, Users will only be able to be
+For Organizations in the context of Cells, Users will only be able to be
 part of a single Organization. If a user wants to be part of multiple
 Organizations, they have to join every additional Organization with a new user
 account.

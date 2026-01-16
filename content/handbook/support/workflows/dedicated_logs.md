@@ -66,7 +66,7 @@ directly with the customer by default. If you think sharing the log entry would
 benefit the customer, please read
 [Sharing internal logs, data & graphs](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs).
 
-GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/configure_instance/#access-to-application-logs).
+GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/monitor/#request-access-to-application-logs).
 
 #### Log requests older than 7 days
 
@@ -133,7 +133,7 @@ Gitaly related fields:
 - `grpc.request.repoPath:`  Project hash id path.
 - `grpc.request.repoStorage:` Which Gitaly storage houses the repo
 - `grpc.method:` The name of the gRPC method
-- `grpc.request.fullMethod:` The fully qualified name gRPC method, includes the service and method name 
+- `grpc.request.fullMethod:` The fully qualified name gRPC method, includes the service and method name
 
 SAML related fields:
 
@@ -189,11 +189,28 @@ To find all logs where the HTTP response status code is in the [4xx client error
 
 It can be useful to temporarily disable a filter to change the view of logs.
 
-To temporarily disable a filter, click the text of the filter to get a menu of options, and select `Temporarily disable.` 
+To temporarily disable a filter, click the text of the filter to get a menu of options, and select `Temporarily disable.`
 ![Filter menu showing Temporarily disable option](/images/support/workflows/assets/dedicated_logs_temp_disable_filter.png "Temporarily diasble")
 
-To re-enable a filter, click the text of the filter and select `Re-enable.` 
+To re-enable a filter, click the text of the filter and select `Re-enable.`
 ![Filter menu showing Re-enable option](/images/support/workflows/assets/dedicated_logs_re-enable_filter.png "Re-enable")
+
+#### Creating indexes for fields
+
+Sometimes an OpenSearch field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
+
+To refresh the mappings and update the indexes you can (using the Support login):
+
+1. Open the hamburger menu (top left)
+1. Click `Stack Management` (`Management` section right at the bottom)
+1. Click `Index Patterns`
+1. Click on the pattern you want to refresh
+1. Click the "refresh" (circular arrow) on the top right, between the star and trash can
+1. Click `Refresh` in the dialog
+
+The `Fields` count will go up.
+
+You can now go back to the log search page and filter on the field.
 
 ### Examples
 

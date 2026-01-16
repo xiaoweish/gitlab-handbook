@@ -58,26 +58,11 @@ A team member or applicant in need of a reasonable accommodation should make the
 
 **Team Member Relations Team (TMR):** Will serve as a liaison between manager, team member/candidate, and the team member's or candidate's physician and will provide input to the team member's or candidate's request for a medical restriction and/or accommodation as it relates to the job requirements and working conditions, when appropriate. The TMR team will verify and/or clarify the team member's claim of a medical and/or medical restriction, when necessary, once an accommodation is requested. They will also monitor the need for the restriction beyond the expiration date of the restriction.
 
-**Talent Acquisition:** Will assist the Team Member Relations team in identifying potential work assignments for which the candidate is qualified. They will also ensure accommodations are made available for the application process.
+**Talent Acquisition:** In situations where a team member cannot perform their original role with/without reasonable accommodation, TA will assist the Team Member Relations team in identifying whether open roles exist for which the team member is qualified that could serve as a reasonable accommodation. They will also ensure accommodations are made available for the application process.
 
 ### Qualified Individuals with Disabilities
 
 Qualified individuals with disabilities are defined as individuals with disabilities who can perform the essential functions of the job in question with or without reasonable accommodation. Per the Americans with Disabilities Act (ADA), a disability means, with respect to an individual: a physical or mental impairment that substantially limits one or more of the major life activities of such individual; a record of such an impairment; or being regarded as having such an impairment as described in [Section 36.105](https://www.ada.gov/regs2010/titleIII_2010/titleIII_2010_regulations.htm#a105), paragraph (f) of the ADA. So to clarify, you may have been or currently be diagnosed by a disability as per the ADA and not feel that it ***substantially*** limits your life activities and **still** self-identify as having a disability status.
-
-Please find an overarching list of what can fall into the [disability defition per the ADA](https://www.ada.gov/regs2010/titleIII_2010/titleIII_2010_regulations.htm#a105), including but not limited to:
-
-- Developmental disabilities, for example, cerebral palsy or autism spectrum disorder
-- Traumatic brain injuries
-- Deafness or serious difficulty hearing, benefiting from, for example, American Sign Language
-- Blindness or serious difficulty seeing even when wearing glasses
-- Missing extremities (arm, leg, hand and/or foot)
-- Significant mobility impairments, benefitting from the utilization of a wheelchair, scooter, walker, leg brace(s) and/or other supports
-- Partial or complete paralysis (any cause)
-- Epilepsy and other seizure disorders
-- Intellectual disabilities (formerly described as mental retardation)
-- Significant psychiatric disorders, for example, bipolar disorder, schizophrenia, PTSD, or major depression
-- Dwarfism
-- Significant disfigurement, for example, disfigurements caused by burns, wounds, accidents, or congenital disorders
 
 And not all disabilities are obvious to the eye. These are known as invisible disabilities. An invisible disability is a physical, mental, or neurological condition that can't be seen from the outside. But it can impact someone's movements, senses, or activities, according to the [Invisible Disabilities Association](https://invisibledisabilities.org/). Some examples of invisible disabilities include autism spectrum disorder, depression, diabetes, and learning and thinking differences such as ADHD and dyslexia. Invisible disabilities can also include symptoms such as chronic pain, fatigue, and dizziness.
 
@@ -299,4 +284,4 @@ All documents related to the background check process must be retained for the m
 
 ### Financial Checks
 
-Finance team members **only** will be required to participate in a federal check through Sterling, which searches for any tax-related or financial offenses. See the [Initiating a Background Check through Greenhouse](/handbook/hiring/talent-acquisition-framework/coordinator/#initiating-a-background-check-through-greenhouse) section for process details.
+Finance team members **only** will be required to participate in a federal check through Sterling, which searches for any tax-related or financial offenses. See the [Initiating a Background Check through Greenhouse](/handbook/hiring) section for process details.

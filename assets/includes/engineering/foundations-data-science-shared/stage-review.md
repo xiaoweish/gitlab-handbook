@@ -3,6 +3,6 @@ The Engineering Stage Review is a monthly Engineering Manager meeting designed t
 **Format:**
 - 50-minute monthly sessions, split into two parts:
 	- Data Science Session (covering AI Framework, Custom Models, MLOps, Duo Chat)
-	- AI Powered & Foundations Session (covering Duo Workflow, Global Search, Design System, Personal Productivity, Import & Integrate)
+	- AI Powered & Foundations Session (covering Agent Foundations, Global Search, Design System, Personal Productivity, Import & Integrate)
 - Each team has approximately 10 minutes for review
 - Metrics and updates are submitted 24 hours before the meeting for async review

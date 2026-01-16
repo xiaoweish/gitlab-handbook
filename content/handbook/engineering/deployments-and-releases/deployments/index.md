@@ -51,14 +51,14 @@ A package is deployed to GitLab.com in the following steps:
 
 1. At regular intervals, an automated task in release-tools searches for the latest available package that has completed building.
 
-   1a. When a built package is found, it is automatically deployed to gstg-cny, [the canary stage of staging.gitlab.com](/handbook/engineering/infrastructure/environments/#staging-canary).
+   1a. When a built package is found, it is automatically deployed to gstg-cny, [the canary stage of staging.gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#staging-canary).
 
-   1b. In parallel, the same package is deployed to the [Staging-ref environment, gstg-ref](/handbook/engineering/infrastructure/environments/#staging-ref)
+   1b. In parallel, the same package is deployed to the [Staging-ref environment, gstg-ref](/handbook/engineering/infrastructure-platforms/environments/#staging-ref)
 1. A set of automated QA end-to-end/integration tests are run. Note that two sets of blocking QA tests are executed, one targeting gstg-cny and the other targeting staging (gstg). This is designed to assist with exposing issues arising in mixed deployment environments, where multiple versions of GitLab components are deployed that share services such as the database
-1. After passing, the package is automatically deployed to gprd-cny, [the canary stage of gitlab.com](/handbook/engineering/infrastructure/environments/#production-canary), where [covering the canary stage and how to use it](/handbook/engineering/infrastructure/environments/canary-stage) can take place. This means that specific projects (like `gitlab-org/gitlab`) as well as a small amount of end user traffic will be using the new package.
+1. After passing, the package is automatically deployed to gprd-cny, [the canary stage of gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#production-canary), where [covering the canary stage and how to use it](/handbook/engineering/infrastructure-platforms/environments/canary-stage) can take place. This means that specific projects (like `gitlab-org/gitlab`) as well as a small amount of end user traffic will be using the new package.
 1. Like with deployment to staging-canary above, two sets of automated QA end-to-end/integration tests are run. One targets the canary stage of production, the other targets the main stage (to ensure the new and old code are still functional). Note that the `smoke` and `reliable` tests targeting production canary (gprd-cny) are blocking.
-1. After 30 minutes in the [canary stage of gitlab.com](/handbook/engineering/infrastructure/environments/#production-canary), and provided no new exceptions or alerts are reported, the package is considered to be ready for deployment to [gitlab.com](/handbook/engineering/infrastructure/environments/#production) and [staging.gitlab.com](/handbook/engineering/infrastructure/environments/#staging)
-1. The promotion to [gitlab.com](/handbook/engineering/infrastructure/environments/#production) and [staging.gitlab.com](/handbook/engineering/infrastructure/environments/#staging) is triggered manually by the release
+1. After 30 minutes in the [canary stage of gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#production-canary), and provided no new exceptions or alerts are reported, the package is considered to be ready for deployment to [gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#production) and [staging.gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#staging)
+1. The promotion to [gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#production) and [staging.gitlab.com](/handbook/engineering/infrastructure-platforms/environments/#staging) is triggered manually by the release
 managers. Ongoing incidents or Change Requests with the `blocks deployments` label will prevent a package from being deployed to gstg (staging) and gprd (production). Note that deployments to canary (both gstg-cny and gprd-cny)
 will not be blocked. Migrations will also not be blocked since they are executed during canary deployments. However, post deploy migrations will be blocked.
 1. Deployment to the staging environment
@@ -71,8 +71,9 @@ involved in the process that their change is going through environments
 ### Post-deploy migration (PDM) execution
 
 To make GitLab.com packages rollbackable, the [post-deploy migrations](https://docs.gitlab.com/ee/development/database/post_deployment_migrations.html) are independent from the GitLab.com deployment process. These migrations
-are run in staging and production environments through the post-deploy migration pipeline that is triggered on a daily basis at the discretion of
-the release managers.
+are run in staging and production environments through the post-deploy migration (PDM) pipeline. The PDM is executed manually by release managers as part of standard operational procedures. To minimize the risk of production incidents while ensuring minimal organic traffic, release managers schedule PDM execution during the transition period between APAC end-of-business and EMEA start-of-business hours (between approximately 06:00 UTC and 09:00 UTC).
+
+While the standard cadence targets daily execution, the actual PDM execution depends on GitLab.com availability and may be deferred to accommodate critical release management processes.
 
 ![Post deploy migration pipeline](/images/engineering/deployments-and-releases/deployments/post-deploy-migration-pipeline.png)
 
@@ -87,7 +88,6 @@ When a release manager executes the post-deploy migration pipeline:
 Details of this pipeline can be found in the [post-deploy migration pipeline documentation](https://gitlab.com/gitlab-org/release/docs/-/tree/master/general/post_deploy_migration).
 
 To determine if a post-deploy migration has been executed [please see this guide](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/post_deploy_migration/readme.md) for more information.
-If, after 48 hours from the merge of your MR, you already have determined with the guide above that your Post-deploy migration has not yet run, and you have questions, please reach out to Release Managers on the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
 
 ### Deployment Rollbacks
 
@@ -115,9 +115,13 @@ Example of the Staging environment rollback pipeline:
 
 ### Deployment blockers
 
+#### Blocking deployments with an incident
+
+> **Warning:** When the `blocks deployments` flag is active, migrations (not post deployment migrations) will still continue to be executed. See [What does the `blocks deployments` flag do?](#what-does-the-blocks-deployments-flag-do) for details.
+
 Anyone can **halt or block a deployment to Production** by:
 
-1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident):
+1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident):
    - Declaring a **severity1** or **severity2** incident will **default to blocking deployments**.
    - Declaring **severity3** and **severity4** will default *"Blocks Deployments"* to **"no"**.
    - Changing from a **severity3 or lower** to **severity2 or higher** will **set** the *"Blocks Deployments"* flag, unless it has been manually changed.
@@ -127,6 +131,19 @@ Anyone can **halt or block a deployment to Production** by:
 
 3. Alert the Release Managers in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
 
+##### What does the `blocks deployments` flag do?
+
+When the `blocks deployments` flag is set:
+
+- **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
+- **Migrations are not blocked**: Database migrations execute as part of canary deployments. If you would like to block migrations, please [contact Release Managers](/handbook/engineering/deployments-and-releases/#how-to-contact-a-release-manager)
+- **Main environment promotions are blocked**: Promotions to staging (gstg) and production (gprd) are prevented
+- **Post-deploy migrations are blocked**: The post-deployment migration pipeline is blocked
+
+This design ensures continuous validation of code changes and migrations while creating deploy pressure only for main environment promotions.
+
+#### Blocking deployments during change lock periods
+
 In addition, automated deployments to **any production environment** (including [canary]), are
 halted during the change lock period. Currently, the change lock period is between every **Friday 23:00 UTC and Monday 06:00 UTC** as well as during any [scheduled Production Change periods](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl).
 
@@ -134,11 +151,11 @@ During the change lock period, manual deployment can be triggered through GitLab
 
 Deployments to production will be blocked by the following events:
 
-1. An [active incident with the `blocks deployment` label](/handbook/engineering/infrastructure/incident-management/#labeling).
+1. An [active incident with the `blocks deployment` label](/handbook/engineering/infrastructure-platforms/incident-management/#labeling).
 1. Ongoing [change issues with the `blocks deployment` label](/handbook/engineering/infrastructure-platforms/change-management/#change-criticalities).
 1. Failures in [blocking (`smoke` and `reliable`) automated end-to-end tests targeting staging canary (gstg-cny), staging (gstg), production canary (gprd-cny), and production (gprd)](/handbook/engineering/testing/end-to-end-pipeline-monitoring/).
 
-Release Managers may decide, with input from the [EOC](/handbook/engineering/infrastructure/incident-management/#incident-response-roles) to override a block and continue with the deployment.
+Release Managers may decide, with input from the [EOC](/handbook/engineering/infrastructure-platforms/incident-management/#incident-response-roles) to override a block and continue with the deployment.
 
 ## Labels of importance
 
@@ -162,7 +179,7 @@ request is especially urgent. For example:
 - Urgent performance or availability fix that can improve the stability of
 GitLab.com
 
-In case of high-severity bugs, please proceed to [report an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident) to track
+In case of high-severity bugs, please proceed to [report an incident](/handbook/engineering/infrastructure-platforms/incident-management/#reporting-an-incident) to track
 events and response.
 
 If this label is added because a merge request is blocking further deploys,
@@ -197,6 +214,10 @@ guide for more information.
 If you've found a regression with a potentially high [severity](/handbook/product-development/how-we-work/issue-triage/#severity), immediately follow the steps in [Deployment blockers](/handbook/engineering/deployments-and-releases/deployments/#deployment-blockers) to halt the deployment.
 
 For high severity bugs found in the lead up to the [monthly release](/handbook/engineering/releases/) please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
+
+### I found a problem with a post-deployment migration, what do I do next?
+
+To prevent a post-deployment migration from being executed on GitLab.com, immediately follow the steps in [Deployment blockers](#deployment-blockers) and alert Release Managers. Work towards reverting the post-deployment migration to ensure it is not part of the monthly release.
 
 ## Resources
 

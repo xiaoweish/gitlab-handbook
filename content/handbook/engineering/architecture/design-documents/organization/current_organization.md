@@ -14,8 +14,8 @@ Including rails controllers, Grape API, GraphQL, ActionCable.
 For web requests the current organization will be determined in the following order of precedence with details listed in sub-sections below:
 
 1. Path params. E.g. `/o/my-org/my-group`, `/my-group/my-project`
-1. Header field
-1. Users Home Organization
+1. Header field (`X-GitLab-Organization-ID`)
+1. Users Home Organization (`user.organization`)
 1. The default organization (ID = 1).
 
 ### Path Params
@@ -55,8 +55,7 @@ REST and GraphQL requests will remain at `/api/v4` and `/api/graphql`.
 
 You must specify the Organization context for each request with either:
 
-- An `organization-id` parameter
-- An `Organization-ID` header
+- An `X-GitLab-Organization-ID` header
 - The organization associated with the used secret (personal access token, etc.)
 
 With no parameter a fallback to the Default Organization will occur.

@@ -28,7 +28,7 @@ GitLab's Global Travel & Expense Policy is meant to provide guidance to all Team
 - Ensure that Team members' expenses are in compliance with GitLab's Global Travel & Expense policy.
 - We ask that managers set pre-trip awareness expectations within their teams to ensure that trips are business critical and budgeted for.
 - Please work with your respective Finance Partner to know your specific team's budget and amount spent to date.
-- Managers are expected to review their team's expenses in their entirety every month, and must flag any concerns immediately to the Accounts Payable team. Potential violations of GitLab's expense Policy as it relates to gifts and entertainment should also be flagged to the Legal department in a manner consistent with [GitLab's Whistleblower Policy](https://drive.google.com/drive/folders/1kB3k5FRnR3OUBP0Eyo3SxxyPKeiRFfUk).
+- Managers are expected to review their team's expenses in their entirety every month, and must flag any concerns immediately to the Accounts Payable team. Potential violations of GitLab's [Gifts & Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy) should also be flagged to the Legal department, as necessary.  
 - Managers will be required to sign off that they have reviewed their team's expenses.
 - Managers will be held accountable for any unreported abuse by their Team Members.
 - AP will flag Managers if further information is required for their direct reports.
@@ -50,7 +50,7 @@ GitLab's Global Travel & Expense Policy is meant to provide guidance to all Team
 
 - Team members should submit receipts for every business expense. For Non-US Team Members, receipts are required for all expenses. US Team Members are required to only submit receipts for any expenses over $50 USD.  Receipts must contain vendor name, date of purchase, listing of what was purchased, and contains a full breakout of the subtotal and tax amounts. Snapshot from phone/computer screen of Applications, Card/Bank Statements are not an acceptable form of receipt.
 - Team Members are not allowed to expense items on behalf of their managers.
-Payments, gifts, favors, or entertainment for officials, employees, or representatives of government-owned entities are strictly prohibited, regardless of value.
+- Exenses for gifts and entertainment must be incurred and reimbursed in accordance with GitLab's [Gifts & Entertainment Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy) and [Antibribery Policy](/handbook/legal/anti-corruption-policy/).
 - Expense claims for a single item up to $5,000 can be expensed via Navan. >$5,000 needs to go through the procurement process in Zip.
 - Expense claims over 90 days from purchase date will not be reimbursed unless approved by the Manager.
 - Navan Description box: Expense items must have a description filled out. This box is showing as optional but we require this to be filled in. This helps to correctly record the transaction and assist any reporting purposes downstream.
@@ -370,7 +370,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Co-working Space
 - **GL Code NON-COGS:** 6076 - Coworking Space
 - **GL Code COGS:** 5076 - Coworking Space COGS
 {{% /panel %}}
@@ -411,6 +411,45 @@ The company will cover all work-related travel expenses. This includes lodging a
 - The Navan Virtual Card cannot be used for the yearly refresh. Team Members should use their own method of payment and submit their expenses in Navan.
 - Any unused funds will not roll over to the next year.
 - Team Members hired within the previous calendar year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-01-01.
+
+![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
+
+## Approved WFH Equipment List
+
+### Computer Equipment/Other
+
+- Keyboard
+- Mouse
+- Webcam
+- Monitor(s) and monitor stands
+- External microphone
+- Headphones or headset
+- Docking station or USB hubs
+- Cables and Adapters
+- Privacy Screen
+- Replacement for Laptop battery
+- Replacement for Laptop charger
+
+### Furniture
+
+- Desk or Work Table
+- Ergonomic office chair
+- Footrest
+- Laptop Stand
+
+### Lighting & Environmental
+
+- Desk Lamp or task lighting
+- Whiteboard or bulletin board
+
+### Other
+
+- Printer, scanner, or all-in-one device
+- Shredder
+- Laptop bag/case
+- Mouse Pad
+- Wrist rest
+- Power strip
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Work from home
@@ -483,7 +522,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Marketing
 - **GL Code NON-COGS:** Multiple- will be required to choose GL account
 - **GL Code COGS:** Multiple- will be required to choose GL account
 {{% /panel %}}
@@ -503,8 +542,21 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ### Office Supplies & consumables
 
-- To maintain your home office equipment, items like compressed air to clean keyboards, pens, etc may be required from time to time.
+- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
+![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
+
+## Approved Office Supplies List
+
+### Office Supplies
+
+- Printer ink, toner, and paper
+- Stapler
+- Hole punch
+- Paperclips
+- Pens and pencils
+- Notebooks
+- Document shredding fees
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Office Supplies
@@ -639,9 +691,9 @@ The procedure by which reimbursable expenses are processed varies and is depende
 
 **PEO Locations**
 
-- The list of locations under a PEO can be found [here](/handbook/people-group/employment-solutions#peo-professional-employer-organization-employer-of-record-and-not-a-gitlab-entity).
+- The list of locations under a PEO can be found [here](/handbook/people-group/employment-solutions/#peo-professional-employer-organization-employer-of-record-and-not-a-gitlab-entity-or-branch).
 - Team Members must submit their expenses through Navan.
-- All expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 6th of each month to ensure it is included in the current month's payroll.
+- All expenses must be submitted and approved by the Accounts Payable team (for out of policy expenses) on or before the 3rd of each month to ensure it is included in the current month's payroll.
 
 **iiPay**
 
@@ -683,6 +735,10 @@ Below is some more information to help you get set up with your [Navan](https://
 - Add your passport information to your profile (only passport information is accepted), this will populate your info directly when booking a flight.
 - Team members can view if their reimbursements have been processed successfully or failed on both mobile and desktop versions. If the reimbursement fails, the team member will receive a notification and how to fix it in Navan.
 - Now let's start booking!
+
+### Navan End Users Guide
+
+- Please refer to the [Navan End Users Guide](/handbook/business-technology/enterprise-applications/guides/navan-expense-guide/) for instructions on how to use the Navan Expense Tool. Any related questions can be directed to the team via HelpLab.
 
 ### Navan Loyalty Program
 

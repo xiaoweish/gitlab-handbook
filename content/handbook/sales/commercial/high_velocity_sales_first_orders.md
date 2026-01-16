@@ -113,6 +113,27 @@ If a GitLab team member needs to loop in the Advocate team on a customer Account
 - This Case will now routed and worked by an SMB Advocate.
 - If a case has not been actioned as per the stated SLA, please chatter the regions [ASM](https://gitlab.my.salesforce.com/00OPL000000rpxF2AQ) on the case to escalate.
 
+## SMB Advocate Email Escalation Process
+
+When customers or prospects reach out via email and require assistance from an SMB Advocate, follow this process to ensure proper case creation and routing. The automated routing will consider regional coverage (AMER/EMEA/APJ)
+
+Process Steps:
+
+- Forward the email to **smallbusiness@gitlab.com**
+- Automatic case creation *(Traction will attempt to attach the relevant account and contact before routing the case)*
+
+Important Notes
+
+- Always forward the entire email thread to ensure Advocates receive full context
+- Do not reply to the customer before forwarding - let the system create and auto-assign the case first
+- Manual intervention is only needed if the case cannot auto-assign (HVS Ops will intervene and assign the case)
+
+Potential Scenario
+
+**Email Attached to an Existing Case**: Please note that if the email thread is currently attached to an existing case in SFDC *(check the Chatter feed of the existing case to confirm)*, attaching the smallbusiness alias will not create a net new Case.
+
+- If this happens, navigate to the aforementioned Account/Opportunity/Contact record in SFDC and create the SMB Sales Case
+
 ## Tracking Cases you have created
 
 Once you have created a case, you can easily view its progress by using the report below as a template.
@@ -239,7 +260,7 @@ The SMB Renewals Team will soft launch on May 5th, 2025. Every SMB Renewal oppor
 
 **Overview**
 
-The New Logo Team is a specialized sales team within GitLab's High Velocity Sales & New Logo organization focused on closing first-order deals in MM & ENT accounts. 
+The New Logo Team is a specialized sales team within GitLab's High Velocity Sales & New Logo organization focused on closing first-order deals in MM & ENT accounts.
 
 **Team Structure**
 
@@ -279,7 +300,7 @@ We use a tiered approach to focus efforts efficiently:
 
 #### New Logo AE Time Allocation
 
-Recommended Time Split: 
+Recommended Time Split:
 
 - **40% Prospecting**: Account strategy & planning and direct outreach
 - **30% Deal Advancement**: Moving opportunities through pipeline
@@ -673,7 +694,7 @@ Due to the high case volume, it is imperative that the Required 10 is followed, 
 - Q. If a prospect/ customer emails me directly requesting assistance, what do I do?
 - A. First check the account to see if there is an In Progress SMB Sales Case owned by a different Advocate.  If there is, add the nature of the customers request to the Description field, and chatter the Advocate on the case. If no case is present, and this enquiry represents a nARR opportunity, follow the above process (*Working with the Global Digital SMB Account Team*.), and assign the case directly to yourself. Note: for general enquiries, you should direct customers to smallbusiness@gitlab.com
 - Q. As an Advocate, when I go on PTO, what happens to my cases?
-- A. Whilst on PTO, your *In Progress* cases will remain in your name. In your OOO email signature however, you should include the contact details of a fellow Advocate who has agreed to cover you whilst you are away. Ideally, this Advocate should be located in a similar region with similar langauge skills. When a customer emails you (and the Advocate providing coverage), the Advocate providing coverage should assign the active case to themself, and work it through to completion.  Also, be sure to follow the standard PTO guideline stated [here](/handbook/people-group/paid-time-off/#communicating-your-time-off).
+- A. Whilst on PTO, your *In Progress* cases will remain in your name. In your OOO email signature however, you should include the contact details of a fellow Advocate who has agreed to cover you whilst you are away. Ideally, this Advocate should be located in a similar region with similar langauge skills. When a customer emails you (and the Advocate providing coverage), the Advocate providing coverage should assign the active case to themself, and work it through to completion.  Also, be sure to follow the standard PTO guideline stated [here](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Escalation Paths
 
@@ -683,7 +704,9 @@ An Advocate should talk to their Manager to determine if SA support is necessary
 
 ### Support
 
-Loop in supportteam@gitlab.com, and set the Resolution Action of the current open case to Transferred to Support.
+If a Customer needs support, they can reach our Support team by filing a ticket [here](https://about.gitlab.com/support/).
+
+Internal GitLab team members can find further instructions on how to work with our GitLab Support team [here](/handbook/support/internal-support/#overview).
 
 ### Transitioning Accounts to Mid-Market / Enterprise
 

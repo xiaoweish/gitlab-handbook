@@ -24,7 +24,7 @@ The below table provides guidance on when to show the IP Assignment. Irrespectiv
 | Solution validation                            | Maybe                  | Refer to `Interviews and focus groups` above.                                                                                |
 | Card sorting and Tree testing                  | No                  | Responses will not yield suggestions or solutions.                                                                              |
 | Diary studies                                  | No                  | Responses will not yield suggestions or solutions.                                                                              |
-| Category Maturity Scorecarding & UX Scorecards | No                  | Responses will not yield suggestions or solutions.                                                                              |
+| UX Scorecards                                  | No                  | Responses will not yield suggestions or solutions.                                                                              |
 | Surveys (multiple choice, ranking, scoring)    | No                  | Responses will not yield suggestions or solutions.                                                                              |
 
 ### Who is responsible for determining if the IP Assignment needs to be shown?

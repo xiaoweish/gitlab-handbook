@@ -3,7 +3,7 @@ layout: job_family_page
 title: Manager of Professional Services
 ---
 
-The Professional Services Manager contributes to and executes the strategic vision leading service delivery for GitLab's Professional Services Organization. Reporting to the Vice President of Customer Success, the leader is responsible for developing strategies and operations to deliver best-in-class services (i.e., consulting, implementation and educational services) to help customers accelerate their DevOps transformation. The Manager of Professional Services works to build and scale a services business, in a bold, fast-moving, transparent and values-led organization to enable customer and company success.
+The Professional Services leadership contributes to and executes the strategic vision leading service delivery for GitLab's Professional Services Organization. Reporting to the Vice President of Customer Success, the VP is responsible for developing strategies and operations to deliver best-in-class services (i.e., consulting and implementation) to help customers accelerate their DevSecOps transformation. The leadership team work to build and scale a services business, in a bold, fast-moving, transparent and values-led organization to enable customer and company success.
 
 ### Job Grades
 
@@ -107,10 +107,8 @@ A Senior Director of Professional Services (Delivery) is responsible for oversee
 - Ensure client satisfaction and drive client success, leading to renewals, upsells, and positive referrals.
 - Develop and execute the professional services strategy, including service offerings, delivery models, and go-to-market plans.
 - Collaborate with sales, product, and customer support teams to align on client needs and ensure cohesive service delivery.
-- Identify new service opportunities and drive innovation in service delivery to enhance client value and competitive positioning.
 - Manage under the professional services P&L, including budgeting, forecasting, and financial performance tracking.
 - Ensure services are delivered efficiently and cost-effectively, optimizing resources and maximizing profitability.
-- Develop pricing strategies for services that reflect value delivered and market conditions.
 - Establish and enforce best practices, standards, and methodologies for service delivery.
 - Continuously assess and improve service delivery processes to increase efficiency, quality, and customer satisfaction.
 - Implement metrics and KPIs to measure and improve the effectiveness of the professional services team.
@@ -140,8 +138,7 @@ A Senior Director of Professional Services (Delivery) is responsible for oversee
 - Extends the Sr Director of PS responsibilities
 - Define and deliver strategies and plans to create and influence GitLab's Go-To-Market strategy and plans, including Sales, Marketing, Product, Channel/Alliance, and Customer Success teams.
 - Provide strategic guidance with prospect and customer accounts for both account influence and growth.
-- Lead new developments and improvements to improve service attach (i.e., globally and across all segments), direct and channel service growth, and service offering innovation.
-- Lead the global Education Team supporting brand awareness, community growth and engagement, and expanding educational offers for both partners and customers.
+- Lead improvements to service attach (i.e., globally and across all segments), direct and channel service growth, and service offering innovation.
 - Provide executive sponsorship for strategic accounts.
 - Develops a clear strategy and vision for their department, inspiring their team through communication in alignment with GitLab's mission, vision, and values.
 - Align and influence executive and senior leadership with professional services and GTM strategies and tactics.

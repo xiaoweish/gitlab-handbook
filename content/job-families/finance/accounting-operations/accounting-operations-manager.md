@@ -26,7 +26,7 @@ The Manager, Accounting Operations is a [grade 8](/handbook/total-rewards/compen
 
 ## Requirements
 
-- Proven work experience as an Accounting Manager or similar managent role.
+- Proven work experience as an Accounting Manager or similar management role.
 - Actively contribute to the career development of the team and culture, encouraging team work.
 - Working knowledge of GAAP and financial statements.
 - Must have experience with Netsuite.

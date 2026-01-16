@@ -9,104 +9,12 @@ The following is a guide to go over the basics of what is recommended for instal
 
 - Not everything listed here may apply to your use case.
 - This document will not cover the customization desired for your own personal configuration and setup of your desktop/window manager/etc.
-- This guide is intended to be very generic. Be aware package names listed here may be named differently on your distro of choice.
+- This guide is intended to be very generic. Be aware package names listed here may be have been renamed.
 - And as always, there are multiple ways to do many things, so if you have a better preference or are more familiar with another method, feel free to do so and contribute back to this document.
 
 ## Basic Setup
 
-Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. Currently, the recommended laptop for Linux is Dell running Ubuntu, which is discussed in detail [here](/handbook/security/corporate/end-user-services/laptop-management/#linux-hardware). These instructions assume that setup, so for alternate choices in hardware or Linux distribution it is recommended you use this as a general guideline but adapt as needed.
-
-Dell maintains its own Ubuntu distribution. While not needed to use Linux on Dell, it does seem to offer direct support for various chipsets and hardware components. This means that for a stock Ubuntu (or other distribution) install, generic choices are often made by the installer, and if you wish to take advantage of drivers that better support the hardware, you may have to install and configure drivers for certain components. The Dell Ubuntu distribution removes that burden.
-
-To summarize our install process to meet GitLab standards, we will go the following steps (remember these steps were current as of December 2019):
-
-- Boot up the Dell and begin the installation of Ubuntu on the screen.
-- When you reach the screen that gives you the option to create recovery media, insert a USB thumbdrive and do so.
-- Continue with the installation until complete.
-- Immediately back up some key files created during the installation process. If you decide to switch to generic Ubuntu (for example to upgrade to a newer Ubuntu version), you will need these files.
-- Reboot and using the recovery media, restore the system but select the option to encrypt the hard drive.
-- Complete the installation as before.
-
-### Initial Installation
-
-- **Note:** Before installation, make sure you have a few USB thumbdrives on hand. It is highly recommended you use modern thumbdrives that are compatible with UEFI booting (most modern ones are).
-- Boot up the Dell Laptop. You will reach an Ubuntu System Configuration screen. Under "Welcome" select your language and press Continue.
-- You will be presented with a "Terms of Service" to review. Click the checkbox at the bottom and click Continue.
-- On the "Keyboard layout" screen, make your selection and click on Continue.
-- On the "Wireless" screen, choose the network, enter its password and click on Continue.
-- On the Where are you? screen you enter your location to determine your time zone. Click Continue.
-- On the Who are you? screen you enter in your computer name, username, your password. Click Continue.
-- You will be given an opportunity to make a backup copy of recovery media. It is highly recommended you do so, even if you intend to wipe and reload the entire operating system from scratch. In the event of complete failure, you can at least recover the system. For our purposes of encrypting the hard drive, it is a must. Do this on a USB drive and make sure you label it "Recovery". Follow the prompts and press Continue when complete.
-- The system will reboot.
-- When it boots up, log in. If asked if you wish to "Help improve Ubuntu", select the option of "No, don't send system info" in case crash information is sent that contains proprietary work information. If it tries to update the system with patches, fine - but you do not have to update yet if you don't want to. We are getting ready to rewipe anyway.
-- Insert a blank USB drive, as we need to back up some data before we encrypt the main hard drive, just in case the encryption process fails.
-- The USB drive will auto-mount, usually to a location like "/media/<username>" where <username> is the name you log in with.
-- Hold down the Ctrl key and press t to open a terminal window. Type in the following:
-
- `$ df`
-
-- This is mainly to confirm the USB drive location, in my instance this was "/media/mloveless".
-- Create a couple of directories to store backups of some critical information we might need:
-
-`$ sudo mkdir /media/mloveless/bkup`
-
-`$ sudo mkdir /media/mloveless/bkup/apt`
-
-- We need to make a backup copy of all information regarding sources for updates to our system to our USB drive:
-
- `$ sudo cp -R /etc/apt/sources.list* /media/mloveless/bkup/apt/`
-
-- Next we need to backup and copy signing keys used for verifying packages for future installation and update processes:
-
-`$ sudo apt-key exportall > apt.keys`
-
-`$ sudo cp apt.keys /media/mloveless/bkup`
-
-- Unmount and remove the USB drive, and label it "Backup". We're now ready to encrypt the Dell hard drive.
-- Insert the USB drive labeled "Recovery" and boot off of that USB drive. You may have to enter the BIOS and specifically choose to boot off of it. Instructions vary by Dell laptop, it usually involves pressing F2 or F12 during the boot process. Search on the Dell website for more information, but essentially you want to select an option that allows you to boot off of the USB drive.
-- Once you boot up, you will be given some options for recovery. The language has changed for this, but the option you are looking for is a complete wipe and reload of the system. As you move forward, installation will continue, similar to the regular installation above. The main difference is you are looking for an option to encrypt the hard drive. Do so, and reinstall as normal. You will be repeating the steps from above.
-- On restart, you will be prompted for your password for the encrypted drive, and you will log in as normal.
-- If all goes correctly, you will end up at a normal Ubuntu desktop and can jump down to the Final Installation Steps below.
-- If there is a problem where the recovery fails and you are unable to encrypt the drive (or you wish to upgrade the system to a more recent version of Ubuntu), you will need to proceed with the [Alternate Installation steps](#alternate-installation) below. Otherwise, feel free to move on to the General Applications section.
-
-### Alternate Installation
-
-In some cases the "recovery" process when trying to encrypt the hard drive has failed for other team members, in other cases they decided they wanted to use a more recent version of the Ubuntu operating system than what the Dell Ubuntu version is. Either way, you can follow these steps. **These steps assume you have the "Backup" USB drive created during the Initial Installation instructions.**
-
-If you must configure a fresh Ubuntu install on the Dell yourself, you may not be able to perform any steps involving the "Backup" USB drive. In this case, ignore these steps, but all other instructions remain applicable.
-
-You will need a copy of vanilla Ubuntu copied onto a UEFI bootable USB drive (labeled "Ubuntu", and this will be a fairly straight-forward Ubuntu install. The instructions assume Ubuntu 18.04 or 20.04 LTS, although you can do the same with a later version, including non-LTS versions.
-
-- Insert the USB drive labeled "Ubuntu" into the USB port and boot. Press F12 when you see the Dell logo. You will reach a boot screen which lists the following (if you do not reach the boot screen, try restarting again and hitting F12 quickly and repeatedly after the logo appears). Select your UEFI-compatible USB drive. This is important: If you do not use a UEFI USB device for your initial load, it could trick your install process into a non-UEFI style installation, rendering your laptop unbootable.
-- Once booted up, select Install Ubuntu.
-- On the "Keyboard layout" screen, make your selection and click on Continue.
-- On the "Wireless" screen, choose the network, enter its password and click on Continue.
-- On the "Updates and other software" screen, make sure the "Normal installation" is checked. There is no need to select the "Install third party software for graphics and Wi-Fi hardware and additional media formats" unless you decide to take advantage of additional drivers for your hardware (which you can do later if you wish). Click on Continue.
-- On the "Installation type" screen, click on "Erase disk and install Ubuntu", then click on "Encrypt the new Ubuntu installation for security". "Use LVM with the new Ubuntu installation" will be checked automatically, which you can leave it. Click on the Install Now button.
-- On the "Choose a security key:" screen, enter a strong password and confirm it. DO NOT FORGET THIS PASSWORD. If you do you will have to reinstall as you will be unable to boot. Click on the Install Now button. After a brief wait a "Write the changes to disks?" window will appear to confirm you are installing the partitions, click on Continue.
-- On the "Where are you?" screen select your timezone and click Continue.
-- On the Who are you? screen, you will be prompted for your name, the name of your computer, a username, a password, and your password a second time to ensure it is correct. The button next to "Require my password to login" will be selected, make sure it remains selected. For convenience sake, you may wish to make your username match your GitLab username, but this is not required.
-- The install process will take a while, anywhere from a few minutes to maybe an hour, depending on your connection speed. You will eventually reach an "Installation Complete" window. Click on Restart Now. After the restart, remove the USB drive.
-- On restart, you will be prompted for your password for the encrypted drive, and you will log in as normal.
-- After you have reached the Ubuntu Desktop, you will have a few more steps to perform.
-- Edit /etc/apt/sources.list, remove the `#` symbol to uncomment the line that reads:
-
-    `# deb https://archive.canonical.com/ubuntu bionic partner`
-
-- Insert the USB drive labeled "Backup" and perform the following action:
-- Enter the following commands from a terminal window (the instructions below assume your username is mloveless, change to your username:
-
-`$ sudo apt-key add /media/mloveless/bkup/apt.keys`
-
-`$ sudo cp -R /media/mloveless/bkup/apt/sources.list/* /etc/apt/sources.list.d/`
-
-`$ sudo apt update`
-
-`$ sudo apt upgrade -y`
-
-`$ sudo apt autoremove -y`
-
-- The commands above will restore pointers to the Dell Ubuntu repository, perform updates, and remove unused packages introduced during this entire process (none occurred during testing, this is to be sure).
+Outside of the basics listed [here](/handbook/security/corporate/end-user-services/laptop-management/laptop-security) for all laptop and desktop systems, there are a few additional steps required for Linux. The corporate standard for a Linux laptop is a company-provided Dell running the latest Ubuntu LTS version, and the installation is discussed in detail in the [Linux onboarding guide](/handbook/security/corporate/end-user-services/onboarding101/linux-onboarding101/). Follow those onboarding installation instructions to ensure your laptop is properly installed and running the required security "tech stack" needed for various compliance requirements.
 
 ## General Applications
 
@@ -145,7 +53,7 @@ Java(TM) SE Runtime Environment (build 16.0.1+9-24)
 Java Hotspot(TM) 64-Bit Server VM (build 16.0.1+9-24, mixed mode, sharing)
 ```
 
-Most systems will be running either the OpenJDK version or Java will not be installed. If Java is not installed and you wish to install OpenJDK, follow the instructions for installation you received after running the `$ java -version` command. If you are running the Oracle Java version, follow the instructions [here](https://linuxhint.com/uninstall-java-ubuntu/) for Ubuntu, and for other distributions follow the instructions for package deletion and installation for your specific distribution.
+Most systems will be running either the OpenJDK version or Java will not be installed. If Java is not installed and you wish to install OpenJDK, follow the instructions for installation you received after running the `$ java -version` command. If you are running the Oracle Java version, follow the instructions [here](https://linuxhint.com/uninstall-java-ubuntu/) for Ubuntu.
 
 ## Dell and Nvidia
 
@@ -173,6 +81,7 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
     many platforms
     - This project includes a [large amount of plugins](https://github.com/asdf-vm/asdf-plugins)
       to control various packages as well as languages that you'd need
+  - [mise](https://mise.jdx.dev/) is an `asdf`-compatible modern replacement widely used throughout the organization
 - Other common packages - this list includes things that always appear to be
   required no matter what realm of work you are in:
   - `gcc`
@@ -180,12 +89,11 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `libssl-dev`
   - `make`
   - `zlib1g-dev`
-  - `libereadline-dev` # Prior to Ubuntu 20.04
 - Abide by our [security practices](/handbook/security/):
 
 ## Production engineering
 
-- As a Production Engineer, we'll need some common tooling
+- If you're a Production Engineer, consider the following:
   - [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
   - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli)
   - [Docker](https://docs.docker.com/get-started/get-docker/)
@@ -205,13 +113,13 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `asdf plugin-add ruby`
   - `asdf plugin-add terraform`
 - Then you'll need to find out which version of the above needs to be installed
-  - Check the appropriate repos or ask someone:
+  - Check the appropriate repos or ask someone (versions listed are examples):
   - `asdf install ruby 2.4.4`
   - `asdf install terraform 0.11.5`
 
 ## Development
 
-- In development, we'll probably need the following packages installed:
+- In development, you'll probably need the following packages installed:
   - `cmake`
   - `g++`
   - `krb5`
@@ -226,7 +134,7 @@ This has reported to work with latest versions of the Nvidia drivers (as of Dec 
   - `asdf plugin-add postgres`
   - `asdf plugin-add ruby`
 - Then you'll need to find out which version of the above needs to be installed
-  - Check the appropriate repos or ask someone:
+  - Check the appropriate repos or ask someone (versions listed are examples):
   - `asdf install ruby 2.4.4`
   - `asdf install nodejs 8.11.3`
 
@@ -294,6 +202,4 @@ Here's a list of common situations that prove to be problematic on Linux.
   - Audio through various types of headphones
   - Video capturing - Zoom video and Zoom screen sharing
   - Display - screen resolution or video card related issues
-- When having problems with Okta under Linux, make sure to:
-  - To use the latest Chrome (not Chromium) and your Yubi-Key or a phone without a custom ROM
-  - Install SentinelOne and DirectStrike after your start as soon as possible
+- When having problems with Okta under Linux, make sure to use the latest Chrome (not Chromium) and your Yubi-Key or a phone without a custom ROM

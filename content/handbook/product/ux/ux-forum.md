@@ -25,7 +25,7 @@ description: >-
 
 ### Schedule
 
-Forums are scheduled every two weeks. They are 60 minutes long to allow up to three team members to share for 15 minutes, plus 5 minutes of discussion time with the attendees.
+Forums are scheduled every two weeks. They are 60 minutes long to allow up to three team members to share for 15 minutes, plus 5 minutes of discussion time with the attendees. A fourth speaker spot is available to allow for flexibility in scheduling, but ideally most UX forums should only have three speakers.
 
 - To be inclusive of our distributed team, we alternate the meeting start time every other occurrence to be either Americas/LAC/EMEA friendly or APAC friendly.
 - Each forum is hosted by a Product Design Manager.
@@ -39,9 +39,11 @@ Forums are scheduled every two weeks. They are 60 minutes long to allow up to th
 
 If a speaker can't share on their assigned date, it's their responsibility to make a trade. To make a trade:
 
-- Announce in the `#ux` channel and during the UX weekly call that you'd like to trade.
+- Announce in the `#ux` channel that you'd like to trade.
 - After you identify a trade, make an MR to update the schedule.
 - Ask your Product Design Manager to review and merge.
+
+**Live presentation is required**. Please do not record your topic in advance. The value of UX Forums comes from real-time discussion, the ability for attendees to ask questions and engage directly with you about your work, and the opportunity to share your work live with team members. Since we work remotely, these forums are one of the few occasions for this kind of direct interaction.
 
 {{% include "includes/product/ux-forum-schedule.md" %}}
 
@@ -121,7 +123,7 @@ For more tips, see the [communication handbook page](/handbook/communication/#pr
 
 ## Hosting
 
-Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create a tracking issue for their hosting date. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates).
+Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create tracking issues for each session. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates). The current host creates the issue for the next host.
 
 ### Recording the sessions
 
@@ -150,6 +152,9 @@ Otherwise:
 - You can pick a better thumbnail and edit other settings after uploading by going to the [Uploads page](https://studio.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/videos/upload) and selecting your video.
 - [More about using YouTube](/handbook/marketing/marketing-operations/youtube/).
 
-### Updating the schedule
+### Updating the schedule and preparing for next sessions
 
 After the sessions are over, update the [UX Forum schedule](https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md).
+
+- Remove the session that just completed
+- Create the [issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) for the next scheduled session.

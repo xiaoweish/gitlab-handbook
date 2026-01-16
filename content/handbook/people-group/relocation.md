@@ -35,7 +35,7 @@ Working in a new location for more than 183 days will qualify as a long term rel
 
 If you are not changing your permanent location (where you maintain permanent residency), but instead are traveling to different locations over a period of time, you are responsible for maintaining your health insurance, visas, and any other item directly relating to your travel. Consider discussing your travel plans with your medical providers so that you can be aware of the resouces available to you, should you need them.
 
-Since any short-term stay is your decision and not required by GitLab as part of your role, you will not be eligible to use the [Business Accident Travel Policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-accident-policy) or submit any expenses related to your travel. If you are hired in a role requiring a time zone alignment, you must still be able to fulfill that requirement.
+Since any short-term stay is your decision and not required by GitLab as part of your role, you will not be eligible to use the [Business Accident Travel Policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance--accident-policy) or submit any expenses related to your travel. If you are hired in a role requiring a time zone alignment, you must still be able to fulfill that requirement.
 
 If your short-term stay is for less than 6 months in a new location, there should be no need to update your address in Workday.
 
@@ -62,6 +62,8 @@ It is at the company's discretion to determine whether it can approve the reloca
 - Some job positions require GitLab team members to be located in particular countries, locations, regions, or time zones.  For example, a salesperson hired to serve a specific region may need to stay in that region, or an engineer hired to respond to customer requests in a specific region/country.
 - GitLab only allows relocations to countries in which we already have a formed entity that carries no hiring restrictions. Review our [Country hiring guidelines](/handbook/people-group/employment-solutions/#country-hiring-guidelines) to see if the country is eligible for a relocation.
 - GitLab cannot accept relocation requests to a location where there might be the possibility of the formation of a new entity until it is formally established, open for hiring, and the business objectives are fully understood.
+- GitLab cannot accept relocation requests to a US-embargoed location, including but not limited to Cuba, Iran, North Korea, Syria, Russia, Belarus, and the Crimea, Donetsk, and Luhansk regions of Ukraine.
+- In addition to the U.S. embargoed countries identified above, GitLab cannot accept requests from GitLab Federal team members to the following countries without approval from GitLab's Trade Compliance Counsel: Afghanistan, Belarus, Burma (Myanmar), Central African Republic, China (PRC), Democratic Republic of Congo (DRC), Eritrea, Ethiopia, Haiti, Iraq, Lebanon, Libya, Nicaragu,Somalia, South Sudan, Sudan, Venezuela, Yemen, and Zimbabwe.
 - You can only work in countries where you can establish eligibility to work in the country without visa sponsorship provided by GitLab.
 - Relocations can also result in an adjustment to compensation, including equity eligibility, based on the location and the location factor. Depending on the location factor and the benefits offered in the particular country, the adjustment will result in an increase or a decrease to the compensation package. The Company retains discretion to determine whether it can support the relocation due to the required adjustment.
 
@@ -153,7 +155,7 @@ The contract phase is unique based upon the team member's relocation. The differ
     - Make a copy of the [Relocation letter](https://docs.google.com/document/d/18V9Qqlaetft8XMXLMPgbTFtZAGgoa7uiuN01-W38c6k/edit) and save it to the [working documents folder](https://drive.google.com/drive/folders/0B4eFM43gu7VPNUlKZEFtNGtSRk0?resourcekey=0-_qX_2OXbs71yJa3HZy0TAQ&usp=sharing).
     - Enter all applicable information based on the relocation request approval email and the team member's Workday profile
 1. Once the Relocation letter has been created, ping the People Operations Team for auditing.
-1. Stage the letter in DocuSign and send for signature to the [applicable signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and the team member
+1. Stage the letter in DocuSign and send for signature to the [applicable signatory](/handbook/hiring) and the team member
 1. Upload the signed document to the team member's `Contracts & Changes` folder in Workday.
 1. Update the [Relocation Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=972787144) with the details of this relocation.
 1. The People Operations Team member makes any necessary updates to the team member's Workday profile by following these Job Aids:
@@ -174,12 +176,13 @@ The contract phase is unique based upon the team member's relocation. The differ
 
 1. Upload the approval communication from HelpLab to the team members Workday > Documents folder (approvals & confidential)
 1. Create a new [contract](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) for the team member confirming new compensation (if applicable) and effective date.
-    - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring/talent-acquisition-framework/coordinator/#creating-a-french-and-spain-offer), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
+    - Ensure to remove the cover letter from the contract template (if applicable) for relocations, as the cover letter is not needed.
+    - If a team member is relocating to France, you should follow [similar steps to CES](/handbook/hiring), when creating a French offer, by requesting support from the Legal,Employment Team via email `legal-employment@gitlab.com` to determine which contract template should be used and to have the relocating team member classified under the applicable CBA in France. One of the Legal, Employment Team members will respond with the following information:
         - The Template that you should use (A,B or C); and
         - The classification wording that should be added to the template (including information on where the wording should be placed on both the English & French sides)
     - No stock options are given through relocation, so that line can be removed
     - [Probation Period](contracts-probation-periods/#probation-period): If a team member has continued service with GitLab (tenure with GitLab has been uninterrupted) and they have already passed the probationary period of their original location or contract, they do not need to go through the probation period of their new location or contract.
-    - A list of all signatories can be found [here](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories).
+    - A list of all signatories can be found [here](/handbook/hiring).
 1. If applicable:
     - A [Mutual Termination Agreement](https://docs.google.com/document/d/1MJCWQupiqfU7rUk99qowHuxd64OPIHKfD05gLlfs7K8/edit) is needed, if the team member is relocating from IT BV.
     - A [Side letter Relocation - Transfer from one entity to another](https://docs.google.com/document/d/1UesnGAH1y0MMgWU37RRX2DuSP14mDLff/edit) is needed if the team member is relocating from one entity to another.
@@ -193,7 +196,7 @@ The contract phase is unique based upon the team member's relocation. The differ
     - Check if a future dated One-Time-Payment needs to get updated due to the currency change
 1. Once the People Operations Team member has updated Workday, they will then reach out to another People Operations team member to have them audit the updated entry.
 1. The People Operations Team member will update the [Relocation Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit#gid=972787144), that the relocation has been completed.
-1. Create a [relocation issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/onboarding_tasks/relocations.md) for the team member using the applicable country template in the [team member epics](https://gitlab.com/gitlab-com/team-member-epics/employment/-/issues) and assign to yourself and the relocating team member. Ensure all tasks are completed and follow up with the relocating team member if required.
+1. Create a [relocation issue](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/blob/main/.gitlab/issue_templates/relocations.md) for the team member using the applicable country template in the [team member epics](https://gitlab.com/gitlab-com/team-member-epics/employment/-/issues) and assign to yourself and the relocating team member. Ensure all tasks are completed and follow up with the relocating team member if required.
     - Copy/paste any country specific [on-/offboarding tasks](https://gitlab.com/gitlab-com/people-group/people-operations/employment-templates/-/tree/main/.gitlab/issue_templates) to this issue
     - Complete any [Pre-Onboarding taks](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#pre-onboarding) for the applicable country
     - Complete any [Country Specific Tasks](#country-specific-tasks)
@@ -242,9 +245,23 @@ The steps our People Operations Team member team uses to support relocations to 
 
 #### India
 
-##### Relocating **from** India
+##### Relocating **to** India
 
-Our PEO in India can only process terminations on working days (typically Monday to Friday), please take this into account when deciding on the relocation effective date.
+1. Once the relocation has been approved, the People Operations Specialist asks the relocating team member in a HelpLab case: “Please select your [Provident Fund contribution](/handbook/entity/india-pvt-ltd/#provident-fund-and-national-pension-scheme) election:
+
+- Uncapped percentage-based: 12% of basic salary per month
+OR
+- Capped amount: 1800 INR per month"
+
+1. Once the provident fund election has been confirmed the People Operations Specialist uses [this calculator](https://docs.google.com/spreadsheets/d/1XQP4egCO2nn9Pj0_ssnbhIPozwRcqOLTljdiBcJcC8o/edit?gid=0#gid=0) to determine the compensation breakdown for the relocation contract.
+
+1. When the relocation is entered in Workday, the workspace (Karnataka) and (if applicable) the provident fund allowance will need to get updated.
+
+- When working through the "Change Location" business process, scroll to the Allowance section and click on "Add" > Compensation Plan >
+- Select applicable ‘Compensation Plan’ as confirmed by the team member:
+"Provident Fund (INR)" if cappend OR
+"Provident Fund (%)" if uncapped
+- Note: Further Provident Fund fields will pre-populate and must not be changed
 
 #### Germany
 
@@ -259,9 +276,9 @@ These are the steps our People Operations team uses to send contracts to team me
 
 - Relocation Contract and Mutual Termination Agreement Process for Germany
 
-The requirement for a wet ink signature in Germany, although removed for certain employment documents, will still apply to termination documents in order for them to be valid. If a team member is relocating *from* Germany resignation letter or a Mutual Termination Agreement (MTA) must be wet ink signed by an authorised signatory for the German entity.   
+The requirement for a wet ink signature in Germany, although removed for certain employment documents, will still apply to termination documents in order for them to be valid. If a team member is relocating *from* Germany resignation letter or a Mutual Termination Agreement (MTA) must be wet ink signed by an authorised signatory for the German entity.
 
-Once a Mutual Termination Agreement (MTA) has been created by the People Operations Team member, next steps are to stage the documents in DocuSign, while also sending the documents to an authorised signatory for the German entity to have them physically sign and mail the documents. 
+Once a Mutual Termination Agreement (MTA) has been created by the People Operations Team member, next steps are to stage the documents in DocuSign, while also sending the documents to an authorised signatory for the German entity to have them physically sign and mail the documents.
 
 1. Stage the documents for signature in DocuSign. This document will be sent to the Signatory first and then to the team member.
 
@@ -307,9 +324,9 @@ Once a Mutual Termination Agreement (MTA) has been created by the People Operati
 
 1. The People Operations Lead shares the relocation contract with gitlabHRSS@globalupside.com. Global Upside then sends an Egnyte (payroll platform) login invitation email to the relocating team member.
 
-##### Relocating **to** France 
+##### Relocating **to** France
 
-1. [France requires contracts to be individually drafted by the Legal team.](/handbook/hiring/talent-acquisition-framework/coordinator/#process-for-gitlab-team-members-in-south-korea-or-france)
+1. [France requires contracts to be individually drafted by the Legal team.](/handbook/hiring)
 1. Team member relocating to France will also receive an invite to Mihi (time tracking)
 
 1. If a team member relocating to France is an expatriate who has not been a French tax resident for the 5 calendar years before the calendar year during which they relocate, and they wish to assess their eligibility for the impatriate tax regime, they must let People Operations know three months in advance that they will be undertaking the assessment. The People Operations team can reach out to legal-employment@gitlab.com for support with appropriate contract language once the relocating team member confirms their eligibility. *Note that eligibility is a complex tax matter and the relocating team member should check with their personal tax advisor.*

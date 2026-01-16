@@ -28,7 +28,7 @@ All of our open positions can be found on our [jobs page](https://about.gitlab.c
 {{% /details %}}
 
 {{% details summary="Internal applicants" %}}
-Interested in another role internally? Review internal mobility eligibility [here](/handbook/hiring/talent-acquisition-framework/internal-hiring-process/#team-member-responsibilities).
+Interested in another role internally? Review internal mobility eligibility [here](/handbook/hiring).
 
 If you are a [current team member and are interested in applying](/handbook/people-group/promotions-transfers/#department-transfers) for a current vacancy, please follow the steps below.
 
@@ -97,9 +97,9 @@ Feel free to ask your Recruiter which type of interview you can expect.
 
 ## Optional TMRG Connection
 
-During the [reference](#references) stage in the interview process, candidates will get the option to speak with a GitLab team member who is a member of our [Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/#definition-of-the-tmrg---team-member-resource-groups) (TMRGs) to learn about what it's like working at GitLab from someone who they can relate to.
+During the [reference](#references) stage in the interview process, candidates will get the option to speak with a GitLab team member who is a member of our [Team Member Resource Groups](/handbook/company/culture/inclusion/tmrg-tmag/#definition-of-the-tmrg---team-member-resource-groups) (TMRGs) to learn about what it's like working at GitLab from someone who they can relate to.
 
-When you receive a reference form, you will have the option to opt-in for a conversation with a member of the [TMRG](/handbook/company/culture/inclusion/erg-guide/#how-to-join-current-tmrgs-and-tmags-slack-channels) of your choice. Our Candidate Experience team (CES) will then reach out and coordinate this Zoom call for you. You can also read about how we [field this request](/handbook/company/culture/inclusion/talent-acquisition-initiatives/#speaking-with-tmrg-members-in-the-hiring-process).
+When you receive a reference form, you will have the option to opt-in for a conversation with a member of the [TMRG](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels) of your choice. Our Candidate Experience team (CES) will then reach out and coordinate this Zoom call for you. You can also read about how we [field this request](/handbook/company/culture/inclusion/).
 
 ### Interview Process FAQs
 
@@ -145,7 +145,7 @@ Example of dual Interview process outline
 {{% /details %}}
 
 {{% details summary="I've been rejected, when can I reapply?" %}}
-If your application is rejected because you are insufficiently qualified for the role, you are welcome to reapply to the same position once 6 months have passed. If you gain the skills, experience, or knowledge we outlined in our [feedback to you](/handbook/hiring/#interview-stages), you are welcome to reapply at any time.
+If your application is rejected because you are insufficiently qualified for the role, you are welcome to reapply to the same position once 6 months have passed. If you gain the skills, experience, or knowledge we outlined in our [feedback to you](/handbook/hiring/), you are welcome to reapply at any time.
 {{% /details %}}
 
 {{% details summary="I already passed the technical interview, will I need to repeat that stage if I reapply?" %}}
@@ -161,7 +161,7 @@ The GitLab team understands the importance of inclusive interviewing, and we str
 ### How we conduct remote interviews on a global scale
 
 {{% details summary="How we work during holidays" %}}
-As an all-remote, global company, GitLab gives all team members the flexibility to determine their [time away from work](/handbook/people-group/paid-time-off/), including the holidays they observe.
+As an all-remote, global company, GitLab gives all team members the flexibility to determine their [time away from work](/handbook/people-group/time-off-and-absence/time-off-types/), including the holidays they observe.
 There will likely be holidays that our candidates observe that a Recruiter, Hiring Manager, or CES may not.
 If there's a time during the year when a significant portion of the company will be taking time off, we'll be sure to send a communication to all active candidates to let them know of a possible delay in communication.
 Please note that not every member of the team will be observing that holiday, so you may still receive emails from them.
@@ -173,10 +173,6 @@ Please note that not every member of the team will be observing that holiday, so
 1. After receiving your availability, we will compare it to the interviewers' working hours. If we find a match, we will schedule an interview and send you a link to a Guide and invite in your time zone to download to your computer. If we do not, we will reach back out and work with you to find an alternative. Sometimes there is a very small overlap between time zones, so we appreciate your patience as we identify alternatives!
 1. If you need to reschedule, follow the special instructions in your confirmation email if the interview is within 24 hours. You can also email ces@gitlab.com anytime.
 {{% /details %}}
-
-### GitLab's interview recording policy
-
-As part of our commitment to creating an open and comfortable interview environment, interviews may not be recorded in any format. This policy helps ensure authentic conversations and protects the privacy of all participants.
 
 ## References
 
@@ -192,52 +188,13 @@ Depending on your location, a [background screen](/handbook/people-group/contrac
 
 ## Where does GitLab hire people?
 
-At GitLab, we hire people from all over the world and all walks of life. Diversity, Inclusion & Belonging  is one of our [core values](/handbook/values/). As an [all-remote company](/handbook/company/culture/all-remote/) we do face challenges with hiring in certain countries. Each country has unique and complex rules, laws, and regulations, that can affect our ability to conduct business, as well as the employability of the citizens and residents of those countries. It unfortunately affects the employability of the citizens and residents of those countries. We are growing and continuously exploring our hiring capabilities in a variety of geographies. At present we are focusing our hiring in countries where we have entities & PEO's (Professional Employer Organization).
-
-{{% details summary="Take a look at the countries where we currently hire below." %}}
+GitLab is a fully remote, global workforce with team members in over 50 countries. Diversity, Inclusion & Belonging  is one of our [core values](/handbook/values/) and our global footprint is one of the many ways this shows up in our workforce. We have employment infrastructure in the [following countries](/handbook/people-group/employment-solutions/#team-member-types-by-country) that supports GitLab's global footprint.
 
 Please refer to a specific job listing to see if the position is hiring in the country where you are located. You check our [handbook](/handbook/people-group/employment-solutions#country-hiring-guidelines) for more in-depth information
 
-| Country                                                        | Employed through an Entity or PEO  |
-| -------------------------------------------------------------- | ---------------------------------- |
-| Australia                                                      | Entity                             |
-| Belgium *                                                      | Entity                             |
-| Canada                                                         | Entity                             |
-| Finland *                                                      | Entity                             |
-| France *                                                       | Entity                             |
-| Germany                                                        | Entity                             |
-| Ireland                                                        | Entity                             |
-| Italy *                                                        | Entity                             |
-| Japan                                                          | Entity                             |
-| South Korea                                                    | Entity                             |
-| Netherlands                                                    | Entity                             |
-| New Zealand *                                                  | Entity                             |
-| Singapore                                                      | Entity                             |
-| United Kingdom (England, Scotland, Wales, Northern Ireland)    | Entity                             |
-| United States                                                  | Entity                             |
-| United States (Public Sector)                                  | Entity                             |
-| Austria *                                                      | PEO                                |
-| Brazil *                                                       | PEO                                |
-| Chile *                                                        | PEO                                |
-| Costa Rica *                                                   | PEO                                |
-| Denmark *                                                      | PEO                                |
-| India *                                                        | PEO                                |
-| Kenya *                                                        | PEO                                |
-| Latvia *                                                       | PEO                                |
-| Luxembourg *                                                   | PEO                                |
-| Mexico *                                                       | PEO                                |
-| Philippines *                                                  | PEO                                |
-| South Africa *                                                 | PEO                                |
-| Switzerland *                                                  | PEO                                |
-| Sweden *                                                       | PEO                                |
-| UAE *                                                          | PEO                                |
-
-Note: In countries with a star (*) hiring is limited to only certain roles
-{{% /details %}}
-
 ## What's it like to work at GitLab?
 
-Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations on our product](/handbook/people-group/using-gitlab-at-gitlab/) and staying aligned with our [values](/handbook/values/).
+Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations on our product](/handbook/people-group/) and staying aligned with our [values](/handbook/values/).
 
 {{% details summary="Explore the resources below for a deeper understanding of working at GitLab — one of the world's largest all-remote companies" %}}
 

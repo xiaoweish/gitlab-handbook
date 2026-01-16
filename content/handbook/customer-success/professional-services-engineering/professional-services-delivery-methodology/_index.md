@@ -85,7 +85,7 @@ Please reference [Backlog Management](./backlog-management/_index.md) for guidan
 
 If the scope of work is more strictly defined within the SOW, the PM is expected to assess the impact of any changes and work with the Customer to either reprioritize or initiate the Change Order process.
 
-## Status and Burndown Reporting 
+## Status and Burndown Reporting
 
 ### Who Updates What?
 
@@ -126,13 +126,13 @@ The RAID (Risks, Actions, Issues, and Decisions) framework serves as our single 
 When documenting a risk, follow these guidelines:
 
 1. **Apply appropriate labels:**
-   - "PS RAID Log" 
-   - "PS Risk" 
+   - "PS RAID Log"
+   - "PS Risk"
    - "PSD Workflow::Not Started"
 
 2. **Define severity using priority labels:**
    - "PS:: Priority High"
-   - "PS:: Priority Medium" 
+   - "PS:: Priority Medium"
    - "PS:: Priority Low"
 
 3. **Quantify impact in terms of:**
@@ -221,7 +221,7 @@ Team members should contribute to the Internal Retrospective throughout the proj
 At project completion, the PM should:
 
 1. **Conduct a Final Session:**
-   - Schedule a 30-60 minute Gitlab team retrospective call, inviting PS Practice team members
+   - Schedule a 30-60 minute GitLab team retrospective call, inviting PS Practice team members
    - Review contributions and synthesize key learnings
    - Identify patterns and major takeaways
 
@@ -233,7 +233,7 @@ At project completion, the PM should:
    - Assign owners for implementation
    - Set realistic timelines for completion
 
-An example Internal Retrospective can be found [here](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ww-consulting/ps-plan/-/issues/18060)]. The list of inflight and completed internal retros can be found in the "PS-Plan" Gitlab Project by searching within "Titles" and the text "Internal Retro".
+An example Internal Retrospective can be found [here](https://gitlab.com/gitlab-com/customer-success/professional-services-group/ww-consulting/ps-plan/-/issues/18060)]. The list of inflight and completed internal retros can be found in the "PS-Plan" GitLab Project by searching within "Titles" and the text "Internal Retro".
 
 ### Knowledge Sharing
 

@@ -12,20 +12,19 @@ CRM Systems exists to support the GitLab field organization by providing reliabl
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> Our Team (Org Chart)
 
-- **Kiran Chinthapalli - Director, CRM Systems**
-- **Obbu Sekhar - Senior IT Enterprise Applications Engineer** GitLab handle: [sekharobbu](https://gitlab.com/sekharobbu) Slack handle: @osekhar
-- **Tai Schuller - Staff IT Enterprise Applications Engineer** GitLab handle: [tschuller](https://gitlab.com/tschuller) Slack handle: @Tai Schuller
+- **Kiran Chinthapalli - Director, CRM Systems** GitLab handle: [kchinthapalli1](https://gitlab.com/kchinthapalli1) Slack handle: @Kiran Chinthapalli
+- **Thiru Subramanian - Manager, CRM Systems** GitLab handle: [Thirusubramanian](https://gitlab.com/Thirusubramanian) Slack handle: @Thiru Subramanian
 - **Analissa "Ana" Moreno - IT Enterprise Applications Administrator** GitLab handle: [ana-moreno](https://gitlab.com/ana-moreno) Slack handle: Ana Moreno
 - **Andie Wheeler - IT Enterprise Applications Administrator** GitLab handle:[alwheel](https://gitlab.com/alwheel) Slack handle: @Andie Wheeler
 - **Brett Latham - Senior Business Systems Administrator** GitLab handle: [Dlatham](https://gitlab.com/Dlatham) Slack handle: @Brett Latham
 - **Mohamed Hussain - Business Systems Administrator** GitLab handle: [Moh.hussain](https://gitlab.com/Moh.hussain) Slack handle: @Mohamed Hussain
 - **Neha Sharma - IT Enterprise Applications Administrator** GitLab handle: [nksharma2](https://gitlab.com/nksharma2) Slack handle: @Neha Sharma
 - **Pooja Chowdary Nayidi - IT Enterprise Applications Administrator** GitLab handle: [pnayidi](https://gitlab.com/pnayidi) Slack handle: @Pooja Chowdary Nayidi
-- **Korben Carreno - Manager, CRM Systems** GitLab handle: [kcarreno](https://gitlab.com/kcarreno) Slack handle: @Korben
 - **Christian Böhme - IT Enterprise Applications Engineer** GitLab handle: [chrisboehme](https://gitlab.com/chrisboehme) Slack handle: @Christian Böhme
 - **Deepak Kumar - IT Enterprise Applications Engineer** GitLab handle: [dkumarGitlab](https://gitlab.com/dkumarGitlab) Slack handle: @Deepak Kumar
 - **Devansh Devansh - IT Enterprise Applications Engineer** GitLab handle: [DDevansh](https://gitlab.com/DDevansh) Slack handle: @Devansh
 - **Harshit Bhandari - IT Enterprise Applications Engineer** GitLab handle: [hbhandari3](https://gitlab.com/hbhandari3) Slack handle: @Harshit
+- **Shruti Pisharody - Senior IT Enterprise Applications Engineer** GitLab handle: [shrutisridharan](https://gitlab.com/shrutisridharan) Slack handle: @Shruti Sridharan
 
 ## Salesforce.com Change Management Processes and SDLC (Software Development Life Cycle)
 
@@ -158,7 +157,7 @@ Screenshots will be provided for all deployments - both metadata and non-metadat
 
 ### Destructive Changes to Salesforce Fields Configration
 
-Destructive field changes, as in removal of fields, require being raised via a Systems Issue. 
+Destructive field changes, as in removal of fields, require being raised via a Systems Issue.
 
 - The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
 - The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.
@@ -295,9 +294,9 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 
 |Sandbox name|URL|Sandbox type|Standard Username|Used for|Refresh cadence|Last refresh date|Next refresh issue|Zuora Billing Sandbox|Zuora Billing Sandbox Tenant ID|Other Critical Connected Integrations|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|[Developer](https://gitlab--developer.sandbox.my.salesforce.com)|https://gitlab--developer.sandbox.my.salesforce.com|Partial|<email>.developer|Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[12/26/2024](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6403)|[TBD Q2 2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/8985)|Developer Sandbox (i.e. "Dev Sandbox")|10002574|CustomerDot|
-|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full|<email>.test1|Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[05/24/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/6663)|TBD Q4 2025|Central Sandbox 2|10000796|CustomerDot<br>Marketo<br>Vartopia<br>RingLead<br>PSQuote|
-|[Test2](https://gitlab--test2.sandbox.my.salesforce.com)|https://gitlab--test2.sandbox.my.salesforce.com|Full|<email>.test2|Used for UAT of Systems . Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[1/9/25](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/issues/7074)|TBD|Central Sandbox 1 (i.e. "Staging Sandbox")|10000719|CustomerDot|
+|[Partial](https://gitlab--partial.sandbox.my.salesforce.com)|https://gitlab--partial.sandbox.my.salesforce.com|Partial| \<email>.partial |Developer integration and testing org. |As needed, up to once per month, minimum once per quarter|[11/06/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/10357)|TBD Q2 2026|Developer Sandbox (i.e. "Dev Sandbox")|10002574|CustomerDot|
+|[Test1](https://gitlab--test1.sandbox.my.salesforce.com)|https://gitlab--test1.sandbox.my.salesforce.com|Full| \<email>.test1 |Pre-production org. Used for UAT of Systems issues prior to release to production. Also used for troubleshooting.|As needed, up to once per month, minimum once per quarter|[10/18/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/10219)|TBD Q4 2025|Central Sandbox 2|10000796|CustomerDot|
+|[GTLBUAT](https://gitlab--gtlbuat.sandbox.my.salesforce.com)|https://gitlab--gtlbuat.sandbox.my.salesforce.com|Full| \<email>.gtlbuat |Used for UAT of Systems. Also used for troubleshooting. Penultimate org in Gearset pipeline.|As needed, up to once per month, minimum once per quarter|[08/14/2025](https://gitlab.com/gitlab-com/sales-team/field-operations/systems/-/work_items/9633)|TBD|Central Sandbox 1 (i.e. "Staging Sandbox")|10000719|CustomerDot<br>Marketo<br>RingLead<br>PSQuote|
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> How we Operate
 
@@ -321,7 +320,7 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 - The Sales Systems team works in two week sprints/iterations which are tracked as Milestones at the `GitLab.com` level. This aligns the Sale Systems team with how many of our business partners operate but also takes advantage of one of the solutions that [GitLab provides](https://about.gitlab.com/solutions/agile-delivery/)
 - The Systems team strives to emulate the principles below in planning and executing on our milestones as we believe it most effectively aligns our team with [GitLab's Values](/handbook/values/#credit)
   - ["Start less, finish more"](/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/#starting-new-work)
-  - ["Reduce Issue Churn"](/handbook/engineering/devops/ops/verify/runner)
+  - ["Reduce Issue Churn"](/handbook/engineering/devops/runner)
 
 ### Steps to getting help from Sales Systems
 
@@ -349,11 +348,15 @@ Sandboxes which are managed as part of our team's SDLC process will follow a reg
 
  In order to deploy & close an issue the checklist below has to be signed off :
 
-- [ ] 1. [Business DRI] Business User Acceptance Testing Complete with Evidence
-- [ ] 2. [Business Program Owner] Business Process Owner sign-off.
-- [ ] 3. [Systems Owner] Systems Owner Sign-off.
-- [ ] 4. [Systems DRI] Add the correct `SalesSystems::Deployed - #` GitLab Label
-- [ ] 5. [Systems DRI] Screenshot of Completed Change Set Attached and MR Attached (if Code)
+- [ ] 1\. \[Change Builder\] Components to be changed are documented in the change issue
+- [ ] 2\. \[Business DRI\] Business User Acceptance Testing Complete with evidence
+- [ ] 3\. \[Business Program Owner\] Business Process Owner sign-off
+- [ ] 4\. \[Systems Owner\] System Owner Sign-off
+- [ ] 5\. \[Change Implementor\] Verify components to be changed is documented by the builder in the change issue
+- [ ] 6\. \[Change Implementor\] Add the correct `entapps-` deployment type GitLab Label 
+- [ ] 7\. \[Change Implementor or Secondary Reviewer\] Complete PIR with evidence.
+    1. Screenshot of deployment status and components deployed in Salesforce production
+    2. Gearset deployment screenshot showing who deployed the change
 
 ### [Business DRI] Business User Acceptance Testing Complete with Evidence
 
@@ -367,7 +370,7 @@ Business Process Owner pertaining to the team should provide signoff. The signof
 |-----------------------------|------------------------------------------------------------------------------------------------|--------------------------------------------------|
 | Quote To Cash               | Director, Quote to Cash                                                                        | Senior Director, Sales Operations                |
 | Territory Management        | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
-| Ecosystems                  | Director, Sales Operations                                                                     | Senior Manager, Global Ecosystem Specialists     |
+| Ecosystems                  | Director, Ecosystem Operations                                                                 | Senior Manager, Global Ecosystem Specialists     |
 | Customer Success Operations | Senior Director, CS Strategy & Operations                                                      | VP, Field Operations                             |
 | Sales Operations            | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
 | Deal Desk                   | Sr. Director, Deal Desk                                                                        | Senior Director, Sales Operations                |
@@ -386,9 +389,8 @@ Salesforce CRM System Owners should provide the signoff. The signoff matrix is a
 
 | Main Approver                                         | Backup Approver                                                       |
 |-------------------------------------------------------|-----------------------------------------------------------------------|
-| Korben Carreno - Manager, CRM Systems                 | Nabitha Rao - VP, IT                                                  |
+| Thiru Subramanian - Manager, CRM Systems              | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 | Kiran Chinthapalli - Director, CRM Systems            | Raul Pavon - Director Enterprise architecture and Applications        |
-|                                                       | Nishanth Sekhar - Director, Enterprise Applications (Lead to Cash)    |
 |                                                       | Monali Bhide - Manager, IT Enterprise Applications Engineering        |
 |                                                       | Pratik Gupta - Manager, IT Enterprise Applications Engineering        |
 

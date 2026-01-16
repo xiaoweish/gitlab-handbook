@@ -37,11 +37,16 @@ The observability space is a mature and competitive industry, meaning there are 
 
 We opt for industry accepted standards and implementations, which reinforces our principle of portability.
 
-### Data should have one source of truth
+### Platform-First Approach
 
-We have a lot of data, and duplicating it in multiple different locations becomes expensive.
+Build reusable components, not point solutions. Transform observability into a unified platform that provides self-service access to all observability data with consistent data structures and query interfaces.
 
-We maintain a well-defined data stack with a single source of truth for the contained data.
+We treat the observability services and tools we build as internal products with external-quality standards. This means:
+
+- **Documentation**: Our tools and services are documented as thoroughly as any product you would purchase or use externally
+- **Reliability**: We maintain the same quality standards for internal tools that we would expect from any production service
+- **User Experience**: We design interfaces and workflows that are intuitive and require minimal tribal knowledge to use effectively
+- **Support**: We provide clear support channels and maintain comprehensive troubleshooting resources
 
 ## Goals
 
@@ -111,3 +116,150 @@ Database scale is a core problem for us and our engineering teams are dealing wi
 - Availability reflects the customer experience
 - Create a toolchest for self-managed customers so that they can use the knowledge we have
 - Create a capacity planning tool for self-managed customers
+
+## Current State Analysis
+
+### Pain Points
+
+- **Data Inconsistency**: 500 errors are named differently across metrics, logs, and traces
+- **Tribal Knowledge Dependency**: Deep expertise required to navigate multiple tools
+- **Poor Discoverability**: No unified entry point for observability data
+- **Configuration Complexity**: Stage groups cannot easily own their observability configuration
+- **Limited Correlation**: Difficult to trace issues across the full stack
+- **Gaps in Coverage**: Missing observability for HAProxy, Cloudflare, client-side components
+
+### Current Architecture Limitations
+
+- Multiple query interfaces without standardization
+- No consistent data structure or naming conventions
+- Isolated data silos (metrics in Prometheus, logs in Elasticsearch, no distributed tracing)
+- Manual correlation between different observability signals
+
+## Platform Vision
+
+This technical architecture blueprint provides a roadmap for transforming GitLab's observability infrastructure into a unified, self-service platform that aligns with our team principles and strategic goals. The proposed architecture addresses current pain points while positioning GitLab to handle future scale and complexity requirements across all deployment models (SaaS, Dedicated, Self-managed).
+
+Success depends on strong commitment to standards, careful attention to data consistency, and a focus on developer experience throughout the implementation process. By building observability as a platform, we enable teams across GitLab to move faster, debug more effectively, and deliver better experiences to our customers.
+
+### Core Platform Definition
+
+Transform observability from a collection of tools into a **unified platform** that provides:
+
+- Self-service access to all observability data
+- Consistent data structures and query interfaces
+- End-to-end visibility across all GitLab components
+- Ability to answer unknown unknowns through structured data collection
+
+### Why We Need a Platform
+
+- **Data Consistency**: Standardized naming conventions and structures across all observability signals
+- **Discoverability**: Single entry point with unified search and correlation capabilities
+- **Self-Service**: Enable stage groups to own their observability without deep platform knowledge
+- **Reduced Friction**: Eliminate tribal knowledge requirements and complex tool navigation
+- **Unknown Unknowns**: Structured data collection that enables exploratory analysis
+
+### What This Unlocks
+
+- Observability as a consistent product for all GitLab users
+- Faster time to detect and time to recover for incidents, software bugs, and other debugging across the platform
+- Higher availability for GitLab.com and other SaaS platforms through proactive observability that prevents issues before they occur, coupled with faster problem detection and resolution enabled by development teams' deeper understanding of a simpler observability stack."
+- Less reliance on individuals with tribal knowledge and more ownership from stage groups
+- Less frustration (all types of users) when trying to query observability components
+- Ability to answer unknown unknowns and a set of standardized methods to record observability data so that it is easily findable
+- Better reflection of the customer experience
+
+## Target Architecture
+
+### High-Level Architecture
+
+#### Write path
+
+![Observability Platform Write Path](/images/engineering/infrastructure-platforms/production-engineering/observability/write_path.png)
+
+#### Read path
+
+![Observability Platform Read Path](/images/engineering/infrastructure-platforms/production-engineering/observability/read_path.png)
+
+#### Configuration
+
+![Observability Platform Write Path](/images/engineering/infrastructure-platforms/production-engineering/observability/configuration.png)
+
+### Core Components
+
+#### 1. Discovery and Entry Layer
+
+- **Service Catalog Integration**: Automatically generated service maps with observability metadata
+- **Data Correlation**: Cross-signal search capabilities (find related metrics, logs, traces, profiles)
+- **Role-Based Access**: Integrated with Okta
+
+#### 2. Query Federation Engine
+
+While we currently use a single application to display observability data, we envision building a unified data-access layer that serves as the foundation for a comprehensive observability data lake.
+
+**Long-term Goals:**
+
+- **Cross-Signal Correlation:** Automatic linking between metrics, logs, and traces
+- **Query Translation:** Convert high-level queries to backend-specific formats
+- **Caching Layer:** Intelligent caching for frequently accessed data
+
+This federation engine would enable both visualization and direct programmatic access to all types of observability data across the organization. This represents our first step toward treating observability data as a strategic asset with lake-style access patterns.
+
+#### 3. Data Processing Layer
+
+- **Schema Enforcement**: Ensure consistent data structures across all signals
+- **Enrichment Pipeline**: Add metadata, service information, and correlation IDs
+- **Sampling and Filtering**: Intelligent data reduction while preserving signal quality
+- **Format Standardization**: Convert all data to OpenTelemetry formats
+
+#### 4. Data Storage Architecture
+
+##### Metrics
+
+- Long-term storage with configurable retention
+- Federation across multiple clusters
+
+##### Logs
+
+- Structured logging with enforced schema
+- Optimized for analytical queries
+- Automatic correlation with traces and metrics
+
+##### Distributed Tracing
+
+- Complete request lifecycle tracking
+- Integration with profiling data
+
+#### Wide Events
+
+- Structured event data for unknown unknowns
+- Flexible schema for exploratory analysis
+- Integration with business metrics
+
+#### Continuinous Profiling
+
+- Profiles captured from production processes
+- Assists with debugging of complex saturation problems
+
+#### 5. Collection and Instrumentation
+
+##### Untrusted Aggregator
+
+- Tool to collect client side metrics
+- Will require complex security discussions
+- We will need to investigate potential solutions
+
+##### Application side instrumentation
+
+- Use standard collectors when possible (Otel)
+- Create GitLab-specific SDKs with sensible defaults
+- Covered Experiences/Users Journeys defined using Labkit
+
+##### Third Party Monitoring**
+
+- Make it easier to monitor things we don't own (Cloudflare, LLMs, etc)
+- Make it possible to correlate third party services to customer features through covered experiences and user journeys.
+
+##### Observability Stack**
+
+- Standardized way to add observability for GitLab systems
+- Includes tenants (Cells, Dedicated) as well as one-off applications

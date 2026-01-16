@@ -46,7 +46,7 @@ The following members of other functional teams are our stable counterparts:
 
 ## Shared Responsibilities
 
-The Global Search team shares responsibilites with the AI Framework team in the area of ![Retrieval Augmented Generation](/images/handbook/engineering/ai/search/rag_ownership_framwework.png) (RAG). Specifically, we will collaborate in the data preparation stage and information retrieval stage of the RAG process.
+The Global Search team shares responsibilities with the AI Framework team in the area of ![Retrieval Augmented Generation](/images/handbook/engineering/ai/search/rag_ownership_framwework.png) (RAG). Specifically, we will collaborate in the data preparation stage and information retrieval stage of the RAG process.
 
 ## AI Context Infrastructure and Advanced Search data stores
 
@@ -138,7 +138,7 @@ Every MR that was created before the breaking change milestone should have this 
 We review the bugfix merge requests every week. To facilitate this process, we have created scoped labels: `backport::required`, `backport::skip`, and `backport::complete`.
 
 - The `backport::skip` label will be added to merge requests if no backport is needed.
-- The `backport::required` label will be added to the merge requests that need to be backported to a previous release in the initial review. The DRI will follow the [patch release process](/handbook/engineering/releases/#patch-releases-overview) to backport the fix to a previous release. Once the backport is done, the `backport::complete` label will be added to indicate the whole process is complete.
+- The `backport::required` label will be added to the merge requests that need to be backported to a previous release in the initial review. The DRI will follow the [patch release process](/handbook/engineering/releases/patch-releases#patch-release-overview) to backport the fix to a previous release. Once the backport is done, the `backport::complete` label will be added to indicate the whole process is complete.
 
 ### Advanced Global Search Rollout on GitLab.com
 
@@ -187,7 +187,21 @@ We have the following guidelines for doing reviews on Global Search Team MRs:
 
 ### Oncall escalation coverage
 
-As the Global Search Team requires special domain knowledge, such as Elasticsearch, we borrow team members with this domain knowledge from other groups to cover the on-call escalation when we are understaffing, especially during the holiday seasons. In general, we will follow the [dev](/handbook/engineering/development/processes/infra-dev-escalation/process/#escalation-process) on-call process. The Elasticsearch domain experts, identified by domain_expertise on their profile, may be contacted when SRE and dev on-call engineers cannot resolve the production incidents. We don't expect the domain experts to work outside their normal working hours. In case of emergency, we will follow the rules and best practices outlined in our [Incident Management](/handbook/engineering/infrastructure/incident-management/) handbook. To assist team members in catching up on the latest development status and resolving potential incidents, we have created a [Global Search Incident Management document](https://gitlab.com/gitlab-org/search-team/training-materials/-/tree/main/2021-12-14-production-incident-management) as a reference.
+As the Global Search Team requires special domain knowledge, such as
+Elasticsearch, we borrow team members with this domain knowledge from other
+groups to cover the on-call escalation when we are understaffing, especially
+during the holiday seasons. In general, we will follow
+the [Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
+for escalations requiring domain expertise. The Elasticsearch domain experts,
+identified by domain_expertise on their profile, may be contacted when SRE and
+Tier 2 on-call engineers cannot resolve the production incidents. We don't
+expect the domain experts to work outside their normal working hours. In case of
+emergency, we will follow the rules and best practices outlined in
+our [Incident Management](/handbook/engineering/infrastructure-platforms/incident-management/)
+handbook. To assist team members in catching up on the latest development status
+and resolving potential incidents, we have created
+a [Global Search Incident Management document](https://gitlab.com/gitlab-org/search-team/training-materials/-/tree/main/2021-12-14-production-incident-management)
+as a reference.
 
 #### Onboard domain experts from other groups to cover production incident escalation
 

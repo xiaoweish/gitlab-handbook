@@ -8,10 +8,6 @@ This document explains the workflow for determining if a feature will be include
 
 Each release post is composed of many MRs created by PMs to describe the various sections of the post. When these MRs have been reviewed and are ready to be published, they will be assigned to the relevant engineering manager at which point, this process begins. For example: [https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/32608](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/32608).
 
-## Automation
-
-To help make this work a bit easier, a tool has been created to automate the manual process described below. The tool can be found here: [https://gitlab.com/darbyfrey/releasepost](https://gitlab.com/darbyfrey/releasepost).
-
 ## Manual Process
 
 In some cases the automation won't be able to determine the status, in which case the manual process described below should be used.

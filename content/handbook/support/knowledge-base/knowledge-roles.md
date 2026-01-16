@@ -5,9 +5,9 @@ description: Knowledge Roles and Permissions
 
  Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-## Knowledge Contributors (Support Engieneers, Everyone)
+## Knowledge Contributors (Support Engineers, Everyone)
 
-|Task                                   | Executed In                              |                                                                                   
+|Task                                   | Executed In                              |
 |:------------------------------------  |:-----------------------------------------|
 |Create (Draft) articles.               |Zendesk knowledge                         |
 |Modify (updated) articles.             |Zendesk knowledge                         |
@@ -15,7 +15,7 @@ description: Knowledge Roles and Permissions
 
 ## Technical Reviewers
 
-|Task                                   | Executed In                              |                                                                                   
+|Task                                   | Executed In                              |
 |:------------------------------------  |:-----------------------------------------|
 |Review & Approve articles              |Zendesk knowledge                         |
 |Publish articles.                      |Zendesk knowledge                         |
@@ -27,7 +27,7 @@ description: Knowledge Roles and Permissions
 
 ## Knowledge Champions
 
-|Task                                   | Executed In                              |                                                                                   
+|Task                                   | Executed In                              |
 |:------------------------------------  |:-----------------------------------------|
 |Review & Approve articles              |Zendesk knowledge                         |
 |Publish articles.                      |Zendesk knowledge                         |
@@ -38,7 +38,7 @@ description: Knowledge Roles and Permissions
 
 ## Knowledge Admins (Customer Support Operations)
 
-|Task                                   | Executed In                              |                                                                                   
+|Task                                   | Executed In                              |
 |:------------------------------------  |:-----------------------------------------|
 |Review & Approve articles              |Zendesk knowledge                         |
 |Publish articles.                      |Zendesk knowledge                         |

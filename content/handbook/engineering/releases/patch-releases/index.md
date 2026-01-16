@@ -19,6 +19,12 @@ If you're a GitLab engineer looking to:
 Bug fixes are worked on in the GitLab canonical repositories, while security fixes are worked on in the mirrored GitLab
 security repositories to avoid revealing vulnerabilities before the release.
 
+For GitLab team members looking to prepare backports, refer to the [Patch release information dashboard](#patch-release-information-dashboard).
+
+## Patch release cadence
+
+Patch releases are scheduled twice a month on the Wednesdays before and after the monthly release week. These are best-effort dates and they might be subject to change.
+
 ## Patch release types
 
 Patch releases have multiple touchpoints between many teams to prepare, validate and publish packages containing
@@ -28,7 +34,7 @@ At GitLab, there are two types of patch releases processes:
 
 1. **Planned (default)**: An SLO-driven patch to publish all available bug and vulnerability fixes per
    the [GitLab maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html). Scheduled twice a month on
-   the Wednesday before and after the [monthly release week](https://about.gitlab.com/releases/), planned patches comply
+   the Wednesday before and after the [monthly release week](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule), planned patches comply
    with the [bug SLO](/handbook/product-development/how-we-work/issue-triage/#severity-slos) and
    the [security remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/). Patches that include
    [`critical` vulnerabilities](/handbook/security/product-security/vulnerability-management/sla/) will be considered critical patches.
@@ -77,6 +83,20 @@ A patch release has the following phases:
 * **Step 6: Final steps** - At this point patch release packages are available to all users. Release managers wrap up the final steps of the patch release.
   * **Step 6a**: Patch release blog post is published
   * **Step 6b**: Default branches, stable branches, and tags are synced from Security to Canonical to return to our default state of working in the open.
+
+## Patch release information dashboard
+
+GitLab team members can view the [internal Grafana dashboard "Release Information"](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1) for the following information about the upcoming patch release:
+
+* Upcoming patch release versions (stable version + 2 backport versions)
+* Upcoming patch release date
+* Current status of the patch release
+  * Open: Unmerged security MRs associated with security issues labeled `security-target`, as well as merged bug fix MRs,
+  are expected to be included in the next patch release.
+  * Warning: Signals that teams should get bug and security fixes ready to merge.
+  * Closed: Default branch security MRs have been merged, no further bug or security fixes will be included.
+
+The metrics used to display this information are updated automatically throughout the [patch release process](#patch-release-process).
 
 ## Patch release FAQs
 

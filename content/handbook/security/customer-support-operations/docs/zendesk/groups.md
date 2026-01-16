@@ -18,11 +18,50 @@ As per [Zendesk](https://support.zendesk.com/hc/en-us/articles/4408886146842-Abo
 
 > Groups collect team members together based on criteria those team members have in common. Groups can only contain team members; no end users can be included. All agents must be assigned to at least one group, but they can be members of more than one. Groups can be used to support organizations. You can designate one group as the default group for your account and you can also designate a default group for each team member. All new team members you create will be added to the default group.
 
+## Groups by instance
+
+### Zendesk Global
+
+- Accounts Receivable
+- Billing
+- BPO
+- General
+- Support AMER
+- Support APAC
+- Support EMEA
+- Support Focus: Authentication and Authorization
+- Support Focus: CMOC
+- Support Focus: L&R
+- Support Focus: Secure
+- Support Managers
+- Support Ops
+
+### Zendesk US Government
+
+- General
+- Security
+- Support 1st Shift
+- Support 2nd Shift
+- Support 3rd Shift
+- Support Managers
+- Support Operations
+- Support
+
 ## Creating a group
 
 For information on creating a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408894175130-Creating-groups).
 
 ## Adding an agent to a group
+
+For information on adding an agent to a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821536794-Viewing-and-managing-team-member-group-membership).
+
+## Removing an agent from a group
+
+{{% alert title="Note" color="danger" %}}
+
+This can be a very dangerous action that can have significant downstream impacts. Please see the [Groups workflow](../../workflows/zendesk/groups) for more information.
+
+{{% /alert %}}
 
 For information on adding an agent to a group, please see [Zendesk documentation](https://support.zendesk.com/hc/en-us/articles/4408821536794-Viewing-and-managing-team-member-group-membership).
 

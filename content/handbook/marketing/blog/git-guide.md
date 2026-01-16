@@ -5,7 +5,7 @@ description: "A guide for working with Git, terminal, and the www-gitlab-com rep
 
 ## General Tips
 
-Please note that this guide assumes some knowledge of how to use GitLab, and how to use Git on your local machine. If you're unsure of what something means, you may need to go and review [GitLab 101](/handbook/people-group/learning-and-development/gitlab-101/) or [Editing the handbook](/handbook/about/editing-handbook/#editing-the-handbook), which explains how to set up your computer to edit the website locally.
+Please note that this guide assumes some knowledge of how to use GitLab, and how to use Git on your local machine. If you're unsure of what something means, you may need to go and review [Editing the handbook](/handbook/about/editing-handbook/#editing-the-handbook), which explains how to set up your computer to edit the website locally.
 
 ### Make sure your Terminal is up to date
 
@@ -35,7 +35,7 @@ Run `git pull` [enter] on occasion to make sure you have the most recent changes
 
 ### Static Site Editor Developer Tips
 
-There is a handy resource the Static Site Editor group has put together for [Git Tips here](/handbook/engineering/devops/dev/create/remote-development/developer-cheatsheet/#git-tips).
+There is a handy resource the Static Site Editor group has put together for [Git Tips here](/handbook/engineering/devops/create/remote-development/developer-cheatsheet/#git-tips).
 
 ## Getting Recent Changes From Main
 
@@ -94,5 +94,5 @@ If you're having problems with Git, reach out in the following Slack channels =)
 
 Here are some existing resources from GitLab for Git.
 
-- [Developer Cheatsheet, Engineering Handbook](/handbook/engineering/devops/dev/create/remote-development/developer-cheatsheet/)
+- [Developer Cheatsheet, Engineering Handbook](/handbook/engineering/devops/create/remote-development/developer-cheatsheet/)
 - [Git Cheat Sheet for Press](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)

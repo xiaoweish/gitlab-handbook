@@ -37,7 +37,7 @@ Approval rules define how many approvals a merge request must receive before it 
 
 1. Back in the **Merge request approvals** section of the **Merge Requests** page, under **Approval Settings**, check the box next to **Prevent editing approval rules in merge requests.**
 
-1. In the same section, ensure that **Prevent approval by the author** is *unchecked*. This is necessary so we can approve our own merge requests in the training environment.
+1. In the same section, ensure that **Prevent approval by the creator** is *unchecked*. This is necessary so we can approve our own merge requests in the training environment.
 
 1. Click **Save changes**.
 
@@ -103,7 +103,7 @@ Approval rules define how many approvals a merge request must receive before it 
 
 1. Click on the **Overview** tab.
 
-1. In the three dots menu to the right of the issue title, click **Mark as ready** to take the merge request out of draft mode. You will see that **Draft:** has been removed from the merge request's title.
+1. In the three dots menu to the right of the merge request title, click **Mark as ready** to take the merge request out of draft mode. You will see that **Draft:** has been removed from the merge request's title.
 
 1. Click **Approve** to approve the merge request. Note that the **Merge** button now appears since all requisite approvals have been applied.
 
@@ -149,4 +149,4 @@ You have completed this lab exercise. You can view the other [lab guides for thi
 
 ## Suggestions?
 
-If you'd like to suggest changes to the *GitLab Agile Portfolio Management Hands-on Guide*, please submit them via merge request.
+If you wish to make a change to the lab, please submit your changes via Merge Request.

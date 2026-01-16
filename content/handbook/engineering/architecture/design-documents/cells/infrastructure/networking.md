@@ -145,8 +145,8 @@ For example, a Cell connects to the Topology Service using mTLS for authenticati
 | Client | Server | Protocol | Mechanism |
 | ------ | ------ | ------ | ------ |
 | Cloudflare / HTTP Router | Topology Service | HTTP | Cloudflare Zero Trust (using Service Token) |
-| Cloudflare / HTTP Router | Gitlab Webserver/Cell Zone | HTTP | Cloudflare Zero Trust (using Service Token) |
-| Gitlab Webserver | Topology Service | gRPC | normal mTLS handled by the webservers; (since the connection would be through Private Connect, we wouldn't be going through cloudflare) |
+| Cloudflare / HTTP Router | GitLab Webserver/Cell Zone | HTTP | Cloudflare Zero Trust (using Service Token) |
+| GitLab Webserver | Topology Service | gRPC | normal mTLS handled by the webservers; (since the connection would be through Private Connect, we wouldn't be going through cloudflare) |
 | Operators | Cell Zone/GitLab webserver | HTTP | Zero trust with IdP auth |
 
 ## Cells are not public but remain individually accessible

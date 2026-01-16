@@ -43,7 +43,7 @@ Please reach out to the team following the links below.
 
 ### How do I get further help?
 
-If you need further support in understanding whether Runway can help you, or you have feedback or questions, please reach out to the [Scalability:Frameworks](/handbook/engineering/infrastructure/team/scalability/frameworks/) team by either creating an [Issue](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/new) or sending a message in [#f_runway](https://gitlab.slack.com/archives/C05G970PHSA).
+If you need further support in understanding whether Runway can help you, or you have feedback or questions, please reach out to the [Runway](/handbook/engineering/infrastructure/team/runway/) team by either creating an [Issue](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/new) or sending a message in [#f_runway](https://gitlab.slack.com/archives/C05G970PHSA).
 
 ### Technical Specification
 

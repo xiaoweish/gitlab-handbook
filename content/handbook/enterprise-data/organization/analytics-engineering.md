@@ -22,7 +22,7 @@ Additionally, the **Analytics Engineering Team** supports the following responsi
 - With the [**Data Platform Team**](/handbook/enterprise-data/organization/engineering/#data-platform-responsibilities):
   - Build and maintain the company's central Enterprise Data Warehouse to support Reporting, Analysis, Dimensional Modeling, and Data Development for all functional teams
 - With the **Data Governance and Quality Team**:
-  - Help define and champion Data Quality practices and programs for GitLab data systems 
+  - Help define and champion Data Quality practices and programs for GitLab data systems
 - With the **Data Science and Enterprise Analytics Team**:
   - Provide Self-Service Data capabilities to help everyone leverage data and analytics
 
@@ -37,7 +37,7 @@ The Analytics Engineering Organization is composed of sub-teams as follows:
 
 ## Analytics Engineering Ceremonies
 
-Each sub-team has the following ceremonies. They can be at a cadence that makes sense for the sub-team and can also use asynchronous or synchronous approaches as agreed upon by the sub-team. It is optional for team members to attend the ceremonies of other pillars. Team members are encouraged to attend other pillar ceremonies where attendance adds value. 
+Each sub-team has the following ceremonies. They can be at a cadence that makes sense for the sub-team and can also use asynchronous or synchronous approaches as agreed upon by the sub-team. It is optional for team members to attend the ceremonies of other pillars. Team members are encouraged to attend other pillar ceremonies where attendance adds value.
 
 - Backlog Refinement Sync
 - Iteration Planning Sync

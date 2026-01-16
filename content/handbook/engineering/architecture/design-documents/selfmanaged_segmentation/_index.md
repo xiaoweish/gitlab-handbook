@@ -1,5 +1,5 @@
 ---
-title: Segmenting Self-Managed Offerings for a Cloud Native Future
+title: Segmenting Self-Managed for a Cloud Native Future
 status: proposed
 creation-date: "2025-06-24"
 authors: [ "@WarheadsSE" ]
@@ -54,7 +54,7 @@ of the Cloud Native GitLab session from FY26 CTO Summit, while facilitating fast
 supplemental enterprise feature requirements. It is focused on the [Omnibus-Adjacent Cluster](https://docs.google.com/document/d/1agZVZkbDrL8Zocp-PLiunQHFNWedEErUy_-fNEAeD2Y/edit?tab=t.0#heading=h.ro7ivridf2pb)
 described in "Navigating a route towards cloud native", though we will refer to "[Omnibus-Adjacent Kubernetes](#omnibus-adjacent-kubernetes-oak)" for clarity regarding supported platforms.
 
-The Omnibus GitLab package will not be abandoned, but we will require cloud-native implementation for future optional components of Premium/Ultimate.
+The Omnibus GitLab package will not be abandoned, but we will require cloud-native implementation for future optional components, spanning all offering SKUs including Free and CE.
 
 ## Motivation
 
@@ -104,6 +104,16 @@ We aim to explicitly avoid:
 - Alienate consumers of any kind, by forcing large architectural refactors upon them. We should rather show them the value of the shift to cloud-native instead.
 
 ### Non-Goals
+
+This proposal is meant to facilitate accelerating timelines for component additions, while driving towards the North Star of Cloud Native.
+In absolutely no way are we willing to facilitate a "Cambrian Explosion" of components and services.
+We can not expect GitLab administrators across thousands of deployments to continually add, maintain, backup new services with each release.
+We can not expect customers to be accepting of ever increasing resource demands, exponential complexity, and operational cost growth.
+
+In no way are we advocating for, or intending to facilitate the product moving towards microservice based architecture.
+
+The same considerations for feature and component additions that have always been present, will still be present.
+See [Component Ownership Model](../../../infrastructure/production/component-ownership-model/) and Readiness Assessments.
 
 #### Orthogonal Topics
 
@@ -605,7 +615,7 @@ Walking the decision tree, we get the following:
 Work to be done, progressing through [feature maturity](https://docs.gitlab.com/policy/development_stages_support/):
 
 1. Development
-    - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#about-this-checklist)
+    - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#overview)
     - An OpenBao container is made, with distroless UBI, and a FIPS build.
     - An OpenBao Helm chart is made, consuming the new container.
 1. Experimental
@@ -667,3 +677,11 @@ remains the simple fact that including new features via Kubernetes deployment me
 is simpler for our wider organization. Making Cloud Native the first priority does not negate the
 concerns of stateful data services and requirements that we face today. We must remain
 vigilant of the customer SRE experience and do our best to ensure data security.
+
+## Deprecate the Omnibus GitLab
+
+We could, if so chosen, entirely deprecate the Omnibus. Stop making it as a major version, after a major announcement.
+Provide tooling to migrate to cloud native deployments, and essentially force all existing customers to transition.
+Effectively, the "mother of all" breaking changes.
+
+This was deemed to be far to detrimental to the customer base, and to our community as stewards of an open core product.

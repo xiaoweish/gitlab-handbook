@@ -23,15 +23,16 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 
 | Contact | Division or Departments |
 |-------------------|-------------|
-| Carolyn Bednarz  | G&A (People Group, Legal and Corporate Affairs, Finance) |
-| Giuliana Lucchesi | Product |
-| Giuliana Lucchesi | Security |
-| Danielle Weiskopf  | CTO, Engineering - Customer Support, Infrastructure, Quality |
-| Jess Durbin       | Engineering - Core Development, Expansion |
-| Brandi McDonald | Sales & Marketing |
+| Marcy Tavano  | CPO (People Group) |
+| Devin Miller | CIO (Information Security), CFO (Finance), CLO (Legal and Corporate Affairs) |
+| Danielle Weiskopf  | CTO (Customer Support, Infrastructure, Quality) |
+| Giuliana Lucchesi | CPMO (Product), CISO (Security) |
+| Jess Durbin       | Marketing (Marketing Operations & Analytics, Developer Relations & Strategy, Growth Marketing, Regional Marketing, Digital Marketing, Product Marketing, Corporate Communications) |
+| Liz Kerr | Security - Product Security, Security Assurance, Corporate Security, Security Operations |
+| Brandi McDonald | CRO (Sales) |
 | Lauren Tepper     | Sales - AMER, Public Sector, Global Digital, Field Operations  |
 | Carlie Russell    | Sales - Partners, CSM & Renewals,  Solutions Architecture, Professional Services|
-| Jenny Burns       | Sales - EMEA |
+| Jenny Burns       | Engineering - EMEA |
 | Emma Tate       | Sales - EMEA |
 | Tracy Lu | Sales - APJ|
 | TBD   |Chief of Staff to the CEO|

@@ -2,65 +2,65 @@
 title: Elevate Applied
 ---
 
-Elevate Applied: Elevate Applied is a dynamic collection of resources aimed to extend leadership development and allow learners to apply concepts taught in Elevate and Elevate+ directly to their work. This includes custom live workshops, 1:1 coaching, job aids, team member resources, and self-paced courses. Resources are designed to help GitLab leaders focus on building and enabling high performing teams.
+**Elevate Applied: Continuous Leadership Development Beyond Certification**
 
-**Apply what you learned in Elevate to build your high performing team.**
+Elevate Applied is a comprehensive post-certification program designed to support leaders who have completed ElevatePrep, Elevate or Elevate+. This program provides ongoing resources, coaching, and learning opportunities to help you continuously develop your leadership skills and apply proven methodologies in your daily work.
 
-Leaders at GitLab should feel supported with excellent resources to enable their practice, application, and integration of concepts taught in [Elevate](/handbook/people-group/learning-and-development/elevate-programs/) to their day to day work at GitLab.
+*Please note: Elevate Applied is currently under development. Content and offerings will be expanded and refined based on participant feedback and program evolution.*
 
-To provide this support, the Talent Development team is launching `Elevate Applied`.
+## Continuous Learning Philosophy
 
-If you've had thoughts or questions like:
+Elevate Applied operates on the principle that leadership development is an ongoing journey, not a destination. The program provides multiple pathways for continued growth:
 
-1. `I could really use time to connect with other managers at GitLab and learn from their experience.`
-1. `The GROW model sounds great - but I can't find opportunities to actually apply it.`
-1. `I know how to give feedback to my team, but I'm not sure how or when to start.`
-1. `How can I build stronger performance on my team?`
+**Apply** - Put Elevate concepts into practice with real workplace challenges  
+**Connect** - Build relationships with other leaders facing similar challenges  
+**Develop** - Continuously refine and expand your leadership capabilities  
+**Contribute** - Share your learnings and mentor others in their leadership journey
 
-... then `Elevate Applied` is for you.
+## Program Benefits
 
-`Elevate Applied` is an ongoing resource for Managers and Senior Managers at GitLab meant to strengthen leadership competencies, enable leaders to take action, and build connections between managers. **It's a combined community and toolkit to help you build high performing teams.**
+### Hone Membership License
 
-Beginning in January 2024, the Talent Development team will begin this program with the ~130 managers who have earned their Elevate certification. We'll use data and feedback to inform and shape the future of manager training at GitLab.
+**Premium Access to Elevate-Style Learning Experiences**
 
-## Overview
+- Complimentary Hone membership for all Elevate graduates
+- Access to live, interactive learning sessions with industry experts
+- On-demand leadership development content library
+- Peer learning opportunities with leaders from other organizations
+- Skill-building workshops aligned with Elevate methodologies
+- Flexible scheduling to accommodate your work commitments
 
-All managers who earn their Elevate certification will be invited to participate. Participation is optional.
+### Professional Coaching
 
-Each month, managers can expect to be served new resources and learning opportunities that are relevant to what is currently happening in the business. Some examples include:
+*Please note: The next iteration of our Elevate Applied Coaching offering is under development, more details will be released soon.*
 
-1. Group coaching sessions
-1. Self-paced Level Up courses
-1. Templates and tools to assess and implement Elevate concepts and strategies
-1. Organized calls to meet and discuss common challenges with other managers
-1. Speaker sessions with internal and external experts
+All leaders who have earned their Elevate certification gain access to the following exclusive benefits. Elevate Applied 1:1 Coaching is an opportunity for managers to work 1:1 with GitLab-trained professional coaches on specific skills. Eligibility is open to all *people managers* with priority given to applicants who have completed Elevate/Elevate+. This offering is covered by your Growth and Development Fund as a recommended coaching experience. Unlike other G&D submissions, participants will not cover costs up front; this will be directly billed to GitLab and covered by the G&D allocation for each participant.
 
-### Topics
+**Ongoing 1:1 Leadership Coaching**
 
-Below, you'll find a general outline of topics you can expect to learn about during each month:
+- Access to certified professional coaches specializing in leadership development
+- Personalized coaching sessions focused on your specific leadership challenges and growth areas
+- Integration support to help you apply Elevate concepts in real workplace situations
 
-| Month | Topic |
-| ----- | ---------- |
-| January | Kickoff; Impacts of 1:1 Coaching |
-| February | Using the Team Health Check |
-| March | Coaching for High Performance |
-| April | Practice Coaching Skills |
+## Masterclass Content Partnership
 
-## Benefits
+Our curated Masterclass content provides you with access to insights from renowned leaders, innovators, and experts who have shaped industries and transformed organizations.
 
-Throughout this program, managers can expect to:
+These courses complement the core principles you learned in Elevate—from effective communication and team building to strategic decision-making and authentic leadership. Whether you're looking to refine your coaching techniques, strengthen your executive presence, or develop advanced problem-solving skills, Masterclass offers real-world perspectives from leaders who have navigated complex challenges at the highest levels.
 
-1. Understand and use resources that help them apply concepts taught in Elevate, including:
-     - Access to ongoing 1:1 coaching to support their growth in FY25
-     - Coaching techniques to build a high performing team
-     - Conversation strategies for giving and receiving feedback
-     - Frameworks and templates for efficient career growth conversations
-1. Expand their network and build upon existing relationships with other managers across the organization
+### Featured Masterclass Content
 
-## Measuring Success
+- [Crafting Your Professional Presence](https://www.masterclass.com/sessions/classes/crafting-your-professional-presence)
+- [Critical Leadership Training](https://www.masterclass.com/classes/critical-leadership-training-with-navy-seal-officer-jocko-willink)
+- [Strategic Decision Making](https://www.masterclass.com/sessions/classes/strategic-decision-making)
+- [Leading with Purpose](https://www.masterclass.com/classes/indra-nooyi-teaches-leading-with-purpose)
+- [Values Driven Leadership](https://www.masterclass.com/classes/coach-k-teaches-value-driven-leadership)
+- [Authentic Leadership](https://www.masterclass.com/classes/president-george-w-bush-teaches-authentic-leadership)
 
-The Talent Development team will focus on the following metrics to measure success:
+---
 
-1. NPS score on self-paced coursework
-1. Direct manager feedback
-1. Aggregate and anonymous feedback from coaching partners
+*Note: Masterclass content will be regularly updated and expanded. Check back frequently for new additions and seasonal offerings.*
+
+*For questions about Elevate Applied or to begin accessing your benefits, contact the Talent Development team or your People Business Partner.*
+
+**Ready to take your leadership to the next level? Your Elevate Applied journey starts now.**

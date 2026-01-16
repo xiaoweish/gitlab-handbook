@@ -1,6 +1,6 @@
 ---
 owning-stage: "~devops::tenant scale"
-title: "Cells ADR 014: No clusterwide syncing for Cells 1.0"
+title: "Cells ADR 014: No clusterwide syncing for Protocells"
 toc_hide: true
 ---
 
@@ -12,7 +12,7 @@ For example, the `plans`, `subscription_add_ons`, and `work_item_types` tables d
 
 ## Decision
 
-1. There will be no application layer clusterwide synchronization in Cells 1.0.
+1. There will be no application layer clusterwide synchronization in Protocells.
 1. Static data tables, like `plans` do not need synchronization, but rather
    converted to be always consistent by being hard-coded in application code.
    A good example is
@@ -53,8 +53,8 @@ The result is that we can categorized into 4 different types:
    cells.
 1. Organization / Cell table. Tables which may be better categorized as
    `gitlab_main_cell`.
-1. User table. Tables related to users, and can be synchronized later in Cells 1.5+
-   (not Cells 1.0).
+1. User table. Tables related to users, and can be synchronized when there
+   is a need to have cross-organization access.
 
 This [section](#tables) lists the full list of tables to the different types.
 
@@ -224,8 +224,8 @@ to be classificed as `gitlab_main_cell` instead.
 
 These tables are related to the `users` table.
 
-As Users can only exist on one cell in Cells 1.0, there is no need to
-synchronize any user related data until Cells 1.5+
+As Users can only exist on one cell in Protocells, there is no need to
+synchronize any user related data for now.
 
 ## Tables
 

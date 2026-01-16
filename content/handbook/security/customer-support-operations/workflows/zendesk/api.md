@@ -35,7 +35,7 @@ Once an access request is filed, the requester's manager must approve the reques
 
 After that has been done, the provisioner for the instance (traditionally a Fullstack Engineer, Customer Support Operations) will review the request.
 
-During this review, we carefully review the business reasons and use-case of each request due to the significant access level that an API token provides. 
+During this review, we carefully review the business reasons and use-case of each request due to the significant access level that an API token provides.
 
 If deemed acceptable, the Fullstack Engineer, Customer Support Operations will then create the API token. The name of the token in Zendesk should be a link to the access request.
 
