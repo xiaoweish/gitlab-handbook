@@ -22,6 +22,26 @@ A control statement is a clear, concise description of a security requirement. W
 
 This structure ensures controls are actionable, testable, and clearly communicate security requirements to both technical teams and auditors.
 
+## Control Ownership
+
+For controls to operate effectively, clear ownership and accountability must be established. The GitLab Control Framework defines two key roles responsible for control design, operation, and evidence:
+
+**Control Owner**
+
+- Accountable for the overall control and the risk it mitigates
+- Responsible for remediation of control deficiencies and audit findings to bring the control into a state of audit-readiness
+- May delegate control execution to stewards or responsible parties, but retains ultimate accountability
+- Approves control design changes and major operational adjustments
+
+**Process Owner**
+
+- Subject matter expert who understands how the control operates in practice
+- Works with the compliance team to provide evidence and explain control implementation
+- May provide technical details, system access, or operational context for testing
+- Often the person who actually performs or oversees the control activity
+
+**Note:** The control owner and process owner may be the same individual.
+
 ## GitLab Control Framework (GCF)
 
 We take a comprehensive approach to our immediate and future security compliance needs. Older and larger companies tend to treat each security compliance requirement individually which results in independent security compliance teams going out to internal teams with multiple overlapping requests. For example, at such a company you might have one database engineer that is asked to provide evidence of how a particular database is encrypted based on SOC2 requirements, then again for ISO requirements, then again for PCI requirements.
@@ -391,24 +411,6 @@ graph TD
 | `Ad-hoc` | Control assessed on an as-needed basis | Event-driven controls or controls tested in response to incidents or changes |
 
 </details>
-
-## Control Ownership
-
-**Control Owner**
-
-- Accountable for the overall control and the risk it mitigates
-- Responsible for remediation of control deficiencies and audit findings to bring the control into a state of audit-readiness
-- May delegate control execution to stewards or responsible parties, but retains ultimate accountability
-- Approves control design changes and major operational adjustments
-
-**Process Owner**
-
-- Subject matter expert who understands how the control operates in practice
-- Works with the compliance team to provide evidence and explain control implementation
-- May provide technical details, system access, or operational context for testing
-- Often the person who actually performs or oversees the control activity
-
-**Note:** The control owner and process owner may be the same individual.
 
 ## References
 
