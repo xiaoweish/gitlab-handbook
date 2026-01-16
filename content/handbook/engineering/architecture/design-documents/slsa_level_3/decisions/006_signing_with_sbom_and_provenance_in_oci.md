@@ -1,26 +1,38 @@
 ---
 layout: handbook-page-toc
-title: "ADR 006: Provenance attestation and SBOM signing for OCI images"
-description: ""
+title: "ADR 006: Enable the creation of SLSA Level 3 Attestations for OCI images"
+description: "This ADR establishes the technical mechanisms through which we can perform
+Following on our original work, we can easily leverage specific aspects of our
+previous integration in order to attestations of images within Open Container Initiative (OCI) registries within
+the control plane."
 ---
 
 ## Context
 
-- We've implemented the mechanisms to sign images and artifacts within the
-  build. In order to achieve L3, according to the epic we are currently working
-  towards, we need to ensure the build details are generated outside the build
-  and within the control plane. More details below.
-- We've implemented the technical mechanisms to attest artifacts within the
-  control plane, we're investigating possible mechanisms to sign SBOM &
-  Provenance attestations to an image.
-- We're now looking into ways to integrate with Open Container Initiative (OCI)
-  compatible registry storage in away that is level 3 SLSA compatible.
+GitLab provides mechanisms through which our users can generate SLSA Level 2
+attestations, as mentioned in the "[Achieve SLSA Level 2 compliance with GitLab](https://about.gitlab.com/blog/achieve-slsa-level-2-compliance-with-gitlab/)" blog post.
+Additionally, GitLab is working towards providing ways for users to perform
+Level 3 attestations, as documented in the "[SLSA Level 3 Provenance Attestations](engineering/architecture/design-documents/slsa_level_3/)" epic.
+
+To achieve this, it is a requirement of SLSA Level 3 that attestations are
+generated outside the build, and within the control plane. Mechanisms for attesting artifacts in this way have already been released behind a feature
+flag, as documented in the [Attestations API](https://docs.gitlab.com/api/attestations/) and [GitLab SLSA](https://docs.gitlab.com/ci/pipeline_security/slsa/) pages.
+
+This ADR establishes the technical mechanisms through which we can perform
+attestations of images within Open Container Initiative (OCI) registries within
+the control plane. Additionally, it documents our intention to support this use
+case.
 
 ## Why is this change required?
 
-- In order to meet the above tech requirements, and because it is a logical next
-  step for our SLSA work.
-- We can easily do this because of our work for signing artifacts.
+Following on our work performing SLSA Level 3 attestations of artifacts, we can
+leverage aspects of our previous integration to provide support for this very
+common scenario. More information around the rationale for facilitating the
+production of SLSA Level 3 artifacts and container images can
+be found in the [epic page](engineering/architecture/design-documents/slsa_level_3/#goals).
+
+From a SLSA Level 3 compliance perspective, this change is required as
+documented below.
 
 ## References
 
@@ -38,19 +50,20 @@ description: ""
 
 ### SLSA L3 Requirements
 
-To be clear, this specific requirement will be met by doing the build in the
-backend instead of within the build itself:
+By performing attestations within the control plane, we are seeking to meet the [Provenance is Unforgeable](https://slsa.dev/spec/v1.2/build-requirements#provenance-unforgeable) requirement:
 
-- [Provenance is Unforgeable](https://slsa.dev/spec/v1.2/build-requirements#provenance-unforgeable):
-  Every field in the provenance MUST be generated or verified by the build
-  platform in a trusted control plane. The user-controlled build steps MUST NOT
-  be able to inject or alter the contents, except as noted in Provenance is
-  Authentic. More: [Architectural Decision: Where do we generate SLSA provenance? (#537049) · Issue · gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab/-/work_items/537049) Here's how GH achieve this [Clarify Provenance is Unforgeable requirements at Build L3 · Issue #986 · slsa-framework/slsa](https://github.com/slsa-framework/slsa/issues/986)
+> Every field in the provenance MUST be generated or verified by the build
+> platform in a trusted control plane. The user-controlled build steps MUST NOT
+> be able to inject or alter the contents, except as noted in Provenance is
+> Authentic.
 
-Control plane is [defined](https://github.com/slsa-framework/slsa/blob/56e4016f3c3332d64caf19ef629a1e06ccc7d407/docs/spec/v1.2/terminology.md) as "Build platform component that orchestrates each
-independent build execution and produces provenance. The control plane is
-managed by an admin and trusted to be outside the tenant's control." More
-discussion on [Clarify Provenance is Unforgeable requirements at Build L3 · Issue #986 · slsa-framework/slsa](https://github.com/slsa-framework/slsa/issues/986)
+More information on this topic is available on the "[Architectural Decision: Where do we generate SLSA provenance? (#537049) · Issue · gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab/-/work_items/537049)"
+ADR and the "[Clarify Provenance is Unforgeable requirements at Build L3 · Issue #986 · slsa-framework/slsa](https://github.com/slsa-framework/slsa/issues/986)"
+ticket.
+
+Control plane is [defined](https://github.com/slsa-framework/slsa/blob/56e4016f3c3332d64caf19ef629a1e06ccc7d407/docs/spec/v1.2/terminology.md) as:
+
+> Build platform component that orchestrates each independent build execution and produces provenance. The control plane is managed by an admin and trusted to be outside the tenant's control.
 
 ### High-level overview
 
@@ -95,14 +108,16 @@ techniques `docker login` uses. Alternatively, we can use the `cosign` command's
 
 ```
 --registry-password='':
-registry basic auth password
 --registry-server-name='':
-SAN name to use as the 'ServerName' tls.Config field to verify the mTLS connection to the registry
 --registry-token='':
-registry bearer auth token
 --registry-username='':
-registry basic auth username
 ```
+
+There are security considerations with both approaches. If we store the
+credentials into a file, care needs to be taken that access to the file is
+appropriately restricted and removed after use. If we use command-line
+parameters care will need to be taken to ensure sensitive details such as the
+password or the token are not logged.
 
 Additional documentation regarding authentication:
 
@@ -119,23 +134,3 @@ We can access build variables as demonstrated in our [current implementation](ht
 Information on cross-registry support is available in the "[Registry Support](https://docs.sigstore.dev/cosign/system_config/registry_support/)"
 page. The summary of it is that `cosign` uses [google/go-containerregistry](https://github.com/google/go-containerregistry)
 for registry interactions, which has broad compatibility.
-
-## Options Considered
-
-- Create a new service PublishContainerProvenanceService
-- Leverage current service PublishProvenanceService
-
-## Decision
-
-Leverage current service
-
-Pros:
-
-- Continues to do roughly the same thing
-- Can easily be abstracted without creating separate infrastructure
-
-Cons:
-- May lead to increased complexity. Mitigated by good design
-- Errors may have an increased scope, for example artifact attestation failures
-  may impact container images.
-
