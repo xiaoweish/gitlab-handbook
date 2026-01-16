@@ -64,6 +64,8 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 
 ### Integration Tests
 
+Integration Tests verify individual components (step-runner and gitlab-runner) work correctly in isolation, testing function execution, feature compatibility, job lifecycle, and executor support without requiring full pipeline infrastructure.
+
 #### Step Runner
 
 - [ ] The following scenarios in `step-runner` MUST be integration tested and the pipeline MUST fail if any fail.
@@ -164,6 +166,8 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 - [ ] Execute step that fails and verify job fails with correct exit code
 
 ### End-to-End Tests
+
+End-to-End Tests verify the complete Script-to-Functions migration by running actual GitLab CI/CD pipeline jobs against real runner infrastructure across different operating systems, executors, cloud providers, and GitLab features.
 
 - [ ] The following scenarios MUST be end-to-end tested and `gitlab-runner` release MUST fail if any fail.
 
