@@ -104,9 +104,15 @@ For more information regarding confidentiality levels and compliancy, please vis
 
 [This spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=0#gid=0) helps the team track important links for our Regional Marketing process.
 
-## How Regional Marketing utilizes Claude
+## How Regional Marketing utilizes Claude and GitLab Duo Agent Platform
 
 [Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, improving overall work quality and saving significant time (an estimated 11.5 to 25.5 hours for various campaign types based on the below list, and Regional Marketing has already run over 213 events in FY26 H1). Claude even assisted in refining and organizing the following examples!
+
+[GitLab Duo Agent Platform](https://about.gitlab.com/blog/gitlab-duo-agent-platform-complete-getting-started-guide/) is a new AI-powered solution that embeds multiple intelligent assistants ("agents") throughout the GitLab platform. Regional Marketing will rely on Duo Agents heavily in our new GitLab project management process. More coming soon!
+
+### Helpful Links
+
+- [Duo Agent Prompt Library](https://about.gitlab.com/gitlab-duo/prompt-library/)
 
 ### Event Planning & Logistics
 
