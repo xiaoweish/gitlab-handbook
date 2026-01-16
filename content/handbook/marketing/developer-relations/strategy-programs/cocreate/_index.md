@@ -419,7 +419,7 @@ Coordinate with Account Team to schedule the discovery call. See Discovery Call 
 - SA (if technical depth needed)
 - Customer: Engineering lead \+ manager ideally
 
-**Don't create the dedicated Slack channel yet*- \- wait until after discovery call confirms mutual fit.
+**Don't create the dedicated Slack channel yet** \- wait until after discovery call confirms mutual fit.
 
 ##### Update Tracking
 
@@ -431,11 +431,11 @@ After each interaction, update the Initial Engagement issue:
 
 ##### Common Scenarios
 
-**"Customer is dealing with an escalation right now"*- Acknowledge timing, offer to wait, and set a reminder to follow up in 2-3 weeks. Keep the tracking issue open with a note.
+**"Customer is dealing with an escalation right now"** Acknowledge timing, offer to wait, and set a reminder to follow up in 2-3 weeks. Keep the tracking issue open with a note.
 
-**"Customer wants a feature that isn't on our roadmap"*- This is still worth exploring \- see [Getting Product Approval for a Co-Create Issue](#getting-product-approval-for-a-co-create-issue) playbook. The discovery call can help clarify if the contribution aligns with product direction.
+**"Customer wants a feature that isn't on our roadmap"** This is still worth exploring \- see [Getting Product Approval for a Co-Create Issue](#getting-product-approval-for-a-co-create-issue) playbook. The discovery call can help clarify if the contribution aligns with product direction.
 
-**"Customer already submitted via the application form"*- Check the form responses, merge information with what Account Team provided, and proceed to discovery call scheduling.
+**"Customer already submitted via the application form"** Check the form responses, merge information with what Account Team provided, and proceed to discovery call scheduling.
 
 #### Getting Product Approval for a Co-Create Issue
 
@@ -445,10 +445,10 @@ This playbook covers the process for securing Product Manager approval when a cu
 
 | Scenario | Action |
 | -------- | ------ |
-| Customer wants to work on an issue with the `~co-create` label | **No approval needed*- - proceed directly to qualification |
-| Customer wants to work on an issue without `~co-create` label | **Use this playbook*- |
-| Customer has a feature idea not yet captured as an issue | Create the issue first, then **use this playbook*- |
-| Account team nominates an issue for the curated list | **Use this playbook*- |
+| Customer wants to work on an issue with the `~co-create` label | **No approval needed** - proceed directly to qualification |
+| Customer wants to work on an issue without `~co-create` label | **Use this playbook** |
+| Customer has a feature idea not yet captured as an issue | Create the issue first, then **use this playbook** |
+| Account team nominates an issue for the curated list | **Use this playbook** |
 
 ##### Prerequisites Before Contacting PM
 
@@ -456,11 +456,11 @@ Gather this information before reaching out:
 
 | Information | Why It Matters |
 | ----------- | -------------- |
-| **GitLab issue link*- | PM needs to review the specific issue |
-| **Customer name and tier*- | Demonstrates strategic value |
-| **Customer's use case*- | Helps PM understand the business need |
-| **Customer's timeline*- | Affects prioritization discussion |
-| **Technical team readiness*- | Shows customer commitment |
+| **GitLab issue link** | PM needs to review the specific issue |
+| **Customer name and tier** | Demonstrates strategic value |
+| **Customer's use case** | Helps PM understand the business need |
+| **Customer's timeline** | Affects prioritization discussion |
+| **Technical team readiness** | Shows customer commitment |
 
 **Tip**: If the customer doesn't have a specific issue, search [GitLab Issues](https://gitlab.com/gitlab-org/gitlab/-/issues) first. There may already be an issue that matches their need.
 
@@ -529,11 +529,11 @@ When you reach out, the PM will assess:
 
 | Criterion | What They're Looking For |
 | --------- | ------------------------ |
-| **Roadmap alignment*- | Does this fit with planned direction? |
-| **Maintenance burden*- | Can Engineering support this long-term? |
-| **Scope appropriateness*- | Is this achievable in a Co-Create engagement? |
-| **Community benefit*- | Will this help more than just this customer? |
-| **Technical readiness*- | Is the issue well-defined enough to start? |
+| **Roadmap alignment** | Does this fit with planned direction? |
+| **Maintenance burden** | Can Engineering support this long-term? |
+| **Scope appropriateness** | Is this achievable in a Co-Create engagement? |
+| **Community benefit** | Will this help more than just this customer? |
+| **Technical readiness** | Is the issue well-defined enough to start? |
 
 ##### Step 4: Handle the Response
 
@@ -586,14 +586,14 @@ Issues in "problem validation" or without clear technical direction aren't ready
 
 **PM is Unresponsive (>3 business days)**
 
-1. **Send a polite follow-up*- in the same channel
+1. **Send a polite follow-up** in the same channel
 
 2. **Try alternative channels**:
    - Tag them in the GitLab issue
    - Ask in their team's Slack channel
    - Reach out to their Engineering Manager
 
-3. **Escalate if needed*- (see escalation section below)
+3. **Escalate if needed** (see escalation section below)
 
 ##### Step 5: Escalation Path
 
@@ -639,12 +639,12 @@ This playbook covers how to gracefully close a Co-Create opportunity when it's n
 
 | Scenario | Action |
 | :---- | :---- |
-| Customer explicitly declines to participate | **Use this playbook*- |
-| Customer doesn't meet qualification criteria | **Use this playbook*- |
-| Customer is interested but timing doesn't work | **Use this playbook*- \- close as "revisit later" |
-| Customer goes silent after multiple follow-ups | **Use this playbook*- |
-| PM declines the issue and no alternative works | **Use this playbook*- |
-| Engagement stalls indefinitely in qualification | **Use this playbook*- |
+| Customer explicitly declines to participate | **Use this playbook** |
+| Customer doesn't meet qualification criteria | **Use this playbook** |
+| Customer is interested but timing doesn't work | **Use this playbook** - close as "revisit later" |
+| Customer goes silent after multiple follow-ups | **Use this playbook** |
+| PM declines the issue and no alternative works | **Use this playbook** |
+| Engagement stalls indefinitely in qualification | **Use this playbook** |
 
 ##### Common Reasons for Closing
 
@@ -652,27 +652,27 @@ This playbook covers how to gracefully close a Co-Create opportunity when it's n
 
 | Reason | Typical Situation |
 | :---- | :---- |
-| **Resource constraints*- | Customer can't dedicate engineering time right now |
-| **Timing*- | Busy period, competing priorities, or upcoming deadlines |
-| **Legal/compliance concerns*- | Internal policies prevent open source contribution |
-| **Loss of champion*- | Key advocate left or changed roles |
-| **Scope mismatch*- | What they wanted doesn't align with what's possible |
-| **Cold feet*- | Interest faded once they understood the commitment |
+| **Resource constraints** | Customer can't dedicate engineering time right now |
+| **Timing** | Busy period, competing priorities, or upcoming deadlines |
+| **Legal/compliance concerns** | Internal policies prevent open source contribution |
+| **Loss of champion** | Key advocate left or changed roles |
+| **Scope mismatch** | What they wanted doesn't align with what's possible |
+| **Cold feet** | Interest faded once they understood the commitment |
 
 **GitLab-Side Reasons**
 
 | Reason | Typical Situation |
 | :---- | :---- |
-| **Doesn't meet criteria*- | Not CSM-led, wrong tier, or no clear contribution fit |
-| **No suitable issue*- | PM declined their issue and alternatives don't interest them |
-| **Engineering capacity*- | Can't schedule an on-site engineer in their timeframe |
+| **Doesn't meet criteria** | Not CSM-led, wrong tier, or no clear contribution fit |
+| **No suitable issue** | PM declined their issue and alternatives don't interest them |
+| **Engineering capacity** | Can't schedule an on-site engineer in their timeframe |
 
 **Mutual Reasons**
 
 | Reason | Typical Situation |
 | :---- | :---- |
-| **Timeline mismatch*- | Neither side can align schedules |
-| **Stalled conversation*- | Back-and-forth died out, no momentum |
+| **Timeline mismatch** | Neither side can align schedules |
+| **Stalled conversation** | Back-and-forth died out, no momentum |
 
 ##### Step 1: Confirm It's Time to Close
 
@@ -683,15 +683,15 @@ Before closing, make sure you've:
 - [ ] Confirmed with the account team (CSM/AE) that closing makes sense
 - [ ] Checked if there's a "revisit later" date vs. a hard close
 
-**Don't rush to close*- \- some opportunities just need more time. But don't let them linger indefinitely either.
+**Don't rush to close** \- some opportunities just need more time. But don't let them linger indefinitely either.
 
 ##### Step 2: Determine the Close Type
 
 | Close Type | When to Use | What It Means |
 | :---- | :---- | :---- |
-| **Revisit Later*- | Customer interested but timing doesn't work | Set a follow-up date, keep tracking |
-| **Soft Close*- | Went quiet, may re-engage | Note last status, stop active pursuit |
-| **Hard Close*- | Explicit decline or doesn't qualify | Remove from active pipeline |
+| **Revisit Later** | Customer interested but timing doesn't work | Set a follow-up date, keep tracking |
+| **Soft Close** | Went quiet, may re-engage | Note last status, stop active pursuit |
+| **Hard Close** | Explicit decline or doesn't qualify | Remove from active pipeline |
 
 ##### Step 3: Close the Conversation Gracefully
 
@@ -723,7 +723,7 @@ Not every close has to be final. Consider:
 | Their issue didn't qualify | Suggest curated issues that might interest them |
 | Resource constraints | Smaller scope engagement or async contribution |
 
-**Don't force it*- \- if they're not interested in alternatives, that's fine.
+**Don't force it** - if they're not interested in alternatives, that's fine.
 
 ##### Step 5: Update Tracking
 
@@ -760,10 +760,10 @@ Closed opportunities can reopen. Watch for:
 
 ##### What Not to Do
 
-- **Don't burn bridges*- \- even a "no" today could be a "yes" later
-- **Don't over-communicate the close*- \- a simple update is enough, no need for formal closure emails
-- **Don't take it personally*- \- many factors are outside your control
-- **Don't leave it in limbo*- \- if it's dead, close it so your pipeline reflects reality
+- **Don't burn bridges** - even a "no" today could be a "yes" later
+- **Don't over-communicate the close** - a simple update is enough, no need for formal closure emails
+- **Don't take it personally** - many factors are outside your control
+- **Don't leave it in limbo** - if it's dead, close it so your pipeline reflects reality
 
 ### For Account Teams: Identifying Candidates
 
