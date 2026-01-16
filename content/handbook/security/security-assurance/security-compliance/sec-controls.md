@@ -65,14 +65,12 @@ To assess newly acquired/developed systems that enable security controls OR are/
 graph TD
    subgraph Intake[Intake]
     Start1[Zip Request]
-    Start2[Tech Stack Update]
-    Start3[Tagged in PRR]
+    Start2[Tagged in PRR]
    end
 
    subgraph Assessment
      subgraph SecRisk[Security Risk]
        TPRM[TPRM Assessment]
-       TBU[???]
        PotentialCertImpact{Potential External Certification Impact?}
        End1[No additional<br/> procedures needed]
        Tag[Tag Security Compliance]
@@ -99,10 +97,8 @@ graph TD
    end
 
     Start1 --> TPRM
-    Start2 --> TBU
-    Start3 --> Review
+    Start2 --> Review
     TPRM --> PotentialCertImpact
-    TBU --> PotentialCertImpact
     PotentialCertImpact -->|No| End1
     PotentialCertImpact -->|Yes| Tag
     Tag --> Review[Review Issue]
@@ -117,11 +113,9 @@ graph TD
 style Intake fill:#E5E4E2
 style Start1 fill:#fc6d26
 style Start2 fill:#fc6d26
-style Start3 fill:#fc6d26
 style Assessment fill:#E5E4E2
 style SecRisk fill:#e1ddee
 style TPRM fill:#fc6d26
-style TBU fill:#fc6d26
 style PotentialCertImpact fill:#fca326
 style End1 fill:#fc6d26
 style Tag fill:#fc6d26
