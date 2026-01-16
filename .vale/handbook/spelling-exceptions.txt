@@ -295,6 +295,7 @@ DBeaver
 dbt
 Debian
 debloating
+declaratively
 decodable
 Decompressor
 decryptable
@@ -991,6 +992,7 @@ RCEs
 Rclone
 Rdoc
 reachability
+reactively
 readme
 readmes
 Realplayer
