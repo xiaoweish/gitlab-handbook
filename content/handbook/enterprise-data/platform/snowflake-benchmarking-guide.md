@@ -6,11 +6,11 @@ math: true
 
 ## Quick Summary
 
-Guidelines to choose the correct warehouse for a particular dbt model:
+Precisely choosing the correct warehouse requires benchmarking different warehouses:
 
 - The user should base the initial *estimated* warehouse size on the number of partitions scanned within the query
 - Benchmark by increasing the warehouse size and comparing the 'cost' vs 'reduction in query time'
-- In the context of the total credits consumed by the dbt DAG, right-sizing warehouses by model for the smallest models does not lead to much cost reduction
+- In the context of the total credits consumed by the dbt DAG, right-sizing warehouses by model for the smallest models does not lead to much cost reduction.
 
 ## Prospectus
 

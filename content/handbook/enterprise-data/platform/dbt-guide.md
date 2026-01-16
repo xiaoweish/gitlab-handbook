@@ -1671,7 +1671,7 @@ Increasing the warehouse size will not always mean an increase in performance an
 - If refactoring has not improved the Model Efficiency, an increase to the Warehouse Size may be warranted.
 - If Model Efficiency is Good but the model is reaching the timeout limit for the warehouse then an increase to the Warehouse Size may be warranted.
 
-The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
+The [warehouse benchmarking](/handbook/enterprise-data/platform/snowflake-benchmarking-guide/) handbook page has guidelines on properly sizing dbt models.
 
 ## Upgrading dbt
 
