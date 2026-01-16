@@ -213,6 +213,75 @@ Once Support validates and passes the ticket to Billing, the Billing team will:
 1. Confirm application to the customer once the credit appears on their invoice
 1. Solve the ticket
 
+## Bulk Processing for Large-Scale Downtime Events
+
+In the event of significant GitLab.com downtime affecting a large number of customers, use this streamlined bulk-processing procedure to efficiently handle multiple downtime credit requests.
+
+### When to Use Bulk Processing
+
+This procedure applies when:
+
+- One or more downtime events in a month affect a significant number of customers (100+)
+- The event(s) are well-documented with clear impact metrics
+- Support leadership and Engineering have confirmed the scope of affected customers
+
+### Bulk Processing Procedure
+
+1. **Gather Event Information**
+
+   - Document the downtime event details, including:
+     - Start and end time of the outage
+     - Maximum downtime duration any customer would have experienced
+     - Affected services and features
+     - Root cause (if known)
+   - Collect this information from incident reports, status page updates, and Engineering communications
+
+1. **Determine Affected Customers**
+
+   - Work with Support leadership and Engineering to identify which customers were impacted
+   - Obtain a list of affected namespaces or instances
+   - Verify that affected customers meet eligibility requirements (Ultimate subscription with start date after 2025-12-01)
+
+1. **Create Support Response Issue**
+
+   - Open a [Support Response issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/Support%20Response.md) in the support-team-meta project
+   - Document the pre-approval of downtime credits for the event
+   - Include:
+     - Event summary and timeline
+     - List of affected customers (or criteria for determining eligibility)
+     - Pre-approved credit calculation methodology
+     - Link to relevant incident reports
+   - Tag Support leadership and Billing team for visibility
+
+1. **Create Event-Specific Macro (Optional)**
+
+   - Consider creating a temporary macro to streamline responses
+   - The macro should:
+     - Reference the specific downtime event
+     - Tag tickets with an event-specific identifier (e.g., `downtime_event_2025_01_15`)
+     - Provide a positive response acknowledging the credit claim
+     - Link to the Support Response issue for internal reference
+   - See the [macro creation workflow](/handbook/security/customer-support-operations/workflows/zendesk/macros/) for instructions
+
+1. **Process Multiple Tickets Efficiently**
+
+   - If multiple credit requests are already in the queue:
+     - Use Zendesk's [bulk ticket update functionality](https://support.zendesk.com/hc/en-us/articles/4408886890906-Managing-tickets-in-bulk) to:
+       - Apply the event-specific tag to all related tickets
+       - Add internal notes referencing the Support Response issue
+       - Update ticket status as appropriate
+   - For validation:
+     - Follow the standard validation steps but reference the pre-approved Support Response issue
+     - Batch-process monitoring data retrieval for efficiency
+   - Pass validated tickets to Billing in batches with clear event references
+
+### Important Considerations
+
+- **Individual validation still required**: Even with pre-approval, verify each customer meets eligibility requirements
+- **Separate tickets per month**: If the event spans multiple months, ensure separate tickets exist for each affected month
+- **Communication**: Keep the Support Response issue updated with progress and any exceptions
+- **Escalation**: Route any edge cases or disputes through the Support Response issue for consistent handling
+
 ## Frequently Asked Questions
 
 **Q: Is this workflow intended to be used for incidents affecting CI/CD minutes usage?**
