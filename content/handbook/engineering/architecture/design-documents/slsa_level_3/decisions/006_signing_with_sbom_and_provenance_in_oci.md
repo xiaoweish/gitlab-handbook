@@ -16,12 +16,13 @@ Level 3 attestations, as documented in the "[SLSA Level 3 Provenance Attestation
 
 To achieve this, it is a requirement of SLSA Level 3 that attestations are
 generated outside the build, and within the control plane. Mechanisms for attesting artifacts in this way have already been released behind a feature
-flag, as documented in the [Attestations API](https://docs.gitlab.com/api/attestations/) and [GitLab SLSA](https://docs.gitlab.com/ci/pipeline_security/slsa/) pages.
+flag, as documented in the "[Attestations API](https://docs.gitlab.com/api/attestations/)"
+and "[GitLab SLSA](https://docs.gitlab.com/ci/pipeline_security/slsa/)" pages.
 
 This ADR establishes the technical mechanisms through which we can perform
 attestations of images within Open Container Initiative (OCI) registries within
-the control plane. Additionally, it documents our intention to support this use
-case.
+the control plane. Additionally, it documents why we are interested in
+supporting this feature.
 
 ## Why is this change required?
 
@@ -70,17 +71,21 @@ Control plane is [defined](https://github.com/slsa-framework/slsa/blob/56e4016f3
 At a high-level, regardless of which OCI registry we use, the process of
 attesting a registry image is as follows:
 
-- A build produces an image and uploads it to a registry. For example: [Build and push container images to the container registry](https://docs.gitlab.com/user/packages/container_registry/build_and_push_images/)
-- The build, configured using the `gitlab-ci.yml` file, chooses to enable
-  attestations for a container image. The UX for this is defined in the
-  "[[Discussion] UX to enable SLSA provenance generation (#547903)](https://gitlab.com/gitlab-org/gitlab/-/work_items/547903#note_2748278333)"
+- A build produces an image and uploads it to a registry. For example, as documented in [Build and push container images to the container registry](https://docs.gitlab.com/user/packages/container_registry/build_and_push_images/).
+- The build, configured using the `gitlab-ci.yml` file, enables attestations for
+  a container image. The UX for this is defined in the "[[Discussion] UX to enable SLSA provenance generation (#547903)](https://gitlab.com/gitlab-org/gitlab/-/work_items/547903#note_2748278333)"
   ticket.
-- A background job is kicked off and calls the appropriate service.
+- A background job is started and calls [Ci::Slsa::PublishProvenanceService](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/services/ci/slsa/publish_provenance_service.rb).
 - Within this service, the configuration is checked, and if appropriate `cosign
   attest --type slsaprovenance1 --predicate file.txt $DIGEST` is called.
 - Information about this attestation is persisted in the `Ci::Slsa::Attestation`
   model
 - Users can verify this attestation using `glab`.
+
+### Cross-registry support
+
+Information on cross-registry support is available in the "[Registry Support](https://docs.sigstore.dev/cosign/system_config/registry_support/)"
+page. `cosign` uses [google/go-containerregistry](https://github.com/google/go-containerregistry) for registry interactions, which has broad compatibility.
 
 ### Authentication
 
@@ -113,11 +118,11 @@ techniques `docker login` uses. Alternatively, we can use the `cosign` command's
 --registry-username='':
 ```
 
-There are security considerations with both approaches. If we store the
-credentials into a file, care needs to be taken that access to the file is
-appropriately restricted and removed after use. If we use command-line
-parameters care will need to be taken to ensure sensitive details such as the
-password or the token are not logged.
+
+There are security considerations with both approaches. If the credentials are
+stored in a file, access needs to be restricted appropriately, and it must be
+removed immediately after use. If command-line parameters are used instead, we
+should avoid passing passwords or tokens as command-line parameters.
 
 Additional documentation regarding authentication:
 
@@ -126,11 +131,4 @@ Additional documentation regarding authentication:
 * [Personal access tokens](https://docs.docker.com/security/access-tokens/#use-personal-access-tokens)
 * [Private registry authentication in Amazon ECR - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html)
 
-
 We can access build variables as demonstrated in our [current implementation](https://gitlab.com/gitlab-org/gitlab/-/blob/de39b0f3e6901619aca2fd39fe2f17d35c3a552b/app/services/ci/slsa/publish_provenance_service.rb#L40).
-
-### Cross-registry support
-
-Information on cross-registry support is available in the "[Registry Support](https://docs.sigstore.dev/cosign/system_config/registry_support/)"
-page. The summary of it is that `cosign` uses [google/go-containerregistry](https://github.com/google/go-containerregistry)
-for registry interactions, which has broad compatibility.
