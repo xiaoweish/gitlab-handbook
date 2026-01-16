@@ -4,8 +4,6 @@ title: "Script-to-Functions Migration Test Plan"
 toc_hide: false
 ---
 
-# Script-to-Functions Migration Test Plan
-
 Note: "Steps" has been renamed to "Functions".
 
 The Script-to-Functions migration seamlessly transitions execution of existing jobs from a script-based model to a functions-based model in which scripts are run as functions by step-runner.
@@ -35,7 +33,7 @@ There are many "executors" which run jobs on local or remotely autoscaled instan
 Multiple Fleeting plugins adapt runner autoscaling to multiple cloud providers.
 And of course there are many, many features of runner such as caching, artifacts, secrets, provenance signing, etc...
 
-To manage the complexity of our test dimensions we will select one level at which to thoughally test each dimension.
+To manage the complexity of our test dimensions we will select one level at which to thoroughly test each dimension.
 Testing levels include unit, integration, end-to-end and dogfooding.
 For example we will make sure that we test scripts running as functions on each of the officially supported Fleeting plugins (3) in at least one end-to-end test.
 But we will not test Linux, Windows and MacOS runners (3) with each of the Fleeting plugins (3), because that would require 9 end-to-end tests (3 times 3).
@@ -57,7 +55,7 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 - [ ] The `gitlab-runner` pipeline MUST fail if code coverage is not 100%.
 
 - [ ] The `gitlab-runner` `common` Golang functions which use step-runner MUST have 100% code coverage.
-  See Appendix A for a list of included function.
+  See Appendix A for a list of included functions.
   Because the `common` package has a lot of non-functions related code we won't enforce 100% coverage in the pipeline.
 
 - [ ] All `moa` packages MUST have 100% coverage unless otherwise excluded.
@@ -72,73 +70,73 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 
 1. Function Execution Core
 
-  - [x] Run a simple function and verify result
-  - [x] Run multiple functions in sequence
-  - [x] Run a failing function and verify error propagates
-  - [x] Pass inputs to a function and verify they are received
-  - [x] Capture outputs from a function
-  - [x] Delegate outputs from a nested function to parent
-  - [x] Run a composite function that calls other functions
+- [x] Run a simple function and verify result
+- [x] Run multiple functions in sequence
+- [x] Run a failing function and verify error propagates
+- [x] Pass inputs to a function and verify they are received
+- [x] Capture outputs from a function
+- [x] Delegate outputs from a nested function to parent
+- [x] Run a composite function that calls other functions
 
-2. Function Reference Resolution
+1. Function Reference Resolution
 
-  - [x] Load function from relative filesystem path
-  - [x] Load function from absolute filesystem path
-  - [x] Load function from Git repository
-  - [ ] Load function from OCI registry (test exists but SKIPPED)
-  - [x] Load builtin function by name
-  - [x] Resolve function reference from expression at runtime
+- [x] Load function from relative filesystem path
+- [x] Load function from absolute filesystem path
+- [x] Load function from Git repository
+- [ ] Load function from OCI registry (test exists but SKIPPED)
+- [x] Load builtin function by name
+- [x] Resolve function reference from expression at runtime
 
-3. Environment & Expression
+1. Environment & Expression
 
-  - [x] Expand environment variable in function input
-  - [x] Reference output from previous function
-  - [x] Access job variable in expression
-  - [x] Evaluate arithmetic expression
-  - [x] Export environment variable to subsequent functions
-  - [x] Verify environment precedence (job > global > OS)
-  - [ ] Mark sensitive value and verify it propagates
+- [x] Expand environment variable in function input
+- [x] Reference output from previous function
+- [x] Access job variable in expression
+- [x] Evaluate arithmetic expression
+- [x] Export environment variable to subsequent functions
+- [x] Verify environment precedence (job > global > OS)
+- [ ] Mark sensitive value and verify it propagates
 
-4. gRPC Service API
+1. gRPC Service API
 
-  - [x] Submit run request and receive response
-  - [x] Stream logs from running job
-  - [x] Query status of running job
-  - [x] Close job and verify cleanup
-  - [x] Run multiple concurrent jobs
-  - [x] Request status for non-existent job and verify error
+- [x] Submit run request and receive response
+- [x] Stream logs from running job
+- [x] Query status of running job
+- [x] Close job and verify cleanup
+- [x] Run multiple concurrent jobs
+- [x] Request status for non-existent job and verify error
 
-5. CLI Commands
+1. CLI Commands
 
-  - [x] Run ci command with functions from environment variable
-  - [ ] Run run command with function from OCI registry (test exists but SKIPPED)
-  - [x] Run run command with function from filesystem
-  - [ ] Start serve command and accept connections
-  - [ ] Run proxy command and forward requests
+- [x] Run ci command with functions from environment variable
+- [ ] Run run command with function from OCI registry (test exists but SKIPPED)
+- [x] Run run command with function from filesystem
+- [ ] Start serve command and accept connections
+- [ ] Run proxy command and forward requests
 
-6. Client-Server Communication
+1. Client-Server Communication
 
-  - [ ] Start server, connect client, and execute function
-  - [ ] Proxy stdin/stdout to server socket
-  - [ ] Execute function through full path: client -> proxy -> socket -> server
-  - [ ] Stream logs from server to client
-  - [ ] Shutdown server gracefully while job is running
+- [ ] Start server, connect client, and execute function
+- [ ] Proxy stdin/stdout to server socket
+- [ ] Execute function through full path: client -> proxy -> socket -> server
+- [ ] Stream logs from server to client
+- [ ] Shutdown server gracefully while job is running
 
-7. OCI Workflow
+1. OCI Workflow
 
-  - [x] Build OCI image from local files
-  - [x] Fetch function from OCI registry
-  - [x] Promote image to remote registry
-  - [x] Build, promote, fetch, and run in sequence
-  - [x] Authenticate with registry using credentials
+- [x] Build OCI image from local files
+- [x] Fetch function from OCI registry
+- [x] Promote image to remote registry
+- [x] Build, promote, fetch, and run in sequence
+- [x] Authenticate with registry using credentials
 
-8. Script Function (not the backward compatible one)
+1. Script Function (not the backward compatible one)
 
-  - [x] Execute shell script
-  - [x] Set environment variable via export file
-  - [ ] Set output value via output file
-  - [x] Verify script runs in correct working directory
-  - [ ] Run script that exits with non-zero code
+- [x] Execute shell script
+- [x] Set environment variable via export file
+- [ ] Set output value via output file
+- [x] Verify script runs in correct working directory
+- [ ] Run script that exits with non-zero code
 
 #### GitLab Runner
 
@@ -146,24 +144,24 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 
 1. Executor Compatibility
 
-  - [x] Execute step via `docker` executor
-  - [ ] Execute step via `shell` executor
-  - [ ] Execute step via `kubernetes` executor
+- [x] Execute step via `docker` executor
+- [ ] Execute step via `shell` executor
+- [ ] Execute step via `kubernetes` executor
 
-2. Runner Features with Steps (Docker executor only)
+1. Runner Features with Steps (Docker executor only)
 
-  - [x] Pass file variable to step and verify content accessible
-  - [x] Reference undefined variable in step and verify error
-  - [ ] Pass masked variable to step and verify logs are redacted
-  - [ ] Use local cache in step and verify cache populated
-  - [ ] Restore local cache in step and verify content accessible
-  - [ ] Start service container and access from step
+- [x] Pass file variable to step and verify content accessible
+- [x] Reference undefined variable in step and verify error
+- [ ] Pass masked variable to step and verify logs are redacted
+- [ ] Use local cache in step and verify cache populated
+- [ ] Restore local cache in step and verify content accessible
+- [ ] Start service container and access from step
 
-3. Job Lifecycle (Docker executor only)
+1. Job Lifecycle (Docker executor only)
 
-  - [ ] Cancel job during step execution and verify cleanup
-  - [ ] Exceed job timeout during step execution and verify timeout error
-  - [ ] Execute step that fails and verify job fails with correct exit code
+- [ ] Cancel job during step execution and verify cleanup
+- [ ] Exceed job timeout during step execution and verify timeout error
+- [ ] Execute step that fails and verify job fails with correct exit code
 
 ### End-to-End Tests
 
@@ -171,29 +169,29 @@ Instead we will test all operating systems with one plugin (3), then choose one 
 
 1. Core Functionality (Linux, `docker` executor)
 
-  - [ ] Run pipeline job with script step
-  - [ ] Run pipeline job with step from Git repository
-  - [ ] Upload artifact from step and download in subsequent job
-  - [ ] Pass CI/CD variable to step
-  - [ ] Pass secret from GitLab secrets to step
-  - [ ] Cancel running job from GitLab UI and verify cleanup
-  - [ ] Run pipeline job with step from OCI registry
+- [ ] Run pipeline job with script step
+- [ ] Run pipeline job with step from Git repository
+- [ ] Upload artifact from step and download in subsequent job
+- [ ] Pass CI/CD variable to step
+- [ ] Pass secret from GitLab secrets to step
+- [ ] Cancel running job from GitLab UI and verify cleanup
+- [ ] Run pipeline job with step from OCI registry
 
-2. Operating System Compatibility
+1. Operating System Compatibility
 
-  - [ ] Run script step on Windows runner
-  - [ ] Run script step on macOS runner
+- [ ] Run script step on Windows runner
+- [ ] Run script step on macOS runner
 
-3. Fleeting Plugin Compatibility (Linux, `docker-autoscaler`)
+1. Fleeting Plugin Compatibility (Linux, `docker-autoscaler`)
 
-  - [ ] Run script step on GCP autoscaled runner
-  - [ ] Run script step on AWS autoscaled runner
-  - [ ] Run script step on Azure autoscaled runner
+- [ ] Run script step on GCP autoscaled runner
+- [ ] Run script step on AWS autoscaled runner
+- [ ] Run script step on Azure autoscaled runner
 
-4. Executor Compatibility
+1. Executor Compatibility
 
-  - [ ] Run script step via `kubernetes` executor
-  - [ ] Run script step via `instance` executor
+- [ ] Run script step via `kubernetes` executor
+- [ ] Run script step via `instance` executor
 
 ### Dogfooding
 
@@ -219,7 +217,7 @@ They operate on runner infrastructure created and managed by the Runner Core and
 
 Step Runner included packages and their code coverage as of 2026-01-15:
 
-```
+```plaintext
   Code Coverage by Package
   ┌─────────────────────────────────────────────┬──────────┐
   │                   Package                   │ Coverage │
@@ -288,7 +286,7 @@ Step Runner included packages and their code coverage as of 2026-01-15:
 
 Step Runner excluded packages:
 
-```
+```plaintext
   1. Entry Points / Framework Code (Trivial)
   ┌────────────────┬───────┬───────────┬───────────────────────────────────────────────────────┐
   │    Package     │ Lines │ Functions │                  Why No Tests Needed                  │
@@ -297,7 +295,7 @@ Step Runner excluded packages:
   ├────────────────┼───────┼───────────┼───────────────────────────────────────────────────────┤
   │ cmd/ (root.go) │ 13    │ 1         │ Creates a Cobra command with hardcoded strings        │
   └────────────────┴───────┴───────────┴───────────────────────────────────────────────────────┘
-  
+
   2. Data Structures Only (Trivial)
   ┌─────────────────┬───────┬───────────┬────────────────────────────────────────────────────────────────┐
   │     Package     │ Lines │ Functions │                      Why No Tests Needed                       │
@@ -308,14 +306,14 @@ Step Runner excluded packages:
   ├─────────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────┤
   │ pkg/precond/    │ 6     │ 1         │ Single MustNotBeNil() panic helper                             │
   └─────────────────┴───────┴───────────┴────────────────────────────────────────────────────────────────┘
-  
+
   3. Thin CLI Wrapper (Low Complexity)
   ┌────────────┬───────┬───────────┬────────────────────────────────────────────────────────────────────┐
   │  Package   │ Lines │ Functions │                        Why No Tests Needed                         │
   ├────────────┼───────┼───────────┼────────────────────────────────────────────────────────────────────┤
   │ cmd/proxy/ │ 24    │ 1         │ Delegates immediately to proxyapi.Proxy() which has 87.5% coverage │
   └────────────┴───────┴───────────┴────────────────────────────────────────────────────────────────────┘
-  
+
   4. Test Utilities / Builders (Test Infrastructure)
   ┌─────────────────────────┬───────┬───────┬───────────────────────────────────────┐
   │         Package         │ Lines │ Files │          Why No Tests Needed          │
@@ -327,7 +325,7 @@ Step Runner excluded packages:
   │ dist/.../testutil/bldr/ │ 580   │ 9     │ OCI image/registry builders for tests │
   └─────────────────────────┴───────┴───────┴───────────────────────────────────────┘
   These are the test infrastructure. Their correctness is validated by the tests that use them.
-  
+
   5. Integration Test Fixtures (Trivial CLI Tools)
   ┌────────────────────────────────────────┬───────┬───────────────────────────┐
   │                Package                 │ Lines │          Purpose          │
@@ -357,10 +355,9 @@ Step Runner excluded packages:
   Generated code correctness is guaranteed by the protobuf compiler.
 ```
 
-
 GitLab Runner functions in `common` using step-runner (21 total):
 
-```
+```plaintext
   ┌───────────────────────────┬──────────┬───────────────────────────────────────────────────────────────────────────────┐
   │         Function          │ Coverage │                             Direct/Indirect Usage                             │
   ├───────────────────────────┼──────────┼───────────────────────────────────────────────────────────────────────────────┤
