@@ -281,7 +281,7 @@ Additional guidance can be found in the internal handbook: [dev environments](ht
 1. Which output artifact should be provided (default: mp4).
 1. Delivery format (default: 16:9, 1920x1080) works or needs a custom format.
 1. Where is the video artifact being used (YouTube, blog embed, social).
-
+1. A srt file with the subtitles for captioning.
 #### Recording with Screen Studio
 
 Screen Studio offers to capture screen areas, windows and combine it with the webcam view. It comes with a simple intuitive recording and editing UI, and uses intelligent automated ["zooming into scenes"](https://screen.studio/guide/adding-editing-zooms) with a timeline to edit.
