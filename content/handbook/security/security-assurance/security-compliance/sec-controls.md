@@ -12,13 +12,19 @@ tags:
 
 Security controls are safeguards and countermeasures implemented to reduce or mitigate risks to organizational assets and data.
 
-**A typical control statement includes:**
-- **What** must be done (the requirement)
-- **How** it should be implemented (the approach)
-- **Why** it matters (the objective)
+## What Are Security Controls?
 
-**Example Control Statement:**
-"Laptops are configured to prevent the use of portable storage devices to mitigate data exfiltration."
+Security controls are safeguards and countermeasures implemented to reduce or mitigate risks to organizational assets and data.
+
+**Control Statements:**
+
+A control statement is a clear, concise description of a security requirement. Well-written control statements follow a standard structure:
+
+- **Subject:** What is being controlled (assets, systems, data, people, processes)
+- **Requirement:** What must happen or be in place
+- **Purpose:** What risk is being addressed
+
+This structure ensures controls are actionable, testable, and clearly communicate security requirements to both technical teams and auditors.
 
 ## GitLab Control Framework (GCF)
 
