@@ -125,6 +125,8 @@ These awards and lists recognize GitLab's unique culture and help us spread the 
 
 | Articles/Blogs/Features | Category |
 | ------ | ------ |
+| [Why I Joined: New Hires Share Why Their Company's Culture Made Them Say 'Yes'](https://builtin.com/articles/why-i-joined-new-hires-share-why-their-companys-culture-made-them-say-yes) | Hiring / Culture |
+| [Inside the Engineering Teams Leading the Next Wave of AI Innovation](https://builtin.com/articles/inside-engineering-teams-leading-next-wave-ai-innovation#GitLab-Inc) | Engineering / AI |
 | [What It's Like to Build a Career at GitLab in a Fast-Changing DevSecOps World](https://builtin.com/articles/what-its-build-career-gitlab-fast-changing-devsecops-world) | Culture / Sales |
 | [How the Creation of GitLab’s AI-Native Platform Reflects an Innovative and Collaborative Company Culture](https://builtin.com/articles/how-creation-gitlabs-ai-native-platform-reflects-innovative-and-collaborative-company-culture) | Culture / Product Management |
 | [How a Culture of Learning Unlocks Innovation on These Engineering Teams](https://builtin.com/articles/how-culture-learning-unlocks-innovation-these-engineering-teams#GitLab) | Culture / Engineering |
