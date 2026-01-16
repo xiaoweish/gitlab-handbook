@@ -388,7 +388,9 @@ Results are the most important aspect to consider for the business and our users
 
 Product Designer assignments are listed in the team.yml file. Unfortunately, we are currently unable to assign a dedicated Product Designer for every group. Instead, Product Designers are assigned to the areas of highest business priority and will continue to provide focused support to those priorities throughout the year. Due to the limited capacity, we are also not able to do UX reviews on MRs for groups without a designer.
 
-If there isn't a designer listed for a group, then that team is expected to be self-sufficient in taking responsibility for the design needs of their product area. Product Design does not have the capacity to review complex proposed design solutions or provide design solutions for unsupported groups.
+If there isn't a designer listed for a group, then that team is generally expected to be self-sufficient in taking responsibility for the design needs of their product area. For more complex situations, they can [request support from the UX team](https://gitlab.com/gitlab-com/Product/-/work_items/new?description_template=UX-Support-Request).
+
+Helpful resources to aid with the decision-making are our [Pajamas Design System](https://design.gitlab.com/), our [UX Principles](https://design.gitlab.com/get-started/principles/) and the [Product Principles](/handbook/product/product-principles/). Product Design does not have the capacity to review complex proposed design solutions or provide design solutions for unsupported groups.
 
 If you have questions or need support you can do so in the following ways:
 
