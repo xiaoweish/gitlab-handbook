@@ -63,6 +63,9 @@ This is the primary board the Customer Support Operations team works from. It sh
   - `Stage::Deployment`
     - Label: `Stage::Deployment`
     - Work in progress limit: None
+  - `Stage::Validation`
+    - Label: `Stage::Deployment`
+    - Work in progress limit: None
   - `Stage::Implementation`
     - Label: `Stage::Implementation`
     - Work in progress limit: None
@@ -93,6 +96,9 @@ This is a less used board by Customer Support Operations. It shows all non-close
 - Lists
   - `Customer::Support`
     - Label: `Customer::Support`
+    - Work in progress limit: None
+  - `Customer::ETA`
+    - Label: `Customer::Security`
     - Work in progress limit: None
   - `Customer::Security`
     - Label: `Customer::Security`
@@ -131,15 +137,15 @@ This is a less used board by Customer Support Operations. It shows all non-close
     - Assignee: Any assignee
     - Weight: Any weight
 - Lists
-  - `bug`
-    - Label: `bug`
+  - `RequestType::Bug`
+    - Label: `RequestType::Bug`
     - Work in progress limit: None
-  - `incident`
-    - Label: `incident`
+  - `RequestType::Incident`
+    - Label: `RequestType::Incident`
     - Work in progress limit: None
-  - `feature`
-    - Label: `feature`
+  - `RequestType::Feature`
+    - Label: `RequestType::Feature`
     - Work in progress limit: None
-  - `administrative`
-    - Label: `administrative`
+  - `RequestType::Administrative`
+    - Label: `RequestType::Administrative`
     - Work in progress limit: None

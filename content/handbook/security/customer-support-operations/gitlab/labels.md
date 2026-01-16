@@ -34,7 +34,8 @@ These are used to indicate what stage an issue is currently at.
 | `Stage::Planning` | It is here a gameplan for the issue will be created |
 | `Stage::Scheduling` | It is here that when to work an issue will be determined |
 | `Stage::Queued` | It is here issues being worked in the future wait |
-| `Stage::Development` | It is here current development work will be done (traditionally in sandboxes) and validation will be requested (if required) |
+| `Stage::Development` | It is here current development work will be done (traditionally in sandboxes) |
+| `Stage::Validation` | It is here validation from the issue requester is obtained |
 | `Stage::Implementation` | It is here work will be done to implement it (using work done in the Development stage) |
 | `Stage::Completed` | This indicates the issue is completed |
 | `Stage::Backlogged` | This indicates an issue is backlogged |
@@ -55,17 +56,6 @@ These are used to indicate the status of validation on an issue (which occurs in
 
 Note: These are scoped labels, meaning only one of them can ever be present on an issue at a time.
 
-### System labels
-
-These are used to indicate the systems impacted by an issue.
-
-| Label | Meaning |
-|-------|---------|
-| `Zendesk` | The issue relates to Zendesk (any instance) |
-| `Calendly` | The issue relates to Calendly |
-| `Salesforce` | The issue relates to Salesforce |
-| `Workato` | The issue relates to Workato |
-
 ### Request type labels
 
 These are used to indicate the type of request an issue is.
@@ -76,7 +66,6 @@ These are used to indicate the type of request an issue is.
 | `RequestType::Feature` | The issue is concerning a feature request/change |
 | `RequestType::Incident` | The issue is concerning an incident |
 | `RequestType::Administrative` | The issue is concerning administrative work |
-| `RequestType::Investigation` | The issue is an investigation issue |
 
 Note: These are scoped labels, meaning only one of them can ever be present on an issue at a time.
 
@@ -86,6 +75,7 @@ These are used to indicate what team/department made the request.
 
 | Label | Meaning |
 |-------|---------|
+| `Customer::ETA` | The request is from the ETA team |
 | `Customer::Security` | The request is from the Security team |
 | `Customer::Engineering` | The request is from the Engineering team |
 | `Customer::Finance` | The request is from the Finance team |
