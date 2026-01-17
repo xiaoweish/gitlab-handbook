@@ -371,8 +371,7 @@ The relevant file (usually a `yml` file) should tell you at the top where to fin
 
 If you do not have a local build, you can still likely find it in the [www-gitlab-com data folder](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data).
 
-Based on the code, you can figure out the filename. `site.Data.public.stages.stages` means it's
-in `data/public` and the file is `stages.yml`.
+Based on the code, you can figure out the filename. `site.Data.public.stages.stages` means it's in `data/public` and the file is `stages.yml`.
 
 The last parts `.stages "section"` means it's inside of `stages:` and it's pulling data from
 each `section:` line.
