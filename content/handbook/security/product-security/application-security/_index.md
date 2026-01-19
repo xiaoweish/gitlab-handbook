@@ -23,7 +23,6 @@ We organize our work into five pillars that emphasize Developer UX in the contex
 - **SDX: Verify**: dynamic analysis testing, penetration testing, remediation of critical vulnerabilities, and [final security reviews](appsec-reviews.md) prior to release.
 - **SDX: Maintain**: establishment of an incident response plan, managing [Coordinated Vulnerability Disclosure](https://about.gitlab.com/security/disclosure/), [bug bounty program administration](https://hackerone.com/gitlab?type=team), and critical product security incident response [release](https://about.gitlab.com/releases/categories/releases/) and post-release operations.
 
-The Application Security sub-department includes two teams, the [*Secure Design & Development Team*](appsec-operations/sdd-services.md) and the [*Product Security Incident Response Team (PSIRT)*](../psirt/).
 
 ### Shared Accountabilities & Collaborations
 
