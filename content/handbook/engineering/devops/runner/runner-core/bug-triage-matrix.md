@@ -8,17 +8,17 @@ description: "This establishes a transparent, data-driven framework for bug prio
 This draws from industry best practices like:
 
 - **GitLab's Severity/Priority Matrix**:
-    - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
-    - "We simply can’t satisfy everyone. We need to balance pleasing users as much as possible with keeping the project maintainable" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#lean-toward-closing
-    - "After 14 days, if no response has been made by anyone on the issue, the issue should be closed" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
-    - "Bug fix backports are maintained for the current (first) version..." - https://docs.gitlab.com/policy/maintenance/#maintained-versions
+  - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
+  - "We simply can't satisfy everyone. We need to balance pleasing users as much as possible with keeping the project maintainable" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#lean-toward-closing
+  - "After 14 days, if no response has been made by anyone on the issue, the issue should be closed" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
+  - "Bug fix backports are maintained for the current (first) version..." - https://docs.gitlab.com/policy/maintenance/#maintained-versions
 - **RICE Scoring Model** (Intercom): Reach, Impact, Confidence, Effort
-    - https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
+  - https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
 - **Kubernetes Triage Lifecycle**:
-    - https://www.kubernetes.dev/docs/guide/issue-triage/#bugs
-    - Example: https://github.com/kubernetes/test-infra/issues/25967#issuecomment-1285025238
+  - https://www.kubernetes.dev/docs/guide/issue-triage/#bugs
+  - Example: https://github.com/kubernetes/test-infra/issues/25967#issuecomment-1285025238
 - **Chromium Won't Fix Categories**:
-    - https://www.chromium.org/chromium-os/developer-library/reference/bugs/life-of-a-bug/#no-action-issues
+  - https://www.chromium.org/chromium-os/developer-library/reference/bugs/life-of-a-bug/#no-action-issues
 
 ---
 
@@ -26,7 +26,7 @@ This draws from industry best practices like:
 
 ### Formula
 
-```
+```text
 Priority Score = Reach + Customer Impact + Community Signal + Workaround Factor
 ```
 
@@ -88,13 +88,13 @@ Bug Wranglers may close bugs when a combination of these conditions are met:
 
 - Bug affects `docker+machine` or other deprecated feature
 - Low Impact - Priority Score \<= 4
-    - No customer escalation
-    - Bug age \> 1 Year (\~60% of our current backlog are bugs over a year old)
+  - No customer escalation
+  - Bug age \> 1 Year (\~60% of our current backlog are bugs over a year old)
 - Behaviour is documented
 - Cannot reproduce after 2 attempts
 - Reporter pinged for more info and no response within 7 days
 
-#### Immediate Closure Conditions
+### Immediate Closure Conditions
 
 | Scenario | Criteria | Action |
 |----------|----------|--------|
@@ -116,12 +116,12 @@ Here are examples based on our current backlog:
 ### Close
 
 - [Docker-machine Preparation Failed](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/26564)
-    - I closed this a week ago and there's been minimal pushback (1 comment) despite it having 22 upvotes and 8 disappointed emojis
+  - I closed this a week ago and there's been minimal pushback (1 comment) despite it having 22 upvotes and 8 disappointed emojis
 - [Gitlab Runner with docker+machine keeps spawning ec2 instances but is unable to use them](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/4193)
-    - I closed this two weeks ago and there's been no pushback despite it having 23 upvotes
+  - I closed this two weeks ago and there's been no pushback despite it having 23 upvotes
 - [Fails to stop spot instance](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/3687)
-    - I closed this two weeks ago and there's been no pushback despite it having 10 upvotes
+  - I closed this two weeks ago and there's been no pushback despite it having 10 upvotes
 - [UTF-8 and GBK encoding bug in gitlab-runner + virtualbox + pwsh](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/29145)
-    - Closed: Reported in Runner v15.1.0 with no evidence of preproduction in a recent version
+  - Closed: Reported in Runner v15.1.0 with no evidence of preproduction in a recent version
 - [403 forbidden during helper image pull](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/29337)
-    - Close! First reported on v15.4.0 with no significant traction since then.
+  - Close! First reported on v15.4.0 with no significant traction since then.
