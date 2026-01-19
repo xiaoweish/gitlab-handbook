@@ -173,7 +173,7 @@ GitLab utilizes two different secret management approaches, GKMS for Google Clou
 
 #### GKMS Secrets
 
-For more information about secret management see the runbook for [Chef secrets using GKMS](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/fleet-management/config_management/gkms-chef-secrets.md)  and [how we manage secrets in Kubernetes](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com#gitlab-secrets).
+For more information about secret management see the runbook for [Chef secrets using GKMS](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/fleet-management/config_management/gkms-chef-secrets.md) and [how we manage secrets in Kubernetes](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com#gitlab-secrets).
 
 ### Monitoring
 
