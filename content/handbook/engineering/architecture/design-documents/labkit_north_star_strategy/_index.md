@@ -72,17 +72,65 @@ for your services. Whether that be things like service discovery, scaling, loggi
 or something else. LabKit should be the conduit through which infrastructure teams expose new
 platform-level functionality.
 
-How thick or thin these abstractions are will be dependent on the underlying platform functionality
-being exposed, but these abstractions will be critical.
+### Consistency Across All Services
 
 By opting for this approach, we are looking to ensure consistency around how our internal engineers
-set up there services to interact with these platform offerings.
+set up their services to interact with these platform offerings.
 
 This approach should help reduce the time to adoption for each of these features alongside allowing us
 to centralise any GitLab-specific complexity in a single place that can be owned by the respective
 infrastructure teams managing these offerings.
 
-### Initial Focus
+### Looser Architectural Coupling
+
+How thick or thin these abstractions are will be dependent on the underlying platform functionality
+being exposed, but these abstractions will be critical.
+
+There currently exists a tight-coupling between the various engineering teams and the current offering
+of core platform features. This is something that LabKit should be directly focused on removing.
+
+By enforcing all engineering teams to use these abstractions, we unlock the ability for the core
+platform teams managing these underlying features to move far quicker and safer than would otherwise
+be possible.
+
+A hypothetical example of this could be "The Observability team wishes to standardise all logs across
+all services on an OTEL format". In the current model, the onus would be on the observability team
+making a series of complex, and potentially high-risk changes across all of our services.
+
+With the new proposed model, they would have the freedom to deliver this change in a set of MRs across
+the LabKit runtimes and then the underlying services would only have to bump their LabKit version in
+order to be compliant with the new format.
+
+### Improved Engineering Quality
+
+All of the above factors directly play a role into improving the engineering quality going into,
+not only existing, but all new services that make up the GitLab product.
+
+We are empowering engineering teams to adopt industry-standard practices, in a timely fashion,
+without them having to reinvent the wheel.
+
+This approach also encourages more time spent reviewing and refining the abstractions held in LabKit
+as the development of these abstractions is not directly tied to product delivery timelines.
+
+We're not going to see engineers define a good-enough local abstractions for these core-platform
+functions alongside their own product delivery timelines.
+
+## The North Star
+
+To sum up the above, LabKit will be a set of libraries (Ruby, Go, Python, etc...) that all
+engineers must adopt when working on the platform.
+
+LabKit will abstract key platform capabilities exposed by infrastructure and platform teams.
+
+These abstractions will be owned by the infrastructure and platform teams.
+
+All new platform offerings must be delivered in conjunction with a corresponding LabKit package.
+
+LabKit must be easy to plug-in and adopt in any system across GitLab.
+
+LabKit should provide functional parity across the various runtimes where it makes sense to do so.
+
+## LabKit Roadmap
 
 The initial focus for the development tooling team will be to wrap around the existing platform
 capabilities such as logging, metrics, and potentially tracing.
@@ -92,15 +140,14 @@ they wish to interact with these systems.
 
 You can follow the ongoing development efforts here: [LabKit](../../../infrastructure-platforms/developer-experience/labkit.md)
 
-## Collaboration with the Runway Team
+## Requesting Fuctionality
 
-One prime example of a team offering platform capabilities for your code is that of the Runway team.
+Engineers can request new functionality via the RFH process for the Development Tooling team. These
+issues will be evaluated against our current roadmap and we'll work with the respective
+underlying infrastructure platform teams in order to deliver on said requests.
 
-They are focused on building out a PaaS that reduces the time it takes for engineers to deliver services
-in production.
-
-Going forward, we'd like to ensure that engineers are going to use the packages provided in LabKit
-that abstract away some of the complexities of running and operating your systems on Runway.
+All engineers must go through this consultation process to ensure that the development tooling
+team is aware of ongoing work. This is going to be critical to avoiding any duplication of efforts.
 
 ## Alternative Solutions
 
@@ -110,10 +157,15 @@ production investigation needs.
 
 **A Less Opinionated Approach:** through conversations with senior leadership, we've determined that this is unfortunately
 not an option. As a maturing engineering company, there has to be a certain level of standardisation defined so that
-we can continue to scale quicly and deliver features in a timely fashion.
+we can continue to scale quickly and deliver features in a timely fashion.
 
 Fragmented setups and the lack of standardisation around observability has so far led us to a situation where, in some situations,
 we have little to no true understanding as to how our systems are behaving in production.
+
+Doing nothing also further proliferates bad anti-patterns, such as the propagation of feature flag state through the system.
+A standardised setup exposed via LabKit could help to reduce the temptation to rely on these anti-patterns by providing
+a smoother adoption experience. If we're able to provide easy and architecturally better solutions, our engineers are more
+likely to do the right thing.
 
 ## Opportunity Cost
 
