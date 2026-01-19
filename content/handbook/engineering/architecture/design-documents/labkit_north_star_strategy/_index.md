@@ -68,8 +68,17 @@ expose said platform-level functionality to all engineers within the company.
 ## What is LabKit?
 
 LabKit should act as the abstraction layer that exposes all of the enabled platform capabilities
-for your services. Whether that be things like service discovery, scaling, logging, health checks,
-or something else. LabKit should be the conduit through which infrastructure teams expose new
+for your services. This could be things like, but not limited to:
+
+- service discovery
+- scaling
+- logging
+- tracing
+- health checks
+- feature gates
+- rate limiting
+
+LabKit should be the conduit through which infrastructure teams expose new
 platform-level functionality.
 
 ### Consistency Across All Services
