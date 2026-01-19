@@ -49,7 +49,7 @@ This blueprint does not cover:
 
 For this migration to succeed, we need to meet several key requirements:
 
-**Network and Performance**: We need a minimum of 3-5 Gbps of sustained throughput between GCP and AWS to move 600GB of data efficiently. The inter-clooud VPN infrastructure must be capable of handling this volume.
+**Network and Performance**: We need a minimum of 3-5 Gbps of sustained throughput between GCP and AWS to move 600GB of data efficiently. The inter-cloud VPN infrastructure must be capable of handling this volume.
 
 **Time Window**: We have a 18 hour window to complete the full load migration. This gives us flexibility but also sets a clear deadline.
 
@@ -251,7 +251,6 @@ We verify that the Aurora cluster is healthy and has sufficient resources to han
 
 We run a test to ensure the target database can accept connections from the DMS instance and that there are no firewall or security group issues.
 
-
 ### Risk Identification and Mitigation
 
 During the assessment, we identify potential risks and plan mitigations for each:
@@ -365,5 +364,3 @@ For very large migrations, we might consider upgrading to [AWS Dedicated Interco
 - [AWS Transit Gateway Documentation](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html)
 - [Internal: Migration POC Results](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/329)
 - [Internal: Cross-cloud peering VPN Setup](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/335)
-- Internal: Migration POC Results (https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/329)
-- Internal: Cross-cloud peering VPN Setup (https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/335)
