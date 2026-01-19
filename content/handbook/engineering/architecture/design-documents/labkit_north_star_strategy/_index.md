@@ -127,7 +127,7 @@ functions alongside their own product delivery timelines.
 ## The North Star
 
 To sum up the above, LabKit will be a set of libraries (Ruby, Go, Python, etc...) that all
-engineers must adopt when working on the platform.
+engineers must adopt when then need to interact with core platform and infrastructure features.
 
 LabKit will abstract key platform capabilities exposed by infrastructure and platform teams.
 
