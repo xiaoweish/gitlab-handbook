@@ -127,7 +127,7 @@ This hybrid approach:
 
 ### Permission Model Simplification
 
-The proposal introduces a three-layer permission model (see [ADR-005: Permission Model Simplification](adr/005-permission-simplification.md)):
+The proposal introduces a three-layer permission model (see [ADR-005: Permission Model Simplification](./decisions/005-permission_model_simplification.md)):
 
 **Layer 1: Core Base Roles** (simplified from 6 to 4)
 - Current: Guest, Planner, Reporter, Developer, Maintainer, Owner
