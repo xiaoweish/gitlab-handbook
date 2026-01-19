@@ -276,7 +276,7 @@ We track several key metrics throughout the migration:
 
 There's no real "rollback" concept in DMS because there's nothing to roll back to, since the source was never modified in the first place.
 DMS doesn't remove anything from the source. Our patroni archived replica source remains completely intact with all its data after the migration completes.
-It would just read from the source and writes to the target, functioning essentially as a replication tool rather than a "move" operation. 
+It would just read from the source and writes to the target, functioning essentially as a replication tool rather than a "move" operation.
 
 ---
 
@@ -287,7 +287,6 @@ Security is paramount when moving data between clouds. All cross-cloud traffic i
 We also ensure that the archived replica is isolated from production traffic and that only the DMS instance can access it. We monitor all access to the migration user accounts to detect any unauthorized activity.
 
 ---
-
 
 ## Future Considerations
 
