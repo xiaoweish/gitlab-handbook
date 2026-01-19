@@ -265,6 +265,7 @@ crowdsourced
 crowdsourcing
 crypto
 CSEs
+cutover
 CSMs
 CSSComb
 CSV
@@ -608,6 +609,7 @@ interdependency
 interruptible
 inviter
 IPs
+IPsec
 IPython
 irker
 ISOs
@@ -882,6 +884,7 @@ passthrough
 passthroughs
 passwordless
 Pathfactory
+patroni
 Patroni
 PBPs
 PDFs
@@ -889,6 +892,7 @@ PEOs
 performant
 Permifrost
 PgBouncer
+pg_dump
 pgFormatter
 pgLoader
 pgLogical
@@ -917,6 +921,7 @@ polyfills
 Polywork
 pooler
 postfixed
+postgres
 Postgres
 postgres.ai
 PostgreSQL
@@ -957,6 +962,8 @@ Pritaly
 Priyanka
 Procfile
 profiler
+protocell
+Protocell
 Protocells
 Prometheus
 Proofpoint

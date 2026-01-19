@@ -239,8 +239,8 @@ First, we run row count validation on both source and target:
 
 ```sql
 -- Row count validation (run on both source and target)
-SELECT schemaname, relname, n_live_tup 
-FROM pg_stat_user_tables 
+SELECT schemaname, relname, n_live_tup
+FROM pg_stat_user_tables
 ORDER BY n_live_tup DESC;
 ```
 
@@ -250,7 +250,7 @@ For large tables, we run checksum validation to ensure the data wasn't corrupted
 
 ```sql
 -- Checksum validation (sample large tables)
-SELECT md5(string_agg(md5(t::text), '')) 
+SELECT md5(string_agg(md5(t::text), ''))
 FROM (SELECT * FROM table_name ORDER BY id LIMIT 100000) t;
 ```
 
@@ -290,7 +290,7 @@ We also ensure that the archived replica is isolated from production traffic and
 
 ## Future Considerations
 
-This migration establishes a pattern that we'll reuse for subsequent cohorts. We're planning to build Terraform modules that automate the creation of DMS tasks, making it faster and easier to migrate future cohorts. We are also evaluating [Siphon](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/siphon/) as an alternative migration tool for the next cohorts, as it might offer better performance or features for certain scenarios.
+This migration establishes a pattern that we'll reuse for subsequent cohorts. We're planning to build Terraform modules that automate the creation of DMS tasks, making it faster and easier to migrate future cohorts. We are also evaluating [Siphon](/handbook/engineering/architecture/design-documents/siphon/) as an alternative migration tool for the next cohorts, as it might offer better performance or features for certain scenarios.
 
 For very large migrations, we might consider upgrading to [AWS Dedicated Interconnect](https://cloud.google.com/blog/products/networking/extending-cross-cloud-interconnect-to-aws-and-partners), which provides higher bandwidth and lower latency than VPN.
 
