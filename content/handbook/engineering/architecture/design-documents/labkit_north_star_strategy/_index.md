@@ -27,10 +27,10 @@ based on the results of the DX Surveys published in FY2025, Q3.
 This is due to a myriad of reasons, one of the key ones being the fact that engineers lack an easy-to-adopt
 observability setup that ties into the underlying GitLab observability infrastructure seamlessly.
 
-This is where I feel Developer Experience can step in and help raise the bar internally and provide
+This is where we feel Developer Experience can step in and help raise the bar internally and provide
 a cohesive and expressive setup that caters for the vast majority of use-cases.
 
-What I'd like to avoid is engineers driving forward with the creation of new functionality or
+What we'd like to avoid is engineers driving forward with the creation of new functionality or
 services that have fragmented or non-existant observability setups and remove the need for
 duplicated efforts across all of these teams.
 
@@ -44,7 +44,7 @@ potential confusion in high-stress incident situations with discrepancies in fie
 
 The [Aug 31, 2025 DX survey](https://app.getdx.com/snapshots/NDMzOA/drivers) provided a number of comments
 from our engineers that this proposal looks to address. Below are a series of quotes taken from the
-survey that I'd like folks to consider as they read through the rest of this proposal:
+survey that we'd like folks to consider as they read through the rest of this proposal:
 
 - 'Our logging lacks any standard of conventions.'
 - 'consistency: Low consistency with logging.'
@@ -54,7 +54,7 @@ survey that I'd like folks to consider as they read through the rest of this pro
 
 ## Goals
 
-The overarching goal of this work is to provide a consistent set of packages, across all of our supported runtimes,
+The overarching goal of this work is to provide a consistent set of libraries, across all of our supported runtimes,
 that wrap critical platform functionality and reduce the cost for adoption.
 
 Additionally, we'd like to solve the following:
@@ -175,7 +175,8 @@ likely to do the right thing.
 
 ## Opportunity Cost
 
-I'd like to highlight that a number of the comments were focused upon the AI features being delivered.
+We'd like to highlight that a number of the comments referenced in the DX survey results section
+were focused upon the AI features being delivered.
 
 By adopting this proposal, we'll be setting up a system that will effectively act as a force multiplier for internal engineers
 looking to deliver critical business value.
