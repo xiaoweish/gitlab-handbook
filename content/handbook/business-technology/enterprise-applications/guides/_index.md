@@ -13,10 +13,11 @@ One of the team's initiatives has been to conduct short training sessions on dif
 - Provide a more homogeneous level of support to our business partners on key topics
 - Allow team members to self-service as much as possible and reduce disruptions for small tasks
 
-## Finance System Guides
+## Enterprise Technology & AI System Guides
 
 - [How to create custom fields in Netsuite](ns-custom-field/)
 - [Coupa End User Guide](coupa-guide/)
 - [Zip End User Guide](zip-guide/)
 - [Product Catalog Guide](product-catalog/)
 - [Navan Expense End User Guide](navan-expense-guide/)
+- [Glean End User Guide](glean-guide/)
