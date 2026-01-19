@@ -1,0 +1,642 @@
+---
+title: CI Job Telemetry Reporting
+status: proposed
+creation-date: "2026-01-20"
+authors: [ "@pedropombeiro" ]
+coaches: [ "@fabiopitino" ]
+dris: [ "@rutshah", "@golnazs" ]
+owning-stage: "~devops::verify"
+participating-stages: [ ~"devops::developer experience" ]
+toc_hide: true
+---
+
+{{< engineering/design-document-header >}}
+
+## Summary
+
+This design document proposes implementing a dedicated endpoint for GitLab Runner to report
+CI job telemetry metrics directly to GitLab.
+When operating complex CI/CD pipelines at scale, teams need visibility into system-level metrics such as
+Docker image pull times, Git operation durations, cache hit/miss rates, and artifact upload/download times.
+No robust solution exists today - existing ad-hoc instrumentation runs from jobs, is brittle to maintain,
+and cannot capture operations that happen after the `after_script` block.
+
+The proposed solution introduces a dedicated HTTP endpoint that runners call at job completion
+to report structured telemetry data for **CI Functions** - the discrete operations that make up a CI job.
+CI Functions are the unified abstraction for all timed operations within a job, encompassing:
+
+- Traditional job sections (`prepare`, `script`, `after_script`)
+- Built-in operations (image pull, cache restore, artifact upload)
+- [CI/CD Functions](https://docs.gitlab.com/ci/steps/) as the platform adopts the new declarative model
+
+This telemetry system captures timing and metadata for any CI Function type,
+providing a foundation for comprehensive CI/CD observability regardless of how jobs are defined.
+
+GitLab stores this data and syncs it to ClickHouse through the existing `ClickHouse::CiFinishedBuildsSyncWorker`.
+This enables teams to analyze CI/CD performance trends and identify bottlenecks without manually parsing job logs.
+
+## Motivation
+
+When operating complex CI/CD pipelines at scale, teams need to track not just pipeline and job runtimes,
+but also detailed metrics for the individual **CI Functions** that comprise each job:
+
+- **Prepare functions**: Docker image pull times, executor preparation duration
+- **Git functions**: Clone/fetch times, operation types, and parameters used
+- **Cache functions**: Hit/miss rates, download/upload times
+- **Artifact functions**: Upload/download durations and sizes
+- **Script functions**: User-defined script execution (`script`, `before_script`, `after_script` blocks)
+- **CI/CD Functions**: Individual functions as jobs migrate to the declarative model
+
+These metrics help identify problems early and assess impact without manually diving into separate job logs.
+
+### Customer verbatim
+
+1. "To analyze a specific job, some more detailed information would be required for the job in addition to the pipeline.
+   The following parameters would help here: Duration (split into the sections of the log to identify
+   the possible bottlenecks, and with the custom collapsible sections,
+   it is possible to split the job into separate steps to analyze)" - [Epic #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835#note_1631621923)
+
+1. Users can only see what's happening at the application layer through job logs.
+   To locate root causes, users need to correlate GitLab job-level data with runner and infrastructure-level
+   information at the same moment.
+
+### Goals
+
+- Enable GitLab Runner to report structured telemetry data for each CI Function executed during a job
+- Design a flexible schema that supports both current job stages and the CI/CD Functions model
+- Store telemetry in ClickHouse for efficient querying and trend analysis
+- Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
+- Decrease internal GitLab pipeline failure rate by enabling faster identification of bottlenecks
+
+### Non-Goals
+
+- **User-level telemetry**: Custom metrics from user scripts (test coverage, custom timings) are partially addressed by
+  the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/). The suggested solution
+  can also accommodate capturing test coverage metrics through a compliant CI Function reporting the relevant metadata.
+- **In-product visualization**: Initial delivery focuses on data collection; UI dashboards in GitLab are post-MVC scope
+- **Real-time streaming**: This proposal covers batch reporting at job completion, not live streaming during
+  job execution
+
+## Proposal
+
+Implement a dedicated HTTP endpoint that GitLab Runner calls when a job completes to report telemetry metrics
+using **OpenTelemetry Protocol (OTLP)**. Each CI Function is represented as a span with the job as the parent span.
+
+**Why a dedicated endpoint** (vs. parsing trace logs):
+
+1. **Simplicity**: A dedicated endpoint is straightforward to implement and maintain
+1. **Performance**: Avoids the computational cost of parsing potentially large job logs
+1. **Reliability**: Structured data is less prone to parsing errors than log text
+1. **Flexibility**: Allows the Runner to report metrics not present in logs (for example, internal timing data)
+1. **Standards support**: Enables use of industry-standard protocols (OTLP) that would be impractical to embed in log streams
+
+**Why OTLP** (vs. custom JSON):
+
+1. **Industry standard**: OpenTelemetry is the widely-adopted standard for observability data
+1. **Span hierarchy**: CI Functions naturally map to child spans under a job parent span
+1. **Library support**: GitLab Rails already includes OpenTelemetry gems; Go has mature OTLP support
+1. **Future integration**: Enables potential integration with GitLab Observability (SigNoz) and external platforms
+1. **Semantic conventions**: Rich, standardized attributes for CI/CD telemetry
+
+### High-level architecture
+
+```mermaid
+sequenceDiagram
+    participant Runner as GitLab Runner
+    participant Rails as GitLab Rails
+    participant PG as PostgreSQL
+    participant BuildsSync as CiFinishedBuildsSyncService
+    participant TelemetrySync as CiFinishedBuildsTelemetrySyncService
+    participant CH as ClickHouse
+
+    Runner->>Rails: POST /api/v4/jobs/:id/telemetry
+    Rails->>Rails: Validate tokens & payload
+    Rails->>PG: Store in p_ci_builds_telemetry
+    Rails-->>Runner: 201 Created
+
+    Note over BuildsSync,CH: Async (existing worker)
+    BuildsSync->>PG: Read pending sync events
+    BuildsSync->>CH: Sync to ci_finished_builds
+    BuildsSync->>TelemetrySync: Process telemetry for batch
+    TelemetrySync->>PG: Read from p_ci_builds_telemetry
+    TelemetrySync->>CH: Sync to ci_finished_builds_telemetry
+```
+
+## Design and implementation details
+
+### API endpoint
+
+```plaintext
+POST /api/v4/jobs/:id/telemetry
+Job-Token: <job_token>
+Authorization: Bearer <runner_token>
+Content-Type: application/json
+```
+
+The endpoint accepts OpenTelemetry Protocol (OTLP) encoded spans using JSON encoding.
+The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them.
+
+JSON is preferred over protobuf for this use case because:
+
+- Payload size is small (telemetry for one job)
+- Easier to debug and log
+- Consistent with existing Runner-to-GitLab HTTP/JSON communication
+- Protobuf optimization is unnecessary at this scale
+
+Rails decodes the OTLP payload using the `opentelemetry-sdk` gem, extracts span attributes,
+and transforms them into the PostgreSQL staging format.
+
+**Response codes**:
+
+- `201 Created`: Telemetry accepted and stored
+- `400 Bad Request`: Malformed OTLP payload or schema validation failure
+- `401 Unauthorized`: Invalid or missing job/runner token
+- `403 Forbidden`: Token valid but runner not assigned to this job
+- `404 Not Found`: Job ID does not exist
+- `413 Payload Too Large`: Exceeds 64 KB limit
+- `422 Unprocessable Entity`: Valid OTLP but business rule violation (for example, job already completed)
+
+**Error handling**: Validation failures return structured error responses. The Runner logs errors but does not
+retry or fail the job, as telemetry is non-critical.
+
+#### Request payload
+
+The payload follows the [OTLP specification](https://opentelemetry.io/docs/specs/otlp/). Each CI Function
+is a span with:
+
+- **Span name**: The function name (for example, `pull_image`, `restore_cache`)
+- **Parent span**: The job's trace context (enabling span hierarchy)
+- **Timestamps**: `start_time` and `end_time` as OTLP timestamps
+- **Attributes**: Resource metadata (`ci.function.resource.type`, `ci.function.resource.key`, `ci.function.resource.operation`, `ci.function.resource.hit`)
+  and function-specific attributes
+
+Example OTLP span for a cache restore operation (JSON representation):
+
+```json
+{
+  "name": "restore_cache",
+  "traceId": "5B8EFFF798038103D269B633813FC60C",
+  "spanId": "EEE19B7EC3C1B174",
+  "parentSpanId": "ABC19B7EC3C1B000",
+  "startTimeUnixNano": "1736690408900000000",
+  "endTimeUnixNano": "1736690412100000000",
+  "attributes": [
+    { "key": "ci.function.resource.type", "value": { "stringValue": "cache" } },
+    { "key": "ci.function.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
+    { "key": "ci.function.resource.operation", "value": { "stringValue": "restore" } },
+    { "key": "ci.function.resource.hit", "value": { "stringValue": "true" } }
+  ]
+}
+```
+
+Example spans for a complete job (simplified, showing key attributes):
+
+| Span name | Resource type | Resource key | Operation | Hit |
+|-----------|---------------|--------------|-----------|-----|
+| `pull_image` | `image` | `registry.gitlab.com/.../ci-image:v2.3.1` | `pull` | `false` |
+| `get_sources` | `repository` | `https://gitlab.com/.../project.git` | `fetch` | - |
+| `restore_cache` | `cache` | `ruby-gems-a1b2c3d4e5f6` | `restore` | `true` |
+| `step_script` | - | - | - | - |
+| `upload_artifacts` | `artifact` | `junit-report` | `upload` | - |
+| `upload_artifacts` | `artifact` | `coverage-html` | `upload` | - |
+
+Note: Multiple artifacts result in multiple `upload_artifacts` spans, each with its own timing and resource key.
+
+#### CI Function types
+
+The telemetry system captures timing and metadata for CI Functions. Initially, these map to existing
+Runner job stages, but the schema is designed to accommodate the evolving CI/CD Functions architecture
+and user-defined functions.
+
+| Function | Description | Resource type | Resource operation | Resource key example |
+|----------|-------------|---------------|-------------------|----------------------|
+| `pull_image` | Docker image pull | `image` | `pull` | `registry.gitlab.com/group/project:tag` |
+| `prepare_executor` | Executor preparation | - | - | - |
+| `prepare_script` | Script preparation | - | - | - |
+| `get_sources` | Source repository retrieval | `repository` | `fetch`, `clone`, or `none` | `https://gitlab.com/group/project.git` |
+| `restore_cache` | Cache download | `cache` | `restore` | `ruby-gems-a1b2c3d4` |
+| `download_artifacts` | Artifact download | `artifact` | `download` | `rspec-junit-report` |
+| `step_script` | Main script execution | - | - | - |
+| `after_script` | After script execution | - | - | - |
+| `archive_cache` | Cache upload | `cache` | `archive` | `ruby-gems-a1b2c3d4` |
+| `upload_artifacts` | Artifact upload | `artifact` | `upload` | `rspec-junit-report` |
+
+As CI/CD Functions adoption grows, additional types will be added (for example, `step_run`, `step_action`)
+with their corresponding attributes.
+
+#### Resource abstraction
+
+Many CI Functions interact with external resources (caches, artifacts, images, repositories). To enable efficient
+aggregation queries across function types without parsing JSON, we extract common resource patterns into dedicated columns:
+
+| Column | Type | Description |
+|--------|------|-------------|
+| `resource_type` | `LowCardinality(String)` | Category: `cache`, `artifact`, `image`, `repository` |
+| `resource_key` | `String` | Identifier: cache key, artifact name, image URI, repo URL |
+| `resource_operation` | `LowCardinality(String)` | Action: `pull`, `fetch`, `clone`, `none`, `restore`, `archive`, `upload`, `download` |
+| `resource_hit` | `LowCardinality(String)` | Whether resource was found/cached (`'true'`), missing/pulled (`'false'`), or N/A (`''`) |
+
+This enables queries like:
+
+- "Average cache hit ratio across all projects" - filter by `resource_type = 'cache'`, aggregate `resource_hit`
+- "Most frequently accessed artifacts" - filter by `resource_type = 'artifact'`, group by `resource_key`
+- "Image pull frequency by registry" - filter by `resource_type = 'image'`, extract registry from `resource_key`
+
+Functions without resources (for example, `prepare_executor`, `step_script`) leave these columns empty.
+
+**Multiple resources**: When a function operates on multiple resources (for example, uploading several artifacts),
+the Runner reports each as a separate function entry with its own timing. This enables per-resource performance analysis
+and keeps the schema simple (one row = one resource operation).
+
+### Database schema
+
+#### PostgreSQL (staging table)
+
+The telemetry staging table uses a sliding list partitioning strategy (similar to `Ci::FinishedBuildChSyncEvent`)
+to automatically drop old partitions. Partitions are dropped once fully processed or after 7 days, whichever comes first.
+Sync status is tracked through the existing `p_ci_finished_build_ch_sync_events.processed`
+column - the worker joins `p_ci_builds` with `p_ci_builds_telemetry` when processing sync events.
+
+```ruby
+# db/migrate/XXXXXX_create_ci_builds_telemetry.rb
+class CreateCiBuildsTelemetry < Gitlab::Database::Migration[2.2]
+  def change
+    create_table :p_ci_builds_telemetry, primary_key: [:build_id, :partition],
+                 options: 'PARTITION BY LIST (partition)' do |t|
+      t.bigint :build_id, null: false
+      t.bigint :partition, null: false
+      t.jsonb :functions, null: false, default: []
+      t.datetime_with_timezone :created_at, null: false
+    end
+  end
+end
+```
+
+#### ClickHouse schema
+
+```sql
+CREATE TABLE ci_finished_builds_telemetry
+(
+    build_id UInt64 DEFAULT 0,
+    project_id UInt64 DEFAULT 0,
+    function_name LowCardinality(String) DEFAULT '',
+    start_time DateTime64(6, 'UTC') DEFAULT 0,
+    finish_time DateTime64(6, 'UTC') DEFAULT 0,
+    duration_ms UInt32 DEFAULT 0,
+    resource_type LowCardinality(String) DEFAULT '',
+    resource_operation LowCardinality(String) DEFAULT '',
+    resource_key String DEFAULT '',
+    resource_hit LowCardinality(String) DEFAULT '',
+    metadata String DEFAULT '',
+    created_at DateTime64(6, 'UTC') DEFAULT now(),
+    version DateTime64(6, 'UTC') DEFAULT now(),
+    deleted Bool DEFAULT false
+)
+ENGINE = ReplacingMergeTree(version, deleted)
+PARTITION BY toYYYYMM(created_at)
+ORDER BY (project_id, build_id, function_name, start_time)
+TTL created_at + INTERVAL 180 DAY;
+```
+
+Notes:
+
+- `resource_type`, `resource_key`, `resource_operation`, and `resource_hit` enable efficient aggregation queries (for example, cache hit ratios) without JSON extraction. See [Resource abstraction](#resource-abstraction).
+- `metadata` is stored as `String` rather than ClickHouse's native `JSON` type. While the `JSON` type (stable since ClickHouse 24.1)
+  offers direct path access, GitLab still supports ClickHouse 23.x and existing tables use `String` for JSON data.
+  We follow this convention for consistency. The `resource_*` columns handle the most common query patterns;
+  `metadata` is for less-frequently-queried fields.
+- `project_id` is first in ORDER BY to optimize queries filtering by project.
+- `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
+- 180-day TTL matches existing time spans available in the GitLab dashboards.
+
+#### ClickHouse sync service
+
+A new `ClickHouse::DataIngestion::CiFinishedBuildTelemetrySyncService` handles telemetry ingestion, called by
+the existing `CiFinishedBuildsSyncService` for better separation of concerns:
+
+1. **Called by parent service**: `CiFinishedBuildsSyncService` calls `CiFinishedBuildTelemetrySyncService` for each
+   batch of builds, ensuring both services process the same events in lockstep.
+
+2. **Join with telemetry table**: The service joins with `p_ci_builds_telemetry` on `build_id` to fetch telemetry
+   data for the batch of completed builds.
+
+3. **Feature flag**: Check `Feature.enabled?(:ci_job_telemetry_clickhouse_sync)` at the instance level before processing.
+   Per-project flags are avoided because batches contain builds from multiple projects, making per-project checks
+   inefficient. Instance-level rollout is acceptable since telemetry ingestion is low-risk (doesn't affect job execution).
+
+4. **Denormalize functions**: Expand the `functions` JSONB array from `p_ci_builds_telemetry` into individual
+   rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per CI Function). For each function object:
+   - `function_name` ← span name
+   - `start_time`, `finish_time` ← span timestamps
+   - `duration_ms` ← computed from timestamps
+   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` attributes
+   - `metadata` ← span attributes serialized as JSON string
+
+5. **Enrich with build context**: Each telemetry row is enriched with `project_id` from `p_ci_builds`, as the staging
+   table only stores `build_id` to avoid duplication.
+
+6. **CSV generation**: Telemetry rows are written to CSV and inserted into the `ci_finished_builds_telemetry` ClickHouse table,
+   using the same insertion mechanism as `CiFinishedBuildsSyncService` with proper escaping for the `metadata` JSON string.
+
+### GitLab Runner changes
+
+The Runner collects timing data for each CI Function during execution.
+It calls the telemetry endpoint after the job completes (including after `after_script` and artifact upload).
+Key implementation points:
+
+1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to collect structured function data
+1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
+1. **Graceful degradation**: If the endpoint call fails, log the error but do not fail the job
+1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting the telemetry call.
+1. **CI/CD Functions support**: As the Runner adopts CI/CD Functions, each function becomes a telemetry entry
+
+### Rate limiting and security
+
+- Endpoint authenticated by both job token and runner token (dual authentication)
+  - Job token validates the job exists and is in a valid state
+  - Runner token validates the runner is authorized and is the one executing the job
+- Rate limited per job (one request per job completion, containing all CI Function spans)
+- Payload size limited to 64 KB (sufficient for ~200 functions with metadata, balancing memory usage and functionality)
+
+## Threat Model
+
+This section analyzes security considerations for the telemetry endpoint.
+
+### Assets
+
+| Asset | Description | Sensitivity |
+|-------|-------------|-------------|
+| Telemetry data | Timing and metadata for CI Functions | Low - operational metrics, no secrets |
+| Job tokens | Authentication tokens for Runner-to-GitLab communication | High - grants job-scoped API access |
+| ClickHouse data | Aggregated telemetry across projects | Medium - could reveal usage patterns |
+
+### Threat actors
+
+| Actor | Capability | Motivation |
+|-------|------------|------------|
+| Malicious Runner operator | Controls Runner infrastructure | Data exfiltration, resource abuse |
+| Compromised job | Code execution within job container | Lateral movement, data injection |
+| External attacker | Network access to GitLab API | DoS, data manipulation |
+
+### Threats and mitigations
+
+#### T1: Unauthorized telemetry submission
+
+**Threat**: Attacker submits fake telemetry data for jobs they don't control.
+
+**Mitigations**:
+
+- Dual authentication required: both job token and runner token
+- Job token validated against the specific job ID in the URL
+- Runner token validated against the runner assigned to the job (`Ci::Build#runner_id`)
+
+#### T2: Telemetry data injection
+
+**Threat**: Malicious metadata values used to attack downstream systems (ClickHouse, Grafana).
+
+**Mitigations**:
+
+- Strict schema validation on all input fields
+- Allowlist of permitted function names (defined by instance/group admin)
+- Metadata field validation (type checking, length limits)
+- ClickHouse insertion through CSV files with proper escaping
+
+#### T3: Denial of service through large payloads
+
+**Threat**: Attacker sends oversized payloads to exhaust resources.
+
+**Mitigations**:
+
+- Payload size limit: 64 KB
+- Maximum number of functions per request: 100
+- Rate limiting: one telemetry request per job (containing all spans)
+
+#### T4: Information disclosure through metadata
+
+**Threat**: Sensitive information leaked through metadata fields (for example, image names containing tokens).
+
+**Mitigations**:
+
+- Metadata fields are predefined with known semantics (for example, only textual field allowed is `resource_key`)
+- Maximum number of metadata fields available for storage per CI Function: 10
+- Documentation warns against embedding secrets in CI/CD Function metadata
+- Future: Consider some form of introspection on CI Functions so that administrators can review
+  generated telemetry metadata.
+- Future: Consider scrubbing patterns that look like tokens/credentials
+
+#### T5: Timing-based information disclosure
+
+**Threat**: Telemetry timing data reveals information about job internals to unauthorized users.
+
+**Mitigations**:
+
+- Telemetry data inherits project visibility permissions
+- ClickHouse queries filtered by project access
+- No cross-project aggregation without explicit permission
+
+### Security controls summary
+
+| Control | Implementation |
+|---------|----------------|
+| Authentication | CI job and runner token |
+| Authorization | Runner-to-job assignment verification |
+| Input validation | JSON schema validation, allowlists |
+| Rate limiting | Per-job submission limit |
+| Size limiting | 64 KB payload, 100 functions max |
+| Data isolation | Project-scoped queries in ClickHouse |
+
+## Relationship to GitLab Observability
+
+[GitLab Observability](https://docs.gitlab.com/operations/observability/) is building a comprehensive observability platform
+for monitoring applications and infrastructure. This CI job telemetry work is **complementary**, not competing:
+
+### How they relate
+
+| Aspect | GitLab Observability | CI Job Telemetry |
+|--------|---------------------|------------------|
+| **Focus** | Application and infrastructure monitoring | CI/CD pipeline performance |
+| **Data source** | User applications, deployed services | GitLab Runner internals |
+| **Instrumentation** | User-configured (OpenTelemetry SDKs, agents) | Automatic (Runner reports without user action) |
+| **Scope** | Production runtime behavior | Build-time operations |
+
+### Complementary value
+
+This work **enables** GitLab Observability to gain deeper CI/CD insights by:
+
+1. **Providing Runner-level data**: Telemetry from inside the Runner (image pulls, cache operations, Git fetches) is not accessible to user-space instrumentation
+2. **Automatic collection**: No user configuration required - data flows automatically once the feature is enabled
+3. **Correlation potential**: Future integration could correlate CI job telemetry with deployment traces
+
+### Architecture differences
+
+GitLab Observability embeds [SigNoz](https://signoz.io/) in an iframe, with SigNoz managing its own ClickHouse instance
+for trace and metrics storage. This proposal uses GitLab's existing ClickHouse infrastructure (through `CiFinishedBuildsSyncWorker`),
+keeping CI telemetry data within GitLab's direct control and existing data pipelines.
+
+### Managing overlap risk
+
+As both initiatives evolve, there is potential for duplicate work streams, particularly around visualization
+(both may build dashboards for CI/CD metrics).
+
+By adopting OTLP as our telemetry format, we significantly reduce format alignment risk - both this proposal
+and GitLab Observability (through SigNoz) use OpenTelemetry.
+
+To mitigate remaining risks:
+
+1. **Regular sync**: Maintain communication between Verify and Observability teams
+2. **Data bridging**: Evaluate whether CI telemetry could be exported to SigNoz for unified observability views
+   (OTLP format makes this straightforward)
+
+Regardless of these considerations, Runner job telemetry addresses an immediate need that cannot wait for
+broader Observability platform alignment - teams need CI/CD performance data today.
+
+## Alternative Solutions
+
+### Alternative 1: Parse telemetry from trace logs
+
+**Approach**: Parse structured telemetry data embedded in job trace logs.
+
+**Pros**:
+
+- No new endpoint needed
+- Runner changes minimal (mostly log formatting)
+
+**Cons**:
+
+- Requires parsing potentially large log files
+- Higher computational cost on GitLab side
+- More brittle (log format changes could break parsing)
+- Cannot capture data for operations after trace is closed
+
+**Decision**: Rejected in favor of dedicated endpoint for simplicity and reliability.
+
+### Alternative 2: Custom JSON format
+
+**Approach**: Use a custom JSON schema instead of OTLP for telemetry data.
+
+**Pros**:
+
+- Simpler to implement initially
+- Easier to debug (plain JSON)
+- No dependency on OpenTelemetry libraries
+
+**Cons**:
+
+- Custom schema requires manual versioning and evolution
+- No span hierarchy (flat list of functions)
+- Requires conversion layer if we later want to integrate with observability platforms
+- Misses opportunity to align with industry standards
+
+**Decision**: Rejected. While simpler initially, the lack of span hierarchy and future integration
+capabilities make this less attractive than OTLP, especially given that OpenTelemetry libraries
+are already available in both Rails and Go.
+
+<details>
+<summary>Example custom JSON payload (for reference)</summary>
+
+```json
+{
+  "schema_version": "1.0",
+  "reported_at": "2025-01-12T14:32:45.123Z",
+  "functions": [
+    {
+      "name": "pull_image",
+      "start_time": "2025-01-12T14:29:58.150Z",
+      "finish_time": "2025-01-12T14:30:00.000Z",
+      "metadata": {
+        "resource_type": "image",
+        "resource_key": "registry.gitlab.com/mygroup/myproject/ci-image:v2.3.1",
+        "resource_operation": "pull",
+        "resource_hit": false
+      }
+    },
+    {
+      "name": "get_sources",
+      "start_time": "2025-01-12T14:30:02.400Z",
+      "finish_time": "2025-01-12T14:30:08.900Z",
+      "metadata": {
+        "resource_type": "repository",
+        "resource_key": "https://gitlab.com/mygroup/myproject.git",
+        "resource_operation": "fetch",
+        "git_depth": 50,
+        "git_filter": "blob:none"
+      }
+    },
+    {
+      "name": "restore_cache",
+      "start_time": "2025-01-12T14:30:08.900Z",
+      "finish_time": "2025-01-12T14:30:12.100Z",
+      "metadata": {
+        "resource_type": "cache",
+        "resource_key": "ruby-gems-a1b2c3d4e5f6",
+        "resource_operation": "restore",
+        "resource_hit": true
+      }
+    },
+    {
+      "name": "step_script",
+      "start_time": "2025-01-12T14:30:14.600Z",
+      "finish_time": "2025-01-12T14:32:30.000Z"
+    },
+    {
+      "name": "upload_artifacts",
+      "start_time": "2025-01-12T14:32:35.500Z",
+      "finish_time": "2025-01-12T14:32:45.000Z",
+      "metadata": {
+        "resource_type": "artifact",
+        "resource_key": "rspec-junit-report",
+        "resource_operation": "upload",
+        "artifact_type": "junit"
+      }
+    }
+  ]
+}
+```
+
+</details>
+
+### Alternative 3: gRPC endpoint
+
+**Approach**: Use gRPC instead of HTTP/JSON for the telemetry endpoint.
+
+**Pros**:
+
+- More efficient serialization
+- Better for future streaming use cases
+- Type safety through protobuf
+
+**Cons**:
+
+- More complex to debug
+- HTTP/JSON sufficient for current batch reporting needs
+
+**Decision**: Deferred. HTTP/JSON is simpler for MVC; gRPC can be considered if we add real-time log streaming later.
+
+## Open Questions
+
+The following questions (non-exhaustive) need team discussion before finalizing the design:
+
+1. **CI Function limit per job**: Is there an existing limit on the number of CI Functions that can be executed as
+   part of a job? If not, should we introduce one?
+
+1. **Clock synchronization**: CI Functions can be delegated to step runners executing on different hosts with
+   potentially different system clocks.
+   This affects absolute timestamps (start/finish times), so we should define a way to synchronize the clocks -
+   for example clock skew estimation at request time (simplest),
+   or [Hybrid Logical Clocks](https://sergeiturukin.com/2017/06/26/hybrid-logical-clocks.html) (more robust).
+
+1. **Trace context storage**: The Runner generates a trace ID per job and creates a root span for the job,
+   with CI Function spans as children. Should the trace ID be stored in ClickHouse to enable future
+   correlation with external tracing systems?
+
+1. **Runner implementation approach**: How should telemetry collection integrate with existing Runner code?
+   The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
+   - Extend existing section tracking vs. separate telemetry collection
+   - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
+   - Memory management for span accumulation during long-running jobs
+
+## References
+
+- Epic: [Build scalable CI job telemetry reporting](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
+- Related: [Pipeline Insights epic #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835)
+- Existing worker: `ClickHouse::CiFinishedBuildsSyncWorker`
