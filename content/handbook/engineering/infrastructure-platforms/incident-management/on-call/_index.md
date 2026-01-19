@@ -140,8 +140,8 @@ Define the escalation procedures for when an on-call team member doesn't respond
 Options include:
 
 1. Setting the page to round-robin all team members after 15 minutes
-2. Creating an escalation schedule of a smaller group
-3. Creating a shared escalation schedule consisting of rotation leaders
+2. Escalating to the IMOC rotation if nobody responds
+3. Creating a custom escalation schedule if it is a special case that IMOC can't handle
 
 Escalations are rare, but it's still important to have a plan to respond to requests for help.
 
