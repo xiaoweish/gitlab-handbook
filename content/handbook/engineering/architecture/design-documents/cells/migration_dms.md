@@ -19,16 +19,16 @@ This document serves as the foundational reference for Cohort 1 organization dat
 ## Goals
 
 - Migrate ~600GB PostgreSQL database from GCP patroni cluster archived replica to AWS protocell RDS PostgreSQL
-- Leverage existing cross-cloud VPN infrastructure (GCP HA VPN ↔ AWS Transit Gateway)
+- Leverage existing cross-cloud VPN infrastructure (GCP HA VPN <> AWS Transit Gateway)
 - Achieve consistent migration throughput of ~5MB/s during full load
-- Provide a repeatable migration pattern for future cohort migrations
+- Provide a repeatable migration pattern for future cohort migrations(we are also evaluating [Siphon](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/siphon/_index.md) for other Cohort migrations as we write).
 - Ensure data integrity with pre and post-migration validation
 
 ### Scope
 
 This document covers:
 
-- Cross-cloud network architecture overview (GCP HA VPN ↔ AWS Transit Gateway)
+- Cross-cloud network architecture overview (GCP HA VPN <> AWS Transit Gateway)
 - AWS DMS configuration for full-load migration
 - Source (GCP archived replica) and target (AWS Aurora) database preparation
 - Migration monitoring, validation, and completion criteria
