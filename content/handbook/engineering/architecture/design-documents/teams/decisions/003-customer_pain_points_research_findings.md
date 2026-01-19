@@ -1,12 +1,10 @@
 ---
 owning-stage: "~devops::tenant_scale"
-title: 'Teams ADR-003: Customer Pain Points and Research Findings'
+title: 'ADR-003: Customer Pain Points and Research Findings'
 status: accepted
 creation-date: "2026-01-19"
 authors: [ "@lohrc" ]
 ---
-
-# ADR-003: Customer Pain Points and Research Findings
 
 ## Context
 

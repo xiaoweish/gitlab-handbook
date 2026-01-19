@@ -1,12 +1,10 @@
 ---
 owning-stage: "~devops::tenant_scale"
-title: 'Teams ADR-004: Hybrid vs Restructuring Approach'
+title: 'ADR-004: Hybrid vs Restructuring Approach'
 status: accepted
 creation-date: "2026-01-19"
 authors: [ "@lohrc" ]
 ---
-
-# ADR-004: Hybrid vs Restructuring Approach
 
 ## Context
 
@@ -102,6 +100,7 @@ The hybrid approach establishes clear separation of concerns:
 **Groups**: Continue hierarchical namespace inheritance for settings and project organization.
 
 **Teams**: Introduce controlled inheritance with explicit options:
+
 - "This level only"
 - "This level and below"
 - "This level and immediate children"
@@ -113,6 +112,7 @@ The hybrid approach establishes clear separation of concerns:
 ### Coexistence Period (2-3 years)
 
 Both group-based and team-based user management will be supported:
+
 - No customer is forced to migrate
 - New Organizations can start with Teams-first approach
 - Existing customers can adopt incrementally

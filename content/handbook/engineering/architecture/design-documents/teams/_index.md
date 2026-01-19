@@ -33,6 +33,7 @@ In GitLab, groups serve dual purposes that create inherent tension:
 While the upcoming Organizations feature will provide customer isolation and address some enterprise-scale challenges, it does not resolve the fundamental dual-purpose nature of groups within each Organization. Organizations will contain groups, but those groups will still face the same access management and organizational modeling challenges that exist today.
 
 This dual nature creates several critical problems identified through customer research and competitive analysis. For detailed analysis of these problems, see:
+
 - [ADR-001: Permission Model Complexity Analysis](./decisions/001-permission_model_complexity_analysis.md)
 - [ADR-002: System Limits and Scale Thresholds](./decisions/002-system_limits_and_scale_thresholds.md)
 - [ADR-003: Customer Pain Points and Research Findings](./decisions/003-customer_pain_points_research_findings.md)

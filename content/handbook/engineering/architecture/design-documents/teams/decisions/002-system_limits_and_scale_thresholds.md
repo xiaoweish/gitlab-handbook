@@ -1,12 +1,10 @@
 ---
 owning-stage: "~devops::tenant_scale"
-title: 'Teams ADR-002: System Limits and Scale Thresholds'
+title: 'ADR-002: System Limits and Scale Thresholds'
 status: accepted
 creation-date: "2026-01-19"
 authors: [ "@lohrc" ]
 ---
-
-# ADR-002: System Limits and Scale Thresholds
 
 ## Context
 
@@ -38,6 +36,7 @@ Enterprise customers encounter performance degradation at specific scale thresho
 ### Error Messages at Scale
 
 Users report these specific errors when hitting thresholds:
+
 - "429 Too Many Requests" - rate limit exceeded
 - "Error: User already has more than 'max_user_connections' active connections" - large group membership operations
 - "500 Internal Server Error" - operations timing out with large groups
@@ -64,17 +63,20 @@ Research across major DevOps and identity platforms reveals consistent patterns:
 ### Platform-Specific Limits
 
 **Identity Providers:**
+
 - SAML tokens: 150 groups before overage claim
 - JWT/OIDC tokens: 200 groups before overage claim
 - Kerberos PAC: ~1,015 SIDs before login fails
 
 **DevOps Platforms:**
+
 - Teams per organization: 1,500-5,000 typical limits
 - Area path depth: 14 levels maximum (5-10 recommended)
 - Projects per organization: 1,000 (performance degrades at 300)
 - Repository size: 4-250 GB depending on platform
 
 **Cloud Infrastructure:**
+
 - OU nesting depth: 5 levels (AWS)
 - Folder nesting: 10 levels (GCP)
 - Principals per policy: 250-1,500
@@ -96,12 +98,14 @@ Based on this analysis, the Teams architecture should:
 ## Consequences
 
 ### Positive
+
 - Teams architecture designed within proven performance boundaries
 - Clear guidance for customers on recommended limits
 - Proactive dashboard warnings prevent hitting hard limits
 - Migration path to GitLab Dedicated for customers needing higher limits
 
 ### Negative
+
 - Customers with needs beyond recommended limits require workarounds
 - Some enterprise patterns may need restructuring
 

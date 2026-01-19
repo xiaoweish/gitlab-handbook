@@ -1,12 +1,10 @@
 ---
 owning-stage: "~devops::tenant_scale"
-title: 'Teams ADR-001: Permission Model Complexity Analysis'
+title: 'ADR-001: Permission Model Complexity Analysis'
 status: accepted
 creation-date: "2026-01-19"
 authors: [ "@lohrc" ]
 ---
-
-# ADR-001: Permission Model Complexity Analysis
 
 ## Context
 

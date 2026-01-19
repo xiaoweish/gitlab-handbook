@@ -1,12 +1,10 @@
 ---
 owning-stage: "~devops::tenant_scale"
-title: 'Teams ADR-005: Permission Model Simplification'
+title: 'ADR-005: Permission Model Simplification'
 status: accepted
 creation-date: "2026-01-19"
 authors: [ "@lohrc" ]
 ---
-
-# ADR-005: Permission Model Simplification
 
 ## Context
 
@@ -53,6 +51,7 @@ Users and administrators employ problematic workarounds:
 | Owner | Owner | No change |
 
 **Rationale for consolidation:**
+
 - Guest and Reporter have overlapping read permissions with minor differences
 - Planner's unique permissions do not fit the hierarchical model
 - 4 roles provide clearer mental model while covering all use cases
@@ -233,16 +232,19 @@ end
 ## Rollback Plan
 
 1. **Feature flags for each change:**
+
    - `:planner_modifier` - Controls Planner conversion
    - `:permission_modifiers` - Controls entire modifier system
    - `:simplified_roles` - Controls 6 to 4 role consolidation
 
 2. **Dual-write period:**
+
    - Write to both old and new permission systems
    - Compare results in background jobs
    - Alert on mismatches before switching reads
 
 3. **Gradual rollout:**
+
    - Start with internal dogfooding
    - Then beta customers not using Planner
    - Then customers using Planner
