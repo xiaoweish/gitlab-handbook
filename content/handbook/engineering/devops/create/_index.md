@@ -11,11 +11,11 @@ description: >-
 
 | Team | Engineering Managers |
 | ---- | -------------------- |
-| [Create Stage](/handbook/engineering/devops/create/) | [Darva Satcher](/handbook/company/team/#dsatcher) (Director, Engineering) |
+| [Create Stage](/handbook/engineering/devops/create/) | [André Luís](/handbook/company/team/#andr3) (Frontend) |
 | [Create:Code Review](/handbook/engineering/devops/create/code-review/) | [François Rosé](/handbook/company/team/#francoisrose) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
-| [Create:Import](/handbook/engineering/devops/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) |
-| [Create:Remote Development](/handbook/engineering/devops/create/remote-development/) | [Adebayo Adesanya](/handbook/company/team/#adebayo_a) (Fullstack) |
 | [Create:Source Code](/handbook/engineering/devops/create/source-code/) | [Andre Richards](/handbook/company/team/#andrevr) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
+| [Create:Import](/handbook/engineering/devops/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) — Reports to John Hope |
+| [Create:Remote Development](/handbook/engineering/devops/create/remote-development/) | — |
 
 ## Mission
 
