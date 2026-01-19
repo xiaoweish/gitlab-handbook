@@ -46,7 +46,6 @@ The Secure Design and Development Team's accountability is feature focused, asse
 
 #### Security Response
 
-The [Product Security Incident Response Team's](../psirt/) accountability is to triage and technically assesses critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues.  PSIRT has several partners across the company including:
 
 - [Security Operations](/handbook/security/security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
 - [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
