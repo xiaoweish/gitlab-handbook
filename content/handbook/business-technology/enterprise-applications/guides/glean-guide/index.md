@@ -80,7 +80,7 @@ For detailed walkthroughs of Glean's core features:
 - Check Glean's [Assistant (Chat) Video Overview](https://www.loom.com/share/c6ff87293baf4ba5b1a35f10db691cbc?sid=e50a46cb-2723-4f64-851c-05570983b145) for how to use chat functionality
 {{% /alert %}}
 
-### Good practices
+## Good practices
 
 - Start with a short, specific query (include product, customer, or system names).
 - Use filters (source, type, owner, etc.) to narrow results where needed.
@@ -93,6 +93,29 @@ For detailed walkthroughs of Glean's core features:
 
 Check [Glean's Own Chat Prompting Guide](https://docs.google.com/document/d/1YGd8k-8DLS2oaUF6TgdxnVpBXIywUJsEwRUwGe2kpyE/edit?tab=t.0) (created by Glean) for example questions and use cases.
 {{% /alert %}}
+
+### Using Fast Mode vs Thinking Mode
+
+Glean Chat offers two modes for different needs:
+
+**Fast Mode (Default - Use This Most of the Time):**
+
+- Best for: Quick lookups, simple questions, finding documents, summarizing short content
+- Speed: Instant responses (2-5 seconds)
+- When to use: Most of your daily searches and questions
+- Examples: "Find the expense policy", "Who handles IT support?", "Summarize this doc"
+
+**Thinking Mode (Use Sparingly for Complex Tasks):**
+
+- Best for: Complex analysis, multi-step reasoning, detailed planning
+- Speed: Slower responses (10-30 seconds)
+- When to use: Only when Fast mode doesn't give you the depth you need
+- Examples: Complex data analysis, strategic planning, intricate problem-solving
+- Cost: Uses significantly more computing resources
+
+{{% panel header="**Best Practices**" header-bg="success" %}}
+Start with Fast mode. Only switch to Thinking mode if you need deeper analysis or if Fast mode's answer isn't sufficient.
+{{% /panel %}}
 
 ## Ownership
 
@@ -132,24 +155,37 @@ If you need Glean to index a new system (or make a major change to an existing c
 
 The owning teams will triage, prioritize, and respond via the HelpLab ticket.
 
+### Share Your Best Practices
+
+Found a great way to use Glean? Help other team member by sharing your use case!
+
+**How to share:**
+
+1. In #glean-community, click the ⚡ lightning bolt icon
+2. Select "Glean - Share Glean Use Case"
+3. Fill out the quick form (2-3 minutes)
+4. Submit!
+
+Your examples may help others discover new ways to use Glean.
+
 ## Frequently Asked Questions (FAQ)
 
-### Can people see what I'm searching?
+**Can people see what I'm searching**
 
 - No, your search history is private.
 
-### Will my private data or documents be searchable by others?
+**Will my private data or documents be searchable by others?**
 
 - No, your private information remains private. Glean mirrors the permissions in our connected applications. For example, some Slack channels are private; only members of a private channel will see conversations shared in that channel.
 
-### Can I verify where Glean is getting its answers?
+**Can I verify where Glean is getting its answers?**
 
 - Yes! Glean's answers reference the source materials within our content so you can always check that it is referencing the latest and greatest.
 
-### My colleague and I asked Glean the same question, but we got different answers: why?
+**My colleague and I asked Glean the same question, but we got different answers: why?**
 
 - Glean searches and generates a response based on the specific documents and resources that each person can access, what that person interacts with the most, and more, so answers can vary because the user's context can vary.
 
-### I noticed that Glean has some results from my browser history. How did it get that?
+**I noticed that Glean has some results from my browser history. How did it get that?**
 
 - When you install the browser extension, Glean will use your history to make it easy to navigate to recent documents in enterprise apps that do not have full support, no-code apps and general collaboration. This is based on your browser history and this data is personal to you so it is not stored anywhere else.
