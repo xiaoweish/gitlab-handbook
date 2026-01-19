@@ -77,6 +77,39 @@ Always be cautious of changes. Many of these can have significant downstream imp
       - Friday: 0000-2400
       - Saturday: 0000-2400
     - Holidays: none
+  - AMER
+    - Timezone: Pacific Time (US & Canada)
+    - Weekly schedule:
+      - Sunday: Closed
+      - Monday: 0500-1700
+      - Tuesday: 0500-1700
+      - Wednesday: 0500-1700
+      - Thursday: 0500-1700
+      - Friday: 0500-1700
+      - Saturday: Closed
+    - Holidays: none
+  - APAC
+    - Timezone: Brisbane
+    - Weekly schedule:
+      - Sunday: Closed
+      - Monday: 0900-2100
+      - Tuesday: 0900-2100
+      - Wednesday: 0900-2100
+      - Thursday: 0900-2100
+      - Friday: 0900-2100
+      - Saturday: Closed
+    - Holidays: none
+  - EMEA
+    - Timezone: Amsterdam
+    - Weekly schedule:
+      - Sunday: Closed
+      - Monday: 0800-1800
+      - Tuesday: 0800-1800
+      - Wednesday: 0800-1800
+      - Thursday: 0800-1800
+      - Friday: 0800-1800
+      - Saturday: Closed
+    - Holidays: none
 - Zendesk US Government
   - Standard Business Hours
     - Timezone: Pacific Time (US & Canada)
