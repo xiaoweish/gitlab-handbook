@@ -64,6 +64,7 @@ expose said platform-level functionality to all engineers within the company.
 - To reduce the scattered, fragmented logic of interacting with these core platform functions.
 - To enable platform teams to iterate quicker, and roll out sweeping changes across the entirety of our system.
 - To reduce the impact of incidents and improve upon how engineers investigate issues in production.
+- To improve the developer experience of engineers looking to utilise these core platform functions.
 
 ## What is LabKit?
 
