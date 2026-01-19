@@ -194,12 +194,16 @@ PLease take note of the following naming convention. Your sequences should be ea
 
 ### Sales Dev Sequence Creation Process
 
+We have a full walkthrough of our content creation process documented [here](https://docs.google.com/presentation/d/10yjiB3ssguRBs3HYMy4aH1ynobKsvCyURxZuZBslvE4/edit?slide=id.g2b53836144e_5_0#slide=id.g2b53836144e_5_0) and some testing questions [here](https://docs.google.com/document/d/1OfwIARns091Vw_bIY2nsIrkBhWeOjL8-fEWKnzRaJF0/edit?tab=t.0).
+
+Quick process outline: 
+
 - Request – XDR Managers submit a new sequence request issue on behalf of their XDRs when messaging gaps can’t be filled with a simple A/B test.
 - Manager Review – The XDR Manager checks the sequence setup (naming, tags, settings, tracking, applicability) and approves it.
 - Director Approval & Activation – The Director double-checks, launches the sequence, and sets a 60-day review date.
 - Performance Review – After 60 days, the Director , Ops, and/or the Manager review results to decide whether to keep, expand, or retire the sequence.
 
-Full Process Details → [BDR Sequence Creation Request Issue Template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/BDR_Sequence_Creation_Request.md?ref_type=heads)
+Please start the process by creating a [BDR Sequence Creation Request Issue using this template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/BDR_Sequence_Creation_Request.md?ref_type=heads) 
 
 ## Signature
 
