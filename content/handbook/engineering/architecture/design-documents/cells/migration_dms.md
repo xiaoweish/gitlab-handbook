@@ -215,57 +215,11 @@ We verify that all four VPN tunnels are in the UP state. We check that BGP route
 
 ## DMS Pre-Migration Assessment
 
-Before we commit to running the full migration, we need to conduct a thorough assessment to identify potential issues and validate our assumptions. This assessment phase is critical for de-risking the migration and ensuring we have a smooth execution.
-
-### Database Analysis
-
-We start by analyzing the source database structure and content to understand what we're working with. We need to get the total size of the database and understand how it's distributed across tables. Some tables might be very large and could become bottlenecks, while others might be small and quick to migrate. We identify tables with large objects (LOBs) like text fields or binary data, as these require special handling in DMS and can impact throughput.
-
-We also check for tables without a primary key, as DMS prefers tables to have a primary key for efficient migration. If we find such tables, we need to plan how to handle them. We identify any foreign key relationships and understand the dependency order, in case we need to migrate tables in a specific sequence or disable constraints during migration.
-
-### Network Assessment
-
-We validate that the VPN infrastructure is ready for the migration workload by running several tests. We test the bandwidth between GCP and AWS using iperf3 or similar tools to confirm we can achieve the 5 Gbps target. If we can't hit this target, we need to investigate why and potentially upgrade the VPN or adjust our migration strategy.
-
-We also check for any network bottlenecks on the GCP side (like the Patroni replica's network interface) and on the AWS side (like the RDS instance's network interface). We verify that the DMS instance itself has sufficient network bandwidth and isn't constrained by its instance type. If we find any bottlenecks, we plan to upgrade resources or adjust the migration strategy.
-
-### DMS Configuration Validation
-
-We create a test DMS task that migrates a small subset of data (maybe one or two tables) to validate our configuration before committing to the full migration. This test run helps us identify any issues with the DMS task settings, connection problems, or data type incompatibilities early on.
-
-We check that the DMS instance can successfully connect to both source and target databases. We verify that data is being transferred at the expected throughput rate. We validate that the data arriving at the target matches the source by comparing row counts and running checksums on a sample of rows.
-
-We test the DMS task with different parallelism settings (number of tables loaded in parallel) to find the optimal configuration that maximizes throughput without overwhelming either the source or target database.
-
-### Source Database Preparation
-
-We verify that the archived replica is in good health and has sufficient resources (CPU, memory, disk I/O) to handle the read workload from DMS. If the replica is underpowered, it could become a bottleneck and slow down the entire migration.
-
-We verify that the DMS migration user exists and has the correct permissions. We check for any locks or long-running transactions that might block the migration. If there are long-running transactions, we need to wait for them to complete or plan to kill them before starting the migration.
-
-We should ideally also verify there are no maintenance operations (like VACUUM or ANALYZE) scheduled during the migration window. These operations could interfere with the migration and slow it down.
-
-### Target Database Preparation
-
-We verify that the Aurora cluster is healthy and has sufficient resources to handle the write workload. We check that the schema has been pre-created correctly using pg_dump. We verify that foreign key constraints and triggers are disabled as planned.
-
-We run a test to ensure the target database can accept connections from the DMS instance and that there are no firewall or security group issues.
-
-### Risk Identification and Mitigation
-
-During the assessment, we identify potential risks and plan mitigations for each:
-
-**Large tables taking too long**: If a single table is very large, it might become a bottleneck. We plan to increase parallelism or adjust DMS settings to handle it more efficiently.
-
-**Network bandwidth insufficient**: If our tests show we can't achieve 5 Gbps, we plan to upgrade the VPN or DMS instance before starting the migration.
-
-**Data type incompatibilities**: If we find PostgreSQL-specific data types that don't migrate cleanly, we plan how to handle them (transform them, use custom converters, etc.).
-
-**Foreign key constraint violations**: If data arrives out of order and violates constraints, we plan to disable constraints during migration and re-enable them after.
-
-**Disk space issues**: If the target database runs out of space during migration, we plan to increase Aurora storage or migrate in batches.
-
-**Source database performance degradation**: If the read workload from DMS impacts production, we plan to throttle the migration or run it during off-peak hours.
+- Get database size and per-table distribution
+- Validate 5 Gbps bandwidth (GCP <> AWS)
+- Test migration with 1-2 small tables to verify connectivity and throughput
+- Confirm source replica has capacity for DMS read load
+- Verify target schema pre-created, FK constraints and triggers disabled
 
 ---
 
@@ -316,7 +270,7 @@ We track several key metrics throughout the migration:
 
 **DMS Task Status**: We monitor the overall status of the DMS task. If it enters an error state, we investigate and may need to restart.
 
-**Network Throughput**: We monitor the actual network throughput between GCP and AWS to ensure we're achieving the expected 5 Gbps.
+**Network Throughput**: We monitor the actual network throughput between GCP and AWS to ensure we are achieving the expected 3-5 Gbps.
 
 ### Rollback Strategy
 
@@ -334,20 +288,6 @@ We also ensure that the archived replica is isolated from production traffic and
 
 ---
 
-## Risk Assessment
-
-We've identified several potential risks and planned mitigations for each:
-
-**VPN Tunnel Failure**: While unlikely, a VPN tunnel could fail during migration. We've mitigated this by building four tunnels across two interfaces with automatic failover. If one tunnel fails, traffic automatically reroutes through the others.
-
-**DMS Task Failure**: The DMS task could fail due to a network issue, resource constraint, or data problem. We have mitigated this by designing the task to be restartable from the last checkpoint. If a table fails, we can often recover just that table without re-running the entire migration.
-
-**Insufficient Network Bandwidth**: If the VPN can't deliver 5 Gbps, the migration might take longer than expected. We have mitigated this by pre-validating the bandwidth with iperf3 and having the option to upgrade the VPN or DMS instance if needed.
-
-**Data Integrity Issues**: If data is corrupted during transfer, we will catch it during validation.
-
-
----
 
 ## Future Considerations
 
