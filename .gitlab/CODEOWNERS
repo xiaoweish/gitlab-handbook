@@ -71,7 +71,7 @@
 /content/handbook/company/culture/gitlab-101.md @bill_staples
 /content/handbook/company/culture/inclusion/ @rallen3
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ @erran @madou
-/content/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
+/content/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability.md @jgladen @leeeee-gtlb @manav-gl
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md @rallen3  @mdrussell @terrichu
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente.md @pmejia @romerg
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices.md @eliran.mesika @marin @maw
@@ -679,7 +679,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/company/working-groups/disaster-recovery.md @mjwood @glopezfernandez
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
 /content/handbook/company/working-groups/multi-large.md @marin @mbursi
-/content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
+/content/handbook/company/working-groups/software-supply-chain-security.md @jeromezng @manav-gl
 
 [values]
 /content/handbook/values/ @bill_staples @drogozinski @sheridam @rallen3 @gitlab-com/egroup @gitlab-com/content-sites
