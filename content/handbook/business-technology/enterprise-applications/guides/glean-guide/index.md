@@ -3,7 +3,7 @@ title: "Glean End User Guide"
 description: "Glean End User Guide"
 ---
 
-# Glean End User Guide
+## Glean End User Guide
 
 Glean is GitLab's AI-powered enterprise search platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
 
