@@ -33,11 +33,11 @@ In GitLab, groups serve dual purposes that create inherent tension:
 While the upcoming Organizations feature will provide customer isolation and address some enterprise-scale challenges, it does not resolve the fundamental dual-purpose nature of groups within each Organization. Organizations will contain groups, but those groups will still face the same access management and organizational modeling challenges that exist today.
 
 This dual nature creates several critical problems identified through customer research and competitive analysis. For detailed analysis of these problems, see:
-- [ADR-001: Permission Model Complexity Analysis]()
-- [ADR-002: System Limits and Scale Thresholds]()
-- [ADR-003: Customer Pain Points and Research Findings]()
+- [ADR-001: Permission Model Complexity Analysis](./decisions/001-permission_model_complexity_analysis.md)
+- [ADR-002: System Limits and Scale Thresholds](./decisions/002-system_limits_and_scale_thresholds.md)
+- [ADR-003: Customer Pain Points and Research Findings](./decisions/003-customer_pain_points_research_findings.md)
 
-**Permission management complexity**: GitLab's permission system has accumulated significant technical debt with 52+ settings modifying base RBAC behavior and 6 different permission systems operating simultaneously. This creates an environment where a single permission can be affected by multiple settings in contradictory ways, making it impossible for users to form a reliable mental model.
+**Permission management complexity**: GitLab's permission system has accumulated significant technical debt with [52+ settings modifying base RBAC behavior](https://docs.google.com/document/d/1mqoPpKJfpBSfn1U-B2vrEpOz5dMOPYj7tqOYvaAf9TA/edit?tab=t.0#heading=h.h4ftx8v2qsou) and [6 different permission systems operating simultaneously](https://docs.google.com/document/d/1ULYQ1oWAS9-E4v4KT_au3c1J0I0J1PUzn8N9EIubDtg/edit?usp=drive_link). This creates an environment where a single permission can be affected by multiple settings in contradictory ways, making it impossible for users to form a reliable mental model.
 
 **Broken inheritance model**: The Planner role exemplifies fundamental architectural problems. It violates the core additive inheritance principle by having unique permissions not included in higher roles, causing users to lose permissions when moving down the hierarchy.
 
@@ -47,15 +47,15 @@ This dual nature creates several critical problems identified through customer r
 
 ### Hierarchy Usage Patterns
 
-Analysis of actual customer usage informs system design constraints:
+[Analysis of actual customer usage](https://docs.google.com/document/d/1ULYQ1oWAS9-E4v4KT_au3c1J0I0J1PUzn8N9EIubDtg/edit?usp=drive_link) informs system design constraints:
 
-- 91.9% of customers use 5 or fewer hierarchy levels
-- 99.2% never exceed 8 levels
+- The majority of customers use 5 or fewer hierarchy levels
+- Almost none exceed 8 levels
 - Median depth is just 2 levels
-- 94.8% of groups have 25 or fewer direct children
-- 14.2% of groups are empty, used purely for team member management
+- Most groups have 25 or fewer direct children
+- Roughly 15% of groups are empty, used purely for team member management
 
-This data reveals that most customers naturally prefer shallow hierarchies. The 14.2% of empty groups specifically indicates customers creating groups solely for user management, precisely the use case Teams will address with a purpose-built entity.
+This data reveals that most customers naturally prefer shallow hierarchies. The roughly 15% of empty groups specifically indicates customers creating groups solely for user management, precisely the use case Teams will address with a purpose-built entity.
 
 ### Relationship to Organizations
 
@@ -113,7 +113,7 @@ Cross-platform research confirms architectural constraints are universal: hard l
 
 ### Architectural Approach
 
-After evaluating alternatives (see [ADR-004: Hybrid vs Restructuring Approach](adr/004-architectural-approach.md)), the recommended approach implements Teams as a complementary layer within Organizations:
+After evaluating alternatives (see [ADR-004: Hybrid vs Restructuring Approach](./decisions/004-hubrid_vs_restructuring_approach.md)), the recommended approach implements Teams as a complementary layer within Organizations:
 
 - **Organizations** = Customer isolation boundary
 - **Groups** = Where work lives (namespace management, project organization)
@@ -219,7 +219,7 @@ Customer research reveals organizations struggle with managing metadata (labels,
 
 ### Migration Requirements
 - Automated conversion tools for group-based to team-based access
-- One-click conversion for empty user management groups (14.2% of groups)
+- One-click conversion for empty user management groups (roughly 15 of groups)
 - 2-3 year coexistence period for gradual adoption
 - Rollback capabilities throughout transition
 
@@ -234,10 +234,9 @@ Customer research reveals organizations struggle with managing metadata (labels,
 
 ## Open Questions
 
-1. Should Teams be created at Organization level and assigned to groups/projects, or through another mechanism?
-2. How should Teams spanning multiple groups handle different visibility levels?
-3. Should Teams have parent-child relationships for organizational modeling without automatic permission inheritance?
-4. How should roles assigned to Teams interact with roles assigned directly to users?
+1. How should Teams spanning multiple groups handle different visibility levels?
+1. Should Teams be flat or hierarchical?
+1. How should roles assigned to Teams interact with roles assigned directly to users during the transition period?
 
 ## Related ADRs
 

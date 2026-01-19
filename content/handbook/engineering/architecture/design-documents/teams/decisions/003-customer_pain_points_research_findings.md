@@ -15,6 +15,7 @@ Customer research through interviews and support analysis reveals consistent pat
 ## Research Methodology
 
 Findings are based on:
+
 - Customer interviews across enterprise deployments
 - Support ticket analysis
 - Internal GitLab employee interviews
@@ -31,6 +32,7 @@ Customers consistently report that group inheritance and permission inheritance 
 Security-conscious customers express significant concern about unintended code exposure. For companies whose core business depends on proprietary software, the risk of accidental access grants through inheritance is described as potentially catastrophic to their business.
 
 **Specific issues identified:**
+
 - Inheritance creates unexpected access levels with complex role interactions
 - Confusion around how permissions propagate through groups and subgroups
 - Cannot exclude inherited members from specific projects
@@ -48,6 +50,7 @@ Feature parity issues compound this confusion - capabilities available at the pr
 Customers who reorganize frequently (every 6-12 months is common) face repeated restructuring efforts because the group hierarchy conflates organizational structure with project organization.
 
 **Specific issues identified:**
+
 - Need for organizational modeling that does not impact project structure
 - Frequent reorganizations require costly restructuring
 - Difficulties representing matrix organizations or multiple reporting lines
@@ -65,6 +68,7 @@ These customers report that many GitLab features designed around hierarchical re
 The administrative burden is substantial - teams of 15+ administrators manage instances with manual processes for permissions, compliance reporting, and user lifecycle management.
 
 **Specific issues identified:**
+
 - Cannot leverage built-in reporting and analytics features
 - Manual correlation required between business applications and repositories
 - No connection between asset management systems and code repositories
@@ -82,6 +86,7 @@ Over-provisioning is common due to lack of granular roles. A frequently cited ex
 Cross-project visibility is limited - project maintainers operate in silos without visibility into permission structures of related projects, creating inconsistencies and potential security gaps.
 
 **Specific issues identified:**
+
 - Limited visibility into user activities across thousands of projects
 - No automated tools for periodic access reviews
 - Release managers require excessive access for deployment tasks
@@ -93,24 +98,28 @@ Cross-project visibility is limited - project maintainers operate in silos witho
 Analysis of existing issues reveals systemic problems in the membership system:
 
 **Visibility crisis:**
+
 - Members overview cannot clearly show all members and their sources (direct invite, group inheritance, project sharing)
 - Multiple invitation sources create confusion about which is active
 - Nested group sharing creates invisible access - users from shared groups do not appear in project member lists
 - Administrators cannot determine why a user has a particular role
 
 **Permission calculation opacity:**
+
 - Max-role calculation is unexplained to users
 - No transparency about permission sources
 - Users cannot understand if role comes from inheritance, direct invite, or sharing
 - "Select a role" UI suggests choice when result is actually calculated
 
 **Scalability failures:**
+
 - 500 errors reported on member-heavy pages (1,500+ members)
 - API calls fail for large namespaces
 - N+1 query problems when checking guest access
 - Members table contains duplicates creating data integrity issues
 
 **Broken workflows:**
+
 - Cannot change a member's role directly; must re-invite
 - Request access withdrawal accidentally removes existing access
 - Invited members do not appear in group search
@@ -123,17 +132,20 @@ Analysis of existing issues reveals systemic problems in the membership system:
 Research reveals fundamental misalignment between how organizations work and how GitLab structures access:
 
 **People organization:**
+
 - Hierarchical org structures
 - Matrix-like team membership (functional expertise plus project/cross-functional membership)
 - Changes frequently with reorganizations
 
 **Work organization:**
+
 - Spread across multiple tools and communication channels
 - Often hierarchical but also horizontal and flow-based
 - Epics to stories to tasks do NOT map to groups to projects
 - Process-oriented rather than container-oriented
 
 **Code organization:**
+
 - Less hierarchical except for permissions
 - Repos and pipelines "owned" by teams, not always matching project structure
 - Organic and evolving rather than strictly planned
@@ -145,6 +157,7 @@ Research reveals fundamental misalignment between how organizations work and how
 ### Security as Primary Driver
 
 Multiple customers cited security concerns as their primary driver for access control improvements:
+
 - Code exposure risk is existential for software companies
 - Security concerns are the main barrier to SaaS migration for some customers
 - IT departments maintain strict control over infrastructure due to compliance requirements
@@ -168,6 +181,7 @@ Customer research substantiates the need for:
 ## Consequences
 
 ### Positive
+
 - Architecture aligned with actual customer organizational patterns
 - Addresses documented, repeated pain points
 - Reduces support burden from inheritance confusion
@@ -175,6 +189,7 @@ Customer research substantiates the need for:
 - Provides foundation for enterprise-scale management
 
 ### Negative
+
 - Transition period requires customer education
 - Some existing workarounds will need updating
 - Documentation must address both legacy and new patterns

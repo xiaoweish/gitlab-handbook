@@ -19,12 +19,14 @@ During the design of the Teams architecture, significant discussion emerged abou
 **Approach:** Improve existing groups to better separate user management concerns through enhanced sharing options and visibility improvements.
 
 **Pros:**
+
 - Minimal disruption to existing customers and workflows
 - Leverages existing user familiarity with group concepts
 - Lower development and migration costs
 - Maintains current API compatibility
 
 **Cons:**
+
 - Does not address fundamental dual-purpose nature of groups
 - Inheritance inconsistencies would persist (architectural constraint)
 - Limited ability to implement enterprise-scale requirements
@@ -37,12 +39,14 @@ During the design of the Teams architecture, significant discussion emerged abou
 **Approach:** Eliminate groups entirely within Organizations, implementing a flat structure with specialized systems for Access, Settings, Aggregation, Features, and Relationships.
 
 **Pros:**
+
 - Maximum architectural flexibility and clean separation of concerns
 - Eliminate all inheritance complexity
 - Align with theoretical ideals about system design
 - Could provide ultimate solution to dual-purpose problems
 
 **Cons:**
+
 - **Engineering complexity**: Would require rewriting vast portions of permission-related code
 - **Performance concerns**: Removing hierarchical inheritance could significantly impact permission lookup performance
 - **Migration risk**: Enterprises have already built implementations around group hierarchies
@@ -56,6 +60,7 @@ During the design of the Teams architecture, significant discussion emerged abou
 **Approach:** Implement Teams as a complementary layer within Organizations that provides access management and work coordination while preserving groups for organizational hierarchy.
 
 **Pros:**
+
 - **Two-way door decision**: Can gather customer feedback and evolve based on real usage data rather than theoretical models
 - **Backwards compatibility**: Preserves existing workflows and integrations
 - **Clear mental models**: Organizations = "Customer isolation", Groups = "Where work lives", Teams = "Who does the work"
@@ -64,6 +69,7 @@ During the design of the Teams architecture, significant discussion emerged abou
 - **Industry validation**: Aligns with successful approaches taken by other major platforms
 
 **Cons:**
+
 - More complex than pure flat structure in some theoretical aspects
 - Requires careful design to avoid adding confusion
 - May not address every edge case in complex organizational structures
@@ -75,13 +81,9 @@ During the design of the Teams architecture, significant discussion emerged abou
 The hybrid approach is selected because:
 
 1. **Risk management**: It represents a "two-way door" decision. If Teams prove problematic, we can adjust. A complete restructuring would be irreversible.
-
 2. **Customer continuity**: 100,000+ organizations have built processes around the current model. A complete restructuring would create massive disruption.
-
 3. **Industry validation**: Since 2023, major platforms have successfully implemented Teams as complementary layers rather than replacing existing organizational structures.
-
 4. **Engineering pragmatism**: Building Teams alongside groups is achievable with current resources. Complete restructuring would require years and significant risk.
-
 5. **Incremental value**: Teams can deliver customer value in Phase 1 while the complete vision evolves over 2-3 years.
 
 ## Architectural Principles
@@ -117,7 +119,7 @@ Both group-based and team-based user management will be supported:
 
 ### Automated Migration Tools
 
-- One-click conversion of empty groups (14.2% of groups) to Teams
+- One-click conversion of groups to Teams
 - Migration wizard for complex group structures
 - Validation tools ensuring permission equivalence
 - Rollback capability within 30 days

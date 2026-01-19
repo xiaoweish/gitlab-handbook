@@ -31,6 +31,7 @@ This violates the fundamental principle that permissions should only grow as acc
 ### Current Workarounds
 
 Users and administrators employ problematic workarounds:
+
 - Assigning multiple roles at the same level (Planner + Developer)
 - Creating custom roles to combine needed permissions
 - Avoiding Planner entirely due to inheritance confusion
@@ -122,6 +123,7 @@ end
 ### Fixed Inheritance Behavior
 
 **Current broken behavior:**
+
 ```
 Parent Group: User has Planner (15)
 └── Child Project: User assigned Developer (30)
@@ -129,6 +131,7 @@ Parent Group: User has Planner (15)
 ```
 
 **Fixed behavior with modifiers:**
+
 ```
 Parent Group: User has Viewer + Planner modifier
 └── Child Project: User assigned Contributor
@@ -140,12 +143,14 @@ Parent Group: User has Viewer + Planner modifier
 The 52+ permission-modifying settings should be consolidated:
 
 **Move to Organization level:**
+
 - Default role for new members
 - Allowed email domains
 - IP restrictions
 - 2FA requirements
 
 **Convert to permission modifiers:**
+
 - Planner as standalone role
 - Security Manager role
 - Custom roles with specific bases
@@ -246,6 +251,7 @@ end
 ## Decision
 
 Implement the three-layer permission model with:
+
 1. 4 core base roles (Viewer, Contributor, Maintainer, Owner)
 2. Permission modifiers for capabilities that do not fit hierarchy (Planner, Security Manager, Auditor)
 3. Teams as the mechanism for assigning role + modifier combinations
