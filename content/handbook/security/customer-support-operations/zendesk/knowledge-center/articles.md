@@ -166,7 +166,7 @@ When a merge request is created or updated on the sync repos, `./bin/compare` sc
 
 {{% alert title="Note" color="primary" %}}
 
-A manual job can be run in the merge request's CI/CD pipelines to trigger the `bin/sync` script for the sandbox environment (this is optional, but useful for validaiton purposes).
+A manual job can be run in the merge request's CI/CD pipelines to trigger the `bin/sync` script for the sandbox environment (this is optional, but useful for validation purposes).
 
 {{% /alert %}}
 
@@ -184,7 +184,7 @@ When a CI/CD pipeline is triggered (via a [GitLab webhook](https://docs.gitlab.c
 
 To request the deletion of an article, you need to first modify the managed content file of the article (to prevent the article's re-creation).
 
-- If deleting the article from a specific Zendesk instance, modify the article's managed content file to removing the corresponding Zendesk instance from the `instances` attribute
+- If deleting the article from a specific Zendesk instance, modify the article's managed content file to remove the corresponding Zendesk instance from the `instances` attribute
 - If deleting the article from all Zendesk instances, delete the article's managed content file
 
 After that has been done, please create a [Feature Request issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) (as it will require manual intervention by the Customer Support Operations team).
