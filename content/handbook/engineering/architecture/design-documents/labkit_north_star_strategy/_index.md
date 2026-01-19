@@ -141,15 +141,10 @@ LabKit should provide functional parity across the various runtimes where it mak
 
 ## LabKit Roadmap
 
-The initial focus for the development tooling team will be to wrap around the existing platform
-capabilities such as logging, metrics, and potentially tracing.
+The development roadmap for LabKit will be evaluated on a regular basis by the Development tooling
+team and communicated via this page: [LabKit](../../../infrastructure-platforms/developer-experience/labkit.md)
 
-We'll be looking to define a common set of packages that engineers must adopt going forward should
-they wish to interact with these systems.
-
-You can follow the ongoing development efforts here: [LabKit](../../../infrastructure-platforms/developer-experience/labkit.md)
-
-## Requesting Fuctionality
+## Requesting Fuctionality or Roadmap Additions
 
 Engineers can request new functionality via the RFH process for the Development Tooling team. These
 issues will be evaluated against our current roadmap and we'll work with the respective
