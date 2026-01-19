@@ -22,18 +22,23 @@ Glean exists to make it fast and reliable to find what you need, so you spend mo
 At a high level, Glean:
 
 **Unifies search across tools**
+
 - Connects to high-value systems (for example: GitLab handbooks, GitLab.com, Salesforce, Gmail, Google Drive, Slack, Highspot, Workday, Gong, Zendesk, and others over time).
 
 **Uses AI to answer questions**
+
 - Understands natural language queries and can summarize or combine results into a concise answer, with links back to the original sources.
 
 **Respects existing permissions**
+
 - You only see information you already have access to in the source system (for example, Gong, Google Drive, Salesforce). Glean does not create new access or bypass any security controls.
 
 **Aligns to source retention**
+
 - Indexed content follows the retention policies of the underlying tool (for example, Gong data is retained for ~365 days, and removed from Glean shortly after it is deleted in Gong).
 
 **Is not a performance-monitoring tool**
+
 - Glean is a search and knowledge discovery platform; it is not used to introduce new employee performance monitoring or evaluation signals.
 
 ## How to use Glean
@@ -41,10 +46,12 @@ At a high level, Glean:
 ### Access
 
 **Web app**, either:
+
 - Open Okta, search for the Glean tile, and launch the app.
 - Go to https://app.glean.com and sign in with Okta
 
 **Browser extension (recommended):**
+
 - From the Glean web app, install the Chrome extension for quick access and in-page sidebar search.
 - We would also recommend accepting the option to replace the "new tab" experience.
 - However, this is optional and can be rolled back if you decide in future that you don't like it!
@@ -52,9 +59,11 @@ At a high level, Glean:
 ### When to use Search vs Assistant
 
 **Use Search** when you know roughly what you're looking for:
+
 - Examples: AMER swag process, GitLab for Slack app docs, a specific customer or project name.
 
 **Use Assistant / Chat** when you want a synthesized answer:
+
 - Examples: "How do I request a new internal SaaS license?", "Where is the process for internal hiring?"
 
 {{% alert color="info" %}}
@@ -92,11 +101,13 @@ Primary ownership of Glean sits with the AI Engineering team, within Enterprise 
 For day-to-day questions and community tips:
 
 Join **#glean-community** on Slack for:
+
 - "How do I…?" questions.
 - Sharing useful queries, patterns, and examples.
 - Non-urgent feedback or suggestions.
 
 For obvious bugs or outages:
+
 - Post in **#glean-community** with a short description and (where possible) a screenshot and URL.
 - Tag `@glean-admin` team in the slack message
 
@@ -106,7 +117,7 @@ If you need Glean to index a new system (or make a major change to an existing c
 
 **To request a new data connector:**
 
-1. Go to the [HelpLab request form]()
+1. Go to the [HelpLab request form](url)
 2. Include:
    - System name and business owner.
    - Data classification (public, internal, restricted/red).

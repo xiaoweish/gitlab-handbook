@@ -13,7 +13,7 @@ One of the team's initiatives has been to conduct short training sessions on dif
 - Provide a more homogeneous level of support to our business partners on key topics
 - Allow team members to self-service as much as possible and reduce disruptions for small tasks
 
-## ## Enterprise Technology & AI System Guides
+## Enterprise Technology & AI System Guides
 
 - [How to create custom fields in Netsuite](ns-custom-field/)
 - [Coupa End User Guide](coupa-guide/)
