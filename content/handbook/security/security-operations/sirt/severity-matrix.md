@@ -29,7 +29,7 @@ This document applies to all security incidents affecting GitLab's infrastructur
 
 The `severity` label is used to indicate the actual or potential impact of a security incident. This label is the single source of truth for determining the required response urgency, communication plan, and resource allocation. The severity should be set during the initial triage and cannot be adjusted.
 
-SIRT uses the following company-wide matrix to determine severity:
+GitLab uses the following company-wide matrix to determine severity:
 
 | Severity | Impact | GitLab Response | Examples |
 |--------|-------------|-------------|---------------------|
