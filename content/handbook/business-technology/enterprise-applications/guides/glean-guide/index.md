@@ -113,9 +113,9 @@ Glean Chat offers two modes for different needs:
 - Examples: Complex data analysis, strategic planning, intricate problem-solving
 - Cost: Uses significantly more computing resources
 
-{{% panel header="**Best Practices**" header-bg="success" %}}
+{{% alert color="warning" %}}
 Start with Fast mode. Only switch to Thinking mode if you need deeper analysis or if Fast mode's answer isn't sufficient.
-{{% /panel %}}
+{{% /alert %}}
 
 ## Ownership
 
