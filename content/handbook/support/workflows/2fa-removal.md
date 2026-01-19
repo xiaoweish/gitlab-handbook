@@ -95,7 +95,7 @@ Because 2FA removal tickets **are a matter of record**, the ticket must be simpl
 
 ## Disable 2FA with support intervention
 
-Support intervention for 2FA removal after the above steps have been attempted is only possible for users with an *existing paid plan* when the ticket is created. For security purposes, Support will not process 2FA resets for users who are added to a paid subscription for the express purpose of having 2FA disabled on their account.
+Support intervention for 2FA removal after the above steps have been attempted is only possible for users with a *paid plan* when the ticket is created.
 
 ### Workflows
 
