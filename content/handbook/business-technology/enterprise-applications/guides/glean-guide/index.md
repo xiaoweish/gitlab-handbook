@@ -1,3 +1,8 @@
+---
+title: "Glean End User Guide"
+description: "Glean End User Guide"
+---
+
 # Glean End User Guide
 
 Glean is GitLab's AI-powered enterprise search platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
@@ -70,6 +75,7 @@ At a high level, Glean:
 **Learn More:**
 
 For detailed walkthroughs of Glean's core features:
+
 - Check Glean's [Search Video Overview](https://www.loom.com/share/7e46955f169041d7b22dcfb0bcc89352) for how to use search functionality
 - Check Glean's [Assistant (Chat) Video Overview](https://www.loom.com/share/c6ff87293baf4ba5b1a35f10db691cbc?sid=e50a46cb-2723-4f64-851c-05570983b145) for how to use chat functionality
 {{% /alert %}}
@@ -117,7 +123,7 @@ If you need Glean to index a new system (or make a major change to an existing c
 
 **To request a new data connector:**
 
-1. Go to the [HelpLab request form](url)
+1. Go to the HelpLab request form
 2. Include:
    - System name and business owner.
    - Data classification (public, internal, restricted/red).
