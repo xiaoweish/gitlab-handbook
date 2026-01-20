@@ -33,7 +33,7 @@ We develop and maintain deployment tools that support multiple deployment patter
 
 The following people are members of the team:
 
-{{< team-by-manager-slug "cjwilburn" >}}
+{{< team-by-manager-slug manager="cjwilburn" team="Operate">}}
 
 Product Manager: [Martin Brümmer](/handbook/company/team/#mbruemmer)
 
@@ -177,6 +177,8 @@ Unless your work is related to the security, all other work is carried out in pr
 If you need to submit a sensitive issue, please use confidential issues.
 
 If you are unsure whether something needs to remain private, check with the team Engineering Manager.
+
+## How To Contact Us
 
 ## Work/life harmony
 
