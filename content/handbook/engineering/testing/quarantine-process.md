@@ -3,6 +3,8 @@ title: Test Quarantine Process
 description: Complete guide to GitLab's test quarantine process
 ---
 
+This page describes GitLab's quarantine process for managing flaky and broken tests. For technical implementation syntax (RSpec and Jest), see [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/). For debugging flaky tests, see [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/).
+
 The quarantine process helps maintain pipeline stability by temporarily removing flaky or broken tests from CI execution while preserving them to be fixed in the future. It helps reduce test failure noise and ensures engineers are not blocked by unrelated failures. Quarantining a test should be temporary: tests must be fixed, removed, or moved to a lower test level.
 
 ## 🗺️ Quick navigation
