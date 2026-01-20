@@ -263,6 +263,8 @@ GitLab.com.
 | [@gitlab-com/support/dotcom/console](https://gitlab.com/groups/gitlab-com/support/dotcom/console/-/group_members?with_inherited_permissions=exclude&sort=last_joined) | Support members with GitLab.com console access |
 | [@gitlab-com/support/customers-console](https://gitlab.com/groups/gitlab-com/support/customers-console/-/group_members?with_inherited_permissions=exclude&sort=last_joined) | Support members with CustomersDot console access |
 | [@gitlab-com/support/licensing-subscription](https://gitlab.com/groups/gitlab-com/support/licensing-subscription/-/group_members?with_inherited_permissions=exclude&sort=last_joined) | Support members focused on License and Renewals |
+| [@gitlab-com/support/cmoc](https://gitlab.com/gitlab-com/support/cmoc) | Support members participating in the Communication Manager On-Call rotation |
+| [@gitlab-com/support/ceoc](https://gitlab.com/gitlab-com/support/ceoc) | Support members participating in the Customer Emergencies On-Call rotation |
 | [@gitlab-com/support/managers](https://gitlab.com/groups/gitlab-com/support/managers/-/group_members?with_inherited_permissions=exclude&sort=recent_last_activity) | All support managers |
 | [@gitlab-com/support/managers/amer](https://gitlab.com/groups/gitlab-com/support/managers/amer/-/group_members?with_inherited_permissions=exclude&sort=recent_last_activity) | All AMER support managers |
 | [@gitlab-com/support/managers/apac](https://gitlab.com/groups/gitlab-com/support/managers/apac/-/group_members?with_inherited_permissions=exclude&sort=recent_last_activity) | All APAC support managers |
