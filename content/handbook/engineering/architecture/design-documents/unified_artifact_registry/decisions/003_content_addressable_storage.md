@@ -10,7 +10,7 @@ toc_hide: true
 
 ## Context
 
-The Unified Artifact Registry needs a storage strategy that balances:
+The Unified Artifact Registry must balance:
 
 - **Deduplication efficiency**: Reducing redundant storage of identical content
 - **Operational complexity**: Managing deduplication across different scopes
@@ -32,9 +32,9 @@ We evaluated three approaches for managing deduplication:
 
 ## Decision
 
-**We will use content-addressable storage with SHA256-based identification and top-level group scoped deduplication.**
+**We use content-addressable storage with SHA256-based identification and top-level group scoped deduplication.**
 
-All artifacts are identified by their SHA256 content hash, enabling:
+We identify all artifacts by their SHA256 content hash, enabling:
 
 - Automatic deduplication within top-level groups (identical content stored once per top-level group) - see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)
 - Immutable content paths (integrity verification through content hash)
@@ -89,23 +89,23 @@ The decision on storage path strategy and upload approach will be made during de
 
 ### Positive
 
-1. **Immutable content**: Content-addressable storage ensures artifacts cannot be modified in place. Once content is stored at a hash-based location, any modification would result in a different hash and thus a different storage location, preventing tampering
+1. **Immutable content**: Content-addressable storage keeps artifacts immutable. Once we store content at a hash-based location, any modification produces a different hash and thus a different storage location, preventing tampering
 
-2. **Cryptographic integrity verification**: SHA256 hashes enable clients to verify artifact integrity by comparing computed hash with expected hash, detecting corruption or tampering during download
+2. **Cryptographic integrity verification**: SHA256 hashes let clients verify artifact integrity by comparing computed hash with expected hash, detecting corruption or tampering during download
 
-3. **Efficient upload optimization**: Before uploading, clients can check if content already exists by hash, skipping redundant uploads of identical content
+3. **Efficient upload optimization**: Before uploading, clients check if content already exists by hash, skipping redundant uploads of identical content
 
 4. **Simplified concurrent uploads**: Multiple concurrent uploads of identical content naturally converge to the same storage location without conflicts
 
-5. **Content-based caching**: HTTP caching layers can use content hashes as cache keys, enabling efficient CDN and proxy caching strategies
+5. **Content-based caching**: HTTP caching layers use content hashes as cache keys, enabling efficient CDN and proxy caching strategies
 
 ### Negative
 
-1. **Hash calculation overhead**: Every upload requires computing the SHA256 hash of the entire content before storage, adding CPU cost and latency
+1. **Hash calculation overhead**: Every upload computes the SHA256 hash of the entire content before storage, adding CPU cost and latency
 
-2. **Two-phase upload complexity**: Deduplication requires uploading to temporary location first, computing hash, checking for existing content, then moving/confirming, adding implementation complexity
+2. **Two-phase upload complexity**: Deduplication uploads to temporary location first, computes hash, checks for existing content, then moves/confirms, adding implementation complexity
 
-3. **Database lookups required**: Each upload and download operation requires database queries to track content references and manage deduplication metadata
+3. **Database lookups required**: Each upload and download operation queries the database to track content references and manage deduplication metadata
 
 ## Alternatives
 

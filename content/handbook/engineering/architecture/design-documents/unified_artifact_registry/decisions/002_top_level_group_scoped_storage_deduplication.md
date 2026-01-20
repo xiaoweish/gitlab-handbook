@@ -10,7 +10,7 @@ toc_hide: true
 
 ## Context
 
-When using content-addressable storage (see [ADR-003](003_content_addressable_storage.md)), identical content can be deduplicated across different scopes. We need to decide the boundary for deduplication: should identical artifacts be stored once per top-level group, or once per entire GitLab instance?
+Content-addressable storage (see [ADR-003](003_content_addressable_storage.md)) deduplicates identical content across different scopes. We must decide the boundary for deduplication: should identical artifacts be stored once per top-level group, or once per entire GitLab instance?
 
 This decision has profound implications for:
 
@@ -39,9 +39,9 @@ We evaluated three approaches:
 
 ## Decision
 
-**Storage deduplication will be scoped to individual top-level groups, not instance-wide.**
+**We scope storage deduplication to individual top-level groups, not instance-wide.**
 
-When identical content (same SHA256 hash) is uploaded multiple times within a top-level group, only one copy is stored. However, if the same content is uploaded to different top-level groups, it will be stored separately for each top-level group.
+When identical content (same SHA256 hash) arrives multiple times within a top-level group, we store only one copy. However, if the same content arrives in different top-level groups, we store it separately for each group.
 
 This decision applies to all artifact types (Docker images, Maven packages, npm modules, etc.) and all content (container layers, package files, binary blobs).
 
@@ -59,8 +59,8 @@ This decision applies to all artifact types (Docker images, Maven packages, npm 
 
 ### Negative
 
-1. **Cross-group duplication**: Popular content (for example, Docker base image layers, public npm packages) will be stored multiple times across top-level groups on the same instance.
-2. **Higher total instance storage**: For SaaS instances, total storage across all top-level groups will be higher than with instance-wide deduplication.
+1. **Cross-group duplication**: Popular content (for example, Docker base image layers, public npm packages) stores multiple times across top-level groups on the same instance.
+2. **Higher total instance storage**: For SaaS instances, total storage across all top-level groups exceeds instance-wide deduplication totals.
 
 ## Alternatives
 
@@ -68,7 +68,7 @@ This decision applies to all artifact types (Docker images, Maven packages, npm 
 
 #### Approach
 
-Deduplicate artifacts across all top-level groups on an instance. Identical content stored once regardless of which top-level group uploaded it.
+Deduplicate artifacts across all top-level groups on an instance. Store identical content once regardless of which top-level group uploads it.
 
 #### Pros
 
@@ -78,8 +78,8 @@ Deduplicate artifacts across all top-level groups on an instance. Identical cont
 
 #### Cons
 
-- **No clear cost attribution**: When multiple top-level groups share content, calculating each group's storage usage requires expensive algorithms (reference counting across all groups, and others)
-- **Complex garbage collection**: Deleting content from one top-level group requires checking if any other group still references it. This requires cross-group queries and coordination.
+- **No clear cost attribution**: Multiple top-level groups sharing content forces expensive algorithms (reference counting across all groups, and others) to calculate each group's storage usage
+- **Complex garbage collection**: Deleting content from one top-level group forces checking if any other group still references it. This demands cross-group queries and coordination.
 - **Performance unpredictability**: Storage operations may have unbounded scope, touching multiple top-level groups. Query performance becomes unpredictable (for example, cross-partition cascades on deletes).
 - **Security concerns**: Shared storage references between top-level groups could leak information about what content other groups are using. Timing attacks possible.
 - **Complicated disaster recovery**: Restoring one top-level group may require restoring or coordinating with content from other groups.
@@ -95,7 +95,7 @@ Deduplicate artifacts across all top-level groups on an instance. Identical cont
 
 #### Approach
 
-Store each uploaded artifact independently without any deduplication, even within a top-level group.
+Store each artifact independently without deduplication, even within a top-level group.
 
 #### Pros
 
@@ -118,10 +118,10 @@ Store each uploaded artifact independently without any deduplication, even withi
 
 ## Implementation Notes
 
-1. Deduplication is implemented through content-addressable storage with SHA256 hashing (see [ADR-003](003_content_addressable_storage.md))
+1. We implement deduplication through content-addressable storage with SHA256 hashing (see [ADR-003](003_content_addressable_storage.md))
 2. Top-level group scope enforces clear boundaries (see [ADR-001](001_top_level_group_scope.md))
-3. Reference tracking for garbage collection is scoped to individual top-level groups
-4. Cost calculations are simple summations of top-level group scoped deduplicated content
+3. Reference tracking for garbage collection scopes to individual top-level groups
+4. Cost calculations simply sum each top-level group's deduplicated content
 
 ## References
 
