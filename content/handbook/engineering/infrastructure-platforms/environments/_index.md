@@ -34,7 +34,7 @@ This should be a fully featured version of the current EE release. The high SLA 
 | ---- | --- | ------- | ------ | -------- | --------------- |
 | .org | [dev.gitlab.org](https://dev.gitlab.org) | Tools for GitLab.com | Nightly | Real Work | Production and build team |
 
-Currently there are two main uses for the .org environment:
+The main uses for the `.org` environment:
 
 - Building official artifacts
 - Providing build isolation for SOX compliance (located on different instance and infrastructure)
