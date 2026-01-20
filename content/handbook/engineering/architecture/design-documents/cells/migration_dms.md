@@ -302,4 +302,4 @@ For very large migrations, we might consider upgrading to AWS Dedicated Intercon
 - [GCP HA VPN Documentation](https://cloud.google.com/network-connectivity/docs/vpn/concepts/ha-vpn)
 - [AWS Transit Gateway Documentation](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html)
 - [Internal: Migration POC Results](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/329)
-- [Internal: Cross-cloud peering VPN Setup](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/issues/335)
+- [Internal: Cross-cloud peering VPN Setup](/handbook/engineering/architecture/design-documents/siphon/)
