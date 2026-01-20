@@ -55,7 +55,7 @@ To share private information or take any action, [proof of account ownership is 
 Enterprise users belong to a group based on the `enterprise_group_id` user attribute.
 See the [enterprise users documentation page](https://docs.gitlab.com/user/enterprise_user/) for details on how this happens in GitLab.
 
-For **the purposes of support**, a user may still be considered an enterprise user when **both** of the following conditions are met:
+Where a user is not automatically identified as an enterprise user, for example where no domain verification has been configured, then for **the purposes of support**, a user may still be considered an enterprise user when **both** of the following conditions are met:
 
 1. The user's primary email has a domain that is **owned** by the company of the paid group, this means **one** of the following is true:
     - The WHOIS information on the domain matches the organization name
