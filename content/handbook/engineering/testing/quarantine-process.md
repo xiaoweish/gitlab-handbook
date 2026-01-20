@@ -53,9 +53,9 @@ Tests are identified for quarantine through automated detection and manual ident
 
 ### Automated processes
 
-1. **Test Failure Issues** - Automatically creates and updates GitLab issues when tests fail in CI pipelines.
+1. **Automated Flaky Test Reporting** (recommended) - Identifies the most impactful flaky test files and creates quarantine merge requests automatically, assigned to Engineering Managers based on `feature_category` metadata. See [Flaky Tests: Automated Reporting](./flaky-tests/#automated-reporting-of-top-flaky-test-files) for details.
 
-2. **Automated flaky test detection** - Identifies the most impactful flaky test files and creates quarantine merge requests automatically, assigned to Engineering Managers based on `feature_category` metadata.
+2. **Test Failure Issues** (deprecated) - Automatically creates and updates GitLab issues when tests fail in CI pipelines. This system has significant shortcomings compared to the Automated Flaky Test Reporting system. See [comparison of the two systems](./flaky-tests/#what-about-other-flaky-test-reporting-systems) for details.
 
 For details on how these systems work, see [Flaky Tests: Detection and Tracking](./flaky-tests/).
 
@@ -86,8 +86,8 @@ For complete information about how flaky tests are detected, tracked, and report
 
 **Key systems:**
 
-- **Test Failure Issues**: Automatically creates and updates issues when tests fail in CI pipelines
-- **Automated Flaky Test Reporting**: Identifies the most impactful flaky test files and creates quarantine merge requests
+- **Automated Flaky Test Reporting** (recommended): Identifies the most impactful flaky test files and creates quarantine merge requests
+- **Test Failure Issues** (deprecated): Automatically creates and updates issues when tests fail in CI pipelines
 
 These systems provide the foundation for the quarantine process by identifying which tests need attention.
 
