@@ -8,30 +8,27 @@ toc_hide: true
 <!-- Design Documents often contain forward-looking statements -->
 <!-- vale gitlab.FutureTense = NO -->
 
-<!--TODO-->
-<!--Statistics data where? db or elsewhere?-->
-<!--View of mixed type repositories, how to implement?-->
-
 ## Context
 
 The Unified Artifact Registry needs a database organization that takes into account:
 
 - **Different access patterns**: Artifact management clients will use their own protocol which is highly different from a format to another.
-- **Scalability**: Artifacts storage can quickly go into thousands of rows stored.
+- **Scalability**: Artifacts storage can quickly go into millions of rows stored.
 - **Performance**: Given the two previous points, we still want to maintain fast execution times on read queries which will be the vast majority of the operations.
 - **Previous pitfalls**: The current container and package registry data organization is showing some cracks ([example](https://gitlab.com/groups/gitlab-org/-/work_items/16000), [example](https://gitlab.com/groups/gitlab-org/-/epics/9415)) that we will avoid here.
 
 Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
-- Table names have been shortened for readability. They will probably share a common prefix that is not shown here (`artifacts_registry_container_repositories` vs `artifacts_registry_maven_repositories`).
-- The presentation has been broken in 5 different areas. They are all connected together.
-- Several common columns, such as primary keys or timestamps are omitted.
+- Table names have been shortened for readability. They will share a common prefix that is not shown here (e.g., `artifacts_registry_container_repositories`).
+- Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups.
+- Several common columns, such as primary keys or timestamps, are omitted for clarity.
+- All tables will include a `group_id` column as the [Cells sharding key](https://docs.gitlab.com/ee/development/database/multiple_databases/#guidelines-on-choosing-a-sharding-key). This technical constraint for data partitioning is omitted from most table definitions below for clarity. Only the `registries` root table has a logical foreign key to `groups`; all other artifact registry tables reference `registries` via `registry_id`. The `blob_storage_*` tables are an exception and use `group_id` directly for two reasons: (1) deduplication must be enforced at the top-level group scope, requiring `group_id` to check for existing blobs before creating new ones, and (2) the blob storage feature is designed to be reusable outside the Unified Artifact Registry.
 
 ## Decisions
 
 We have three areas of data:
 
-- Organization level tables. These will mostly handle the [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
+- Registry-level tables. The `registries` table is the root entity anchoring the feature to a top-level group. Related tables handle [lifecycle policies settings, rules and access rules](#lifecycle-policies-and-access-rules).
 - Artifact format level repositories tables. Here we have the dedicated tables for each format: [Container](#container-repositories), [Maven](#maven-repositories) and [NPM](#node-npm-repositories).
 - [Blob storage level tables](#blob-storage). Handles the actual storage metadata.
 
@@ -39,45 +36,63 @@ We have three areas of data:
 
 ```mermaid
 erDiagram
-    organizations ||--|| organization_lifecycle_policies : "has one"
-    organization_lifecycle_policies ||--o{ organization_lifecycle_rules : "has many"
-    organizations ||--o{ organization_container_access_rules : "has many"
-    organizations ||--o{ organization_maven_access_rules : "has many"
-    organizations ||--o{ organization_npm_access_rules : "has many"
+    groups ||--|| registries : "has one"
+    registries ||--|| lifecycle_policies : "has one"
+    lifecycle_policies ||--o{ lifecycle_rules : "has many"
 
-    organizations {
+    groups {
     }
 
-    organization_lifecycle_policies {
-        bigint organization_id FK "NOT NULL"
+    registries {
+        bigint group_id FK "NOT NULL, UNIQUE"
+        boolean enabled "NOT NULL, DEFAULT true"
+    }
+
+    lifecycle_policies {
+        bigint registry_id FK "NOT NULL"
         boolean enabled "NOT NULL"
         boolean soft_delete "NOT NULL, DEFAULT false, true = items can be restored, false = permanent delete"
     }
 
-    organization_lifecycle_rules {
-        bigint organization_lifecycle_policies_id FK "NOT NULL"
+    lifecycle_rules {
+        bigint lifecycle_policies_id FK "NOT NULL"
         string rule_type "NOT NULL, keep_last_downloaded_at, keep_last_n, keep_regex"
         jsonb rule_configuration "NOT NULL"
     }
+```
 
-    organization_container_access_rules {
-        bigint organization_id FK "NOT NULL"
+- **groups**: Represents the top-level group that owns and manages all artifact repositories. Defined in GitLab's core schema.
+- **registries**: The root table for the Unified Artifact Registry, anchored to a top-level group. The `group_id` has a unique constraint ensuring one registry per top-level group. All other registry tables reference this table via `registry_id`. The `enabled` flag allows disabling the entire registry for a top-level group. Other simple registry wide settings will level here.
+- **lifecycle_policies**: Defines lifecycle management configuration at the registry level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied registry-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
+- **lifecycle_rules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the registry level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
+
+```mermaid
+erDiagram
+    registries ||--o{ container_access_rules : "has many"
+    registries ||--o{ maven_access_rules : "has many"
+    registries ||--o{ npm_access_rules : "has many"
+
+    registries {
+    }
+
+    container_access_rules {
+        bigint registry_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
         string pattern "NOT NULL, regex pattern"
         string target_field "NOT NULL, image or tag"
     }
 
-    organization_maven_access_rules {
-        bigint organization_id FK "NOT NULL"
+    maven_access_rules {
+        bigint registry_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
         string pattern "NOT NULL, regex pattern"
         string target_field "NOT NULL, group_id, artifact_id or version"
     }
 
-    organization_npm_access_rules {
-        bigint organization_id FK "NOT NULL"
+    npm_access_rules {
+        bigint registry_id FK "NOT NULL"
         string action "NOT NULL, publish, download, destroy, overwrite"
         string minimum_access_level "NOT NULL, anonymous, guest, reporter, developer, maintainer, owner"
         string pattern "NOT NULL, regex pattern"
@@ -85,14 +100,81 @@ erDiagram
     }
 ```
 
-- **organizations**: Represents the top-level organizational entity that owns and manages all artifact repositories. Defined in GitLab's core schema.
-- **organization_lifecycle_policies**: Defines lifecycle management configuration at the organization level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied organization-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
-- **organization_lifecycle_rules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the organization level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
-- **organization_container_access_rules, organization_maven_access_rules, organization_npm_access_rules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the organization level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. These dictate the backend behavior for the main registry operations done by dependencies management clients.
+- **container_access_rules, maven_access_rules, npm_access_rules**: Defines fine-grained access control policies for operations (publish, download, destroy, overwrite) at the registry level for each artifact type. These rules serve as the default policy for all repositories unless [overridden](#repository-level-overrides) at the repository level. These dictate the backend behavior for the main registry operations done by dependencies management clients.
+
+#### Query examples
+
+- Getting the policy for a given top-level group
+
+  ```sql
+  SELECT lp.*
+  FROM lifecycle_policies lp
+  JOIN registries r ON lp.registry_id = r.id
+  WHERE r.group_id = 123;
+  ```
+
+- Getting the policy of a given artifact repository
+
+  ```sql
+  SELECT *
+  FROM container_repository_lifecycle_policies
+  WHERE container_repository_lifecycle_policies.container_repository_id = 123;
+  ```
+
+- Updating a given policy
+
+  ```sql
+  UPDATE lifecycle_policies
+  SET soft_delete = false
+  WHERE registry_id = (SELECT id FROM registries WHERE group_id = 123);
+  ```
+
+- Creating a new lifecycle rule
+
+  ```sql
+  INSERT INTO lifecycle_rules (lifecycle_policies_id, rule_type, rule_configuration)
+  VALUES (123, 'keep_last_n', '{"count": 10}'::jsonb);
+  ```
+
+- Updating a lifecycle rule
+
+  ```sql
+  UPDATE lifecycle_rules
+  SET rule_configuration = '{"count": 20}'::jsonb
+  WHERE id = 123;
+  ```
+
+- Destroying a lifecycle rule
+
+  ```sql
+  DELETE FROM lifecycle_rules WHERE id = 123;
+  ```
+
+- Creating a new access rule
+
+  ```sql
+  INSERT INTO container_access_rules (registry_id, action, minimum_access_level, pattern, target_field)
+  VALUES ((SELECT id FROM registries WHERE group_id = 123), 'download', 'developer', '^myapp-.*', 'image');
+  ```
+
+- Updating a new access rule
+
+  ```sql
+  UPDATE container_access_rules
+  SET minimum_access_level = 'maintainer', pattern = '^myapp-prod-.*'
+  WHERE id = 123;
+  ```
+
+- Destroying a new access rule
+
+  ```sql
+  DELETE FROM container_access_rules
+  WHERE id = 123;
+  ```
 
 #### Repository level overrides
 
-Each repository type ([container](#container-repositories), [maven](#maven-repositories) and [npm](#node-npm-repositories)) will have similarly named tables to provide overrides to the organization level values. This creates a priority system: Organization (lowest) -> Repository (highest).
+Each repository type ([container](#container-repositories), [maven](#maven-repositories) and [npm](#node-npm-repositories)) will have similarly named tables to provide overrides to the registry-level values. This creates a priority system: Registry (lowest) -> Repository (highest).
 
 ```mermaid
 erDiagram
@@ -150,76 +232,7 @@ erDiagram
 
 (`artifact_type` needs to be replaced by `container`, `maven` and `npm` since we have overrides table in each artifact format.)
 
-These tables act in a way as [cascading settings](https://docs.gitlab.com/development/cascading_settings/). Their descriptions are exactly the same as the similarly named tables on the [organization level](#lifecycle-policies-and-access-rules).
-
-#### Query examples
-
-- Getting the policy of a given organization
-
-  ```sql
-  SELECT *
-  FROM organization_lifecycle_policies
-  WHERE organization_lifecycle_policies.organization_id = 123;
-  ```
-
-- Getting the policy of a given artifact repository
-
-  ```sql
-  SELECT *
-  FROM container_repository_lifecycle_policies
-  WHERE container_repository_lifecycle_policies.container_repository_id = 123;
-  ```
-
-- Updating a given policy
-
-  ```sql
-  UPDATE organization_lifecycle_policies
-  SET soft_delete = false
-  WHERE organization_id = 123;
-  ```
-
-- Creating a new lifecycle rule
-
-  ```sql
-  INSERT INTO organization_lifecycle_rules (organization_lifecycle_policies_id, rule_type,rule_configuration)
-  VALUES (123, 'keep_last_n', '{"count": 10}'::jsonb);
-  ```
-
-- Updating a lifecycle rule
-
-  ```sql
-  UPDATE organization_lifecycle_rules
-  SET rule_configuration = '{"count": 20}'::jsonb
-  WHERE id = 123;
-  ```
-
-- Destroying a lifecycle rule
-
-  ```sql
-  DELETE FROM organization_lifecycle_rules WHERE id = 123;
-  ```
-
-- Creating a new access rule
-
-  ```sql
-  INSERT INTO organization_container_access_rules (organization_id, action, minimum_access_level, pattern, target_field)
-  VALUES (123, 'download', 'developer', '^myapp-.*', 'image');
-  ```
-
-- Updating a new access rule
-
-  ```sql
-  UPDATE organization_container_access_rules
-  SET minimum_access_level = 'maintainer', pattern = '^myapp-prod-.*'
-  WHERE id = 123;
-  ```
-
-- Destroying a new access rule
-
-  ```sql
-  DELETE FROM organization_container_access_rules
-  WHERE id = 123;
-  ```
+These tables act in a way as [cascading settings](https://docs.gitlab.com/development/cascading_settings/). Their descriptions are exactly the same as the similarly named tables on the [registry level](#lifecycle-policies-and-access-rules).
 
 ### Container Repositories
 
@@ -242,7 +255,6 @@ erDiagram
     container_manifest_relationships ||--|| container_manifests : "has one (child_id)"
 
     container_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -331,7 +343,6 @@ erDiagram
     container_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
 
     container_virtual_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -374,8 +385,8 @@ erDiagram
 - Create a virtual repository
 
   ```sql
-  INSERT INTO container_virtual_repositories (organization_id, name, visibility)
-  VALUES (123, 'my-virtual-repo', 'private');
+  INSERT INTO container_virtual_repositories (name, visibility)
+  VALUES ('my-virtual-repo', 'private');
   ```
 
 - Create a virtual upstream
@@ -422,7 +433,6 @@ erDiagram
     maven_files ||--|| blob_storage_attachments : "has one"
 
     maven_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -485,7 +495,6 @@ erDiagram
     maven_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
 
     maven_virtual_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -528,8 +537,8 @@ erDiagram
 - Create a virtual repository
 
   ```sql
-  INSERT INTO maven_virtual_repositories (organization_id, name, visibility)
-  VALUES (123, 'my-virtual-repo', 'private');
+  INSERT INTO maven_virtual_repositories (name, visibility)
+  VALUES ('my-virtual-repo', 'private');
   ```
 
 - Create a virtual upstream
@@ -578,7 +587,6 @@ erDiagram
     npm_files ||--|| blob_storage_attachments : "has one"
 
     npm_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -648,7 +656,6 @@ erDiagram
     npm_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
 
     npm_virtual_repositories {
-        bigint organization_id FK "NOT NULL"
         string name "NOT NULL"
         string visibility "NOT NULL, public, private, internal"
     }
@@ -691,8 +698,8 @@ erDiagram
 - Create a virtual repository
 
   ```sql
-  INSERT INTO npm_virtual_repositories (organization_id, name, visibility)
-  VALUES (123, 'my-virtual-repo', 'private');
+  INSERT INTO npm_virtual_repositories (name, visibility)
+  VALUES ('my-virtual-repo', 'private');
   ```
 
 - Create a virtual upstream
@@ -742,23 +749,25 @@ erDiagram
     blob_storage_attachments ||--|| blob_storage_blobs : "has one"
 
     blob_storage_attachments {
-        bigint organization_id FK "NOT NULL"
+        bigint group_id FK "NOT NULL"
         bigint blob_storage_id FK "NOT NULL"
     }
 
     blob_storage_blobs {
-      bigint organization_id FK "NOT NULL"
+        bigint group_id FK "NOT NULL"
         string object_storage_key "NOT NULL"
         bigint attachment_counts
-        string sha256
-        string sha1
+        string sha256 "UNIQUE with group_id"
+        string sha1 "UNIQUE with group_id"
         string content_type
         string size
     }
 ```
 
-- **blob_storage_attachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here every time they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record.
-- **blob_storage_blobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used.
+- **blob_storage_attachments**: Tracks the usage of a given blob. Each client (Container, NPM or Maven repositories tables) needs to create a record here every time they want to use (create or re-use) a blob record. Each usage _needs_ to have a single record here. For example, two Maven packages having the exact same file should each reference a different attachment record which in turn references the same blob record. The `group_id` column is required for Cells sharding.
+- **blob_storage_blobs**: This table lists all file contents (as blobs) that are present on object storage. The object storage key is entirely stored on a dedicated column and not computed every time a blob is used. The `group_id` column scopes deduplication to a top-level group, with unique constraints on `[group_id, sha256]` and `[group_id, sha1]` ensuring blobs are deduplicated within each top-level group.
+
+The blob storage tables use `group_id` directly rather than `registry_id` because the blob storage feature is designed to be reusable outside the Unified Artifact Registry. This allows other features to leverage the same deduplication and storage infrastructure.
 
 ### Cleanup tasks
 
@@ -778,13 +787,13 @@ This blueprint establishes the high-level database primitives (attachment tracki
 
 ### Storage usage calculation
 
-The blob storage schema is designed to make organization-level storage usage calculations and attribution both accurate and efficient:
+The blob storage schema is designed to make registry-level storage usage calculations and attribution both accurate and efficient:
 
-- Blobs (and attachments) are scoped by `organization_id`, and deduplication happens **within** an organization only (see [ADR-002](002_organization_scoped_storage_deduplication.md)).
-- `blob_storage_blobs` has **one row per unique stored blob per organization**: for a given `organization_id`, each physical object in object storage is represented once.
+- Blobs and attachments are scoped to a registry, and deduplication happens **within** a registry only (see [ADR-002](002_organization_scoped_storage_deduplication.md)).
+- `blob_storage_blobs` has **one row per unique stored blob per registry**: each physical object in object storage is represented once per registry.
 - Physical blobs and `blob_storage_blobs` records are cleaned up asynchronously when they lose all attachments (via the [cleanup process](#cleanup-tasks)), so `blob_storage_blobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
 
-Thus, calculating storage usage for a given organization is a matter of summing the size of its blobs listed in `blob_storage_blobs`.
+Thus, calculating storage usage for a given registry is a matter of summing the size of its blobs listed in `blob_storage_blobs`.
 
 A separate ADR will describe storage usage calculation and attribution in more detail. This ADR focuses on the database primitives that facilitate those calculations and the rationale behind them.
 
@@ -796,15 +805,24 @@ A separate ADR will describe storage usage calculation and attribution in more d
   SELECT bsb.*
   FROM blob_storage_blobs bsb
   JOIN blob_storage_attachments bsa ON bsb.id = bsa.blob_storage_id
-  WHERE bsa.id = 789;
+  WHERE bsa.group_id = 123 AND bsa.id = 789;
   ```
 
-- Checking for a blob existence by sha256
+- Checking for a blob existence by sha256 within a top-level group
 
   ```sql
   SELECT 1 AS one
   FROM blob_storage_blobs
-  WHERE sha256 = 'abcd1234efgh5678...'
+  WHERE group_id = 123 AND sha256 = 'abcd1234efgh5678...'
+  LIMIT 1;
+  ```
+
+- Checking for a blob existence by sha1 within a top-level group
+
+  ```sql
+  SELECT 1 AS one
+  FROM blob_storage_blobs
+  WHERE group_id = 123 AND sha1 = 'abcd1234...'
   LIMIT 1;
   ```
 
@@ -813,7 +831,7 @@ A separate ADR will describe storage usage calculation and attribution in more d
   ```sql
   SELECT 1 AS one
   FROM blob_storage_attachments
-  WHERE blob_storage_id = 789
+  WHERE group_id = 123 AND blob_storage_id = 789
   LIMIT 1;
   ```
 
@@ -831,15 +849,17 @@ A separate ADR will describe storage usage calculation and attribution in more d
 
 5. **Blob storage isolation provides re-usability**: Blob storage tables are not tied to the Unified Artifact Management feature that we describe here. As such, this part can be re-used for file uploads needs in other areas.
 
-6. **Efficient storage accounting**: Organization-scoped deduplication and a deduplicated blob records per organization make organization-level storage usage queries simple and efficient.
+6. **Efficient storage accounting**: Registry-scoped deduplication and deduplicated blob records per registry make storage usage queries simple and efficient.
 
 ### Negative
 
-1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given organization leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats. Specialized views may be need to efficiently support these workflows.
+1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given registry leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats. Specialized views may be need to efficiently support these workflows.
 
 2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
 
 3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived via joins from format-specific tables through `blob_storage_attachments` to `blob_storage_blobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
+
+4. **Registry root table requires additional joins**: The `registries` table serves as an abstraction layer between the top-level group and the artifact registry tables. Since queries typically enter the system with a `group_id`, accessing registry-level data (lifecycle policies, access rules) requires joining through the `registries` table or using subqueries to resolve the `registry_id` first.
 
 ## Alternatives
 
