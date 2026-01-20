@@ -65,8 +65,6 @@ At GitLab, we take customer success seriously, and our Customer Success Engineer
 
 The [CSE operating rhythm](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/) outlines procedures CSEs use to engage with customers as well as how account owners can request CSE engagement outside of the normal operating rhythm during the customer lifecycle.
 
-[For the ARR thresholds for the CSE customer segment please reference this Wiki page](https://gitlab.com/gitlab-com/customer-success/csm/-/wikis/CSM-Segments) (GitLab Internal).
-
 ![Customer Lifecycle Journey CSE](/images/customer-success/csm/segment/cse/CustomerLifecycleJourneywithMetrics-ScaleCSE_Nov-2023.png)
 
 The [CSE DCI matrix](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) provided below is designed to serve as a guiding framework to improve collaboration across teams. Please note that this is applicable only to accounts interacting with a CSE. For accounts managed by a CSM or CSA, refer to the [CSMA's DCI](/handbook/customer-success/account-team/#customer-success-manager-csm/) on Rules of Engagement.
@@ -98,7 +96,7 @@ Comments: (C,I) - It will depend on the situation.
 
 #### **Journey Stage: Expand**
 
-| Activities | Tasks | CSE | AE | RM | SA | PS | Support | Executive Sponsor | Product and Engineering |
+| Activities | Tasks | CSE |  | Executive Sponsor | Product and Engineering |
 |--------------|------------|------|-----|----|----|----|------|----|-----|
 | Expansion Discovery | Identify and pursue upsell and cross-sell opportunities. | (C) |DRI|I|C|||(I)||
 | Account Health Checkups | Conduct regular assessments of account health to ensure ongoing customer success. | (C) |DRI|C,I|C|||||
@@ -107,7 +105,7 @@ Comments: (C),(I) - It will depend on the situation.
 
 #### **Journey Stage: Optimize & Renew**
 
-| Activities | Tasks | CSE | AE | RM | SA | PS | Support | Executive Sponsor | Product and Engineering |
+| Activities | Tasks | CSE |  | Product and Engineering |
 |--------------|------------|------|-----|----|----|----|------|----|-----|
 | Business Review (BR) | Conduct BRs to review successes, challenges, and future plans. |C|DRI|I|C|||C,I||
 | Renewal Discussions | Initiate early discussions about renewal, leveraging insights from the customer journey.|C,I|C|DRI|C|||I||
