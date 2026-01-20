@@ -162,7 +162,7 @@ If you don't get the results you expect and you are sure that your filter is cor
 
 ##### Useful filters
 
-- `kubernetes.container_name`: used to filter Kubernetes pods. `sidekiq`, `webservice`, `pages`, and more
+- `kubernetes.container_name`: used to filter Kubernetes pods like `sidekiq`, `webservice`, `pages`, and more
 - `correlation_id`: used to [find relevant log entries by correlation ID](https://docs.gitlab.com/administration/logs/tracing_correlation_id/)
 - `kubernetes.labels.release: gitlab`: Use this OpenSearch filter to find logs related to the GitLab application
 - `meta.feature_category`: Scope to a specific feature, like `webhooks`, `integrations`, `continuous_integration`, and more
