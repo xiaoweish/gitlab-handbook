@@ -23,7 +23,7 @@ However, the Organizations feature faces timeline and stability constraints that
 
 ### Organizations Timeline Assessment
 
-After consultation with the [Organizations team](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/), we identified these constraints:
+After consultation with the [Organizations team](/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/), we identified these constraints:
 
 1. **Availability timeline**: Organizations are not expected to be available across all installation types (GitLab.com, Self-Managed, Dedicated) within the Unified Artifact Registry project timeline
 2. **Stability uncertainty**: High uncertainty around Organizations introduces significant risk to forward compatibility
@@ -87,6 +87,7 @@ Customers with multiple top-level groups require additional setup:
 **Recommendation**: Create a dedicated top-level group exclusively for artifact management.
 
 **Rationale**:
+
 1. Centralizes all artifact management in a single location
 2. Facilitates future migration to Organizations (less restructuring needed)
 3. Aligns with GitLab's existing recommendation for organizational visibility features
@@ -103,6 +104,7 @@ Two scenarios exist:
 ### Scenario 1: Migration Before GA
 
 If Organizations stabilize before GA:
+
 - Migrate architecture to Organizations before GA
 - Minimal customer impact (early adopters only)
 - Clean transition without supporting both entities long-term
@@ -110,6 +112,7 @@ If Organizations stabilize before GA:
 ### Scenario 2: Migration After GA
 
 If Organizations stabilize after GA:
+
 - **Option A**: Maintain the feature at both levels (top-level groups and Organizations)
   - Higher maintenance burden
   - Gradual customer migration
@@ -142,7 +145,7 @@ This is **deferred, not rejected**. Once Organizations become stable, we will co
 ## References
 
 - [Organizations Development Documentation](https://docs.gitlab.com/ee/development/organization/)
-- [Organizations Team Handbook](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/)
+- [Organizations Team Handbook](/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/)
 - [GitLab Group Structure Recommendation](https://docs.gitlab.com/user/group/#group-structure)
 - [Cells Design Document](../../cells/)
 - [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - How scoping within top-level groups works
