@@ -116,71 +116,9 @@ Use long-term quarantine when:
 - You don't have immediate bandwidth available for this specific test.
 - Investigation is expected to take longer than 3 days.
 
-To use long-term quarantine:
-
-1. Ensure the test has valid `feature_category` metadata.
-1. Create a quarantine merge request with `quarantine: '<issue-url>'` metadata.
-1. Add the `~"quarantine"` label to the merge request.
-1. Link the merge request to the test failure issue.
+To use long-term quarantine, create a quarantine merge request with the appropriate metadata. For technical implementation details (RSpec syntax, Jest syntax, metadata types), see [Quarantining Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/quarantining_tests/).
 
 The maximum duration for long-term quarantine is 3 months (3 milestones or releases). The owner or Engineering Manager is alerted by the Quarantine Notification System that the test is to be deleted. The Quarantine Cleanup System then creates the deletion merge request to be actioned by the Pipeline DRI within a week.
-
-#### Quarantine metadata types
-
-When you quarantine a test, use one of the following quarantine types. If the reason for quarantine is not listed, consider contributing to this list.
-
-| Quarantine type | Description |
-|-----------------|-------------|
-| `:flaky` | This test fails intermittently. |
-| `:bug` | This test is failing due to a bug in the application. |
-| `:stale` | This test is outdated due to a feature change in the application and must be updated to fit the new changes. |
-| `:broken` | This test is failing because of a change to the test code or framework. |
-| `:waiting_on` | This test is quarantined temporarily due to an issue or merge request that is a prerequisite for this test to pass. |
-| `:investigating` | This test is a `:flaky` test but it might be blocking other merge requests and should be quarantined while it's under investigation. |
-| `:test_environment` | This test is failing due to problems with the test environment and will not be fixed within 24 hours. |
-| `:dependency` | This test is failing due to an external dependency the test is reliant on, but is outside of GitLab's control. |
-
-> ⚠️ Note: Be sure to include an issue in the quarantine metadata. This issue to capture information about the failure and assist in removing the test from quarantine.
-
-#### Examples
-
-```ruby
-it 'is flaky', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky }
-
-it 'is due to a bug', quarantine: {
-  issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345',
-  type: :bug
-}
-
-context 'when these tests rely on another MR', quarantine: {
-  type: :waiting_on,
-  issue: 'https://gitlab.com/gitlab-org/gitlab/-/merge_requests/12345'
-}
-```
-
-#### Nested contexts
-
-You should apply the quarantine tag to the outermost `describe` or `context` block that has tags relevant to the test being quarantined.
-
-```ruby
-# Good
-RSpec.describe 'Plan', :smoke, quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky } do
-  describe 'Feature' do
-    before(:context) do
-      # This before(:context) block is only executed in smoke quarantine jobs
-    end
-  end
-end
-
-# Bad
-RSpec.describe 'Plan', :smoke do
-  describe 'Feature', quarantine: { issue: 'https://gitlab.com/gitlab-org/quality/test-failure-issues/-/issues/12345', type: :flaky } do
-    before(:context) do
-      # This before(:context) block could be mistakenly executed in quarantine jobs that don't have the smoke tag
-    end
-  end
-end
-```
 
 ## Quarantine lifecycle
 
