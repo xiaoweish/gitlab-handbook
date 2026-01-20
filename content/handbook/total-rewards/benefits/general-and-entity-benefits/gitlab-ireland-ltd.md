@@ -478,6 +478,15 @@ Access tax savings on bicycles and public transport through TravelHub.
 
 </details>  
 
+## Mandatory Public Disclosure Reports
+
+<details markdown="1">
+<summary>2025</summary>
+
+- [2025 Ireland Gender Pay Gap Report](https://drive.google.com/file/d/1eDA3sZ4Zz6qPQT3l8uuvRAlia4i-BV36/view?usp=sharing)
+
+</details>
+
 ## Questions?  
 
 For any questions, reach out to our support teams:
