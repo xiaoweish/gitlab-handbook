@@ -14,6 +14,9 @@ participating-stages: []
 toc_hide: true
 ---
 
+<!-- This renders the design document header on the detail page, so don't remove it-->
+{{< engineering/design-document-header >}}
+
 ## Summary
 
 Static Reachability is a feature within GitLab's Dependency Scanning that determines whether a dependency is actively used (imported) by the application code. 
