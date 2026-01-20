@@ -82,21 +82,21 @@ Pairs to avoid
 
 | Designer           | Design Pair              |
 |--------------------|--------------------------|
-| Michael Le         | Bonnie Tsang             |
+| Sascha Eggenberger | Michael Le               |
 | Diego Adams        | Katie Macoy              |
-| Veethika Mishra    | Alex Fracazo             |
-| Julia Miocene      | Jason Hung               |
-| Mark Unthank       | Timothy Noah             |
+| Veethika Mishra    | Alex Fracazo & Bonnie Tsang |
+| Julia Miocene      | Timothy Noah             |
+| Mark Unthank       | Dan Mizzi-Harris         |
 | Sayo Bittencourt   | Pedro Moreira da Silva   |
-| Sascha Eggenberger | Dan Mizzi-Harris         |
-| Camellia Yang      | Torian Parker            |
-| Andrew Cummins     | Jesse Young              |
+| Jason Hung         | Camellia Yang            |
+| Andrew Cummins     | Erhan D'Silva            |
 | Alyssa Trinh       | Austin Regnery           |
-| Chad Lavimoniere   | Erhan D'Silva            |
+| Chad Lavimoniere   | Torian Parker            |
 | Emily Bauman       | Concho Saez              |
 | Ilonah Pelaez      | Jesse Hoek               |
 | Jeremy Elder       | Michael Moyers           |
 | Michael Fangman    | Nick Leonard             |
 | Sam Reiss          | Jaclyn Touchstone        |
-| Andrew Bacon       | Lina Fowler, Libor Vanc  |
+| Jesse Young        | Lina Fowler              |
+| Andrew Bacon       | Libor Vanc               |
 | Becka Lippert      | Nick Brandt              |
