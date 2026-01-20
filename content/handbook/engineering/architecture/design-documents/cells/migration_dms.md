@@ -67,7 +67,7 @@ For this migration to succeed, we need to meet several key requirements:
 
 We're explicitly not trying to achieve:
 
-- Zero-downtime migration with Change Data Capture (that's a future consideration)
+- Zero-downtime migration with Change Data Capture (not sure, but that _might be a_ future consideration)
 - Bi-directional or ongoing replication between clouds
 - Direct migration from the production primary database
 
