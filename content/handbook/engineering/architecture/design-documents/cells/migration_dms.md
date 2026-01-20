@@ -1,5 +1,5 @@
 ---
-title: "Cells: Organization postgres migration"
+title: "Cells: Organization Postgres migration"
 status: proposed
 creation-date: "2025-01-15"
 authors: [ "@pravar" ]
@@ -20,7 +20,7 @@ This document serves as the foundational reference for our first cohort of organ
 
 Our primary objectives for this migration are:
 
-- Successfully migrate approximately 600GB of PostgreSQL data from the GCP Patroni archived replica to the AWS protocell RDS instance
+- Successfully migrate approximately 600GB of PostgreSQL data from the GCP Patroni archived replica to the AWS Protocell RDS instance
 - Take advantage of the existing cross-cloud VPN infrastructure (specifically the GCP HA VPN connected to AWS Transit Gateway) to securely transfer data
 - Achieve a consistent data transfer rate of approximately 6-9MB per second during the full load phase
 - Create a repeatable and well-documented migration pattern that we can use for future cohort migrations
@@ -55,7 +55,7 @@ For this migration to succeed, we need to meet several key requirements:
 
 **Data Integrity**: Every row of data must be accurately transferred. We'll validate that checksums match between source and target to ensure nothing was corrupted or lost during transfer.
 
-**Source Isolation**: The migration must read from an patroni archived replica, never from the production patroni database. This ensures we don't impact live traffic or create replication slots on production.
+**Source Isolation**: The migration must read from an Patroni archived replica, never from the production Patroni database. This ensures we don't impact live traffic or create replication slots on production.
 
 **Security**: All data crossing between clouds must be encrypted using VPN tunnels. No unencrypted data should traverse the internet.
 
@@ -185,7 +185,7 @@ sequenceDiagram
 
 We are not migrating directly from our production primary database. Instead, we create an archived replica—essentially a read-only copy of the database at a specific point in time. This approach has several important benefits. First, it completely isolates the migration traffic from production workloads, so our live systems aren't affected by the heavy I/O of reading 600GB of data. Second, we don't need to create replication slots on the production primary, which can cause performance issues. Third, we get a consistent snapshot of the data at a specific moment, which makes validation easier.
 
-The archived replica is created from a point-in-time snapshot of the patroni production database. It runs on GCP VM that has plenty of memory to handle the read workload. The storage is about 1TB of SSD, and it sits in a private network within the GCP VPC. Only the DMS migration user has access to this replica, and that user has read-only permissions.
+The archived replica is created from a point-in-time snapshot of the Patroni production database. It runs on GCP VM that has plenty of memory to handle the read workload. The storage is about 1TB of SSD, and it sits in a private network within the GCP VPC. Only the DMS migration user has access to this replica, and that user has read-only permissions.
 
 ### Target Database: AWS Aurora PostgreSQL
 
@@ -275,7 +275,7 @@ We track several key metrics throughout the migration:
 ### Rollback Strategy
 
 There's no real "rollback" concept in DMS because there's nothing to roll back to, since the source was never modified in the first place.
-DMS doesn't remove anything from the source. Our patroni archived replica source remains completely intact with all its data after the migration completes.
+DMS doesn't remove anything from the source. Our Patroni archived replica source remains completely intact with all its data after the migration completes.
 It would just read from the source and writes to the target, functioning essentially as a replication tool rather than a "move" operation.
 
 ---
