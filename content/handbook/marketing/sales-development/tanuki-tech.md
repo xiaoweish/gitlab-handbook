@@ -16,13 +16,11 @@ How do we measure success? The specific goals for this program are:
 * Decrease time to value for sales development new hires (we want to equip our new team members to be successful quickly).
 * **Job placement for team members who complete our program.** We want the people that we develop here as part of our sales development program to be abundantly prepared for their next role whether that's in sales, marketing, or somewhere else.
 
-The average coding bootcamp here in the United States costs 13.5k and graduates report an average starting salary of 67k (CourseReport 2020). Our goal is to far exceed the job placement and starting salary metrics of our peer institutions, **completely as a free value to our team members as part of being part of this organization.**
-
 ## Guiding Principles
 
 * Enablement should be powerful and effective. If there is something that you feel would help our organization and is currently missing or have suggestions for improvement, let us know.
 * Enablement should be quick and effective. We are not trying to inundate you with information to eat up all of your time. Most courses in our curriculum are designed to take up around two hours including examination.
-* We test often and we test behaviors that apply to your actual job. Research shows that the most effective teachers consistently test more than their peers. **Do not get discouraged if you fail a test; it is better to fail in front of a peer who is trying to help you than in front of a customer.**
+* We test often and we test behaviors that apply to your actual job. Research shows that the most effective teachers consistently test more than their peers.
 * Classes are generally offered in hybrid format (live and recorded options). Examinations are mostly offered in a written format.
 * All classes are available on demand. Classes may be found on [LevelUp](https://levelup.edcast.com/home).
 
@@ -31,12 +29,12 @@ The average coding bootcamp here in the United States costs 13.5k and graduates 
 **100s -**
 
 TT100: Introduction to Technology
-> Serves as an introduction to the technology industry and GitLab's space in it. In this course, we will explain fundamental concepts such as applications, operations, and the hybrid cloud. We will also explain why technology has been the main driver of innovation in the twenty-first century.
+> Goes over team member opportunity and as well as an introduction to the technology industry and GitLab's place in it.
 >
 > 3 credit hours
 
 TT101: Introduction to GitLab
-> GitLab is an extremely promising suite of technologies that is broad as well as deep. In this course, we will introduce GitLab and explain why it is such a special piece of technology.
+> GitLab is an extremely promising suite of technologies that is broad as well as deep. In this course, we will introduce GitLab and its story, value drivers, pricing, and next evolution.
 >
 > 3 credit hours
 
@@ -46,7 +44,7 @@ TT102: The People of Technology
 > 3 credit hours
 
 TT103: Getting Started
-> Teaches account research and ranking and how to get started here. Also goes over cold call best practices.
+> Covers account research and ranking and how to get started here. Also goes over cold call best practices.
 >
 > 3 credit hours
 
@@ -83,17 +81,17 @@ TT201: Partnering with Sales - Good to Great (Goals)
 > 3 credit hours
 
 TT210: GitLab Create and CI/CD
-> In this class, we go indepth explaining create and plan functionality. Topics include GitLab's SCM and Agile featureset and competitive differentiators.
+> In this class, we go indepth explaining create and CI/CD functionality, value drivers, differentiation, and how they fit into our sales motions.
 >
 > 3 credit hours
 
 TT211: GitLab Security and Compliance
-> In this class, we will learn about verify and security functionality. Topics include waterfall versus agile, continuous integration, software testing, devsecops, and automation.
+> In this class, we go indepth explaining security and compliance functionality, value drivers, differentiation and how they fit into our sales motions.
 >
 > 3 credit hours
 
 TT220: GitLab Plan, Registry, Observability
-> In this class, we will learn about package, configure, and release functionality. Topics include how software is packaged and ultimately released (rolling deployments, A/B testing, etc.).
+> In this class, we go indepth explaining plan, registry and observability functionality, value drivers, differentiation and how they fit into our sales motions.
 >
 > 3 credit hours
 
@@ -130,7 +128,7 @@ TT252: Objection Handling
 **300s -**
 
 TT300: Solution Selling
-> Learn some of our customers' biggest technical initiatives and how to use them within our sales conversations (cloud migrations, automation, infrastructure as code, and microservices). Also covers the difference between product selling and solution selling.
+> In this class we cover product sales versus solution sales and explain the top initatives for CTOs today.
 >
 > 3 credit hours
 
@@ -195,20 +193,15 @@ To hand in written exams:
 ## Enrollment
 
 Coursework will be assigned at the beginning of each quarter. To see your assigned coursework, see [here](https://docs.google.com/spreadsheets/d/1P7QvZ09F8OT7LJTeMRYbu6_Oxjw9UdouaJ5Oeo8SU8k/edit?usp=sharing).
-
-* To complete coursework virtually, take classes at your on pace on [LevelUp](https://university.gitlab.com/pages/sales-development).
+* To complete coursework virtually, take classes at your on pace on [LevelUp](https://levelup.edcast.com/home).
 * Some sessions are offered live. Those that are offered live will be communicated to team members.
 
 ## Onboarding
 
 All team members are required to meet certain enablement milestones by the end of their first and third months. To see these requirements, see "Sales Development Leveling" below.
 
-* For links to the Tanuki Tech courses, see [here](https://university.gitlab.com/pages/sales-development).
-* For the link to the onboarding checklist, see [here](https://docs.google.com/spreadsheets/d/14YdcHbQizanNRf-emYOdow6UP_Z246pIHo_KIWrrzyU/edit#gid=1023692240).
-* For the link to Inbound (SDR), see [here](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Inbound%20(SDR)%22%5D).
-* For the link to Outbound (BDR), see [here](https://university.gitlab.com/pages/sales-development?labels=%5B%22Sales%20Development%22%5D&values=%5B%22Outbound%20(BDR)%22%5D).
-
-For Inbound (SDR) and Outbound (BDR), take the quiz at the end to pass.
+* For links to the Tanuki Tech courses, see [here](https://levelup.edcast.com/home).
+* For the link to the onboarding checklist, see [here](https://docs.google.com/spreadsheets/d/14YdcHbQizanNRf-emYOdow6UP_Z246pIHo_KIWrrzyU/edit#gid=1023692240) - see the SDR and BDR tabs for each role.
 
 ## Sales Development Leveling
 
@@ -217,7 +210,7 @@ To qualify for promotions, sales development team members are required to keep u
 | Tenure         | SDR         | BDR         |
 | -------------- | ----------- | ----------- |
 | First month    | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist |
-| Third month    | TT105, Getting Started for Sales Development, Sales Quick Starts | TT105, Getting Started for Business Development |
+| Third month    | TT105, Getting Started for Sales Development, Sales Quick Starts | TT105, Getting Started for Business Development, Sales Quick Starts |
 | Second quarter | TT120, TTT201, T210, TT211 | TT120, TT201, TT210, TT211 |
 | Third quarter  | TT200, TT220, TT252, TT300 | TT200, TT220, TT252, TT300 |
 | Fourth quarter | Getting Started for Business Development, TT310, TT330 | TT330 |
@@ -227,4 +220,3 @@ To see your current progress, see [here](https://docs.google.com/spreadsheets/d/
 ## Tanuki Tech Faculty
 
 * [Christopher Wang](/handbook/company/team/#cs.wang) currently serves as the first dean of Tanuki Tech.
-* [Ed Bao](https://gitlab.com/ebao2) serves as a teaching assistant for Tanuki Tech.
