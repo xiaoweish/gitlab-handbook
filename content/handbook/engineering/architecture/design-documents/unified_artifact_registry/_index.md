@@ -74,8 +74,6 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
-**⚠️ Important Note on Organizations Dependency**: This blueprint is currently designed around [Organizations](https://docs.gitlab.com/user/organization/). However, Organizations may not be ready for use soon enough for this initiative. This blueprint is therefore subject to significant changes once the feasibility and timeline for Organizations are clarified.
-
 ## Summary
 
 <!--
@@ -89,36 +87,40 @@ community members.
 A good summary is probably at least a paragraph in length.
 -->
 
-The Unified Artifact Registry is a **new SKU** for GitLab that provides enterprise organizations with a centralized, organization-level artifact registry. This new product offering enables GitLab to compete directly with standalone tools like JFrog Artifactory and Sonatype Nexus.
+The Unified Artifact Registry is a **new SKU** for GitLab that provides enterprises with centralized artifact management. This new product offering enables GitLab to compete directly with standalone tools like JFrog Artifactory and Sonatype Nexus.
 
-Unlike GitLab's current fragmented approach with project-level package and container registries, the Unified Artifact Registry provides enterprises with centralized control, visibility, and management of all artifacts (containers, packages, ML models, etc.) across their organization.
+Unlike GitLab's current fragmented approach with project-level package and container registries, the Unified Artifact Registry provides enterprises with centralized control, visibility, and management of all artifacts (containers, packages, ML models, etc.).
 
 As a new SKU, the Unified Artifact Registry targets large enterprises (1,000+ users) who currently rely on external tools and need tool consolidation, cost optimization, and centralized governance. The registry will offer:
 
-- **Organization-level artifact management** with a unified control plane
+- **Top-level group artifact management** with a unified control plane
 - **Virtual repositories** that aggregate multiple upstream sources (public registries, cloud providers, legacy tools)
 - **AI-powered configuration assistance** and cost optimization
 - **Migration tooling** to onboard from other providers and existing GitLab package and container registries
-- **Content-addressable storage** with organization-level deduplication
+- **Content-addressable storage** with top-level group deduplication
 - **Multi-format support** starting with Docker, Maven, and npm
 
-The architecture aligns with GitLab's Cells strategy, using organizations as the primary sharding and isolation boundary. Rather than enhancing existing registries, we are building a new registry from the ground up that is free from backward compatibility constraints and can implement modern, event-driven architecture from the start.
+Rather than enhancing existing registries, we are building a new registry from the ground up that is free from backward compatibility constraints and can implement modern, event-driven architecture from the start.
 
 This initiative began with an [internal proposal](https://gitlab.com/gitlab-org/gitlab/-/issues/568349) and evolved into an [extended specification document](https://gitlab.com/gitlab-org/ci-cd/package-stage/unified-artifact-management/-/blob/main/blueprint.md) (internal, work in progress) containing comprehensive design and implementation details including user journeys, detailed capabilities, database schemas, and a phased implementation roadmap. This architecture blueprint provides the high-level design and architectural decisions that are SAFE for public disclosure, while the extended internal document contains additional strategic details not suitable for public sharing.
 
 ## Glossary
 
-- **Organization**: The top-level entity in GitLab that serves as the primary isolation and sharding boundary. Organizations contain workspaces, repositories, and all artifacts. Each organization has independent storage, cost attribution, and deduplication scope.
-- **Workspace**: A logical grouping of repositories within an organization, used to organize artifacts by team, security domain, or product line. Workspaces enable organizational structure mapping and workspace-scoped access controls. (Post-MVP feature) **Note**: The term "workspace" is subject to UX validation and approval to avoid potential confusion with the workspaces feature in remote development environments.
-- **Repository**: A typed container for artifacts of a specific format (Docker, Maven, npm, etc.). Repositories can be either Local (for storing an organization's own artifacts) or Virtual (for aggregating upstream sources).
-- **Local Repository**: A repository that stores artifacts published by the organization. Artifacts are persisted in content-addressable storage and managed with organization-level lifecycle policies.
+- **Top-Level Group**: The highest-level group entity in GitLab, serving as the primary isolation and sharding boundary. Top-level groups contain workspaces, repositories, and all artifacts. Each top-level group has independent storage, cost attribution, and deduplication scope.
+- **Workspace**: A logical grouping of repositories within a top-level group that organizes artifacts by team, security domain, or product line. Workspaces enable organizational structure mapping and workspace-scoped access controls. (Post-MVP feature). The term "workspace" is subject to UX validation to avoid confusion with the workspaces feature in remote development environments.
+- **Repository**: A typed container for artifacts of a specific format (Docker, Maven, npm, etc.). Repositories are either Local (stores the top-level group's own artifacts) or Virtual (aggregates upstream sources).
+- **Local Repository**: A repository that stores artifacts published by the top-level group. Content-addressable storage persists artifacts; top-level group lifecycle policies manage them.
 - **Virtual Repository**: A proxy/aggregation layer that caches artifacts from multiple upstream sources (public registries, cloud providers, legacy tools). Virtual repositories provide unified access to both local and remote artifacts.
-- **Content-Addressable Storage (CAS)**: A storage approach where all artifacts are identified and stored by their SHA256 hash. This enables automatic deduplication, immutable storage paths, and integrity verification.
+- **Content-Addressable Storage (CAS)**: A storage approach where artifacts use their SHA256 hash as both identifier and storage key. This enables automatic deduplication, immutable storage paths, and integrity verification.
 - **Artifact**: A versioned software package (Docker image, Maven package, npm module, etc.) stored in the registry. Artifacts consist of metadata and one or more blobs/files.
-- **Blob**: The raw content of an artifact (container layers, package files, etc.). Blobs are stored using content-addressable storage and deduplicated within an organization.
-- **Upstream Source**: An external artifact registry that a virtual repository proxies and caches from. Examples include Maven Central, npmjs.com, Docker Hub, AWS ECR, JFrog Artifactory, or other GitLab repositories.
-- **Deduplication**: The automatic elimination of duplicate artifact storage within an organization. When identical content (same SHA256 hash) is uploaded multiple times, only one copy is stored optimizing object storage usage and cost.
+- **Blob**: The raw content of an artifact (container layers, package files, etc.). Content-addressable storage stores and deduplicates blobs within each top-level group.
+- **Upstream Source**: An external artifact registry providing cached content to virtual repositories. Examples include Maven Central, npmjs.com, Docker Hub, AWS ECR, JFrog Artifactory, or other GitLab repositories.
+- **Deduplication**: The automatic elimination of duplicate storage within a top-level group. When identical content (same SHA256 hash) is uploaded multiple times, only one copy is stored, optimizing object storage usage and cost.
 - **OCI (Open Container Initiative)**: An open governance structure for creating industry standards around container formats and runtimes. OCI defines specifications for container images and distribution that extend beyond Docker's original format.
+- **MVP (Minimum Viable Product)**: The first release phase (Phase 1) covering ~30% of enterprise use cases with core artifact storage, virtual repositories, and basic lifecycle management. Establishes the foundation for customer adoption.
+- **GA (General Availability)**: The milestone when the Unified Artifact Registry reaches production-ready status for all customers across all installation types (GitLab.com, Self-Managed, Dedicated).
+- **SKU (Stock Keeping Unit)**: A distinct product offering. The Unified Artifact Registry is a new premium SKU for GitLab, separate from the existing free-tier package and container registries.
+- **RBAC (Role-Based Access Control)**: An access control model where permissions are assigned based on roles (guest, reporter, developer, maintainer, owner) at the top-level group, workspace, or repository level.
 
 ## Motivation
 
@@ -140,8 +142,8 @@ problem is not well-defined or design details not yet established.
 
 GitLab's current artifact management is fragmented and project-centric, with fundamental architectural constraints:
 
-- **Project-level coupling**: All artifacts (container images, packages) are tightly bound to individual projects, creating a 1:N management burden where N can be hundreds or thousands of projects in large organizations
-- **No centralized visibility**: Organizations cannot see or manage their entire artifact landscape across hundreds or thousands of projects. Basic questions like "What artifacts does our organization have?", "What's our total storage cost?" or "In which project is this artifact used?" are difficult to answer efficiently
+- **Project-level coupling**: All artifacts (container images, packages) are tightly bound to individual projects, creating a 1:N management burden where N can be hundreds or thousands of projects in large corporations
+- **No centralized visibility**: Customers cannot see or manage their entire artifact landscape across hundreds or thousands of projects. Basic questions like "What artifacts do we have?", "What's our total storage cost?" or "In which project is this artifact used?" are difficult to answer efficiently
 - **Separate implementations**: Package registry (Rails) and container registry (Go, forked from Docker Distribution) are completely separate applications built incrementally over 6+ years with different architectures, preventing unified experiences
 - **Repetitive configuration overhead**: Security policies, lifecycle rules, and access controls must be configured per-project, creating enormous operational overhead with limited inheritance or centralization mechanisms
 - **Event data silos**: Critical usage and security events are scattered across services with no centralized harvesting mechanism, preventing intelligent insights or automation. Security features like container scanning are reactive (acting after changes) rather than proactive (acting during or before changes)
@@ -167,11 +169,10 @@ This initiative aligns with GitLab's strategic objectives and represents an opti
 - **Team expertise**: The Package stage has 6+ years of experience operating package and container registries, providing deep understanding of what works, what doesn't, and what customers actually need versus what we thought they needed
 - **Technology maturity**: Modern storage systems, event streaming platforms, and AI/ML capabilities now exist that weren't available when our current registries were designed
 - **Clean break advantage**: Starting fresh without automated migration right out of the gate gives us velocity and architectural freedom to build the right architecture for today's requirements rather than yesterday's constraints
-- **Market opportunity**: While most competitors focus on traditional artifact management, we can leapfrog with an AI-native, organization-scoped solution
+- **Market opportunity**: While most competitors focus on traditional artifact management, we can leapfrog with an AI-native, top-level scoped solution
 
 **Alignment:**
 
-- **[Cells Architecture](../cells/)**: Organizations serve as the natural sharding boundary, enabling clean isolation and independent scaling. Building at the Organization level ensures native compatibility with this architecture
 - **AI Integration**: Event-rich foundation from day one enables AI-powered configuration assistance, cost optimization, and predictive capabilities outlined in the [AI-Enhanced Artifact Management vision](https://unified-artifact-management-965acd.gitlab.io/)
 - **Enterprise Positioning**: Directly competes with JFrog and Nexus in the enterprise artifact management market
 - **Platform Consolidation**: Eliminates the need for external artifact management tools
@@ -186,13 +187,13 @@ List the specific goals / opportunities of the document.
 - What are other less tangible opportunities here?
 -->
 
-1. **Provide organization-level artifact management** that eliminates project-level fragmentation and enables centralized control
+1. **Provide top-level group artifact management** that eliminates project-level fragmentation and enables centralized control
 2. **Enable seamless migration** from JFrog Artifactory and Sonatype Nexus with tooling, validation, and safety controls
 3. **Deliver AI-powered optimization** including configuration assistance, cost recommendations, and predictive insights
 4. **Support virtual repositories** that aggregate upstream sources (public registries, cloud providers, legacy tools) with caching
 5. **Reduce platform engineering effort** through automation, templates, and AI assistance
 6. **Achieve cost savings** through deduplication, lifecycle policies, and optimization recommendations
-7. **Align with Cells architecture** using organizations as the primary isolation and sharding boundary
+7. **Better align with Cells architecture** using top-level groups as the primary isolation and sharding boundary
 8. **Support multi-format artifacts** including containers (Docker, OCI), packages (Maven, npm), and future formats
 
 ### Non-Goals
@@ -205,8 +206,8 @@ optional.
 -->
 
 1. **Enhancing existing registries**: This is a new registry SKU, not an evolution of current package/container registries. The existing package and container registries will continue to exist in parallel with no current plans for sunset. The Free tier will continue to use the current container registry and package registry tools, while the Unified Artifact Registry will be available as a premium feature for paid tiers. Building new avoids the risk of disrupting tier 0 tools (mission-critical production systems) that enterprise customers depend on daily, while also eliminating backward compatibility constraints that would slow development and prevent optimal design decisions
-2. **Supporting group-level artifact management**: Organizations are the isolation boundary, not groups
-3. **Providing instance-wide deduplication**: Deduplication is scoped to organizations for clear cost attribution
+2. **Supporting nested group artifact management**: Top-level groups are the isolation boundary, not nested subgroups
+3. **Providing instance-wide deduplication**: Deduplication is scoped to top-level groups for clear cost attribution
 4. **Supporting all artifact formats in MVP**: Starting with Docker, Maven, npm (additional formats in v1.0 and beyond)
 
 ## Proposal
@@ -272,10 +273,10 @@ TODO: Document expected usage patterns and performance targets based on current 
 
 #### Expected Enterprise Scale
 
-- Repositories per organization
+- Repositories per top-level group
 - Artifacts per repository
-- Total storage per organization (typical and maximum)
-- Concurrent users per organization
+- Total storage per top-level group (typical and maximum)
+- Concurrent users per top-level group
 
 ### Phased Implementation
 
@@ -283,12 +284,12 @@ The implementation follows a three-phase approach prioritized to enable customer
 
 #### MVP (Phase 1)
 
-**Goal**: Table stakes for customer adoption, covering ~30% of enterprise use cases with organization-level management.
+**Goal**: Table stakes for customer adoption, covering ~30% of enterprise use cases with top-level group management.
 
 **Artifact Storage & Management:**
 
 - Multi-format support (Docker, Maven, npm)
-- Content-addressable storage with organization-level deduplication
+- Content-addressable storage with top-level group deduplication
 - Metadata management
 - Basic artifact operations (upload, download, delete, tag)
 - Version management
@@ -298,7 +299,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 
 - Repository types (local/virtual)
 - Typed repositories per format
-- Organization-level repositories (no workspaces)
+- Top-level group repositories (no workspaces)
 - Repository configuration
 
 **Virtual Repositories:**
@@ -312,7 +313,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 
 **Access Control:**
 
-- Organization-level RBAC
+- Top-level group RBAC
 - Authentication methods (personal access tokens, deploy tokens, CI/CD job tokens)
 - Visibility controls (public, internal, private)
 
@@ -326,7 +327,7 @@ The implementation follows a three-phase approach prioritized to enable customer
 
 **Analytics & Observability:**
 
-- Organization dashboard with unified visibility
+- Top-level group dashboard with unified visibility
 - Download tracking
 - Storage usage and trends
 - Basic audit logging
@@ -340,9 +341,9 @@ The implementation follows a three-phase approach prioritized to enable customer
 
 **Success Criteria for MVP:**
 
-- Customers can publish and retrieve Docker, Maven, and npm artifacts through organization-level repositories
+- Customers can publish and retrieve Docker, Maven, and npm artifacts through top-level group repositories
 - Virtual repositories successfully proxy and cache artifacts from public upstream sources
-- Organization administrators can configure lifecycle policies that apply across all repositories
+- Top-level group administrators can configure lifecycle policies that apply across all repositories
 - API performance meets or exceeds existing package/container registry benchmarks
 - GitLab CI/CD pipelines can seamlessly publish artifacts with embedded metadata
 - Early adopter customers validate the platform with production workloads
@@ -426,8 +427,9 @@ each alternative solution/path.
 
 Key architectural decisions are documented as Architecture Decision Records (ADRs):
 
-1. [ADR-001: Organization-Level Scope](decisions/001_organization_level_scope.md) - The entire registry operates at the organization level
-2. [ADR-002: Organization-Scoped Storage Deduplication](decisions/002_organization_scoped_storage_deduplication.md) - Deduplication scoped to organizations rather than instance-wide
+0. [ADR-000: Top-Level Groups as Anchor Point](decisions/000_top_level_groups_as_anchor_point.md) - Why the registry anchors to top-level groups instead of Organizations
+1. [ADR-001: Top-Level Group Scope](decisions/001_top_level_group_scope.md) - The entire registry operates at the top-level group
+2. [ADR-002: Top-Level Group-Scoped Storage Deduplication](decisions/002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups rather than instance-wide
 3. [ADR-003: Content-Addressable Storage](decisions/003_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
 4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
 5. [ADR-005: System Requirements and Technology Stack](decisions/005_system_requirements_and_technology_stack.md) - Infrastructure components and performance/scale requirements

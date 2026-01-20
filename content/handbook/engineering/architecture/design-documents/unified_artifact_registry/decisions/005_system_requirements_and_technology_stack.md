@@ -75,12 +75,12 @@ The Unified Artifact Registry will use the following technology stack:
 
 ### 3. Blob Storage Backend: Object Storage
 
-**Purpose**: Content-addressable storage for artifact deduplication with support for organization-level deduplication and compatibility with GitLab's consolidated object storage.
+**Purpose**: Content-addressable storage for artifact deduplication with support for top-level group deduplication and compatibility with GitLab's consolidated object storage.
 
 **Use Cases**:
 
 - Store actual artifact data (container layers, package files, binary blobs)
-- Support organization-level deduplication (see [ADR-002](002_organization_scoped_storage_deduplication.md))
+- Support top-level group deduplication (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md))
 - Enable efficient garbage collection and lifecycle management
 - Support multi-region replication and disaster recovery
 
@@ -263,8 +263,8 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 
 ## References
 
-- [ADR-001: Organization-Level Scope](001_organization_level_scope.md) - The entire registry operates at the organization level
-- [ADR-002: Organization-Scoped Storage Deduplication](002_organization_scoped_storage_deduplication.md) - Deduplication scoped to organizations
+- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group
+- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups
 - [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
 - [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Database schema organization
 - [GitLab Object Storage Documentation](https://docs.gitlab.com/administration/object_storage/)

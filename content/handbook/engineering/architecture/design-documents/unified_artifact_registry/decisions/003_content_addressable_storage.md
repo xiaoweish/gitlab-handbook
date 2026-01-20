@@ -32,26 +32,26 @@ We evaluated three approaches for managing deduplication:
 
 ## Decision
 
-**We will use content-addressable storage with SHA256-based identification and organization-scoped deduplication.**
+**We will use content-addressable storage with SHA256-based identification and top-level group scoped deduplication.**
 
 All artifacts are identified by their SHA256 content hash, enabling:
 
-- Automatic deduplication within organizations (identical content stored once per organization) - see [ADR-002](002_organization_scoped_storage_deduplication.md)
+- Automatic deduplication within top-level groups (identical content stored once per top-level group) - see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)
 - Immutable content paths (integrity verification through content hash)
-- Efficient storage utilization within organizational boundaries
+- Efficient storage utilization within top-level group boundaries
 - Clear integrity verification through hash comparison
 
-**Deduplication scope is limited to within individual organizations**, not instance-wide (see [ADR-002](002_organization_scoped_storage_deduplication.md)). This provides storage efficiency within each organization while maintaining clear boundaries for security, predictable performance, and cost attribution.
+**Deduplication scope is limited to within individual top-level groups**, not instance-wide (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)). This provides storage efficiency within each top-level group while maintaining clear boundaries for security, predictable performance, and cost attribution.
 
 ### Storage Path Strategy (Under Evaluation)
 
-The storage hierarchy uses multi-level sharding to ensure efficient access patterns and organization-level isolation:
+The storage hierarchy uses multi-level sharding to ensure efficient access patterns and top-level group isolation:
 
 ```plaintext
 artifact_registry/
-├── {org_hash[0..1]}/
-│   └── {org_hash[2..3]}/
-│       └── {org_hash[4..-1]}/
+├── {group_hash[0..1]}/
+│   └── {group_hash[2..3]}/
+│       └── {group_hash[4..-1]}/
 │           ├── objects/
 │           │   └── {obj_key[0..1]}/
 │           │       └── {obj_key[2..3]}/
@@ -62,7 +62,7 @@ artifact_registry/
 
 Where:
 
-- `org_hash`: SHA256 hash of the organization's ID (immutable identifier) for organization-level isolation
+- `group_hash`: SHA256 hash of the top-level group's ID (immutable identifier) for top-level group isolation
 - `obj_key`: The content identifier (implementation options detailed below)
 - `upload_id`: UUID for temporary upload sessions
 
@@ -113,8 +113,8 @@ To be filled once a decision is made on the path and two-phase strategies descri
 
 ## References
 
-- [ADR-001: Organization-Level Scope](001_organization_level_scope.md) - The entire registry operates at the organization level
-- [ADR-002: Organization-Scoped Storage Deduplication](002_organization_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (organization vs instance-wide)
+- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group
+- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (top-level group vs instance-wide)
 - [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Shows ~95% of images are not shared across top-level namespaces
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
 - [Cells Design Document](../../cells/)
