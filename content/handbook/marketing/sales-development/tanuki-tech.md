@@ -24,7 +24,7 @@ The average coding bootcamp here in the United States costs 13.5k and graduates 
 * Enablement should be quick and effective. We are not trying to inundate you with information to eat up all of your time. Most courses in our curriculum are designed to take up around two hours including examination.
 * We test often and we test behaviors that apply to your actual job. Research shows that the most effective teachers consistently test more than their peers. **Do not get discouraged if you fail a test; it is better to fail in front of a peer who is trying to help you than in front of a customer.**
 * Classes are generally offered in hybrid format (live and recorded options). Examinations are mostly offered in a written format.
-* All classes are available on demand. Recordings and assets (slides, exams) are listed [here](https://university.gitlab.com/pages/sales-development) under "Sales Development."
+* All classes are available on demand. Classes may be found on [LevelUp](https://levelup.edcast.com/home).
 
 ## Curriculum
 
@@ -45,8 +45,8 @@ TT102: The People of Technology
 >
 > 3 credit hours
 
-TT103: Calls and Credit
-> Teaches cold call best practices and what it means to make a cold call here. As part of onboarding we do two mock calls: one for a director of engineering (target buyer) and one for an application architect (technical influencer). Also covers quota and compensation.
+TT103: Getting Started
+> Teaches account research and ranking and how to get started here. Also goes over cold call best practices.
 >
 > 3 credit hours
 
@@ -65,7 +65,7 @@ TT110: Competitive
 >
 > 3 credit hours
 
-TT120: GitLab Workshop 1
+TT120: GitLab Workshop
 > This is a hands-on workshop where we use GitLab to update our very own website (no technical skills required). Learn the product by using it in action.
 >
 > 3 credit hours
@@ -82,17 +82,17 @@ TT201: Partnering with Sales - Good to Great (Goals)
 >
 > 3 credit hours
 
-TT210: GitLab Create and Plan
+TT210: GitLab Create and CI/CD
 > In this class, we go indepth explaining create and plan functionality. Topics include GitLab's SCM and Agile featureset and competitive differentiators.
 >
 > 3 credit hours
 
-TT211: GitLab Verify and Secure
+TT211: GitLab Security and Compliance
 > In this class, we will learn about verify and security functionality. Topics include waterfall versus agile, continuous integration, software testing, devsecops, and automation.
 >
 > 3 credit hours
 
-TT220: GitLab Package, Configure, and Release
+TT220: GitLab Plan, Registry, Observability
 > In this class, we will learn about package, configure, and release functionality. Topics include how software is packaged and ultimately released (rolling deployments, A/B testing, etc.).
 >
 > 3 credit hours
@@ -117,7 +117,7 @@ TT250: Social Selling with LinkedIn (deprecated)
 >
 > 3 credit hours
 
-TT251: Competitive Workshop
+TT251: Competitive Workshop (deprecated)
 > In this class, we talk about our biggest competitive differentiators and how to utilize them in sales conversations.
 >
 > 3 credit hours
@@ -129,12 +129,12 @@ TT252: Objection Handling
 
 **300s -**
 
-TT300: Advanced Sales Conversations
+TT300: Solution Selling
 > Learn some of our customers' biggest technical initiatives and how to use them within our sales conversations (cloud migrations, automation, infrastructure as code, and microservices). Also covers the difference between product selling and solution selling.
 >
 > 3 credit hours
 
-TT301: Security as a Differentiator
+TT301: Security as a Differentiator (deprecated)
 > Security is our biggest differentator with our competitors. This class goes over how to leverage this differeniator in our sales conversations.
 >
 > 3 credit hours
@@ -159,11 +159,6 @@ TT331: Alumni Stories
 >
 > 3 credit hours
 
-TT332: Leadership Perspectives
-> This is a class where we will have rotating speakers speak on different leadership perspectives. We will specifically introduce topic such as strategic leadership, organizational leadership, and people leadership. This class is great for those considering team lead or management positions.
->
-> 3 credit hours
-
 TT380: Technical Questions for Sales (deprecated)
 > This is a class offered by the sales enablement organization equipping salespeople to answer the most commonly asked technical questions. You may see the curriculum [here](/handbook/sales/training/technical-questions-for-sales/). This class is delivered async only.
 >
@@ -176,13 +171,13 @@ TT381: The Sales Required 7 (deprecated)
 
 **Role-Based Classes -**
 
-Inbound:
-> Covers inbound workflow best practices (call, email, Drift), time management and note taking.
+Getting Started for Sales Development:
+> Covers the various lead types and follow up, MQL scoring and general best practices.
 >
 > 5 credit hours
 
-Outbound:
-> Covers the different modalities of outreach (call, email, LinkedIn), identifying focus accounts and personas, time management, note taking, and best practices for working with sales.
+Getting Started for Business Development:
+> Covers the different outreach channels (call, email, LinkedIn), account research, and general best practices.
 >
 > 5 credit hours
 
@@ -195,7 +190,7 @@ To hand in written exams:
 * Make a copy of the exam template by clicking an exam link listed. For example see [here](https://docs.google.com/document/d/138nZb8Lz6z6R7xOwGZFkmcTh-QC4ADEFq3aQU3Y1GwM/copy).
 * Rename the generated file appropriately using appropriate syntax. As an example this would be for Ed Bao: `TT100 - Introduction to Technology (Ed Bao)`.
 * Change file [ownership](https://support.google.com/drive/answer/2494892?hl=en&co=GENIE.Platform%3DDesktop) to Christopher Wang and allow some time for grading (one week on average).
-* Note: if your assignment hasn't been graded for over three weeks, we likely made a mistake. Let us know and we'll fix the issue.
+* Notes: visual guide [here](https://docs.google.com/presentation/d/123r0K3jlt8g4X78m7h7VUTujchfC7sbA-YOJNcQYNpU/edit). Also if your assignment hasn't been graded for over three weeks, we likely made a mistake. Let us know and we'll fix the issue.
 
 ## Enrollment
 
@@ -222,10 +217,10 @@ To qualify for promotions, sales development team members are required to keep u
 | Tenure         | SDR         | BDR         |
 | -------------- | ----------- | ----------- |
 | First month    | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist |
-| Third month    | TT105, Getting Started for Sales Development, Sales Quick Starts | TT105, Getting Started for Business Development, Sales Quick Starts |
-| Second quarter | TT120, TTT201, T210, TT211, TT251 | TT120, TT201, TT210, TT211, TT251 |
+| Third month    | TT105, Getting Started for Sales Development, Sales Quick Starts | TT105, Getting Started for Business Development |
+| Second quarter | TT120, TTT201, T210, TT211 | TT120, TT201, TT210, TT211 |
 | Third quarter  | TT200, TT220, TT252, TT300 | TT200, TT220, TT252, TT300 |
-| Fourth quarter | Getting Started for Business Development, TT301, TT310, TT330 | TT301, TT330 |
+| Fourth quarter | Getting Started for Business Development, TT310, TT330 | TT330 |
 
 To see your current progress, see [here](https://docs.google.com/spreadsheets/d/1P7QvZ09F8OT7LJTeMRYbu6_Oxjw9UdouaJ5Oeo8SU8k/edit?usp=sharing).
 
