@@ -149,7 +149,7 @@ A centralized Go package manages all CA analyzer events:
 **Pros**:
 
 - Keeps related data together in one place
-- Leverages existing security report infrastructure
+- Builds on existing security report infrastructure and the ingestion logic that defines how events are defined, processed and stored in Snowflake.
 - Single artifact to manage and store
 
 **Cons**:
@@ -174,7 +174,7 @@ A centralized Go package manages all CA analyzer events:
 - Requires joining events using scan_uuid
 - More events generated per scan
 
-### 4. Event Data Storage: Fast Columns vs. JSON Extra Field
+### 3. Event Data Storage: Fast Columns vs. JSON Extra Field
 
 **Decision**: Store important filtering/joining data in property/label/value columns; Avoid as much as possible storing additional data in the extra JSON field
 
@@ -195,9 +195,7 @@ A centralized Go package manages all CA analyzer events:
 
 - Requires careful planning of what goes where
 
----
-
-### 5. Centralized Event Registry vs. Distributed Event Definitions
+### 4. Centralized Event Registry vs. Distributed Event Definitions
 
 **Decision**: Create a centralized Go package for all CA analyzer events
 
@@ -216,7 +214,7 @@ A centralized Go package manages all CA analyzer events:
 - Adds complexity: changes require updates in 2 projects (event registry + analyzer)
 - Adds a dependency between projects
 
-### 7. Gemnasium Flavor Differentiation
+### 5. Gemnasium Flavor Differentiation
 
 **Decision**: Distinguish between the 3 Gemnasium flavors directly in the event names. This eliminates the need for a separate field to indicate which Gemnasium flavor the data refers to—the information is encoded in the event name itself.
 
