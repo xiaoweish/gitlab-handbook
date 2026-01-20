@@ -12,13 +12,14 @@ toc_hide: true
 
 The Unified Artifact Registry needs a database organization that takes into account:
 
-- **Different access patterns**: Artifact management clients will use their own protocol which is highly different from a format to another.
+- **Different access patterns**: Artifact management clients will use their own protocol which is highly different from one format to another.
 - **Scalability**: Artifacts storage can quickly go into millions of rows stored.
 - **Performance**: Given the two previous points, we still want to maintain fast execution times on read queries which will be the vast majority of the operations.
 - **Previous pitfalls**: The current container and package registry data organization is showing some cracks ([example](https://gitlab.com/groups/gitlab-org/-/work_items/16000), [example](https://gitlab.com/groups/gitlab-org/-/epics/9415)) that we will avoid here.
 
-Before diving in the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
+Before diving into the decisions, a few notes on the following schemas. These are mainly for improving the readability given the amount of tables to present.
 
+- This document describes the core tables of the feature. Additional tables will be required for sub-features and are not described here. For example, see [Cleanup tasks](#cleanup-tasks) for background on auxiliary tables needed for blob storage cleanup.
 - Table names have been shortened for readability. They will share a common prefix that is not shown here (e.g., `artifacts_registry_container_repositories`).
 - Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups.
 - Several common columns, such as primary keys or timestamps, are omitted for clarity.
@@ -62,9 +63,9 @@ erDiagram
 ```
 
 - **groups**: Represents the top-level group that owns and manages all artifact repositories. Defined in GitLab's core schema.
-- **registries**: The root table for the Unified Artifact Registry, anchored to a top-level group. The `group_id` has a unique constraint ensuring one registry per top-level group. All other registry tables reference this table via `registry_id`. The `enabled` flag allows disabling the entire registry for a top-level group. Other simple registry wide settings will level here.
+- **registries**: The root table for the Unified Artifact Registry, anchored to a top-level group. The `group_id` has a unique constraint ensuring one registry per top-level group. All other registry tables reference this table via `registry_id`. The `enabled` flag allows disabling the entire registry for a top-level group. Other simple registry-wide settings will live here.
 - **lifecycle_policies**: Defines lifecycle management configuration at the registry level, serving as the default policy for all repositories. When enabled, associated lifecycle rules are applied registry-wide. These policies can be [overridden](#repository-level-overrides) by repository-level policies. For example, this contains if a delete is a soft (data still available) or a hard one (data physically removed).
-- **lifecycle_rules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the registry level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for a 1 month only).
+- **lifecycle_rules**: Specifies individual retention and cleanup rules that govern specific artifacts lifecycle behavior at the registry level. These rules apply to all repositories unless [overridden](#repository-level-overrides) at the repository level. The number of lifecycle rules per policy record will be limited to prevent performance degradation during rule evaluation. This is used for users to specify, for example, how long certain artifacts are kept around (for example, Maven snapshots files could be kept for 1 month only).
 
 ```mermaid
 erDiagram
@@ -157,7 +158,7 @@ erDiagram
   VALUES ((SELECT id FROM registries WHERE group_id = 123), 'download', 'developer', '^myapp-.*', 'image');
   ```
 
-- Updating a new access rule
+- Updating an access rule
 
   ```sql
   UPDATE container_access_rules
@@ -165,7 +166,7 @@ erDiagram
   WHERE id = 123;
   ```
 
-- Destroying a new access rule
+- Destroying an access rule
 
   ```sql
   DELETE FROM container_access_rules
@@ -238,7 +239,7 @@ These tables act in a way as [cascading settings](https://docs.gitlab.com/develo
 
 The challenge in this part is to adhere to the [OCI Distribution Spec v1.1](https://github.com/opencontainers/distribution-spec/blob/main/spec.md).
 
-<!--TODO This link will not live for long since its an artifact output-->
+<!--TODO This link will not live for long since it's an artifact output-->
 The approach was heavily inspired by the [GitLab Container Registry schema](https://gitlab.com/gitlab-org/container-registry/-/jobs/12449560500/artifacts/file/db-DAG.png).
 
 ```mermaid
@@ -336,11 +337,13 @@ The `container_blobs` table does not directly store the container registry physi
 
 ```mermaid
 erDiagram
-    container_virtual_repository_upstreams ||--|| container_virtual_repositories : "has one"
-    container_virtual_repository_upstreams ||--|| container_virtual_upstreams : "has one"
-    container_virtual_upstreams ||--o{ container_virtual_remote_cache_entries: "has many"
-    container_virtual_upstreams ||--o{ container_virtual_local_cache_entries: "has many"
+    container_virtual_repositories ||--o{ container_virtual_repository_upstreams : "has many"
+    container_virtual_repository_upstreams ||--o| container_virtual_remote_upstreams : "has one (optional)"
+    container_virtual_repository_upstreams ||--o| container_virtual_local_upstreams : "has one (optional)"
+    container_virtual_remote_upstreams ||--o{ container_virtual_remote_cache_entries : "has many"
+    container_virtual_local_upstreams ||--o{ container_virtual_local_cache_entries : "has many"
     container_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+    container_virtual_local_cache_entries ||--|| blob_storage_attachments : "has one"
 
     container_virtual_repositories {
         string name "NOT NULL"
@@ -349,35 +352,42 @@ erDiagram
 
     container_virtual_repository_upstreams {
         bigint container_virtual_repository_id FK "NOT NULL"
-        bigint container_virtual_upstream_id FK "NOT NULL"
+        bigint container_virtual_remote_upstream_id FK "nullable, mutually exclusive"
+        bigint container_virtual_local_upstream_id FK "nullable, mutually exclusive"
         int position "NOT NULL"
     }
 
-    container_virtual_upstreams {
+    container_virtual_remote_upstreams {
         string name "NOT NULL"
         string url "NOT NULL"
         string username
         string password
     }
 
+    container_virtual_local_upstreams {
+        string name "NOT NULL"
+        bigint container_repository_id FK "NOT NULL"
+    }
+
     container_virtual_remote_cache_entries {
-        bigint container_virtual_upstream_id FK "NOT NULL"
+        bigint container_virtual_remote_upstream_id FK "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 
     container_virtual_local_cache_entries {
-        bigint container_virtual_upstream_id FK "NOT NULL"
-        bigint container_blob_id FK "NOT NULL"
+        bigint container_virtual_local_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 ```
 
 - **container_virtual_repositories**: The virtual repository for container images.
-- **container_virtual_upstreams**: The virtual upstream representing the upstream registry (can be local or remote). Includes credentials to access this upstream.
-- **container_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
-- **container_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
-- **container_virtual_local_cache_entries**: Represents a reference to a locally existing blob.
+- **container_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams. Each entry references either a remote upstream or a local upstream (mutually exclusive).
+- **container_virtual_remote_upstreams**: Represents a remote upstream registry. Includes URL and credentials to access the external registry.
+- **container_virtual_local_upstreams**: Represents a local upstream that references an existing container repository within the same registry.
+- **container_virtual_remote_cache_entries**: Represents a cached copy of a file pulled from a remote upstream. Creates a new blob storage attachment.
+- **container_virtual_local_cache_entries**: Represents a reference to an artifact from a local upstream. Creates a new blob storage attachment to track this additional use of the existing blob.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 #### Query examples
@@ -389,18 +399,32 @@ erDiagram
   VALUES ('my-virtual-repo', 'private');
   ```
 
-- Create a virtual upstream
+- Create a remote upstream
 
   ```sql
-  INSERT INTO container_virtual_upstreams (name, url, username, password)
+  INSERT INTO container_virtual_remote_upstreams (name, url, username, password)
   VALUES ('docker-hub', 'https://registry.hub.docker.com', 'myuser', 'mypassword');
   ```
 
-- Associate a virtual repository and a virtual upstream
+- Create a local upstream
 
   ```sql
-  INSERT INTO container_virtual_repository_upstreams (container_virtual_repository_id, container_virtual_upstream_id, position)
-  VALUES (456, 789, 1);
+  INSERT INTO container_virtual_local_upstreams (name, container_repository_id)
+  VALUES ('internal-repo', 456);
+  ```
+
+- Associate a virtual repository with a remote upstream
+
+  ```sql
+  INSERT INTO container_virtual_repository_upstreams (container_virtual_repository_id, container_virtual_remote_upstream_id, position)
+  VALUES (123, 789, 1);
+  ```
+
+- Associate a virtual repository with a local upstream
+
+  ```sql
+  INSERT INTO container_virtual_repository_upstreams (container_virtual_repository_id, container_virtual_local_upstream_id, position)
+  VALUES (123, 101, 2);
   ```
 
 - Check if a remote cache entry has a given relative path
@@ -408,7 +432,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM container_virtual_remote_cache_entries
-  WHERE container_virtual_upstream_id = 789 AND relative_path = 'library/nginx/latest'
+  WHERE container_virtual_remote_upstream_id = 789 AND relative_path = 'library/nginx/latest'
   LIMIT 1;
   ```
 
@@ -417,7 +441,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM container_virtual_local_cache_entries
-  WHERE container_virtual_upstream_id = 789 AND relative_path = 'library/nginx/latest'
+  WHERE container_virtual_local_upstream_id = 101 AND relative_path = 'library/nginx/latest'
   LIMIT 1;
   ```
 
@@ -458,12 +482,12 @@ erDiagram
 - **maven_repositories**: The container of multiple packages. Each repository can host multiple packages identified by group ID and artifact ID.
 - **maven_packages**: Represents a Maven package identified by [its group ID and artifact ID](https://maven.apache.org/pom.html#Maven_Coordinates) (e.g., `com.example:myapp`).
 - **maven_versions**: Stores individual [versions](https://maven.apache.org/pom.html#Maven_Coordinates) of a Maven package (e.g., `1.0.0`, `2.1.3-SNAPSHOT`).
-- **maven_files**: Represents individual files within a Maven version. Usually JAR, POM, sources, javadoc and checksums files. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
+- **maven_files**: Represents individual files within a Maven version. Usually JAR, POM, sources, Javadoc, and checksums files. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
-In Maven clients world, digests (`sha1`, `md5`) [have an important role to play](https://maven.apache.org/resolver/about-checksums.html). We will need them for each file stored. It would be more efficient to store them at the [blob storage blobs table](#blob-storage) since they depend on the file content.
+In the Maven client world, digests (`sha1`, `md5`) [have an important role to play](https://maven.apache.org/resolver/about-checksums.html). We will need them for each file stored. It would be more efficient to store them at the [blob storage blobs table](#blob-storage) since they depend on the file content.
 
-We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`maven_packages` and `maven_versions`) to ease this access pattern.
+We are not storing the package name, in this case, the group ID and artifact ID, and the version in the same table. The reason is that the UI will access this data by package name. Imagine a tree-like UI where the package name is a folder and opening that one, you have one subfolder for each version. This first request will need to list the folders, package names. Opening a folder will trigger a request to list all subfolders, package versions. Thus, we have two dedicated tables (`maven_packages` and `maven_versions`) to ease this access pattern.
 
 #### Query examples
 
@@ -484,15 +508,17 @@ We are not storing the package name, in this case, the group ID and artifact ID,
   WHERE mf.maven_version_id = 456 AND mf.file_name = 'myapp-1.0.0.jar';
   ```
 
-### Maven virtual repositories
+### Maven Virtual Repositories
 
 ```mermaid
 erDiagram
-    maven_virtual_repository_upstreams ||--|| maven_virtual_repositories : "has one"
-    maven_virtual_repository_upstreams ||--|| maven_virtual_upstreams : "has one"
-    maven_virtual_upstreams ||--o{ maven_virtual_remote_cache_entries: "has many"
-    maven_virtual_upstreams ||--o{ maven_virtual_local_cache_entries: "has many"
+    maven_virtual_repositories ||--o{ maven_virtual_repository_upstreams : "has many"
+    maven_virtual_repository_upstreams ||--o| maven_virtual_remote_upstreams : "has one (optional)"
+    maven_virtual_repository_upstreams ||--o| maven_virtual_local_upstreams : "has one (optional)"
+    maven_virtual_remote_upstreams ||--o{ maven_virtual_remote_cache_entries : "has many"
+    maven_virtual_local_upstreams ||--o{ maven_virtual_local_cache_entries : "has many"
     maven_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+    maven_virtual_local_cache_entries ||--|| blob_storage_attachments : "has one"
 
     maven_virtual_repositories {
         string name "NOT NULL"
@@ -501,35 +527,42 @@ erDiagram
 
     maven_virtual_repository_upstreams {
         bigint maven_virtual_repository_id FK "NOT NULL"
-        bigint maven_virtual_upstream_id FK "NOT NULL"
+        bigint maven_virtual_remote_upstream_id FK "nullable, mutually exclusive"
+        bigint maven_virtual_local_upstream_id FK "nullable, mutually exclusive"
         int position "NOT NULL"
     }
 
-    maven_virtual_upstreams {
+    maven_virtual_remote_upstreams {
         string name "NOT NULL"
         string url "NOT NULL"
         string username
         string password
     }
 
+    maven_virtual_local_upstreams {
+        string name "NOT NULL"
+        bigint maven_repository_id FK "NOT NULL"
+    }
+
     maven_virtual_remote_cache_entries {
-        bigint maven_virtual_upstream_id FK "NOT NULL"
+        bigint maven_virtual_remote_upstream_id FK "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 
     maven_virtual_local_cache_entries {
-        bigint maven_virtual_upstream_id FK "NOT NULL"
-        bigint maven_file_id FK "NOT NULL"
+        bigint maven_virtual_local_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 ```
 
 - **maven_virtual_repositories**: The virtual repository for Maven packages.
-- **maven_virtual_upstreams**: The virtual upstream representing the upstream Maven repository (can be local or remote). Includes credentials to access this upstream.
-- **maven_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
-- **maven_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
-- **maven_virtual_local_cache_entries**: Represents a reference to a locally existing Maven file.
+- **maven_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams. Each entry references either a remote upstream or a local upstream (mutually exclusive).
+- **maven_virtual_remote_upstreams**: Represents a remote upstream Maven repository. Includes URL and credentials to access the external repository.
+- **maven_virtual_local_upstreams**: Represents a local upstream that references an existing Maven repository within the same registry.
+- **maven_virtual_remote_cache_entries**: Represents a cached copy of a file pulled from a remote upstream. Creates a new blob storage attachment.
+- **maven_virtual_local_cache_entries**: Represents a reference to an artifact from a local upstream. Creates a new blob storage attachment to track this additional use of the existing blob.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 #### Query examples
@@ -541,18 +574,32 @@ erDiagram
   VALUES ('my-virtual-repo', 'private');
   ```
 
-- Create a virtual upstream
+- Create a remote upstream
 
   ```sql
-  INSERT INTO maven_virtual_upstreams (name, url, username, password)
+  INSERT INTO maven_virtual_remote_upstreams (name, url, username, password)
   VALUES ('central', 'https://repo.maven.apache.org/maven2', 'myuser', 'mypassword');
   ```
 
-- Associate a virtual repository and a virtual upstream
+- Create a local upstream
 
   ```sql
-  INSERT INTO maven_virtual_repository_upstreams (maven_virtual_repository_id, maven_virtual_upstream_id, position)
-  VALUES (456, 789, 1);
+  INSERT INTO maven_virtual_local_upstreams (name, maven_repository_id)
+  VALUES ('internal-repo', 456);
+  ```
+
+- Associate a virtual repository with a remote upstream
+
+  ```sql
+  INSERT INTO maven_virtual_repository_upstreams (maven_virtual_repository_id, maven_virtual_remote_upstream_id, position)
+  VALUES (123, 789, 1);
+  ```
+
+- Associate a virtual repository with a local upstream
+
+  ```sql
+  INSERT INTO maven_virtual_repository_upstreams (maven_virtual_repository_id, maven_virtual_local_upstream_id, position)
+  VALUES (123, 101, 2);
   ```
 
 - Check if a remote cache entry has a given relative path
@@ -560,7 +607,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM maven_virtual_remote_cache_entries
-  WHERE maven_virtual_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
+  WHERE maven_virtual_remote_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
   LIMIT 1;
   ```
 
@@ -569,7 +616,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM maven_virtual_local_cache_entries
-  WHERE maven_virtual_upstream_id = 789 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
+  WHERE maven_virtual_local_upstream_id = 101 AND relative_path = 'com/example/myapp/1.0.0/myapp-1.0.0.jar'
   LIMIT 1;
   ```
 
@@ -621,10 +668,10 @@ erDiagram
 - **npm_packages**: Represents an npm package identified by its name and optional scope (e.g., `@myorg/mypackage`).
 - **npm_versions**: Stores individual versions of an npm package with embedded package.json metadata.
 - **npm_tags**: Provides [NPM distribution tags](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag) (e.g., `latest`, `next`, `beta`) that point to specific package versions.
-- **npm_files**: Represents the files for an npm package version. It's mainly tarball archives. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
+- **npm_files**: Represents the files for an npm package version. These are mainly tarball archives. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
-Similar to [Maven](#maven-repositories), package names and version are stored in two different tables for the exact same reason.
+Similar to [Maven](#maven-repositories), package names and versions are stored in two different tables for the exact same reason.
 
 #### Query examples
 
@@ -649,11 +696,13 @@ Similar to [Maven](#maven-repositories), package names and version are stored in
 
 ```mermaid
 erDiagram
-    npm_virtual_repository_upstreams ||--|| npm_virtual_repositories : "has one"
-    npm_virtual_repository_upstreams ||--|| npm_virtual_upstreams : "has one"
-    npm_virtual_upstreams ||--o{ npm_virtual_remote_cache_entries: "has many"
-    npm_virtual_upstreams ||--o{ npm_virtual_local_cache_entries: "has many"
+    npm_virtual_repositories ||--o{ npm_virtual_repository_upstreams : "has many"
+    npm_virtual_repository_upstreams ||--o| npm_virtual_remote_upstreams : "has one (optional)"
+    npm_virtual_repository_upstreams ||--o| npm_virtual_local_upstreams : "has one (optional)"
+    npm_virtual_remote_upstreams ||--o{ npm_virtual_remote_cache_entries : "has many"
+    npm_virtual_local_upstreams ||--o{ npm_virtual_local_cache_entries : "has many"
     npm_virtual_remote_cache_entries ||--|| blob_storage_attachments : "has one"
+    npm_virtual_local_cache_entries ||--|| blob_storage_attachments : "has one"
 
     npm_virtual_repositories {
         string name "NOT NULL"
@@ -662,35 +711,42 @@ erDiagram
 
     npm_virtual_repository_upstreams {
         bigint npm_virtual_repository_id FK "NOT NULL"
-        bigint npm_virtual_upstream_id FK "NOT NULL"
+        bigint npm_virtual_remote_upstream_id FK "nullable, mutually exclusive"
+        bigint npm_virtual_local_upstream_id FK "nullable, mutually exclusive"
         int position "NOT NULL"
     }
 
-    npm_virtual_upstreams {
+    npm_virtual_remote_upstreams {
         string name "NOT NULL"
         string url "NOT NULL"
         string username
         string password
     }
 
+    npm_virtual_local_upstreams {
+        string name "NOT NULL"
+        bigint npm_repository_id FK "NOT NULL"
+    }
+
     npm_virtual_remote_cache_entries {
-        bigint npm_virtual_upstream_id FK "NOT NULL"
+        bigint npm_virtual_remote_upstream_id FK "NOT NULL"
         bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 
     npm_virtual_local_cache_entries {
-        bigint npm_virtual_upstream_id FK "NOT NULL"
-        bigint npm_file_id FK "NOT NULL"
+        bigint npm_virtual_local_upstream_id FK "NOT NULL"
+        bigint blob_storage_attachment_id FK "NOT NULL"
         string relative_path "NOT NULL"
     }
 ```
 
 - **npm_virtual_repositories**: The virtual repository for npm packages.
-- **npm_virtual_upstreams**: The virtual upstream representing the upstream npm registry (can be local or remote). Includes credentials to access this upstream.
-- **npm_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams.
-- **npm_virtual_remote_cache_entries**: Represents a local copy of a file pulled from a remote upstream.
-- **npm_virtual_local_cache_entries**: Represents a reference to a locally existing npm file.
+- **npm_virtual_repository_upstreams**: The table that joins virtual repositories and upstreams. Each virtual repository has an ordered list of upstreams. Each entry references either a remote upstream or a local upstream (mutually exclusive).
+- **npm_virtual_remote_upstreams**: Represents a remote upstream npm registry. Includes URL and credentials to access the external registry.
+- **npm_virtual_local_upstreams**: Represents a local upstream that references an existing npm repository within the same registry.
+- **npm_virtual_remote_cache_entries**: Represents a cached copy of a file pulled from a remote upstream. Creates a new blob storage attachment.
+- **npm_virtual_local_cache_entries**: Represents a reference to an artifact from a local upstream. Creates a new blob storage attachment to track this additional use of the existing blob.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 #### Query examples
@@ -702,18 +758,32 @@ erDiagram
   VALUES ('my-virtual-repo', 'private');
   ```
 
-- Create a virtual upstream
+- Create a remote upstream
 
   ```sql
-  INSERT INTO npm_virtual_upstreams (name, url, username, password)
+  INSERT INTO npm_virtual_remote_upstreams (name, url, username, password)
   VALUES ('npm-registry', 'https://registry.npmjs.org', 'myuser', 'mypassword');
   ```
 
-- Associate a virtual repository and a virtual upstream
+- Create a local upstream
 
   ```sql
-  INSERT INTO npm_virtual_repository_upstreams (npm_virtual_repository_id, npm_virtual_upstream_id, position)
-  VALUES (456, 789, 1);
+  INSERT INTO npm_virtual_local_upstreams (name, npm_repository_id)
+  VALUES ('internal-repo', 456);
+  ```
+
+- Associate a virtual repository with a remote upstream
+
+  ```sql
+  INSERT INTO npm_virtual_repository_upstreams (npm_virtual_repository_id, npm_virtual_remote_upstream_id, position)
+  VALUES (123, 789, 1);
+  ```
+
+- Associate a virtual repository with a local upstream
+
+  ```sql
+  INSERT INTO npm_virtual_repository_upstreams (npm_virtual_repository_id, npm_virtual_local_upstream_id, position)
+  VALUES (123, 101, 2);
   ```
 
 - Check if a remote cache entry has a given relative path
@@ -721,7 +791,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM npm_virtual_remote_cache_entries
-  WHERE npm_virtual_upstream_id = 789 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
+  WHERE npm_virtual_remote_upstream_id = 789 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
   LIMIT 1;
   ```
 
@@ -730,7 +800,7 @@ erDiagram
   ```sql
   SELECT 1 AS one
   FROM npm_virtual_local_cache_entries
-  WHERE npm_virtual_upstream_id = 789 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
+  WHERE npm_virtual_local_upstream_id = 101 AND relative_path = '@myorg/mypackage/1.0.0/mypackage-1.0.0.tgz'
   LIMIT 1;
   ```
 
@@ -738,9 +808,9 @@ erDiagram
 
 The blob storage data organization has been done under the following assumptions:
 
-- we don't need to handle one-to-many associations to blobs. This is handled by the blob storage clients area. Thus, we only need one-to-one association.
-- we need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
-- additionally, we might want to track the different origins of each usage for a single blob.
+- We don't need to handle one-to-many associations to blobs. This is handled by the blob storage clients area. Thus, we only need one-to-one association.
+- We need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
+- Additionally, we might want to track the different origins of each usage for a single blob.
 
 The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](003_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
 
@@ -775,13 +845,13 @@ To understand the above approach, it is important to understand the challenges o
 
 On one side, we can have one or many attachments that are deleted as part of parent objects being destroyed (a package being destroyed or a cleanup policy being executed and removing hundreds of files).
 
-On the other side, we can't simply remove records from the blobs table as they reference a file on object storage. As such, we need a cleanup task that will take the blob record remove it and also remove the file on object storage. This can't be done by the database. We need a callback that will be implemented as a background process.
+On the other side, we can't simply remove records from the blobs table as they reference a file on object storage. As such, we need a cleanup task that will take the blob record, remove it, and also remove the file on object storage. This can't be done by the database. We need a callback that will be implemented as a background process.
 
 Before handling a blob for destruction, the backend needs to make sure that it's not used anymore by any part (due to deduplication). That's where the attachments table fills a crucial role: it records the usage of a given blob. The cleanup task can simply ask if a `blob_id` is used in the attachments table. If that's a no, then the blob is clear to be removed.
 
 Even though we have `attachment_counts` on the `blob_storage_blobs` table, it's important to not rely on it for the cleanup part. In the past, updating counter introduced [a challenging situation where concurrent updates can fail due to resource contention](https://gitlab.com/gitlab-org/gitlab/-/issues/24469). This problem has been solved by using delayed counters where their value is updated with a delay. As such, they don't necessarily reflect the immediate situation which is not ideal for the cleanup tasks. That is why we need accurate usage tracking and the `blob_storage_attachments` table provides that.
 
-This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `blob_storage_attachments` record. From that point, everything else is taken care by the blob storage part.
+This approach also unlocks a very clear situation for engineers working on each blob storage client: there is nothing to do to delete physical files. It is enough to simply use the database foreign key cascade delete to remove the `blob_storage_attachments` record. From that point, everything else is taken care of by the blob storage part.
 
 This blueprint establishes the high-level database primitives (attachment tracking, blob storage organization) that can enable cleanup processes, but the specific implementation details (triggers, background job logic, performance analysis) are left for later detailed specification work.
 
@@ -853,7 +923,7 @@ A separate ADR will describe storage usage calculation and attribution in more d
 
 ### Negative
 
-1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given registry leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats. Specialized views may be need to efficiently support these workflows.
+1. **Mixed artifact formats data access is more challenging**: Accessing data that mixes the artifact types is more challenging. For example, a page listing all the repositories of all artifact formats under a given registry leads to joining data from multiple tables. This join will not scale well as we add support for more artifact formats. Specialized views may be needed to efficiently support these workflows.
 
 2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
 
