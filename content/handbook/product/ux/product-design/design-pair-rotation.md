@@ -28,55 +28,7 @@ Collaborating on key activities offers a unique opportunity to broaden your know
 
 This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-year) (from 2025-08-01 until 2026-01-31).
 
-<!-- TIP: To update the table below, create the schedule in a temporary spreadsheet, and then copy/paste the rows into an online markdown generator (https://www.google.com/search?q=copy-table-in-excel-and-paste-as-a-markdown-table) -->
-
-<!-- TIP: If using AI, here is a skeletal prompt you can fill out and put into your AI of choice.
-
-Note: You can get the markdown version of the tables of old pairings here: https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/?sort=updated_desc&state=merged&search=design%20pair&first_page_size=20. Since sometimes the original list gets updated, look for the latest MR that updates the pairings from 6 months ago and 1 year ago. Open the MR, go to the diff view, click the kabab menu and select "View file @ [Hash]".
-
-AI PROMPT
-
-I'd like some help creating a table of design pairings. This is a pairing of two designers to be "design buddies" for 6 months.
-I have a list of people to pair and then some changes to the list of people and finally some constraints to apply to the new pairings.
-I'd like the output to be a table in pastable markdown format that meets those changes and constraints.
-Note: If there is an odd number of pairings, create one group of 3 (putting two people in one column), but still match the constraints
-
-Here is the current pairing:
-
-| Designer          | Design Pair            |
-|-------------------|------------------------|
-| Name              | Name                   |
-| Name              | Name                   |
-
-Here is the previous pairing (before current)
-
-| Designer          | Design Pair            |
-|-------------------|------------------------|
-| Name              | Name                   |
-| Name              | Name                   |
-
-Note: The current pairing table should be used to get the names of the designers to include the pairings, then apply the changes noted below, then apply the pairing contraints after that to create the final pairing table.
-
-Changes to designers being paired:
-
-Designers to add into pairings
-* Name
-* Name
-
-Designers to remove from all pairings
-* Name
-* Name
-
-Pairing constraints:
-
-Pairs to guarantee
-* Name and Name
-* Name and Name
-
-Pairs to avoid
-* Anyone paired in the current pairing rotation
-* Anyone paired in the previous pairing rotation
-* Name and Name
+<!-- TIP: Use AI to come up with the next round of design pairs. Follow [this document](https://docs.google.com/document/d/1_HXhVFPL4CPhipzvVH43GSQWcTnCJg552SsXeJ4tIIQ/edit?usp=sharing) for easy copy and paste AI prompts.
 
 -->
 
