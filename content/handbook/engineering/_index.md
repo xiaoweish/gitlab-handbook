@@ -263,7 +263,7 @@ To maintain high availability, Engineering runs a weekly SaaS Availability stand
 
 Similar to Rounds run at a hospital, this meeting is intended to provide engineering leadership with a review of the reliability of all GitLab Platforms and enable coordinating cross-department discussion and decision making.
 
-- [SaaS Availability Meeting Agenda](https://docs.google.com/document/d/1OKQZbjmfRcDZImV5Ol_9g-V7kd3hPzf0B7IENrsD6BU/edit?usp=sharing)
+- [SaaS Availability Meeting Agenda](https://docs.google.com/document/d/1vCPb5VsF0nldiVVAfQXWegeNrvejvxn07TxorTn8E-Y/edit?usp=sharing)
 
 Each week teams from the engineering division report on incidents and key metrics:
 
