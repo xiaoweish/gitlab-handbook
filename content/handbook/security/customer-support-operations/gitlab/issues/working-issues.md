@@ -166,7 +166,6 @@ This is due to <insert reasons here>.
 Due to this, we will be closing this out. Should the above mentioned reasons be resolved, please create a **new** issue.
 
 /status "Won't do" 
-/close
 ```
 
 ### Planning
@@ -260,7 +259,6 @@ This is due to <insert reasons here>.
 Due to this, we will be closing this out. Should the above mentioned reasons be resolved, please create a **new** issue.
 
 /status "Won't do" 
-/close
 ```
 
 ### Scheduling
@@ -505,7 +503,6 @@ As components of the changes are tied to scheduled deployments, it will be fully
 
 /label ~"Stage::Completed"
 /status "Complete" 
-/close
 ```
 
 You can also use the following [group comment templates](https://gitlab.com/groups/gitlab-com/gl-security/corp/cust-support-ops/-/comment_templates) to generate a quickactions comment to assist you:
