@@ -98,23 +98,23 @@ Check [Glean's Own Chat Prompting Guide](https://docs.google.com/document/d/1YGd
 
 Glean Chat offers two modes for different needs:
 
-**Fast Mode (Default - Use This Most of the Time):**
+**Fast Mode (Default - Your Go-To for Nearly Everything):**
 
-- Best for: Quick lookups, simple questions, finding documents, summarizing short content
-- Speed: Instant responses (2-5 seconds)
-- When to use: Most of your daily searches and questions
-- Examples: "Find the expense policy", "Who handles IT support?", "Summarize this doc"
+- Best for: Document search, Q&A, analysis, summarisation, writing assistance, research
+- Speed: Near instant responses (2-5 seconds)
+- When to use: Your default choice for virtually all tasks
+- Examples: "Talk me through the expense policy", "Draft an executive summary of the Acme Corp account", "Summarise the key decisions from this meeting", "Draft a response to this customer"
 
-**Thinking Mode (Use Sparingly for Complex Tasks):**
+**Thinking Mode (Specialised Tool for Complex Reasoning):**
 
-- Best for: Complex analysis, multi-step reasoning, detailed planning
+- Best for: Multi-step analysis requiring deep reasoning, highly complex problem-solving
 - Speed: Slower responses (10-30 seconds)
-- When to use: Only when Fast mode doesn't give you the depth you need
-- Examples: Complex data analysis, strategic planning, intricate problem-solving
+- When to use: Only when you need extended reasoning chains or if Fast mode's answer lacks depth
+- Examples: "Compare our Q3 and Q4 sales approaches and recommend changes with trade-offs", "Analyse this quarter's data and create a strategic plan with dependencies"
 - Cost: Uses significantly more computing resources
 
 {{% alert color="warning" %}}
-Start with Fast mode. Only switch to Thinking mode if you need deeper analysis or if Fast mode's answer isn't sufficient.
+Start with Fast mode - it handles sophisticated tasks brilliantly. Only switch to Thinking mode if you need deeper reasoning or if Fast mode's answer isn't sufficient.
 {{% /alert %}}
 
 ## Ownership
@@ -129,7 +129,7 @@ Primary ownership of Glean sits with the AI Engineering team, within Enterprise 
 
 For day-to-day questions and community tips:
 
-Join **#glean-community** on Slack for:
+Join [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) on Slack for:
 
 - "How do I…?" questions.
 - Sharing useful queries, patterns, and examples.
@@ -137,7 +137,7 @@ Join **#glean-community** on Slack for:
 
 For obvious bugs or outages:
 
-- Post in **#glean-community** with a short description and (where possible) a screenshot and URL.
+- Post in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) with a short description and (where possible) a screenshot and URL.
 - Tag `@glean-admin` team in the slack message
 
 ## Requesting new data connectors
@@ -161,12 +161,12 @@ Found a great way to use Glean? Help other team member by sharing your use case!
 
 **How to share:**
 
-1. In #glean-community, click the ⚡ lightning bolt icon
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), click the ⚡ lightning bolt icon
 2. Select "Glean - Share Glean Use Case"
 3. Fill out the quick form (2-3 minutes)
 4. Submit!
 
-Your examples may help others discover new ways to use Glean.
+Your examples may help others discover new and interesting ways to use Glean.
 
 ## Frequently Asked Questions (FAQ)
 
