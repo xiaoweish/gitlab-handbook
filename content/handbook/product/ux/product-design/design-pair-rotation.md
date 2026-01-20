@@ -80,23 +80,23 @@ Pairs to avoid
 
 -->
 
-| Designer               | Design Pair                |
-|------------------------|----------------------------|
-| Michael Le             | Diego Adams, Alex Fracazo                |
-| Bonnie Tsang           | Veethika Mishra            |
-| Julia Miocene          | Jason Hung                 |
-| Mark Unthank           | Timothy Noah               |
-| Katie Macoy            | Sayo Bittencourt           |
-| Sascha Eggenberger     | Pedro Moreira da Silva     |
-| Camellia Yang          | Dan Mizzi-Harris           |
-| Andrew Cummins         | Torian Parker              |
-| Austin Regnery         | Alyssa Trinh               |
-| Chad Lavimoniere       | Erhan D'Silva              |
-| Ilonah Pelaez          | Emily Bauman               |
-| Jesse Hoek             | Concho Saez                |
-| Jeremy Elder           | Michael Moyers             |
-| Michael Fangman        | Nick Leonard               |
-| Sam Reiss              | Jaclyn Touchstone          |
-| Jesse Young            | Andrew Bacon               |
-| Becka Lippert          | Lina Fowler                |
-| Nick Brandt            | Libor Vanc                 |
+| Designer           | Design Pair              |
+|--------------------|--------------------------|
+| Michael Le         | Bonnie Tsang             |
+| Diego Adams        | Katie Macoy              |
+| Veethika Mishra    | Alex Fracazo             |
+| Julia Miocene      | Jason Hung               |
+| Mark Unthank       | Timothy Noah             |
+| Sayo Bittencourt   | Pedro Moreira da Silva   |
+| Sascha Eggenberger | Dan Mizzi-Harris         |
+| Camellia Yang      | Torian Parker            |
+| Andrew Cummins     | Jesse Young              |
+| Alyssa Trinh       | Austin Regnery           |
+| Chad Lavimoniere   | Erhan D'Silva            |
+| Emily Bauman       | Concho Saez              |
+| Ilonah Pelaez      | Jesse Hoek               |
+| Jeremy Elder       | Michael Moyers           |
+| Michael Fangman    | Nick Leonard             |
+| Sam Reiss          | Jaclyn Touchstone        |
+| Andrew Bacon       | Lina Fowler, Libor Vanc  |
+| Becka Lippert      | Nick Brandt              |
