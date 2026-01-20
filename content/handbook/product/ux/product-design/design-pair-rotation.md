@@ -28,7 +28,7 @@ Collaborating on key activities offers a unique opportunity to broaden your know
 
 This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-year) (from 2025-08-01 until 2026-01-31).
 
-<!-- TIP: Use AI to come up with the next round of design pairs. Follow [this document](https://docs.google.com/document/d/1_HXhVFPL4CPhipzvVH43GSQWcTnCJg552SsXeJ4tIIQ/edit?usp=sharing) for easy copy and paste AI prompts.
+<!-- TIP: Use AI to come up with the next round of design pairs. Follow [this document](https://docs.google.com/document/d/1ifdeBOIfMwkx500o3vClrEgo7Mn3-Tw1lirZXKQb5yY/edit?tab=t.0#heading=h.rpmj7pp77vvd) for easy copy and paste AI prompts.
 
 -->
 
