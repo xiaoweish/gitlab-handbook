@@ -884,6 +884,7 @@ passthrough
 passthroughs
 passwordless
 Pathfactory
+patroni
 Patroni
 PBPs
 PDFs
@@ -891,6 +892,7 @@ PEOs
 performant
 Permifrost
 PgBouncer
+pg_dump
 pgFormatter
 pgLoader
 pg_dump
@@ -920,6 +922,7 @@ polyfills
 Polywork
 pooler
 postfixed
+postgres
 Postgres
 postgres.ai
 PostgreSQL
@@ -960,6 +963,8 @@ Pritaly
 Priyanka
 Procfile
 profiler
+protocell
+Protocell
 Protocells
 Prometheus
 Proofpoint
