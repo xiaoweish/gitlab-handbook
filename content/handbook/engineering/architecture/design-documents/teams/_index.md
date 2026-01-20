@@ -121,6 +121,7 @@ After evaluating alternatives (see [ADR-004: Hybrid vs Restructuring Approach](.
 - **Teams** = Who does the work (user management, access control)
 
 This hybrid approach:
+
 - Maintains backwards compatibility while solving immediate problems
 - Represents a "two-way door" decision enabling evolution based on real usage data
 - Aligns with successful approaches taken by other major platforms
@@ -130,16 +131,20 @@ This hybrid approach:
 The proposal introduces a three-layer permission model (see [ADR-005: Permission Model Simplification](./decisions/005-permission_model_simplification.md)):
 
 **Layer 1: Core Base Roles** (simplified from 6 to 4)
+
 - Current: Guest, Planner, Reporter, Developer, Maintainer, Owner
 - Proposed: Viewer, Contributor, Maintainer, Owner
 
 **Layer 2: Permission Modifiers**
+
 Additive permission sets that augment base roles without breaking inheritance:
+
 - Planner modifier: Planning permissions (issues, milestones, roadmaps)
 - Security Manager modifier: Security scanning and policy permissions
 - Auditor modifier: Compliance and audit trail access
 
 **Layer 3: Teams with Proper Inheritance**
+
 Teams become the mechanism for assigning users with base role + modifiers, providing consistent inheritance patterns.
 
 ### Integration with Existing Systems
@@ -174,24 +179,28 @@ Teams become the mechanism for assigning users with base role + modifiers, provi
 ## Implementation Approach
 
 ### Phase 1: Foundation (Months 1-6)
+
 - Implement permission modifier system
 - Convert Planner to modifier pattern (fixing inheritance bug)
 - Teams data model with modifier support
 - Basic CRUD operations for Teams
 
 ### Phase 2: Coexistence and Migration (Months 7-12)
+
 - Teams support base role + multiple modifiers
 - Migration tool for Planner users to Teams
 - Shadow permission system validates calculations
 - Beta program with focus on Planner-using organizations
 
 ### Phase 3: Broad Migration (Months 13-24)
+
 - Deprecate numbered access levels in new code
 - All new features use role + modifier pattern
 - Settings consolidation (52+ to ~15)
 - GA release with full modifier support
 
 ### Phase 4: Completion (Months 25-36)
+
 - 4 base roles + 8-10 standard modifiers
 - No numbered access levels in permission checks
 - Teams as primary mechanism for user management
@@ -211,14 +220,17 @@ Customer research reveals organizations struggle with managing metadata (labels,
 ## Dependencies
 
 ### Internal Dependencies
+
 - Organization framework (isolation, user management, audit trails)
 - Feature integration across all DevOps stages
 
 ### External Dependencies
+
 - LDAP/SAML/OIDC integration for team membership
 - Token size awareness (150-200 group limit constraints)
 
 ### Migration Requirements
+
 - Automated conversion tools for group-based to team-based access
 - One-click conversion for empty user management groups (roughly 15 of groups)
 - 2-3 year coexistence period for gradual adoption
