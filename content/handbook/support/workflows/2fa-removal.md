@@ -323,18 +323,16 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
 ##### Workflow
 
 1. Verify the user meets [eligibility conditions](#conditions-for-gitlabcom-users)
-2. Complete identity verification using the [account verification matrix](/handbook/support/workflows/account_verification.md#account-verification-matrix)
-3. Gather the customer's top level path(s) and/or username(s)
-4. Visit https://log.gprd.gitlab.net/ and search the `pubsub-rails-inf-gprd-*` index, or use the below searches:
-
-- View Git over HTTPs operations with password authentication for projects in a customer's namespace - [link](https://log.gprd.gitlab.net/app/r/s/mRCq0)
-    - Replace `json.path`'s value with the customer's namespace, such as `/gitlab-org/*`. 
-- View Git over HTTPs operations with password authentication for a single user - [link](https://log.gprd.gitlab.net/app/r/s/XPMwu)
-    - Replace `json.username`'s value with the username you wish to check for.
-- View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX) 
-    - Replace `json.username`'s value with the username you wish to check for.  
-
-5. Increase the search window's lookback period if required.
+1. Complete identity verification using the [account verification matrix](/handbook/support/workflows/account_verification.md#account-verification-matrix)
+1. Gather the customer's top level path(s) and/or username(s)
+1. Visit https://log.gprd.gitlab.net/ and search the `pubsub-rails-inf-gprd-*` index, or use the below searches:
+   - View Git over HTTPs operations with password authentication for projects in a customer's namespace - [link](https://log.gprd.gitlab.net/app/r/s/mRCq0)
+      - Replace `json.path`'s value with the customer's namespace, such as `/gitlab-org/*`. 
+   - View Git over HTTPs operations with password authentication for a single user - [link](https://log.gprd.gitlab.net/app/r/s/XPMwu)
+      - Replace `json.username`'s value with the username you wish to check for.
+   - View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX) 
+      - Replace `json.username`'s value with the username you wish to check for.  
+1. Increase the search window's lookback period if required.
 
 #### Support Intervention for Delaying Email OTP
 
