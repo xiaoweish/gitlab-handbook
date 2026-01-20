@@ -10,6 +10,8 @@ participating-stages: [ ]
 toc_hide: true
 ---
 
+{{< engineering/design-document-header >}}
+
 ## Summary
 
 This document describes the architectural design for implementing comprehensive end-to-end metrics collection for GitLab's Composition Analysis (CA) feature area. 
