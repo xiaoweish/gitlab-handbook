@@ -4,7 +4,7 @@ status: proposed
 creation-date: "2025-10-24"
 coaches: [ "@andrewn" ]
 authors: [ "@e_forbes" ]
-dris: [ "@swiskow", "@amyphillips" ]
+dris: [ "@e_forbes" ]
 owning-stage: "~devops::developer experience"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
