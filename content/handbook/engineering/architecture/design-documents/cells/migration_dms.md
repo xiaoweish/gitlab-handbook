@@ -12,7 +12,7 @@ toc_hide: true
 
 ## Summary
 
-This blueprint outlines the complete strategy for migrating GitLab's organization data from our legacy infrastructure in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We're moving approximately 600GB of PostgreSQL data from a read-only replica of our GCP Patroni cluster to an AWS RDS Aurora instance. The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we'll copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
+This blueprint outlines the Cohort 1 strategy for migrating GitLab's organization data from our legacy cell in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We are moving approximately 600GB of PostgreSQL data from a read-only replica of our GCP Patroni cluster to the Protocell(AWS RDS instance). The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we will copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
 
 This document serves as the foundational reference for our first cohort of organization data migration and establishes repeatable patterns that we can apply to subsequent cohorts. We are also evaluating alternative tools like Siphon for future migrations, but DMS is our chosen approach for Cohort 1.
 
