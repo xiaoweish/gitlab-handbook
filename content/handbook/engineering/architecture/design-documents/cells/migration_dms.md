@@ -292,7 +292,7 @@ We also ensure that the archived replica is isolated from production traffic and
 
 This migration establishes a pattern that we'll reuse for subsequent cohorts. We're planning to build Terraform modules that automate the creation of DMS tasks, making it faster and easier to migrate future cohorts. We are also evaluating [Siphon](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/siphon/) as an alternative migration tool for the next cohorts, as it might offer better performance or features for certain scenarios.
 
-For very large migrations, we might consider upgrading to [AWS Dedicated Interconnect](https://cloud.google.com/blog/products/networking/extending-cross-cloud-interconnect-to-aws-and-partners), which provides higher bandwidth and lower latency than VPN.
+For very large migrations, we might consider upgrading to AWS Dedicated Interconnect, which provides higher bandwidth and lower latency than VPN.
 
 ---
 
