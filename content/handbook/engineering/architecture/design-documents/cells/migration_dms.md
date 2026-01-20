@@ -12,7 +12,7 @@ toc_hide: true
 
 ## Summary
 
-This blueprint outlines the Cohort 1 strategy for migrating GitLab's organization data from our legacy cell in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We are moving approximately 600GB of PostgreSQL data from a read-only replica of our GCP Patroni cluster to the Protocell(AWS RDS instance). The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we will copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
+This blueprint outlines the Cohort 1 strategy for migrating GitLab's organization data from our legacy cell in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We are moving approximately 600GB of PostgreSQL data from a read-only replica of our GCP Patroni cluster to the Protocells (AWS RDS instance). The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we will copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
 
 This document serves as the foundational reference for our first cohort of organization data migration and establishes repeatable patterns that we can apply to subsequent cohorts. We are also evaluating alternative tools like Siphon for future migrations, but DMS is our chosen approach for Cohort 1.
 
@@ -20,7 +20,7 @@ This document serves as the foundational reference for our first cohort of organ
 
 Our primary objectives for this migration are:
 
-- Successfully migrate approximately 600GB of PostgreSQL data from the GCP Patroni archived replica to the AWS Protocell RDS instance
+- Successfully migrate approximately 600GB of PostgreSQL data from the GCP Patroni archived replica to the AWS Protocells RDS instance
 - Take advantage of the existing cross-cloud VPN infrastructure (specifically the GCP HA VPN connected to AWS Transit Gateway) to securely transfer data
 - Achieve a consistent data transfer rate of approximately 6-9MB per second during the full load phase
 - Create a repeatable and well-documented migration pattern that we can use for future cohort migrations
@@ -153,7 +153,7 @@ sequenceDiagram
     participant TGW as AWS Transit<br/>Gateway
     participant AWSVPC as AWS VPC<br/>cells-prod-vpc
     participant DMS as AWS DMS<br/>dms.c5.9xlarge
-    participant RDS as Protocell<br/>AWS RDS PostgreSQL
+    participant RDS as Protocells<br/>AWS RDS PostgreSQL
 
     Note over Patroni,RDS: Full Load Migration Flow (~600GB)
 
@@ -203,7 +203,7 @@ Before we start the migration, we need to prepare both the source and target dat
 
 First, we create the archived replica from a production snapshot. This gives us a consistent point-in-time copy of the data. Next, we create a dedicated DMS migration user with SELECT permissions on all tables—this user should have minimal privileges for security. We verify that the DMS instance can actually reach the replica through the VPN tunnel by testing the connection. Finally, we document the row counts for all tables so we can validate that the same number of rows made it to the target.
 
-**On the Target (AWS Protocell RDS):**
+**On the Target (AWS Protocells RDS):**
 
 We create the RDS cluster in the target VPC with the appropriate security groups and subnet configuration. Before DMS starts writing data, we pre-create the schema using pg_dump with the -s flag (schema only) from the source database. This ensures the table structure, indexes, and constraints are already in place. We disable foreign key constraints and triggers during the migration because they can slow down bulk inserts and cause errors if data arrives out of order. We create a DMS migration user with write permissions on all tables.
 
