@@ -14,7 +14,7 @@ description: >-
 | [Create Stage](/handbook/engineering/devops/create/) | [André Luís](/handbook/company/team/#andr3) (Frontend) |
 | [Create:Code Review](/handbook/engineering/devops/create/code-review/) | [François Rosé](/handbook/company/team/#francoisrose) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
 | [Create:Source Code](/handbook/engineering/devops/create/source-code/) | [Andre Richards](/handbook/company/team/#andrevr) (Backend) [André Luís](/handbook/company/team/#andr3) (Frontend) |
-| [Create:Import](/handbook/engineering/devops/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) — Reports to John Hope |
+| [Create:Import](/handbook/engineering/devops/create/import/) | [Thiago Figueiró](/handbook/company/team/#thiagocsf) (Fullstack) — Reports to {{< manager-by-report-name "Thiago Figueiró" >}} |
 | [Create:Remote Development](/handbook/engineering/devops/create/remote-development/) | — |
 
 ## Mission
