@@ -22,7 +22,7 @@ In addition, some tooling is required to support the implementation:
 
 - **Distribution** to deploy the feature in all GitLab platforms, including GitLab.com, dedicated and self-managed.
 - **Data migrations** to have ways to apply storage changes consistently and in way that doesn't require downtime.
-- **Data background migrations** to have ways to migrate existing data in an efficient manner. 
+- **Data background migrations** to have ways to migrate existing data in an efficient manner.
 These components must align with GitLab's existing infrastructure, operational practices, and architectural patterns to minimize operational overhead and leverage existing expertise.
 
 ## Decision
@@ -118,7 +118,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Fast aggregations and filtering across millions of events
 - Supports complex analytical queries needed for cost attribution and insights
 
-**Alternative**: Other analytical databases (e.g., Elasticsearch for event search, Prometheus for metrics) may be evaluated during implementation based on specific query patterns and performance requirements.
+**Alternative**: Other analytical databases (for example, Elasticsearch for event search, Prometheus for metrics) may be evaluated during implementation based on specific query patterns and performance requirements.
 
 ### 5. Cache: Redis
 

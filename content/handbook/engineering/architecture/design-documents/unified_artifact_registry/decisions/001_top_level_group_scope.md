@@ -33,7 +33,7 @@ This means:
 - Publish artifacts to top-level group repositories, not project repositories
 - Place workspaces (for organizational structure mapping) within the top-level group
 - Configure lifecycle policies, access controls, and security settings at the top-level group
-- Projects link to (rather than own) artifact repositories, consuming them via CI/CD integration
+- Projects link to (rather than own) artifact repositories, consuming them through CI/CD integration
 
 **Note**: See [ADR-000](000_top_level_groups_as_anchor_point.md) for the recommendation to use a single dedicated top-level group for artifact management, particularly for Self-Managed and Dedicated installations with multiple top-level groups.
 
@@ -95,7 +95,7 @@ This approach retains hierarchy constraints, rename/move complexity, and perform
 ## Implementation Notes
 
 - Create repositories at the top-level group (or within workspaces for logical grouping in v1.0+)
-- Projects reference and publish to top-level group repositories via CI/CD integration
+- Projects reference and publish to top-level group repositories through CI/CD integration
 - Access control uses standard GitLab member roles (guest, reporter, developer, maintainer, owner) at the top-level group/workspace/repository levels
 - Migration tooling (post-MVP) will transition artifacts from project-level registries to top-level group repositories
 
