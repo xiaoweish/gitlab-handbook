@@ -1,5 +1,5 @@
 ---
-title: General process for the product security team in patch releases
+title: General process for the product security incident response team in patch releases
 aliases:
   - "/handbook/security/product-security/application-security/runbooks/security-engineer/"
 ---
