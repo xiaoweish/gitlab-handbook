@@ -15,7 +15,7 @@ GitLab Support provides access to various AI tools with different capabilities a
 | [GitLab Duo Chat](https://docs.gitlab.com/user/gitlab_duo_chat/) | GitLab-specific questions, code analysis | Fast | ✅ Safe | Product knowledge |
 | [GitLab Duo Agentic Chat](https://docs.gitlab.com/user/gitlab_duo_chat/agentic_chat/) | Complex research, multi-step analysis | Slow | ✅ Safe | Full ecosystem access |
 | [Claude Sonnet 4](https://www.anthropic.com/claude/sonnet) | Fast reasoning, communication, everyday tasks | Fastest | ⚠️ Requires sanitization | None |
-| [ZenDuo](../../security/customer-support-operations/docs/zendesk/apps.md#zenduo) | Summarizing Zendesk tickets, suggesting KB articles | Fast | ✅ Safe | Product knowledge (via Duo Chat) |
+| [ZenDuo](../../security/customer-support-operations/zendesk/apps/global/#zenduo) | Summarizing Zendesk tickets, suggesting KB articles | Fast | ✅ Safe | Product knowledge (via Duo Chat) |
 
 ## Tool Comparison
 

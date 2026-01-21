@@ -29,7 +29,7 @@ You can also use `user.id:` or `url:` for a specific page on GitLab.com.
 Use one of the following methods to get a `user.id`:
 
 - Chatops: Run `/chatops run user find <username or email>`
-- Admin account: Navigate to the admin link in the [GitLab User Lookup](/handbook/security/customer-support-operations/docs/zendesk/apps/#gitlab-super-app) Zendesk app
+- Admin account: Navigate to the admin link in the [GitLab User Lookup](/handbook/security/customer-support-operations/zendesk/apps/global#gitlab-super-app) Zendesk app
 - [Users API](https://docs.gitlab.com/api/users/#as-a-regular-user): Search for user using their email or username
 
 At times a search will turn up a Sentry issue that appears to reference the information (user ID, URL, etc...) of another user and not the one that reported the issue. If this happens and you need to create an issue for that specific reporter, simply click the `Events` tab as seen below to view a list of all users affected by that issue.
