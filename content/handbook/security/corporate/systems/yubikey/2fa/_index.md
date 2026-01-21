@@ -83,9 +83,7 @@ You can insert it into *any* port. It is recommended to choose one that you do n
 
 ### WebAuthn Authentication
 
-When you are prompted for your passkey/2FA/Touch ID, you simply rest your finger on the gold contacts for a split second (similar to touching the fingerprint reader of TouchID sensor), and the YubiKey activates itself and sends a cryptographic string (as if you typed it) that is recognized by the 2FA technology (FIDO2/WebAuthn) on your computer and the server side. Each press generates a unique string, so the string you see below is useless after a few seconds.
-
-`cccccbchbneclfhiefkkdgfkiuvukginvnhlefdcbuuc`
+When you are prompted for your passkey/2FA/Touch ID, you simply rest your finger on the gold contacts for a split second (similar to touching the fingerprint reader of TouchID sensor), and the YubiKey activates itself and sends a cryptographic response that is recognized by the 2FA technology (FIDO2/WebAuthn) on your computer and the server side. 
 
 Simpler explanation? The oversimplified analogy is that it's similar in concept to SSH key public and private key pairs that are used when you authenticate via SSH (or Git).
 
@@ -102,6 +100,12 @@ A YubiKey supports a wide range of authntication methods including FIDO2/WebAuth
 From an IT perspective, we simply want users to insert their YubiKey (out of the box) and touch their key (to use FIDO2/WebAuthn) instead of using Touch ID when authenticating with web applications. All additional usage is at each engineer's discretion, unless it is included in your team's (ex. Site Reliability Engineer) onboarding instructions.
 
 For advanced power users at your discretion (not mandated or supported by IT), you are welcome to install [YubiKey Manager](https://www.yubico.com/support/download/yubikey-manager/), optionally set a pin code on your YubiKey, use your YubiKey for SSH or GPG key storage, or configure slot 1 (short touch) and slot 2 (long touch).
+
+We do not use Yubikey OTP at GitLab, so it is recommended to disable Yubikey OTP as the generated strings can be reused. When you touch the Yubikey briefly outside of a WebAuthn/FIDO2 dialog, it will send a unique string. If you accidentally press this button, run the string through the [Yubico OTP tester](https://demo.yubico.com/otp/verify). These OTP strings don't expire and remain valid until used by a validation server.
+
+Here is an example of the string:
+
+`cccccbchbneclfhiefkkdgfkiuvukginvnhlefdcbuuc`
 
 ### Primary and Secondary Keys
 
