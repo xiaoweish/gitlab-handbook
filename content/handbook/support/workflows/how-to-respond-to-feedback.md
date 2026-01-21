@@ -31,7 +31,7 @@ An optional second question asks:
 
 If the customer opts out of completing this section the resulting feedback issue will contain 'User did not leave a comment'
 
-Examples of forms are located [here](/handbook/security/customer-support-operations/docs/zendesk/ces/#ces-survey-form)
+The forms are located [here](/handbook/security/customer-support-operations/zendesk/satisfaction/#ces-survey-form)
 
 ## Subscribing to Customer Feedback Issues
 

@@ -110,7 +110,7 @@ See also: [Business Operations - Salesforce Reference](/handbook/sales/field-ope
 
 Zendesk is our support queue for customer inquiries. Each case is then converted into a Zendesk ticket and filtered into a `View`, ordered by category. As part of their daily workflow, the Billing Operations Team monitor these views and process tickets through completion.
 
-See also: [Zendesk](/handbook/security/customer-support-operations/docs/zendesk/)
+See also: [Zendesk](/handbook/security/customer-support-operations/zendesk/)
 
 ## How to get Help
 

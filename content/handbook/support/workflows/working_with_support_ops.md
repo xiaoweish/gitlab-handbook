@@ -29,7 +29,7 @@ This page exists primarily as a quick-reference, linking to sources of truth and
 Before creating an issue, check if your request can be self-serviced. The following items can be handled directly by Support team members:
 
 - **Zendesk Managed Content** - Updates to macros, triggers, and other Zendesk content can be managed directly by Support team members with manager approval. See: [Working on Zendesk Content](/handbook/support/workflows/working-on-zendesk-content/)
-- **Support Team YAML Files** - Changes to support team configuration files can be made through direct merge requests. Customer Support Operations must approve to merge. See: [Support Team YAML Files](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files/)
+- **Support Team YAML Files** - Changes to support team configuration files can be made through direct merge requests. Customer Support Operations must approve to merge. See: [Support Team YAML Files](/handbook/security/customer-support-operations/gitlab/support-team-yaml-files)
 
 > **Note:** If an issue is opened for something that could have been self-serviced, the issue will be closed with instructions on how to self-serve the change. If you need help, reach out in `#support-operations` and we can guide you through!
 
@@ -63,7 +63,7 @@ If you're creating an issue, the Customer Support Operations team expects that:
 
 More about [Working with Customer Support Operations](/handbook/security/customer-support-operations/#working-with-us).
 
-More about [stages that Customer Support Operations uses to represent progress](/handbook/security/customer-support-operations/workflows/gitlab/working-issues/).
+More about [stages that Customer Support Operations uses to represent progress](/handbook/security/customer-support-operations/gitlab/issues/working-issues).
 
 #### Bugs
 
@@ -77,8 +77,6 @@ When creating a bug report:
 
 Bugs are generally of a high priority to fix, and will get scheduled in the current iteration. Depending on workload, severity, fix complexity and [system criticality](https://drive.google.com/drive/u/0/search?q=Customer%20Support%20Operations%20System%20Criticality%20type:sheets) may get scheduled in the future.
 
-More about the [Bug Report issue flow](/handbook/security/customer-support-operations/#bug-reports).
-
 #### Feature Requests
 
 The focus for feature requests is on aligning them with our existing [Support Roadmap](https://roadmap-e17445.gitlab.io/). For larger requests, you may need to work with the leadership team to escalate issues to re-plan any conflicts and protect strategic items. For smaller requests, they can often be added in as we go, as long as they don't get in the way of delivering current roadmap items.
@@ -90,8 +88,6 @@ When creating a feature request:
 1. Select the Feature template from the dropdown
 2. Clearly describe the business need and expected outcome
 3. Include any relevant stakeholders using the `/cc @username` syntax
-
-More about the [Feature Requests issue flow](/handbook/security/customer-support-operations/#feature-requests).
 
 ## Incidents
 
@@ -107,7 +103,7 @@ First, check the [Customer Support Operations System Criticality Sheet](https://
    - 8 hours for issues with Business Operational systems
    - 30 minutes for issues with Business Critical Systems
    - 10 minutes for issues with Mission Critical Systems
-3. [Create a new PagerDuty incident](https://gitlab.pagerduty.com/incidents/create) with "Customer Support Operations" as the Impacted Service (See: [Support Operations On-Call Workflow](/handbook/security/customer-support-operations/workflows/support_operations-on-call))
+3. [Create a new PagerDuty incident](https://gitlab.pagerduty.com/incidents/create) with "Customer Support Operations" as the Impacted Service (See: [Support Operations On-Call Workflow](/handbook/security/customer-support-operations/pagerduty/oncall))
 4. Be available to work with the on-call to develop a plan to resolve the problem
 
 When creating an incident issue, include:
@@ -116,8 +112,6 @@ When creating an incident issue, include:
 - Impact on users/customers
 - Any error messages or screenshots
 - Steps you've already taken to troubleshoot
-
-More about [how Customer Support Operations handles incidents](/handbook/security/customer-support-operations/workflows/incidents/).
 
 ## General tips
 

@@ -52,7 +52,7 @@ Given that support team has no influence over the process at this point, direct 
 #### When manually pausing QSR
 
 1. You will need to take responsibility for ensuring that it becomes reactivated after a bug-fix or other work-around has been implemented.
-   - Consider the [Zendesk Super App](/handbook/security/customer-support-operations/docs/zendesk/apps#zendesk-super-app), [reminder app](/handbook/security/customer-support-operations/docs/zendesk/apps#gitlab-reminders-app), Slack's built-in reminder tool, or whatever works for you.
+   - Consider the [Zendesk Super App](/handbook/security/customer-support-operations/zendesk/apps/global#zendesk-super-app), [reminder app](/handbook/security/customer-support-operations/zendesk/apps/global#gitlab-reminders-app), Slack's built-in reminder tool, or whatever works for you.
 
 ## Resolving Max Seats Overages
 
