@@ -23,7 +23,6 @@ We organize our work into five pillars that emphasize Developer UX in the contex
 - **SDX: Verify**: dynamic analysis testing, penetration testing, remediation of critical vulnerabilities, and [final security reviews](appsec-reviews.md) prior to release.
 - **SDX: Maintain**: establishment of an incident response plan, managing [Coordinated Vulnerability Disclosure](https://about.gitlab.com/security/disclosure/), [bug bounty program administration](https://hackerone.com/gitlab?type=team), and critical product security incident response [release](https://about.gitlab.com/releases/categories/releases/) and post-release operations.
 
-
 ### Shared Accountabilities & Collaborations
 
 The Application Security team partners with several other teams across the Security Division to deliver end-to-end security solutions that work for GitLab engineers. The following strategic security programs have multiple stakeholders across the Security Division and company.
@@ -44,11 +43,6 @@ The Application Security Team's accountability is shared by both [SD&D](appsec-o
 
 The Secure Design and Development Team's accountability is feature focused, assessing threats through [Threat Modeling](threat-modeling/_index.md) and [feature design reviews](appsec-reviews.md). (SDX: Design). The [Security Platforms & Architecture team](../security-platforms-architecture/) is DRI for Threat Modeling strategy company-wide, while AppSec is a critical stakeholder in this strategy.
 
-#### Security Response
-
-
-- [Security Operations](/handbook/security/security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
-- [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
 - [PR and Communications](/handbook/security/external-security-communications-procedure/)
 - [Legal](/handbook/legal/)
 - [Delivery](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
