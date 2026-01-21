@@ -195,7 +195,7 @@ To hand in written exams:
 
 Coursework will be assigned at the beginning of each quarter. To see your assigned coursework, see [here](https://docs.google.com/spreadsheets/d/1P7QvZ09F8OT7LJTeMRYbu6_Oxjw9UdouaJ5Oeo8SU8k/edit?usp=sharing).
 
-* To complete coursework virtually, take classes at your on pace on [LevelUp](https://levelup.edcast.com/).
+* To complete coursework virtually, take classes at your own pace on [LevelUp](https://levelup.edcast.com/).
 * Some sessions are offered live. Those that are offered live will be communicated to team members.
 
 ## Onboarding
