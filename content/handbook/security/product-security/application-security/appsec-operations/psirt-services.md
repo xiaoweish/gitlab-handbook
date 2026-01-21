@@ -3,7 +3,6 @@ title: "Product Security Incident Response Team (PSIRT) Services Overview"
 description: Product Security Incident Response Team (PSIRT) Services Overview
 ---
 <!-- markdownlint-disable MD052 -->
-Last updated: Sept 4, 2025
 
 ## Product Security Incident Response Team (PSIRT)
 
@@ -46,5 +45,3 @@ Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/pr
 ## Content Review and Updates
 
 This page will be reviewed quarterly to ensure alignment with company and divisional priorities, the GitLab Security product roadmap, and relevant business and operational changes. Updates may occur more frequently as business operations evolve.
-
-*Next scheduled review: June 30, 2025*
