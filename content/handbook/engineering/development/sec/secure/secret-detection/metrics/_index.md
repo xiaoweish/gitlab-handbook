@@ -13,6 +13,7 @@ can use, when to use each one, and give you a jumpstart in implementing them.
 ### Metrics workflow
 
 In general, the workflow for developing and adding metrics is:
+
 ```mermaid
 flowchart TD
     A[Product and team determine desired insights] --> B(Implement metrics)
@@ -42,6 +43,7 @@ days, 28 days, or all time. These events require code changes to explicitly fire
 event.
 
 Here is an example from [Notes::BaseService](https://gitlab.com/gitlab-org/gitlab/-/blob/master/app/services/notes/base_service.rb?ref_type=heads)
+
 ```ruby
 ...
 
@@ -86,6 +88,7 @@ make available given the events.
 
 There are shared examples that you can utilize to test firing of tracking
 events:
+
 ```ruby
 it_behaves_like 'internal event tracking' do
     let(:event) { "detect_secret_type_on_push" }
@@ -122,6 +125,7 @@ predefined `subject` object, i.e., the `Gitlab::Checks::SecretsCheck` class.
 
 So in this special case, we add a shared example `internal event tracking` to
 be:
+
 ```ruby
 it_behaves_like 'internal event tracking' do
     let(:event) { 'skip_secret_push_protection' }
@@ -152,6 +156,7 @@ equivalent.
 We have a Rails
 [generator](https://docs.gitlab.com/ee/development/internal_analytics/metrics/metrics_instrumentation.html#create-a-new-metric-instrumentation-class)
 that can be used to create the necessary classes:
+
 ```ruby
 rails generate gitlab:usage_metric CountIssues --type database --operation distinct_count
         create lib/gitlab/usage/metrics/instrumentations/count_issues_metric.rb
@@ -172,6 +177,7 @@ The argument to `operation` can be
 
 Example from
 [`Gitlab::usage::Metrics::Instrumentation::CountProjectsWithSecretPushProtectionEnabledMetric](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/lib/gitlab/usage/metrics/instrumentations/count_projects_with_secret_push_protection_enabled_metric.rb?ref_type=heads):
+
 ```ruby
 class CountProjectsWithSecretPushProtectionEnabledMetric < DatabaseMetric
   operation :count
@@ -197,6 +203,7 @@ NOTE: Make sure that the milestone is a string.
 
 Like Internal Tracking Events, database metrics have shared examples that we can
 utilize in our tests.
+
 ```ruby
 it_behaves_like 'a correct instrumented metric value', { time_frame: 'all',
 data_source: 'database' }
@@ -207,139 +214,46 @@ defined, i.e., `7d`, `28d`, or `all`.
 
 ## CI-based analyzer observability metrics
 
-The previous sections describe how to add metrics to the GitLab monolith. This section covers
-adding observability metrics to CI-based security analyzers, like the
+This section covers adding observability metrics to the
 [Secret Detection analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/secrets).
 
-CI-based analyzer metrics capture data during pipeline execution, such as:
-
-- Scan duration
-- Exit codes
-- Findings count
-- Resource usage (bytes scanned, files processed)
-
-These metrics flow through the security report artifact to GitLab's internal event tracking
-system and are stored in Snowflake for analysis.
-
-### Architecture
-```mermaid
-flowchart LR
-    A[CI Analyzer] --> B[Security Report]
-    B --> C[Post-analyzer]
-    C --> D[Internal Event Tracking]
-    D --> E[Snowflake]
-```
-
-1. The CI analyzer collects metrics during the scan and writes them to the security report artifact.
-1. The post-analyzer processes the report and extracts observability events.
-1. Allowed events are sent to the internal event tracking system.
-1. Events are stored in Snowflake for analysis and dashboards.
-
-### Process for adding
-
-To add observability metrics to a CI-based analyzer:
-
-1. Upgrade the report package to v7 or later and command package to v5 or later.
-1. Define an event struct with required fields (`event`, `time_s`, `exit_code`).
-1. Implement the `command.Analyzer` and `command.Analysis` interfaces.
-1. Collect metrics during the scan phase.
-1. Serialize metrics to the report's observability section.
-1. Register the internal event in the GitLab monolith.
-
-For detailed implementation steps, see
+For architecture and design considerations, see
 [Tutorial: Add observability metrics to a CI-based analyzer](/handbook/engineering/development/sec/secure/analyzer-observability-metrics/).
 
-### Secret Detection implementation
+### Adding observability events
 
-The Secret Detection analyzer emits the `collect_secret_detection_scan_metrics_from_pipeline` event.
-
-#### Event definition
-```go
-const EventName = "collect_secret_detection_scan_metrics_from_pipeline"
-
-type ObservabilityEvent struct {
-    Event        string  `json:"event"`
-    TimeS        float64 `json:"time_s"`
-    ExitCode     int     `json:"exit_code"`
-    GitStrategy  string  `json:"git_strategy,omitempty"`
-    CommitCount  int     `json:"commit_count,omitempty"`
-    BytesScanned int     `json:"bytes_scanned,omitempty"`
-    LeaksFound   int     `json:"leaks_found,omitempty"`
-    RepoSizeKB   int64   `json:"repo_size_kb,omitempty"`
-    ErrorMessage string  `json:"error_message,omitempty"`
-}
+```plaintext
+observability/
+├── event.go      # Event interface
+├── scan.go       # ScanMetrics, ScanEvent
+└── <new>.go      # New event types
 ```
 
-#### Collected metrics
+1. Create `observability/<name>.go` with `Metrics` struct (data collection) and `Event` struct
+   (JSON output).
+1. Add metrics field to `analysis` struct in `analyzer.go` and initialize in `NewAnalysis()`.
+1. Add event to the `Events` slice in `Serialize()`.
+1. Collect data during the scan in `analyze.go`.
+
+### Current implementation
+
+The Secret Detection analyzer emits the `collect_secret_detection_scan_metrics_from_pipeline` event.
 
 | Field | Description |
 |-------|-------------|
 | `event` | Event name. Always `collect_secret_detection_scan_metrics_from_pipeline`. |
 | `time_s` | Scan duration in seconds. |
 | `exit_code` | Gitleaks exit code. `0` for success, non-zero for errors or findings. |
-| `git_strategy` | Git fetch strategy used: `FetchRange`, `FetchAll`, or `NoFetch`. |
+| `git_strategy` | Git fetch strategy: `FetchRange`, `FetchAll`, or `NoFetch`. |
 | `commit_count` | Number of commits scanned. Zero for directory scans. |
 | `bytes_scanned` | Approximate bytes scanned by Gitleaks. |
 | `leaks_found` | Number of secrets detected. |
-| `repo_size_kb` | Repository size in kilobytes from `git count-objects`. |
+| `repo_size_kb` | Repository size in kilobytes. |
 | `error_message` | Error message if the scan failed. |
 
-#### Implementation
-
-The analyzer uses the `command.Analysis` interface to carry metrics between phases.
-```go
-type analyzer struct {
-    command.Config
-}
-
-func (a analyzer) NewAnalysis() command.Analysis {
-    return &analysis{metrics: &scanMetrics{}}
-}
-
-type analysis struct {
-    metrics       *scanMetrics
-    rulesetConfig *ruleset.Config
-}
-
-type scanMetrics struct {
-    Duration     float64
-    ExitCode     int
-    GitStrategy  string
-    CommitCount  int
-    BytesScanned int
-    LeaksFound   int
-    RepoSizeKB   int64
-    ErrorMessage string
-}
-```
-
-Metrics are collected by parsing Gitleaks stderr output during the scan.
-Repository size is collected by using `git count-objects -v` after the scan completes.
-
-#### Example report output
-```json
-{
-  "scan": {
-    "observability": {
-      "events": [{
-        "event": "collect_secret_detection_scan_metrics_from_pipeline",
-        "time_s": 45.2,
-        "exit_code": 0,
-        "git_strategy": "FetchRange",
-        "commit_count": 127,
-        "bytes_scanned": 122399,
-        "leaks_found": 3,
-        "repo_size_kb": 51200
-      }]
-    }
-  }
-}
-```
-
-#### Related merge requests
+### Related merge requests
 
 - [Add observability metrics to Secret Detection analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/secrets/-/merge_requests/428)
-- [Update report package to v7](https://gitlab.com/gitlab-org/security-products/analyzers/report/-/merge_requests/129)
 
 ## Viewing and analyzing
 
