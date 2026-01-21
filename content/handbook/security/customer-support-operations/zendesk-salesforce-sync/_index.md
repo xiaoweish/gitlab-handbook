@@ -489,7 +489,7 @@ After a peer reviews and approves your MR, you can merge the MR. Being this is a
 
 #### Quick reference on what changes occur where
 
-- SKU changes: see our SKU Mapping documentation for more information
+- SKU changes: see our [SKU Mapping documentation](/handbook/security/customer-support-operations/salesforce/skus) for more information
 - Changing entitlement calculations: Modifications will occur in the [Processor](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/processor) project
 - Modifying the pipeline schedule: Modifications will occur in the [Salesforce Accounts](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/salesforce-accounts) project
 - Modifying object attributes: Modifications are likely to occur in _every_ project

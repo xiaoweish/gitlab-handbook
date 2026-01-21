@@ -20,7 +20,7 @@ This guide covers how to create, edit, and manage Zendesk ticket fields at GitLa
 {{% alert title="Warning" color="warning" %}}
 
 - This is **very** closely tied with [Ticket forms](/handbook/security/customer-support-operations/zendesk/tickets/forms), especially as they run in the _same_ sync repo
-- This is **very** closely tied to Dynamic content in Zendesk Global
+- This is **very** closely tied to [Dynamic content](/handbook/security/customer-support-operations/zendesk/dynamic-content/) in Zendesk Global
 
 {{% /alert %}}
 

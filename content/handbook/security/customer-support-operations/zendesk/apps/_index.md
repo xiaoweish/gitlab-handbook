@@ -85,7 +85,7 @@ As an example:
 {{% alert title="Info" color="info" %}}
 
 - This covers installing the app in Zendesk.
-  - If you need to create the app project, please see Zendesk app projects
+  - If you need to create the app project, please see [project setup](/handbook/security/customer-support-operations/gitlab/project-setup)
   - If you need to develop the app, please see [App development](./development/)
 - If installing an app from the Zendesk marketplace, please see directions on that app's page.
 

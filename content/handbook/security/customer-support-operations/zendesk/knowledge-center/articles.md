@@ -29,8 +29,8 @@ Currently, they are primarily created and managed by the Customer Support team.
 
 The knowledge center uses a three-level structure:
 
-- **Categories** (top level) - Organize major topic areas, documented on categories page
-- **Sections** (middle level) - Subdivide categories into related groups, documented on sections page
+- **Categories** (top level) - Organize major topic areas, documented on [categories page](/handbook/security/customer-support-operations/zendesk/knowledge-center/categories)
+- **Sections** (middle level) - Subdivide categories into related groups, documented on [sections page](/handbook/security/customer-support-operations/zendesk/knowledge-center/sections)
 - **Articles** (content level) - Individual help articles, documented on this page
 
 ### What are placements
@@ -92,7 +92,7 @@ When a merge request is created or updated on the managed content repo, the `bin
     - `section`
       - Checks it is a String
       - Checks it is an allowed section
-        - See [Current categories in use](/handbook/security/customer-support-operations/zendesk/knowledge-center/sections#current-sections-in-use) for a list of sections
+        - See [Current sections in use](/handbook/security/customer-support-operations/zendesk/knowledge-center/sections#current-sections-in-use) for a list of sections
     - `author`
       - Checks it is a String
     - `tags`
