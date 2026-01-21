@@ -1,8 +1,18 @@
-# Tool Approval Memory - Architecture Design Document
+---
+title: "DAP - Tool Approval Memory"
+status: 
+creation-date: "2026-01-20"
+authors: [ "@dbernardi" ]
+coach:
+approvers: [ ]
+owning-stage: "~devops::ai-powered"
+participating-stages: []
+toc_hide: true
+---
 
-## Overview
+{{< engineering/design-document-header >}}
 
-### Summary
+## Summary
 
 Tool Approval Memory enables GitLab Duo agents to remember user approvals across multiple tool invocations within a session. This reduces approval fatigue while maintaining security through granular approval levels and secure-by-default patterns.
 
@@ -19,7 +29,7 @@ Tool Approval Memory enables GitLab Duo agents to remember user approvals across
 
 Users must approve dangerous tools on every invocation, even when repeating the exact same operation within a workflow:
 
-```
+```text
 User: "Install dependencies, run tests, then install again if tests fail"
 Agent: "I need approval for shell_command npm install" [USER PROMPT]
 User: [Approves]
@@ -30,7 +40,7 @@ User: [Must approve the same command again]
 
 Similarly, safe read-only operations require repeated approval even though they pose no security risk:
 
-```
+```text
 Agent: "I need approval to read config.json" [USER PROMPT]
 User: [Approves]
 Agent: "I need approval to read package.json" [USER PROMPT]
@@ -51,7 +61,7 @@ This repetitive approval degrades UX and discourages agent use.
 
 The solution splits responsibilities between client and backend:
 
-```
+```text
 ┌─────────────────────────────────────────────────────────┐
 │                     Client Layer                        │
 │                                                         │
@@ -102,12 +112,14 @@ The solution splits responsibilities between client and backend:
 **Decision**: Client stores and checks approvals locally; backend receives state for validation/audit.
 
 **Rationale**:
+
 - Matches existing MCP tool pattern (consistency)
 - Zero-latency approval checks (no round-trip)
 - Works with any backend version (backwards compatible)
 - Client has better session lifecycle context
 
 **Trade-offs**:
+
 - State not shared across clients (acceptable for single-user approval model)
 - Cannot enforce server-side (acceptable - users approve for their own environment)
 
@@ -116,23 +128,27 @@ The solution splits responsibilities between client and backend:
 **Decision**: Each unique `(tool_name, arguments)` combination requires separate approval.
 
 **Rationale**:
+
 - More secure: `shell_command("npm install")` ≠ `shell_command("rm -rf /")`
 - Explicit user consent for each dangerous operation
 - Prevents approval privilege escalation
 
 **Trade-offs**:
+
 - More approval prompts than tool-only (security > convenience)
 - Complex argument matching logic (mitigated by deep equality)
 
 #### 3. Secure-by-Default (Allowlist Pattern)
 
 **Current Problem**: Blocklist
+
 ```python
 DANGEROUS_TOOLS = {"run_command", "edit_file"}
 # New tools default to SAFE ❌
 ```
 
 **Solution**: Allowlist with secure default
+
 ```python
 class Tool:
     approval_level = CALL_LEVEL  # Dangerous by default ✓
@@ -142,6 +158,7 @@ class ReadOnlyTool(Tool):
 ```
 
 **Rationale**:
+
 - New tools fail-secure (dangerous unless proven safe)
 - Prevents accidental security vulnerabilities
 - Forces developers to consider tool safety
@@ -151,6 +168,7 @@ class ReadOnlyTool(Tool):
 **Decision**: Store approvals as human-readable YAML files.
 
 **Format**:
+
 ```yaml
 workflowId: abc123-def456
 approvals:
@@ -163,6 +181,7 @@ approvals:
 ```
 
 **Rationale**:
+
 - Human-readable and manually editable
 - Users can revoke approvals by deleting entries
 - Simple to implement and debug
@@ -170,7 +189,7 @@ approvals:
 
 ### Approval Flow
 
-```
+```text
 Agent proposes tool
        ↓
 Client checks: isApproved(workflow, tool, args)?
@@ -219,6 +238,7 @@ Two approval granularities:
 **Default**: `CALL_LEVEL` (secure by default)
 
 **Safe tools explicitly opt-in**:
+
 - File reading: `read_file`, `grep`, `find_files`
 - GitLab queries: `get_merge_request`, `list_issues`
 - All search tools: `issue_search`, `blob_search`
@@ -237,6 +257,7 @@ preapproved_tools: [
 ```
 
 **Backend parses**:
+
 ```python
 for item in preapproved_tools:
     try:
@@ -252,6 +273,7 @@ for item in preapproved_tools:
 ```
 
 **Validation**:
+
 ```python
 def is_approved(tool_name, args, preapproved_tools, preapproved_tool_calls):
     tool = get_tool(tool_name)
@@ -285,18 +307,21 @@ This is a **single-user approval system**: Users approve tools for their own age
 ### Core Components
 
 **Backend Components**:
+
 - Approval level system with secure-by-default enumeration
 - Mixed array parser for protobuf field (plain strings + JSON)
 - Validation logic using tool-specific approval attributes
 - Tool annotations marking safe vs dangerous operations
 
 **Client Components**:
+
 - YAML-backed approval store with argument matching
 - Approval controller coordinating store and UI
 - Agent execution loop integration
 - UI components for approval dialogs
 
 **Integration Points**:
+
 - gRPC protocol for approval state transmission
 - Deep equality checking for argument matching
 - Session lifecycle management
@@ -305,6 +330,7 @@ This is a **single-user approval system**: Users approve tools for their own age
 ### Testing Strategy
 
 **Unit Tests**:
+
 - Approval level defaults to CALL_LEVEL
 - Safe tools only check name
 - Dangerous tools require exact args
@@ -312,12 +338,14 @@ This is a **single-user approval system**: Users approve tools for their own age
 - Argument deep equality matching
 
 **Integration Tests**:
+
 - Safe tool: Approve once, works for all args
 - Dangerous tool: Each unique args requires approval
 - Backwards compatibility with older backends
 - Approval check latency <1ms
 
 **Rollout**:
+
 - Internal dogfooding (engineering team)
 - Gradual rollout (10% → 100%)
 - Feature flag for opt-out: `duo_workflows_tool_approval_memory_enabled`
@@ -347,6 +375,7 @@ Backend stores and enforces all approvals.
 ### Pattern-Based Approvals
 
 Allow wildcard approvals:
+
 ```yaml
 patterns:
   - tool: shell_command
@@ -356,6 +385,7 @@ patterns:
 ### Hierarchical Resolution
 
 Check multiple YAML files in priority order:
+
 1. Session-level (`.gitlab/.tool-approvals/<session>.yaml`)
 2. Workspace-level (`.gitlab/tool-approvals.yaml`)
 3. Project-level (from GitLab API)
