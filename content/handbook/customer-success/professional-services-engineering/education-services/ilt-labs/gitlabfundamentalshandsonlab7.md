@@ -31,7 +31,7 @@ In this report, you will see a variety of analytic details about your current pr
 
 1. Select **Analyze > Value Stream Analytics**.
 
-1. Select **New Value Stream**
+1. Select **New Value Stream**.
 
 1. For the **Value Stream name**, write in `Issue Tracker Stream`.
 
