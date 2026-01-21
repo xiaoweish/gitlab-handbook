@@ -44,6 +44,11 @@ The catalog listing page (`https://gitlab.com/explore/catalog`) currently fetche
 
 **Impact:** The main value proposition of the catalog, discovering reusable components across the entire GitLab.com instance, is lost.
 
+### 2.3. Challenge 3: Usage data and internal metrics
+
+Partly related to the challenge above – the public Catalog also shows usage numbers and analytics. See `Ci::Catalog::Resources::Components::LastUsage` and `AggregateLast30DayUsageService` as starting points for how this tracking is done. These analytics need to continue showing data across the entire instance.
+
+
 ## 3. Proposed Solutions
 
 ### 3.1. Using Components Across Cells (Issue #456843)
@@ -75,6 +80,7 @@ This service would:
 - Be the target for component publishing from all cells
 - Serve the `https://gitlab.com/explore/catalog` page
 - Aggregate components from all cells for discovery
+- Handle component analytics/usage data across the entire instance
 
 **Alternative Approaches Considered:**
 
