@@ -96,37 +96,61 @@ using **OpenTelemetry Protocol (OTLP)**. Each CI Function is represented as a sp
 
 1. **Industry standard**: OpenTelemetry is the widely-adopted standard for observability data
 1. **Span hierarchy**: CI Functions naturally map to child spans under a job parent span
-1. **Library support**: GitLab Rails already includes OpenTelemetry gems; Go has mature OTLP support
+1. **Library support**: Go has mature OTLP support for Runner; existing OTEL Ingester handles server-side processing
 1. **Future integration**: Enables potential integration with GitLab Observability (SigNoz) and external platforms
 1. **Semantic conventions**: Rich, standardized attributes for CI/CD telemetry
 
 ### High-level architecture
 
+The telemetry pipeline uses the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
+to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL staging.
+
 ```mermaid
 sequenceDiagram
     participant Runner as GitLab Runner
-    participant Rails as GitLab Rails
-    participant PG as PostgreSQL
-    participant BuildsSync as CiFinishedBuildsSyncService
-    participant TelemetrySync as CiFinishedBuildsTelemetrySyncService
+    participant Workhorse as GitLab Workhorse
+    participant Ingester as OTEL Ingester
+    participant NATS as NATS
+    participant Enricher as Enricher
+    participant Exporter as ClickHouse Exporter
     participant CH as ClickHouse
 
-    Runner->>Rails: POST /api/v4/jobs/:id/telemetry
-    Rails->>Rails: Validate tokens & payload
-    Rails->>PG: Store in p_ci_builds_telemetry
-    Rails-->>Runner: 201 Created
+    Runner->>Workhorse: POST /api/v4/jobs/:id/telemetry
+    Workhorse->>Workhorse: Validate job & runner tokens
+    Workhorse->>Ingester: Proxy OTLP payload
+    Ingester->>NATS: Publish event
+    Ingester-->>Workhorse: 202 Accepted
+    Workhorse-->>Runner: 202 Accepted
 
-    Note over BuildsSync,CH: Async (existing worker)
-    BuildsSync->>PG: Read pending sync events
-    BuildsSync->>CH: Sync to ci_finished_builds
-    BuildsSync->>TelemetrySync: Process telemetry for batch
-    TelemetrySync->>PG: Read from p_ci_builds_telemetry
-    TelemetrySync->>CH: Sync to ci_finished_builds_telemetry
+    Note over NATS,CH: Async processing
+    NATS->>Enricher: Consume event
+    Enricher->>Enricher: Denormalize spans to rows
+    Enricher->>Enricher: Extract resource_* fields
+    Enricher->>NATS: Publish enriched events
+    NATS->>Exporter: Consume enriched events
+    Exporter->>CH: Insert into ci_finished_builds_telemetry
 ```
+
+**Why Workhorse as proxy**:
+
+- Runners already connect to Workhorse for job communication - no firewall changes needed for self-managed runners
+- Authentication (job token + runner token) handled at the Workhorse layer using existing validation logic
+- Workhorse proxies the validated payload to the OTEL Ingester without Rails involvement
+
+**Why Data Insights Platform**:
+
+- No PostgreSQL staging table needed - data flows directly to ClickHouse
+- NATS provides backpressure handling and decoupled ingestion/persistence
+- Leverages existing [OTEL ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
+  [ClickHouse exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
+  from GitLab Observability work
+- Platform is production-ready, currently powering Usage Billing for DAP
 
 ## Design and implementation details
 
-### API endpoint
+### Telemetry ingestion endpoint
+
+Runners submit telemetry through the existing GitLab API, with Workhorse proxying to the OTEL Ingester:
 
 ```plaintext
 POST /api/v4/jobs/:id/telemetry
@@ -145,18 +169,17 @@ JSON is preferred over protobuf for this use case because:
 - Consistent with existing Runner-to-GitLab HTTP/JSON communication
 - Protobuf optimization is unnecessary at this scale
 
-Rails decodes the OTLP payload using the `opentelemetry-sdk` gem, extracts span attributes,
-and transforms them into the PostgreSQL staging format.
+Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
+then proxies the OTLP payload to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
 
 **Response codes**:
 
-- `201 Created`: Telemetry accepted and stored
+- `202 Accepted`: Telemetry accepted for processing
 - `400 Bad Request`: Malformed OTLP payload or schema validation failure
 - `401 Unauthorized`: Invalid or missing job/runner token
 - `403 Forbidden`: Token valid but runner not assigned to this job
 - `404 Not Found`: Job ID does not exist
 - `413 Payload Too Large`: Exceeds 64 KB limit
-- `422 Unprocessable Entity`: Valid OTLP but business rule violation (for example, job already completed)
 
 **Error handling**: Validation failures return structured error responses. The Runner logs errors but does not
 retry or fail the job, as telemetry is non-critical.
@@ -250,36 +273,7 @@ Functions without resources (for example, `prepare_executor`, `step_script`) lea
 the Runner reports each as a separate function entry with its own timing. This enables per-resource performance analysis
 and keeps the schema simple (one row = one resource operation).
 
-### Database schema
-
-#### PostgreSQL (staging table)
-
-NOTE: See [Open Question: Data Insights Platform integration](#open-questions) for an alternative approach
-that bypasses PostgreSQL staging.
-
-The telemetry staging table uses a sliding list partitioning strategy (similar to `Ci::FinishedBuildChSyncEvent`)
-to automatically drop old partitions. Partitions are dropped once fully processed or after 7 days, whichever comes first.
-Sync status is tracked through the existing `p_ci_finished_build_ch_sync_events.processed`
-column - the worker joins `p_ci_builds` with `p_ci_builds_telemetry` when processing sync events.
-
-```ruby
-# db/migrate/XXXXXX_create_ci_builds_telemetry.rb
-class CreateCiBuildsTelemetry < Gitlab::Database::Migration[2.2]
-  def change
-    create_table :p_ci_builds_telemetry, primary_key: [:build_id, :partition],
-                 options: 'PARTITION BY LIST (partition)' do |t|
-      t.bigint :build_id, null: false
-      t.bigint :partition, null: false
-      t.jsonb :spans, null: false, default: []
-      t.datetime_with_timezone :created_at, null: false
-    end
-  end
-end
-```
-
-The `spans` JSONB column stores the OTLP spans in JSON format as received from the Runner.
-
-#### ClickHouse schema
+### ClickHouse schema
 
 ```sql
 CREATE TABLE ci_finished_builds_telemetry
@@ -323,37 +317,33 @@ Notes:
 - `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
 - 180-day TTL matches existing time spans available in the GitLab dashboards.
 
-#### ClickHouse sync service
+### Data Insights Platform pipeline
 
-NOTE: See [Open Question: Data Insights Platform integration](#open-questions) for an alternative approach
-that bypasses this sync service.
+The telemetry pipeline leverages the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
+components, reusing existing infrastructure from GitLab Observability:
 
-A new `ClickHouse::DataIngestion::CiFinishedBuildsTelemetrySyncService` handles telemetry ingestion, called by
-the existing `CiFinishedBuildsSyncService` for better separation of concerns:
+1. **OTEL Ingester**: Receives OTLP telemetry from Runner, validates authentication, and publishes to NATS.
+   Based on the existing [tracing ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing).
 
-1. **Called by parent service**: `CiFinishedBuildsSyncService` calls `CiFinishedBuildTelemetrySyncService` for each
-   batch of builds, ensuring both services process the same events in lockstep.
-
-2. **Join with telemetry table**: The service joins with `p_ci_builds_telemetry` on `build_id` to fetch telemetry
-   data for the batch of completed builds.
-
-3. **Feature flag**: Check `Feature.enabled?(:ci_job_telemetry_clickhouse_sync)` at the instance level before processing.
-   Per-project flags are avoided because batches contain builds from multiple projects, making per-project checks
-   inefficient. Instance-level rollout is acceptable since telemetry ingestion is low-risk (doesn't affect job execution).
-
-4. **Transform and denormalize**: Parse the raw OTLP JSON from `p_ci_builds_telemetry.spans` and transform
-   into individual rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per span):
+1. **Enricher**: Consumes events from NATS and transforms OTLP spans into denormalized rows:
    - `span_name` ← OTLP span name
    - `start_time`, `finish_time` ← OTLP span timestamps
    - `duration_ms` ← computed from timestamps
    - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` span attributes
    - `metadata` ← all span attributes serialized as JSON string
+   - `project_id` ← extracted from job context in the OTLP resource attributes
 
-5. **Enrich with build context**: Each telemetry row is enriched with `project_id` from `p_ci_builds`, as the staging
-   table only stores `build_id` to avoid duplication.
+   Enriched events are published back to NATS.
 
-6. **CSV generation**: Telemetry rows are written to CSV and inserted into the `ci_finished_builds_telemetry` ClickHouse table,
-   using the same insertion mechanism as `CiFinishedBuildsSyncService` with proper escaping for the `metadata` JSON string.
+1. **ClickHouse Exporter**: Consumes enriched events from NATS and inserts into the `ci_finished_builds_telemetry` table.
+   Based on the existing [GitLab Observability exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go).
+
+**Benefits of this approach**:
+
+- No PostgreSQL staging table - reduces database load and complexity
+- NATS provides backpressure handling for high-volume telemetry
+- Decoupled ingestion and persistence enables independent scaling
+- Reuses battle-tested components from GitLab Observability
 
 ### GitLab Runner changes
 
@@ -687,45 +677,26 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    to allow the Job Router to "hook into" this telemetry infrastructure in the future. This may influence
    decisions around trace context propagation and span hierarchy.
 
-1. **Data Insights Platform integration**: Should we bypass PostgreSQL staging and write directly to ClickHouse
-   using the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)?
-
-   **Current design**: Rails receives OTLP → stores in PostgreSQL staging table → `CiFinishedBuildsTelemetrySyncService`
-   denormalizes and syncs to ClickHouse.
-
-   **Alternative**: Use Data Insights Platform pipeline (ingester → NATS → enricher → ClickHouse exporter).
-
-   **Platform status** (per Analytics Instrumentation team feedback):
-   - DIP is production-ready, currently powering Usage Billing for DAP
-     ([production readiness MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248))
-   - [OTEL ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
-     [ClickHouse exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
-     already exist from GitLab Observability work
-   - Hooking these up within DIP should be possible, removing significant implementation overhead
-
-   **Considerations**:
-   - Denormalization logic (one OTLP payload → multiple CI Function rows) would need to be implemented
-     in an enricher rather than Ruby
+1. **Data Insights Platform deployment**: The design uses DIP for telemetry ingestion. Open considerations:
    - [User authentication not yet available in DIP](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98) -
-     needs exploration if we go this path
+     needs exploration for this use case
    - Self-Managed and Dedicated deployment approach still being finalized
-   - Would require setting up and/or productionizing a new DIP instance for this effort
-   - Platform provides benefits: backpressure handling through NATS, decoupled ingestion/persistence
+   - Will require setting up and/or productionizing a new DIP instance for this effort
 
 1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
-   and Job Router). The current PostgreSQL schema has `build_id` as part of the primary key, implying one row per build.
+   and Job Router). With the DIP approach, multiple OTLP payloads for the same job would result in multiple
+   ClickHouse rows, which is the desired behavior (one row per span).
 
-   **Considerations**:
-   - Should we allow multiple `p_ci_builds_telemetry` rows per `build_id` (one per source)?
-   - Should we append spans to an existing row using `jsonb_concat`?
-   - How does the sync service aggregate spans from multiple sources when ingesting to ClickHouse?
-   - Note: Step Runner spans would be aggregated by the Runner before submission, so not a separate source.
+   **Consideration**: How do we correlate spans from different sources? The trace ID generated by the Runner
+   should be propagated to other components (e.g., Job Router) to enable correlation.
 
 ## References
 
 - Epic: [Build scalable CI job telemetry reporting](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
 - Related: [Pipeline Insights epic #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835)
-- Existing worker: `ClickHouse::CiFinishedBuildsSyncWorker`
+- [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
+- [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) (GitLab Observability)
+- [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go) (GitLab Observability)
 
 ---
 
@@ -735,14 +706,16 @@ Major direction changes during review:
 
 1. **OTLP over custom JSON**: Changed from custom JSON payload format to OpenTelemetry Protocol (OTLP) with JSON encoding for industry-standard span hierarchy and future observability integration.
 
-2. **Resource abstraction**: Added generic `resource_type`, `resource_key`, `resource_operation`, `resource_hit` columns to handle diverse CI Functions (cache, artifacts, images, repositories) without function-specific metadata fields.
+1. **Resource abstraction**: Added generic `resource_type`, `resource_key`, `resource_operation`, `resource_hit` columns to handle diverse CI Functions (cache, artifacts, images, repositories) without function-specific metadata fields.
 
-3. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns.
+1. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns. _(Superseded by #8)_
 
-4. **`traversal_path` column**: Added Siphon-like hierarchy de-normalization to enable org/group/project level reporting in ClickHouse.
+1. **`traversal_path` column**: Added Siphon-like hierarchy de-normalization to enable org/group/project level reporting in ClickHouse.
 
-5. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router.
+1. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router. _(Superseded by #8)_
 
-6. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from Analytics Instrumentation team: DIP is production-ready, OTEL ingester and ClickHouse exporter already exist.
+1. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from Analytics Instrumentation team: DIP is production-ready, OTEL ingester and ClickHouse exporter already exist.
 
-7. **Alerting goal**: Added goal for automated alerting when metrics deviate from baselines, with future considerations section on aggregated metrics strategy.
+1. **Alerting goal**: Added goal for automated alerting when metrics deviate from baselines, with future considerations section on aggregated metrics strategy.
+
+1. **Data Insights Platform adopted**: Replaced PostgreSQL staging approach with DIP pipeline. Workhorse acts as proxy to OTEL Ingester to avoid firewall issues for self-managed runners. Removed PostgreSQL schema and sync service sections.
