@@ -10,122 +10,120 @@ toc_hide: true
 
 ## Context
 
-Content-addressable storage (see [ADR-003](003_content_addressable_storage.md)) deduplicates identical content across different scopes. We must decide the boundary for deduplication: should identical artifacts be stored once per top-level group, or once per entire GitLab instance?
+Content-addressable storage (see [ADR-003](003_content_addressable_storage.md)) deduplicates identical content. We must choose the deduplication boundary: instance-wide, top-level group, or repository.
 
-This decision has profound implications for:
+This choice affects:
 
-- **Cost attribution**: Ability to easily calculate and charge top-level groups for their storage usage
-- **Performance**: Complexity of garbage collection and storage queries
-- **Security**: Risk of information leakage through shared storage blobs
-- **Operational complexity**: Disaster recovery, backups, and cross-boundary operations
+- **Cost attribution**: How easily we calculate and bill storage per top-level group
+- **Performance**: Garbage collection and query complexity
+- **Security**: Whether shared blobs leak information across boundaries
+- **Operations**: Disaster recovery, backups, and cross-boundary coordination
 
-### Current State Analysis
+### Current State
 
-Recent analysis of GitLab.com's container registry showed that [~95% of container images are not shared across top-level namespaces](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581). This data suggests that the storage savings from instance-wide deduplication should be smaller than the operational complexity it introduces.
+The container registry uses instance-wide deduplication and suffers [operational problems](https://gitlab.com/gitlab-org/container-registry/-/issues/1242):
 
-The current container registry implements instance-wide deduplication and has encountered [significant operational challenges](https://gitlab.com/gitlab-org/container-registry/-/issues/1242):
+- Cross-partition queries for cost calculations
+- Garbage collection blocked by cross-namespace dependencies
+- Storage costs difficult to attribute to specific organizations
 
-- Expensive cross-partition operations for cost calculations
-- Complex garbage collection with cross-namespace dependencies
-- Difficult to attribute storage costs to specific organizations
+The Package registry has no deduplication.
 
-### Deduplication Scope Options
+### Analysis
 
-We evaluated three approaches:
+We evaluated three boundaries: instance-wide, top-level group, and repository.
 
-1. **Top-level group-scoped deduplication** (chosen)
-2. Instance-wide deduplication
-3. No deduplication
+Data from GitLab.com's container and Maven registries shows minimal cross-tenant sharing ([analysis thread](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3018908796)):
+
+| Boundary | Container storage overhead | Maven duplicated storage rate |
+| -------- | ------------------ | ---------------- |
+| Instance-wide | baseline | ~4% |
+| Top-level group | +4% | ~4% |
+| Repository | +30%+ (container) | ~2% |
+
+Percentages are storage-based; container values are overhead vs instance-wide deduplication.
+
+Top-level group scope captures most deduplication benefit while avoiding instance-wide complexity.
 
 ## Decision
 
-**We scope storage deduplication to individual top-level groups, not instance-wide.**
+**Scope deduplication to individual top-level groups.**
 
-When identical content (same SHA256 hash) arrives multiple times within a top-level group, we store only one copy. However, if the same content arrives in different top-level groups, we store it separately for each group.
+Identical content (same SHA256 hash) within a top-level group stores once. Identical content across different top-level groups stores separately in each.
 
-This decision applies to all artifact types (Docker images, Maven packages, npm modules, etc.) and all content (container layers, package files, binary blobs).
+This applies to all artifact types (Docker images, Maven packages, npm modules) and all content (container layers, package files, binary blobs).
 
 ## Consequences
 
 ### Positive
 
-1. **Clear cost attribution**: Each top-level group's storage usage is precisely calculable by summing their deduplicated content. No expensive cross-group calculations needed.
-2. **Predictable performance**: Top-level group scoped operations (queries, GC, backups) have bounded scope with no cross-group dependencies.
-3. **Security isolation**: Top-level groups cannot reference or access other top-level groups' storage objects. No information leakage through shared references.
-4. **Simplified garbage collection**: When a top-level group deletes content, GC only needs to check references within that group. No cross-group coordination.
-5. **Disaster recovery**: Top-level group backups and restores are self-contained. Restoring one group doesn't depend on other groups' content.
-6. **Independent scaling**: Each top-level group can scale storage independently based on their growth patterns.
-7. **Significant storage savings**: Deduplication within top-level groups still provides substantial savings.
+1. **Clear cost attribution**: Sum blob sizes per top-level group. No cross-group calculations.
+2. **Predictable performance**: Operations (queries, GC, backups) stay within one top-level group. No cross-group dependencies.
+3. **Security isolation**: Top-level groups cannot reference other groups' blobs. No information leakage.
+4. **Simple garbage collection**: GC checks references within one group only. No cross-group coordination.
+5. **Self-contained disaster recovery**: Restore one group without touching others.
+6. **Independent scaling**: Each top-level group scales storage independently.
 
 ### Negative
 
-1. **Cross-group duplication**: Popular content (for example, Docker base image layers, public npm packages) stores multiple times across top-level groups on the same instance.
-2. **Higher total instance storage**: For SaaS instances, total storage across all top-level groups exceeds instance-wide deduplication totals.
+1. **Cross-group duplication**: Popular content (base images, public packages) stores separately in each top-level group.
+2. **Higher total instance storage**: Based on container analysis, top-level group scope adds ~4% overhead vs instance-wide deduplication.
+3. **More complex than repository-level**: Storage usage and GC are simpler when scoped to a single repository.
 
 ## Alternatives
 
 ### Alternative 1: Instance-Wide Deduplication
 
-#### Approach
+Store identical content once per instance-wide scope, regardless of which top-level group uploads it.
 
-Deduplicate artifacts across all top-level groups on an instance. Store identical content once regardless of which top-level group uploads it.
+**Pros:**
 
-#### Pros
+- Minimum overall storage cost
+- Fewer physical objects in object storage
 
-- Maximum storage efficiency across the entire instance
-- Lower overall storage costs for GitLab SaaS
-- Fewer total physical objects to manage in object storage
+**Cons:**
 
-#### Cons
+- **Cost attribution requires cross-group algorithms**: Reference counting across all groups to calculate each group's usage
+- **GC requires cross-group coordination**: Deleting content forces checking all groups for remaining references
+- **Unbounded query scope**: Operations may cascade across partitions unpredictably
+- **Information leakage risk**: Shared references reveal what content other groups use
+- **Disaster recovery couples groups**: Restoring one group may require content from others
+- **First uploader subsidizes others**: Groups uploading popular content first pay for everyone
 
-- **No clear cost attribution**: Multiple top-level groups sharing content forces expensive algorithms (reference counting across all groups, and others) to calculate each group's storage usage
-- **Complex garbage collection**: Deleting content from one top-level group forces checking if any other group still references it. This demands cross-group queries and coordination.
-- **Performance unpredictability**: Storage operations may have unbounded scope, touching multiple top-level groups. Query performance becomes unpredictable (for example, cross-partition cascades on deletes).
-- **Security concerns**: Shared storage references between top-level groups could leak information about what content other groups are using. Timing attacks possible.
-- **Complicated disaster recovery**: Restoring one top-level group may require restoring or coordinating with content from other groups.
-- **Unfair cost burden**: Top-level groups that upload popular content first effectively subsidize other groups' storage.
+**Why rejected:**
 
-#### Why Rejected
+- Analysis shows only low single-digit savings over top-level group scope (container ~4%; Maven is much smaller)
+- Container registry's instance-wide approach proved [operationally expensive](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
+- Security risk from cross-group blob sharing
 
-- Data shows limited benefits: [~95% of images not shared across namespaces](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581)
-- Current container registry's instance-wide approach has proven [operationally expensive](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
-- Security concerns about cross-group storage sharing
+### Alternative 2: Repository-Scoped Deduplication
 
-### Alternative 2: No Deduplication
+Deduplicate only within a single repository.
 
-#### Approach
+**Pros:**
 
-Store each artifact independently without deduplication, even within a top-level group.
+- Strongest isolation (no cross-repository references)
+- Simplest GC and cost attribution
 
-#### Pros
+**Cons:**
 
-- Simplest implementation with no deduplication logic
-- No reference tracking required
-- Simple cascade deletes
-- Perfectly clear cost attribution
-- No hash calculation overhead
+- **30%+ storage increase** over top-level group scope
 
-#### Cons
+**Why rejected:**
 
-- **Massive storage waste**: Large number of duplicated objects within top-level groups
-- **Higher costs for customers**: Top-level groups pay for redundant storage of identical content multiple times
-
-#### Why Rejected
-
-- Unacceptable storage inefficiency for enterprise customers
-- Missing competitive feature (table stakes for enterprise artifact registries)
-- Fails to address known limitation: package registry's lack of deduplication
+- Analysis shows substantial savings loss at repository scope
+- Top-level group scope provides better cost-benefit balance
 
 ## Implementation Notes
 
-1. We implement deduplication through content-addressable storage with SHA256 hashing (see [ADR-003](003_content_addressable_storage.md))
-2. Top-level group scope enforces clear boundaries (see [ADR-001](001_top_level_group_scope.md))
-3. Reference tracking for garbage collection scopes to individual top-level groups
-4. Cost calculations simply sum each top-level group's deduplicated content
+1. Content-addressable storage with SHA256 hashing (see [ADR-003](003_content_addressable_storage.md))
+2. Top-level group boundaries enforced per [ADR-001](001_top_level_group_scope.md)
+3. Reference tracking scoped to individual top-level groups
+4. Cost calculation: sum blob sizes per top-level group
 
 ## References
 
-- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group
-- [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
-- [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Data showing ~95% of images not shared across namespaces
-- [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242) - Operational challenges with instance-wide approach
+- [Deduplication Analysis (Container + Maven)](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3018908796)
+- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md)
+- [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md)
+- [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
