@@ -14,7 +14,7 @@ toc_hide: true
 
 ## Summary
 
-Tool Approval Memory enables GitLab Duo agents to remember user approvals across multiple tool invocations within a session. This reduces approval fatigue while maintaining security through granular approval levels and secure-by-default patterns.
+Tool Approval Memory enables GitLab Duo agents to remember user approvals across multiple tool invocations within a [session in Agentic Chat](https://docs.gitlab.com/user/duo_agent_platform/sessions/). This reduces approval fatigue while maintaining security through granular approval levels and secure-by-default patterns.
 
 ### Goals
 
@@ -162,6 +162,7 @@ class ReadOnlyTool(Tool):
 - New tools fail-secure (dangerous unless proven safe)
 - Prevents accidental security vulnerabilities
 - Forces developers to consider tool safety
+- De facto industry standard in other AI tools (Cursor, Claude Code, etc.)
 
 #### 4. YAML Persistence
 
