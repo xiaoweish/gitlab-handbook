@@ -36,7 +36,7 @@ That being the case, we utilize sync repos.
 
 #### For the Support team
 
-We manage the group membership for those within the Support team via the Agent sync. As such, if you need to modify your group membership, please update your YAML file.
+We manage the group membership for those within the Support team via the [Agent sync](/handbook/security/customer-support-operations/zendesk/users/agents). As such, if you need to modify your group membership, please update your YAML file.
 
 #### For everyone else
 

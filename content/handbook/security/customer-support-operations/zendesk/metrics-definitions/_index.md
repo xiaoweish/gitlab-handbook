@@ -8,7 +8,7 @@ aliases:
 
 This guide defines common Zendesk ticket metrics. These metrics track ticket lifecycle timing and are used in SLA policies, reporting, and performance measurement.
 
-**Note:** These are Zendesk's official definitions. GitLab may use slightly different calculations or definitions for internal reporting. For more information on SLA policies, please see our documentation.
+**Note:** These are Zendesk's official definitions. GitLab may use slightly different calculations or definitions for internal reporting. For more information on SLA policies, please see [our documentation](/handbook/security/customer-support-operations/sla-policies/).
 
 ## First Reply Time (FRT)
 

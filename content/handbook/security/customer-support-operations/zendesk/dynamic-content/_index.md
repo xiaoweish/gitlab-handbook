@@ -94,7 +94,7 @@ An example would be `Preferred Region for Support` becoming `{{dc.preferred_regi
 
 If you are unsure of what your placeholder would be, a neat trick is to go into the Zendesk instance’s Sandbox and create the dynamic content item in the admin panel, then look at what it generates (make sure if you do this to delete it afterwards).
 
-If you need to know more about locales for the `default_locale_id` or `locale_id`, please see the Locales documentation.
+If you need to know more about locales for the `default_locale_id` or `locale_id`, you can get a list of active locales using the [Zendesk API](https://developer.zendesk.com/api-reference/ticketing/account-configuration/locales/#list-locales).
 
 After a peer reviews and approves your MR, you can merge the MR. When the next deployment occurs, it will be synced to Zendesk.
 

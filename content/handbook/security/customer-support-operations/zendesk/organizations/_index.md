@@ -30,7 +30,7 @@ We also use them to store metadata (synced from Salesforce), which is used to de
 
 As organizations (and the metadata within) play such a key role in our routing, we have complex methods in place to manage them.
 
-- For organization creation and modification, please see the Zendesk-Salesforce sync.
+- For organization creation and modification, please see the [Zendesk-Salesforce sync](/handbook/security/customer-support-operations/zendesk-salesforce-sync/).
 - For organization deletion, please see [Organization deletion](/handbook/security/customer-support-operations/zendesk/organizations/deletion).
 - For associating users to an organization, please see [Organization association](/handbook/security/customer-support-operations/zendesk/organizations/association).
 
@@ -38,7 +38,7 @@ As organizations (and the metadata within) play such a key role in our routing, 
 
 The easiest way to locate an organization is by searching for it via the Salesforce account tied to the organization.
 
-Outside of that, you would need to use alternative searching means to locate the organization. See our Searching documentation for more information.
+Outside of that, you would need to use alternative searching means to locate the organization. See our [Searching documentation](/handbook/security/customer-support-operations/zendesk/searching/) for more information.
 
 ### Permissions
 
@@ -65,7 +65,7 @@ There are two forms of organization notes we utilize:
 - Support Team organization notes
   - Managed via Support's [Zendesk Global Organizations project](https://gitlab.com/gitlab-com/support/zendesk-global/organizations).
 
-When an organization has a ticket created, the ticket processor runs to parse both of these into internal comments on the ticket itself.
+When an organization has a ticket created, the [ticket processor](/handbook/security/customer-support-operations/zendesk/tickets/processor) runs to parse both of these into internal comments on the ticket itself.
 
 If you need to modify an organization's notes, the action you take will depend on the team you are on:
 
@@ -79,7 +79,7 @@ As there is a citizenship requirement for data within this instance, we manage o
 - `Notes` are for Support Team organization notes
 - `Details` are for Customer Support Operations organization notes
 
-When an organization has a ticket created, the ticket processor runs to parse both of these into internal comments on the ticket itself.
+When an organization has a ticket created, the [ticket processor](/handbook/security/customer-support-operations/zendesk/tickets/processor) runs to parse both of these into internal comments on the ticket itself.
 
 If you need to modify an organization's notes, the action you take will depend on the team you are on:
 

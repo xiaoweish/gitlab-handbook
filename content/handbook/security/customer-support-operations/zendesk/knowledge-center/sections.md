@@ -28,9 +28,9 @@ Essentially, they are items used to subdivide categories into related groups.
 
 The knowledge center uses a three-level structure:
 
-- **Categories** (top level) - Organize major topic areas, documented on categories page
+- **Categories** (top level) - Organize major topic areas, documented on [categories page](/handbook/security/customer-support-operations/zendesk/knowledge-center/categories)
 - **Sections** (middle level) - Subdivide categories into related groups, documented on this page
-- **Articles** (content level) - Individual help articles, documented on articles page
+- **Articles** (content level) - Individual help articles, documented on [articles page](/handbook/security/customer-support-operations/zendesk/knowledge-center/articles)
 
 ### How we manage sections
 

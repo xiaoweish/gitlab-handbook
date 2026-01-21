@@ -52,7 +52,7 @@ For a full list, please see [Zendesk documentation](https://support.zendesk.com/
 For current fields, the source of the data is one of three areas:
 
 - Salesforce: meaning the data comes directly from Salesforce accounts
-- Zendesk-Salesforce sync: meaning the data is determined via the Zendesk-Salesforce sync
+- Zendesk-Salesforce sync: meaning the data is determined via the [Zendesk-Salesforce sync](/handbook/security/customer-support-operations/zendesk-salesforce-sync/)
 - Agents: meaning it is requested by agents (normally via internal request forms)
 
 <details>
