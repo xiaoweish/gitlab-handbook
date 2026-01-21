@@ -289,7 +289,7 @@ CREATE TABLE ci_finished_builds_telemetry
       coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
       '0/'
     ),
-    function_name LowCardinality(String) DEFAULT '',
+    span_name LowCardinality(String) DEFAULT '',
     start_time DateTime64(6, 'UTC') DEFAULT 0,
     finish_time DateTime64(6, 'UTC') DEFAULT 0,
     duration_ms UInt32 DEFAULT 0,
@@ -304,7 +304,7 @@ CREATE TABLE ci_finished_builds_telemetry
 )
 ENGINE = ReplacingMergeTree(version, deleted)
 PARTITION BY toYYYYMM(created_at)
-ORDER BY (project_id, build_id, function_name, start_time)
+ORDER BY (project_id, build_id, span_name, start_time)
 TTL created_at + INTERVAL 180 DAY;
 ```
 
@@ -341,8 +341,8 @@ the existing `CiFinishedBuildsSyncService` for better separation of concerns:
    inefficient. Instance-level rollout is acceptable since telemetry ingestion is low-risk (doesn't affect job execution).
 
 4. **Transform and denormalize**: Parse the raw OTLP JSON from `p_ci_builds_telemetry.spans` and transform
-   into individual rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per CI Function span):
-   - `function_name` ← span name
+   into individual rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per span):
+   - `span_name` ← OTLP span name
    - `start_time`, `finish_time` ← OTLP span timestamps
    - `duration_ms` ← computed from timestamps
    - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` span attributes
@@ -676,6 +676,15 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Denormalization logic (one OTLP payload → multiple CI Function rows) would need to be implemented
      in an enricher rather than Ruby
    - Platform provides benefits: backpressure handling through NATS, decoupled ingestion/persistence
+
+1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
+   and Job Router). The current PostgreSQL schema has `build_id` as part of the primary key, implying one row per build.
+
+   **Considerations**:
+   - Should we allow multiple `p_ci_builds_telemetry` rows per `build_id` (one per source)?
+   - Should we append spans to an existing row using `jsonb_concat`?
+   - How does the sync service aggregate spans from multiple sources when ingesting to ClickHouse?
+   - Note: Step Runner spans would be aggregated by the Runner before submission, so not a separate source.
 
 ## References
 
