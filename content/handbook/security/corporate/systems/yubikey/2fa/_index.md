@@ -101,7 +101,7 @@ From an IT perspective, we simply want users to insert their YubiKey (out of the
 
 For advanced power users at your discretion (not mandated or supported by IT), you are welcome to install [YubiKey Manager](https://www.yubico.com/support/download/yubikey-manager/), optionally set a pin code on your YubiKey, use your YubiKey for SSH or GPG key storage, or configure slot 1 (short touch) and slot 2 (long touch).
 
-We do not use Yubikey OTP at GitLab, so it is recommended to disable Yubikey OTP as the string can be reused. When you touch the Yubikey briefly outside of a WebAuthn/FIDO2 dialog, it will send a unique string. If you accidentally press this button, run the string through the [Yubico OTP tester](https://demo.yubico.com/otp/verify). These one time passwords don't expire and can be reused in the future.
+We do not use Yubikey OTP at GitLab, so it is recommended to disable Yubikey OTP as the generated strings can be reused. When you touch the Yubikey briefly outside of a WebAuthn/FIDO2 dialog, it will send a unique string. If you accidentally press this button, run the string through the [Yubico OTP tester](https://demo.yubico.com/otp/verify). These OTP strings don't expire and remain valid until used by a validation server.
 
 Here is an example of the string:
 
