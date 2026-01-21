@@ -3,25 +3,6 @@ title: "Runner Core Bug Triage Decision Matrix"
 description: "This establishes a transparent, data-driven framework for bug prioritization and autonomous closure decisions. The goal is to align with Product and Customer Support and also empower the team to make consistent, defensible decisions about which bugs to fix or close. This doesn't remove the cases where Product or Engineering makes exceptions for clearly articulated business cases."
 ---
 
-## Research
-
-This draws from industry best practices like:
-
-- **GitLab's Severity/Priority Matrix**:
-  - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
-  - "We simply can't satisfy everyone. We need to balance pleasing users as much as possible with keeping the project maintainable" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#lean-toward-closing
-  - "After 14 days, if no response has been made by anyone on the issue, the issue should be closed" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
-  - "Bug fix backports are maintained for the current (first) version..." - https://docs.gitlab.com/policy/maintenance/#maintained-versions
-- **RICE Scoring Model** (Intercom): Reach, Impact, Confidence, Effort
-  - https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
-- **Kubernetes Triage Lifecycle**:
-  - https://www.kubernetes.dev/docs/guide/issue-triage/#bugs
-  - Example: https://github.com/kubernetes/test-infra/issues/25967#issuecomment-1285025238
-- **Chromium Won't Fix Categories**:
-  - https://www.chromium.org/chromium-os/developer-library/reference/bugs/life-of-a-bug/#no-action-issues
-
----
-
 ## The RICE-Adapted Priority Score
 
 ### Formula
@@ -116,12 +97,75 @@ Here are examples based on our current backlog:
 ### Close
 
 - [Docker-machine Preparation Failed](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/26564)
-  - I closed this a week ago and there's been minimal pushback (1 comment) despite it having 22 upvotes and 8 disappointed emojis
+  - I closed this and there's been minimal pushback (1 comment) despite it having 22 upvotes and 8 disappointed emojis
 - [Gitlab Runner with docker+machine keeps spawning ec2 instances but is unable to use them](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/4193)
-  - I closed this two weeks ago and there's been no pushback despite it having 23 upvotes
+  - I closed and there's been no pushback despite it having 23 upvotes
 - [Fails to stop spot instance](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/3687)
-  - I closed this two weeks ago and there's been no pushback despite it having 10 upvotes
+  - I closed this and there's been no pushback despite it having 10 upvotes
 - [UTF-8 and GBK encoding bug in gitlab-runner + virtualbox + pwsh](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/29145)
   - Closed: Reported in Runner v15.1.0 with no evidence of preproduction in a recent version
 - [403 forbidden during helper image pull](https://gitlab.com/gitlab-org/gitlab-runner/-/work_items/29337)
   - Close! First reported on v15.4.0 with no significant traction since then.
+
+#### Sample Copies for Closing
+
+- General low priority/score
+
+```markdown
+Thank you for reporting this issue and for your patience.
+
+After evaluating this bug against our backlog, we've determined it falls below our current prioritization threshold. This means the impact is limited relative to other issues in our backlog, a workaround exists or low related reports. We're also constantly working on broad architecture improvements to Runners which could make this issue obsolete in the future.
+
+This is not a judgment on the validity of your report. We simply have finite capacity and must focus on issues with the broadest impact.
+
+If circumstances change (wider impact or condition changes making this more urgent), we're more than happy to revisit.
+
+/status "Won't do"
+```
+
+- Can't reproduce
+
+```markdown
+Thank you for reporting this issue.
+
+We attempted to reproduce this on Runner {{current_version}} but were unable to confirm the issue. This may indicate the bug was resolved in a subsequent release, is environment-specific or additional context is required to reproduce. See [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
+
+If you're still experiencing this issue, please let us know by confirming the issue occurs in our current Runner version with additional information to help us reproduce this.
+
+We're happy to revisit once we can reliably reproduce the behavior.
+
+/status "Won't do"
+```
+
+- Deprecated docker+machine
+
+```markdown
+Thank you for reporting this issue.
+
+This bug affects the `docker+machine` executor, which was deprecated in GitLab 17.5 and is scheduled for removal.
+
+We are no longer investing engineering effort in fixes for deprecated executors. We recognize this may be frustrating if you're still relying on this functionality. Please see our [documentation](https://docs.gitlab.com/runner/executors/) for other executor options that may work for you.
+
+We appreciate your understanding as we focus resources on supported executors.
+
+/status "Won't do"
+```
+
+---
+
+## Research
+
+This draws from industry best practices like:
+
+- **GitLab's Severity/Priority Matrix**:
+  - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
+  - "We simply can't satisfy everyone. We need to balance pleasing users as much as possible with keeping the project maintainable" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#lean-toward-closing
+  - "After 14 days, if no response has been made by anyone on the issue, the issue should be closed" - https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/#outdated-issues
+  - "Bug fix backports are maintained for the current (first) version..." - https://docs.gitlab.com/policy/maintenance/#maintained-versions
+- **RICE Scoring Model** (Intercom): Reach, Impact, Confidence, Effort
+  - https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/
+- **Kubernetes Triage Lifecycle**:
+  - https://www.kubernetes.dev/docs/guide/issue-triage/#bugs
+  - Example: https://github.com/kubernetes/test-infra/issues/25967#issuecomment-1285025238
+- **Chromium Won't Fix Categories**:
+  - https://www.chromium.org/chromium-os/developer-library/reference/bugs/life-of-a-bug/#no-action-issues
