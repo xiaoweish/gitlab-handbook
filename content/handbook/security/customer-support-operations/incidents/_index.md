@@ -8,7 +8,7 @@ aliases:
 
 This guide explains how Customer Support Operations handles incidents - problems that cannot be resolved within 10 minutes and require structured response procedures.
 
-The document covers our incident response framework, including how to determine incident criticality, when and how to escalate, target resolution times, and post-incident review requirements. The process consists of 6-8 stages depending on severity, ensuring incidents are managed consistently from detection through resolution.
+The document covers our incident response framework, including how to determine incident severity, when and how to escalate, target resolution times, and post-incident review requirements. The process consists of 6-8 stages depending on severity, ensuring incidents are managed consistently from detection through resolution.
 
 ## Understanding incidents
 
@@ -31,20 +31,31 @@ Note you technically start at a "level 0" when you begin working an incident (an
 
 If at any point you are escalating to a higher level and find the target unavailable, you should move to the next highest level.
 
+## Severity
+
+The severity of an incident is dependent on the highest criticality level and highest impact level. Using these, you can determine the severity level from the table below:
+
+|   | Impacts customers | Breaks workflows | Impaired workflows | Inconvenience |
+|---|:-----------------:|:----------------:|:------------------:|:-------------:|
+| Mission Critical | 1 | 1 | 2 | 2 |
+| Business Critical | 1 | 2 | 2 | 3 |
+| Business Operational | 2 | 2 | 3 | 4 |
+| Administrative | 3 | 3 | 4 | 4 |
+
 ## Resolution times
 
-The time we set to resolve incidents depends on their criticality. This time also determine the time between each escalation.
+The time we set to resolve incidents depends on their severity. This time also determine the time between each escalation.
 
-| Critical level | Target resolution time | When to escalate |
+| Severity level | Target resolution time | When to escalate |
 |----------------|------------------------|------------------|
-| Mission Critical | 1-2 hours | 10 minutes without resolution | 
-| Business Critical | 2-4 hours | 30 minutes without resolution | 
-| Business Operational | 24-48 hours | 8 hours without resolution | 
-| Administrative | 48-72 hours | 24 hours without resolution | 
+| Severity 1 | 1-2 hours | 10 minutes without resolution |
+| Severity 2 | 2-4 hours | 30 minutes without resolution |
+| Severity 3 | 24-48 hours | 8 hours without resolution |
+| Severity 4 | 48-72 hours | 24 hours without resolution |
 
 ## Handling incidents
 
-Handling incidents can be broken into 6-8 stages. A simplified flow of what this looks like for each criticality level can be seen below:
+Handling incidents can be broken into 6-8 stages. A simplified flow of what this looks like for each severity level can be seen below:
 
 <details>
 <summary>Mission Critical items flowchart</summary>
@@ -165,15 +176,15 @@ graph TD;
 
 </details>
 
-### Stage 1 - Determine criticality
+### Stage 1 - Determine severity
 
-When an incident occurs and you begin working it, the first thing you need to do is determine the highest criticality level. This is done by reviewing all the systems and items impacted, reviewing their individual criticality levels, and using the highest value. The highest criticality level is always used, regardless of scope or quantity of items in lower levels.
+When an incident occurs and you begin working it, the first thing you need to do is determine the highest severity level. This is done by reviewing all the systems and items impacted, reviewing their individual criticality levels and impact levels, and using the highest [severity value](#severity). The highest severity level is always used, regardless of scope or quantity of items in lower levels.
 
 As a reminder, the levels hierarchy is:
 
-Mission Critical > Business Critical > Business Operational > Administrative
+Severity 1 > Severity 2 > Severity 3 > Severity 4
 
-Once you know the highest criticality level, move to [Stage 2](#stage-2---create-an-issue)
+Once you know the highest severity level, move to [Stage 2](#stage-2---create-an-issue)
 
 ### Stage 2 - Create an issue
 
@@ -214,7 +225,7 @@ With that out of the way, you will work to resolve the problem. Make sure to mak
 
 As you do, remember to provide periodic updates to the incident in incident.io. In general, you should ensure it is updated every hour (even if it is simply to indicate it is still being looked into).
 
-In some situations, you will not be able to resolve an incident quickly enough and will need to escalate it. The time between escalation levels is going to depend on the criticality level of the incident (see [Resolution times](#resolution-times)).
+In some situations, you will not be able to resolve an incident quickly enough and will need to escalate it. The time between escalation levels is going to depend on the severity level of the incident (see [Resolution times](#resolution-times)).
 
 As such, your current state is going to determine the next stage you move to:
 
@@ -256,8 +267,8 @@ After making the comments, close out the issue.
 
 If any of the following criteria are met, move to [Stage 8](#stage-8---after-incident-review):
 
-- The highest criticality level was Mission critical
-- The highest criticality level was Business critical
+- The highest severity level was Severity 1
+- The highest severity level was Severity 2
 - This required an escalation to level 3 or higher
 
 ### Stage 8 - After incident review
