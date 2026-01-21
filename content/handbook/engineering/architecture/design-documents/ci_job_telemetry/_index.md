@@ -269,12 +269,14 @@ class CreateCiBuildsTelemetry < Gitlab::Database::Migration[2.2]
                  options: 'PARTITION BY LIST (partition)' do |t|
       t.bigint :build_id, null: false
       t.bigint :partition, null: false
-      t.jsonb :functions, null: false, default: []
+      t.jsonb :spans, null: false, default: []
       t.datetime_with_timezone :created_at, null: false
     end
   end
 end
 ```
+
+The `spans` JSONB column stores the OTLP spans in JSON format as received from the Runner.
 
 #### ClickHouse schema
 
@@ -287,7 +289,7 @@ CREATE TABLE ci_finished_builds_telemetry
       coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
       '0/'
     ),
-    function_name LowCardinality(String) DEFAULT '',
+    span_name LowCardinality(String) DEFAULT '',
     start_time DateTime64(6, 'UTC') DEFAULT 0,
     finish_time DateTime64(6, 'UTC') DEFAULT 0,
     duration_ms UInt32 DEFAULT 0,
@@ -302,7 +304,7 @@ CREATE TABLE ci_finished_builds_telemetry
 )
 ENGINE = ReplacingMergeTree(version, deleted)
 PARTITION BY toYYYYMM(created_at)
-ORDER BY (project_id, build_id, function_name, start_time)
+ORDER BY (project_id, build_id, span_name, start_time)
 TTL created_at + INTERVAL 180 DAY;
 ```
 
@@ -338,13 +340,13 @@ the existing `CiFinishedBuildsSyncService` for better separation of concerns:
    Per-project flags are avoided because batches contain builds from multiple projects, making per-project checks
    inefficient. Instance-level rollout is acceptable since telemetry ingestion is low-risk (doesn't affect job execution).
 
-4. **Denormalize functions**: Expand the `functions` JSONB array from `p_ci_builds_telemetry` into individual
-   rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per CI Function). For each function object:
-   - `function_name` ← span name
-   - `start_time`, `finish_time` ← span timestamps
+4. **Transform and denormalize**: Parse the raw OTLP JSON from `p_ci_builds_telemetry.spans` and transform
+   into individual rows for the `ci_finished_builds_telemetry` ClickHouse table (one row per span):
+   - `span_name` ← OTLP span name
+   - `start_time`, `finish_time` ← OTLP span timestamps
    - `duration_ms` ← computed from timestamps
-   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` attributes
-   - `metadata` ← span attributes serialized as JSON string
+   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` span attributes
+   - `metadata` ← all span attributes serialized as JSON string
 
 5. **Enrich with build context**: Each telemetry row is enriched with `project_id` from `p_ci_builds`, as the staging
    table only stores `build_id` to avoid duplication.
@@ -675,8 +677,35 @@ The following questions (non-exhaustive) need team discussion before finalizing 
      in an enricher rather than Ruby
    - Platform provides benefits: backpressure handling through NATS, decoupled ingestion/persistence
 
+1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
+   and Job Router). The current PostgreSQL schema has `build_id` as part of the primary key, implying one row per build.
+
+   **Considerations**:
+   - Should we allow multiple `p_ci_builds_telemetry` rows per `build_id` (one per source)?
+   - Should we append spans to an existing row using `jsonb_concat`?
+   - How does the sync service aggregate spans from multiple sources when ingesting to ClickHouse?
+   - Note: Step Runner spans would be aggregated by the Runner before submission, so not a separate source.
+
 ## References
 
 - Epic: [Build scalable CI job telemetry reporting](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22)
 - Related: [Pipeline Insights epic #11835](https://gitlab.com/groups/gitlab-org/-/epics/11835)
 - Existing worker: `ClickHouse::CiFinishedBuildsSyncWorker`
+
+---
+
+## Changelog (temporary, remove before merging)
+
+Major direction changes during review:
+
+1. **OTLP over custom JSON**: Changed from custom JSON payload format to OpenTelemetry Protocol (OTLP) with JSON encoding for industry-standard span hierarchy and future observability integration.
+
+2. **Resource abstraction**: Added generic `resource_type`, `resource_key`, `resource_operation`, `resource_hit` columns to handle diverse CI Functions (cache, artifacts, images, repositories) without function-specific metadata fields.
+
+3. **Separate sync service**: Changed from extending `CiFinishedBuildsSyncService` to a new `CiFinishedBuildsTelemetrySyncService` called by the parent service for better separation of concerns.
+
+4. **`traversal_path` column**: Added Siphon-like hierarchy de-normalization to enable org/group/project level reporting in ClickHouse.
+
+5. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router.
+
+6. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline.
