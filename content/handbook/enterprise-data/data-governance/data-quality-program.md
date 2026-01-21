@@ -301,7 +301,7 @@ The quarterly retrospective drives continuous improvement by:
 #### Functional Analytics Teams
 
 - Maintain accurate metric definitions
-- Implement quality monitoring for owned domains
+- Define quality monitoring metrics for owned domains
 - Lead remediation for domain-specific issues
 - Participate in retrospectives
 - Contribute to data catalog (Atlan)
@@ -322,7 +322,7 @@ The quarterly retrospective drives continuous improvement by:
 |---|---|---
 |**Snowflake**|Data Platform|Native quality testing, data profiling
 |**dbt**|Transformation|Quality tests in pipelines
-|**Tableau**|Visualization|Dashboard monitoring, alerts
+|**Tableau**|Quality metrics dashboards, trend reporting
 |**GitLab**|Issue Tracking|DQ issue management
 
 ### Planned Enhancements
