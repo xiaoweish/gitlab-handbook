@@ -372,7 +372,7 @@ Business Process Owner pertaining to the team should provide signoff. The signof
 | Territory Management        | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
 | Ecosystems                  | Director, Ecosystem Operations                                                                 | Senior Manager, Global Ecosystem Specialists     |
 | Customer Success Operations | Senior Director, CS Strategy & Operations                                                      | VP, Field Operations                             |
-| Sales Operations            | Director, Sales Operations                                                                     | Senior Director, Sales Operations                |
+| Sales Operations            | Director, Sales Operations                                                                     | Senior Director, Sales Operations / Director, Quote to Cash |
 | Deal Desk                   | Sr. Director, Deal Desk                                                                        | Senior Director, Sales Operations                |
 | Professional Services       | Director, Professional Services                                                                | VP, Professional Services & Education            |
 | Marketing Operations        | Director, Marketing Operations                                                                 | Senior Director, Marketing Strategy & Platforms  |
