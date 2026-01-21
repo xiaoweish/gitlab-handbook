@@ -320,7 +320,7 @@ support ticket.
 As detailed in the [Support General Policies](https://about.gitlab.com/support/general-policies/#we-handle-each-incident-within-a-single-support-ticket)
 it is GitLab policy to handle each individual incident, problem or issue within
 a single support ticket. If a situation arises where you need to open a new
-ticket on behalf of a customer, you **must** use the [Create new ticket plugin](/handbook/security/customer-support-operations/docs/zendesk/apps#zendesk-super-app)
+ticket on behalf of a customer, you **must** use the [Create new ticket plugin](/handbook/security/customer-support-operations/zendesk/apps/global#zendesk-super-app)
 within the Zendesk Super App
 to ensure proper routing and SLA assignment:
 
