@@ -11,7 +11,7 @@ The O'Reilly Learning library contains thousands of books, videos and live learn
 
 ### How to get an O'Reilly license
 
-To access O'Reilly Learning, you can expense an individual 3-month license through the [Growth and Development Fund](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/).
+To access O'Reilly Learning, you can expense an individual 3-month license through the [Growth and Development Fund](/handbook/people-group/learning-and-development/growth-and-development/).
 
 ### Accessing O'Reilly content
 
