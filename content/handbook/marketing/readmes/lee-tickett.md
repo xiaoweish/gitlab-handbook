@@ -8,7 +8,7 @@ job: "Fullstack Engineer, Contributor Success"
 
 ## About me
 
-I'm Lee Tickett, a Fullstack Engineer in the [Contributor Success team](https://handbook.gitlab.com/handbook/marketing/developer-relations/contributor-success/).
+I'm Lee Tickett, a Fullstack Engineer in the [Contributor Success team](/handbook/marketing/developer-relations/contributor-success/).
 I joined GitLab in October 2022 after being a customer, contributor, and [core team member](https://about.gitlab.com/community/core-team/).
 
 I live near London in Southend-on-Sea, UK.
@@ -26,9 +26,9 @@ You will mostly find me working in:
 
 - I move fast.
 - I love to build POCs, fail fast, and iterate.
-- I take a [bias for action](https://handbook.gitlab.com/handbook/values/#operate-with-a-bias-for-action),
-  [have short toes](https://handbook.gitlab.com/handbook/values/#short-toes),
-  and a [low level of shame](https://handbook.gitlab.com/handbook/values/#low-level-of-shame-when-dogfooding) when pursuing results.
+- I take a [bias for action](/handbook/values/#operate-with-a-bias-for-action),
+  [have short toes](/handbook/values/#short-toes),
+  and a [low level of shame](/handbook/values/#low-level-of-shame-when-dogfooding) when pursuing results.
 - I love working in public, collaborating, bouncing ideas around, and being transparent.
 - I work from my GitLab TODO queue, which I aim to keep around one day deep.
 
