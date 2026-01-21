@@ -58,16 +58,17 @@ This applies to all artifact types (Docker images, Maven packages, npm modules) 
 ### Positive
 
 1. **Clear cost attribution**: Sum blob sizes per top-level group. No cross-group calculations.
-2. **Predictable performance**: Operations (queries, GC, backups) stay within one top-level group. No cross-group dependencies.
-3. **Security isolation**: Top-level groups cannot reference other groups' blobs. No information leakage.
-4. **Simple garbage collection**: GC checks references within one group only. No cross-group coordination.
-5. **Self-contained disaster recovery**: Restore one group without touching others.
-6. **Independent scaling**: Each top-level group scales storage independently.
+2. **Fair customer billing**: Customers pay once per unique blob.
+3. **Predictable performance**: Operations (queries, GC, backups) stay within one top-level group. No cross-group dependencies.
+4. **Security isolation**: Top-level groups cannot reference other groups' blobs. No information leakage.
+5. **Simpler garbage collection**: GC checks references within one group only. No cross-group coordination.
+6. **Self-contained disaster recovery**: Restore one group without touching others.
+7. **Independent scaling**: Each top-level group scales storage independently.
 
 ### Negative
 
 1. **Cross-group duplication**: Popular content (base images, public packages) stores separately in each top-level group.
-2. **Higher total instance storage**: Based on container analysis, top-level group scope adds ~4% overhead vs instance-wide deduplication.
+2. **Higher total instance storage**: Top-level group scope adds ~4% overhead vs instance-wide. This does *not* translate to an extra net expense as storage is billed to customers.
 3. **More complex than repository-level**: Storage usage and GC are simpler when scoped to a single repository.
 
 ## Alternatives
@@ -108,10 +109,12 @@ Deduplicate only within a single repository.
 **Cons:**
 
 - **30%+ storage increase** over top-level group scope
+- **Unfair customer billing**: Customers charged multiple times for identical content across repositories
 
 **Why rejected:**
 
 - Analysis shows substantial savings loss at repository scope
+- Billing customers repeatedly for the same blob is likely unacceptable
 - Top-level group scope provides better cost-benefit balance
 
 ## Implementation Notes
