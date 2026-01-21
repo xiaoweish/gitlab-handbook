@@ -310,7 +310,7 @@ Users can send an Email OTP code to their primary email address or any verified 
 
 See the Email One-Time Passwords (Email OTP) development guide's
 [section on logging](https://docs.gitlab.com/development/email_one_time_passwords/)
-to assist when triaging and debuging issues raised by Email OTP.
+to assist when triaging and debugging issues raised by Email OTP.
 
 #### Lost Email Accounts
 
