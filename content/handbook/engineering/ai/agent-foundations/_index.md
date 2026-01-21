@@ -51,7 +51,7 @@ We've also found that completely async retrospectives only see limited participa
 
 We're currently trialing a mixed retrospective format, where team members pair on filling in the retro issue. The process is as follows:
 
-1. Every milestone the [async-retrospective project](https://gitlab.com/gitlab-org/async-retrospectives) automatically creates an issue in the [agent-foundations retro project](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations) which contains a list of retro questions.
+1. Every milestone the [async-retrospective project](https://gitlab.com/gitlab-org/async-retrospectives) automatically creates an issue in the [agent-foundations retro project](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations/-/work_items) which contains a list of retro questions.
 1. Every 4th week a [donut Slackbot](https://www.donut.com/) will pair up all team members in random groups of two.
 1. Every group of two should pair on filling out the retro issue for the current iteration together within that week:
    1. This should happen ideally through a sync meeting or alternatively via Slack.
@@ -142,7 +142,7 @@ Demo, Progress and sharing designs is ok, but internal feedback issues and unstr
 
 ## 🔗 Useful Links
 
-* [Monthly Retros](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations)
+* [Monthly Retros](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations/-/work_items)
 * [LangGraph Workshop](https://gitlab.com/gitlab-org/duo-workflow/langgraph-workshop)
 
 ### 📝 Dashboards (internal only)
