@@ -308,6 +308,10 @@ Users can send an Email OTP code to their primary email address or any verified 
 
 ### Support Intervention for Paid accounts
 
+See the Email One-Time Passwords (Email OTP) development guide's
+[section on logging](https://docs.gitlab.com/development/email_one_time_passwords/)
+to assist when triaging and debugging issues raised by Email OTP.
+
 #### Lost Email Accounts
 
 If a user has lost access to their email address(es) and cannot receive their Email OTP, follow the [Lost Email Account workflow](/handbook/support/workflows/lost_emails/).
@@ -333,6 +337,8 @@ Support can use ElasticSearch logs to find which endpoints and/or user(s) are at
    - View all password authentication events for a single user - [link](https://log.gprd.gitlab.net/app/r/s/ZKEYX) 
       - Replace `json.username`'s value with the username you wish to check for.  
 1. Increase the search window's lookback period if required.
+
+See also <https://docs.gitlab.com/development/email_one_time_passwords/#password-api-authentication-failures>.
 
 #### Support Intervention for Delaying Email OTP
 
