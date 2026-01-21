@@ -128,7 +128,7 @@ TT252: Objection Handling
 **300s -**
 
 TT300: Solution Sales
-> Learn some of our customers' biggest technical initiatives and how to use them within our sales conversations (cloud migrations, automation, infrastructure as code, and microservices). Also covers the difference between product selling and solution selling.
+> Covers product sales versus solution sales as well as the top initiatives facing technology executives today.
 >
 > 3 credit hours
 
@@ -175,7 +175,7 @@ Getting Started for Sales Development:
 > 5 credit hours
 
 Getting Started for Business Development:
-> Covers data-driven account selection; phone, email, and LinkedIn for outreach; and best practices.
+> Covers data-driven account selection; using phone, email, and LinkedIn for outreach; and best practices.
 >
 > 5 credit hours
 
