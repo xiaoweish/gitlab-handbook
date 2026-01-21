@@ -29,7 +29,7 @@ Before creating a merge request, ensure you have:
 - A corresponding issue (Feature Request, Administrative, Bug, etc.) unless it's a trivial documentation fix
 - A properly named branch following the format: `USERNAME-PROJECT-IID`
   - Example: `jcolyer-support-ops-project-1963`
-  - See [Coding Standards - Branches](/handbook/security/customer-support-operations/coding-standards/#version-control) for details
+  - See [Coding Standards - Branches](/handbook/security/customer-support-operations/resources/coding-standards#version-control) for details
 - Committed your changes with descriptive commit messages
 - Tested your changes locally (when applicable)
 
@@ -80,7 +80,7 @@ Review the pipeline results to ensure your changes are correct before requesting
 When conducting a peer review, reviewers should verify:
 
 - **Functionality**: Changes accomplish the stated goal
-- **Code quality**: Follows [coding standards](/handbook/security/customer-support-operations/coding-standards/)
+- **Code quality**: Follows [coding standards](/handbook/security/customer-support-operations/resources/coding-standards)
 - **Security**: No hardcoded secrets, proper input validation, secure practices
 - **Testing**: Changes have been tested (when applicable)
 - **Documentation**: Complex logic is commented, README updated if needed
@@ -267,5 +267,5 @@ If an MR sits unmerged for extended periods:
 ## Useful links
 
 - [GitLab Merge Request documentation](https://docs.gitlab.com/ee/user/project/merge_requests/)
-- [Customer Support Operations Coding Standards](/handbook/security/customer-support-operations/coding-standards/)
-- [Customer Support Operations Criticalities](/handbook/security/customer-support-operations/change-criticalities/)
+- [Customer Support Operations Coding Standards](/handbook/security/customer-support-operations/resources/coding-standards)
+- [Customer Support Operations Criticalities](/handbook/security/customer-support-operations/criticalities/)

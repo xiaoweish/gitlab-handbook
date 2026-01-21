@@ -67,7 +67,7 @@ For a detailed overview of each setting and its purpose, refer to SupportLogic's
 
 Changes within `Control Center > Settings` in SupportLogic are considered ad-hoc and take effect immediately after saving. Because these settings affect platform-wide functionality, it is strongly recommended to test all configuration changes in the SupportLogic Sandbox environment first (once available) before applying them to production.
 
-All proposed changes must follow the [Customer Support Operations feature request process](/handbook/security/customer-support-operations/#feature-requests).
+All proposed changes must use the [Customer Support Operations feature request issue template](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature).
 
 ## Roles and permissions
 
@@ -155,7 +155,7 @@ A full step-by-step guide can be found in [SupportLogic User Profiles](https://s
 
 Changes to `Roles & Permissions` and `User Profiles` in SupportLogic are considered ad-hoc. These updates are made directly within the platform and take effect immediately after saving. Always review changes thoroughly before applying them to prevent unintended access or visibility issues.
 
-Any request to modify roles, permissions, or user profiles must follow the process outlined in the [Customer Support Operations handbook](/handbook/security/customer-support-operations/#feature-requests).
+Any request to modify roles, permissions, or user profiles must use the [Customer Support Operations feature request issue template](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature).
 
 ## Managing users
 
@@ -230,7 +230,7 @@ Changes made to Fields are considered ad-hoc and take effect immediately after s
 - Consider the impact on both user experience and reporting results.
 - Plan changes carefully as they affect Operational Metrics and quarterly reports.
 
-All proposed changes must follow the [Customer Support Operations feature request process](/handbook/security/customer-support-operations/#feature-requests).
+All proposed changes must use the [Customer Support Operations feature request issue template](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature).
 
 ## Common issues and troubleshooting
 
