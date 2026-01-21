@@ -234,10 +234,34 @@ observability/
 1. Add metrics field to `analysis` struct in `analyzer.go` and initialize in `NewAnalysis()`.
 1. Add event to the `Events` slice in `Serialize()`.
 1. Collect data during the scan in `analyze.go`.
-1. Register the event in the GitLab monolith. Events are only processed if they have a
-   corresponding definition in `config/events/` or `ee/config/events/` and are added to
-   the backend allow list. For more information, see
-   [Quick start for internal event tracking](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/quick_start.html).
+
+### Event design guidance
+
+- Create multiple events rather than using many extra properties. JSON columns with extra
+  properties are slower to query.
+- Use `label`, `property`, and `value` columns for common dimensions.
+- To join related events, include a scan UUID in a column value (for example, `property`).
+
+### Register the event
+
+Events require a corresponding definition in the GitLab monolith and must be added to the
+backend allow list. Only allowed events are processed.
+
+1. Create event definition in `config/events/` or `ee/config/events/`.
+1. Update the allow list in
+   [ProcessScanEventsService](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/services/security/process_scan_events_service.rb#L9).
+1. Add an rspec test using actual report output from the analyzer.
+
+For more information, see
+[Quick start for internal event tracking](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/quick_start.html).
+
+### Validation
+
+After deployment:
+
+1. Query Snowflake to verify events are collected correctly.
+1. Check Sentry for exceptions during report processing.
+1. Request dashboard creation from the Analytics Instrumentation team.
 
 ### Current implementation
 
