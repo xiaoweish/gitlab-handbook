@@ -113,17 +113,13 @@ The term "Product" is interpreted broadly and includes the GitLab application it
 
 These functions have the responsibility of shoring up and maintaining the security posture of GitLab's platform to ensure enterprise-level security is in place to protect our new and existing customers.
 
-#### Lead with Data - The Threat Management Department
-
-[Threat Management Department](/handbook/security/threat-management/) teams are cross-functional. They are responsible for collaborating across the Security Division to identify, communicate, and remediate threats or vulnerabilities that may impact GitLab, our Team Members or our users and the community at large.
-
 #### Assure the Customer - The Security Assurance Department
 
 The [Security Assurance Department](/handbook/security/security-assurance/) is comprised of the teams noted above. They target Customer Assurance projects among their responsibilities. This reflects the need for us to provide resources to our customers to assure them of the security and safety of GitLab as an application to use within their organisation and as a enterprise-level SaaS. This also involves providing appropriate support, services and resources to customers so that they trust GitLab as a Secure Company, as a Secure Product, and Secure SaaS
 
-#### Protect the Organization - Corporate Security
+#### Protect the Organization - Corporate Security Engineering (CorpSecEng)
 
-GitLab is both a company and a product. The [Corporate Security](/handbook/security/corporate/) department focuses on implementing and protecting the information technology (IT) related systems that the company uses to conduct business internally, and provides the hardware, software, and tools that our team members and 3rd party service providers (aka contractors) need to be productive and get their job done efficiently. The configurations that we implement for team members internally are designed to protect our customers and their data.
+GitLab is both a company and a product. The [CorpSecEng](/handbook/security/corporate/) department focuses on implementing and protecting the information technology (IT) related systems that the company uses to conduct business. We manage the security configuration of Endpoint devices, Internal Cloud resouces, and SaaS services. The configurations that we implement for team members internally are designed to protect our customers and their data while enabling efficient but secure workflows for team members and third party service providers (Contractors). 
 
 We have a 24x5 [technical support helpdesk](/handbook/security/corporate/support) for team members and have engineers that configure and maintain many of our company-wide [tech stack applications](/handbook/security/corporate/systems).
 
