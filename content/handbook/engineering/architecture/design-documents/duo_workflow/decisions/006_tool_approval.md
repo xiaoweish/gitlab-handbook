@@ -5,7 +5,7 @@ creation-date: "2026-01-20"
 authors: [ "@dbernardi" ]
 coach:
 approvers: [ ]
-owning-stage: "~devops::ai-powered"
+owning-stage: "~devops::ai_powered"
 participating-stages: []
 toc_hide: true
 ---
