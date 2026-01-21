@@ -107,7 +107,7 @@ An incident should be treated as **resolved** only when all of the following are
 
 * The underlying cause has been fixed and validated (for example, pipelines are stable, infrastructure is no longer degraded).
 * Impacted data has been fully backfilled, re‑processed, or otherwise corrected so that downstream models, dashboards, and reports are accurate and meet our timeliness SLOs.
-* Affected stakeholders are unblocked and can rely on the data again. Incidents should **not** be closed purely when the part of the work is complete, if the data downstram remains stale or incorrect. The incident stays open until the data is fully refreshed and accurate (owning the outcome).
+* Affected stakeholders are unblocked and can rely on the data again. Incidents should **not** be closed purely when the part of the work is complete, if the data downstream remains stale or incorrect. The incident stays open until the data is fully refreshed and accurate (owning the outcome).
 
 This ensures our “time to resolve” matches the period during which users experienced degraded or unreliable data, not just the time until code or infrastructure changes were deployed.
 
