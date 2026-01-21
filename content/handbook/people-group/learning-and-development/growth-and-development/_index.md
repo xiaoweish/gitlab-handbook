@@ -11,6 +11,8 @@ The Growth and Development (G&D) fund is managed by the [Talent Development team
 
 If you've never used the Growth & Development Fund before, check out the short instructional course in [Level Up](https://levelup.csod.com/ui/lms-learning-details/app/course/15b39f64-fb22-4cbd-ab93-3021e4f5dd4c) to get a bitesize overview.
 
+We recently ended our enterprise agreement with O'Reilly. If you would like to retain your [O'Reilly license](https://learning.oreilly.com/signup/), fill out an issue using the ['Other' issue template](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-other) and have your manager approve. Since the cost for a license is under $1000, it can be reimbursed immediately after purchase. We recommend starting with a 3-month license as it's a great way to explore courses and see if it fits your learning goals.
+
 ## Eligibility
 
 To use the Growth and Development fund, applicants must be full-time GitLab employees who meet performance expectations in their role and are not on ‘leave’ status.
