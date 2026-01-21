@@ -19,7 +19,7 @@ PagerDuty is a SaaS-based incident management platform that helps IT, DevOps, an
 
 We currently manage all Pagerduty items within Pagerduty itself.
 
-For information on paging Customer Support Operations or being oncall for Customer Support Operations, please see our Oncall documentation.
+For information on paging Customer Support Operations or being oncall for Customer Support Operations, please see our [Oncall documentation](/handbook/security/customer-support-operations/pagerduty/oncall).
 
 ## Customer Support Operations Pagerduty components
 

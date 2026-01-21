@@ -26,8 +26,8 @@ Traditionally, we want end-users creating their own tickets. In situations where
 
 This should be used when you need to make a new ticket from an existing user. For this, you would use the corresponding app:
 
-- For Zendesk Global: Zendesk Super App
-- For Zendesk US Government: Zendesk Super App
+- For Zendesk Global: [Zendesk Super App](/handbook/security/customer-support-operations/zendesk/apps/global#zendesk-super-app)
+- For Zendesk US Government: [Zendesk Super App](/handbook/security/customer-support-operations/zendesk/apps/us-government#zendesk-super-app)
 
 #### For outbound communication
 
@@ -45,8 +45,8 @@ See the Support team's [Sending Notices documentation](/handbook/support/workflo
 
 For information on viewing tickets, please see:
 
-- Views
-- Searching
+- [Views](/handbook/security/customer-support-operations/zendesk/views/)
+- [Searching](/handbook/security/customer-support-operations/zendesk/searching/)
 
 ### Statuses
 
@@ -304,13 +304,13 @@ To modify the ticket sharing settings:
 
 #### Managing support contacts
 
-For Zendesk Global tickets about managing contacts, please see our Organization association documentation.
+For Zendesk Global tickets about managing contacts, please see our [Organization association documentation](/handbook/security/customer-support-operations/zendesk/organizations/association).
 
 For Zendesk US Government tickets about managing contacts, all support contact association is done via a sync with the Salesforce account. As such, we cannot assist here. You will need to instruct the requester to contact their account manager via a new email. Make sure to provide the email of the account manager.
 
 #### Shared organization requests
 
-Please see our  Shared Organization setup documentation.
+Please see our [Shared Organization setup documentation](/handbook/security/customer-support-operations/zendesk/organizations/shared-orgs).
 
 #### Portal issues
 
@@ -387,7 +387,7 @@ Your ultimate goal here is to move it to the correct form. The path to doing so 
 
 When a ticket arises containing potential malicious actions (hacking, phishing, abuse, etc.), we need to always treat it seriously.
 
-If, after a thorough investigation, it is determined to be malicious, ban the user
+If, after a thorough investigation, it is determined to be malicious, [ban the user](/handbook/security/customer-support-operations/zendesk/users/end-users#banning-an-end-user)
 
 When in doubt, escalate the matter to your manager, a Customer Support Operations Fullstack Engineer, and/or the GitLab Security team.
 
