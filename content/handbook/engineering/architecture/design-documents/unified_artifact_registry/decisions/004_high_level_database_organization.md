@@ -296,11 +296,11 @@ erDiagram
 ```
 
 - **container_repositories**: The container of multiple images. Each repository can host multiple images with independent versioning.
-- **container_images**: Represents a named container image within a repository (e.g., `myapp`, `backend`). The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
+- **container_images**: Represents a named container image within a repository (for example, `myapp`, `backend`). The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
 - **container_blobs**: Stores individual content-addressable layers and configuration objects that comprise container images. The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
 - **container_manifests**: Represents the image manifest that describes the configuration and layers for a specific image version. The `soft_deleted_at` timestamp records when the image was soft deleted, enabling restoration if needed.
 - **container_manifest_relationships**: Handles Docker manifest lists and OCI indexes (such as for multi-architecture images) where a parent manifest can reference multiple other manifests.
-- **container_tags**: Provides human-readable names (e.g., `latest`, `v1.2.3`) that point to specific manifests.
+- **container_tags**: Provides human-readable names (for example, `latest`, `v1.2.3`) that point to specific manifests.
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
 The `container_blobs` table does not directly store the container registry physical blobs as other container registry architectures might do. The difference here is that the blob storage is handled in the [blob storage](#blob-storage) tables (along with deduplication and garbage collection). Thus, at the `container_*` level, we simply need to store a reference to a `blob_storage_attachments` record and that's it.
@@ -480,8 +480,8 @@ erDiagram
 ```
 
 - **maven_repositories**: The container of multiple packages. Each repository can host multiple packages identified by group ID and artifact ID.
-- **maven_packages**: Represents a Maven package identified by [its group ID and artifact ID](https://maven.apache.org/pom.html#Maven_Coordinates) (e.g., `com.example:myapp`).
-- **maven_versions**: Stores individual [versions](https://maven.apache.org/pom.html#Maven_Coordinates) of a Maven package (e.g., `1.0.0`, `2.1.3-SNAPSHOT`).
+- **maven_packages**: Represents a Maven package identified by [its group ID and artifact ID](https://maven.apache.org/pom.html#Maven_Coordinates) (for example, `com.example:myapp`).
+- **maven_versions**: Stores individual [versions](https://maven.apache.org/pom.html#Maven_Coordinates) of a Maven package (for example, `1.0.0`, `2.1.3-SNAPSHOT`).
 - **maven_files**: Represents individual files within a Maven version. Usually JAR, POM, sources, Javadoc, and checksums files. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
@@ -665,9 +665,9 @@ erDiagram
 ```
 
 - **npm_repositories**: The container of multiple packages. Each repository can host multiple packages with optional scopes.
-- **npm_packages**: Represents an npm package identified by its name and optional scope (e.g., `@myorg/mypackage`).
+- **npm_packages**: Represents an npm package identified by its name and optional scope (for example, `@myorg/mypackage`).
 - **npm_versions**: Stores individual versions of an npm package with embedded package.json metadata.
-- **npm_tags**: Provides [NPM distribution tags](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag) (e.g., `latest`, `next`, `beta`) that point to specific package versions.
+- **npm_tags**: Provides [NPM distribution tags](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag) (for example, `latest`, `next`, `beta`) that point to specific package versions.
 - **npm_files**: Represents the files for an npm package version. These are mainly tarball archives. It can also be auxiliary files used by the registry to improve performance bottlenecks (for example, metadata files).
 - **blob_storage_attachments**: See [Blob storage](#blob-storage) section for details.
 
@@ -861,7 +861,7 @@ The blob storage schema is designed to make registry-level storage usage calcula
 
 - Blobs and attachments are scoped to a registry, and deduplication happens **within** a top-level group only (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)).
 - `blob_storage_blobs` has **one row per unique stored blob per registry**: each physical object in object storage is represented once per registry.
-- Physical blobs and `blob_storage_blobs` records are cleaned up asynchronously when they lose all attachments (via the [cleanup process](#cleanup-tasks)), so `blob_storage_blobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
+- Physical blobs and `blob_storage_blobs` records are cleaned up asynchronously when they lose all attachments (through the [cleanup process](#cleanup-tasks)), so `blob_storage_blobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
 
 Thus, calculating storage usage for a given registry is a matter of summing the size of its blobs listed in `blob_storage_blobs`.
 
@@ -927,7 +927,7 @@ A separate ADR will describe storage usage calculation and attribution in more d
 
 2. **Centralized tables for blob storage**: This brings two downsides. First, we will have a very large amount of rows in these tables. Careful table design is required to handle this situation. Second, an issue with these tables (like a table wide lock) will potentially impact all artifact types.
 
-3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived via joins from format-specific tables through `blob_storage_attachments` to `blob_storage_blobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
+3. **Per-repository storage attribution requires joins**: Accurate storage usage attribution at the repository level is derived through joins from format-specific tables through `blob_storage_attachments` to `blob_storage_blobs`. This keeps blob storage generic and deduplicated, but adds some complexity compared to denormalized per-repository counters.
 
 4. **Registry root table requires additional joins**: The `registries` table serves as an abstraction layer between the top-level group and the artifact registry tables. Since queries typically enter the system with a `group_id`, accessing registry-level data (lifecycle policies, access rules) requires joining through the `registries` table or using subqueries to resolve the `registry_id` first.
 
