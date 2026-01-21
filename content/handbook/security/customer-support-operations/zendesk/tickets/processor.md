@@ -304,7 +304,7 @@ To add an item to the ticket processor, you will need to perform a multiple step
    - adds the item's entry from the `README.md` file
    - updates the filetree shown in the `README.md` file
 1. Create a pipeline trigger token for the item (used in the webhook(s))
-1. Create a webhook in the corresponding Zendesk instance for the item
+1. [Create a webhook](/handbook/security/customer-support-operations/webhooks/#creating-a-webhook) in the corresponding Zendesk instance for the item
 1. Create a MR to the triggers repo of the corresponding Zendesk instance, which:
    - creates any triggers tied to the processor item
 
@@ -361,7 +361,7 @@ To remove an item from the ticket processor, you will need to perform a multiple
    - updates the filetree shown in the `README.md` file
 1. Create a MR to the triggers repo of the corresponding Zendesk instance, which:
    - deactivates any triggers tied to the processor item
-1. Deactivate any webhooks from the corresponding Zendesk instance tied to the item
+1. [Deactivate any webhooks](/handbook/security/customer-support-operations/webhooks/#deactivating-a-webhook) from the corresponding Zendesk instance tied to the item
 1. Revoke any pipeline trigger tokens tied to the item (used in the webhook(s))
 
 Because the processor is an `Ad-hoc` deployment, this means you need to use MR scheduling. As such, the overall flow should look like this:

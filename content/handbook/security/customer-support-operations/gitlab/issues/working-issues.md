@@ -12,7 +12,7 @@ Understanding this workflow helps team members know what to expect at each stage
 
 {{% alert title="Note" color="warning" %}}
 
-While Incidents are a type of issue we work, they operate in a special flow of their own. Please see our Incidents documentation for more information.
+While Incidents are a type of issue we work, they operate in a special flow of their own. Please see our [Incidents documentation](/handbook/security/customer-support-operations/incidents/) for more information.
 
 {{% /alert %}}
 
@@ -128,7 +128,6 @@ With that in place, the DRI will then move the issue to the next stage depending
 
 - For Administrative issues, it is moved to the [Scheduling stage](#scheduling)
 - For Bug or Feature issues, it is moved to the [Planning stage](#planning)
-- For Incident issues, it is moved to the [Development stage](#development)
 
 This can be done in one comment using [quickactions](https://docs.gitlab.com/user/project/quick_actions/), like so:
 

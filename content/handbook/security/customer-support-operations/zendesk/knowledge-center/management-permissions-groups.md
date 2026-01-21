@@ -18,7 +18,7 @@ This guide covers how to create, edit, and manage Zendesk help center management
 
 {{% /alert %}}
 
-Note: This is closely tied to User segments
+Note: This is closely tied to [User segments](/handbook/security/customer-support-operations/zendesk/knowledge-center/user-segments)
 
 ## Understanding management permission groups
 
@@ -128,7 +128,7 @@ publish:
 - User Segment Name 3
 ```
 
-**Note:** The `edit` and `publish` attributes use user segment names. To find available user segments, see User segments documentation.
+**Note:** The `edit` and `publish` attributes use user segment names. To find available user segments, see [User segments documentation](/handbook/security/customer-support-operations/zendesk/knowledge-center/user-segments).
 
 After a peer reviews and approves your MR, you can merge the MR. When the next deployment occurs, it will be synced to Zendesk.
 

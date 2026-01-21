@@ -11,7 +11,7 @@ This guide covers how we perform organization association at GitLab.
 {{% alert title="Technical Details" color="primary" %}}
 
 - Deployment type: `Ad-hoc`
-- **Note**: This page only applies to Zendesk Global, as organization association is done via the Zendesk-Salesforce sync for Zendesk US Government
+- **Note**: This page only applies to Zendesk Global, as organization association is done via the [Zendesk-Salesforce sync](/handbook/security/customer-support-operations/zendesk-salesforce-sync/) for Zendesk US Government
 - **Note**: It is common for users to need to be associated _and_ ask for others to be associated. Focus on the requester first (as it simplifies adding the others).
 
 {{% /alert %}}
