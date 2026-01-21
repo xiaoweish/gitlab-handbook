@@ -1,12 +1,12 @@
 ---
 title: Tanuki Tech
-description: Tanuki Tech (short for Tanuki Instutite of Technology) is the world class sales/technology bootcamp that we are provide for the sales development organization. Use this page to walk through the courses and examinations that you'll be expected to complete as part of your tenure in our organisation.
+description: Tanuki Tech (short for Tanuki Institute of Technology) is the world class sales/technology bootcamp that we provide for the sales development organization. Use this page to walk through the courses and examinations that you'll be expected to complete as part of your tenure in our organisation.
 
 ---
 
 ## Tanuki Tech
 
-Tanuki Tech (short for "Tanuki Instutite of Technology") is the world class sales/technology bootcamp that we are provide for the sales development organization. Our goal is to powerfully equip our sales development team members to be successful in their current role as well as prepare them for their next role, whatever that may be.
+Tanuki Tech (short for "Tanuki Institute of Technology") is the world class sales/technology bootcamp that we provide for the sales development organization. Our goal is to powerfully equip our sales development team members to be successful in their current role as well as prepare them for their next role, whatever that may be.
 
 ## Goals
 
@@ -39,7 +39,7 @@ TT101: Introduction to GitLab
 > 3 credit hours
 
 TT102: Personas and Tailoring
-> To effectively engage in customer conversations, we need to understand the people that make up the technology industry. In this course, we will explain the various people that you will meet, their responsibilities and drivers, and how to have effectively engage each type of audience.
+> To effectively engage in customer conversations, we need to understand the people that make up the technology industry. In this course, we will explain the various people that you will meet, their responsibilities and drivers, and how to effectively engage each type of audience.
 >
 > 3 credit hours
 
@@ -133,7 +133,7 @@ TT300: Solution Sales
 > 3 credit hours
 
 TT301: Security as a Differentiator (deprecated)
-> Security is our biggest differentator with our competitors. This class goes over how to leverage this differeniator in our sales conversations.
+> Security is our biggest differentiator with our competitors. This class goes over how to leverage this differentiator in our sales conversations.
 >
 > 3 credit hours
 
@@ -181,7 +181,7 @@ Getting Started for Business Development:
 
 ## Examination
 
-We test for mastery (mastery-based learning) and students will be asked to demonstrate knowledge/skills learned. Students will be asked to repeat examination (or update answers) until mastery is demonstrated and the number of attempts needed is tracked.
+We test for mastery (mastery-based learning) and students will be asked to demonstrate knowledge/skills learned. Students will be asked to repeat examinations (or update answers) until mastery is demonstrated and the number of attempts needed is tracked.
 
 To hand in written exams:
 
@@ -213,7 +213,7 @@ To qualify for promotions, sales development team members are required to keep u
 | -------------- | ----------- | ----------- |
 | First month    | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist | TT100, TT101, TT102, TT103, TT104, TT110, onboarding checklist |
 | Third month    | TT105, Getting Started for Sales Development, Sales Quick Starts | TT105, Getting Started for Business Development, Sales Quick Starts |
-| Second quarter | TT120, TT201, T210, TT211 | TT120, TT201, TT210, TT211 |
+| Second quarter | TT120, TT201, TT210, TT211 | TT120, TT201, TT210, TT211 |
 | Third quarter  | TT200, TT220, TT252, TT300 | TT200, TT220, TT252, TT300 |
 | Fourth quarter | Getting Started for Business Development, TT310, TT330 | TT330 |
 
