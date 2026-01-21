@@ -234,6 +234,10 @@ observability/
 1. Add metrics field to `analysis` struct in `analyzer.go` and initialize in `NewAnalysis()`.
 1. Add event to the `Events` slice in `Serialize()`.
 1. Collect data during the scan in `analyze.go`.
+1. Register the event in the GitLab monolith. Events are only processed if they have a
+   corresponding definition in `config/events/` or `ee/config/events/` and are added to
+   the backend allow list. For more information, see
+   [Quick start for internal event tracking](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/quick_start.html).
 
 ### Current implementation
 
