@@ -18,7 +18,7 @@ This guide covers how to create, edit, and manage Zendesk help center user segme
 
 {{% /alert %}}
 
-Note: This is closely tied to Management permissions groups
+Note: This is closely tied to [Management permissions groups](/handbook/security/customer-support-operations/zendesk/knowledge-center/management-permissions-groups)
 
 ## Understanding user segments
 

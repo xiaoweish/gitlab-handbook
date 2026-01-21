@@ -24,7 +24,7 @@ End-users are the classification of Zendesk user that is below an agent. They ar
 ### How we manage end-users
 
 - Zendesk Global: End-users are managed manually in Zendesk  
-- Zendesk US Government: End-users are automatically synced via the Zendesk-Salesforce Sync
+- Zendesk US Government: End-users are automatically synced via the [Zendesk-Salesforce Sync](/handbook/security/customer-support-operations/zendesk-salesforce-sync/)
 
 ### User notes
 
@@ -33,7 +33,7 @@ User notes and details are two separate text fields on user profiles that store 
 - Notes: Internal information visible only to agents
 - Details: Additional context about the user
 
-Both fields are automatically posted as internal notes on new tickets via Zendesk triggers.
+Both fields are automatically posted as internal notes on new tickets via [Zendesk triggers](/handbook/security/customer-support-operations/zendesk/triggers/).
 
 #### Requesting a user note update as a non-admin
 
@@ -123,7 +123,7 @@ The following settings control how end-users can register, authenticate, and int
 {{% alert title="Warning" color="warning" %}}
 
 - It is exceedingly rare you will need to do this manually. Consider the reason you are doing this carefully and review all documentation to determine if an alternative process should be used.
-- We do not alter the `Access` setting of end-users (i.e. the ability to view more than their own tickets). If end-users want to see organization tickets, they need to use a Shared Organization setup.
+- We do not alter the `Access` setting of end-users (i.e. the ability to view more than their own tickets). If end-users want to see organization tickets, they need to use a [Shared Organization setup](/handbook/security/customer-support-operations/zendesk/organizations/shared-orgs).
 
 {{% /alert %}}
 
@@ -140,7 +140,7 @@ To create an end-user in Zendesk:
 
 {{% alert title="Warning" color="warning" %}}
 
-- For information on organization association, please see our Organization association documentation.
+- For information on organization association, please see our [Organization association documentation](/handbook/security/customer-support-operations/organizations/association).
 
 {{% /alert %}}
 

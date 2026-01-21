@@ -23,7 +23,7 @@ As per our [Data Retention policy](https://about.gitlab.com/privacy/#data-retent
 
 ## How it works
 
-Every Saturday at 0045 (UTC for Global, Pacific for US Government), all organizations that have been indicated they need deletion reviewed (by the Zendesk-Salesforce sync) are analyzed by the `bin/delete` script. This does the following:
+Every Saturday at 0045 (UTC for Global, Pacific for US Government), all organizations that have been indicated they need deletion reviewed (by the [Zendesk-Salesforce sync](/handbook/security/customer-support-operations/zendesk-salesforce-sync/)) are analyzed by the `bin/delete` script. This does the following:
 
 - Fetches a list of organizations to review using the Zendesk search `type:organization mark_for_deletion:true ignore_deletion:false`
 - Loops over each organization found, doing the following:

@@ -171,7 +171,7 @@ To get a [simple macro](#simple-vs-advanced-macros) created, you would utilize t
 - [Zendesk Global](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22784239213084&tf_22783439650716=custsuppops_ir_category_create_macro)
 - [Zendesk US Government](https://gitlab-federal-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=41826926738708&tf_41825819758484=custsuppops_ir_category_create_macro)
 
-Once the form is filled out and the request submitted, the ticket processor will use the information provided to create your simple macro.
+Once the form is filled out and the request submitted, the [ticket processor](/handbook/security/customer-support-operations/zendesk/tickets/processor) will use the information provided to create your simple macro.
 
 If a managed content file is needed for the macro (i.e. the macro will makes a comment) and one does not already exist, a file will be created for you in the managed content repo.
 
