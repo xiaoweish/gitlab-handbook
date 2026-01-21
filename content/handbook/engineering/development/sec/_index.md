@@ -44,7 +44,7 @@ The following resources provide guidance for common development patterns across 
 - [Tutorial: Add observability metrics to a CI-based analyzer](/handbook/engineering/development/sec/secure/analyzer-observability-metrics/) -
   Step-by-step guide for implementing the decentralized events pattern in security analyzers.
 - [Secret Detection metrics](/handbook/engineering/development/sec/secure/secret-detection/metrics/) -
-  Guide for adding metrics to the GitLab monolith and CI-based analyzers.
+  Guide for adding metrics to the Secret Detection analyzer and GitLab monolith.
 
 ## Project Setup
 

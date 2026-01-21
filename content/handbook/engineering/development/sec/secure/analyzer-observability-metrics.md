@@ -47,8 +47,8 @@ The trade-offs are:
 
 The observability feature requires:
 
-- Report package v7 or later
-- Command package v5 or later
+- [Report](https://gitlab.com/gitlab-org/security-products/analyzers/report) package v7 or later
+- [Command package](https://gitlab.com/gitlab-org/security-products/analyzers/command) v5 or later
 
 ## Event design guidance
 
