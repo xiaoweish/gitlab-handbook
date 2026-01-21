@@ -7,5 +7,5 @@ description: Implementation and use of Unbabel in Support's ZenDesk.
 ### Overview
 
 This page has been moved. Please see
-[Zendesk Global Apps - Unbabel](/handbook/security/customer-support-operations/docs/zendesk/apps#unbabel)
+[Zendesk Global Apps - Unbabel](/handbook/security/customer-support-operations/zendesk/apps/global#unbabel)
 for more information.

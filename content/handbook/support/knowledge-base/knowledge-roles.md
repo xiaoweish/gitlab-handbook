@@ -22,7 +22,7 @@ description: Knowledge Roles and Permissions
 |Create (Draft) articles.               |Zendesk knowledge                         |
 |Modify (updated) articles.             |Zendesk knowledge                         |
 |Link Knowledge articles to ticket.     |Zendesk Support                           |
-|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/gitlab/support-team-yaml-files)  |
 |Archive Articles                       |Zendesk knowledge                         |
 
 ## Knowledge Champions
@@ -34,7 +34,7 @@ description: Knowledge Roles and Permissions
 |Create (Draft) articles.               |Zendesk knowledge                         |
 |Modify (updated) articles.             |Zendesk knowledge                         |
 |Link Knowledge articles to ticket.     |Zendesk Support                           |
-|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/gitlab/support-team-yaml-files)  |
 
 ## Knowledge Admins (Customer Support Operations)
 
@@ -49,7 +49,7 @@ description: Knowledge Roles and Permissions
 |History of articles                    | Zendesk Knowledge (Changelog, available to everyone)|
 |Creating permission sets | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
 |Restore Articles.                      |[Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) |
-|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files)  |
+|Add/Remove Guide Permissions.          | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/gitlab/support-team-yaml-files)  |
 |Create section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
 |Update section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
 |Delete section                         | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
