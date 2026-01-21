@@ -140,7 +140,7 @@ To create an end-user in Zendesk:
 
 {{% alert title="Warning" color="warning" %}}
 
-- For information on organization association, please see our [Organization association documentation](/handbook/security/customer-support-operations/organizations/association).
+- For information on organization association, please see our [Organization association documentation](/handbook/security/customer-support-operations/zendesk/organizations/association).
 
 {{% /alert %}}
 
