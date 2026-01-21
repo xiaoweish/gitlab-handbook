@@ -1,6 +1,6 @@
 ---
 title: "DAP - Tool Approval Memory"
-status: 
+status: proposed
 creation-date: "2026-01-20"
 authors: [ "@dbernardi" ]
 coach:
