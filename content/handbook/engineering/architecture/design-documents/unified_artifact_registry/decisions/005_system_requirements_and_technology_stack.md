@@ -191,7 +191,7 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/han
 - Supports complex event routing and filtering
 - Better for audit and compliance requirements
 
-**Note**: NATS is not yet available in standard GitLab installations, so it remains a future option. The MVP will use Redis Pub/Sub, with a migration path to NATS documented for post-MVP phases if needed.
+**Note**: NATS is not yet available in standard GitLab installations, so it remains a future option. The MVP will use Redis Pub/Sub, with a migration path to NATS documented for post-MVP phases if needed. The [NATS abstraction page](/handbook/engineering/architecture/abstractions/candidate/nats/) currently lacks implementation details; this is a known gap. See [this discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16541#note_2989817328) for ongoing NATS planning.
 
 ## Consequences
 
