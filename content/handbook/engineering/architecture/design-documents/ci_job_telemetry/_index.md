@@ -68,6 +68,7 @@ These metrics help identify problems early and assess impact without manually di
 - Store telemetry in ClickHouse for efficient querying and trend analysis
 - Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
 - Decrease internal GitLab pipeline failure rate by enabling faster identification of bottlenecks
+- Enable automated alerting when metrics deviate from baselines or show degradation trends (e.g., cache hit rate drops, artifact upload times increase)
 
 ### Non-Goals
 
@@ -630,6 +631,29 @@ are already available in both Rails and Go.
 
 **Decision**: Deferred. HTTP/JSON is simpler for MVC; gRPC can be considered if we add real-time log streaming later.
 
+## Future Considerations
+
+### Aggregated metrics for alerting
+
+To enable automated alerting on metric deviations (a stated goal), we'll need pre-aggregated data in ClickHouse.
+The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't scale for continuous alert evaluation.
+
+**Future approach**:
+
+1. **Materialized Views**: Create ClickHouse materialized views that aggregate metrics at useful granularities:
+   - Hourly/daily cache hit rates per project
+   - p50/p95 span durations per span type and project
+   - Rolling averages for trend detection
+
+1. **Baseline tables**: Store computed baselines (e.g., 7-day rolling averages) that alerts can compare against
+
+1. **Alert integration**: Integrate with GitLab's existing alerting infrastructure or external systems (Prometheus Alertmanager, PagerDuty) to trigger notifications when:
+   - Cache hit rate drops below threshold
+   - Artifact upload times exceed baseline by X%
+   - New span types appear (potential misconfiguration)
+
+This aggregation strategy will be designed in detail when we implement the alerting goal post-MVC.
+
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design:
@@ -671,10 +695,21 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
    **Alternative**: Use Data Insights Platform pipeline (ingester → NATS → enricher → ClickHouse exporter).
 
+   **Platform status** (per Analytics Instrumentation team feedback):
+   - DIP is production-ready, currently powering Usage Billing for DAP
+     ([production readiness MR](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248))
+   - [OTEL ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
+     [ClickHouse exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
+     already exist from GitLab Observability work
+   - Hooking these up within DIP should be possible, removing significant implementation overhead
+
    **Considerations**:
-   - Would require a new OTLP ingester (platform currently supports Snowplow/CloudEvents)
    - Denormalization logic (one OTLP payload → multiple CI Function rows) would need to be implemented
      in an enricher rather than Ruby
+   - [User authentication not yet available in DIP](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98) -
+     needs exploration if we go this path
+   - Self-Managed and Dedicated deployment approach still being finalized
+   - Would require setting up and/or productionizing a new DIP instance for this effort
    - Platform provides benefits: backpressure handling through NATS, decoupled ingestion/persistence
 
 1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
@@ -708,4 +743,6 @@ Major direction changes during review:
 
 5. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router.
 
-6. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline.
+6. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from Analytics Instrumentation team: DIP is production-ready, OTEL ingester and ClickHouse exporter already exist.
+
+7. **Alerting goal**: Added goal for automated alerting when metrics deviate from baselines, with future considerations section on aggregated metrics strategy.
