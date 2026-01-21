@@ -32,7 +32,7 @@ extra_js:
 - Support the preparation of security releases.
 - Assist in development of security processes and automated tooling that prevent classes of security issues.
 
-Learn more about our role [on the Application Security Handbook page](/handbook/security/product-security/application-security/) including our work as [Stable Counterparts](/handbook/security/product-security/application-security/stable-counterparts/) and our [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
+Learn more about our role [on the Application Security Handbook page](/handbook/security/product-security/security-platforms-architecture/application-security/) including our work as [Stable Counterparts](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/) and our [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/)
 
 ## Requirements
 
@@ -145,7 +145,7 @@ In addition to the general requirements for [Application Security Engineers](#ap
 
 ### Security Manager, Application Security
 
-This position reports to the [Application Security Senior Manager](/job-families/security/application-security/) role at GitLab.
+This position reports to the [Application Security Senior Manager](/job-families/security/security-platforms-architecture/application-security/) role at GitLab.
 
 #### Job Grade
 

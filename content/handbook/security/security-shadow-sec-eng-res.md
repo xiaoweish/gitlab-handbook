@@ -12,7 +12,7 @@ For example if a shadow is watching an AppSec team member triage HackerOne issue
 
 ## Application Security
 
-Do you like complexity? Do you have a knack for identifying insecure edge cases, communicating them and helping provide alternative solutions? Do you enjoy spending time in confidential issues 🔒? How about sifting through false positives, duplicates, spam, and other invalid security reports to improve the signal to noise ratio? If your response to each of these questions is an enthusiastic "Yes," then there's a strong likelihood that the work of the [AppSec Team](product-security/application-security/) will interest you.
+Do you like complexity? Do you have a knack for identifying insecure edge cases, communicating them and helping provide alternative solutions? Do you enjoy spending time in confidential issues 🔒? How about sifting through false positives, duplicates, spam, and other invalid security reports to improve the signal to noise ratio? If your response to each of these questions is an enthusiastic "Yes," then there's a strong likelihood that the work of the [AppSec Team](product-security/security-platforms-architecture/application-security/) will interest you.
 
 **Schedule / Topics Covered:**
 

@@ -146,7 +146,7 @@ To ensure efficient code reviews and maintainer approvals, all contributions mus
 
 - Review [breaking changes and deprecation guidelines](https://docs.gitlab.com/ee/development/deprecation_guidelines/) before implementing breaking changes
 - Follow [security best practices](https://docs.gitlab.com/ee/development/secure_coding_guidelines.html)
-- Ensure [AppSec review](/handbook/security/product-security/application-security/appsec-reviews/) for security-sensitive changes
+- Ensure [AppSec review](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/) for security-sensitive changes
 
 ### Developer Workflow and Contribution Process
 

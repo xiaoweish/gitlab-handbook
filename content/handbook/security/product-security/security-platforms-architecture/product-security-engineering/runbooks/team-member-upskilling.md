@@ -29,7 +29,7 @@ These learning paths are designed to help new team members in Product Security E
 
 Essential:
 
-- [ ] Analyze a historic GitLab vulnerability (from release posts or our [internal](https://internal.gitlab.com/handbook/security/product_security/application_security/reproducible-vulnerabilities/) or [public Reproducible Vulnerabilities page](/handbook/security/product-security/application-security/reproducible-vulnerabilities/)) or identify a class of recurring issues from [Bug Bounty Stats](https://bb-vuln-stats-gitlab-com-gl-security-security-re-c25977bf1ada94.gitlab.io/) or [HackerOne](https://hackerone.com/organizations/gitlab/analytics/dashboards/submissions?eid=submissions_by_weakness)
+- [ ] Analyze a historic GitLab vulnerability (from release posts or our [internal](https://internal.gitlab.com/handbook/security/product_security/application_security/reproducible-vulnerabilities/) or [public Reproducible Vulnerabilities page](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-vulnerabilities/)) or identify a class of recurring issues from [Bug Bounty Stats](https://bb-vuln-stats-gitlab-com-gl-security-security-re-c25977bf1ada94.gitlab.io/) or [HackerOne](https://hackerone.com/organizations/gitlab/analytics/dashboards/submissions?eid=submissions_by_weakness)
 - [ ] Design a solution that makes it easier for developers to avoid this class of bug ("paved road"), and/or prevents or mitigates the class of bug (defense-in-depth)
 - [ ] Document your solution design in an [issue](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new) (and/or epic & child items)
   - Have the solution peer reviewed by a teammate
@@ -39,7 +39,7 @@ Recommended:
 
 - [ ] [Add it to a milestone](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/milestone-planning/#milestone-planning-issue) and implement your solution
 - [ ] Reproduce a historic vulnerability on a local version of GitLab
-- [ ] [Create a threat model](/handbook/security/product-security/application-security/runbooks/threat-modeling/#creating-the-threat-model) that encompasses the vulnerability you chose
+- [ ] [Create a threat model](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/threat-modeling/#creating-the-threat-model) that encompasses the vulnerability you chose
 - [ ] Compare your designed solution to our actual patches and defense-in-depth measures
 
 #### 2. "Secure GitLab with GitLab" Learning Path

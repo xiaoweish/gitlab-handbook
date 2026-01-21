@@ -12,7 +12,7 @@ Automation manages the scheduling and assignment of rotations:
 
 - ["Who is on rotation now?"](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/rotation-management/-/wikis/who-is-on-now)
 - [Rotation Management FAQ & README](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/rotation-management)
-- [Holiday Coverage](/handbook/security/product-security/application-security/runbooks/holiday-coverage/)
+- [Holiday Coverage](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/holiday-coverage/)
 
 ### What are the rotations?
 
@@ -21,13 +21,13 @@ For any request to the Application Security team member during rotation, the [Ap
 The following rotations are defined:
 
 - (Weekly Assignment) Security Dashboard Review
-  - Responsible for reviewing [security dashboards](/handbook/security/product-security/application-security/runbooks/security-dashboard-review/) on a best-effort level
+  - Responsible for reviewing [security dashboards](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/security-dashboard-review/) on a best-effort level
 - (Weekly Assignment) Triage Rotation (mentions and issues), by order of priority:
   - First responder to [JiHu Contribution pings](/handbook/finance/jihu-support/jihu-security-review-process/) that come up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
   - First responder to merge requests which reference confidential issues as listed in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/). An individual issue is created for each merge request which references confidential issues in the [AppSec Triage Dashboard issue tracker](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/triage-dashboard/-/issues?sort=created_date&state=opened&label_name%5B%5D=pmrcid-alert&label_name%5B%5D=AppSecWorkType%3A%3ATriageRotation&first_page_size=20). For those issues:
     - Close it if the merge request can be public (comment any rationale in the issue)
     - If the merge request references a legitimate security issue
-      - If the referenced confidential issue has a `~security-fix-in-public` label, indicating it [has been approved by an AppSec team member to be fixed in public](/handbook/security/product-security/application-security/vulnerability-management#fixing-in-public), link to the comment granting approval or include a message in the AppSec Triage Dashboard issue denoting that the `~security-fix-in-public` label was added.
+      - If the referenced confidential issue has a `~security-fix-in-public` label, indicating it [has been approved by an AppSec team member to be fixed in public](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management#fixing-in-public), link to the comment granting approval or include a message in the AppSec Triage Dashboard issue denoting that the `~security-fix-in-public` label was added.
       - Decide if it can be public anyway, and apply the `~security-fix-in-public` label retrospectively
       - Otherwise contact SIRT and the merge request author to get the merge request removed.
       - Use the `Urgent - SEOC should be paged right away` option if waiting up to 24 hours for a resolution would be too long.
@@ -39,7 +39,7 @@ The following rotations are defined:
     - All merge requests with the [`~appsec-sast-ping::unresolved` label](https://gitlab.com/groups/gitlab-org/-/merge_requests?label_name%5B%5D=appsec-sast-ping%3A%3Aunresolved) must be reviewed. These appear as "Custom SAST Reports" in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
     - Apply the `~appsec-sast-ping::resolved` label once the bot's findings have been resolved.
     - A dashboard with all the bot's findings can be found [here](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/sast-custom-rules/-/issues/80).
-  - First responder to any [Dependency Reviews](/handbook/security/product-security/application-security/runbooks/dependency-review-guidelines/) showing up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
+  - First responder to any [Dependency Reviews](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/dependency-review-guidelines/) showing up in the [AppSec Triage Dashboard](https://triage-dashboard-2c1ad6.gitlab.io/)
 
 - (~Fortnightly Assignment) Security Engineer for [Security & Patch Releases](https://about.gitlab.com/releases/#patch-releases)
 - (Fortnightly Assignment, Federal AppSec only) Release Certifications

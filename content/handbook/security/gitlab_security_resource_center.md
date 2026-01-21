@@ -127,12 +127,12 @@ The following links contain frequently asked security, legal & privacy, and avai
 
 ### Threat modeling
 
-- [Threat modeling at GitLab](product-security/application-security/threat-modeling/)
-- [Threat modeling How To Guide](product-security/application-security/threat-modeling/howto/)
-- [Application security threat modeling process](product-security/application-security/runbooks/threat-modeling/)
+- [Threat modeling at GitLab](product-security/security-platforms-architecture/application-security/threat-modeling/)
+- [Threat modeling How To Guide](product-security/security-platforms-architecture/application-security/threat-modeling/howto/)
+- [Application security threat modeling process](product-security/security-platforms-architecture/application-security/runbooks/threat-modeling/)
 
 ### Vulnerability management
 
 - [Vulnerability management standard](product-security/vulnerability-management/)
-- [Application vulnerability management procedure](product-security/application-security/vulnerability-management/)
+- [Application vulnerability management procedure](product-security/security-platforms-architecture/application-security/vulnerability-management/)
 - [Infrastructure vulnerability management procedure](/handbook/security/product-security/vulnerability-management/infrastructure-vulnerability-procedure/)

@@ -5,7 +5,7 @@ description: Application Security Team Operations home page
 <!-- markdownlint-disable MD052 -->
 Last updated: May 27, 2025
 
-The [**Application Security Subdepartment**](../../application-security/) is made up of two teams, the [**Secure Development and Design Team**](sdd-services.md) and the [**Product Security Incident Response Team (PSIRT)**](psirt-services.md). These two teams work together to anticipate and prevent the introduction of vulnerabilities during design and development, as well as identify, assess, and respond to security vulnerabilities discovered in GitLab products and services.
+The [**Application Security Subdepartment**](../../security-platforms-architecture/application-security/) is made up of two teams, the [**Secure Development and Design Team**](sdd-services.md) and the [**Product Security Incident Response Team (PSIRT)**](psirt-services.md). These two teams work together to anticipate and prevent the introduction of vulnerabilities during design and development, as well as identify, assess, and respond to security vulnerabilities discovered in GitLab products and services.
 
 ## Helpful Quicklinks for GitLab Engineers
 
@@ -59,7 +59,7 @@ AppSec team members should add any important information related to the work the
 - [The product features listed by groups that own them](/handbook/product/categories/features/)
 - [List of merged security issues in `gitlab-org`](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&label_name[]=security&milestone_title=%23upcoming). **Note:** It can include results from the security mirror `gitlab-org/security/`.
 - Application Security KPIs & Other Metrics - [Embedded KPIs which can be filtered by section, stage, or group](https://10az.online.tableau.com/#/site/gitlab/views/appsectest2rawdata/AppSec-ApplicationandContainerVulnerabilityDashboard?:iid=4).
-- Milestone Planning - The GitLab Application Security team plans work based around Milestones, see [this page for a description of that process](/handbook/security/product-security/application-security/milestone-planning/)
+- Milestone Planning - The GitLab Application Security team plans work based around Milestones, see [this page for a description of that process](/handbook/security/product-security/security-platforms-architecture/application-security/milestone-planning/)
 
 The list above is not exhaustive and is subject to be modified as our processes keep evolving.
 

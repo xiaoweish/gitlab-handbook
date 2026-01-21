@@ -78,7 +78,7 @@ The Build Team ensures GitLab components are seamlessly integrated, securely pac
 
 - **Need a new dependency?** Create a [Deliverables Request](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/new?issuable_template=Architectural-Deliverables-Request)
 - **Packaging question?** Ping `@gitlab-build` in your issue
-- **Security concern?** Follow our [vulnerability management process](/handbook/security/product-security/application-security/vulnerability-management/)
+- **Security concern?** Follow our [vulnerability management process](/handbook/security/product-security/security-platforms-architecture/application-security/vulnerability-management/)
 - **General guidance?** Review our [workflow documentation](workflow.html)
 
 **Important:** Reach out to the Build team **early** if your change requires:

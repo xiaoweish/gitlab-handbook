@@ -7,13 +7,13 @@ security review along with the type of review that needs to be conducted."
 ## Security Review Framework
 
 > [!WARNING]
-> This process is in DRAFT and is subject to change. For security review requests, please use the [AppSec review process](./application-security/appsec-reviews/).
+> This process is in DRAFT and is subject to change. For security review requests, please use the [AppSec review process](./security-platforms-architecture/application-security/appsec-reviews/).
 
 This security review framework empowers GitLab Product teams with a streamlined approach to security evaluations, making it easier to engage with
 the right security partners based on your feature's needs, risk profile, and
 [Go-to-market tier](https://gitlab.com/groups/gitlab-org/gitlab-rd-planning/-/wikis/R&D-Interlock-Process#labels-guide).
 Designed to maintain your development velocity while ensuring appropriate security coverage, the framework begins with a simple
-team routing process that connects you directly with the most relevant security experts—whether that's [Secure Design and Development](./application-security/appsec-operations/sdd-services/) or
+team routing process that connects you directly with the most relevant security experts—whether that's [Secure Design and Development](./security-platforms-architecture/application-security/appsec-operations/sdd-services/) or
 [Infrastructure Security](./infrastructure-security/) with additional specialized support from [Security Platforms and Architecture (SPA)](./security-platforms-architecture/) and [Data Security teams](./data-security/) for features
 with High or Critical risk scores. This focused approach ensures you receive timely, targeted security guidance without unnecessary process overhead.
 
@@ -81,7 +81,7 @@ flowchart TD
 
 | Team | Focus Areas | Engagement Criteria |
 | ----- | ----- | ----- |
-| [Secure Design and Development](/handbook/security/product-security/application-security/appsec-operations/sdd-services/) | Code vulnerabilities, threat modeling, developer education, authentication, authorization, input validation | Sensitive data handling, auth changes, new technologies, third-party integrations, customer-facing features |
+| [Secure Design and Development](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-operations/sdd-services/) | Code vulnerabilities, threat modeling, developer education, authentication, authorization, input validation | Sensitive data handling, auth changes, new technologies, third-party integrations, customer-facing features |
 | [Infrastructure Security](/handbook/security/product-security/infrastructure-security/) | Infrastructure configurations, network security, deployment, cloud security, container orchestration, infrastructure-as-code | New infrastructure, deployment changes, network modifications, cloud provider configuration, container security |
 | [Data Security](/handbook/security/product-security/data-security/) | Data access controls, data infrastructure, data lifecycle, cryptography, key management, third-party services | Engage on any high-risk or complex change involving our focus areas. If unsure, tag us or reach out and ask in #security-datasec |
 | [SPA](/handbook/security/product-security/security-platforms-architecture/) | System design, data flows, architectural patterns, trust boundaries, component interactions | Escalated reviews from InfraSec and SD&D Team in case of: <br> - Major architectural changes that systematically impact how we develop, build, deploy or run our product (e.g., Dedicated, Cells, Runway)<br>- Significant modifications to Authentication/Authorization at application or infrastructure level<br>- Changes to build/distribution practices that substantially impact the software supply chain<br>- Architectural changes for features that are fundamental to annual business goals |
@@ -320,7 +320,7 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 ##### SDX Design review
 
 * **Threat modeling**
-  * **DRI:** [SD&D](/handbook/security/product-security/application-security/appsec-operations/sdd-services/)
+  * **DRI:** [SD&D](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-operations/sdd-services/)
   * **Deliverable:** Threat model with design level security assessment and identified threats.
 * **Feature Design Review**
   * **DRI:** SD&D
@@ -500,7 +500,7 @@ The Security Review Framework (SRF) is in a dry-run phase and has not been rolle
 
 ### Security Review Phase 1: Initial Triage
 
-1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label
+1. The security review process begins with a product team requesting a security review for a feature. The ideal time for requesting a review would be during the [design phase](../../product-development/how-we-work/product-development-flow/#validation-phase-3-design), when the design is ready (For any AppSec or InfraSec questions before design phase, please follow [Contacting us](./security-platforms-architecture/application-security/#contacting-us) and [Working With Us](./infrastructure-security/#working-with-us) respectively). This is done by adding a label
 `SecurityReview::Requested` to a feature issue or epic (`~"type::feature"`).
 1. ProdSec automation will then add the initial triage questionnaire
 to this feature issue, ping the review initiator for completion, and add the label `initial-triage:pending-answers`. The [initial triage questionnaire](#initial-triage-questions)

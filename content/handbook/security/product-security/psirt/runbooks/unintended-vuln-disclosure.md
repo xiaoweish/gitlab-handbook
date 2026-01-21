@@ -2,7 +2,7 @@
 title: Handling unintended vulnerability disclosures
 summary: The runbook for handling different scenarios of unintended vulnerability disclosures.
 aliases:
-  - "/handbook/security/product-security/application-security/runbooks/unintended-vuln-disclosure/"
+  - "/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/unintended-vuln-disclosure/"
 ---
 
 ## Summary
@@ -41,7 +41,7 @@ For actions outlined below that involve paging SIRT, please check the "page imme
 
 #### Follow-up actions
 
-1. If the fix was found out to be insufficient shortly after it went out, consider opening an [AppSec review](/handbook/security/product-security/application-security/runbooks/review-process/) for that feature.
+1. If the fix was found out to be insufficient shortly after it went out, consider opening an [AppSec review](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/review-process/) for that feature.
 1. Consider opening an [RCA issue](/handbook/security/root-cause-analysis/) to figure out why the fix was insufficient.
 
 ### HackerOne reporter decides to make something public prior to a fix being made
