@@ -69,7 +69,7 @@ This applies to all artifact types (Docker images, Maven packages, npm modules) 
 
 1. **Cross-group duplication**: Popular content (base images, public packages) stores separately in each top-level group.
 2. **Higher total instance storage**: Top-level group scope adds ~4% overhead vs instance-wide. This does *not* translate to an extra net expense as storage is billed to customers.
-3. **More complex than repository-level**: Storage usage and GC are simpler when scoped to a single repository.
+3. **Broader scope than repository-level**: Storage usage must track deduplicated blobs across repositories. GC must operate across all repositories, handling concurrent operations on shared blobs.
 
 ## Alternatives
 
