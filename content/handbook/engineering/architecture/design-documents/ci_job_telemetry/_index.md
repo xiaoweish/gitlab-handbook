@@ -23,6 +23,7 @@ and cannot capture operations that happen after the `after_script` block.
 
 The proposed solution introduces a dedicated HTTP endpoint that runners call at job completion
 to report structured telemetry data for **CI Functions** - the discrete operations that make up a CI job.
+See [Open Question: Job Router telemetry](#open-questions) for potential future expansion to include Job Router metrics.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
@@ -166,7 +167,7 @@ is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
 - **Parent span**: The job's trace context (enabling span hierarchy)
-- **Timestamps**: `start_time` and `end_time` as OTLP timestamps
+- **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
 - **Attributes**: Resource metadata (`ci.function.resource.type`, `ci.function.resource.key`, `ci.function.resource.operation`, `ci.function.resource.hit`)
   and function-specific attributes
 
@@ -252,6 +253,9 @@ and keeps the schema simple (one row = one resource operation).
 
 #### PostgreSQL (staging table)
 
+NOTE: See [Open Question: Data Insights Platform integration](#open-questions) for an alternative approach
+that bypasses PostgreSQL staging.
+
 The telemetry staging table uses a sliding list partitioning strategy (similar to `Ci::FinishedBuildChSyncEvent`)
 to automatically drop old partitions. Partitions are dropped once fully processed or after 7 days, whichever comes first.
 Sync status is tracked through the existing `p_ci_finished_build_ch_sync_events.processed`
@@ -279,6 +283,10 @@ CREATE TABLE ci_finished_builds_telemetry
 (
     build_id UInt64 DEFAULT 0,
     project_id UInt64 DEFAULT 0,
+    traversal_path String DEFAULT multiIf(
+      coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
+      '0/'
+    ),
     function_name LowCardinality(String) DEFAULT '',
     start_time DateTime64(6, 'UTC') DEFAULT 0,
     finish_time DateTime64(6, 'UTC') DEFAULT 0,
@@ -300,6 +308,9 @@ TTL created_at + INTERVAL 180 DAY;
 
 Notes:
 
+- `traversal_path` enables org/group/project level reporting using
+  [Siphon-like hierarchy de-normalization](https://docs.gitlab.com/development/database/clickhouse/clickhouse_table_design_with_siphon/#create-a-hierarchy-lookup-optimized-table).
+  The value is computed at insert time from a dictionary lookup.
 - `resource_type`, `resource_key`, `resource_operation`, and `resource_hit` enable efficient aggregation queries (for example, cache hit ratios) without JSON extraction. See [Resource abstraction](#resource-abstraction).
 - `metadata` is stored as `String` rather than ClickHouse's native `JSON` type. While the `JSON` type (stable since ClickHouse 24.1)
   offers direct path access, GitLab still supports ClickHouse 23.x and existing tables use `String` for JSON data.
@@ -311,7 +322,10 @@ Notes:
 
 #### ClickHouse sync service
 
-A new `ClickHouse::DataIngestion::CiFinishedBuildTelemetrySyncService` handles telemetry ingestion, called by
+NOTE: See [Open Question: Data Insights Platform integration](#open-questions) for an alternative approach
+that bypasses this sync service.
+
+A new `ClickHouse::DataIngestion::CiFinishedBuildsTelemetrySyncService` handles telemetry ingestion, called by
 the existing `CiFinishedBuildsSyncService` for better separation of concerns:
 
 1. **Called by parent service**: `CiFinishedBuildsSyncService` calls `CiFinishedBuildTelemetrySyncService` for each
@@ -349,6 +363,8 @@ Key implementation points:
 1. **Graceful degradation**: If the endpoint call fails, log the error but do not fail the job
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting the telemetry call.
 1. **CI/CD Functions support**: As the Runner adopts CI/CD Functions, each function becomes a telemetry entry
+
+NOTE: See [Open Question: Runner implementation approach](#open-questions) for additional implementation details to be decided.
 
 ### Rate limiting and security
 
@@ -634,6 +650,30 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Extend existing section tracking vs. separate telemetry collection
    - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
    - Memory management for span accumulation during long-running jobs
+
+1. **Job Router telemetry**: The [Job Router](https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/router) handles
+   job scheduling before the Runner sees the job, and could contribute valuable telemetry beyond just forwarding
+   Runner data:
+   - **Pre-execution**: Job enqueuing/dequeuing, admission control decisions, routing latency
+   - **Post-execution**: Any post-processing overhead
+
+   While detailed Job Router telemetry is out of scope for the initial design, the system should be designed
+   to allow the Job Router to "hook into" this telemetry infrastructure in the future. This may influence
+   decisions around trace context propagation and span hierarchy.
+
+1. **Data Insights Platform integration**: Should we bypass PostgreSQL staging and write directly to ClickHouse
+   using the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)?
+
+   **Current design**: Rails receives OTLP → stores in PostgreSQL staging table → `CiFinishedBuildsTelemetrySyncService`
+   denormalizes and syncs to ClickHouse.
+
+   **Alternative**: Use Data Insights Platform pipeline (ingester → NATS → enricher → ClickHouse exporter).
+
+   **Considerations**:
+   - Would require a new OTLP ingester (platform currently supports Snowplow/CloudEvents)
+   - Denormalization logic (one OTLP payload → multiple CI Function rows) would need to be implemented
+     in an enricher rather than Ruby
+   - Platform provides benefits: backpressure handling through NATS, decoupled ingestion/persistence
 
 ## References
 
