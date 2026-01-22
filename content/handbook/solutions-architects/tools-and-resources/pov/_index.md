@@ -5,13 +5,23 @@ description: Proof of Value (POV)
 
 ## Proof of Value (POV)
 
-Proof of value is a combination of [technical evaluation](/handbook/solutions-architects/processes/_index.md) and the communication of the expected business value of a solution.  The solution, its practical application, and how it drives specific business value are proven and documented through the POV process.
+A Proof of Value (POV) is a structured, collaborative engagement between GitLab and a qualified prospect or customer designed to achieve a definitive technical win by demonstrating that GitLab is the optimal solution to address their specific technical challenges and business objectives. The POV validates five critical outcomes:
 
-Solution Architects are instrumental in guiding prospects and customers to carry out a successful Proof of **Value**. POV's should focus on specific prospect/customer business outcomes that cannot be achieved through other consultative interactions.
+- Technical Validation - GitLab's capabilities demonstrably meet or exceed required capabilities and operational workflows
+- Preferred Solution - GitLab is identified as the clear leader or most advantageous technical choice vs. alternatives
+- Risk Mitigation - All technical concerns, objections, or implementation risks are successfully addressed with clear mitigation plans
+- Confidence Building - Customer technical stakeholders gain high confidence in GitLab as their preferred technical solution
+- Champion Development - Key technical stakeholders become internal advocates for GitLab
 
-Any GitLab product evaluation should remain separate from GitLab high availability architecture and implementations.
+A POV is the primary process for achieving a documented technical win, distinguished from other evaluations that lack a clear path to technical win validation. Additionally, it:
 
-A POV is conducted with a GitLab trial license either using GitLab.com or a self-managed instance. Due to cost, time, and the associated opportunity risk, a POV should not be the default course of action for GitLab prospects/customers.
+- Requires active GitLab SA guidance and customer technical team collaboration
+- Targets qualified opportunities with defined business outcomes and success criteria
+- Results in clear next steps toward commercial closure or technical implementation
+
+Differentiation from other Activities:
+
+- See the 4-Tier Technical Evaluation Framework
 
 ### POV Guidelines and Requirements
 
