@@ -113,6 +113,8 @@ Members of the director group are expected to demonstrate leadership in the way 
 
 Members of the director group are expected to demonstrate leadership in the way all members of the [management group](#management-group) are, plus:
 
+Slack channel: `#directors-and-above` (private)
+
 1. They have the ability to align the day-to-day execution to the top objectives of the company, and they are responsible for making sure the top objectives are well communicated to team members.
 1. They work peer-to-peer and sponsor healthy conflict amongst the team to resolve issues quickly, escalating only when all options are exhausted.
 1. They ambitiously define roles for, grow and hire their teams for what is needed from the business in the next 3-4 years.
@@ -120,23 +122,13 @@ Members of the director group are expected to demonstrate leadership in the way 
 
 #### Senior Directors
 
-Senior leaders are defined as Senior Directors or VPs. They are all members of our [S-group](#s-group). Senior Directors are typically managers of Managers and/or Directors. In some divisions, senior leaders map to departments in the cost center structure.
-Members of the S-group are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework.
+Senior Directors are typically managers of Managers and/or Directors. In some divisions, senior leaders map to departments in the cost center structure.
+Members of the senior director level are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework.
 Typically a Senior Director reports to a VP or above.
-
-##### S-group
-
-Members of the S-group are expected to demonstrate leadership in the way all members of the [director group](#director-group) are, plus:
-
-1. They have significant strategic and functional responsibility.
-1. They have significant operating budget responsibility (things like compensation planning, budget allocation, negotiation, investment tradeoff decisions).
-1. They have leverage and influence over the performance and success of large teams (both reporting directly and indirectly) and their success will result in increased success across large numbers of people.
-1. The impact of their decisions are broad and significant.
-1. Some of them have critical external responsibility to represent the company and make decisions and statements for which the company is accountable.
 
 #### VP
 
-VP's are members of our [S-group](#s-group). VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments.
+VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments.
 
 Typically a VP reports to an Executive.
 
@@ -151,13 +143,15 @@ Go-to-market focused executives include the Chief Revenue Officer (CRO) and Chie
 The three enabling functions, legal, finance and people, also each have a C-level executive, the Chief Legal Officer (CLO), Chief Financial Officer (CFO) and Chief People Officer (CPO).
 
 Together, these executives consist of the [E-group](#e-group)
-They meet weekly, attend quarterly board meetings, have a [public Slack channel #e-group](https://gitlab.slack.com/messages/C5W3VS1C4) for most discussion topics, as well as a private one for rare confidential matters.
+They meet weekly, attend quarterly board meetings, and have Slack channels for discussion.
 
 Except for Sales and Marketing, there are usually multiple executives to a [cost center](/handbook/finance/financial-planning-and-analysis/). For example, CLO, CFO, CEO, and CPO all fall under the G&A (General & Administrative Expenses) Cost Center.
 
 ##### E-group
 
-Members of the E-group are expected to demonstrate leadership in the way all members of the [S-group](#s-group) are, plus:
+Members of the E-group are expected to demonstrate leadership in the way all members of the [director group](#director-group) are, plus:
+
+Slack channels: `#e-group` (public), and a private channel for confidential matters
 
 1. They suggest relevant, ambitious, and quantifiable OKRs and achieve 70% of them.
 1. They are reliable and ensure their teams complete what they agreed to do.
@@ -174,6 +168,8 @@ Members of the E-group are expected to demonstrate leadership in the way all mem
 #### Management group
 
 Members of the management group are expected to demonstrate leadership in the way all [GitLab team members are](/handbook/leadership/), plus:
+
+Slack channels: `#managers`, `#people-managers-and-above` (private)
 
 1. Ensuring team members feel included and valued is one of the most important tasks of a manager. Proactively create psychological safety with your team members so that diverse perspectives can be heard and everyone can communicate and contribute authentically and creatively.
 1. Ensuring team members understand what is expected of them in their roles is a critical role that managers have to ensure company success. Managers should ensure job families include specific [performance indicators](/handbook/hiring/job-families/#why-job-families-have-performance-indicators) and that is clearly communicated to each team member.
@@ -228,6 +224,8 @@ It is made up of some ICs, some managers, some directors, and some senior leader
 Functional Leaders include all CEO Skips and a small number of other team members who are invited by E-Group members.
 
 This group is called on to help provide input and communicate messaging when appropriate.
+
+Slack channel: `#functional-leaders` (private)
 
 As an example, the [Functional Leaders meets after every e-group offsite](/handbook/company/offsite/#functional-leaders-meetings).
 
