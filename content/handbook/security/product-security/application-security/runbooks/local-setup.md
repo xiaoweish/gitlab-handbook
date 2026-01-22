@@ -31,7 +31,7 @@ Prerequisites:
 
 Following is a summary of how to configure [GitLab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md) and [Duo Agent Platform](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/duo_agent_platform.md):
 
-- In the GDK folder, run `gdk rake setup_ai_development`
+- In the GDK folder, run `gdk rake setup_ai_development`.
 
 The prompts are:
 
@@ -39,6 +39,7 @@ The prompts are:
 1. **Enter your Fireworks API key**: The key will be used to authenticate requests to Fireworks's API services. The key is available in 1Password, in the Engineering or Security folder, under the name (Fireworks development key).
 1. **Set additional environment variables for debugging**: This will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
 1. **Enable hot reload**: This will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart.
+1. It will add a GitLab Runner with the `gitlab--duo` tag so that it will run jobs for Remote Flows.
 
 After setup completes, services will be automatically restarted.
 
