@@ -152,7 +152,7 @@ sequenceDiagram
 
 Runners submit telemetry through the existing GitLab API, with Workhorse proxying to the OTEL Ingester:
 
-```plaintext
+```http
 POST /api/v4/jobs/:id/telemetry
 Job-Token: <job_token>
 Authorization: Bearer <runner_token>
@@ -193,7 +193,7 @@ is a span with:
 - **Parent span ID**: The job ID encoded as 16-character hex (enabling job correlation)
 - **Trace ID**: Required by OTLP but not currently stored; Runner generates a random value per job
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
-- **Attributes**: Resource metadata (`ci.function.resource.type`, `ci.function.resource.key`, `ci.function.resource.operation`, `ci.function.resource.hit`)
+- **Attributes**: Resource metadata (`ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`)
   and function-specific attributes
 
 Example OTLP span for a cache restore operation in job `12345` (JSON representation):
@@ -207,10 +207,10 @@ Example OTLP span for a cache restore operation in job `12345` (JSON representat
   "startTimeUnixNano": "1736690408900000000",
   "endTimeUnixNano": "1736690412100000000",
   "attributes": [
-    { "key": "ci.function.resource.type", "value": { "stringValue": "cache" } },
-    { "key": "ci.function.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
-    { "key": "ci.function.resource.operation", "value": { "stringValue": "restore" } },
-    { "key": "ci.function.resource.hit", "value": { "boolValue": true } }
+    { "key": "ci.resource.type", "value": { "stringValue": "cache" } },
+    { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
+    { "key": "ci.resource.operation", "value": { "stringValue": "restore" } },
+    { "key": "ci.resource.hit", "value": { "boolValue": true } }
   ]
 }
 ```
@@ -335,7 +335,7 @@ components, reusing existing infrastructure from GitLab Observability:
    - `span_name` ← OTLP span name
    - `start_time`, `finish_time` ← OTLP span timestamps
    - `duration_ms` ← computed from timestamps
-   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` span attributes
+   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.resource.*` span attributes
    - `metadata` ← all span attributes serialized as JSON string
    - `project_id` ← extracted from job context in the OTLP resource attributes
 
@@ -384,10 +384,10 @@ relationship explicit and enabling easy correlation without additional lookups.
           "startTimeUnixNano": "1736690408900000000",
           "endTimeUnixNano": "1736690412100000000",
           "attributes": [
-            { "key": "ci.function.resource.type", "value": { "stringValue": "cache" } },
-            { "key": "ci.function.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4" } },
-            { "key": "ci.function.resource.operation", "value": { "stringValue": "restore" } },
-            { "key": "ci.function.resource.hit", "value": { "boolValue": true } }
+            { "key": "ci.resource.type", "value": { "stringValue": "cache" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "restore" } },
+            { "key": "ci.resource.hit", "value": { "boolValue": true } }
           ]
         },
         {
@@ -407,9 +407,9 @@ relationship explicit and enabling easy correlation without additional lookups.
           "startTimeUnixNano": "1736690532100000000",
           "endTimeUnixNano": "1736690535600000000",
           "attributes": [
-            { "key": "ci.function.resource.type", "value": { "stringValue": "artifact" } },
-            { "key": "ci.function.resource.key", "value": { "stringValue": "junit-report" } },
-            { "key": "ci.function.resource.operation", "value": { "stringValue": "upload" } }
+            { "key": "ci.resource.type", "value": { "stringValue": "artifact" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "junit-report" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "upload" } }
           ]
         },
         {
@@ -420,9 +420,9 @@ relationship explicit and enabling easy correlation without additional lookups.
           "startTimeUnixNano": "1736690535600000000",
           "endTimeUnixNano": "1736690538200000000",
           "attributes": [
-            { "key": "ci.function.resource.type", "value": { "stringValue": "artifact" } },
-            { "key": "ci.function.resource.key", "value": { "stringValue": "coverage-html" } },
-            { "key": "ci.function.resource.operation", "value": { "stringValue": "upload" } }
+            { "key": "ci.resource.type", "value": { "stringValue": "artifact" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "coverage-html" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "upload" } }
           ]
         }
       ]
@@ -451,7 +451,7 @@ Field mapping:
 - `span_name` ← `span.name`
 - `start_time`, `finish_time` ← `span.startTimeUnixNano`, `span.endTimeUnixNano` (converted)
 - `duration_ms` ← computed from timestamps
-- `resource_*` ← extracted from `ci.function.resource.*` span attributes
+- `resource_*` ← extracted from `ci.resource.*` span attributes
 - `metadata` ← remaining span attributes serialized as JSON
 
 **3. ClickHouse Exporter inserts multiple rows:**
