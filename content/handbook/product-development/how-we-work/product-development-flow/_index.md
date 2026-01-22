@@ -49,11 +49,11 @@ The following diagram shows how a new issue moves through each status, though st
 stateDiagram-v2
     [*] --> ValidationBacklog: New issue created
 
-    ValidationBacklog: Validation Backlog
-    ProblemValidation: Problem Validation
-    ReadyForDesign: Ready For Design
+    ValidationBacklog: Validation backlog
+    ProblemValidation: Problem validation
+    ReadyForDesign: Ready for design
     Design: Design
-    SolutionValidation: Solution Validation
+    SolutionValidation: Solution validation
 
     ValidationBacklog --> ProblemValidation
     ProblemValidation --> ReadyForDesign: (Optional) Needs design
@@ -61,16 +61,16 @@ stateDiagram-v2
     ProblemValidation --> SolutionValidation
     Design --> SolutionValidation
 
-    PlanningBreakdown: Planning Breakdown
+    PlanningBreakdown: Planning breakdown
     Scheduling: Scheduling
     Refinement: Refinement
-    ReadyForDev: Ready For Development
-    InDev: In Dev
-    InReview: In Review
+    ReadyForDev: Ready for development
+    InDev: In dev
+    InReview: In review
     Verification: Verification
     Complete: Complete
     Blocked: Blocked
-    Security: Awaiting Security Release
+    Security: Awaiting security release
 
     SolutionValidation --> PlanningBreakdown: PM signals intent to prioritize
     PlanningBreakdown --> Scheduling: (Optional) Awaiting scheduling
