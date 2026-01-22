@@ -62,7 +62,7 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 
 #### Focus Areas
 
-**Q4 FY26 Priority:** GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY27 customer success goals
+GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY27 customer success goals
 
 **General Learning Categories:**
 
@@ -72,13 +72,13 @@ CSMs and CSAs face a critical gap between the need to maintain deep product know
 * Technical deep-dives in areas relevant to your customer portfolio
 * Discovery and expansion strategies
 
-#### Recommended Learning Path for Q4 FY26 + Q1 FY27
+#### Recommended Learning Path for Q1 FY27
 
-To bridge self-directed learning with structured guidance, we've created a lightweight recommended curriculum for Q4 FY26. This path ensures team-wide baseline knowledge on priority topics while remaining flexible for individual needs.
+To bridge self-directed learning with structured guidance, we've created a lightweight recommended curriculum for Q1 FY27. This path ensures team-wide baseline knowledge on priority topics while remaining flexible for individual needs.
 
 **This is guidance, not mandatory** - CSMs can skip ahead, go deeper, or pivot based on urgent customer needs or existing expertise. However, following this path ensures you build foundational knowledge systematically and makes your protected time more immediately actionable.
 
-**Q4 FY26 + Q1 FY27 Recommended Curriculum:**
+**Q1 FY27 Recommended Curriculum:**
 
 **Weeks 1-2: DAP Fundamentals + Hands-on Setup**
 
@@ -179,17 +179,17 @@ If you're following the recommended learning path for Q4 FY26 + Q1 FY27, here ar
 * **Weeks 1-2 (DAP Fundamentals):**
   * [Duo Agent Platform Overview](https://about.gitlab.com/direction/ai-ml/duo_agent_platform/)
   * [GitLab Duo Documentation](https://docs.gitlab.com/ee/user/gitlab_duo/)
-  * DAP setup guides and tutorials in GitLab University
+  * DAP setup guides and tutorials in [GitLab University](https://university.gitlab.com/learn/dashboard?query=Learner%20Dashboard%3A%20GitLab%20Duo) or [Highspot](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe?lfrm=srp.0)
 
 * **Weeks 3-4 (Agentic Workflows):**
-  * Workflow pattern documentation
-  * Customer use case examples in the CSM knowledge base
+  * [Workflow pattern documentation](https://docs.gitlab.com/user/duo_agent_platform/flows/)
+  * Prompt use case examples from our [public library](https://about.gitlab.com/gitlab-duo/prompt-library/) for customers
   * CSA team office hours for technical questions
 
 * **Weeks 5-6 (Business Value & Discovery):**
-  * Discovery framework documentation
-  * Customer success case studies
-  * Sales enablement materials on AI positioning
+  * Discovery and use cases [documentation](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe?lfrm=srp.0#270bd3a1-8571-4ca3-a080-1a943ff8c429)
+  * Agent Platform Customer [success stories](https://gitlab.highspot.com/items/6966f75a5c3f84e621676626#1)
+  * Sales enablement [materials](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe?lfrm=srp.0) on AI positioning
 
 **General Resources:**
 
@@ -208,17 +208,13 @@ If you're following the recommended learning path for Q4 FY26 + Q1 FY27, here ar
 
 #### Success Metrics
 
-We'll measure the success of Protected Learning Time through:
+We'll measure the success of Protected Learning Time starting with:
 
-* Quarterly team surveys on learning effectiveness
-* Increased GitLab Duo Enterprise / DAP adoption in customer accounts
-* Improved product knowledge scores in customer interactions
-* Reduced time-to-competency for new product capabilities
 * Team member satisfaction with learning opportunities
 
 #### Quarterly Review Process
 
-**Every Quarter (Starting Q1 FY26):**
+**Every Quarter (Starting Q1 FY27):**
 
 * Team feedback collection on program effectiveness
 * Adjustment of focus areas based on product roadmap and customer needs
