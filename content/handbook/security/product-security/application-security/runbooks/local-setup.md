@@ -31,7 +31,7 @@ Prerequisites:
 
 Following is a summary from the how to configure the [Gitlab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
 
-- In the gdk folder run `gdk rake setup_ai_gateway`
+- In the gdk folder run `gdk rake setup_ai_development`
 
 The prompts are:
 
@@ -40,6 +40,7 @@ The prompts are:
 1. Set additional environment variables for debugging: It will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
 1. Enable AI Gateway in SaaS: Option to enable the AI Gateway in a SaaS configuration. Answer with (`Y`) it needs to run SASS mode. If you answer no (N), the GDK runs in self-managed mode.
 1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
+1. It will add a GitLab Runner with the `gitlab--duo` tag so that it will run jobs for Remote Flows
 
 Once the install is done move to the `gdk/gitlab` and run the following commands:
 
