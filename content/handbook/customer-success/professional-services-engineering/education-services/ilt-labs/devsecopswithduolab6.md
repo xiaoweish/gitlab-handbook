@@ -11,9 +11,15 @@ This lab showcases GitLab Duo Agent Platform, an AI-powered suite of tools desig
 
 ## Task A: Create issues and Merge Requests via Duo Agentic Chat
 
-1. Go to your group level.
+1. Select the **New project** button.
 
-1. Click on the **GitLab Swag Shop** project.
+1. Select the **Create from template** tile.
+
+1. Select the **Instance** tab.
+
+1. Select **Use template** next to the **GitLab Swag Shop**= template.
+
+1. In the Project name field, enter **DAP Demo**.
 
 Throughout this workshop, you will get AI-generated support from GitLab Duo Chat.
 
