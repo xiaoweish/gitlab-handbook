@@ -147,7 +147,7 @@ Go-to-market focused executives include the Chief Revenue Officer (CRO) and Chie
 The three enabling functions, legal, finance and people, also each have a C-level executive, the Chief Legal Officer (CLO), Chief Financial Officer (CFO) and Chief People Officer (CPO).
 
 Together, these executives consist of the [E-group](#e-group)
-They meet weekly, attend quarterly board meetings, and have Slack channels for discussion.
+They meet weekly, attend quarterly board meetings, have a [public Slack channel #e-group](https://gitlab.slack.com/messages/C5W3VS1C4) for most discussion topics, as well as a private one for rare confidential matters.
 
 Except for Sales and Marketing, there are usually multiple executives to a [cost center](/handbook/finance/financial-planning-and-analysis/). For example, CLO, CFO, CEO, and CPO all fall under the G&A (General & Administrative Expenses) Cost Center.
 
