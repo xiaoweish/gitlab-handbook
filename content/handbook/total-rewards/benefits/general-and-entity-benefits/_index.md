@@ -144,7 +144,8 @@ Parentaly helps you build a strong coverage plan, transition work effectively, a
 - The program cost is funded under your [Growth and Development benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund). More specific information about the sign-up process and funding through the G&D benefit can be found [here](/handbook/people-group/learning-and-development/growth-and-development/#parentaly)
 - Questions about the program? Email Parentaly at info@parentaly.com
 
-**How to sign up:** 
+**How to sign up:**
+
 1. Learn how the program is funded [here](/handbook/people-group/learning-and-development/growth-and-development/#parentaly), then, open a Parentaly [G&D issue template](/handbook/people-group/learning-and-development/growth-and-development/#step-2---open-an-issue).
 1. [Click here to sign up](https://www.parentaly.com/join/coaching-program/gitlab) - your name will be shared with the Benefits team for invoicing purposes, but all other details will be confidential.
 
