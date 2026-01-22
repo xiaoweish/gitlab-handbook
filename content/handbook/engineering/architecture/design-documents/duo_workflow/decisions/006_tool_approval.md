@@ -67,9 +67,9 @@ The solution splits responsibilities between client and backend:
 │                                                         │
 │  ┌────────────────────────────────────────────────┐     │
 │  │   Approval Store (YAML Persistence)            │     │
-│  │   - Stores: Map<Workflow, Map<Tool, Args[]>>   │     │  
-│  │   - Checks: isApproved(workflow, tool, args)   │     │
-│  │   - Location: .gitlab/duo/tool-approvals/      │     │
+│  │   - Stores: Map<Session, Map<Tool, Args[]>>    │     │  
+│  │   - Checks: isApproved(session, tool, args)    │     │
+│  │   - Location: ~/.gitlab/duo/tool-approvals/    │     │
 │  └────────────────────────────────────────────────┘     │
 │                         ↕                               │
 │  ┌────────────────────────────────────────────────┐     │
@@ -109,7 +109,7 @@ The solution splits responsibilities between client and backend:
 
 #### 1. Client-Side State Management
 
-**Decision**: Client stores and checks approvals locally; backend receives state for validation/audit.
+**Decision**: Client stores and checks approvals locally in user home directory; backend receives state for validation/audit.
 
 **Rationale**:
 
@@ -164,14 +164,42 @@ class ReadOnlyTool(Tool):
 - Forces developers to consider tool safety
 - De facto industry standard in other AI tools (Cursor, Claude Code, etc.)
 
-#### 4. YAML Persistence
+#### 4. User Home Directory Storage
 
-**Decision**: Store approvals as human-readable YAML files.
+**Decision**: Store approvals exclusively in user home directory, never in repository.
+
+**Storage Location**:
+
+- `~/.config/gitlab/duo/tool-approvals/<session-id>.yaml` (XDG-compliant)
+- `~/.gitlab/duo/tool-approvals/<session-id>.yaml` (fallback)
+
+**Rationale**:
+
+- **Security**: Completely eliminates malicious repository attack vector
+- Cloned repos cannot ship with pre-approved dangerous commands
+- User explicitly controls all approvals
+- No risk of accidentally committing approvals to version control
+
+**Protected Paths**:
+
+```python
+PROTECTED_PATHS = [
+    "~/.gitlab/duo/",
+    "~/.config/gitlab/duo/",
+]
+# These paths are NEVER writable by agent tools, regardless of user approval
+# This prevents prompt injection attacks from modifying approval configurations
+```
+
+#### 5. YAML Persistence
+
+**Decision**: Store approvals as human-readable YAML files in hierarchical structure.
 
 **Format**:
 
 ```yaml
-workflowId: abc123-def456
+# ~/.config/gitlab/duo/tool-approvals/abc123-def456.yaml
+sessionId: "abc123-def456"
 approvals:
   - toolName: shell_command
     approvedCalls:
@@ -181,19 +209,29 @@ approvals:
         approvedAt: "2026-01-20T12:35:10Z"
 ```
 
+**File Structure**:
+
+```
+~/.config/gitlab/duo/tool-approvals/
+├── abc123-def456.yaml
+├── xyz789-ghi012.yaml
+└── session-old-123.yaml
+```
+
 **Rationale**:
 
 - Human-readable and manually editable
-- Users can revoke approvals by deleting entries
+- Users can revoke approvals by deleting entries or entire session files
 - Simple to implement and debug
-- Future-proof for hierarchical resolution
+- Easy cleanup: delete file when session ends
+- Session isolation prevents approval leakage
 
 ### Approval Flow
 
 ```text
 Agent proposes tool
        ↓
-Client checks: isApproved(workflow, tool, args)?
+Client checks: isApproved(session, tool, args)?
        ↓
     ┌──────┴──────┐
    Yes           No
@@ -243,6 +281,17 @@ Two approval granularities:
 - File reading: `read_file`, `grep`, `find_files`
 - GitLab queries: `get_merge_request`, `list_issues`
 - All search tools: `issue_search`, `blob_search`
+
+### Approval Scopes
+
+Approvals are session-scoped by default. Users choose when approving:
+
+| Choice | Behavior | Use Case |
+|--------|----------|----------|
+| **Remember for session** | Store approval in YAML, reuse within session | Multi-step workflows |
+| **Just this once** | Execute without storing | One-time operations |
+
+**Storage**: One YAML file per session in `~/.config/gitlab/duo/tool-approvals/<session-id>.yaml`.
 
 ### Client-Backend Protocol
 
@@ -296,12 +345,21 @@ def is_approved(tool_name, args, preapproved_tools, preapproved_tool_calls):
 | Malicious tool execution | CALL_LEVEL approval required for dangerous tools |
 | Privilege escalation | Secure-by-default (new tools are CALL_LEVEL) |
 | Approval bypass | Client enforces before execution; backend validates |
+| Malicious repository | Approvals stored in user home, never in repo |
+| Prompt injection modifying approvals | Protected paths hardcoded as non-writable |
 | YAML tampering | Single-user model (user can only harm themselves) |
 | Forgotten approval_level | Defaults to CALL_LEVEL (fail-secure) |
 
 #### Trust Model
 
 This is a **single-user approval system**: Users approve tools for their own agent to execute in their own environment. Backend enforcement is unnecessary for this trust model - the user trusts their own decisions.
+
+**Critical Security Properties**:
+
+1. **Repository Isolation**: Cloned repositories cannot contain pre-approved commands
+2. **Protected Configuration**: Agents cannot modify their own approval configuration
+3. **Explicit User Consent**: All dangerous operations require explicit user approval
+4. **Fail-Secure Defaults**: New tools are dangerous until proven safe
 
 ## Implementation
 
@@ -316,8 +374,9 @@ This is a **single-user approval system**: Users approve tools for their own age
 
 **Client Components**:
 
-- YAML-backed approval store with argument matching
+- YAML-backed approval store with session-scoped storage
 - Approval controller coordinating store and UI
+- Protected path enforcement preventing agent writes to approval directories
 - Agent execution loop integration
 - UI components for approval dialogs
 
@@ -325,8 +384,8 @@ This is a **single-user approval system**: Users approve tools for their own age
 
 - gRPC protocol for approval state transmission
 - Deep equality checking for argument matching
-- Session lifecycle management
-- YAML persistence and loading
+- Session and project lifecycle management
+- YAML persistence and loading with XDG directory support
 
 ### Testing Strategy
 
@@ -337,6 +396,7 @@ This is a **single-user approval system**: Users approve tools for their own age
 - Dangerous tools require exact args
 - YAML persistence and loading
 - Argument deep equality matching
+- Protected path enforcement (agent cannot write to `~/.gitlab/duo/`)
 
 **Integration Tests**:
 
@@ -344,6 +404,13 @@ This is a **single-user approval system**: Users approve tools for their own age
 - Dangerous tool: Each unique args requires approval
 - Backwards compatibility with older backends
 - Approval check latency <1ms
+- Repository cloning does not inherit approvals
+
+**Security Tests**:
+
+- Agent cannot write to `~/.gitlab/duo/` or `~/.config/gitlab/duo/`
+- Malicious repository cannot ship with pre-approved commands
+- Prompt injection cannot modify approval files
 
 **Rollout**:
 
@@ -371,6 +438,12 @@ Backend stores and enforces all approvals.
 
 **Rejected**: Slower (round-trip for every check), breaks with version mismatches, unnecessary for single-user model.
 
+### Repository-Based Storage
+
+Store approvals in `.gitlab/duo/tool-approvals/` within working directory.
+
+**Rejected**: Creates malicious repository attack vector. Cloned repos could ship with pre-approved dangerous commands. User home directory storage eliminates this risk entirely.
+
 ## Future Enhancements
 
 ### Pattern-Based Approvals
@@ -385,20 +458,44 @@ patterns:
 
 ### Hierarchical Resolution
 
-Check multiple YAML files in priority order:
+Support multiple approval scopes with priority resolution:
 
-1. Session-level (`.gitlab/.tool-approvals/<session>.yaml`)
-2. Workspace-level (`.gitlab/tool-approvals.yaml`)
-3. Project-level (from GitLab API)
-4. Group-level (from GitLab API)
+```yaml
+# Session-scoped: ~/.config/gitlab/duo/tool-approvals/project-123/session-abc.yaml
+# Project-scoped: ~/.config/gitlab/duo/tool-approvals/project-123/project.yaml
+```
 
-### Team Approval Policies
+**Resolution order**: session → project → global
 
-Project administrators set default approval policies for teams.
+This would enable:
+- Project-wide approvals for common operations
+- Reduced approval prompts for repeated workflows
+
+**Design considerations for future iteration**:
+- File organization strategy (flat vs nested directories)
+- Approval inheritance semantics
+- User control over scope selection in UI
+
+## Out of Scope
+
+The following features are explicitly **out of scope** for this design and require separate design documents with dedicated security review:
+
+### Organization/Enterprise Governance Policies
+
+**Description**: Project-level, group-level, or organization-level approval policies managed by administrators.
+
+**Why Out of Scope**:
+
+- Requires server-side enforcement (client-side insufficient for governance)
+- Inheriting permissions from untrusted third-party groups is a security risk
+- Needs AppSec review for enterprise security model
+- Different trust model (organization enforces on user vs user protects themselves)
+
+**Future Work**: Separate design document for server-side policy enforcement scoped to user's organization membership, not the project being worked on.
 
 ## Monitoring
 
-**Key Metrics**: It will be an extermely important fast-follow to ensure that user adoption of this feature is tracked. This will help guage the level of engineering effort required for future iterations.
+**Key Metrics**: It will be an extremely important fast-follow to ensure that user adoption of this feature is tracked. This will help gauge the level of engineering effort required for future iterations.
 
 **Rollback Plan**: Feature flag to `false` - falls back to per-call approval without data loss.
 
@@ -407,8 +504,11 @@ Project administrators set default approval policies for teams.
 Tool Approval Memory reduces friction in agent workflows while maintaining security through:
 
 1. **Client-side state management** for zero-latency checks and backwards compatibility
-2. **Secure-by-default approval levels** preventing accidental vulnerabilities
-3. **Granular tool+args approvals** ensuring explicit user consent
-4. **Human-readable YAML persistence** enabling manual approval management
+2. **User home directory storage** preventing malicious repository attacks
+3. **Protected path enforcement** preventing prompt injection attacks on approval configuration
+4. **Secure-by-default approval levels** preventing accidental vulnerabilities
+5. **Granular tool+args approvals** ensuring explicit user consent
+6. **Human-readable YAML persistence** enabling manual approval management
+7. **Session-scoped storage** preventing approval leakage across workflows
 
-This architecture aligns with existing MCP tool patterns, requires no database migrations, and works seamlessly across GitLab versions.
+This architecture aligns with existing MCP tool patterns, requires no database migrations, works seamlessly across GitLab versions, and eliminates repository-based attack vectors.
