@@ -166,7 +166,7 @@ Priority for B2B systems:
 
 Coordinate with UX Research to run the appropriate method for your needs.
 
-- [USAT+ Survey](/handbook.gitlab.com/handbook/product/ux/performance-indicators/usat/) for overall product perception - quarterly turnover time (managed by UX Research)
+- [USAT+ Survey](/handbook/product/ux/performance-indicators/usat/) for overall product perception - quarterly turnover time (managed by UX Research)
 - Follow-up interviews - 2-3 weeks (for example: you can contact users who opted in via USAT+)
 - [Longitudinal studies](/handbook/product/ux/ux-research/longitudinal-studies/) - 4-12 weeks
 
