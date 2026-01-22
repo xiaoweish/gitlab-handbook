@@ -193,7 +193,7 @@ Coordinate with UX Research to run the appropriate method for your needs.
 
 ##### Research methods for contextual metrics
 
-Though user research can be arranged to capture contextual metrics, the best approach would be in-app analytics, which you can work with Data/Engineering teams on. See [Tracking Critical Experience](/handbook.gitlab.com/handbook/product/ux/tracking-critical-experiences/) for details.
+Though user research can be arranged to capture contextual metrics, the best approach would be in-app analytics, which you can work with Data/Engineering teams on. See [Tracking Critical Experiences](/handbook/product/ux/tracking-critical-experiences/) for details.
 
 ## 5. Putting It Into Practice
 
