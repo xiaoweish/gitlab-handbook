@@ -92,9 +92,9 @@ Prometheus is configured using the [kube-prometheus-stack helm chart](https://gi
 
 [Source](https://docs.google.com/drawings/d/1ELrompqluRa00-Q_L9Ruq6W5KHFmgh1Wn1cdwEpOhaw/edit?usp=sharing), GitLab internal use only
 
-Alerting for the cluster uses generated [rules](https://gitlab.com/gitlab-com/runbooks/-/tree/master/rules) that feed up to our [overall SLA](/handbook/engineering/infrastructure/performance-indicators/#gitlab-com-availability) for the platform.
+Alerting for the cluster uses generated [rules](https://gitlab.com/gitlab-com/runbooks/-/tree/master/mimir-rules) that feed up to our [overall SLA](/handbook/engineering/monitoring/) for the platform.
 
-Logging is configured using [tanka](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/tanka-deployments/-/tree/master/environments/fluentd-elasticsearch) where the logs for every pod is forwarded to a unique Elasticsearch index. fluentd is deployed in the namespace `logging`.
+Logging is configured using [fluentd-elasticsearch](https://gitlab.com/gitlab-com/gl-infra/argocd/apps/-/blob/main/services/fluentd-elasticsearch/README.md) where the logs for every pod is forwarded to a unique Elasticsearch index. fluentd-elasticsearch is deployed in the namespace `logging`.
 
 ##### Cluster Configuration Updates
 
@@ -103,7 +103,7 @@ Chart configuration updates are set in the [gitlab-com k8s-workloads project](ht
 Changes to this configuration are applied by the SRE and Delivery team after a review using a MR review workflow.
 When a change is approved on GitLab.com the pipeline that applies the change is run on a separate operations environment to ensure that configuration updates do not depend on the availability of the production environment.
 
-For namespaces in the cluster for other services like logging, monitoring, etc. a similar GitOps workflow is followed using the [gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles) and [tanka-deployments](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/tanka-deployments).
+For namespaces in the cluster for other services like logging, monitoring, etc. a similar GitOps workflow is followed using the [gitlab-helmfiles](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-helmfiles).
 
 GitLab.com does not depend on itself when pulling images utilized in our Kubernetes clusters.
 Instead, we utilize our [dev.gitlab.org](https://dev.gitlab.org) container registry for [CNG images](https://gitlab.com/gitlab-org/build/CNG/).
@@ -173,7 +173,7 @@ GitLab utilizes two different secret management approaches, GKMS for Google Clou
 
 #### GKMS Secrets
 
-For more information about secret management see the runbook for [Chef secrets using GKMS](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/uncategorized/gkms-chef-secrets.md), [Chef vault](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/config_management/chef-vault.md) and [how we manage secrets in Kubernetes](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com#gitlab-secrets).
+For more information about secret management see the runbook for [Chef secrets using GKMS](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/fleet-management/config_management/gkms-chef-secrets.md) and [how we manage secrets in Kubernetes](https://gitlab.com/gitlab-com/gl-infra/k8s-workloads/gitlab-com#gitlab-secrets).
 
 ### Monitoring
 
