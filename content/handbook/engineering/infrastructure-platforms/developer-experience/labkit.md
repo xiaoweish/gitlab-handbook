@@ -89,3 +89,9 @@ Status: **To Be Scheduled**
 ### Standardised HTTP and gRPC Clients
 
 Status **To Be Scheduled**
+
+### Standardised Environment Variables
+
+The goal of this work would be to establish a standard schema for environment variables that should be available in production for every service that we operate. This will allow us to build more complex observability tooling that allows engineers to more easily answer questions like "what version of code are we currently running?".
+
+Status: **To Be Scheduled**
