@@ -1,6 +1,6 @@
 ---
 owning-stage: "~devops::verify"
-title: 'GitLab Steps ADR 001: Bootstrap Step Runner'
+title: 'CI Functions ADR 001: Bootstrap Step Runner'
 toc_hide: true
 ---
 

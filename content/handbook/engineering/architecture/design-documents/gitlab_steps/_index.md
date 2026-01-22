@@ -217,26 +217,15 @@ Finally all the compiled inputs and outputs for each step are collected in a ste
 - [Usage of the GitLab Steps with `.gitlab-ci.yml`](gitlab-ci.md).
 - [Runner Integration](runner-integration.md).
 
-## Design and implementation details
+## Architecture Decisions
 
-### 2023-11-28 - GitLab Steps ADR 001: Bootstrap Step Runner
-
-- See the [GitLab Steps ADR 001: Bootstrap Step Runner](decisions/001_initial_support.md).
-- See the [Baseline Step Proto](implementation.md).
-
-## Runner as Customer 0
-
-GitLab Runner serves as the first customer ("Customer 0") for CI Functions, allowing us to validate the architecture before external adoption. We will migrate Runner's existing build stages to use the new CI Functions framework, ensuring backward compatibility and seamless operation.
-
-See [GitLab Issue 19901](https://gitlab.com/groups/gitlab-org/-/work_items/19901) for implementation details.
-
-Our testing strategy ensures we can make these architectural changes with confidence while minimizing customer impact through:
-- Comprehensive regression testing
-- Gradual rollout mechanisms
-- Fallback capabilities to legacy build stages
+- 2023-11-28 [CI Functions ADR 001: Bootstrap Step Runner](decisions/001_initial_support.md).
+- 2025-11-04 [CI Functions ADR 002: Rename CI Steps to CI Functions](decisions/002_ci_steps_rename_to_ci_functions.md).
+- 2025-11-25 [CI Functions ADR 003: Use GitLab Runner as Customer 0](decisions/003_runner_as_customer_0.md).
 
 ## References
 
+- See the [Baseline Step Proto](implementation.md).
 - [GitLab Issue #215511](https://gitlab.com/gitlab-org/gitlab/-/issues/215511)
 - [Step Runner Code](https://gitlab.com/josephburnett/step-runner/-/tree/blueprint2).
   This is the exploratory code created during the writing of this blueprint.
