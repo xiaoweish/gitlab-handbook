@@ -248,7 +248,17 @@ Please use the [Other G&D Types](https://gitlab.com/gitlab-com/people-group/lear
 
 ### Parentaly
 
+Please use the [Parentaly](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-parentaly) issue template to open requests of this type.
 
+**Description:** Parentaly is an expert-led program available globally to all team members planning to go on parental leave - including birthing and non-birthing parents. The program provides personalized 1:1 support before, during, and after leave to help you build a strong coverage plan, transition work effectively, and return to work with confidence. You'll gain access to templates, a personalized toolkit and materials, plus up to nine sessions with a dedicated Parentaly Expert who has supported hundreds of others through parental leave.
+
+Parentaly costs $2,500 and is funded through your G&D allowance. However, **unlike most G&D opportunities, you do not pay upfront and apply for reimbursement.** GitLab pays Parentaly directly on your behalf - you simply sign up after receiving manager approval on your G&D issue.
+
+We recommend signing up at least 2-3 months before your leave begins to get the full benefit of the program, though sign-ups are accepted at any point in your leave journey, including when you're returning to work.
+
+**Reimbursement Requirements:** Parentaly invoices GitLab directly. There is no payment or reimbursement action required from you. After receiving manager approval on your G&D issue, proceed directly to [sign up for the Parentaly coaching program](https://www.parentaly.com/join/coaching-program/gitlab).
+
+Managers can also access support through Parentaly by activating a [Manager Toolkit](https://gitlab.parentaly.com) or attending [Manager Training](https://www.parentaly.com/join/events/manager-training), which provides real-time support and access to guides and resources for leading effectively through parental leave transitions.
 
 ### Wellbeing
 
