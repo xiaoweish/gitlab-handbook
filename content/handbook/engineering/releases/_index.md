@@ -261,7 +261,6 @@ Internal releases are used for security fixes and internal testing before public
 - Fixes are merged back to main branch
 - Public release proceeds with validated fixes
 
-
 ## Release Coordination
 
 ### Key Teams Involved
