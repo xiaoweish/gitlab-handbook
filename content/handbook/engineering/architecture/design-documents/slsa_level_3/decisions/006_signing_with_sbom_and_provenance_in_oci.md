@@ -107,22 +107,59 @@ registries. How that package handles authentication is documented in the [README
 > Windows -- or the location described by the DOCKER_CONFIG environment
 > variable, if set.
 
-In practice, this means we can authenticate in the backend job using the same
-techniques `docker login` uses. Alternatively, we can use the `cosign` command's
-`--registry*` parameters:
+We can observe the `authn` documentation above, and correlate with the grep
+output below, which shows the `*Keychain` invocations in `cosign`:
 
+```golang
+
+    opts := []remote.Option{
+            remote.WithContext(ctx),
+            remote.WithUserAgent(UserAgent()),
+    }
+
+    switch {
+    case o.Keychain != nil:
+            opts = append(opts, remote.WithAuthFromKeychain(o.Keychain))
+    case o.KubernetesKeychain:
+            kc := authn.NewMultiKeychain(
+                    authn.DefaultKeychain,
+                    google.Keychain,
+                    authn.NewKeychainFromHelper(ecr.NewECRHelper(ecr.WithLogger(io.Discard))),
+                    authn.NewKeychainFromHelper(credhelper.NewACRCredentialsHelper()),
+                    authn.NewKeychainFromHelper(alibabaacr.NewACRHelper().WithLoggerOut(io.Discard)),
+                    github.Keychain,
+            )
+            opts = append(opts, remote.WithAuthFromKeychain(kc))
+    case o.AuthConfig.Username != "" && o.AuthConfig.Password != "":
+            opts = append(opts, remote.WithAuth(&authn.Basic{Username: o.AuthConfig.Username, Password: o.AuthConfig.Password}))
+    case o.AuthConfig.RegistryToken != "":
+            opts = append(opts, remote.WithAuth(&authn.Bearer{Token: o.AuthConfig.RegistryToken}))
+    default:
+            opts = append(opts, remote.WithAuthFromKeychain(authn.DefaultKeychain))
+    }
+
+    tlsConfig, err := o.getTLSConfig()
 ```
---registry-password='':
---registry-server-name='':
---registry-token='':
---registry-username='':
-```
 
+In practice, this means we can authenticate in the backend job:
 
-There are security considerations with both approaches. If the credentials are
-stored in a file, access needs to be restricted appropriately, and it must be
-removed immediately after use. If command-line parameters are used instead, we
-should avoid passing passwords or tokens as command-line parameters.
+* using the same techniques `docker login` uses, leveraging `cosign login`. This
+  is likely not a feasible approach because the credentials will be stored in a
+  global, physical location. This will lead to a race condition in the event two
+  attestations happen at the same time. Additionally, it is not appropriate to
+  store a customer's credentials in this way.
+* Using the `cosign` command's `--registry*` parameters: ` --registry-password, --registry-server-name, --registry-token, --registry-username`. This avoids
+  the pitfalls above but passing the password with a command-line parameter can
+  lead to disclosure. See [Sending passwords securely with command line without being exposed in ps/wmic](https://stackoverflow.com/questions/50960822/sending-passwords-securely-via-command-line-without-being-exposed-in-ps-wmic-wi)
+
+The second method is more likely to be feasible for implementation. It is likely
+that there will be concerns around the use of credentials in command line
+parameters, but this can be mitigated by finding alternative means of
+authentication such as a custom keychain or by creating a merge request on the
+`cosign` repository.
+
+A merge request is likely to be accepted as there are several locations that
+provide alternative mechanisms for providing passwords within `cosign` already.
 
 Additional documentation regarding authentication:
 
