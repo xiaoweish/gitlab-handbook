@@ -111,7 +111,7 @@ Test designs once you have a clickable prototype. Coordinate with UX Research to
 - [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 designs - 2 weeks turnaround time
 - Moderated usability testing for deeper dives - 3-4 weeks
 - [Unmoderated usability testing](/handbook/product/ux/ux-research/unmoderated-testing/) for self-explanatory designs - 1-2 weeks (can self-serve with tools)
-- [Heuristic evaluation](/handbook.gitlab.com/handbook/product/ux/heuristics/) / [UX Scorecards](/handbook.gitlab.com/handbook/product/ux/ux-scorecards/) for speed and when lack of access to users - varies (can be done by PD/Research)
+- [Heuristic evaluation](/handbook/product/ux/heuristics/) / [UX Scorecards](/handbook/product/ux/ux-scorecards/) for speed and when lack of access to users - varies (can be done by PD/Research)
 
 #### Proceed to Development When Both Conditions Are Met
 
