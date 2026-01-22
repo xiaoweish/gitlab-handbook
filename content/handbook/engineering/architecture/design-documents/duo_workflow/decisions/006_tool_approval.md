@@ -211,7 +211,7 @@ approvals:
 
 **File Structure**:
 
-```
+```bash
 ~/.config/gitlab/duo/tool-approvals/
 ├── abc123-def456.yaml
 ├── xyz789-ghi012.yaml
@@ -468,10 +468,12 @@ Support multiple approval scopes with priority resolution:
 **Resolution order**: session → project → global
 
 This would enable:
+
 - Project-wide approvals for common operations
 - Reduced approval prompts for repeated workflows
 
 **Design considerations for future iteration**:
+
 - File organization strategy (flat vs nested directories)
 - Approval inheritance semantics
 - User control over scope selection in UI
