@@ -74,7 +74,7 @@ GitLab Duo, Duo Agent Platform (DAP), and Agentic AI capabilities to support FY2
 
 #### Recommended Learning Path for Q1 FY27
 
-To bridge self-directed learning with structured guidance, we've created a lightweight recommended curriculum for Q4 FY26. This path ensures team-wide baseline knowledge on priority topics while remaining flexible for individual needs.
+To bridge self-directed learning with structured guidance, we've created a lightweight recommended curriculum for Q1 FY27. This path ensures team-wide baseline knowledge on priority topics while remaining flexible for individual needs.
 
 **This is guidance, not mandatory** - CSMs can skip ahead, go deeper, or pivot based on urgent customer needs or existing expertise. However, following this path ensures you build foundational knowledge systematically and makes your protected time more immediately actionable.
 
