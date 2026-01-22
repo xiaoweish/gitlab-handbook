@@ -120,7 +120,7 @@ Test designs once you have a clickable prototype. Coordinate with UX Research to
 
 Note: [Industry benchmark](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/) is set at 77% for first attempts on new interfaces; 90%+ is excellent.
 
-**Note:** If you don't instrument for analytics now, you can't measure behavioral metrics post-launch. Work with Product Management and Engineering to identify which events to track. See [Tracking Critical Experiences](/handbook.gitlab.com/handbook/product/ux/tracking-critical-experiences/) for instrumentation guidance.
+**Note:** If you don't instrument for analytics now, you can't measure behavioral metrics post-launch. Work with Product Management and Engineering to identify which events to track. See [Tracking Critical Experiences](/handbook/product/ux/tracking-critical-experiences/) for instrumentation guidance.
 
 ### Stage 3: Live / Post-Launch
 
