@@ -48,6 +48,8 @@ Start by having a [growth conversation](/handbook/people-group/learning-and-deve
 |[Conference](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-conference)|
 |[Other G&D Types](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-other)|
 |[Coaching Right Now (GitLab's coaching vendor of choice)](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-coaching) Learn more about Coaching Right Now below.|
+|[Parentaly](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?description_template=g-and-d-parentaly_application)|
+
 
 ### Step 3 - Gain Approval
 
@@ -243,6 +245,10 @@ Please use the [Other G&D Types](https://gitlab.com/gitlab-com/people-group/lear
 **Description:** Any professional development membership or dues that will be relevant to your growth and development.
 
 **Reimbursement Requirements:** Professional membership to an accredited organization that aligns with your role. Professional dues needed in order to continue members in an accredited organization. An invoice for the dues/membership is required. Since there's no specific date of completion for this type of opportunity, it can be reimbursed after it has been purchased.
+
+### Parentaly
+
+
 
 ### Wellbeing
 
