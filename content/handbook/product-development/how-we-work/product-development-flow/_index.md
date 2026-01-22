@@ -41,19 +41,19 @@ For who the DRI is, refer to the [Product Development Roles and Responsibilities
   Unable to load this content, check console for details.
 </object>
 
-> <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> We use workflow labels to efficiently communicate an issue's state. Using these labels enables collaboration across teams and communicates an issue's current state.
+> <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> We use issue statuses to efficiently communicate an issue's state. Using these statuses enables collaboration across teams and communicates an issue's current state.
 
-The workflow labels are prefixed with `workflow::`, such as `workflow::ready for development`. The following diagram shows how a new issue moves to each workflow label, though states can be skipped when appropriate. The rest of this document describes each workflow step in detail.
+The following diagram shows how a new issue moves through each status, though states can be skipped when appropriate. The rest of this document describes each workflow step in detail.
 
 ```mermaid
 stateDiagram-v2
     [*] --> ValidationBacklog: New issue created
 
-    ValidationBacklog: validation backlog
-    ProblemValidation: problem validation
-    ReadyForDesign: ready for design
-    Design: design
-    SolutionValidation: solution validation
+    ValidationBacklog: Validation Backlog
+    ProblemValidation: Problem Validation
+    ReadyForDesign: Ready For Design
+    Design: Design
+    SolutionValidation: Solution Validation
 
     ValidationBacklog --> ProblemValidation
     ProblemValidation --> ReadyForDesign: (Optional) Needs design
@@ -61,16 +61,16 @@ stateDiagram-v2
     ProblemValidation --> SolutionValidation
     Design --> SolutionValidation
 
-    PlanningBreakdown: planning breakdown
-    Scheduling: scheduling
-    Refinement: refinement
-    ReadyForDev: ready for development
-    InDev: in dev
-    InReview: in review
-    Verification: verification
-    Complete: complete
-    Blocked: blocked
-    Security: awaiting security release
+    PlanningBreakdown: Planning Breakdown
+    Scheduling: Scheduling
+    Refinement: Refinement
+    ReadyForDev: Ready For Development
+    InDev: In Dev
+    InReview: In Review
+    Verification: Verification
+    Complete: Complete
+    Blocked: Blocked
+    Security: Awaiting Security Release
 
     SolutionValidation --> PlanningBreakdown: PM signals intent to prioritize
     PlanningBreakdown --> Scheduling: (Optional) Awaiting scheduling
