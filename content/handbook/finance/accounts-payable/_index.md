@@ -83,7 +83,6 @@ Welcome to Accounts Payable, commonly referred to as AP. You should be able to f
   - Customer refunds
   - Payments requiring bank intermediary details
 
-
 ## <i class="fas fa-receipt"></i> Coupa Virtual Card
 
 GitLab's preferred method of payment for suppliers is electronic funds transfer with supplier invoice provided as supporting documentation. In the instances where this option is not available with the supplier, [Virtual Card](/handbook/business-technology/enterprise-applications/guides/coupa-virtual-cards/), which is a temporary credit card, can be used as an alternative payment method.
