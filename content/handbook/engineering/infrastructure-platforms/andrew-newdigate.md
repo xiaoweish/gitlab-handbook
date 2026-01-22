@@ -1,6 +1,6 @@
 ---
-title: 'Distinguished Engineer, Infrastructure - Andrew Newdigate'
-description: "The Distinguished Engineer, Infrastructure is a member of the Infrastructure team and works with both department leadership and individual contributors to achieve the department's objectives."
+title: 'Sr. Distinguished Engineer, Infrastructure - Andrew Newdigate'
+description: "The Sr. Distinguished Engineer, Infrastructure is a member of the Infrastructure team and works with both department leadership and individual contributors to achieve the department's objectives."
 ---
 
 ![xkcd #670: Wow, that's less than $200 per ... uh ... that's a good deal!](https://imgs.xkcd.com/comics/spinal_tap_amps.png)
@@ -20,7 +20,7 @@ For details of some of the activities I participate in outside of GitLab, my Pol
 
 ## Responsibilities
 
-The **Distinguished Engineer, Infrastructure** is a member of the Infrastructure team and works with both department leadership and individual contributors to achieve the department's objectives.
+The **Sr. Distinguished Engineer, Infrastructure** is a member of the Infrastructure team and works with both department leadership and individual contributors to achieve the department's objectives.
 
 ### Specific areas of focus and interest within the Infrastucture department
 
