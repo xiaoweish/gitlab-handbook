@@ -224,6 +224,17 @@ Finally all the compiled inputs and outputs for each step are collected in a ste
 - See the [GitLab Steps ADR 001: Bootstrap Step Runner](decisions/001_initial_support.md).
 - See the [Baseline Step Proto](implementation.md).
 
+## Runner as Customer 0
+
+GitLab Runner serves as the first customer ("Customer 0") for CI Functions, allowing us to validate the architecture before external adoption. We will migrate Runner's existing build stages to use the new CI Functions framework, ensuring backward compatibility and seamless operation.
+
+See [GitLab Issue 19901](https://gitlab.com/groups/gitlab-org/-/work_items/19901) for implementation details.
+
+Our testing strategy ensures we can make these architectural changes with confidence while minimizing customer impact through:
+- Comprehensive regression testing
+- Gradual rollout mechanisms
+- Fallback capabilities to legacy build stages
+
 ## References
 
 - [GitLab Issue #215511](https://gitlab.com/gitlab-org/gitlab/-/issues/215511)
