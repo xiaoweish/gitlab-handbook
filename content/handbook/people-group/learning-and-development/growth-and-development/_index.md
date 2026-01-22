@@ -50,7 +50,6 @@ Start by having a [growth conversation](/handbook/people-group/learning-and-deve
 |[Coaching Right Now (GitLab's coaching vendor of choice)](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?issuable_template=g-and-d-coaching) Learn more about Coaching Right Now below.|
 |[Parentaly](https://gitlab.com/gitlab-com/people-group/learning-development/growth-and-development-requests/-/issues/new?description_template=g-and-d-parentaly_application)|
 
-
 ### Step 3 - Gain Approval
 
 Request approval on the issue. Depending on the cost of the application, different approval levels are required. In all instances, your direct manager should be the first approver in the issue.
