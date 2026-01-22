@@ -177,6 +177,7 @@ To bridge self-directed learning with structured guidance, we've created a light
 If you're following the recommended learning path for Q4 FY26 + Q1 FY27, here are suggested resources:
 
 * **Weeks 1-2 (DAP Fundamentals):**
+  * DAP Adoption Resource Hub [in Highspot](https://gitlab.highspot.com/items/693a785682d5dc4bb6d05ccc?lfrm=shp.0) 
   * [Duo Agent Platform Overview](https://about.gitlab.com/direction/ai-ml/duo_agent_platform/)
   * [GitLab Duo Documentation](https://docs.gitlab.com/ee/user/gitlab_duo/)
   * DAP setup guides and tutorials in [GitLab University](https://university.gitlab.com/learn/dashboard?query=Learner%20Dashboard%3A%20GitLab%20Duo) or [Highspot](https://gitlab.highspot.com/items/67be29b202a790628c0af3fe?lfrm=srp.0)
