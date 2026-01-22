@@ -414,7 +414,7 @@ This is a **single-user approval system**: Users approve tools for their own age
 
 **Rollout**:
 
-- Internal dogfooding (engineering and security teams)
+- Internal dogfooding (engineering, security and developer advocacy teams)
 - Gradual rollout (10% → 100%)
 - Feature flag for opt-out: `duo_workflows_tool_approval_memory_enabled`
 
@@ -497,7 +497,7 @@ The following features are explicitly **out of scope** for this design and requi
 
 ## Monitoring
 
-**Key Metrics**: It will be an extremely important fast-follow to ensure that user adoption of this feature is tracked. This will help gauge the level of engineering effort required for future iterations.
+**Key Metrics**: An extremely important fast-follow will be to ensure that user adoption of this feature is tracked. This will help gauge the level of engineering effort required for future iterations.
 
 **Rollback Plan**: Feature flag to `false` - falls back to per-call approval without data loss.
 
@@ -514,3 +514,7 @@ Tool Approval Memory reduces friction in agent workflows while maintaining secur
 7. **Session-scoped storage** preventing approval leakage across workflows
 
 This architecture aligns with existing MCP tool patterns, requires no database migrations, works seamlessly across GitLab versions, and eliminates repository-based attack vectors.
+
+## Resources
+
+- Epic: [Duo should remember command/tool approvals](https://gitlab.com/groups/gitlab-org/-/epics/20519)
