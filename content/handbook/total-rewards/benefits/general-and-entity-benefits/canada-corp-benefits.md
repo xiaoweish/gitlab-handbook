@@ -107,7 +107,7 @@ GitLab makes employer contributions to CPP on your behalf.
 
 ## Parental Leave
 
-[GitLab's Parental Leave]((https://handbook.gitlab.com)/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) supplements government benefits to provide 100% salary for up to 16 weeks.
+[GitLab's Parental Leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) supplements government benefits to provide 100% salary for up to 16 weeks.
 
 ### Benefits
 
