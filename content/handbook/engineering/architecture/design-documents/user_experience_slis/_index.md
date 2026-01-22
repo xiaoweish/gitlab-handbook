@@ -101,9 +101,9 @@ Product defines the User Journeys and works together with Engineering to specify
     - Ensure critical user paths are well-tested and monitored (i.e. https://gitlab.com/groups/gitlab-org/quality/-/epics/144).
     The User Experience SLIs could provide data that can help identify end-to-end test coverage gaps for critical user paths.
     - Use User Experiences to inform Service Level Agreements (https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/423)
-2. Implementing a User Experience Tracker. There's a [proposal](next_step.md) for implementing a new service, as the likely
-next step (covered in [epic #1540](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1540)), however, it is prone to change
-as we progress on the implementation of User Experiences SDK, and discover its nuances and leverage points.
+2. Implementing a User Experience Tracker. There's a [proposal](next_step.md) for implementing a new service.
+
+PS: we are collecting and planning the next steps in the following [epic](https://gitlab.com/groups/gitlab-com/gl-infra/observability/-/work_items/10).
 
 ## Scope
 
