@@ -149,9 +149,7 @@ Try to get a good sleep the night before, and, if the presentation is in the mor
 
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-Technical Demo Series are managed by Marketing Campaign team, in collaboration with DevRel and Solution Architects who deliver the content.
-
-Global Campaign Managers are responsible for creating technical demo bundles as a pivotal element within the overarching Go-To-Market (GTM) Campaign strategy. Regional Campaign Managers are responsible for activation in the region as integral part of the regional demand generation plans.
+Technical Demo Series are managed by Marketing Campaigns team, in collaboration with DevRel and Solution Architects who deliver the content.
 
 Regional Campaign Managers are responsible for updating the technical demo page through our Decap CMS:
 
