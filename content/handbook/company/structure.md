@@ -120,11 +120,23 @@ Members of the director group are expected to demonstrate leadership in the way 
 
 Slack channel: `#directors-and-above` (private)
 
-#### VP
+#### Senior Directors and VPs
 
-VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments.
+Senior leaders are defined as Senior Directors or VPs.
 
-Typically a VP reports to an Executive.
+Senior Directors are typically managers of Managers and/or Directors. In some divisions, senior leaders map to departments in the cost center structure. Typically a Senior Director reports to a VP or above.
+
+VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments. Typically a VP reports to an Executive.
+
+Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework.
+
+Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus:
+
+1. They have significant strategic and functional responsibility.
+1. They have significant operating budget responsibility (things like compensation planning, budget allocation, negotiation, investment tradeoff decisions).
+1. They have leverage and influence over the performance and success of large teams (both reporting directly and indirectly) and their success will result in increased success across large numbers of people.
+1. The impact of their decisions are broad and significant.
+1. Some of them have critical external responsibility to represent the company and make decisions and statements for which the company is accountable.
 
 #### VP-Directs
 
