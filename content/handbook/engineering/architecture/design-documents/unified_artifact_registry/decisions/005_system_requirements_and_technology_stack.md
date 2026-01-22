@@ -18,12 +18,7 @@ The registry must support:
 - **Distributed caching** for frequently accessed data, rate limiting, and session management
 - **Event-driven architecture** for real-time notifications and platform integration
 
-In addition, some tooling is required to support the implementation:
-
-- **Distribution** to deploy the feature in all GitLab platforms, including GitLab.com, dedicated and self-managed.
-- **Data migrations** to have ways to apply storage changes consistently and in way that doesn't require downtime.
-- **Data background migrations** to have ways to migrate existing data in an efficient manner.
-These components must align with GitLab's existing infrastructure, operational practices, and architectural patterns to minimize operational overhead and leverage existing expertise. The technology choices in this ADR follow from the decision to build within the Rails monolith (see [ADR-007](007_implementation_architecture.md)).
+The technology choices in this ADR follow from the decision to build within the Rails monolith (see [ADR-007](007_implementation_architecture.md)). This provides access to existing tooling for distribution, database migrations, and background migrations without additional infrastructure.
 
 ## Decision
 
@@ -48,8 +43,8 @@ The Unified Artifact Registry will use the following technology stack:
 - Aligns with GitLab's existing infrastructure and operational practices
 - Proven reliability at scale with extensive GitLab.com experience
 - Rich feature set: retries, scheduling, monitoring, dead letter queues
-- Tight Rails integration for the registry service
-- Existing expertise and operational runbooks within GitLab
+- Native Rails integration
+- Existing expertise and operational runbooks
 
 ### 2. Relational Database: PostgreSQL
 
@@ -145,7 +140,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Atomic operations for distributed locking
 - Existing expertise and operational runbooks
 
-### 6. Event Bus: Redis Pub/Sub (MVP) with NATS as Future Alternative
+### 6. Event Bus: EventStore (MVP) with NATS as Future Alternative
 
 **Purpose**: Event-driven architecture for real-time notifications and platform integration.
 
@@ -157,34 +152,36 @@ The Unified Artifact Registry will use the following technology stack:
 - Real-time notifications to subscribers
 - Event streaming for audit and compliance
 
-**MVP Decision: Redis Pub/Sub**
+**MVP Decision: GitLab EventStore**
 
-For MVP, the registry will use **Redis Pub/Sub** for event distribution:
+For MVP, the registry will use [GitLab's EventStore library](https://docs.gitlab.com/ee/development/event_store.html), which provides an abstraction over Redis Pub/Sub:
 
 **Pros**:
 
-- Aligns with GitLab's existing infrastructure
-- Simple publish/subscribe semantics
+- Aligns with GitLab's existing infrastructure and patterns
+- Less plumbing to write compared to raw Redis Pub/Sub
+- Abstraction layer simplifies future migration to more sophisticated event systems
+- Simple publish/subscribe semantics with event-oriented API
 - Low latency for real-time events
-- Existing expertise and operational practices
 - No additional infrastructure required
-- Sufficient for MVP event distribution needs
 
 **Cons**:
 
-- Messages are not persisted (fire-and-forget semantics)
+- Messages are not persisted (fire-and-forget semantics, inherited from Redis Pub/Sub)
 - No message replay capability
 - Limited consumer group management
 - Subscribers must be connected to receive messages
 
 **Future Alternative: NATS**
 
-As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/handbook/engineering/architecture/abstractions/candidate/nats/)) may be considered as an alternative when:
+As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/handbook/engineering/architecture/abstractions/candidate/nats/)) may be considered when:
 
 - Event persistence and replay become critical requirements
 - Audit and compliance requirements demand event sourcing
 - Complex event routing and filtering patterns emerge
 - GitLab's infrastructure includes NATS as a standard component
+
+Using EventStore's abstraction in the MVP makes migration to NATS or other event systems easier, since the code already uses event semantics rather than raw pub/sub primitives.
 
 **Why NATS (for future consideration)**:
 
@@ -193,9 +190,8 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/han
 - Better for event sourcing patterns
 - Aligns with [GitLab's NATS abstraction](/handbook/engineering/architecture/abstractions/candidate/nats/)
 - Supports complex event routing and filtering
-- Better for audit and compliance requirements
 
-**Note**: NATS is not yet available in standard GitLab installations, so it remains a future option. The MVP will use Redis Pub/Sub, with a migration path to NATS documented for post-MVP phases if needed. The [NATS abstraction page](/handbook/engineering/architecture/abstractions/candidate/nats/) currently lacks implementation details; this is a known gap. See [this discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/16541#note_2989817328) for ongoing NATS planning.
+**Note**: NATS is not yet available in standard GitLab installations, so it remains a future option. The [NATS abstraction page](/handbook/engineering/architecture/abstractions/candidate/nats/) currently lacks implementation details; this is a known gap.
 
 ## Consequences
 
@@ -268,6 +264,7 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 - [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups
 - [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
 - [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Database schema organization
+- [ADR-007: Implementation Architecture](007_implementation_architecture.md) - Rails monolith decision that informs technology choices
 - [GitLab Object Storage Documentation](https://docs.gitlab.com/administration/object_storage/)
 - [GitLab NATS Abstraction](/handbook/engineering/architecture/abstractions/candidate/nats/)
 - [Sidekiq Documentation](https://sidekiq.org/)
