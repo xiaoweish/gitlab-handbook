@@ -170,6 +170,24 @@ Please do not escalate for general Rails concerns.
 
 ---
 
+### Security Risk Management
+
+**Expertise Areas:**
+
+- Vulnerability Management User-Facing Featureset (Vulnerability Report, Dependency List, Security Dashboard)
+- Security Widget in the Merge Request flow
+- Security Policies (Scan Execution Policies)
+- Security Scan Ingestion Pipeline
+
+**When to Escalate:**
+
+- Incidents affecting availabiliy of any of the vulnerability management pages
+- SIRT issues S2 and above that reuqire immediate action from the engineering team to remediate the problem.
+
+**Coverage:** 24x5 (Monday-Friday, 07:00-23:00 UTC)
+
+---
+
 ## Coverage Expectations
 
 - **24x5 Coverage**: Monday 00:00 UTC through Friday 23:59 UTC
