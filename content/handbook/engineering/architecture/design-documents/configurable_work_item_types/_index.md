@@ -141,6 +141,29 @@ In detail this means:
 1. System-defined classes using the `FixedItemsModel` use the `WorkItems::TypesFramework::SystemDefined` namespace.
 1. Models and classes for custom type related concepts use the `WorkItems::TypesFramework::Custom` namespace.
 
+### Frontend metadata provider pattern
+
+The frontend adds, to the metadata provider vue component, a separate query that fetches work item types configuration. This pattern ensures that type configuration is always available and up-to-date as users navigate between items in different namespaces.
+
+#### How it works
+
+The configuration is fetched once per namespace fullpath and cached in Apollo. This means:
+
+1. When the SPA initially mounts, we fetch the type configuration for the current namespace path (group or project)
+2. As users navigate to items within the same namespace, the cached configuration is reused
+3. When navigating to items in a different namespace, the fullpath updates and forces a new configuration to be fetched for that namespace path
+4. Each namespace path has its own cache entry, allowing the SPA to maintain configurations for multiple namespaces simultaneously
+5. When a component wants to access the config, it passes its current work item type to the utility method, returning the right type config for the right namespace.
+
+#### Use cases
+
+This pattern handles several navigation scenarios:
+
+- **Same namespace navigation**: Clicking on items within the same project/group reuses the cached configuration
+- **Cross-project navigation**: When navigating to items in different projects, a new configuration is fetched for that project's path
+- **Cross-group navigation**: When navigating between items in different groups or root namespaces, the appropriate configuration is fetched and cached
+- **Contextual view changes**: When viewing an epic (group context) and then selecting an issue (project context), the configuration updates to reflect the new context
+
 ## Implementation and release plan
 
 We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
@@ -223,11 +246,14 @@ In future iterations, we may introduce additional restrictions between Premium a
 6. [We use the `WorkItems::TypesFramework` namespace](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/212636#note_2948286714).
 7. [On license downgrade, keep existing configurations and data but disallow mutations](https://gitlab.com/gitlab-org/gitlab/-/issues/579231).
 8. We are not going ahead with saving/storing pluralization of the work item type name to avoid pluralizing work item type names entirely. Instead of "Issues", "Epics", "Stories", type names should remain singular, and when referring to multiple items of that type, the plurality is handled at the container level: "work items of type: [Name]" or "items".
-9. Tickets can only be created via email or using the `/convert_to_ticket user@example.com` quick action. 
+9. Tickets can only be created via email or using the `/convert_to_ticket user@example.com` quick action.
    1. "Ticket" is removed from the list of available types for creation.
    2. "Create new ticket" is removed from the child items section.
 10. We use "New related item" instead of "New related TYPE_NAME" in the header action menu.
 11. Users can relate tickets to any other item type
+12. [Fetch work item type configuration per namespace path and cache it in Apollo](https://gitlab.com/groups/gitlab-org/-/epics/20061#note_3020401416).
+
+   See the [Frontend metadata provider pattern](#frontend-metadata-provider-pattern) section for details on how this pattern works and its benefits.
 
 ## Resources
 
