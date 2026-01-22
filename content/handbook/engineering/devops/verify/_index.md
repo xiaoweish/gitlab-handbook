@@ -260,7 +260,7 @@ Availability and performance issues (commonly referred to as infradev) are also 
 We believe in supporting our open source community. We aim to support two main measure of success:
 
 1. [Merged MRs from community contributions](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&utf8=%E2%9C%93&state=merged&label_name[]=Community%20contribution&label_name[]=devops%3A%3Averify)
-1. [MRARR](/handbook/engineering/infrastructure/performance-indicators/#mrarr)
+1. [MRARR](/handbook/marketing/developer-relations/performance-indicators/#mrarr)
 
 Each team in the Verify Stage follows roughly the same process to ensure the community is effectively supported and free to add features or fixes to the product. How we manage the Community Contribution MRs is spread across three main areas: processing the contributions, reviewing the contributions, and merging the contributions.
 
