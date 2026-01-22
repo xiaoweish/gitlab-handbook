@@ -128,9 +128,7 @@ Senior Directors are typically managers of Managers and/or Directors. In some di
 
 VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments. Typically a VP reports to an Executive.
 
-Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework.
-
-Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus:
+Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework:
 
 1. They have significant strategic and functional responsibility.
 1. They have significant operating budget responsibility (things like compensation planning, budget allocation, negotiation, investment tradeoff decisions).
