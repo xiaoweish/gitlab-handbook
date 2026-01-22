@@ -414,7 +414,7 @@ This is a **single-user approval system**: Users approve tools for their own age
 
 **Rollout**:
 
-- Internal dogfooding (engineering team)
+- Internal dogfooding (engineering and security teams)
 - Gradual rollout (10% → 100%)
 - Feature flag for opt-out: `duo_workflows_tool_approval_memory_enabled`
 
