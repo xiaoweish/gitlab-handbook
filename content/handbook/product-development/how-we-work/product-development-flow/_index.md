@@ -177,7 +177,7 @@ If the problem is nuanced or not yet well understood, then it will likely take l
 
 ### Validation phase 3: Design
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Labels: `workflow::design`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Design`
 
 #### Description
 
