@@ -29,7 +29,7 @@ How do we measure success? The specific goals for this program are:
 **100s -**
 
 TT100: Introduction to Technology
-> Covers working at GitLab as well and our place in the technology industry.
+> Covers working at GitLab as well as our place in the technology industry.
 >
 > 3 credit hours
 
@@ -121,7 +121,7 @@ TT251: Competitive Workshop (deprecated)
 > 3 credit hours
 
 TT252: Objection Handling
-> In this class, we discuss more advanced objection handling techniques and introduce influence and persuasion.
+> In this class, we discuss more advanced objection handling techniques and introduce influence and persuasion principles.
 >
 > 3 credit hours
 
