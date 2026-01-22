@@ -25,6 +25,7 @@
 
 # Caching
 /node_modules
+.devcontainer/cache
 
 # Scripts/Linting
 /scripts/issue_log
