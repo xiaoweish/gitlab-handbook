@@ -150,6 +150,18 @@ Content-Type: application/json
 }
 ```
 
+##### User is in an organization with a verified domain
+
+**Status:** `200 OK`
+
+**JSON body:**
+
+```json
+{
+  "sign_in_path": "/o/<organization>/users/sign_in?login=john@example.com"
+}
+```
+
 ### OmniAuth
 
 Users on the protocell must first enter their email/username before the OmniAuth options (e.g Google, SAML, etc) will work. If they try to use the OmniAuth options before entering their email/username they will get an error message. We will adjust the error message to explain they need to first enter their email/username.
