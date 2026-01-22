@@ -209,7 +209,7 @@ After identifying one or more potential solutions that meet business requirement
 
 In addition, any [non-functional requirements](/handbook/product/product-processes/#foundational-requirements) for the feature need to be considered and documented. These include such things as evaluating whether or not [application limits](/handbook/product/product-processes/#introducing-application-limits) need to be introduced, or any [considerations around data storage](/handbook/product/product-processes/#considerations-around-data-storage) should be evaluated. Defining these non-functional requirements up front ensures we are considering scalability and the long-term success of the feature. Sensible default values should be identified at this stage which align with the long-term vision for the feature.
 
-To start the Solution Validation phase, the DRI applies the `workflow::solution validation` label to an existing issue.
+To start the Solution Validation phase, set the issue status to `Solution Validation`.
 
 #### Outcomes and Activities
 
