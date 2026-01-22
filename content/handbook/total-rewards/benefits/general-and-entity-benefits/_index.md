@@ -115,14 +115,14 @@ Comprehensive parental leave to support you during one of life's most important 
 - Use within child's first birthday or first anniversary of adoption
 - Flexible scheduling - take all at once or split into up to three segments
 - Runs concurrently with statutory benefits where applicable
-- Access to [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) to help with coverage planning, transitioning work, and supporting your career through parental leave
+- Access to [Parentaly](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly) to help with coverage planning, transitioning work, and supporting your career through parental leave
 
 **How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
 
 **Returning to Work:**
 
 - 50% capacity option available for 2-4 weeks (discuss with your manager)
-- Access to [Parentaly](https://www.parentaly.com/join/coaching-program/gitlab) support for return to work coaching
+- Access to [Parentaly](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly) support for return to work coaching
 - Support through #intheparenthood Slack channel
 
 For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
@@ -131,20 +131,23 @@ For additional details on parental leave planning, commission policies during le
 
 #### Parental Leave Support: Parentaly
 
-Parentaly helps you build a strong coverage plan, transition work effectively, and return to work with confidence. You’ll gain access to templates, a personalized toolkit and materials, plus 3-9 sessions with a dedicated Parentaly Expert (before and after your leave) who has supported hundreds of others through parental leave. [Learn more and sign up here](https://www.parentaly.com/join/coaching-program/gitlab).
+Parentaly helps you build a strong coverage plan, transition work effectively, and return to work with confidence. You’ll gain access to templates, a personalized toolkit and materials, plus 3-9 sessions with a dedicated Parentaly Expert (before and after your leave) who has supported hundreds of others through parental leave. Sign up instructions are outlined below. 
 
 <details markdown="1">
 <summary>Program Details</summary>
 
 - Open to all team members taking parental leave globally, regardless of gender or method (adoption, surrogacy, birthing, partner giving birth)
-- Participants should sign up before starting their parental leave (though you can also join while already on leave or early upon your return)
-- You’ll be matched with a Parentaly Expert and all your conversations and work will be confidential 
+- Participants should sign up 2-3 months before starting their parental leave (though you can also join while already on leave or early upon your return)
+- You’ll be matched with a Parentaly Expert and all your conversations and work will be confidential
 - You’ll also receive a personalized checklist to build your coverage plan quickly and effectively - setting you and your team up for success
 - Upon return, your Parentaly Expert will help you navigate whatever challenges or priorities are top of mind - whether that is ramping back up, pursuing a promotion, getting to know a new manager, or anything else that comes up in this transition 
-- The program cost is funded under your [Growth and Development benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund)
+- The program cost is funded under your [Growth and Development benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund). More specific information about the sign-up process and funding through the G&D benefit can be found [here](/handbook/people-group/learning-and-development/growth-and-development/#parentaly)
 - Questions about the program? Email Parentaly at info@parentaly.com
 
-**How to sign up:** [Click here to sign up](https://www.parentaly.com/join/coaching-program/gitlab) - your name will be shared with the Benefits team for invoicing purposes, but all other details will be confidential.
+**How to sign up:**
+
+1. Learn how the program is funded [here](/handbook/people-group/learning-and-development/growth-and-development/#parentaly), then, open a Parentaly [G&D issue template](/handbook/people-group/learning-and-development/growth-and-development/#step-2---open-an-issue).
+1. [Click here to sign up](https://www.parentaly.com/join/coaching-program/gitlab) - your name will be shared with the Benefits team for invoicing purposes, but all other details will be confidential.
 
 </details>
 
@@ -373,7 +376,7 @@ It can be helpful to connect with other team members who are parents or caregive
 
 #### Parental Leave Support: Parentaly
 
-More information can be found here.
+More information can be found [here](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly).
 
 #### Tips for a smoother transition
 
