@@ -153,7 +153,7 @@ Except for Sales and Marketing, there are usually multiple executives to a [cost
 
 ##### E-group
 
-Members of the E-group are expected to demonstrate leadership in the way all members of the [director group](#director-group) are, plus:
+Members of the E-group are expected to demonstrate leadership in the way all members of the [Senior Directors and VPs](/handbook/company/structure/#senior-directors-and-vps) are, plus:
 
 1. They suggest relevant, ambitious, and quantifiable OKRs and achieve 70% of them.
 1. They are reliable and ensure their teams complete what they agreed to do.
