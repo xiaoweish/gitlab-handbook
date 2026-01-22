@@ -12,6 +12,8 @@ GitLab has three different release types:
 1. **[Patch release](/handbook/engineering/releases/patch-releases/)**: Patches addressing bug and vulnerabilities per the [GitLab Maintenance policy](https://docs.gitlab.com/policy/maintenance/).
 1. **[Internal release](/handbook/engineering/releases/internal-releases/)**: Private releases reserved for delivering high-severity fixes to GitLab single-tenant SaaS instances like GitLab Dedicated within [remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/).
 
+Below are more details about what needs to be done to produce each type of release and rough time frames for each step.
+
 ## Monthly Release
 
 Monthly releases are the primary delivery mechanism for new features and improvements to GitLab. They follow a predictable schedule aligned with the third week of each month.
@@ -19,12 +21,14 @@ Monthly releases are the primary delivery mechanism for new features and improve
 ### Schedule and Key Dates
 
 **Release Cycle Timeline:**
+
 - **Initial RC (Tuesday, 1 week before tag day)**: Release candidate creation begins
 - **Final RC (Tuesday, 1 week before tag day)**: Final release candidate is prepared
 - **Tag Day (Third Wednesday of month)**: Official version tag is created (e.g., 18.8.0)
 - **Release Day (Third Thursday of month)**: Public release announcement and package publication
 
 **Example: Release 18.8**
+
 - Initial RC: Tuesday, January 13
 - Final RC: Tuesday, January 13
 - Tag Day: Wednesday, January 14
@@ -33,27 +37,32 @@ Monthly releases are the primary delivery mechanism for new features and improve
 ### Release Preparation Phase (1-2 weeks before tag day)
 
 #### Post-Deploy Migrations Execution
+
 **Duration:** 30-60 minutes  
-**Why we do this:** Post-deploy migrations must run after the code is deployed but before the application fully starts serving traffic. This ensures database schema changes are applied safely without blocking user requests. These migrations are designed to be non-blocking and can run in the background.
+**Why we do this:** Post-deploy migrations(PDM) must run after the code is deployed but before the application fully starts serving traffic. This ensures database schema changes are applied safely without blocking user requests. These migrations are designed to be non-blocking and can run in the background.  We need to make sure all PDMs to be in the release have been run on GitLab.com.
 
 **What happens:**
+
 - All pending post-deploy migrations are executed on production
 - Migrations are tracked and logged for audit purposes
 - Failed migrations are investigated and resolved before proceeding
-- Example: Release 18.8 executed 40+ post-deploy migrations including table drops, column removals, and index cleanup
+- Example: The last PDM run before the 18.8 Release executed 40+ post-deploy migrations including table drops, column removals, and index cleanup
 
 #### Initial RC Pipeline Verification
+
 **Duration:** 120 minutes (automatic, after RC is tagged)  
-**Why we do this:** The RC pipeline verification ensures that the release candidate builds successfully across all platforms and that the deployment to preprod environment works correctly. This catches build issues early before the final release.
+**Why we do this:** The RC pipeline verification ensures that the release candidate builds successfully across all platforms and that the deployment to preprod environment works correctly. This catches build issues of those final packages and containerse early before the final release.
 
 **What happens:**
+
 - RC pipelines are verified for all components (GitLab, Omnibus, CNG images)
 - Deployment to preprod environment is tested
-- If verification fails, the issue is investigated and RC43 (or subsequent RCs) are created
+- If verification fails, the issue is investigated and the (or subsequent RCs) are created
 
 ### Tag Day Phase (Third Wednesday)
 
 #### Stable Branch Verification
+
 **Duration:** 15-30 minutes  
 **Why we do this:** Ensures the stable branch is in a good state and all mirrors are synchronized. This prevents issues where different components are out of sync during the release.
 
@@ -63,16 +72,18 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - Any issues are resolved before proceeding to tagging
 
 #### Version Tagging
+
 **Duration:** 5-10 minutes (actual tagging), then 90 minutes for package building  
 **Why we do this:** Creating the official version tag triggers the build of all release packages (Omnibus, Docker images, Helm charts). This is the point of no return for the release.
 
 **What happens:**
-- `monthly_release_tag_day:start_tag` job creates the final 18.8.0 tag
+- `monthly_release_tag_day:start_tag` job creates the final Major.Minor.0 tag
 - Omnibus packages begin building immediately
 - CNG images (CE, EE, UBI, FIPS) are built in parallel
 - Helm chart is prepared for publication
 
 #### Omnibus Packages Tagging
+
 **Duration:** 90 minutes (automatic, after main tag)  
 **Why we do this:** Omnibus packages are the self-managed installation format. The 90-minute delay allows time for the main GitLab tag to propagate through the system and for initial builds to complete.
 
@@ -82,15 +93,17 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - If tagging fails, the job can be rerun
 
 #### CNG Image Verification
+
 **Duration:** 30-45 minutes  
-**Why we do this:** Container images are used for Kubernetes deployments. Verifying they build successfully ensures users can deploy GitLab via Helm charts without issues.
+**Why we do this:** Container images are built for Kubernetes deployments. Verifying they build successfully ensures users can deploy GitLab via Helm charts without issues.
 
 **What happens:**
 - CE, EE, UBI, and FIPS images are verified as built
 - Images are tagged with version numbers
-- Images are pushed to registries
+- Images are pushed to registries 
 
 #### Release.gitlab.net Deployment
+
 **Duration:** 20-30 minutes  
 **Why we do this:** Release.gitlab.net is the public demonstration environment for self-managed releases. Deploying the new version here allows customers to test the release before upgrading their own instances.
 
@@ -100,6 +113,7 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - Environment is ready for customer testing
 
 #### GitLab QA Update Scenario
+
 **Duration:** 30-60 minutes  
 **Why we do this:** The update scenario tests the upgrade path from the previous version to the new version. This ensures customers can upgrade safely without data loss or breaking changes.
 
@@ -111,6 +125,7 @@ Monthly releases are the primary delivery mechanism for new features and improve
 ### Release Day Phase (Third Thursday)
 
 #### Pre-Release Validation
+
 **Duration:** 30-45 minutes  
 **Why we do this:** Final checks ensure all packages are available and the release is ready for public announcement. This is the last opportunity to catch any issues.
 
@@ -121,6 +136,7 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - Status is confirmed as "closed" for the active release version
 
 #### Release Publication
+
 **Duration:** 10 minutes (announcement), then 5-10 minutes for package availability  
 **Why we do this:** Publishing at a specific time (13:00 UTC) ensures coordinated communication with marketing, customers, and the community. The 10-minute delay between announcement and package publication allows time for messaging to be distributed.
 
@@ -132,6 +148,7 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - Blog post is published at ~15:00 UTC
 
 #### Post-Release Verification
+
 **Duration:** 15-30 minutes  
 **Why we do this:** Confirms that all packages are available in public repositories and that the release is complete. This provides confidence to customers that they can download and install the new version.
 
@@ -142,6 +159,7 @@ Monthly releases are the primary delivery mechanism for new features and improve
 - Slack notification confirms successful release
 
 #### Release Finalization
+
 **Duration:** 5-10 minutes  
 **Why we do this:** Finalizes all release tasks and updates tracking systems. This marks the release as officially complete.
 
@@ -157,6 +175,7 @@ Patch releases deliver bug fixes and security updates to currently supported ver
 ### Types of Patch Releases
 
 #### Planned Patches
+
 **Schedule:** Twice monthly on Wednesdays (week before and week after monthly release)  
 **Duration:** 2-4 hours total process  
 **Why we do this:** Planned patches ensure regular delivery of bug fixes and security updates on a predictable schedule. This allows customers to plan their updates and reduces the risk of critical issues accumulating.
@@ -174,7 +193,8 @@ Patch releases deliver bug fixes and security updates to currently supported ver
 4. **Verification (30 minutes):** Packages are verified as available
 
 #### Unplanned Patches
-**Schedule:** As needed for critical vulnerabilities  
+
+**Schedule:** As needed for critical vulnerabilities - very rare as most critical SLAs are met by planned patches 
 **Duration:** 1-2 hours (expedited process)  
 **Why we do this:** Critical vulnerabilities require immediate patching to protect customers from exploitation. Unplanned patches bypass the normal schedule to address urgent security issues.
 
