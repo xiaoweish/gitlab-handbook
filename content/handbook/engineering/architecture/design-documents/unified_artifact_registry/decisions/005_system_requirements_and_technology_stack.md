@@ -73,6 +73,8 @@ The Unified Artifact Registry will use the following technology stack:
 - Existing expertise, operational runbooks, and backup/recovery procedures
 - Strong consistency guarantees for critical metadata
 
+**Database Decomposition**: Given the expected scale and data volume, the Unified Artifact Registry should use a separate logical database, following the pattern established for `main` and `ci` databases. This provides isolation for schema management, migrations, and performance tuning without impacting other GitLab services. See the [multiple databases documentation](https://docs.gitlab.com/ee/development/database/multiple_databases.html) for implementation patterns.
+
 ### 3. Blob Storage Backend: Object Storage
 
 **Purpose**: Content-addressable storage for artifact deduplication with support for top-level group deduplication and compatibility with GitLab's consolidated object storage.
@@ -97,6 +99,8 @@ The Unified Artifact Registry will use the following technology stack:
 - **GitLab.com (SaaS)**: Google Cloud Storage (GCS) is the chosen provider, leveraging existing infrastructure and operational expertise within GitLab.com
 - **Dedicated**: Amazon S3 is the chosen provider, aligning with established patterns in Dedicated deployments
 - **Self-Managed**: Organizations may choose from any of the [officially supported consolidated object storage providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.) based on their infrastructure and operational preferences
+
+**Bucket Isolation**: While the design is technically compatible with shared buckets (using path prefixes), the Unified Artifact Registry should use a dedicated bucket. This provides isolation for lifecycle policies, access controls, cost tracking, and operational management without impacting other GitLab storage.
 
 ### 4. Analytics Engine: ClickHouse (or similar)
 
@@ -221,43 +225,40 @@ The Unified Artifact Registry is designed for large enterprise organizations and
 
 - High read volume (downloads, metadata reads) with sustained write activity (uploads, tag updates, lifecycle policy actions).
 - Strong skew toward a small number of "hot" repositories and artifacts, with a long tail of rarely accessed content.
-- Bursty traffic patterns driven primarily by CI/CD workloads (for example, deploy waves, large pipelines, backfills).
-- Many organizations using the same service, each potentially with thousands of repositories and millions of artifacts.
+- Spiky traffic patterns driven primarily by CI/CD workloads (for example, deploy waves, large pipelines).
+- Many large organizations with thousands of repositories and millions of artifacts.
 
 ### Key Performance and Reliability Goals
 
-- API and registry operations remain responsive under typical enterprise workloads, with predictable degradation under extreme load rather than widespread failures.
+- API and registry operations remain responsive under typical enterprise workloads, with predictable degradation under load rather than widespread failures.
 - Core operations (upload, download, garbage collection, lifecycle policies) are safe and correct under high concurrency.
 - Metadata operations (listing, searching, resolving versions) perform well at "millions of artifacts per organization" scale.
-- Background processing (Sidekiq) can drain backlogs created during peak events within an acceptable window.
+- Background processing can drain backlogs created during peak events within an acceptable window.
 
 ### Capacity and Growth Considerations
 
-The following estimates should be populated using current GitLab.com container and package registry metrics, adjusted for the expected adoption increase from the unified offering. They are intended to guide sizing and architectural decisions rather than define strict SLOs.
+The Unified Artifact Registry will launch as a new service with no initial data - there is no migration from existing registries at launch. Growth will be organic as customers adopt the new offering. Migration tooling is planned for a later phase, enabling customers to move artifacts from existing registries to the unified registry over time.
 
-- **Traffic and jobs (order-of-magnitude targets)**:
+As customers migrate, we expect a gradual shift of load and storage from existing registries (Container Registry, Package Registry) to the Unified Artifact Registry, rather than a duplication of capacity. This means the combined load across all registries should remain relatively stable, with the unified registry growing proportionally as the existing registries shrink.
 
-  - Steady-state API traffic: ~`[PLACEHOLDER_RPS_STEADY]` requests per second at GitLab.com scale.
-  - Peak API traffic during CI bursts: ~`[PLACEHOLDER_RPS_PEAK]` requests per second.
-  - Background job throughput (GC, lifecycle, migrations, analytics): ~`[PLACEHOLDER_JOBS_PER_SEC]` jobs per second.
+Current GitLab.com registry metrics provide guidance for the scale the Unified Artifact Registry may eventually reach. For detailed metrics, see the [internal capacity planning note](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3024864366).
 
-- **Data volume (per large organization)**:
+- **Traffic (GitLab.com projection)**:
 
-  - Total stored artifact data: from ~`[PLACEHOLDER_ORG_STORAGE_MIN_GB]` GB up to ~`[PLACEHOLDER_ORG_STORAGE_MAX_PB]` PB.
-  - Artifact metadata: ~`[PLACEHOLDER_ARTIFACT_COUNT]` artifacts, resulting in PostgreSQL datasets that can grow into the TB range (for example, ~`[PLACEHOLDER_DB_SIZE_TB]` TB).
-  - Audit/event records retained: ~`[PLACEHOLDER_EVENTS_PER_DAY]` events per day with ~`[PLACEHOLDER_RETENTION_DAYS]` days of retention in the analytics store.
+  - API traffic: thousands of requests per second steady-state, scaling to low tens of thousands during CI burst peaks.
+  - Background job throughput (GC, lifecycle, migrations, analytics): low hundreds of jobs per second steady, scaling to high hundreds during peak cleanup operations.
+  - Storage throughput: hundreds of MB/s upload, several GB/s download.
 
-- **System-wide scale (GitLab.com)**:
+- **Data volume (GitLab.com projection)**:
 
-  - Total organizations using the registry: ~`[PLACEHOLDER_TOTAL_ORGS]`.
-  - Total objects in blob storage: ~`[PLACEHOLDER_TOTAL_OBJECTS]`.
-  - Aggregate storage across all organizations: ~`[PLACEHOLDER_TOTAL_STORAGE_PB]` PB.
+  - Total stored artifact data: tens of petabytes across all customers.
+  - Object count: around one billion objects in blob storage.
+  - Artifact metadata: millions of artifacts per large organization, resulting in PostgreSQL datasets that can grow into the TB range.
+  - Audit/event records retained: estimates to be determined based on usage patterns; typical enterprise retention is 90-365 days.
 
-- **Growth expectations**:
+- **Storage patterns**:
 
-  - Year-over-year growth in stored data: ~`[PLACEHOLDER_STORAGE_GROWTH_PERCENT]%`.
-  - Year-over-year growth in request volume: ~`[PLACEHOLDER_RPS_GROWTH_PERCENT]%`.
-  - Year-over-year growth in active organizations: ~`[PLACEHOLDER_ORG_GROWTH_PERCENT]%`.
+  - Existing registries show that most artifact data is infrequently accessed after initial push/pull cycles, with the majority of storage eventually moving to cold/archive tiers (over 80% in cold storage classes). The Unified Artifact Registry should plan for similar tiered storage to optimize costs.
 
 Detailed infrastructure sizing, deployment topologies, and environment-specific SLAs are out of scope for this ADR and will be defined later.
 
