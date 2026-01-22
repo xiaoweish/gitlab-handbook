@@ -21,9 +21,14 @@ Docker image pull times, Git operation durations, cache hit/miss rates, and arti
 No robust solution exists today - existing ad-hoc instrumentation runs from jobs, is brittle to maintain,
 and cannot capture operations that happen after the `after_script` block.
 
-The proposed solution introduces a dedicated HTTP endpoint that runners call at job completion
-to report structured telemetry data for **CI Functions** - the discrete operations that make up a CI job.
-See [Open Question: Job Router telemetry](#open-questions) for potential future expansion to include Job Router metrics.
+The proposed solution introduces a telemetry infrastructure where multiple sources can contribute spans for the same job:
+
+1. **Rails**: Job lifecycle transitions (created→pending duration, wrap-up processing)
+1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
+1. **Runner**: Execution-level metrics (CI Functions, resource operations)
+
+The initial focus is on Runner-reported telemetry through a dedicated HTTP endpoint.
+See [Open Question: Job Router telemetry](#open-questions) for future expansion.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
@@ -67,8 +72,15 @@ These metrics help identify problems early and assess impact without manually di
 - Design a flexible schema that supports both current job stages and the CI Functions model
 - Store telemetry in ClickHouse for efficient querying and trend analysis
 - Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
-- Decrease internal GitLab pipeline failure rate by enabling faster identification of bottlenecks
-- Enable automated alerting when metrics deviate from baselines or show degradation trends (e.g., cache hit rate drops, artifact upload times increase)
+- Enable automated alerting when metrics deviate from baselines or show degradation trends
+  (for example, cache hit rate drops, artifact upload times increase)
+- Enable users and AI agents to identify optimization opportunities:
+  - Pipeline bottlenecks and hotspots
+  - Work parallelization opportunities
+  - Job wait time reduction
+  - Cache hit rate improvements
+  - Job runtime cost reduction (CI minutes, cloud costs)
+  - Overall pipeline duration reduction
 
 ### Non-Goals
 
@@ -191,7 +203,7 @@ is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
 - **Parent span ID**: The job ID encoded as 16-character hex (enabling job correlation)
-- **Trace ID**: Required by OTLP but not currently stored; Runner generates a random value per job
+- **Trace ID**: Required by OTLP; could be derived deterministically from job context (for example, hash of `job_id + start_time`) to avoid conflicts and enable correlation across sources
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
 - **Attributes**: Resource metadata (`ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`)
   and function-specific attributes
@@ -618,6 +630,7 @@ for monitoring applications and infrastructure. This CI job telemetry work is **
 | **Data source** | User applications, deployed services | GitLab Runner internals |
 | **Instrumentation** | User-configured (OpenTelemetry SDKs, agents) | Automatic (Runner reports without user action) |
 | **Scope** | Production runtime behavior | Build-time operations |
+| **Data access** | SigNoz UI (embedded iframe) | Direct ClickHouse queries, GitLab APIs |
 
 ### Complementary value
 
@@ -786,7 +799,7 @@ The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't sc
    - p50/p95 span durations per span type and project
    - Rolling averages for trend detection
 
-1. **Baseline tables**: Store computed baselines (e.g., 7-day rolling averages) that alerts can compare against
+1. **Baseline tables**: Store computed baselines (for example, 7-day rolling averages) that alerts can compare against
 
 1. **Alert integration**: Integrate with GitLab's existing alerting infrastructure or external systems (Prometheus Alertmanager, PagerDuty) to trigger notifications when:
    - Cache hit rate drops below threshold
@@ -812,7 +825,10 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
    - Extend existing section tracking vs. separate telemetry collection
    - Which OpenTelemetry Go packages to use (`go.opentelemetry.io/otel` vs. manual span construction)
-   - Memory management for span accumulation during long-running jobs
+   - Memory management for span accumulation during long-running jobs (non-issue
+     if using gRPC streaming)
+   - Custom executor support: Where should telemetry submission code live to prevent custom executors
+     from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
 1. **Job Router telemetry**: The [Job Router](https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/router) handles
    job scheduling before the Runner sees the job, and could contribute valuable telemetry beyond just forwarding
@@ -834,8 +850,11 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    and Job Router). With the DIP approach, multiple OTLP payloads for the same job would result in multiple
    ClickHouse rows, which is the desired behavior (one row per span).
 
-   **Consideration**: How do we correlate spans from different sources? The trace ID generated by the Runner
-   should be propagated to other components (e.g., Job Router) to enable correlation.
+   **Trace context coordination**: Rails could initialize the trace context (trace ID, root span ID) when the job
+   becomes pending, then pass it to the Runner in the job request payload. This would allow:
+   - All sources (Rails, Job Router, Runner) to reference the same trace ID
+   - Observability platforms to join spans from different sources
+   - The Runner to start its trace with the pre-initialized span ID
 
 1. **Resource usage metrics**: Should we capture resource consumption (CPU, memory, disk I/O) at the job level
    and/or per span? This would enable answering questions like:
@@ -846,7 +865,7 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    **Considerations**:
    - The Runner would need to collect resource metrics from the executor (container stats, cgroup metrics)
    - Granularity: job-level aggregates vs. per-span samples
-   - Additional columns in ClickHouse schema (e.g., `cpu_usage_ms`, `memory_peak_bytes`, `disk_read_bytes`, `disk_write_bytes`)
+   - Additional columns in ClickHouse schema (for example, `cpu_usage_ms`, `memory_peak_bytes`, `disk_read_bytes`, `disk_write_bytes`)
    - Impact on payload size and storage costs
 
 ## References
@@ -884,3 +903,10 @@ Major direction changes during review:
 1. **CI Functions terminology**: Renamed "CI/CD Functions" to "CI Functions" per Cameron's feedback. Added context about DAG execution model and automatic telemetry context propagation for custom metrics.
 
 1. **Resource usage open question**: Added open question about capturing resource consumption metrics (CPU, memory, disk I/O) to identify bottlenecks and optimization opportunities.
+
+1. **Fabio's feedback incorporated**:
+   - Expanded goals to include AI agent optimization opportunities (bottlenecks, parallelization, cache hits, cost reduction)
+   - Clarified multiple telemetry sources architecture (Rails, Job Router, Runner)
+   - Added trace context coordination discussion (Rails initializing trace ID for multi-source correlation)
+   - Added data access row to Observability comparison table (SigNoz UI vs. direct ClickHouse)
+   - Added custom executor consideration to Runner implementation open question
