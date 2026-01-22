@@ -157,7 +157,7 @@ The growth of a world class product is built from a well maintained backlog. Pro
 
 ### Validation phase 2: Problem validation
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: `workflow::problem validation`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Problem Validation`
 
 #### Description
 
