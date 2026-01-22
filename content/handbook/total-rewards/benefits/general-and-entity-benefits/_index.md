@@ -74,6 +74,8 @@ Wellness support that fits your lifestyle and budget. Our [global wellness platf
 
 **Questions?** Contact HealthKick support at [concierge@health-kick.com](mailto:concierge@health-kick.com)
 
+**Note:** If you haven't used your HealthKick account in over 6 months, you may need to reactivate it when you log back in. Contact the concierge team at [concierge@health-kick.com](mailto:concierge@health-kick.com) and they'll help you get access again.
+
 </details>
 
 ### Family Benefits
