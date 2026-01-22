@@ -142,7 +142,7 @@ If we don't have confidence in the MVC or what success looks like, we should con
 
 ### Validation phase 1: Validation backlog
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: `workflow::validation backlog`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Validation Backlog`
 
 #### Description
 
