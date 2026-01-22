@@ -5,7 +5,7 @@ toc_hide: true
 
 ## Ownership
 
-`cloud.gitlab.com` endpoint is owned by the [Runway Team](../../../../../infrastructure/team/runway/_index.md).
+`cloud.gitlab.com` endpoint is owned by the [Runway Team](/handbook/engineering/infrastructure-platforms/production-engineering/runway/).
 
 ## Context
 

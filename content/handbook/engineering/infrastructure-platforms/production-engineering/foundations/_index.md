@@ -5,4 +5,4 @@ description: "Build and evolve the networking infrastructure that powers GitLab 
 
 See [Networking & Incident Management](../networking-and-incident-management/) for topics related to cloud networking such as Cloudflare, rate limiting, and DNS.
 
-See [Runway](../../../infrastructure/team/runway/) for topics related to Fleet Management such as Kubernetes workloads, Chef, and ArgoCD.
+See [Runway](../runway/) for topics related to Fleet Management such as Kubernetes workloads, Chef, and ArgoCD.
