@@ -501,20 +501,20 @@ As of this update, GitLab has transitioned from using scoped workflow labels (`w
 
 | Former Workflow Label | Current Status |
 |----------------------|----------------|
-| `workflow::validation backlog` | `Validation Backlog` |
-| `workflow::problem validation` | `Problem Validation` |
-| `workflow::ready for design` | `Ready For Design` |
+| `workflow::validation backlog` | `Validation backlog` |
+| `workflow::problem validation` | `Problem validation` |
+| `workflow::ready for design` | `Ready for design` |
 | `workflow::design` | `Design` |
-| `workflow::solution validation` | `Solution Validation` |
-| `workflow::planning breakdown` | `Planning Breakdown` |
+| `workflow::solution validation` | `Solution validation` |
+| `workflow::planning breakdown` | `Planning breakdown` |
 | `workflow::scheduling` | `Scheduling` |
 | `workflow::refinement` | `Refinement` |
-| `workflow::ready for development` | `Ready For Development` |
-| `workflow::in dev` | `In Dev` |
-| `workflow::in review` | `In Review` |
+| `workflow::ready for development` | `Ready for development` |
+| `workflow::in dev` | `In dev` |
+| `workflow::in review` | `In review` |
 | `workflow::blocked` | `Blocked` |
 | `workflow::verification` | `Verification` |
-| `workflow::awaiting security release` | `Awaiting Security Release` |
+| `workflow::awaiting security release` | `Awaiting security release` |
 | `workflow::complete` | `Complete` |
 
 Teams should update their workflows to use these statuses instead of the corresponding workflow labels. Statuses provide a cleaner, more integrated way to track issue progress within GitLab's native issue management system.
