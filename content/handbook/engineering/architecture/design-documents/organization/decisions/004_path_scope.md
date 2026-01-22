@@ -16,7 +16,7 @@ will prefix Organization routes with an `o` such as:
 
 `https://gitlab.com/o/my-organization/my-group/my-project/-/issues/1234`
 
-We will maintain existing routes to ensure backward compatibility.
+All existing legacy routes will remain the same to ensure backward compatibility. For example, a route of `https://gitlab.com/my-group/my-project` will not be changed or redirected.
 
 The Default Organization will not be represented within the
 Organization path scope. This allows single Organization installations such as
