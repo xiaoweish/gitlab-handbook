@@ -187,7 +187,7 @@ This phase involves ideating potential solutions and exploring different approac
 
 THe DRI is responsible for reviewing the [Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/legal-risk-checklist/) (accessible to team members only) and determining whether any sections need to be completed. After the team converges on the proposed solution or identifies a small set of options to validate, the issue moves into the Solution Validation phase.
 
-To start the Design phase, apply the `workflow::design` label to an existing issue or, if needed, creates a new issue with this label.
+To start the Design phase, set the issue status to `Design`.
 
 #### Outcomes and Activities
 
