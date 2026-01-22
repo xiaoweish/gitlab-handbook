@@ -124,6 +124,10 @@ When there is an incident that results in unexpected customer impact, and requir
 
 Keep this issue updated as communication guidelines or workflows change so that it remains the single source of truth for Support-related information.
 
+#### SIRT Incident Response 
+
+When there is a SIRT Incident you can create a CMOC SIRT Incident Resonse playbook by clicking [here](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/new?issuable_template=CMOC%20SIRT%20Incident%20Response) to assist you with coordination of the tasks required during this type of incident, which differs from the standard incident workflow that the Support Response template caters to. 
+
 ### CMOC Performance Indicators
 
 Success as a CMOC is determined by the following performance indicators:
