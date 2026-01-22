@@ -8,7 +8,7 @@ aliases:
 
 ### High-level description of the process
 
-GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The PSIRT engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 30-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
+GitLab's HackerOne process manages vulnerability reports through a structured workflow where security researchers submit findings through HackerOne, which are then triaged by the HackerOne team before moving to GitLab's security team. The PSIRT engineer on rotation assigns, validates, and imports valid reports into GitLab issues, calculating CVSS scores to determine severity and bounty amounts. They follow specific protocols for different vulnerability types (exposed secrets, vulnerability chaining, DNS takeovers), maintain regular communication with reporters, and ensure proper remediation tracking. After fixes are deployed, reports are closed and may be publicly disclosed following a 90-day waiting period, with successful reporters potentially earning both bounties and Ultimate licenses.
 
 ## Key Stakeholders and Responsibilities
 
@@ -61,7 +61,7 @@ GitLab's HackerOne process manages vulnerability reports through a structured wo
 - Issue management and disclosure:
   - Communicate regularly with reporters (at least monthly)
   - Follow SLA exception process when needed
-  - Close and disclose issues after patches are released (30-day waiting period)
+  - Close and disclose issues after patches are released (90-day waiting period)
 - Additional benefits:
   - Researchers with 3+ valid reports are eligible for 1-year Ultimate licenses
   - HackerOne Triage Team members receive Ultimate licenses
@@ -146,7 +146,7 @@ following guidelines as necessary:
     - Fill in the `01 - Duplicate` common response. Include the link to the GitLab issue.
     - The team member may use their discretion if the reporter asks to be added as a contributor to the original H1 report;
         however, the default is to not add because the corresponding GitLab issue will
-        be made public 30 days after the patch is released. If it is decided to add the
+        be made public 90 days after the patch is released. If it is decided to add the
         duplicate reporter, ensure that the report does not have reporter sensitive information before allowing access.
         `05 - Duplicate Follow Up, No Adding Contributors/Future Public Release` common response
         can be used when denying the request to add as a contributor.
@@ -411,7 +411,7 @@ The HackerOne bot will automatically assign the correct due date based on severi
 
 When a patch is released and the award process complete, it is time to close the HackerOne issue.
 
-After 30 days, follow the [process for disclosing security issues](/handbook/security/engaging-with-security/#process-for-disclosing-security-issues).
+After 90 days, follow the [process for disclosing security issues](/handbook/security/engaging-with-security/#process-for-disclosing-security-issues).
 Once this has occurred, the HackerOne issue can also be publicly disclosed on
 a case-by-case basis, following the same process to remove sensitive information.
 We should not disclose, or request to disclose, a HackerOne issue while the GitLab issue

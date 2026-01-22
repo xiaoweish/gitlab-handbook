@@ -38,7 +38,7 @@ See the [dedicated page](/handbook/security/product-security/application-securit
 
 ### CVE IDs
 
-We use CVE IDs to uniquely identify and publicly define vulnerabilities in our products. Since we publicly disclose all security vulnerabilities 30 days after a patch is released, CVE IDs must be obtained for each vulnerability impacting self-managed to be fixed. The earlier obtained the better, and it should be requested either during or immediately after a fix is prepared.
+We use CVE IDs to uniquely identify and publicly define vulnerabilities in our products. Since we publicly disclose all security vulnerabilities 90 days after a patch is released, CVE IDs must be obtained for each vulnerability impacting self-managed to be fixed. The earlier obtained the better, and it should be requested either during or immediately after a fix is prepared.
 
 We currently request CVEs [through our CVE project](https://about.gitlab.com/security/cve/). Keep in mind that some of our security releases contain *security related* enhancements which may not have an associated [CWE](https://cwe.mitre.org/) or vulnerability. These particular issues are not required to obtain a CVE since there's no associated vulnerability.
 
@@ -50,11 +50,11 @@ On the day of the security release several things happen in order:
 - All security patches are pushed to the public repository.
 - The public is notified via the GitLab blog release post, security alerts email, and Twitter.
 
-The GitLab issue should then be closed and - after 30 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/#closing-out--disclosing-issues).
+The GitLab issue should then be closed and - after 90 days - sanitized and made public. If the report was received via HackerOne, follow the [HackerOne process](/handbook/security/product-security/psirt/runbooks/hackerone-process/#closing-out--disclosing-issues).
 
 ### Process for disclosing security issues
 
-At GitLab we value [being as transparent as possible](/handbook/values/#transparency), even [when it costs](/handbook/values/#transparency-is-most-valuable-if-you-continue-to-do-it-when-there-are-costs). Part of this is making confidential GitLab issues about security vulnerabilities public 30 days after a patch. The process is as follows:
+At GitLab we value [being as transparent as possible](/handbook/values/#transparency), even [when it costs](/handbook/values/#transparency-is-most-valuable-if-you-continue-to-do-it-when-there-are-costs). Part of this is making confidential GitLab issues about security vulnerabilities public 90 days after a patch. The process is as follows:
 
 1. Check for a `~keep confidential` tag. If one exists
    1. Decide whether this tag is still appropriate and in line with our [Transparency value](/handbook/values/#transparency)
@@ -70,7 +70,7 @@ At GitLab we value [being as transparent as possible](/handbook/values/#transpar
 1. Edit the Confidentiality of the issue and set it to Public
 1. Remove the `~publication-pending` label, if one exists.
 
-To facilitate this process the [GitLab Security Bot](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator) comments on confidential issues 30 days after issue closure when they are not labeled `~keep confidential`.
+To facilitate this process the [GitLab Security Bot](https://gitlab.com/gitlab-com/gl-security/engineering-and-research/automation-team/appsec-escalator) comments on confidential issues 90 days after issue closure when they are not labeled `~keep confidential`.
 
 ### Handling Disruptive Researcher Activity
 
