@@ -7,7 +7,7 @@ toc_hide: true
 
 ## Context
 
-The Unified Artifact Registry requires a robust infrastructure foundation to support enterprise-scale artifact management. This ADR documents the infrastructure components needed, the technology choices for each component, and the performance/scale requirements that will guide implementation and deployment decisions.
+The Unified Artifact Registry requires a robust infrastructure foundation to support enterprise-scale artifact management. This ADR documents infrastructure components, technology choices, and performance requirements.
 
 The registry must support:
 
@@ -73,11 +73,11 @@ The Unified Artifact Registry will use the following technology stack:
 - Existing expertise, operational runbooks, and backup/recovery procedures
 - Strong consistency guarantees for critical metadata
 
-**Database Decomposition**: Given the expected scale and data volume, the Unified Artifact Registry should use a separate logical database, following the pattern established for `main` and `ci` databases. This provides isolation for schema management, migrations, and performance tuning without impacting other GitLab services. See the [multiple databases documentation](https://docs.gitlab.com/ee/development/database/multiple_databases.html) for implementation patterns.
+**Database Decomposition**: Given the expected scale, ideally the Unified Artifact Registry should use a separate logical database for isolation purposes, following the pattern established for `main` and `ci` databases. See the [multiple databases documentation](https://docs.gitlab.com/ee/development/database/multiple_databases.html) for implementation patterns.
 
 ### 3. Blob Storage Backend: Object Storage
 
-**Purpose**: Content-addressable storage for artifact deduplication with support for top-level group deduplication and compatibility with GitLab's consolidated object storage.
+**Purpose**: Content-addressable storage for artifact deduplication, supporting top-level group scope and GitLab's consolidated object storage.
 
 **Use Cases**:
 
@@ -89,18 +89,18 @@ The Unified Artifact Registry will use the following technology stack:
 **Why Object Storage**:
 
 - Aligns with GitLab's [consolidated object storage](https://docs.gitlab.com/administration/object_storage/#configure-a-single-storage-connection-for-all-object-types-consolidated-form) strategy
-- Supports all [officially supported object storage providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.)
+- Supports all [supported providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.)
 - Proven at scale with existing GitLab registries and CI artifacts
 - Cost-effective for large-scale blob storage
 - Existing operational expertise and integration patterns
 
 **Deployment-Specific Choices**:
 
-- **GitLab.com (SaaS)**: Google Cloud Storage (GCS) is the chosen provider, leveraging existing infrastructure and operational expertise within GitLab.com
-- **Dedicated**: Amazon S3 is the chosen provider, aligning with established patterns in Dedicated deployments
-- **Self-Managed**: Organizations may choose from any of the [officially supported consolidated object storage providers](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) (AWS S3, Google Cloud Storage, Azure Blob Storage, MinIO, etc.) based on their infrastructure and operational preferences
+- **GitLab.com (SaaS)**: Google Cloud Storage (GCS), leveraging existing infrastructure and operational expertise
+- **Dedicated**: Amazon S3, aligning with established Dedicated deployment patterns
+- **Self-Managed**: Any [supported provider](https://docs.gitlab.com/administration/object_storage/#supported-object-storage-providers) based on organizational preferences
 
-**Bucket Isolation**: While the design is technically compatible with shared buckets (using path prefixes), the Unified Artifact Registry should use a dedicated bucket. This provides isolation for lifecycle policies, access controls, cost tracking, and operational management without impacting other GitLab storage.
+**Bucket Isolation**: Although the design supports shared buckets using path prefixes, the Unified Artifact Registry should use a dedicated bucket. This isolates lifecycle policies, access controls, cost tracking, and operational management from other GitLab storage.
 
 ### 4. Analytics Engine: ClickHouse (or similar)
 
@@ -122,7 +122,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Fast aggregations and filtering across millions of events
 - Supports complex analytical queries needed for cost attribution and insights
 
-**Alternative**: Other analytical databases (for example, Elasticsearch for event search, Prometheus for metrics) may be evaluated during implementation based on specific query patterns and performance requirements.
+**Alternative**: We may evaluate other analytical databases (for example, Elasticsearch for event search, Prometheus for metrics) during implementation based on query patterns and performance requirements.
 
 ### 5. Cache: Redis
 
@@ -219,7 +219,7 @@ As the registry evolves beyond MVP, **NATS** (specifically [NATS JetStream](/han
 
 ## Performance, Scale, and Operational Constraints
 
-The Unified Artifact Registry is designed for large enterprise organizations and GitLab.com scale. This ADR captures only the high-level constraints that should guide design and implementation; detailed capacity planning and sizing will be defined later.
+The Unified Artifact Registry targets large enterprise organizations and GitLab.com scale. This section captures high-level constraints; detailed capacity planning will follow.
 
 ### Expected Usage Characteristics
 
@@ -237,16 +237,16 @@ The Unified Artifact Registry is designed for large enterprise organizations and
 
 ### Capacity and Growth Considerations
 
-The Unified Artifact Registry will launch as a new service with no initial data - there is no migration from existing registries at launch. Growth will be organic as customers adopt the new offering. Migration tooling is planned for a later phase, enabling customers to move artifacts from existing registries to the unified registry over time.
+The Unified Artifact Registry launches as a new service with no initial data. Growth will be organic as customers adopt the offering. We plan migration tooling for a later phase, enabling customers to move artifacts from existing registries over time.
 
-As customers migrate, we expect a gradual shift of load and storage from existing registries (Container Registry, Package Registry) to the Unified Artifact Registry, rather than a duplication of capacity. This means the combined load across all registries should remain relatively stable, with the unified registry growing proportionally as the existing registries shrink.
+As customers migrate, load and storage will shift gradually from existing registries (Container Registry, Package Registry) to the Unified Artifact Registry. The combined load across all registries should remain stable, with the unified registry growing as existing registries shrink.
 
 Current GitLab.com registry metrics provide guidance for the scale the Unified Artifact Registry may eventually reach. For detailed metrics, see the [internal capacity planning note](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3024864366).
 
 - **Traffic (GitLab.com projection)**:
 
   - API traffic: thousands of requests per second steady-state, scaling to low tens of thousands during CI burst peaks.
-  - Background job throughput (GC, lifecycle, migrations, analytics): low hundreds of jobs per second steady, scaling to high hundreds during peak cleanup operations.
+  - Background job throughput (GC, lifecycle, migrations, analytics): tens to hundreds of jobs per second, with peaks during cleanup operations.
   - Storage throughput: hundreds of MB/s upload, several GB/s download.
 
 - **Data volume (GitLab.com projection)**:
@@ -260,7 +260,7 @@ Current GitLab.com registry metrics provide guidance for the scale the Unified A
 
   - Existing registries show that most artifact data is infrequently accessed after initial push/pull cycles, with the majority of storage eventually moving to cold/archive tiers (over 80% in cold storage classes). The Unified Artifact Registry should plan for similar tiered storage to optimize costs.
 
-Detailed infrastructure sizing, deployment topologies, and environment-specific SLAs are out of scope for this ADR and will be defined later.
+Detailed infrastructure sizing, deployment topologies, and environment-specific SLAs are out of scope for this ADR.
 
 ## References
 
