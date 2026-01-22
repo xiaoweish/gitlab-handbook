@@ -79,7 +79,7 @@ Validate whether to build this before investing in detailed design. Test rough i
 
 Test concepts as soon as you have a rough description or sketch. Coordinate with UX Research to run the appropriate method for your needs. Re-test after major pivots.
 
-- [Rapid Validations](/handbook.gitlab.com/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 ideas - 2 weeks turnaround time
+- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 ideas - 2 weeks turnaround time
 - Concept interviews for deep dives - 3-4 weeks
 - Desirability studies, e.g. Kano for assessing 3-5 ideas - 2-3 weeks
 
