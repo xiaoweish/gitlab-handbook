@@ -1,6 +1,6 @@
 ---
 title: "UX Quality Metrics Framework"
-description: "A framework defining what to measure and how to measure to assess the UX quality of concepts, designs and in-app expereinces."
+description: "A framework defining what to measure and how to measure to assess the UX quality of concepts, designs and in-app experiences."
 ---
 
 Last updated: 2026-01-22
