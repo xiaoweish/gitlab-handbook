@@ -29,7 +29,7 @@ How do we measure success? The specific goals for this program are:
 **100s -**
 
 TT100: Introduction to Technology
-> Covers working at GitLab as well as and our place in the technology industry.
+> Covers working at GitLab as well as our place in the technology industry.
 >
 > 3 credit hours
 
