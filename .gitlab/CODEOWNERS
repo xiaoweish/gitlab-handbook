@@ -240,11 +240,11 @@
 /content/handbook/enterprise-data/ @amiebright
 
 ^[entity]
-/content/handbook/entity/ @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @kiacobucci
+/content/handbook/entity/ @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @rallen3
 
 [Entity required approvals]
-/content/handbook/entity/iberia-srl-spain.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @kiacobucci
-/content/handbook/entity/israel-ltd.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @kiacobucci
+/content/handbook/entity/iberia-srl-spain.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @rallen3
+/content/handbook/entity/israel-ltd.md @hdevlin @sszepietowska @Rkole @lyndemeiers @sarahrogers @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup @rallen3
 
 ^[finance]
 /content/handbook/finance/ @james.shen
@@ -394,14 +394,14 @@
 /content/handbook/company/structure.md @rallen3 @dparsonage @glucchesi @carlierussell
 /content/handbook/hiring/ @rallen3 @jdallmar @jakefoster1 @jconnors3
 /content/handbook/leadership/underperformance.md @rallen3 @glucchesi
-/content/handbook/people-group/ @rallen3 @cgudgenov @kiacobucci
+/content/handbook/people-group/ @rallen3 @cgudgenov
 /content/handbook/people-group/employment-branding/ @jdallmar @cchiodo @krevans
 /content/handbook/people-group/engagement.md @drogozinski
 /content/handbook/people-group/employment-solutions.md @hdevlin @rallen3
-/content/handbook/people-group/general-onboarding/ @kiacobucci @rallen3
-/content/handbook/people-group/offboarding/ @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/general-onboarding/ @rallen3
+/content/handbook/people-group/offboarding/ @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/people-business-partners/_index.md @rallen3
-/content/handbook/people-group/people-compliance/ @kiacobucci @cgudgenov
+/content/handbook/people-group/people-compliance/ @cgudgenov @rallen3
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/ @drogozinski @aperez349 @mccormack514
 /content/handbook/people-group/promotions-transfers.md @amccrank @ariweir @stalat19
 /content/handbook/people-group/talent-assessment.md @smahlebjian @jallen16 @lcairns @mqgillespie
@@ -415,7 +415,7 @@
 content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
 /content/handbook/people-group/time-off-and-absence/time-off-types.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
 /content/handbook/people-group/learning-and-development/elevate-programs/elevate/ @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/general-onboarding/mr-buddies.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/general-onboarding/mr-buddies.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/learning-and-development/manager-development/ @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/competencies.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/growth-and-development/tax.md @smahlebjian @jallen16 @lcairns @mqgillespie
@@ -425,7 +425,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/learning-and-development/elevate-programs/ @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/survey-support.md @drogozinski @aperez349 @mccormack514
 /content/handbook/people-group/learning-and-development/career-development/igp-guide.md @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/offboarding/faq.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/offboarding/faq.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/learning-and-development/growth-and-development/processing-g-and-d.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/growth-and-development/ @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/quarterly-talent-review.md @mtavano4 @glucchesi @bmcdonald5 @d3miller @dweiskopf @aakpan
@@ -434,13 +434,13 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/givelab-volunteer-initiatives.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/manager-development/high-performing-teams.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/internship-for-learning.md @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/celebrations.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/celebrations.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/360-feedback.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/time-off-and-absence/leave-types.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
 /content/handbook/people-group/learning-and-development/elevate-programs/elevate-applied @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/office-hours.md @drogozinski @aperez349 @mccormack514
 /content/handbook/people-group/learning-and-development/ @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/visas.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/visas.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/time-off-and-absence/time-away-philosophy.md @amccrank @dparsonage @vanessacrisostomo @JacquelineG @Rkole @creveil
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/people-tableau.md @drogozinski @aperez349 @mccormack514
 /content/handbook/people-group/talent-development-program.md @smahlebjian @jallen16 @lcairns @mqgillespie
@@ -453,19 +453,19 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/general-onboarding/onboarding-buddies.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/employment-branding/people-communications.md @drogozinski @kimhaile
 /content/handbook/people-group/people-ops-tech-analytics/people-analytics/data-governance.md @drogozinski @aperez349 @mccormack514
-/content/handbook/people-group/general-onboarding/tanewki-tips.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/general-onboarding/tanewki-tips.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/learning-and-development/career-development/ @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/learning-initiatives/ @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/mentor/ @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/contracts-probation-periods.md @kiacobucci @johnniejones @shensiek @Mowry
+/content/handbook/people-group/contracts-probation-periods.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/incident-response.md @drogozinski @dmezza
 /content/handbook/people-group/organizational-change-management.md @rallen3 @drogozinski @mtavano4
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [People Group required approvals]
 /content/handbook/labor-and-employment-notices/ @rallen3 @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
-/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @kiacobucci @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
-/content/handbook/people-group/relocation.md @rallen3 @gitlab-com/content-sites @gitlab-com/egroup @kiacobucci
+/content/handbook/people-group/anti-harassment.md @rallen3 @emilyplotkin @cgudgenov @gitlab-com/content-sites @gitlab-com/egroup
+/content/handbook/people-group/relocation.md @rallen3 @gitlab-com/content-sites @gitlab-com/egroup
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [People Policies required approvals]
