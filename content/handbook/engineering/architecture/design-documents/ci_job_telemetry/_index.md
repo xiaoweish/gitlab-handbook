@@ -152,7 +152,7 @@ sequenceDiagram
 
 Runners submit telemetry through the existing GitLab API, with Workhorse proxying to the OTEL Ingester:
 
-```plaintext
+```http
 POST /api/v4/jobs/:id/telemetry
 Job-Token: <job_token>
 Authorization: Bearer <runner_token>
@@ -190,29 +190,32 @@ The payload follows the [OTLP specification](https://opentelemetry.io/docs/specs
 is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
-- **Parent span**: The job's trace context (enabling span hierarchy)
+- **Parent span ID**: The job ID encoded as 16-character hex (enabling job correlation)
+- **Trace ID**: Required by OTLP but not currently stored; Runner generates a random value per job
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
-- **Attributes**: Resource metadata (`ci.function.resource.type`, `ci.function.resource.key`, `ci.function.resource.operation`, `ci.function.resource.hit`)
+- **Attributes**: Resource metadata (`ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`)
   and function-specific attributes
 
-Example OTLP span for a cache restore operation (JSON representation):
+Example OTLP span for a cache restore operation in job `12345` (JSON representation):
 
 ```json
 {
   "name": "restore_cache",
   "traceId": "5B8EFFF798038103D269B633813FC60C",
   "spanId": "EEE19B7EC3C1B174",
-  "parentSpanId": "ABC19B7EC3C1B000",
+  "parentSpanId": "0000000000003039",
   "startTimeUnixNano": "1736690408900000000",
   "endTimeUnixNano": "1736690412100000000",
   "attributes": [
-    { "key": "ci.function.resource.type", "value": { "stringValue": "cache" } },
-    { "key": "ci.function.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
-    { "key": "ci.function.resource.operation", "value": { "stringValue": "restore" } },
-    { "key": "ci.function.resource.hit", "value": { "stringValue": "true" } }
+    { "key": "ci.resource.type", "value": { "stringValue": "cache" } },
+    { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
+    { "key": "ci.resource.operation", "value": { "stringValue": "restore" } },
+    { "key": "ci.resource.hit", "value": { "boolValue": true } }
   ]
 }
 ```
+
+Note: `parentSpanId` is the job ID encoded as a 16-character hex string (`12345` → `0000000000003039`).
 
 Example spans for a complete job (simplified, showing key attributes):
 
@@ -280,6 +283,8 @@ CREATE TABLE ci_finished_builds_telemetry
 (
     build_id UInt64 DEFAULT 0,
     project_id UInt64 DEFAULT 0,
+    runner_id UInt64 DEFAULT 0,
+    runner_manager_system_xid String DEFAULT '',
     traversal_path String DEFAULT multiIf(
       coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
       '0/'
@@ -305,6 +310,7 @@ TTL created_at + INTERVAL 180 DAY;
 
 Notes:
 
+- `runner_id` and `runner_manager_system_xid` enable runner-level performance analysis without joining to `ci_finished_builds`.
 - `traversal_path` enables org/group/project level reporting using
   [Siphon-like hierarchy de-normalization](https://docs.gitlab.com/development/database/clickhouse/clickhouse_table_design_with_siphon/#create-a-hierarchy-lookup-optimized-table).
   The value is computed at insert time from a dictionary lookup.
@@ -329,7 +335,7 @@ components, reusing existing infrastructure from GitLab Observability:
    - `span_name` ← OTLP span name
    - `start_time`, `finish_time` ← OTLP span timestamps
    - `duration_ms` ← computed from timestamps
-   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.function.resource.*` span attributes
+   - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.resource.*` span attributes
    - `metadata` ← all span attributes serialized as JSON string
    - `project_id` ← extracted from job context in the OTLP resource attributes
 
@@ -344,6 +350,134 @@ components, reusing existing infrastructure from GitLab Observability:
 - NATS provides backpressure handling for high-volume telemetry
 - Decoupled ingestion and persistence enables independent scaling
 - Reuses battle-tested components from GitLab Observability
+
+#### Data transformation example
+
+This example shows how a job with multiple CI Functions is transformed as it flows through the pipeline.
+One OTLP payload with multiple spans results in multiple ClickHouse rows.
+
+**Span ID encoding**: The Runner derives the job's root span ID from the job ID by encoding it as a
+zero-padded 16-character hex string: `fmt.Sprintf("%016x", jobID)`. For job ID `12345`, this produces
+`0000000000003039`. All CI Function spans use this as their `parentSpanId`, making the parent-child
+relationship explicit and enabling easy correlation without additional lookups.
+
+**1. Runner submits OTLP payload with multiple spans:**
+
+```json
+{
+  "resourceSpans": [{
+    "resource": {
+      "attributes": [
+        { "key": "ci.job.id", "value": { "intValue": "12345" } },
+        { "key": "ci.project.id", "value": { "intValue": "67890" } },
+        { "key": "ci.runner.id", "value": { "intValue": "1001" } },
+        { "key": "ci.runner_manager.system_xid", "value": { "stringValue": "r_vMRp4ZzJkLy2" } }
+      ]
+    },
+    "scopeSpans": [{
+      "spans": [
+        {
+          "name": "restore_cache",
+          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "spanId": "EEE19B7EC3C1B174",
+          "parentSpanId": "0000000000003039",
+          "startTimeUnixNano": "1736690408900000000",
+          "endTimeUnixNano": "1736690412100000000",
+          "attributes": [
+            { "key": "ci.resource.type", "value": { "stringValue": "cache" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "restore" } },
+            { "key": "ci.resource.hit", "value": { "boolValue": true } }
+          ]
+        },
+        {
+          "name": "step_script",
+          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "spanId": "FFF19B7EC3C1B175",
+          "parentSpanId": "0000000000003039",
+          "startTimeUnixNano": "1736690412100000000",
+          "endTimeUnixNano": "1736690532100000000",
+          "attributes": []
+        },
+        {
+          "name": "upload_artifacts",
+          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "spanId": "AAA19B7EC3C1B176",
+          "parentSpanId": "0000000000003039",
+          "startTimeUnixNano": "1736690532100000000",
+          "endTimeUnixNano": "1736690535600000000",
+          "attributes": [
+            { "key": "ci.resource.type", "value": { "stringValue": "artifact" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "junit-report" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "upload" } }
+          ]
+        },
+        {
+          "name": "upload_artifacts",
+          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "spanId": "BBB19B7EC3C1B177",
+          "parentSpanId": "0000000000003039",
+          "startTimeUnixNano": "1736690535600000000",
+          "endTimeUnixNano": "1736690538200000000",
+          "attributes": [
+            { "key": "ci.resource.type", "value": { "stringValue": "artifact" } },
+            { "key": "ci.resource.key", "value": { "stringValue": "coverage-html" } },
+            { "key": "ci.resource.operation", "value": { "stringValue": "upload" } }
+          ]
+        }
+      ]
+    }]
+  }]
+}
+```
+
+**2. Enricher extracts and denormalizes into multiple records:**
+
+The enricher parses the OTLP structure and produces one record per span:
+
+| `build_id` | `span_name` | `duration_ms` | `resource_type` | `resource_key` | `resource_operation` | `resource_hit` |
+|------------|-------------|---------------|-----------------|----------------|----------------------|----------------|
+| 12345 | `restore_cache` | 3200 | `cache` | `ruby-gems-a1b2c3d4` | `restore` | `true` |
+| 12345 | `step_script` | 120000 | | | | |
+| 12345 | `upload_artifacts` | 3500 | `artifact` | `junit-report` | `upload` | |
+| 12345 | `upload_artifacts` | 2600 | `artifact` | `coverage-html` | `upload` | |
+
+Field mapping:
+
+- `build_id` ← `span.parentSpanId` decoded from hex to integer (`0000000000003039` → `12345`), validated against `resource.attributes["ci.job.id"]`
+- `project_id` ← `resource.attributes["ci.project.id"]`
+- `runner_id` ← `resource.attributes["ci.runner.id"]`
+- `runner_manager_system_xid` ← `resource.attributes["ci.runner_manager.system_xid"]`
+- `span_name` ← `span.name`
+- `start_time`, `finish_time` ← `span.startTimeUnixNano`, `span.endTimeUnixNano` (converted)
+- `duration_ms` ← computed from timestamps
+- `resource_*` ← extracted from `ci.resource.*` span attributes
+- `metadata` ← remaining span attributes serialized as JSON
+
+**3. ClickHouse Exporter inserts multiple rows:**
+
+```sql
+INSERT INTO ci_finished_builds_telemetry
+  (build_id, project_id, runner_id, runner_manager_system_xid, span_name,
+   start_time, finish_time, duration_ms,
+   resource_type, resource_key, resource_operation, resource_hit, metadata)
+VALUES
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'restore_cache',
+   '2025-01-12 14:30:08.900', '2025-01-12 14:30:12.100', 3200,
+   'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true', '{}'),
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'step_script',
+   '2025-01-12 14:30:12.100', '2025-01-12 14:32:12.100', 120000,
+   '', '', '', '', '{}'),
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'upload_artifacts',
+   '2025-01-12 14:32:12.100', '2025-01-12 14:32:15.600', 3500,
+   'artifact', 'junit-report', 'upload', '', '{}'),
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'upload_artifacts',
+   '2025-01-12 14:32:15.600', '2025-01-12 14:32:18.200', 2600,
+   'artifact', 'coverage-html', 'upload', '', '{}');
+```
+
+The `traversal_path` column is computed automatically by ClickHouse using the `DEFAULT` expression
+that looks up the project's namespace hierarchy from `project_traversal_paths_dict`.
 
 ### GitLab Runner changes
 
