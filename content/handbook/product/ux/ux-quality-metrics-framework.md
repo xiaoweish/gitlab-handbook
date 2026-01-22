@@ -108,7 +108,7 @@ Validate how to build this before investing in development. Test with higher-fid
 
 Test designs once you have a clickable prototype. Coordinate with UX Research to run the appropriate method for your needs. Re-test after significant design changes. Plan 1-2 rounds of iteration based on findings.
 
-- [Rapid Validations](/handbook.gitlab.com/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 designs - 2 weeks turnaround time
+- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) for quick turn around on 1-2 designs - 2 weeks turnaround time
 - Moderated usability testing for deeper dives - 3-4 weeks
 - [Unmoderated usability testing](/handbook.gitlab.com/handbook/product/ux/ux-research/unmoderated-testing/) for self-explanatory designs - 1-2 weeks (can self-serve with tools)
 - [Heuristic evaluation](/handbook.gitlab.com/handbook/product/ux/heuristics/) / [UX Scorecards](/handbook.gitlab.com/handbook/product/ux/ux-scorecards/) for speed and when lack of access to users - varies (can be done by PD/Research)
