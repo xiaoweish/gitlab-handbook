@@ -46,7 +46,7 @@ Just because something is available for free on the internet (including on Googl
 
 ## Creative assets 
 
-Creative assets must be sourced following the Brand team's [step-by-step process](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets), starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
+Creative assets must be sourced following the Brand team's [Sourcing creative assets](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) guidelines, starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
 
 ## AI-generated images
 
