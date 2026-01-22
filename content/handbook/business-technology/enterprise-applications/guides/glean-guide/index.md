@@ -1,6 +1,6 @@
 ---
 title: "Glean End User Guide"
-description: "Glean End User Guide"
+description: ""
 ---
 
 ## Glean End User Guide
@@ -60,6 +60,11 @@ At a high level, Glean:
 - From the Glean web app, install the Chrome extension for quick access and in-page sidebar search.
 - We would also recommend accepting the option to replace the "new tab" experience.
 - However, this is optional and can be rolled back if you decide in future that you don't like it!
+
+**Mobile app:**
+
+- Download the [Glean app](https://www.glean.com/download-glean) from the iOS App Store or Google Play Store.
+- Sign in with Okta to search GitLab information on-the-go.
 
 ### When to use Search vs Assistant
 
