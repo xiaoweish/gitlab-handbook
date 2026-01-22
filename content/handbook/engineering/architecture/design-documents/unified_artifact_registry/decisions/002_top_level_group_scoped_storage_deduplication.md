@@ -33,17 +33,37 @@ The Package registry has no deduplication.
 
 We evaluated three boundaries: instance-wide, top-level group, and repository.
 
-Data from GitLab.com's container and Maven registries shows minimal cross-tenant sharing ([analysis thread](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3018908796)):
+**Container Registry** ([analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023542021)):
 
-| Boundary | Container storage overhead | Maven duplicated storage rate |
-| -------- | ------------------ | ---------------- |
-| Instance-wide | baseline | ~4% |
-| Top-level group | +4% | ~4% |
-| Repository | +30%+ (container) | ~2% |
+| Deduplication scope | Total storage | Overhead vs instance-wide |
+| ------------------- | ------------- | ------------------------- |
+| Instance-wide | 13 PB | baseline |
+| Top-level group | 13.5 PB | +4% (+530 TB) |
+| Repository | ~17 PB | +36% (~4 PB) |
 
-Percentages are storage-based; container values are overhead vs instance-wide deduplication.
+At least ~95% of blobs appear in exactly one top-level group. Only ~5% span multiple groups. Top-level group deduplication adds only 4% storage overhead compared to instance-wide, while repository-level loses significant benefit (+36%).
 
-Top-level group scope captures most deduplication benefit while avoiding instance-wide complexity.
+**Maven Package Registry** ([analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023014429)):
+
+| Deduplication scope | Storage savings (deduplication benefit) |
+| ------------------- | --------------------------------------- |
+| Instance-wide | 3.68% |
+| Top-level group | 3.62% |
+| Repository | 2.11% |
+
+Top-level group deduplication captures nearly the same benefit as instance-wide (3.62% vs 3.68%). The difference is only 0.06 percentage points. Repository-level loses almost half the benefit (2.11% vs 3.68%).
+
+**Maven Virtual Registry** ([analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3027109326)):
+
+| Metric | Value |
+| ------ | ----- |
+| Cache entries analyzed | 161,832 |
+| Cache storage | ~44 GB |
+| Duplicated with Package Registry (same group) | ~8-9% |
+
+~92% of Virtual Registry cache entries are external dependencies not found in the same group's Package Registry. This confirms Virtual Registries primarily cache upstream content rather than content already stored locally. The Maven Virtual Registry is in beta with limited adoption, so these figures have lower confidence.
+
+**Conclusion**: Top-level group scope captures nearly all deduplication benefit (96%+ for containers, 98%+ for Maven) while avoiding cross-group complexity. The small additional storage overhead is an acceptable tradeoff for simpler operations, clearer cost attribution, and security isolation.
 
 ## Decision
 
@@ -108,7 +128,7 @@ Deduplicate only within a single repository.
 
 **Cons:**
 
-- **30%+ storage increase** over top-level group scope
+- **~36% storage increase** over top-level group scope
 - **Unfair customer billing**: Customers charged multiple times for identical content across repositories
 
 **Why rejected:**
@@ -126,7 +146,9 @@ Deduplicate only within a single repository.
 
 ## References
 
-- [Deduplication Analysis (Container + Maven)](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3018908796)
+- [Container Registry Deduplication Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023542021)
+- [Maven Package Registry Deduplication Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023014429)
+- [Maven Virtual Registry Cache Analysis](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3027109326)
 - [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md)
 - [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md)
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
