@@ -201,7 +201,7 @@ To start the Design phase, set the issue status to `Design`.
 
 ### Validation phase 4: Solution Validation
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: <code>workflow::solution validation</code>
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Solution Validation`
 
 #### Description
 
