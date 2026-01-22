@@ -494,3 +494,27 @@ For the exit criteria of **AI features**, in addition to the above, see the [UX 
 
 All merge requests to this page require informing Product and Engineering Leadership (see page "maintainers" or codeowners).
 To make updates such as grammatical fixes and typos, you can have any approver review and merge.
+
+## Migration from Workflow Labels to Statuses
+
+As of this update, GitLab has transitioned from using scoped workflow labels (`workflow::*`) to using issue statuses for tracking progress through the Product Development Flow. The following mapping shows the equivalent status for each former workflow label:
+
+| Former Workflow Label | Current Status |
+|----------------------|----------------|
+| `workflow::validation backlog` | `Validation Backlog` |
+| `workflow::problem validation` | `Problem Validation` |
+| `workflow::ready for design` | `Ready For Design` |
+| `workflow::design` | `Design` |
+| `workflow::solution validation` | `Solution Validation` |
+| `workflow::planning breakdown` | `Planning Breakdown` |
+| `workflow::scheduling` | `Scheduling` |
+| `workflow::refinement` | `Refinement` |
+| `workflow::ready for development` | `Ready For Development` |
+| `workflow::in dev` | `In Dev` |
+| `workflow::in review` | `In Review` |
+| `workflow::blocked` | `Blocked` |
+| `workflow::verification` | `Verification` |
+| `workflow::awaiting security release` | `Awaiting Security Release` |
+| `workflow::complete` | `Complete` |
+
+Teams should update their workflows to use these statuses instead of the corresponding workflow labels. Statuses provide a cleaner, more integrated way to track issue progress within GitLab's native issue management system.
