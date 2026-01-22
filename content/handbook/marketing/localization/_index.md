@@ -23,7 +23,6 @@ Our ability to support regional teams with localized product documentation, mark
 - [Lauren Barker](https://gitlab.com/laurenbarker), Staff Fullstack Engineer
 - [Noriko Akiyama](https://gitlab.com/nakiyama-ext), Localization Specialist, Japanese*
 - [Emi Kimura](https://gitlab.com/emikimura-ext), English-Japanese Linguist*
-- [Mika Pehkonen](https://gitlab.com/mpehkonen), Senior Technical Program Manager
 
 *temporary service provider
 

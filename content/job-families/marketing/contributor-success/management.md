@@ -128,10 +128,10 @@ The Director, Contributor Success role extends the [Senior Manager, Contributor 
 
 ### Performance Indicators
 
-- [MRARR](/handbook/engineering/infrastructure/performance-indicators/#mrarr)
-- [Open Community MR Age (OCMA)](/handbook/engineering/infrastructure/performance-indicators/#open-community-mr-age-ocma)
-- [Community MR Coaches per Month](/handbook/engineering/infrastructure/performance-indicators/#community-mr-coaches-per-month)
-- [Unique Wider Community Contributors per Month](/handbook/engineering/infrastructure/performance-indicators/#unique-wider-community-contributors-per-month)
+- [MRARR](/handbook/marketing/developer-relations/performance-indicators/#mrarr)
+- [Open Community MR Age (OCMA)](/handbook/marketing/developer-relations/performance-indicators/#open-community-mr-age-ocma)
+- [Community MR Coaches per Month](/handbook/marketing/developer-relations/performance-indicators/#community-mr-coaches-per-month)
+- [Unique Wider Community Contributors per Month](/handbook/marketing/developer-relations/performance-indicators/#unique-wider-community-contributors-per-month)
 
 ## Hiring Process
 

@@ -63,6 +63,10 @@ The AI department engineering structure is different from the Product structure.
 
 [ClickHouse usage by Analytics:Platform Insights group](/handbook/engineering/data-engineering/analytics/platform-insights/#clickhouse-datastore)
 
+## Operating Principles
+
+[Operating Principles for the AI Engineering Groups](/handbook/engineering/ai/operating-principles)
+
 ## AI Experimentation
 
 We strongly encourage team members to experiment and develop AI-related projects as part of their exploration and learning journey. These experimental initiatives help accelerate our work and allow AI teams to embrace emerging challenges and opportunities.

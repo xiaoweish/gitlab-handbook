@@ -67,11 +67,12 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 - [Capacity management](/handbook/product/ux/product-designer/capacity-management/) - Prioritizing work and managing capacity
 - [Merge request reviews](/handbook/product/ux/product-designer/mr-reviews/) - Guidelines for UX reviews
 - [Figma and design tools](/handbook/product/ux/product-designer/figma/) - Design tools and best practices
+- [Product Design pairs](/handbook/product/ux/product-design/design-pair-rotation/)
 
 ### For Product Design Managers
 
 - [Product Design Manager workflows](/handbook/product/ux/product-design/product-design-manager/) - Manager-specific processes and responsibilities
-- [Product Design Manager pairs](/handbook/product/ux/how-we-work/product-design-manager-pairs/) - Manager collaboration model
+- [Product Design Manager pairs](/handbook/product/ux/product-design/product-design-manager-pairs/) - Manager collaboration model
 
 ### Specializations
 
@@ -87,7 +88,6 @@ Our [design principles](https://design.gitlab.com/get-started/principles/) are o
 ### Tools and resources
 
 - [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/)
-- [Category Maturity Scorecard](/handbook/product/ux/category-maturity/category-maturity-scorecards/)
 - [Competitor Evaluation](https://gitlab.com/gitlab-org/competitor-evaluations) (*GitLab team member access only*)
 - [Heuristics](/handbook/product/ux/heuristics/)
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)

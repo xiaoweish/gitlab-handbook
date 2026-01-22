@@ -69,6 +69,49 @@ Annual electronic vouchers up to €250 for ecological products and services.
 Review eligible products on the [National Labor Council website](https://cnt-nar.be/sites/default/files/documents/nl/cao-098-quinquies-%2823-05-2017%29.pdf)
 </details>
 
+### Meal Vouchers
+
+Effective 2026-03-01, all Belgium-based team members are entitled to meal vouchers. This tax-advantaged benefit helps cover daily meal expenses and can be used at restaurants, food stores, and food delivery services throughout Belgium.
+
+<details markdown="1">
+<summary>Eligibility Requirements</summary> 
+
+- All GitLab Belgium Team Members
+- Prorated based on actual worked days (excludes weekends, public holidays, vacation days, sick leave and unpaid leave)
+- Team members receive meal vouchers based on their worked days during the previous month for the current month. E.g., if you worked 19 days in February, 19 meal vouchers (nominal value: €8) will be loaded to your meal card in March
+- Part-time team members receive vouchers proportional to their working schedule
+
+</details>
+
+<details markdown="1">
+<summary>Coverage & Key Features</summary>
+
+- Daily Value: €8.00 per worked day
+- Employer Contribution: €6.91 (tax-free)
+- Team Member Contribution: €1.09 (deducted from net salary)
+- Provider: Pluxee
+- Format: Electronic Meal Card
+- Validity: Meal vouchers are valid for 12 months from the date of issuance
+
+</details>
+
+<details markdown="1">
+<summary>Resources</summary>
+
+- [Meal Voucher Benefit Overview](https://drive.google.com/file/d/1y3IPMfTPlkoxNF12O3_56h2rpOETLhnr/view?usp=sharing)
+- [Pluxee Portal](https://www.pluxee.be)
+
+</details>
+
+<details markdown="1">
+<summary>Contact Details</summary>
+
+- For questions about meal vouchers, please contact:
+- [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382): For general questions and support
+- Pluxee: 02 679 56 56
+
+</details>
+
 ---
 
 ## Work & Life Support

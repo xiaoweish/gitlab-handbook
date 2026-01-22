@@ -1,20 +1,23 @@
 ---
 title: "Product Design Manager Workflows"
-description: "We support the business of GitLab by becoming experts in our stage group, educating ourselves about the entire product, and staying engaged with user and business goals. This page contains workflows specifix to Product Design Managers"
+description: "Strategic workflows for Product Design Managers who lead designers as strategic partners positioned upstream in the product development process."
 ---
 
-## Requesting a borrow
+Product Design Managers lead designers who work as strategic partners within [Product Design](/handbook/product/ux/product-design/), part of [Upstream Studios](/handbook/upstream-studios/). This page outlines strategic workflows for enabling designers to think and operate upstream, driving product direction through design excellence and platform-wide thinking.
 
-A [borrow](/handbook/product/product-processes/#borrow) is used when a team member is shifted from one team to another temporarily or assisting other teams part-time for an agreed-upon period of time.
+For operational tasks like team member updates, and administrative processes, see [Product Design Operations](/handbook/product/ux/product-design/operations/).
 
-There are two Borrow request options. Choose the one that makes the most sense for your situation.
+## Enabling strategic partnership
 
-- If multiple members (within or including outside of UX) are part of the borrow request, use the [Borrow issue template](https://gitlab.com/gitlab-com/Product/-/blob/main/.gitlab/issue_templates/Borrow-Request.md).
-- If a borrow is limited to a single member of UX (such as a Product Designer) and no other stable counterparts, use the [Borrow Lite issue template](https://gitlab.com/gitlab-com/Product/-/blob/main/.gitlab/issue_templates/Borrow-Request-Lite.md).
+As emphasized in [Upstream Studios' vision](/handbook/upstream-studios/vision-strategy/), strategic partners are upstream, where things begin, where direction gets set. Product Design Managers enable this positioning through how they structure work, coach designers, and collaborate with cross-functional partners.
 
-Before a borrow takes place, make sure to have it approved by the appropriate director (Product Design, UX Research, or Technical Writing).
+**Key practices:**
 
-Utilizing these issues will help us understand the frequency and duration of borrows throughout the year. Tracking occurs by appending the `UX Borrow` label to each issue request.
+- **Create space for vision work**: Ensure designers have time for exploration, experimentation, and strategic thinking, not just execution
+- **Support design judgment authority**: Back designers when they need to say "no" or "not like this" before engineering starts
+- **Facilitate early involvement**: Work with PM leadership to ensure designers are in Interlock planning from the start
+- **Build designer connections**: Strengthen designer-to-designer relationships through [Design Studios](/handbook/product/ux/product-design/design-studios/), cross-stage collaboration, and peer feedback
+- **Advocate for quality with data**: Help designers define success criteria and hold the line on quality
 
 ## Team Skills Matrix
 
@@ -34,57 +37,31 @@ The primary goal of the skills analysis is to inform individual team member's gr
 1. To follow up on the results, the team members and their manager can identify opportunities to fill gaps where team members said they want to improve.
 1. Repeat in Q1 on a yearly cadence.
 
-## Team Member Updates
+## Career development conversations
 
-Whenever you need to update the area of the product a team member is supporting, such as on the [Product Categories page](/handbook/product/categories), you'll generally need to update or review the following pages and projects. For all updates you'll want to confirm that the name matches the name used on the team page.
+Regular 1:1s focused on growth and development are essential for supporting designers' career progression.
 
-### Section-level updates
+**Use these resources:**
 
-For section-level updates you'll want to do the following:
+- [Performance factor worksheets](/handbook/product/ux/product-design/operations/#talent-assessment) - Facilitate talent assessment and growth conversations
+- [Growth and Development Benefit](/handbook/people-group/learning-and-development/growth-and-development/) - Support team member development
+- [Product Design job families](/job-families/product/product-designer/) - Understand career progression paths
 
-1. Go to the [www-gitlab-com project > Repository > Files](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master)
-1. Select the `data` directory
-1. Scroll down and click on the `sections.yml` file
-1. Select the editor type of your choice
-1. Locate the person you need to update, make the change, commit/create an MR, and follow the MR process from there
+## Working with Product Design leadership
 
-### Group-level updates
+Product Design Managers report to either a Senior Product Design Manager or Director of Product Design.
 
-For group-level updates you'll want to do the following:
+Collaborate with your manager and leadership team on:
 
-1. Go to the [www-gitlab-com project > Repository > Files](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master)
-1. Select the `data` directory
-1. Scroll down and click on the `stages.yml` file
-1. Select the editor type of your choice
-1. Locate the person you need to update, make the change, commit/create an MR, and follow the MR process from there
+- Strategic UX opportunities and platform-wide initiatives
+- Resource allocation and capacity planning
+- Design quality and consistency across the organization
+- Process improvements that enable strategic work
+- Team member career development and growth
 
-### Update Team Member (Such as to remove/add from UX MR Reviewer Roulette)
+## Resources
 
-Go to the [www-gitlab-com project > Repository > Files](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master) - [Documentation](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/person#team-member-data-schema)
-
-1. Navigate to the `data/team_members/person/product` directory
-1. Locate the correct alphabet letter folder according to the team members first initial in their first name
-1. Click on their .yml file
-1. Select the editor type of your choice
-1. **To remove from** the UX MR Reviewer Roulette bot:
-    1. Delete the `gitlab: reviewer UX` line under the `projects:` section
-    1. Commit/create an MR, and follow the MR process from there
-1. **To add to** the UX MR Reviewer Roulette bot:
-    1. Revert the original MR where the team member was removed or
-    1. Find their .yml file again following the above steps
-    1. Add back the `gitlab: reviewer UX` line under the `projects:` section
-    1. Commit/create an MR, and follow the MR process from there
-
-### Triage reports
-
-In the [triage-ops project](https://gitlab.com/gitlab-org/quality/triage-ops), open an MR to add or remove team members from receiving triage reports. The file to edit is [group_definition.yml](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/383402bff66bcdb45e842f7f8dfb1b77a500c650/group-definition.yml).
-
-### Retrospectives
-
-In the [GitLab team retrospective group](https://gitlab.com/gl-retrospectives), find the team members section and group, and add and remove team members there. This step is required so that confidential issues can be seen by team members.
-
-Also, open an MR to add or remove team members in the [team.yml](https://gitlab.com/gitlab-org/async-retrospectives/-/blob/master/teams.yml) file in [async-retrospectives](https://gitlab.com/gitlab-org/async-retrospectives).
-
-### Growth & Development
-
-When working with your team members on any Growth & Development requests, please refer to the [Growth and Development Benefit guidelines](/handbook/people-group/learning-and-development/growth-and-development/).
+- [Product Design landing page](/handbook/product/ux/product-design/) - Overview and strategic positioning
+- [Product Design operations](/handbook/product/ux/product-design/operations/) - Administrative tasks and procedures
+- [Hiring Product Designers](/handbook/product/ux/product-design/hiring-product-designers/) - Hiring process and guidelines
+- [Job family: Product Design Management](/job-families/product/product-design-management/) - Role requirements and responsibilities

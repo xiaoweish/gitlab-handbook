@@ -71,14 +71,14 @@
 /content/handbook/company/culture/gitlab-101.md @bill_staples
 /content/handbook/company/culture/inclusion/ @rallen3
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-black/ @erran @madou
-/content/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
+/content/handbook/company/culture/inclusion/tmrg-tmag/erg-gitlab-diversability.md @jgladen @leeeee-gtlb @manav-gl
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmag-gitlab-generational-understanding.md @rallen3  @mdrussell @terrichu
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-gente.md @pmejia @romerg
 /content/handbook/company/culture/inclusion/tmrg-tmag/tmrg-global-voices.md @eliran.mesika @marin @maw
 
 ^[customer-success]
 /content/handbook/customer-success/ @spatching @kgeorgeson
-/content/handbook/customer-success/csm/segment/cse/ @afrusciano @esivak @ofalk
+/content/handbook/customer-success/csm/segment/cse/ @afrusciano @esivak
 /content/handbook/customer-success/csm/segment/cse/content/ @afrusciano @rpeterson5 @ryaknight
 /content/handbook/customer-success/professional-services-engineering/ @bryan-may  @isteward
 /content/handbook/customer-success/professional-services-engineering/education-services/ @seanjsandoval @dplumbley-gitlab @IanErnst
@@ -103,9 +103,10 @@
 /content/handbook/engineering/architecture/abstractions/ @stanhu @andrewn @ayufan @shekharpatnaik @grzesiek @gitlab-com/content-sites @gitlab-com/egroup
 
 ^[Eng-Development-department]
-/content/handbook/engineering/devops/ @m_gill
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
+/content/handbook/engineering/devops/ @m_gill
+/content/handbook/engineering/devops/create/import/ @thiagocsf @rodrigo.tomonari
 /content/handbook/engineering/data-engineering/ @nitinsinghal74 @dennis @alexives @jeromezng
 /content/handbook/engineering/data-engineering/analytics/analytics-instrumentation/ @dennis @abilgi
 /content/handbook/engineering/data-engineering/analytics/platform-insights.md @dennis @nicholasklick
@@ -151,7 +152,7 @@
 /content/handbook/engineering/development/sec/secure/dynamic-analysis/ @mikeeddington @maw
 /content/handbook/engineering/development/sec/secure/composition-analysis/ @gonzoyumo @maw
 /content/handbook/engineering/development/sec/secure/vulnerability-research/ @idawson @dabeles
-/content/handbook/engineering/development/sec/secure/static-analysis/ @thiagocsf @adamcohen @julianthome
+/content/handbook/engineering/development/sec/secure/static-analysis/ @adamcohen @julianthome
 /content/handbook/engineering/development/sec/security-risk-management/ @dagron1 @rvider
 /content/handbook/engineering/development/sec/security-risk-management/security-infrastructure/ @ryaanwells
 /content/handbook/engineering/development/sec/security-risk-management/security-insights/ @svedova
@@ -227,7 +228,7 @@
 /content/handbook/engineering/readmes/marin-jankovski.md @marin
 /content/handbook/engineering/readmes/matt-nohr.md @mnohr
 /content/handbook/engineering/readmes/max-woolf.md @mwoolf
-/content/handbook/engineering/readmes/mike-dunninger.md @mdunninger
+/content/handbook/engineering/readmes/mike-dunninger.md @leeeee-gtlb
 /content/handbook/engineering/readmes/mike-lockhart.md @mlockhart
 /content/handbook/engineering/readmes/mlunoe.md @mlunoe
 /content/handbook/engineering/readmes/nick-veenhof.md @nick_vh
@@ -346,7 +347,7 @@
 /content/handbook/marketing/sales-development/ @jlarramendy @manav-gl
 /content/handbook/marketing/sales-plays-cicd/ @manav-gl
 /content/handbook/marketing/smb-marketing.md @ikryzeviciene @meilynda @waarias @ozerdo
-/content/handbook/marketing/strategy-performance/ @vhempel @manav-gl
+/content/handbook/marketing/strategy-performance/ @manav-gl @christinelee
 /content/handbook/marketing/strategy-performance/allocadia/ @rcallam @emathis
 /content/handbook/marketing/strategy-performance/google-analytics-4.md @dennischarukulvanich
 /content/handbook/marketing/strategy-performance/google-tag-manager.md @dennischarukulvanich
@@ -508,6 +509,9 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ^[Product READMEs]
 /content/handbook/product/readmes/cynthia.md @cynthia
+
+^[r-and-d-pmo]
+/content/handbook/product-development/r-and-d-pmo/ @mgrabovac @pallavingitlab @kimwaters @lyle
 
 ^[sales]
 /content/handbook/resellers/ @AlexPicker
@@ -678,7 +682,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/company/working-groups/disaster-recovery.md @mjwood @glopezfernandez
 /content/handbook/company/working-groups/frontend-observability.md @timzallmann @samdbeckham
 /content/handbook/company/working-groups/multi-large.md @marin @mbursi
-/content/handbook/company/working-groups/software-supply-chain-security.md @sarahwaldner @jeromezng
+/content/handbook/company/working-groups/software-supply-chain-security.md @jeromezng @manav-gl
 
 [values]
 /content/handbook/values/ @bill_staples @drogozinski @sheridam @rallen3 @gitlab-com/egroup @gitlab-com/content-sites

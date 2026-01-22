@@ -75,6 +75,13 @@ Welcome to Accounts Payable, commonly referred to as AP. You should be able to f
   - Ex-Team member reimbursement
   - Interview Candidate Reimbursement
   - BOD Reimbursement
+  - Cross-currency payments
+  - Payments exceeding Coupa's daily limit (Above USD 2M single invoice)
+  - AP discretion to meet Coupa weekly cut-off (USD 2M per Coupa Batch)
+  - Urgent vendor payments
+  - Tax payments (require wire reference)
+  - Customer refunds
+  - Payments requiring bank intermediary details
 
 ## <i class="fas fa-receipt"></i> Coupa Virtual Card
 

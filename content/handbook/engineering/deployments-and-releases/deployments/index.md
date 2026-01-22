@@ -215,6 +215,10 @@ If you've found a regression with a potentially high [severity](/handbook/produc
 
 For high severity bugs found in the lead up to the [monthly release](/handbook/engineering/releases/) please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
 
+### I found a problem with a post-deployment migration, what do I do next?
+
+To prevent a post-deployment migration from being executed on GitLab.com, immediately follow the steps in [Deployment blockers](#deployment-blockers) and alert Release Managers. Work towards reverting the post-deployment migration to ensure it is not part of the monthly release.
+
 ## Resources
 
 | Description        | Location            |

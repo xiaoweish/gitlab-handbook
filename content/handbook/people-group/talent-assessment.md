@@ -24,7 +24,7 @@ description: "Our talent assessment process is how we recognize and grow the peo
 
 - [What is the 9-box?](/handbook/people-group/talent-assessment/#the-performancegrowth-potential-matrix)
 
-- [What if I'm new here or just got promoted?](/handbook/people-group/talent-assessment/#too-new-to-rate)
+- [What if I'm new here (Too New To Rate - TNTR)?](/handbook/people-group/talent-assessment/#too-new-to-rate)
 
 ### Your Role in the Process
 
@@ -357,13 +357,9 @@ Calibration can be done asynchronously or synchronously, and should be done by l
 
 For newly onboarded team members, with a tenure up to 3 months, we have implemented a "Too New to Rate" (TNTR) assessment category. This designation will be applied to individuals with a start date within 3 months of the kick off of Talent Assessment as they have not yet had sufficient time to demonstrate their Performance/Growth Potential according to the defined pillars.
 
-The introduction of a "Too New to Rate" category is a solution as feedback was raised that being rated "Developing" in many cases does not reflect the actual Performance/Growth Potential. Therefore a TNTR designation is to accurately reflect the time to get up and running of recently onboarded team members. This category acknowledges that new hires require a reasonable timeframe to familiarize themselves with the organization, their role, and the expectations before they can be accurately assessed using the Performance/Growth Potential Matrix.
+A TNTR designation is to accurately reflect the time to get up and running of recently onboarded team members. This category acknowledges that new hires require a reasonable timeframe to familiarize themselves with the organization, their role, and the expectations before they can be accurately assessed using the Performance/Growth Potential Matrix.
 
-While newly onboarded team members do not need to complete the Talent Assessment evaluation in Workday, it's still important for them to have a check-in conversation with their manager. We recommend that this conversation happens after the team member has completed 3 months with GitLab. We've created [this template](https://docs.google.com/document/d/1itxP_OOuNC2oRXYu3ep_ZQdutqcZUdUyXgzQomEpuKM/edit) for team members and managers to complete. The goal would be for the newly onboarded team member and their manager to come together to have a conversation reflecting on their first 3 months at GitLab, highlighting their strengths and opportunities, then aligning on any support needed for the team member moving forward.
-
-Besides team members with a GitLab tenure up to 3 months (New hire TNTR), the "Too New to Rate" designation will also be available for team members that have just transferred or were promoted to a new role. Please see the [Promotions or Transfer During Assessment Cycle](/handbook/people-group/talent-assessment/#promotions-or-transfers-during-assessment-cycle) section for more details and guidance on how to evaluate and consider performance in these scenarios.
-
-If any of the above cases arise it is recommended that you discuss with your People Business Partner to ensure the Too New to Rate designation is consistently applied.
+While newly onboarded team members do not need to complete the Self Assessment evaluation in Workday, it's still important for them to have a check-in conversation with their manager. We recommend that this conversation happens after the team member has completed 3 months with GitLab. We've created [this template](https://docs.google.com/document/d/1itxP_OOuNC2oRXYu3ep_ZQdutqcZUdUyXgzQomEpuKM/edit) for team members and managers to complete. The goal would be for the newly onboarded team member and their manager to come together to have a conversation reflecting on their first 3 months at GitLab, highlighting their strengths and opportunities, then aligning on any support needed for the team member moving forward.
 
 ### Calibration Session
 
@@ -500,16 +496,57 @@ Aligned with the [timeline](#timeline), managers can see final assessments for e
 
 ## Promotions or Transfers During Assessment Cycle
 
-The cut-off date to determine whether to assess team members as Too New to Rate based on recent promotion/transfer for the FY25 Talent Assessment cycle is based on their time in role prior to the start of the Talent Assessment cycle, **2025-01-27**. Please note, that a "transfer" constitutes as a change to one or multiple of the following things: job family, department, division, or job grade. A change in job title specialty and manager alone would not constitute as a transfer.
+The FY26 Talent Assessment evaluates performance from February 2025 through January 2026. Team members who were promoted during this period should be assessed based on their full year of performance across both roles, not designated as Too New to Rate solely due to promotion timing.
 
-Guidelines are as follows:
+### Assessment Approach for Promoted Team Members
 
-1. **If a team member interviews and transfers or is promoted to a new role, with an effective date *within* 90 days of the start of the talent assessment cycle or throughout the talent assessment cycle (on or after 2025-10-01), guidance would be that they should be assessed as Too New to Rate.** For example, if a Senior Manager is promoted to Director on 2025-11-02, they would be assessed as `Too New to Rate` for the Talent Assessment cycle.
-1. **If a team member interviews and transfers to a new role or was promoted to a new role more than 90 days before the start of the talent assessment cycle (on or before 2025-10-01) they would be assessed based on the new level/role.** For example, if a Senior Manager is promoted to Director on 2025-09-15, they would be assessed based on the new Director-level role for the Talent Assessment cycle.
+Managers should assess team members who were promoted during FY26 by evaluating:
 
-It is important to note that because being promoted recognizes high performance both in terms of increased scope/responsibility and monetarily through compensation increase therefore a **promotion "resets" the performance factor evaluation**.
+- Performance in previous role for the time worked at that level during FY26
 
-While a recent promotion resets the performance factor evaluation, and a job transfer is internal mobility that may be a lateral job level, there are  soft skills and technical skills that are most likely transferable. When assessing team members who have transferred teams or changed roles throughout the year, managers should gather feedback from the previous manager on performance as well and take that into account when evaluating and documenting performance to reflect performance for the entire year. Managers should also provide the team member feedback on how they're doing in their current role to ensure they're set up for success, and aware of feedback moving forward in their current position.
+- Ramping and early performance in new role since promotion
+
+- Combined assessment reflecting the full year of contributions
+
+*Example:* A team member promoted from Senior Software Engineer to Staff Software Engineer November 1, 2025 performed in the Senior role for 9 months of FY26 (February-October) and in the Staff role for 3 months (November-January). The manager should assess the full year, recognizing performance in both roles and documenting the promotion timing in the written commentary.
+
+### Transfers
+
+A "transfer" constitutes a change to one or more of the following: job family, department, division, or job grade. (A change in job title specialty or manager alone does not constitute a transfer.)
+
+Team members who transferred during FY26 should be assessed based on their full year of performance. Managers should collaborate with the previous manager to gather feedback on prior role performance and combine it with assessment of current role performance.
+
+**Manager Responsibilities for Recently Promoted/Transferred Team Members:**
+
+- Assess the full FY26 performance period across both roles
+
+- Collaborate with previous manager (if applicable) to gather feedback on prior role performance
+
+- Document achievements and growth trajectory in previous role
+- Assess ramping and performance in current role since promotion/transfer
+
+- Provide combined assessment in written commentary noting the transition timing
+
+- Consider growth potential based on demonstrated trajectory across the full year
+
+*Important Principle:* Promotion or transfer during the assessment period should be reflected in the assessment narrative as evidence of growth and development, not used as a reason to exclude team members from formal evaluation. These team members deserve recognition for the performance that led to their advancement.
+
+### New Hires - TNTR Guidance
+
+Team members hired with less than 3 months tenure by January 12, 2026 (hired on/ after October 13, 2025) should be designated as Too New to Rate. While they do not complete a formal talent assessment, managers should still conduct a check-in conversation.
+
+**Self-Assessment for TNTR Team Members**
+
+Team members designated as Too New to Rate are not required to complete a self-assessment. However, completing one can provide value as a structured reflection tool and catalyst for development conversations.
+
+TNTR team members who choose to complete a self-assessment can use it to:
+
+- Reflect on their first months at GitLab or in their new role
+Document early achievements and what they've learned during onboarding or ramping
+
+- Frame a check-in conversation with their manager about how they're doing, what support they need, and what expectations look like moving forward
+
+While TNTR team members will not receive a task in Workday to complete their self evaluaton nor receive a formal 9-box rating, they should still have a development-focused conversation with their manager around strengths demonstrated so far, areas for continued growth, and support needed for success.
 
 ## Best Practices for Communicating Performance/Growth Potential Factors
 
@@ -613,7 +650,7 @@ The Talent Assessment involves all team members and managers.
 
 - **Does this mean I am automatically getting an X% increase in the upcoming Annual Compensation Review?**
 The Performance/Growth Potential Factor is one of the factors considered in the [Annual Compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/). The recommended increases displayed in the handbook are there to ensure company wide consistency. The factors taken into account for the Annual Compensation Review are:
-  - Your hire date (new hires hired after October 31st are ineligible for compensation review)
+  - Your hire date (new hires hired on/before October 13, 2025 are ineligible for compensation review)
   - Other compensation increases received over the last year
   - Timing of promotion and/or role changes
   - Your current placement within the compensation band
@@ -810,7 +847,8 @@ The succession planning process might vary slightly for different areas of the b
 | ------ | ------ |
 | [Workday: Self Assessment & Manager Evaluation Template](https://docs.google.com/document/d/18HPDkzpiWFtCv__lIz-ci8MDFnx5mbv0RF323-WK-Ug/edit?usp=sharing) | Team members and managers can leverage this template to begin thinking through and documenting the optional self-assessment and the manager evaluation for the Talent Assessment. Please note that this template is for team members who would like to get an early start ahead of Workday launching the Talent Assessment cycle, however, all assessments will need to be transferred over to Workday for formal documentation and calibration.  |
 | [Workday Job Aid: How to Complete My Annual Self Evaluation](https://docs.google.com/document/d/1OzSKkQYOIxUieNBJP4YWaGcAa3jZ1iKtLDDPSscl0Hw/edit?usp=sharing) | Team member instructions for how to complete their annual Self-Evaluation task in Workday. |
-| [Workday Job Aid: How to Complete the Manager  Evaluation and Assess Growth Potential](https://docs.google.com/document/d/1_K_Nqu7-n7xChYIV1uaM6qLQHFwcCk3tgcgoXGNlNkI/edit?usp=sharing) | Manager instructions for how to complete their Manager Evaluation task and Assess Growth Potential task in Workday. |
+| [Workday Job Aid: How to Complete the Manager Evaluation](https://docs.google.com/document/d/1_K_Nqu7-n7xChYIV1uaM6qLQHFwcCk3tgcgoXGNlNkI/edit?usp=sharing) | Manager instructions for how to complete their Manager Evaluation task. |
+| [Workday Job Aid: Assess My Team in Workday](https://docs.google.com/document/d/12yz8vekBOD0UnRuEa1Vbqvy6e9R6Ceeyhpj8REqhoQI/edit?usp=sharing) | Manager instructions for how to complete the Assess My Team's Potential task in Workday. |
 | [Workday Job Aid: How to Complete Talent Calibration](https://docs.google.com/document/d/1t5Pmu-_2uIC8r_LK8Ly_uK7aVvIyzhD9-VC8SozVzE0/edit?usp=sharing) | Manager instructions for how to complete their Talent Calibration in Workday. |
 | [Workday Job Aid: How to Facilitate Calibration - PBPs](https://docs.google.com/document/d/1NZWGjhwGnRDcP2ANnyg8PLsNY-tRSlH5V8sEoSCE1Dc/edit) | PBP instructions for how to facilitate calibration sessions in Workday.|
 | [Workday Calibration Video Tutorial](https://drive.google.com/file/d/1WiX6qawWqscJGMYR3IaxiCUycWwrrl-U/view?usp=share_link) | Manager instructions for how to complete their Talent Calibration in Workday. |

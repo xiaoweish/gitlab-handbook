@@ -124,7 +124,7 @@ To effectively evaluate the usability of our AI capabilities and track progress 
 
 ### What to measure
 
-We have leveraged the existing [Category Maturity Scorecard grading system](/handbook/product/ux/category-maturity/category-maturity-scorecards/#calculating-the-cm-scorecard-score) and focused on 3 pieces of data to be measured for AI capabilities:
+We have focused on 3 pieces of data to be measured for AI capabilities:
 
 - [Effectiveness](/handbook/product/ux/ux-research/usability-testing/#effectiveness) (pass/fail)
 - [Efficiency](/handbook/product/ux/ux-research/usability-testing/#efficiency) (Single Ease Question)

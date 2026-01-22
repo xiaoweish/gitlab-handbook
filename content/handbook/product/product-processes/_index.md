@@ -649,8 +649,6 @@ You should link to your category strategy from your stage strategy page.
 For categories that have already shipped, and that have a marketing
 product page, `categories.yml` should link to the product page.
 
-Inside of the `categories.yml` file there are dates assigned for either achieved or anticipated maturity achievement. These should be kept inline with communicated dates for achievement and updated as required.
-
 If the category has developed a [UX Roadmap](/handbook/product/ux/product-design/ux-roadmaps/) we recommend the product designer to create a merge request to incorporate UX Roadmap themes into the category direction page roadmap. Assign the MR to the PM for review and merge.
 
 ##### Navigating cross-stage or cross-section direction pages
@@ -709,9 +707,7 @@ We should ship what brings value to our customers, not what is easy to ship. Sta
 
 #### Maturity Plans
 
-For each category, we recommend tracking the improvements required to advance to the next level of [maturity](https://internal.gitlab.com/handbook/product/investment/maturity/). You are welcome to track maturity plans either with `~maturity::...` labels or maturity issues.
-
-Maturity plans are highly encouraged - but not required - for non-marketing categories.
+For each feature or category, we recommend tracking the improvements required to advance to the next [development stage](https://docs.gitlab.com/policy/development_stages_support/).
 
 #### Planning and OKRs
 

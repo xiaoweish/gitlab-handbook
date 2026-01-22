@@ -123,7 +123,7 @@ The [Gainsight connectors](https://support.gainsight.com/gainsight_nxt/Connector
 - Snowflake
 - Salesforce
 
-### Zendesk connector
+### Zendesk connector - No Longer Active
 
 The Zendesk connector has one active job: `Zendesk Sync - Tickets`. This maps to the `Zendesk Tickets V2` custom object and runs daily.
 

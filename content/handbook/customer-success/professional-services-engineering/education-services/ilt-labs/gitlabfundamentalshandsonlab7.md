@@ -23,7 +23,7 @@ The goal of this lab is to get an overview of the different analytics available 
 
     In this report, you will see details about your CI/CD pipelines. Here you can see how many pipelines have run in your project, the duration of the pipelines, and failure rates of pipelines.
 
-1. Feel free to explroe the other Analytics board as much as you like to see the different systems you can analyze. Once you are finished, you may move onto the next task.
+1. Feel free to explore the other Analytics board as much as you like to see the different systems you can analyze. Once you are finished, you may move onto the next task.
 
 ## Task B. Creating a Value Stream Analytics Dashboard
 
@@ -31,7 +31,7 @@ In this report, you will see a variety of analytic details about your current pr
 
 1. Select **Analyze > Value Stream Analytics**.
 
-1. Select **New Value Stream**
+1. Select **New Value Stream**.
 
 1. For the **Value Stream name**, write in `Issue Tracker Stream`.
 

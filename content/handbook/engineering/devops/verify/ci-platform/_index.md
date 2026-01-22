@@ -37,7 +37,7 @@ See [internal handbook page](https://internal.gitlab.com/handbook/engineering/co
 
 ### Milestone Planning Process
 
-CI Platform does not have a dedicated Product counterpart for CI Scaling, but works with a Product Manager for [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility). We use [planning issues](https://gitlab.com/gitlab-org/verify-stage/-/issues?sort=created_date&state=all&search=%22CI%20Platform%20Milestone%22%20Planning&first_page_size=20) to centralize milestone commitments. Our planning process:
+CI Platform does not have a dedicated Product counterpart for CI Scaling, but works with a Product Manager for [Fleet Visibility](https://about.gitlab.com/direction/verify/#fleet-visibility). We use [planning work items](https://gitlab.com/gitlab-org/ci-cd/ci-platform-group/-/work_items?sort=created_date&state=all&first_page_size=50) to centralize milestone commitments. Our planning process:
 
 - Starts mid-milestone with goal-setting
 - Includes async discussions in the planning issue

@@ -59,7 +59,9 @@ Team members and their dependents are covered through GitLab’s Group Health In
 <summary>How to Enroll/Access</summary>
 
 1. Team members will be prompted to fill out a benefit onboarding form on their first day
-2. Membership details arrives within 3 weeks of start date
+2. Total Rewards will send these details by the 5th of each month. Membership details arrives within 3 weeks of this date.
+        Example: Team Member starts on January 10, enrollment details will be sent on February 5th, membership details arrive by end of February
+        Example 2: Team Member starts on March 4, enrollment details will be sent on March 5th, membership details will arrive by end of March
 3. If team members need access to coverage prior to receiving membership details, please contact Vijay Gupta: Vijay.Gupta@wtwco.com
 4. To add or remove dependents during life events (marriage, birth, death), complete the [Life Event Form](https://docs.google.com/forms/d/e/1FAIpQLSd_q5OFt2kvhV4SvR8aghgGdpG_WzhEf8Jdb81I1PYnlRzSMA/viewform?usp=sharing&ouid=115600862362829120699). You must submit your request within 15 days of the life event to ensure the People Team can process your enrollment within the plan's 30-day policy window. Requests submitted after 15 days may not be processed in time, and you'll need to wait until the November open enrollment period to make changes.
 

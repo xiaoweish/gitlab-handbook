@@ -295,6 +295,7 @@ DBeaver
 dbt
 Debian
 debloating
+declaratively
 decodable
 Decompressor
 decryptable
@@ -485,6 +486,7 @@ Gantt
 Gartner
 Gbps
 GCs
+GDK
 gdoc
 Geekbot
 Gemfile
@@ -715,6 +717,7 @@ LSP
 Lua
 Lucene
 Lucidchart
+Lumos
 macOS
 Mailchimp
 Maildir
@@ -773,6 +776,7 @@ Mmap
 mockup
 mockups
 ModSecurity
+modularization
 Monokai
 monorepo
 monorepos
@@ -922,6 +926,7 @@ Praefect's
 presales
 prebuild
 prebuilds
+precompilation
 precompile
 precompiled
 preconfigure
@@ -950,6 +955,7 @@ Prettifier
 Printfection
 Pritaly
 Priyanka
+Procfile
 profiler
 Protocells
 Prometheus
@@ -987,6 +993,7 @@ RCEs
 Rclone
 Rdoc
 reachability
+reactively
 readme
 readmes
 Realplayer

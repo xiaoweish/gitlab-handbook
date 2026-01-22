@@ -103,7 +103,6 @@ description: "Core curriculum for GitLab's Sales & Customer Success onboarding"
     - [GitLab Releases](https://about.gitlab.com/releases/categories/releases/)
 - **Product Maturity**
   - GitLab has a broad scope and vision, and we are constantly iterating on existing and new features. Some stages and features are more mature than others.
-  - To convey the state of our feature set and be transparent, we have developed a [GitLab Product Maturity framework](https://about.gitlab.com/direction/#maturity) for categories, application types, and stages.
 - **Additional Resources**
   - The below are resources you might want to review or bookmark for later.
     - [GitLab Terms & Conditions](https://about.gitlab.com/terms/)

@@ -55,7 +55,7 @@ Translated content for https://docs.gitlab.com is pulled from separate `/doc-loc
 * [GitLab](https://gitlab.com/gitlab-org/gitlab/-/tree/master/doc-locale/)
 * [Operator](https://gitlab.com/gitlab-org/cloud-native/gitlab-operator/)
 * [Omnibus](https://gitlab.com/gitlab-org/omnibus-gitlab/-/tree/master/doc-locale/)
-* [Runner] (https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/docs-locale)
+* [Runner](https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/docs-locale)
 * [Charts](https://gitlab.com/gitlab-org/charts/gitlab/-/tree/master/doc-locale/)
 
 ### Translation environments

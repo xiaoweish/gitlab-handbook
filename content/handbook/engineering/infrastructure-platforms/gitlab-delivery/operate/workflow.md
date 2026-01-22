@@ -428,9 +428,9 @@ Maintain alignment with GitLab milestone practices through:
 
 ```mermaid
 flowchart TB
-    classDef normal fill:#d4e8f6,stroke:#3498db
-    classDef action fill:#d4f6c8,stroke:#2ecc71
-    classDef blocked fill:#ffd4d4,stroke:#e74c3c
+    classDef normal fill:#d4e8f6,stroke:#3498db,color:#1a1a1a
+    classDef action fill:#d4f6c8,stroke:#2ecc71,color:#1a1a1a
+    classDef blocked fill:#ffd4d4,stroke:#e74c3c,color:#1a1a1a
 
     IB[Issue Becomes Blocked]:::blocked --> |Move to| BL[workflow::blocked Lane]:::blocked
     BL --> |Document| BC[Blocker Cause]:::action
