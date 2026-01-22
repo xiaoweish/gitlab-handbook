@@ -28,7 +28,7 @@ CI Functions are the unified abstraction for all timed operations within a job, 
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
 - Built-in operations (image pull, cache restore, artifact upload)
-- [CI/CD Functions](https://docs.gitlab.com/ci/steps/) as the platform adopts the new declarative model
+- [CI Functions](https://docs.gitlab.com/ci/steps/) as the platform adopts the new declarative model
 
 This telemetry system captures timing and metadata for any CI Function type,
 providing a foundation for comprehensive CI/CD observability regardless of how jobs are defined.
@@ -46,7 +46,7 @@ but also detailed metrics for the individual **CI Functions** that comprise each
 - **Cache functions**: Hit/miss rates, download/upload times
 - **Artifact functions**: Upload/download durations and sizes
 - **Script functions**: User-defined script execution (`script`, `before_script`, `after_script` blocks)
-- **CI/CD Functions**: Individual functions as jobs migrate to the declarative model
+- **CI Functions**: Individual functions as jobs migrate to the declarative model
 
 These metrics help identify problems early and assess impact without manually diving into separate job logs.
 
@@ -64,7 +64,7 @@ These metrics help identify problems early and assess impact without manually di
 ### Goals
 
 - Enable GitLab Runner to report structured telemetry data for each CI Function executed during a job
-- Design a flexible schema that supports both current job stages and the CI/CD Functions model
+- Design a flexible schema that supports both current job stages and the CI Functions model
 - Store telemetry in ClickHouse for efficient querying and trend analysis
 - Provide the DevExp team (as Customer 0) with data to build Grafana dashboards
 - Decrease internal GitLab pipeline failure rate by enabling faster identification of bottlenecks
@@ -233,7 +233,7 @@ Note: Multiple artifacts result in multiple `upload_artifacts` spans, each with 
 #### CI Function types
 
 The telemetry system captures timing and metadata for CI Functions. Initially, these map to existing
-Runner job stages, but the schema is designed to accommodate the evolving CI/CD Functions architecture
+Runner job stages, but the schema is designed to accommodate the evolving CI Functions architecture
 and user-defined functions.
 
 | Function | Description | Resource type | Resource operation | Resource key example |
@@ -249,8 +249,12 @@ and user-defined functions.
 | `archive_cache` | Cache upload | `cache` | `archive` | `ruby-gems-a1b2c3d4` |
 | `upload_artifacts` | Artifact upload | `artifact` | `upload` | `rspec-junit-report` |
 
-As CI/CD Functions adoption grows, additional types will be added (for example, `step_run`, `step_action`)
+As CI Functions adoption grows, additional types will be added (for example, `step_run`, `step_action`)
 with their corresponding attributes.
+
+CI Functions execute as a directed acyclic graph (DAG). The step-runner will represent each function as a separate OTLP span. When a function calls another function, those calls will become child spans in the trace hierarchy.
+
+If function authors want to emit custom metrics, the step-runner will provide a built-in mechanism. This will automatically handle telemetry context propagation, so function authors won't need to manually pass telemetry data between functions.
 
 #### Resource abstraction
 
@@ -285,6 +289,9 @@ CREATE TABLE ci_finished_builds_telemetry
     project_id UInt64 DEFAULT 0,
     runner_id UInt64 DEFAULT 0,
     runner_manager_system_xid String DEFAULT '',
+    trace_id FixedString(32) DEFAULT '',
+    span_id FixedString(16) DEFAULT '',
+    parent_span_id FixedString(16) DEFAULT '',
     traversal_path String DEFAULT multiIf(
       coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
       '0/'
@@ -310,6 +317,8 @@ TTL created_at + INTERVAL 180 DAY;
 
 Notes:
 
+- `trace_id`, `span_id`, and `parent_span_id` store OTLP trace context as fixed-length hex strings. These enable
+  reconstructing span hierarchies for CI Functions DAG execution, where functions can call other functions.
 - `runner_id` and `runner_manager_system_xid` enable runner-level performance analysis without joining to `ci_finished_builds`.
 - `traversal_path` enables org/group/project level reporting using
   [Siphon-like hierarchy de-normalization](https://docs.gitlab.com/development/database/clickhouse/clickhouse_table_design_with_siphon/#create-a-hierarchy-lookup-optimized-table).
@@ -448,6 +457,9 @@ Field mapping:
 - `project_id` ← `resource.attributes["ci.project.id"]`
 - `runner_id` ← `resource.attributes["ci.runner.id"]`
 - `runner_manager_system_xid` ← `resource.attributes["ci.runner_manager.system_xid"]`
+- `trace_id` ← `span.traceId`
+- `span_id` ← `span.spanId`
+- `parent_span_id` ← `span.parentSpanId`
 - `span_name` ← `span.name`
 - `start_time`, `finish_time` ← `span.startTimeUnixNano`, `span.endTimeUnixNano` (converted)
 - `duration_ms` ← computed from timestamps
@@ -458,20 +470,25 @@ Field mapping:
 
 ```sql
 INSERT INTO ci_finished_builds_telemetry
-  (build_id, project_id, runner_id, runner_manager_system_xid, span_name,
+  (build_id, project_id, runner_id, runner_manager_system_xid,
+   trace_id, span_id, parent_span_id, span_name,
    start_time, finish_time, duration_ms,
    resource_type, resource_key, resource_operation, resource_hit, metadata)
 VALUES
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'restore_cache',
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
+   '5B8EFFF798038103D269B633813FC60C', 'EEE19B7EC3C1B174', '0000000000003039', 'restore_cache',
    '2025-01-12 14:30:08.900', '2025-01-12 14:30:12.100', 3200,
    'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true', '{}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'step_script',
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
+   '5B8EFFF798038103D269B633813FC60C', 'FFF19B7EC3C1B175', '0000000000003039', 'step_script',
    '2025-01-12 14:30:12.100', '2025-01-12 14:32:12.100', 120000,
    '', '', '', '', '{}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'upload_artifacts',
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
+   '5B8EFFF798038103D269B633813FC60C', 'AAA19B7EC3C1B176', '0000000000003039', 'upload_artifacts',
    '2025-01-12 14:32:12.100', '2025-01-12 14:32:15.600', 3500,
    'artifact', 'junit-report', 'upload', '', '{}'),
-  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2', 'upload_artifacts',
+  (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
+   '5B8EFFF798038103D269B633813FC60C', 'BBB19B7EC3C1B177', '0000000000003039', 'upload_artifacts',
    '2025-01-12 14:32:15.600', '2025-01-12 14:32:18.200', 2600,
    'artifact', 'coverage-html', 'upload', '', '{}');
 ```
@@ -489,7 +506,7 @@ Key implementation points:
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: If the endpoint call fails, log the error but do not fail the job
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting the telemetry call.
-1. **CI/CD Functions support**: As the Runner adopts CI/CD Functions, each function becomes a telemetry entry
+1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a telemetry entry
 
 NOTE: See [Open Question: Runner implementation approach](#open-questions) for additional implementation details to be decided.
 
@@ -790,10 +807,6 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    This affects absolute timestamps (start/finish times), so we should define a way to synchronize the clocks -
    for example clock skew estimation at request time (simplest),
    or [Hybrid Logical Clocks](https://sergeiturukin.com/2017/06/26/hybrid-logical-clocks.html) (more robust).
-
-1. **Trace context storage**: The Runner generates a trace ID per job and creates a root span for the job,
-   with CI Function spans as children. Should the trace ID be stored in ClickHouse to enable future
-   correlation with external tracing systems?
 
 1. **Runner implementation approach**: How should telemetry collection integrate with existing Runner code?
    The Runner already tracks section timing for trace output (`common/build_section.go`). Key decisions:
