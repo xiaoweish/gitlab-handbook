@@ -15,11 +15,9 @@ These guidelines apply to the use of creative assets and third-party content in 
 "Creative assets" means videos, GIFs, photographs, illustrations, diagrams, graphics, and other artwork.
 
 "Third-party content" means any content, including trademarks, creative assets, and written content, created or owned by a third party. 
-
 These guidelines do not apply to the use of trademarks in the GitLab product itself. Refer to the [Use of Third-party Trademarks in GitLab](/handbook/legal/policies/product-third-party-trademarks-guidelines/#dos--donts-for-use-of-third-party-trademarks-in-gitlab) instead.
 
 Refer to the [Materials Legal Review Process](/handbook/legal/materials-legal-review-process/#external-vs-internal-use) for information on the materials that require mandatory legal review and the materials that are excluded from legal review. 
-
 For any questions regarding these guidelines, contact [#legal](https://app.slack.com/client/E03N1RJJX7C/C78E74A6L). 
 
 ## Note about use of content obtained from the internet
