@@ -148,7 +148,7 @@ GitLab's current artifact management is fragmented and project-centric, with fun
 - **Repetitive configuration overhead**: Security policies, lifecycle rules, and access controls must be configured per-project, creating enormous operational overhead with limited inheritance or centralization mechanisms
 - **Event data silos**: Critical usage and security events are scattered across services with no centralized harvesting mechanism, preventing intelligent insights or automation. Security features like container scanning are reactive (acting after changes) rather than proactive (acting during or before changes)
 - **Storage inefficiencies**: Package registry lacks deduplication (potentially redundant storage costs), while container registry's instance-wide deduplication creates operational complexity with expensive cross-partition operations
-- **Development velocity disparities**: Container registry's development velocity is constrained by limited access to Rails monolith tooling and automation (database migrations, feature flags, automated releases), making features slower to deliver despite comparable complexity
+- **Development velocity disparities**: Container registry's development velocity is constrained by limited access to Rails monolith tooling and automation (database migrations, feature flags, automated releases), making features slower to deliver despite comparable complexity (see [ADR-007](decisions/007_implementation_architecture.md))
 - **Limited enterprise features**: No support for virtual repositories, limited upstream proxying, or migration path from enterprise tools like JFrog/Nexus
 
 **Target Market:**
@@ -434,3 +434,4 @@ Key architectural decisions are documented as Architecture Decision Records (ADR
 4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
 5. [ADR-005: System Requirements and Technology Stack](decisions/005_system_requirements_and_technology_stack.md) - Infrastructure components and performance/scale requirements
 6. [ADR-006: High level API organization](decisions/006_high_level_api_organization.md) - API endpoints organization for the registry
+7. [ADR-007: Implementation Architecture](decisions/007_implementation_architecture.md) - Rails monolith vs satellite service decision

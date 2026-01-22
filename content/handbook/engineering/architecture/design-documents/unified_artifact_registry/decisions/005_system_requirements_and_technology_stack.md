@@ -23,7 +23,7 @@ In addition, some tooling is required to support the implementation:
 - **Distribution** to deploy the feature in all GitLab platforms, including GitLab.com, dedicated and self-managed.
 - **Data migrations** to have ways to apply storage changes consistently and in way that doesn't require downtime.
 - **Data background migrations** to have ways to migrate existing data in an efficient manner.
-These components must align with GitLab's existing infrastructure, operational practices, and architectural patterns to minimize operational overhead and leverage existing expertise.
+These components must align with GitLab's existing infrastructure, operational practices, and architectural patterns to minimize operational overhead and leverage existing expertise. The technology choices in this ADR follow from the decision to build within the Rails monolith (see [ADR-007](007_implementation_architecture.md)).
 
 ## Decision
 
