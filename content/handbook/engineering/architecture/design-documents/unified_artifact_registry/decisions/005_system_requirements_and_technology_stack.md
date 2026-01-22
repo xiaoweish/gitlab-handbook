@@ -97,7 +97,26 @@ The Unified Artifact Registry will use the following technology stack:
 
 **Bucket Isolation**: Although the design supports shared buckets using path prefixes, the Unified Artifact Registry should use a dedicated bucket. This isolates lifecycle policies, access controls, cost tracking, and operational management from other GitLab storage.
 
-### 4. Analytics Engine: ClickHouse (or similar)
+### 4. Content Delivery Network (CDN)
+
+**Purpose**: Edge caching for artifact downloads, reducing latency and origin load for frequently accessed content.
+
+**Use Cases**:
+
+- Cache artifact blob downloads at edge locations close to users
+- Reduce load on object storage and origin servers
+- Improve download latency for geographically distributed teams
+- Cost optimization through reduced egress from primary storage
+
+**Deployment-Specific**:
+
+CDN is deployment-specific and optional:
+
+- **GitLab.com (SaaS)**: Use Google Cloud CDN, as the Container Registry currently does (achieving [~87% cache hit rate](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17524#note_3023542021))
+- **Dedicated**: Optional use of AWS CloudFront, also supported by the Container Registry
+- **Self-Managed**: Optional; customers can configure either Cloud CDN or CloudFront
+
+### 5. Analytics Engine: ClickHouse (or similar)
 
 **Purpose**: Efficiently filter, aggregate, and query across large datasets for analytics, cost tracking, and AI-powered insights.
 
@@ -119,7 +138,7 @@ The Unified Artifact Registry will use the following technology stack:
 
 **Alternative**: We may evaluate other analytical databases (for example, Elasticsearch for event search, Prometheus for metrics) during implementation based on query patterns and performance requirements.
 
-### 5. Cache: Redis
+### 6. Cache: Redis
 
 **Purpose**: Cache for frequently accessed data, rate limiting, distributed locking, and ephemeral shared application state.
 
@@ -140,7 +159,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Atomic operations for distributed locking
 - Existing expertise and operational runbooks
 
-### 6. Event Bus: EventStore (MVP) with NATS as Future Alternative
+### 7. Event Bus: EventStore (MVP) with NATS as Future Alternative
 
 **Purpose**: Event-driven architecture for real-time notifications and platform integration.
 
