@@ -649,7 +649,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 <summary>Costs and Compensation</summary>
 
 **Salary**: Team members continue to receive their regular salary during Bildungsurlaub
-**Course fees**: Aligned to our Growth & Development budget guidelines, you will find details on reimbursement here(https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/#step-5---reimbursement).
+**Course fees**: Aligned to our Growth & Development budget guidelines, you will find details on reimbursement [here](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/#step-5---reimbursement).
 
 </details>
 
