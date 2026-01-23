@@ -530,10 +530,12 @@ We will try to avoid this additional table, if not this will be partitioned base
 We decided **not to store log records in the database** for BBO monitoring.
 
 Instead, we will use other types of metrics:
+
 - **Prometheus** for time-series metrics
 - **Kibana** for log aggregation and analysis
 
 This approach reduces maintenance overhead associated with managing large log tables in the database, including:
+
 - Partitioning and retention policies
 - Index optimization
 - Data cleanup procedures
