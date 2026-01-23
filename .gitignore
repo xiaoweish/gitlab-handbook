@@ -16,6 +16,7 @@
 # Generated
 /resources
 /public
+/data/redirects.yml
 
 # Synced from external data sources (scripts/sync-data.sh)
 /data/public
