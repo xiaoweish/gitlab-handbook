@@ -32,10 +32,6 @@ The [Corporate Development](/handbook/acquisitions/) group conducts diligent and
 
 The Legal [Employment](/handbook/legal/employment-law/) team serves as a strategic partner across the organization, providing expert guidance and proactive legal solutions throughout the entire team member lifecycle.
 
-### Environment, Social, and Governance (ESG)
-
-The [ESG](/handbook/legal/esg/) group works cross-functionally to integrate ESG considerations, ESG regulatory compliance, and responsible business practices as part of GitLab’s overarching mission to make our customers successful.
-
 ### Privacy, Product, and Intellectual Property
 
 The [Privacy](/handbook/legal/privacy/) and [Product and Intellectual Property](/handbook/legal/product/) group enables fast-paced product development within applicable regulatory confines; privacy solutions so customers can confidently co-create in those products; and robust protection of Company IP.
@@ -51,6 +47,10 @@ The [Risk Management and Dispute Resolution](/handbook/legal/risk-management-dis
 ### Strategy and Legal Operations
 
 The [Strategy and Legal Operations](/handbook/legal/legalops/) group promotes continued process improvement such that LACA may be efficient and effective in its performance, including procurement of the most suitable tools and technology.
+
+### Sustainability
+
+The [Sustainability](/handbook/legal/esg/) team drives and integrates GitLab's responsible business practices and environmental, social and governance (ESG) regulatory compliance as part of GitLab’s overarching mission to make our customers successful.
 
 ## How to Reach Us
 
