@@ -9,6 +9,10 @@ clean:
 sync-data:
 	@scripts/sync-data.sh
 
+.PHONY: aggregate-redirects
+aggregate-redirects:
+	@scripts/aggregate-redirects.sh
+
 .PHONY:
 prep:
 	@npm install
@@ -18,7 +22,7 @@ docker-prep:
 	@docker run --rm --mount "type=bind,source=$(CURDIR),destination=$(CURDIR)$(DOCKER_MOUNT_ARGS)" --workdir "$(CURDIR)" hugomods/hugo:exts npm install
 
 .PHONY: build
-build: prep clean sync-data
+build: prep clean sync-data aggregate-redirects
 	@hugo
 
 .PHONY: docker-build
@@ -26,7 +30,7 @@ docker-build: clean sync-data
 	@docker run --rm --publish 1313:1313 --mount "type=bind,source=$(CURDIR),destination=$(CURDIR)$(DOCKER_MOUNT_ARGS)" --workdir "$(CURDIR)" hugomods/hugo:exts hugo
 
 .PHONY: view
-view: prep clean sync-data
+view: prep clean sync-data aggregate-redirects
 	@hugo server --navigateToChanged
 
 .PHONY: docker-view

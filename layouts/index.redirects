@@ -311,5 +311,28 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/ai/code-creation/duo_context_exclusion /handbook/engineering/ai/context-systems/duo_context_exclusion 301
 /handbook/engineering/ai/code-creation/* /handbook/engineering/ai/ai-coding/:splat 301
 
-# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
-/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+# For managing redirects, please see https://handbook.gitlab.com/handbook/about/editing-handbook/#adding-redirects
+{{/* Read redirects from aggregated data file (new format) */}}
+{{- $redirectsData := site.Data.redirects -}}
+{{- if $redirectsData -}}
+{{- $redirects := $redirectsData.redirects -}}
+{{- if $redirects -}}
+{{- $now := now -}}
+{{- $activeRedirects := slice -}}
+{{- range $redirect := $redirects -}}
+  {{- $expires := time $redirect.expires -}}
+  {{- if $expires.After $now -}}
+    {{- $activeRedirects = $activeRedirects | append $redirect -}}
+  {{- end -}}
+{{- end -}}
+{{- $activeRedirects = sort $activeRedirects "expires" -}}
+{{- range $redirect := $activeRedirects -}}
+{{- if $redirect.description -}}
+# {{ $redirect.description }} - expires {{ $redirect.expires }}
+{{- else -}}
+# Redirect - expires {{ $redirect.expires }}
+{{- end }}
+{{ printf "%s %s %d\n" $redirect.source $redirect.destination $redirect.status_code }}
+{{- end -}}
+{{- end -}}
+{{- end -}}
