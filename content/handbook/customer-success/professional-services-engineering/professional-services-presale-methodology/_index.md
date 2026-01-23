@@ -87,7 +87,27 @@ Once the SOW is generated, it is ready for review by the account team. Iteration
 
 After one or more rounds of iteration on feedback from the account team, the SOW will be ready for Review and Approval by Sr. Director of Professional Services. The review processes are signaled in the [professional services slack channel](/handbook/customer-success/professional-services-engineering/working-with/#slack) and **at-mention** the GitLab engagement stakeholders.
 
-## 3. Delivery Prep
+## 3. SOW Execution/Close
+
+- **DRI** Engagement Manager
+- **Supported By**: PS Leader, Sr. PSE, SAE/AE, Legal, Finance, Deal Desk
+
+Finance Approval
+The engagement manager can kick off the finance approval process in Salesforce. TODO: Add more details.
+
+### Legal Approval
+
+The Engagement Manager is responsible for creating a Legal Approval Case in Salesforce from the associated opportunity. This process often involves reviewing and accepting redlines from the customer and from our legal team. The source of truth for the latest SOW is managed in the SFDC legal case. The EM should coordinate who "holds the pen" to ensure we maintain version control of the SOW with the latest redlines.
+
+### Customer Signature
+
+Once the SOW has been approved by PS leadership, Legal and Revenue, the account team is owns the process of executing the SOW. They should take the approved SOW from the legal case and route it for signature with the customer.
+
+### Deal Desk updates SFDC
+
+Once the SOW is fully executed, the deal desk team updates the Salesforce PS-Only opportunity to `closed-won`.
+
+## 4. Delivery Prep
 
 - **DRI**: Project Manager
 - **Supported By**: EM, PM, PSE, TA, Account Team
@@ -107,23 +127,3 @@ The PS Proejct Coodinator, working closely with the Regional Delivery Manager, w
 This is a call between the customer stakeholder and the PS Project Manager to discuss HOW we work.  Where we track project progress, what status report will look like, what the meeting cadence might be, a review of the contract terms that affect how we work such as minimum hours per week, expiration dates, delay language, and most importantly, how to achieve mutual agreement with the customer on a preliminary project schedule, prior to the kick-off call which includes the entire project team.
 
 Check out the PS Delivery methodology to understand the details around pre-sales handoff to the delivery team, to ensure a successful relationship and productive engagement.
-
-### 4. SOW Execution/Close
-
-- **DRI** Engagement Manager
-- **Supported By**: PS Leader, Sr. PSE, SAE/AE, Legal, Finance, Deal Desk
-
-Finance Approval
-The engagement manager can kick off the finance approval process in Salesforce. TODO: Add more details.
-
-### Legal Approval
-
-The Engagement Manager is responsible for creating a Legal Approval Case in Salesforce from the associated opportunity. This process often involves reviewing and accepting redlines from the customer and from our legal team. The source of truth for the latest SOW is managed in the SFDC legal case. The EM should coordinate who "holds the pen" to ensure we maintain version control of the SOW with the latest redlines.
-
-### Customer Signature
-
-Once the SOW has been approved by PS leadership, Legal and Revenue, the account team is owns the process of executing the SOW. They should take the approved SOW from the legal case and route it for signature with the customer.
-
-### Deal Desk updates SFDC
-
-Once the SOW is fully executed, the deal desk team updates the Salesforce PS-Only opportunity to `closed-won`.
