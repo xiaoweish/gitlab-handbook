@@ -87,6 +87,10 @@ neccesary.
 When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure-platforms/incident-management/#infrastructure-leadership-responsibilities)
 to get help with the lesser customer impact issue.
 
+### Escalations and Missed pages
+
+When someone escalates to a [Tier 2 SME](/handbook/engineering/infrastructure-platforms/incident-management/tier2-escalations) and that page is not acknowledged within 15 minutes, it will be forwarded to you.  You will need to either contact the person who is on-call for that rotation by checking the [on-call schedule](https://app.incident.io/gitlab/on-call/schedules), or find someone else who can help with the escalation. You can find someone else the schedule for that escalation, or check in the [slack channel for that Tier 2 schedule](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2).
+
 ### Ending your on-call shift
 
 Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This will mean paging the next on-call incident manager (through incident.io or the `@incident-managers` Slack handle) for ongoing incidents and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
