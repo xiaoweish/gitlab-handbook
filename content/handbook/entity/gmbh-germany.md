@@ -632,7 +632,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 
 <summary>Approval Process</summary>
 
-- Applications will be submitted through the Growth & Development Fund (https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/) Issue should be submitted to your manager and People Business Partner (PBP) 
+- Applications will be submitted through the [Growth & Development Fund](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/). Issue should be submitted to your manager and People Business Partner (PBP)
 (Note: a new issue template will be developed for this new policy)
 - The company will review and respond within 2-3 weeks
 - The company will consider whether the application meets the eligibility requirements above, and reserves the right to deny or postpone requests if: 
