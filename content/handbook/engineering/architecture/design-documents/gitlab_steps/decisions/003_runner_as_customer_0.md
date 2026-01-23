@@ -6,7 +6,7 @@ toc_hide: true
 
 ## Context
 
-[CI Functions](../index) is an experimental GitLab product that needs substantial usage data before advancing to Beta status.
+CI Functions is an experimental GitLab product that needs substantial usage data before advancing to Beta status.
 
 **The challenge:** We need evidence-based decisions, but customers typically wait for Beta or GA releases before adoption. This creates a chicken-and-egg problem:
 
