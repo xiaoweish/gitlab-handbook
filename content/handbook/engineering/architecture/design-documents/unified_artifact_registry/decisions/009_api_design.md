@@ -14,7 +14,7 @@ The Unified Artifact Registry requires a comprehensive API design with the follo
 
 All API endpoints will be mounted to a base URL and common prefix which, among other things, will contain other metadata on the API such as the version. These will be determined during implementation. The specifications in this document omit this base path for readability.
 
-Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups (see [ADR-001](001_top_level_groups_as_anchor_point.md) for rationale). The `registries` table acts as an abstraction layer (see [ADR-007](007_database_schema.md)), minimizing API changes if the feature is later migrated to a different anchor level (e.g., organizations).
+Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups (see [ADR-001](001_top_level_groups_as_anchor_point.md) for rationale). The `registries` table acts as an abstraction layer (see [ADR-007](007_database_schema.md)), minimizing API changes if the feature is later migrated to a different anchor level (for example, organizations).
 
 ### API Classification
 
@@ -68,7 +68,7 @@ Management APIs use GitLab [REST API authentication](https://docs.gitlab.com/api
 **Registry Management:**
 
 - `GET /registries/:registry_id` - Get registry details
-- `PUT /registries/:registry_id` - Update registry settings (e.g., enabled flag)
+- `PUT /registries/:registry_id` - Update registry settings (for example, enabled flag)
 
 **Repository Listing:**
 
@@ -137,7 +137,7 @@ In this section, `:repository_type` can be either `repositories` (for local repo
 **Repository-Upstream Association:**
 
 - `POST /:format/virtual/repository_upstreams` - Associate an upstream with a virtual repository. Accepts either `remote_upstream_id` or `local_upstream_id` (mutually exclusive).
-- `PATCH /:format/virtual/repository_upstreams/:id` - Update association position. Only the `position` field is updatable.
+- `PATCH /:format/virtual/repository_upstreams/:id` - Update association position. Only the `position` field can be updated.
 - `DELETE /:format/virtual/repository_upstreams/:id` - Disassociate an upstream from a virtual repository
 
 **Remote Upstream Cache Entries:**
@@ -280,10 +280,10 @@ For NPM virtual repositories:
 ### Positive
 
 - **Clear separation of concerns**: Management APIs and Client APIs have distinct purposes, authentication mechanisms, and target audiences, reducing confusion and enabling independent evolution
-- **Consistent URL patterns**: The 2-level depth rule ensures predictable, learnable URL structures across all artifact types
+- **Consistent URL patterns**: The 2-level depth rule ensures predictable, easy-to-learn URL structures across all artifact types
 - **Shorter, more readable URLs**: Top-level routes for identifiable resources avoid deeply nested paths like `/registries/:registry_id/repositories/:repo_id/packages/:package_id`
 - **Future extensibility**: The design pattern easily accommodates additional package formats (PyPI, NuGet, Helm, etc.) without architectural changes. Management and Client APIs can evolve independently based on their respective requirements
-- **Migration-friendly design**: The `registries` abstraction layer means only one endpoint (`GET /groups/:group_id/registry`) ties the API to the top-level group anchor. If the feature migrates to a different anchor level (e.g., organizations), only this single endpoint needs to change
+- **Migration-friendly design**: The `registries` abstraction layer means only one endpoint (`GET /groups/:group_id/registry`) ties the API to the top-level group anchor. If the feature migrates to a different anchor level (for example, organizations), only this single endpoint needs to change
 
 ### Negative
 
