@@ -326,6 +326,18 @@ handbooklint:
     reports:
       codequality: handbook-codequality.json
 
+validate_redirects:
+  stage: build
+  needs: []
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache bash grep coreutils
+  script:
+    - ./scripts/redirects.sh validate
+  rules:
+    - <<: *merge-request-or-tag
+    - <<: *is-fork
+
 check_path_change:
   extends: .glab_job
   stage: build
