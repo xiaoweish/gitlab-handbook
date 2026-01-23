@@ -297,7 +297,7 @@ Attribute descriptions:
 - `ci.git.filter`: Partial clone filter (for example, `blob:none`)
 - `ci.git.strategy`: Git strategy used (`fetch`, `clone`, `none`)
 - `ci.artifact.type`: Artifact report type (`junit`, `coverage`, `archive`, etc.)
-- `ci.operation.error_message`: Error details for failed operations (set via Operation attributes, not function-specific)
+- `ci.operation.error_message`: Error details for failed operations (set through Operation attributes, not function-specific)
 
 #### Resource abstraction
 
@@ -328,42 +328,42 @@ and keeps the schema simple (one row = one resource operation).
 ```sql
 CREATE TABLE ci_finished_builds_telemetry
 (
-    build_id UInt64 DEFAULT 0,
-    project_id UInt64 DEFAULT 0,
-    runner_id UInt64 DEFAULT 0,
-    runner_manager_system_xid String DEFAULT '',
-    trace_id FixedString(32) DEFAULT '',
-    span_id FixedString(16) DEFAULT '',
-    parent_span_id FixedString(16) DEFAULT '',
-    traversal_path String DEFAULT multiIf(
+    build_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
+    project_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
+    runner_id UInt64 CODEC(DoubleDelta, LZ4) DEFAULT 0,
+    runner_manager_system_xid String CODEC(ZSTD(1)) DEFAULT '',
+    trace_id FixedString(32) CODEC(ZSTD(1)) DEFAULT '',
+    span_id FixedString(16) CODEC(ZSTD(1)) DEFAULT '',
+    parent_span_id FixedString(16) CODEC(ZSTD(1)) DEFAULT '',
+    traversal_path String CODEC(ZSTD(3)) DEFAULT multiIf(
       coalesce(project_id, 0) != 0, dictGetOrDefault('project_traversal_paths_dict', 'traversal_path', project_id, '0/'),
       '0/'
     ),
     span_name LowCardinality(String) DEFAULT '',
     status LowCardinality(String) DEFAULT '',
-    start_time DateTime64(6, 'UTC') DEFAULT 0,
-    finish_time DateTime64(6, 'UTC') DEFAULT 0,
+    start_time DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT 0,
     duration_ms UInt32 DEFAULT 0,
     retry_count UInt8 DEFAULT 0,
     resource_type LowCardinality(String) DEFAULT '',
     resource_operation LowCardinality(String) DEFAULT '',
-    resource_key String DEFAULT '',
+    resource_key String CODEC(ZSTD(1)) DEFAULT '',
     resource_hit LowCardinality(String) DEFAULT '',
     rx_bytes Int64 DEFAULT -1,
     tx_bytes Int64 DEFAULT -1,
-    metadata String DEFAULT '',
-    created_at DateTime64(6, 'UTC') DEFAULT now(),
-    version DateTime64(6, 'UTC') DEFAULT now(),
-    deleted Bool DEFAULT false
+    metadata String CODEC(ZSTD(3)) DEFAULT '',
+    created_at DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT now(),
+    version DateTime64(6, 'UTC') CODEC(Delta, ZSTD(1)) DEFAULT now(),
+    deleted Bool CODEC(ZSTD(1)) DEFAULT false
 )
 ENGINE = ReplacingMergeTree(version, deleted)
 PARTITION BY toYYYYMM(created_at)
-ORDER BY (project_id, build_id, span_name, start_time)
+ORDER BY (traversal_path, build_id, span_name, start_time)
 TTL created_at + INTERVAL 180 DAY;
 ```
 
 Notes:
 
+- Compression codecs are based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172) and should be validated with representative data before table creation.
 - `trace_id`, `span_id`, and `parent_span_id` store OTLP trace context as fixed-length hex strings. These enable
   reconstructing span hierarchies for CI Functions DAG execution, where functions can call other functions.
 - `status` captures span outcome: `success`, `failed`, or `skipped`. Enables filtering for failed operations.
@@ -382,8 +382,9 @@ Notes:
   offers direct path access, GitLab still supports ClickHouse 23.x and existing tables use `String` for JSON data.
   We follow this convention for consistency. The `resource_*` columns handle the most common query patterns;
   `metadata` is for less-frequently-queried fields.
-- The ORDER BY columns `(project_id, build_id, span_name, start_time)` also serve as the PRIMARY KEY for deduplication in ReplacingMergeTree.
-- `project_id` is first in ORDER BY to optimize queries filtering by project.
+- The ORDER BY columns `(traversal_path, build_id, span_name, start_time)` also serve as the PRIMARY KEY for deduplication in ReplacingMergeTree.
+- `traversal_path` is first in ORDER BY to optimize queries filtering by project or namespace hierarchy.
+- End time can be computed as `start_time + duration_ms` when needed; storing only `start_time` reduces storage.
 - `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
 - 180-day TTL matches existing time spans available in the GitLab dashboards.
 
@@ -394,28 +395,28 @@ The following diagram illustrates the span hierarchy for a typical job:
 ```mermaid
 gantt
     title CI Job Telemetry - Span Hierarchy Example (Job #12345)
-    dateFormat X
-    axisFormat %s
+    dateFormat HH:mm:ss
+    axisFormat %H:%M:%S
 
     section Depth 1 - Rails
-    job_lifecycle (root)           :crit, rails, 0, 180
+    job_lifecycle (root)           :crit, rails, 00:00:00, 3m
 
     section Depth 2 - Job Router
-    job_routing                    :active, jr1, 0, 5
-    admission_control              :active, jr2, after jr1, 3
+    job_routing                    :active, jr1, 00:00:00, 5s
+    admission_control              :active, jr2, after jr1, 3s
 
     section Depth 2 - Runner
-    job_execution                  :active, exec, 8, 170
+    job_execution                  :active, exec, 00:00:08, 170s
 
     section Depth 3 - CI Functions
-    prepare_executor               :prep, 8, 12
-    pull_image                     :pull, 12, 25
-    get_sources                    :git, 25, 35
-    restore_cache                  :cache, 35, 42
-    step_script                    :script, 42, 150
-    archive_cache                  :archive, 150, 158
-    upload_artifacts: junit        :up1, 158, 165
-    upload_artifacts: coverage     :up2, 165, 170
+    prepare_executor               :prep, 00:00:08, 4s
+    pull_image                     :pull, after prep, 13s
+    get_sources                    :git, after pull, 10s
+    restore_cache                  :cache, after git, 7s
+    step_script                    :script, after cache, 108s
+    archive_cache                  :archive, after script, 8s
+    upload_artifacts (junit)       :up1, after archive, 7s
+    upload_artifacts (coverage)    :up2, after up1, 5s
 ```
 
 The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
@@ -430,11 +431,11 @@ components, reusing existing infrastructure from GitLab Observability:
 
 1. **Enricher**: Consumes events from NATS and transforms OTLP spans into denormalized rows:
    - `span_name` ← OTLP span name
-   - `start_time`, `finish_time` ← OTLP span timestamps
-   - `duration_ms` ← computed from timestamps
+   - `start_time` ← OTLP span start timestamp
+   - `duration_ms` ← computed from OTLP span timestamps
    - `resource_type`, `resource_key`, `resource_operation`, `resource_hit` ← extracted from `ci.resource.*` span attributes
    - `metadata` ← all span attributes serialized as JSON string
-   - `project_id` ← extracted from job context in the OTLP resource attributes
+   - `project_id` ← extracted from OTLP resource attributes (used by ClickHouse to compute `traversal_path`)
 
    Enriched events are published back to NATS.
 
@@ -545,14 +546,15 @@ Field mapping:
 - `project_id` ← `resource.attributes["ci.project.id"]`
 - `runner_id` ← `resource.attributes["ci.runner.id"]`
 - `runner_manager_system_xid` ← `resource.attributes["ci.runner_manager.system_xid"]`
+- `traversal_path` ← computed automatically by ClickHouse from `project_id` through dictionary lookup
 - `trace_id` ← `span.traceId`
 - `span_id` ← `span.spanId`
 - `parent_span_id` ← `span.parentSpanId`
 - `span_name` ← `span.name`
 - `status` ← `attributes["ci.span.status"]`
 - `retry_count` ← `attributes["ci.operation.retry_count"]`
-- `start_time`, `finish_time` ← `span.startTimeUnixNano`, `span.endTimeUnixNano` (converted)
-- `duration_ms` ← computed from timestamps
+- `start_time` ← `span.startTimeUnixNano` (converted)
+- `duration_ms` ← computed from `span.endTimeUnixNano - span.startTimeUnixNano`
 - `resource_*` ← extracted from `ci.resource.*` span attributes
 - `rx_bytes` ← `attributes["ci.network.rx_bytes"]`
 - `tx_bytes` ← `attributes["ci.network.tx_bytes"]`
@@ -564,28 +566,28 @@ Field mapping:
 INSERT INTO ci_finished_builds_telemetry
   (build_id, project_id, runner_id, runner_manager_system_xid,
    trace_id, span_id, parent_span_id, span_name, status,
-   start_time, finish_time, duration_ms, retry_count,
+   start_time, duration_ms, retry_count,
    resource_type, resource_key, resource_operation, resource_hit,
    rx_bytes, tx_bytes, metadata)
 VALUES
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'EEE19B7EC3C1B174', '0000000000003039', 'restore_cache', 'success',
-   '2025-01-12 14:30:08.900', '2025-01-12 14:30:12.100', 3200, 0,
+   '2025-01-12 14:30:08.900', 3200, 0,
    'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true',
    52428800, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'FFF19B7EC3C1B175', '0000000000003039', 'step_script', 'success',
-   '2025-01-12 14:30:12.100', '2025-01-12 14:32:12.100', 120000, 0,
+   '2025-01-12 14:30:12.100', 120000, 0,
    '', '', '', '',
    0, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'AAA19B7EC3C1B176', '0000000000003039', 'upload_artifacts', 'success',
-   '2025-01-12 14:32:12.100', '2025-01-12 14:32:15.600', 3500, 0,
+   '2025-01-12 14:32:12.100', 3500, 0,
    'artifact', 'junit-report', 'upload', '',
    0, 1048576, '{"ci.artifact.type":"junit"}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'BBB19B7EC3C1B177', '0000000000003039', 'upload_artifacts', 'failed',
-   '2025-01-12 14:32:15.600', '2025-01-12 14:32:18.200', 2600, 2,
+   '2025-01-12 14:32:15.600', 2600, 2,
    'artifact', 'coverage-html', 'upload', '',
    0, 2097152, '{"ci.artifact.type":"coverage","ci.operation.error_message":"connection timeout"}');
 ```
@@ -800,7 +802,7 @@ are already available in both Rails and Go.
     {
       "name": "pull_image",
       "start_time": "2025-01-12T14:29:58.150Z",
-      "finish_time": "2025-01-12T14:30:00.000Z",
+      "duration_ms": 1850,
       "metadata": {
         "resource_type": "image",
         "resource_key": "registry.gitlab.com/mygroup/myproject/ci-image:v2.3.1",
@@ -811,7 +813,7 @@ are already available in both Rails and Go.
     {
       "name": "get_sources",
       "start_time": "2025-01-12T14:30:02.400Z",
-      "finish_time": "2025-01-12T14:30:08.900Z",
+      "duration_ms": 6500,
       "metadata": {
         "resource_type": "repository",
         "resource_key": "https://gitlab.com/mygroup/myproject.git",
@@ -823,7 +825,7 @@ are already available in both Rails and Go.
     {
       "name": "restore_cache",
       "start_time": "2025-01-12T14:30:08.900Z",
-      "finish_time": "2025-01-12T14:30:12.100Z",
+      "duration_ms": 3200,
       "metadata": {
         "resource_type": "cache",
         "resource_key": "ruby-gems-a1b2c3d4e5f6",
@@ -834,12 +836,12 @@ are already available in both Rails and Go.
     {
       "name": "step_script",
       "start_time": "2025-01-12T14:30:14.600Z",
-      "finish_time": "2025-01-12T14:32:30.000Z"
+      "duration_ms": 135400
     },
     {
       "name": "upload_artifacts",
       "start_time": "2025-01-12T14:32:35.500Z",
-      "finish_time": "2025-01-12T14:32:45.000Z",
+      "duration_ms": 9500,
       "metadata": {
         "resource_type": "artifact",
         "resource_key": "rspec-junit-report",
@@ -881,7 +883,7 @@ The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't sc
 
 1. **Materialized Views**: Create ClickHouse materialized views that aggregate metrics at useful granularities:
    - Hourly/daily cache hit rates per project
-   - p50/p95 span durations per span type and project
+   - p50/p95 span durations per span name and project
    - Rolling averages for trend detection
 
 1. **Baseline tables**: Store computed baselines (for example, 7-day rolling averages) that alerts can compare against
@@ -890,6 +892,11 @@ The MVC stores raw telemetry rows, which works for ad-hoc queries but doesn't sc
    - Cache hit rate drops below threshold
    - Artifact upload times exceed baseline by X%
    - New span types appear (potential misconfiguration)
+
+These alerting queries aggregate by `traversal_path` and `span_name`, making them independent of span nesting depth.
+Full trace reconstruction with span hierarchies (using `trace_id`, `span_id`, `parent_span_id`) is a separate,
+more complex use case - see [GitLab Observability Backend traces querying](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/query-api/traces/traces.go)
+for reference patterns if this becomes a requirement.
 
 This aggregation strategy will be designed in detail when we implement the alerting goal post-MVC.
 
@@ -1014,11 +1021,18 @@ Major direction changes during review:
    - Added custom executor consideration to Runner implementation open question
 
 1. **System-level metrics integration**: Aligned with [Epic &22](https://gitlab.com/groups/gitlab-org/quality/analytics/-/epics/22) requirements:
-    - Added `status` column (`success`/`failed`/`skipped`) to track span outcomes
-    - Added `retry_count` column for operations that support retries (cache, artifacts), sourced from `ci.operation.retry_count` attribute
-    - Added "Metadata attributes by function type" table documenting extended attributes:
-      - Git operations: `ci.git.depth`, `ci.git.filter`, `ci.git.strategy`
-      - Cache operations: `ci.cache.size_bytes`
-      - Artifact operations: `ci.artifact.size_bytes`, `ci.artifact.type`
-    - Added `ci.operation.*` namespace for operation-level attributes (`ci.operation.retry_count`, `ci.operation.error_message`)
-    - Updated data transformation example to show failed span with error in metadata
+   - Added `status` column (`success`/`failed`/`skipped`) to track span outcomes
+   - Added `retry_count` column for operations that support retries (cache, artifacts), sourced from `ci.operation.retry_count` attribute
+   - Added "Metadata attributes by function type" table documenting extended attributes:
+     - Git operations: `ci.git.depth`, `ci.git.filter`, `ci.git.strategy`
+     - Cache operations: `ci.cache.size_bytes`
+     - Artifact operations: `ci.artifact.size_bytes`, `ci.artifact.type`
+   - Added `ci.operation.*` namespace for operation-level attributes (`ci.operation.retry_count`, `ci.operation.error_message`)
+   - Updated data transformation example to show failed span with error in metadata
+
+1. **ClickHouse schema optimizations**:
+   - Added compression codecs based on [preliminary research](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/172)
+   - Removed `finish_time` column (end time = `start_time + duration_ms`)
+   - Changed ORDER BY from `(project_id, ...)` to `(traversal_path, ...)` for efficient namespace hierarchy queries
+   - Updated rate limiting to allow multiple requests per job per source (Runner, Job Router, Rails) with streaming support
+   - Clarified alerting queries are independent of span nesting depth
