@@ -23,7 +23,7 @@ Most of above-mentioned monitoring targets i.e. Resource Saturation and Aggregat
 
 The recurrent application errors are generally available in the GitLab Error Monitoring/[Sentry](https://new-sentry.gitlab.net/organizations/gitlab) tool. However, we are yet to integrate the service with the Error Monitoring tool. Please refer to this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/499067) to track the integration progress.
 
-Meanwhile, you may refer to the logs for any log messages with `ERROR` levels to look for application-related errors. **Logs** are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/logs?project=gitlab-runway-production).
+Meanwhile, you may refer to the logs for any log messages with `ERROR` levels to look for application-related errors. **Logs** are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/observability/logs?project=gitlab-runway-production).
 
 ### How to know if there is an SLO violation for the service?
 
@@ -37,7 +37,7 @@ In case the alertmanager failed to trigger a slack alert, we can always find the
 
 ### How to check the logs emitted by the service?
 
-Runway uses GCP Cloud Logs to manage logs emitted by the service. The logs for the service are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/logs?project=gitlab-runway-production).
+Runway uses GCP Cloud Logs to manage logs emitted by the service. The logs for the service are available [here](https://console.cloud.google.com/run/detail/us-east1/secret-detection/observability/logs?project=gitlab-runway-production).
 
 #### Additional References
 
