@@ -78,7 +78,7 @@ flowchart LR
     MRCT --> Analytics[Analytics & Observability]
     MRCT --> ExecTime[Pipeline Execution Time Optimization]
     MRCT --> ReviewEng[Review Engagement Enhancement]
-    MRCT --> PipeStab[Pipeline Stability Assurance]
+    MRCT --> PipeStab[Pipeline Stability Insights]
 
     Tools --> Triage[Triage Ops]
     Tools --> Roulette[GitLab Roulette]
