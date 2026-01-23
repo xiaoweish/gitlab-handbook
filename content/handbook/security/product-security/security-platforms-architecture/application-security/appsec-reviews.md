@@ -27,7 +27,7 @@ This means that the team owning the feature should continue with their developme
 and the expected time investment should be limited to the time necessary to answer
 questions asynchronously.
 
-Security issues found, if any, will be triaged following [the standard process](/handbook/security/product-security/application-security/runbooks/).
+Security issues found, if any, will be triaged following [the standard process](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/).
 Application security reviews allow us to discover vulnerabilities that exist in GitLab
 before they're discovered by a third party and, if the review is done for new features,
 we might catch the vulnerabilities even before they make it into a release. It reduces
@@ -177,7 +177,7 @@ These reviews are intended to be faster, more lightweight, and have a lower barr
 
 #### Larger scale initiatives
 
-To get started, create an issue in the [internal application security reviews repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/issues) using the [Appsec Review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_tempalte=AppSec%20Review). The complete process can be found at [here](/handbook/security/product-security/application-security/appsec-reviews/).
+To get started, create an issue in the [internal application security reviews repository](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/issues) using the [Appsec Review template](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-reviews/-/issues/new?issueable_tempalte=AppSec%20Review). The complete process can be found at [here](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/).
 
 Some use cases of this are for epics, milestones, reviewing for a common security weakness in the entire codebase, or larger features.
 
@@ -198,7 +198,7 @@ To help speed up a review, it's recommended to provide any or all of the followi
 
 ### What does the security process look like?
 
-The current process for larger scale internal application security reviews be found [here](/handbook/security/product-security/application-security/appsec-reviews/)
+The current process for larger scale internal application security reviews be found [here](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/)
 
 ### My changes have been reviewed by security, so is my project now secure?
 

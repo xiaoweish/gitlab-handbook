@@ -105,9 +105,9 @@ For critical product vulnerabilities that are being actively exploited or have p
 
 ### External Outreach
 
-Learn how to identify or remediate security issues using real examples with GitLab's [**Reproducible Vulnerabilities**](/handbook/security/product-security/application-security/reproducible-vulnerabilities/).
+Learn how to identify or remediate security issues using real examples with GitLab's [**Reproducible Vulnerabilities**](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-vulnerabilities/).
 
-Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/product-security/application-security/reproducible-builds/) for our build processes.
+Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-builds/) for our build processes.
 
 ## Success Metrics
 

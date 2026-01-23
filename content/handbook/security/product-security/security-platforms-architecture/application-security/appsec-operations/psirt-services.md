@@ -33,9 +33,9 @@ The PSIRT's responsibility includes the fifth and final Secure Developer Experie
 
 [**How to handle upstream security patches**](/handbook/security/product-security/psirt/runbooks/upstream-security-patches/)
 
-Learn how to identify or remediate security issues using real examples with GitLab's [**Reproducible Vulnerabilities**](/handbook/security/product-security/application-security/reproducible-vulnerabilities/).
+Learn how to identify or remediate security issues using real examples with GitLab's [**Reproducible Vulnerabilities**](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-vulnerabilities/).
 
-Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/product-security/application-security/reproducible-builds/) for our build processes.
+Learn how GitLab is implementing [**Reproducible Builds**](/handbook/security/product-security/security-platforms-architecture/application-security/reproducible-builds/) for our build processes.
 
 ## How to Contact the Product Security Incident Response Team
 

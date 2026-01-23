@@ -43,4 +43,4 @@ The following members of other functional teams are our stable counterparts:
 | Technical Writing | {{< member-by-name "Ashraf Khamis" >}}                                                |
 | UX                | TBD                                                                                  |
 | Support           | [TBD](/handbook/support/support-stable-counterparts/)                                |
-| AppSec            | [TBD](/handbook/security/product-security/application-security/stable-counterparts/) |
+| AppSec            | [TBD](/handbook/security/product-security/security-platforms-architecture/application-security/stable-counterparts/) |

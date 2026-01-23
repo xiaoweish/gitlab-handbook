@@ -28,7 +28,7 @@ Department tools and resources that collect, process, and store [RED](/handbook/
 ### Review Process
 
 Future work: At this time, we don't have defined process for architecture and
-implementation review like we have for [AppSec Reviews](/handbook/security/product-security/application-security/appsec-reviews/).
+implementation review like we have for [AppSec Reviews](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/).
 Such a process will be the responsibility of a future Security team.
 
 ## Requirements

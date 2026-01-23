@@ -119,4 +119,4 @@ Apply the correct labels and milestones in the SIRT issue so that we can track t
 
 [Family and Friends Days](/handbook/company/family-and-friends-day/) are days where GitLab publicly shuts down.
 There will be one AppSec engineer covering for each timezone region (AMER, EMEA, APAC) during each F&F Day.
-See [Holiday Coverage](/handbook/security/product-security/application-security/runbooks/holiday-coverage/) for more information.
+See [Holiday Coverage](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/holiday-coverage/) for more information.

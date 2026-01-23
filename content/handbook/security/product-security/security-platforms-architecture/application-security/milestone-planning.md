@@ -201,7 +201,7 @@ Application Security team members will use the milestone planning issue to revie
 
 ### Rotations
 
-[HackerOne](/handbook/security/product-security/psirt/runbooks/hackerone-process/) and [Triage](/handbook/security/product-security/application-security/runbooks/triage-rotation/) rotation issues are created through the [rotation management tool](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/rotation-management/) and automatically assigned to team members.
+[HackerOne](/handbook/security/product-security/psirt/runbooks/hackerone-process/) and [Triage](/handbook/security/product-security/security-platforms-architecture/application-security/runbooks/triage-rotation/) rotation issues are created through the [rotation management tool](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/rotation-management/) and automatically assigned to team members.
 
 If you need to swap one rotation, read our [Rotation tool's FAQ](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/tooling/rotation-management/-/tree/main?ref_type=heads#faq) on how to do it.
 
@@ -215,8 +215,8 @@ We can visualize all rotations and search for one in particular in [this rotatio
 - Does it have at least one DRI assigned and are they aware?
 - Are there dependencies? If so, document them.
 - Are there other stakeholders and are they looped in and aware?
-- Is the correct [`AppSecWorkType::` label](/handbook/security/product-security/application-security/metrics/capacity/#type-of-work-classification) set?
-- Is the [`AppSecWeight::` label](/handbook/security/product-security/application-security/metrics/capacity/#effort-classification) set?
+- Is the correct [`AppSecWorkType::` label](/handbook/security/product-security/security-platforms-architecture/application-security/metrics/capacity/#type-of-work-classification) set?
+- Is the [`AppSecWeight::` label](/handbook/security/product-security/security-platforms-architecture/application-security/metrics/capacity/#effort-classification) set?
 - Does it have the `Security::Division`, `Department::Product Security` and `Application Security Team` labels?
 - Across the whole milestone, is the total operational + project weight achievable?
 

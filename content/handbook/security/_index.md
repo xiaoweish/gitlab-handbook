@@ -65,7 +65,7 @@ To reflect this, we have structured the Security Division around four key tenets
   <tr>
       <td>
         <ul>
-            <li><a href="product-security/application-security/">Application Security</a></li>
+            <li><a href="product-security/security-platforms-architecture/application-security/">Application Security</a></li>
             <li><a href="product-security/infrastructure-security/">Infrastructure Security</a></li>
             <li><a href="product-security/security-platforms-architecture/">Security Platforms and Architecture</a></li>
             <li><a href="product-security/vulnerability-management/">Vulnerability Management</a></li>
@@ -333,4 +333,4 @@ our security automation initiatives.
 - [Security READMEs](/handbook/security/readmes/)
 - [Working in Security](/handbook/security/working-in-security.md)
 - [Contributing to GitLab the product as a Security team member](/handbook/security/contributing-to-gitlab-the-product/)
-- [Threat Modeling](product-security/application-security/threat-modeling/)
+- [Threat Modeling](product-security/security-platforms-architecture/application-security/threat-modeling/)

@@ -39,7 +39,7 @@ When creating a new project, please follow these steps:
 1. Projects should have [`Users can request access` setting disabled](https://docs.gitlab.com/ee/user/project/members/index.html#prevent-users-from-requesting-access-to-a-project) to discourage granting accidental external access.
 1. If needed, make sure to [set up a default CI/CD configuration](#cicd-configuration).
 1. If the project is part of work that is shipped to customers, add it to [projects_part_of_product.csv](https://gitlab.com/gitlab-data/analytics/blob/master/transform%2Fsnowflake-dbt%2Fdata%2Fprojects_part_of_product.csv) by opening an MR to that file or following the [process outlined by Engineering Productivity](/handbook/product/groups/product-analysis/engineering/dashboards).
-1. Help [AppSec](/handbook/security/product-security/application-security/) [categorize your new project](/handbook/security/product-security/application-security/inventory.md#how-to-categorize-projects).
+1. Help [AppSec](/handbook/security/product-security/security-platforms-architecture/application-security/) [categorize your new project](/handbook/security/product-security/security-platforms-architecture/application-security/inventory.md#how-to-categorize-projects).
 1. Enable the appropriate [security scanners](https://docs.gitlab.com/ee/user/application_security/).
 1. Onboard the project to Renovate (<https://gitlab.com/gitlab-org/frontend/renovate-gitlab-bot>), and set up a process to regularly triage findings and update dependencies
 1. If the repository is public, set up a [security mirror](https://gitlab.com/gitlab-org/release/docs/blob/master/general/security/mirrors.md).
@@ -102,6 +102,6 @@ To publish a project to a package repository, please follow [these directions](/
 ### Further Security Recommendations
 
 1. Do not store secrets as plaintext variables or rely on Masked environment variables for comprehensive secret management. Instead setup an [external secret storage solution](/handbook/security/external-secret-storage)
-1. Strongly consider [creating a threat model](/handbook/security/product-security/application-security/threat-modeling/howto/) for the project.
-1. Consider requesting an [AppSec review](/handbook/security/product-security/application-security/appsec-reviews/) when the project is more established.
+1. Strongly consider [creating a threat model](/handbook/security/product-security/security-platforms-architecture/application-security/threat-modeling/howto/) for the project.
+1. Consider requesting an [AppSec review](/handbook/security/product-security/security-platforms-architecture/application-security/appsec-reviews/) when the project is more established.
 1. Reach out to the AppSec team (`@gitlab-com/gl-security/appsec` and `#security_help`) for any further questions.

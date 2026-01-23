@@ -47,7 +47,7 @@ An internal release has the following phases:
    * The group relevant to the vulnerability/bug prepares the security fix on the GitLab security repositories.
    * Release managers merge the fix to the GitLab default branch.
    * The high-severity fix is deployed to GitLab multi-tenant production environment (GitLab.com).
-   * In case of a vulnerability, the [AppSec team](/handbook/security/product-security/application-security/#contacting-us)
+   * In case of a vulnerability, the [AppSec team](/handbook/security/product-security/security-platforms-architecture/application-security/#contacting-us)
      verifies that the vulnerability/bug has been remediated on GitLab.com.
 
 4. **Backports**: Security merge requests targeting N-1 and N-2 stable branches are prepared by the relevant group
