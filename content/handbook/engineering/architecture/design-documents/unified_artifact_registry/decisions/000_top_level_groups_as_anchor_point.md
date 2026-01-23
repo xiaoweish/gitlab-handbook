@@ -34,7 +34,7 @@ After consultation with the [Organizations team](/handbook/engineering/infrastru
 Other features initially designed for Organizations faced the same constraints and shifted to top-level groups:
 
 - [Security Dashboard](https://docs.gitlab.com/user/application_security/security_dashboard/)
--  [Compliance Center](https://docs.gitlab.com/user/compliance/compliance_center/)
+- [Compliance Center](https://docs.gitlab.com/user/compliance/compliance_center/)
 - [Value Stream Analytics](https://docs.gitlab.com/user/group/value_stream_analytics/)
 
 These features successfully adopted GitLab's [recommendation for organizational visibility](https://docs.gitlab.com/user/group/#group-structure):
