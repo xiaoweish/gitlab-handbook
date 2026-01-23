@@ -832,6 +832,8 @@ B. MSP Quote Creation Steps:
 - **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
 Refer to the [MSP step-by-step quoting guide](https://gitlab.highspot.com/items/67c87823e796e70b0f97a0c6?lfrm=srp.0) for further information.
 
+To process an MSP opportunity via GCP MCPO, please follow the steps found in the [MCPO Guide](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0#heading=h.tmgqqtdaciqf).
+
 More details on MSP Deal Registration can be found in the [Partner Ops handbook](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-msp-opportunities).
 
 #### Quoting Annual True-Ups
