@@ -10,7 +10,7 @@ This document is intended for **Gitaly engineers**, to become familiar with GitL
 
 Skim / read the following, focusing on an overview then on Gitaly:
 
-- [Production Architecture](../../../../infrastructure/production/architecture/)
+- [Production Architecture](../../../../infrastructure-platforms/production/architecture/)
 - [Monitoring](../../../../monitoring/#monitoring)
 
 Other useful links:

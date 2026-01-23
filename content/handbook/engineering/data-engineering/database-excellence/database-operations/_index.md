@@ -33,7 +33,7 @@ Systems or services explicitly not owned by us:
 
 | System name | Description | Owner and supported by | Extra info/Open questions |
 |-------------|-------------|------------------------|---------------------------|
-| Redis | There are several use cases such as caching, rate-limiting, sidekiq queueing. | [Tenant Scale](/handbook/engineering/infrastructure-platforms/tenant-scale/) | [Redis Architecture](/handbook/engineering/infrastructure/production/architecture/#redis-architecture) |
+| Redis | There are several use cases such as caching, rate-limiting, sidekiq queueing. | [Tenant Scale](/handbook/engineering/infrastructure-platforms/tenant-scale/) | [Redis Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/#redis-architecture) |
 | Data team systems |          | Data team |                          |
 | Self Managed databases|           | Self managed Support |               |
 

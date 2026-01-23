@@ -37,7 +37,7 @@ Exceptions to this policy will be tracked as per the [Information Security Polic
 ## References
 
 - [What is considered production](https://gitlab.com/gitlab-com/gl-security/security-assurance/sec-compliance/compliance/-/blob/master/production_definition.md)
-- [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
+- [Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/)
 - [Runbook: How to connect to a Database console using Teleport](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/teleport/Connect_to_Database_Console_via_Teleport.md)
 - [Runbook:  How to connect to a Rails Console using Teleport](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/teleport/Connect_to_Rails_Console_via_Teleport.md)
 - [Teleport](https://goteleport.com/docs/)

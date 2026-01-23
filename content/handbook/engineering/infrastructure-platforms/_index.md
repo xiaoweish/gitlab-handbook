@@ -399,11 +399,11 @@ All team members are encouraged to schedule time for personal development. The f
 
 ### Resources
 
-- [Production Architecture](/handbook/engineering/infrastructure/production/architecture/)
+- [Production Architecture](/handbook/engineering/infrastructure-platforms/production/architecture/)
 - [Operational Runbooks](https://gitlab.com/gitlab-com/runbooks)
 - [Environments](/handbook/engineering/infrastructure-platforms/environments/)
 - [Monitoring](/handbook/engineering/monitoring/)
-- [Readiness Reviews](/handbook/engineering/infrastructure/production/readiness/)
+- [Readiness Reviews](/handbook/engineering/infrastructure-platforms/production/readiness.md)
 - [Infrastructure Platforms Standards](/handbook/company/infrastructure-standards/)
 - [Career development and Internships in Infrastructure Platforms](/handbook/engineering/infrastructure-platforms/careers)
 
