@@ -146,6 +146,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - May require ongoing tuning as AutoDevOps v2 capabilities expand
 
 **Alternatives Considered**:
+
 - Microservices architecture: Requires building and maintaining multiple specialized services with complex orchestration
 - Rule-based system: Limited flexibility, difficult to improve over time, cannot handle novel scenarios
 - Custom ML models: High development cost, requires ML expertise, longer time-to-market
