@@ -58,8 +58,12 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     fi
     
     # Compare dates (YYYY-MM-DD format)
+    # Compare dates (YYYY-MM-DD format) - validate first
+    if ! date -d "$expires" >/dev/null 2>&1; then
+        echo "⚠️  Warning: $filename has invalid date format: $expires"
+        continue
+    fi
     if [[ "$expires" < "$TODAY" ]]; then
-        EXPIRED_COUNT=$((EXPIRED_COUNT + 1))
         EXPIRED_FILES+=("$file")
         
         # Extract description if available
