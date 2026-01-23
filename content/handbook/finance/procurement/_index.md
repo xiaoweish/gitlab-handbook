@@ -196,6 +196,7 @@ The amount of time for review and reaching execution is based on the details bel
 - **Existing vendors for renewals or upsells: 3-5 days**
   - Existing vendors generally require much less time as existing terms are in place which will underline the products and/or services being offered. That said, in the event GitLab is adding a new product and/or service, additional cycles may be required in order to amend the existing agreement.
   - :warning: You must either upload all complete contract terms (including attachments and amendments) or provide a direct link to an existing agreement. Indicate which sections cover your current request. For example, "See existing Master Service Agreement with Vendor XYZ (Zip req #67890), Amendment #3 covers the new software modules we're requesting". Do **not** provide general references like "covered under existing agreement with vendor" or assume legal can locate terms without guidance.
+    - Reach out to [#procurement](https://gitlab.enterprise.slack.com/archives/CPTMP6ZCK) for help finding existing terms.
 
 - **New vendors: 1-3+ weeks**
   - New vendors require the most amount of time as GitLab will be establishing terms and conditions for the first time, which will govern the use of the products and/or services being procured.
