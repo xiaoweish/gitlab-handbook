@@ -246,8 +246,9 @@ Each streamed span follows the [OTLP specification](https://opentelemetry.io/doc
 is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
-- **Parent span ID**: The job ID encoded as 16-character hex (enabling job correlation)
-- **Trace ID**: Required by OTLP; could be derived deterministically from job context (for example, hash of `job_id + start_time`) to avoid conflicts and enable correlation across sources
+- **Trace ID**: The job ID encoded as 32-character hex (simple, direct mapping enables easy job correlation)
+- **Span ID**: Derived deterministically from job context (for example, hash of `job_id + span_name + start_time`) to ensure uniqueness for each span
+- **Parent span ID**: The parent span's ID (for example, CI Function spans reference `job_execution` as parent)
 - **Timestamps**: `start_time` and `end_time` as OTLP timestamps (see [Open Question: Clock synchronization](#open-questions))
 - **Attributes**:
   - Core: `ci.span.status`
@@ -261,9 +262,9 @@ Example OTLP span for a cache restore operation in job `12345` (JSON representat
 ```json
 {
   "name": "restore_cache",
-  "traceId": "5B8EFFF798038103D269B633813FC60C",
+  "traceId": "00000000000000000000000000003039",
   "spanId": "EEE19B7EC3C1B174",
-  "parentSpanId": "0000000000003039",
+  "parentSpanId": "DDD19B7EC3C1B173",
   "startTimeUnixNano": "1736690408900000000",
   "endTimeUnixNano": "1736690412100000000",
   "status": { "code": "STATUS_CODE_OK" },
@@ -279,7 +280,7 @@ Example OTLP span for a cache restore operation in job `12345` (JSON representat
 }
 ```
 
-Note: `parentSpanId` is the job ID encoded as a 16-character hex string (`12345` → `0000000000003039`).
+Note: `parentSpanId` references the `job_execution` span (`DDD19B7EC3C1B173`), which is the Runner's root span for this job.
 
 Example spans for a complete job (simplified, showing key attributes):
 
@@ -503,10 +504,11 @@ components, reusing existing infrastructure from GitLab Observability:
 This example shows how a job with multiple CI Functions is transformed as it flows through the pipeline.
 Each streamed span results in a ClickHouse row.
 
-**Span ID encoding**: The Runner derives the job's root span ID from the job ID by encoding it as a
-zero-padded 16-character hex string: `fmt.Sprintf("%016x", jobID)`. For job ID `12345`, this produces
-`0000000000003039`. All CI Function spans use this as their `parentSpanId`, making the parent-child
-relationship explicit and enabling easy correlation without additional lookups.
+**Trace and span ID encoding**:
+
+- **Trace ID**: The job ID encoded as a zero-padded 32-character hex string: `fmt.Sprintf("%032x", jobID)`. For job ID `12345`, this produces `00000000000000000000000000003039`. All spans for the same job share this trace ID.
+- **Span IDs**: All span IDs (including the root span) are derived from job context (for example, hash of `job_id + span_name + start_time`) to ensure uniqueness across job executions.
+- **Parent span ID**: CI Function spans reference the `job_execution` span ID as their parent, establishing the hierarchy.
 
 **1. Runner streams OTLP spans (shown as batch for illustration):**
 
@@ -525,9 +527,9 @@ relationship explicit and enabling easy correlation without additional lookups.
       "spans": [
         {
           "name": "restore_cache",
-          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "traceId": "00000000000000000000000000003039",
           "spanId": "EEE19B7EC3C1B174",
-          "parentSpanId": "0000000000003039",
+          "parentSpanId": "DDD19B7EC3C1B173",
           "startTimeUnixNano": "1736690408900000000",
           "endTimeUnixNano": "1736690412100000000",
           "attributes": [
@@ -539,18 +541,18 @@ relationship explicit and enabling easy correlation without additional lookups.
         },
         {
           "name": "step_script",
-          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "traceId": "00000000000000000000000000003039",
           "spanId": "FFF19B7EC3C1B175",
-          "parentSpanId": "0000000000003039",
+          "parentSpanId": "DDD19B7EC3C1B173",
           "startTimeUnixNano": "1736690412100000000",
           "endTimeUnixNano": "1736690532100000000",
           "attributes": []
         },
         {
           "name": "upload_artifacts",
-          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "traceId": "00000000000000000000000000003039",
           "spanId": "AAA19B7EC3C1B176",
-          "parentSpanId": "0000000000003039",
+          "parentSpanId": "DDD19B7EC3C1B173",
           "startTimeUnixNano": "1736690532100000000",
           "endTimeUnixNano": "1736690535600000000",
           "attributes": [
@@ -561,9 +563,9 @@ relationship explicit and enabling easy correlation without additional lookups.
         },
         {
           "name": "upload_artifacts",
-          "traceId": "5B8EFFF798038103D269B633813FC60C",
+          "traceId": "00000000000000000000000000003039",
           "spanId": "BBB19B7EC3C1B177",
-          "parentSpanId": "0000000000003039",
+          "parentSpanId": "DDD19B7EC3C1B173",
           "startTimeUnixNano": "1736690535600000000",
           "endTimeUnixNano": "1736690538200000000",
           "attributes": [
@@ -591,7 +593,7 @@ The enricher parses the OTLP structure and produces one record per span:
 
 Field mapping:
 
-- `build_id` ← `span.parentSpanId` decoded from hex to integer (`0000000000003039` → `12345`), validated against `resource.attributes["ci.job.id"]`
+- `build_id` ← `resource.attributes["ci.job.id"]`
 - `project_id` ← `resource.attributes["ci.project.id"]`
 - `runner_id` ← `resource.attributes["ci.runner.id"]`
 - `runner_manager_system_xid` ← `resource.attributes["ci.runner_manager.system_xid"]`
@@ -620,22 +622,22 @@ INSERT INTO ci_finished_builds_telemetry
    rx_bytes, tx_bytes, metadata)
 VALUES
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '5B8EFFF798038103D269B633813FC60C', 'EEE19B7EC3C1B174', '0000000000003039', 'restore_cache', 'success',
+   '00000000000000000000000000003039', 'EEE19B7EC3C1B174', 'DDD19B7EC3C1B173', 'restore_cache', 'success',
    '2025-01-12 14:30:08.900', 3200, 0,
    'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true',
    52428800, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '5B8EFFF798038103D269B633813FC60C', 'FFF19B7EC3C1B175', '0000000000003039', 'step_script', 'success',
+   '00000000000000000000000000003039', 'FFF19B7EC3C1B175', 'DDD19B7EC3C1B173', 'step_script', 'success',
    '2025-01-12 14:30:12.100', 120000, 0,
    '', '', '', '',
    0, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '5B8EFFF798038103D269B633813FC60C', 'AAA19B7EC3C1B176', '0000000000003039', 'upload_artifacts', 'success',
+   '00000000000000000000000000003039', 'AAA19B7EC3C1B176', 'DDD19B7EC3C1B173', 'upload_artifacts', 'success',
    '2025-01-12 14:32:12.100', 3500, 0,
    'artifact', 'junit-report', 'upload', '',
    0, 1048576, '{"ci.artifact.type":"junit"}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
-   '5B8EFFF798038103D269B633813FC60C', 'BBB19B7EC3C1B177', '0000000000003039', 'upload_artifacts', 'failed',
+   '00000000000000000000000000003039', 'BBB19B7EC3C1B177', 'DDD19B7EC3C1B173', 'upload_artifacts', 'failed',
    '2025-01-12 14:32:15.600', 2600, 2,
    'artifact', 'coverage-html', 'upload', '',
    0, 2097152, '{"ci.artifact.type":"coverage","ci.operation.error_message":"connection timeout"}');
@@ -969,7 +971,7 @@ These signals can be correlated through shared trace context.
   "timestamp": "2025-01-12T14:30:10.123Z",
   "severity": "INFO",
   "body": "Restoring cache from ruby-gems-a1b2c3d4...",
-  "trace_id": "5B8EFFF798038103D269B633813FC60C",
+  "trace_id": "00000000000000000000000000003039",
   "span_id": "EEE19B7EC3C1B174"
 }
 ```
