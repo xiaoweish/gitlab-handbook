@@ -55,7 +55,7 @@ See more details and visuals in the [Localization management technology stack at
 ### AI-powered translation
 
 - **[Tech Docs AI-powered translation](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation)** - Google Cloud Vertex AI with Gemini LLM processing GitLab product documentation, using advanced NLP, chained prompt systems, multiple glossaries and style guide injection, and file transformations and validations
-- [GitLab Duo Agent Translation Platform](https://gitlab.com/gitlab-com/localization/gitlab-duo-agent-translation-platform) project with confugrations and specifications for the custom [GitLab Translation Agent](https://gitlab.com/explore/ai-catalog/agents/532/)
+- [GitLab Duo Agent Translation Platform](https://gitlab.com/gitlab-com/localization/gitlab-duo-agent-translation-platform) project with configurations and specifications for the custom [GitLab Translation Agent](https://gitlab.com/explore/ai-catalog/agents/532/)
 - **Emerging AI tools** - standalone projects in Claude in the early stages of prototype
 
 ### Content management system integrations
