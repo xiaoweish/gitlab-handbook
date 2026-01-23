@@ -226,30 +226,30 @@ In rare instances, there may be multiple reasons for a customer to be escalated 
 
 Escalation management is critical work that directly impacts customer renewals and satisfaction. To ensure this work is visible and measurable, CSMs must track their escalation engagement activities in Gainsight. This allows leadership to understand the time investment required for escalations and recognize this work in performance reviews.
 
-#### Why Track Escalation Engagements?
+### Why Track Escalation Engagements?
 
-- **Visibility**: Make escalation work visible to leadership and in performance metrics
-- **Accountability**: Document the time and effort CSMs invest in managing escalations
-- **Reporting**: Enable dashboards and reports showing escalation volume, time spent, and outcomes
-- **Recognition**: Ensure escalation management is recognized as high-value customer advocacy work
+- __Visibility__: Make escalation work visible to leadership and in performance metrics
+- __Accountability__: Document the time and effort CSMs invest in managing escalations
+- __Reporting__: Enable dashboards and reports showing escalation volume, time spent, and outcomes
+- __Recognition__: Ensure escalation management is recognized as high-value customer advocacy work
 
 #### How to Log Escalation Activities
 
-CSMs should log all escalation-related activities (calls, emails, internal coordination, updates, etc.) in the **Timeline tab of the Escalation CTA** in Gainsight. This is different from posting status updates to the customer timeline.
+CSMs should log all escalation-related activities (calls, emails, internal coordination, updates, etc.) in the __Timeline tab of the Escalation CTA__ in Gainsight. This is different from posting status updates to the customer timeline.
 
-**Step-by-step process:**
+__Step-by-step process:__
 
-1. **Open Gainsight and navigate to the Cockpit view**
+1. __Open Gainsight and navigate to the Cockpit view__
    - This is where you manage all CTAs for your accounts
 
-2. **Select the specific Escalation CTA**
+2. __Select the specific Escalation CTA__
    - Find the escalation CTA that was auto-created from the Salesforce escalation case
    - The CTA will be named based on the escalation case
 
-3. **Navigate to the Timeline tab within the CTA**
+3. __Navigate to the Timeline tab within the CTA__
    - Once inside the CTA, click on the Timeline tab
 
-4. **Log your escalation activities**
+4. __Log your escalation activities__
    - Add timeline entries for all escalation-related work:
      - Customer calls and meetings
      - Internal coordination calls with engineering, support, product, or leadership
@@ -287,10 +287,10 @@ flowchart TD
 
 #### Important Notes
 
-- **Start immediately**: Begin logging activities as soon as the escalation is opened, so all coordination work is captured from the start
-- **Be specific**: Include details about what was discussed, decisions made, and next steps in each timeline entry
-- **Current limitation**: Gainsight timeline entries do not currently track actual time spent (hours/minutes). Timeline entries only capture a start date/time. Once Gainsight adds time-tracking capabilities, CSMs will be able to log hours spent on escalation activities
-- **Distinction from Health Updates**: Health Updates (status updates about escalation progress) are separate from engagement activities. Both should be logged in the CTA Timeline, but engagement activities provide granular tracking of CSM work
+- __Start immediately__: Begin logging activities as soon as the escalation is opened, so all coordination work is captured from the start
+- __Be specific__: Include details about what was discussed, decisions made, and next steps in each timeline entry
+- __Current limitation__: Gainsight timeline entries do not currently track actual time spent (hours/minutes). Timeline entries only capture a start date/time. Once Gainsight adds time-tracking capabilities, CSMs will be able to log hours spent on escalation activities
+- __Distinction from Health Updates__: Health Updates (status updates about escalation progress) are separate from engagement activities. Both should be logged in the CTA Timeline, but engagement activities provide granular tracking of CSM work
 
 ### Closing the Escalation
 
