@@ -12,9 +12,7 @@ The Development Escalation process is no longer active. This process was initial
 
 ## What to Use Instead
 
-For escalations requiring subject matter expert support, please use the *
-*[Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)
-**.
+For escalations requiring subject matter expert support, please use the **[Tier 2 On-Call Program](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2/)**.
 
 For non-urgent issues, you can:
 
