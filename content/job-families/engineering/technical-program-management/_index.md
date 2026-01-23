@@ -5,7 +5,7 @@ description: "This page outlines the job families for both TPM ICs and Leaders"
 
 ## TPM Role Overview
 
-More information on the R&D PMO can be found on our team page.
+More information about the team, structure and areas of work can be found on the [R&D PMO Handbook Page](/handbook/product-development/r-and-d-pmo/)
 
 ### Key Competencies
 
