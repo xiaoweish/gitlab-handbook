@@ -8,6 +8,7 @@ This document identifies the key risks of migrating GitLab Runner to a CI Functi
 ## How to Use This Document
 
 This strategy serves as:
+
 - **Decision framework** for rollout and promotion choices throughout the migration
 - **Communication tool** between engineering, product, management, and customers
 - **Risk management guide** for identifying and addressing potential issues
@@ -16,6 +17,7 @@ This strategy serves as:
 Subsequent epics, issues, or test plans may be created following the direction outlined in this document.
 
 ### Out of Scope
+
 - Specific test cases or scenarios
 - Detailed test data requirements
 - Individual bug reports or defect tracking
@@ -23,13 +25,13 @@ Subsequent epics, issues, or test plans may be created following the direction o
 
 ## 1. Risk - Changes to the Runner might break backwards compatibility
 
-#### Risk / Impact: **HIGH / HIGH**
+### Risk / Impact: **HIGH / HIGH**
 
-#### Context
+### Context
 
 The GitLab Runner is used by many customers in many different ways. Having comprehensive passing unit, integration and end-to-end tests is not sufficient to be confident that changing the Runner architecture will not break customers in ways that haven't been considered.
 
-#### Mitigation
+### Mitigation
 
 Changes to the GitLab Runner architecture will be deployed in a phased roll-out:
 
@@ -56,7 +58,7 @@ Changes to the GitLab Runner architecture will be deployed in a phased roll-out:
      - The team considers the implementation stable and does not expect any revolutionary changes to how it works
 6. Phased deploy to remainder of GitLab Runners
 
-#### Considerations
+### Considerations
 
 - If something goes wrong on an edge, beta, and stable projects, the pilot runners should be turned off in the project settings. Giving the pilot runners the same names as the SaaS runners means the project pipeline will not be blocked while the issues are fixed
 - If something goes wrong on GitLab Runners not controlled by the CI Functions team, Runner platforms should know how to disable the new architecture by turning off a feature flag
@@ -64,17 +66,17 @@ Changes to the GitLab Runner architecture will be deployed in a phased roll-out:
 
 ## 2. Risk: Releasing many changes at once creates large blast radius when failures occur
 
-#### Risk / Impact: **HIGH / HIGH**
+### Risk / Impact: **HIGH / HIGH**
 
-#### Context
+### Context
 
 The Runner architecture migration to CI Functions requires extensive changes. Large releases create three key risks: higher failure probability, difficult issue isolation, and broader user impact due to the scale of changes.
 
-#### Mitigation
+### Mitigation
 
 Understand the path to production early. Release changes to the Runner architecture in small chunks. If practical, each build stage that is converted to a CI Function should be released separately.
 
-#### Considerations
+### Considerations
 
 - The team will be managing different versions of the Runner at the same time. For example:
   - Version A might have the script function turned on, and be deployed to internal GitLab Runners
@@ -83,26 +85,26 @@ Understand the path to production early. Release changes to the Runner architect
 
 ## 3. Risk: Inability to detect issues in production before customer impact
 
-#### Risk / Impact: **HIGH / HIGH**
+### Risk / Impact: **HIGH / HIGH**
 
-#### Context
+### Context
 
 During the phased rollout, issues may manifest in production that weren't caught by pre-production testing. Without comprehensive observability, the team would rely on customer reports to detect problems, leading to delayed response, broader impact, and erosion of customer trust.
 
 The Runner platforms team's existing dashboards collect combined metrics from both architectures. When new architecture Runners fail, these failures may be masked by successful old architecture runs, preventing early detection and automated alerting.
 
-#### Mitigation
+### Mitigation
 
 - Pilot runners Prometheus instances should alert on every error - everything needs to be investigated. This can be tuned as the solution matures
 - Metrics sent to Prometheus/Grafana in environments managed by the Runner platforms team:
-    - Should contain information about what Runner build stages are using CI Functions
-        - The shard/host could be configured with the feature flag turned on
-        - Each metric could have a label showing the configuration
-    - Should alert based on errors where the Runner is using only the new architecture
+  - Should contain information about what Runner build stages are using CI Functions
+    - The shard/host could be configured with the feature flag turned on
+    - Each metric could have a label showing the configuration
+  - Should alert based on errors where the Runner is using only the new architecture
 
 ## 4. Risk: Instability caused by Runner helper and Runner incompatibility
 
-#### Risk / Impact: **HIGH / MEDIUM**
+### Risk / Impact: **HIGH / MEDIUM**
 
 ### Context
 
@@ -110,7 +112,7 @@ Customers often update the GitLab Runner without updating the GitLab Runner Help
 
 If the runner helper binary is older than the runner binary, then new fields added to the JSON schema or the Protobuf may not be accepted by the runner helper, causing failed jobs.
 
-#### Mitigation
+### Mitigation
 
 - Remove JSON/YAML from the `RunRequest` payload, instead the Runner should convert the YAML to a Protobuf message
 - Build Protobuf messages to be forward and backward compatible [reference](https://protobuf.dev/programming-guides/proto3/#updating)
@@ -120,29 +122,29 @@ Asking the customer to upgrade their version of the Runner helper is a workaroun
 
 ## 5. Risk: The new CI Functions architecture could result in a performance degradation
 
-#### Risk / Impact: **MEDIUM / MEDIUM**
+### Risk / Impact: **MEDIUM / MEDIUM**
 
-#### Context
+### Context
 
 The migration to a CI Functions-based approach introduces potential performance bottlenecks such as network overhead, function cold starts, resource allocation, serialization costs, and increased complexity.
 
 Performance degradation would directly impact customer experience through longer job durations, potentially affecting developer productivity and CI/CD pipeline efficiency across GitLab's entire user base.
 
-#### Mitigation
+### Mitigation
 
 - CI Functions will be written as "built-ins", Go functions that are written directly in the Runner codebase. This mitigates performance risks because a network isn't needed to fetch the image. As it's a Go function, the CI Function will be automatically compiled for the architecture used by the Runner.
 - When promoting a new version of the Runner / build stage to a environment, the P50 latency should be verified to be within a set threshold. Failing to reach this threshold is considered a critical issue that should prevent promotion to the next environment.
-    - Edge/Beta: <= 25% acceptable
-    - Stable: <= 15% acceptable
-    - Internal: <= 10% target
-    - Public: <= 5% target
+  - Edge/Beta: <= 25% acceptable
+  - Stable: <= 15% acceptable
+  - Internal: <= 10% target
+  - Public: <= 5% target
 - Investigate if there are any performance tests for the GitLab Runner that could be extended to compare the old and new architecture performance.
 
 ## 6. Risk: Verifying working Runner across NxM dimensions could delay release
 
-#### Risk / Impact: **MEDIUM / LOW**
+### Risk / Impact: **MEDIUM / LOW**
 
-#### Context
+### Context
 
 Runner testing involves these key dimensions:
 
@@ -154,13 +156,13 @@ Runner testing involves these key dimensions:
 
 Testing every single possible combination would take hours, cost lots of money, and block critical releases.
 
-#### Mitigation
+### Mitigation
 
 Use Dogfooding on pilot projects to verify the Runner works in different setups. Ideally, each dimension should be tested somewhere, however this is likely not practical (such as testing all platforms).
 
 Each pilot project should test multiple dimensions. For example, the step-runner could run jobs with a Runner using docker+machine AWS linux/arm64, docker-autoscaler GCP linux/amd64, shell Azure windows/amd64, etc.
 
-#### Considerations
+### Considerations
 
 - Pilot projects may need to create Runners for different cloud providers, platforms and executors
 - Additional pilot projects that can be used include CI Functions projects used by the step runner. (changelog, create_gitlab_release, sign_files, upload_to_package_registry)
@@ -168,13 +170,13 @@ Each pilot project should test multiple dimensions. For example, the step-runner
 
 ## 7. Risk: Duplication of build stages may require features to be built in old and new architecture
 
-#### Risk / Impact: **MEDIUM / LOW**
+### Risk / Impact: **MEDIUM / LOW**
 
-#### Context
+### Context
 
 The CI Functions team is rewriting build stages as CI Functions. This is a complete rewrite, not a duplication of what currently exists. Any new features added to a current build stage or any bug fixes may require the change to be implemented twice. As changes are made by different teams, the Runner Core team may not be aware that the change to the old build stage also requires a change to the new build stage CI Function.
 
-#### Mitigation
+### Mitigation
 
 - The CI Functions team should communicate progress to Runner core so that everyone is aware when there are two implementations of the same build stage
 - If practical, unit and integration tests in the Runner should run using the build stage feature flag toggle on and off

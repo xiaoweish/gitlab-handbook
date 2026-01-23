@@ -6,9 +6,10 @@ toc_hide: true
 
 ## Context
 
-[CI Functions](../index.md) is an experimental GitLab product that needs substantial usage data before advancing to Beta status.
+[CI Functions](../index) is an experimental GitLab product that needs substantial usage data before advancing to Beta status.
 
 **The challenge:** We need evidence-based decisions, but customers typically wait for Beta or GA releases before adoption. This creates a chicken-and-egg problem:
+
 - We need usage to validate our architectural decisions
 - Customers need stability guarantees before committing to usage
 - We can't make informed decisions without real-world evidence

@@ -6,7 +6,7 @@ toc_hide: true
 
 ## Context
 
-THe [GitLab Steps](../index.md) name does not reflect how the product works or how the product integrates into the wider GitLab ecosystem.
+THe [GitLab Steps](../index) name does not reflect how the product works or how the product integrates into the wider GitLab ecosystem.
 
 ## Decision
 
