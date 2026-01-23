@@ -3,3 +3,4 @@ nodejs 22.20.0
 golang 1.25.4
 vale 3.13.0
 markdownlint-cli2 0.18.1
+yq 4.44.3
