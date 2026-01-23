@@ -208,6 +208,7 @@ is a span with:
 - **Attributes**:
   - Core: `ci.span.status`
   - Resource: `ci.resource.type`, `ci.resource.key`, `ci.resource.operation`, `ci.resource.hit`
+  - Network: `ci.network.rx_bytes`, `ci.network.tx_bytes`
   - Operation: `ci.operation.retry_count`, `ci.operation.error_message`
   - Extended: function-specific attributes (see [Metadata attributes by function type](#metadata-attributes-by-function-type))
 
@@ -229,7 +230,7 @@ Example OTLP span for a cache restore operation in job `12345` (JSON representat
     { "key": "ci.resource.key", "value": { "stringValue": "ruby-gems-a1b2c3d4e5f6" } },
     { "key": "ci.resource.operation", "value": { "stringValue": "restore" } },
     { "key": "ci.resource.hit", "value": { "boolValue": true } },
-    { "key": "ci.cache.size_bytes", "value": { "intValue": "52428800" } }
+    { "key": "ci.network.rx_bytes", "value": { "intValue": "52428800" } }
   ]
 }
 ```
@@ -279,22 +280,22 @@ If function authors want to emit custom metrics, the step-runner will provide a 
 
 In addition to the core columns, functions report extended attributes stored in the `metadata` JSON field:
 
-| Function | Metadata attributes |
-|----------|---------------------|
-| `pull_image` | - |
-| `get_sources` | `ci.git.depth`, `ci.git.filter`, `ci.git.strategy` |
-| `restore_cache` | `ci.cache.size_bytes` |
-| `archive_cache` | `ci.cache.size_bytes` |
-| `download_artifacts` | `ci.artifact.size_bytes`, `ci.artifact.type` |
-| `upload_artifacts` | `ci.artifact.size_bytes`, `ci.artifact.type` |
+| Function | Transfer columns | Metadata attributes |
+|----------|------------------|---------------------|
+| `pull_image` | `rx_bytes` = image size | - |
+| `get_sources` | `rx_bytes` = data pulled | `ci.git.depth`, `ci.git.filter`, `ci.git.strategy` |
+| `restore_cache` | `rx_bytes` = cache size | - |
+| `archive_cache` | `tx_bytes` = cache size | - |
+| `download_artifacts` | `rx_bytes` = artifact size | `ci.artifact.type` |
+| `upload_artifacts` | `tx_bytes` = artifact size | `ci.artifact.type` |
 
 Attribute descriptions:
 
+- `ci.network.rx_bytes`: Bytes received (downloaded) during the operation. Stored in `rx_bytes` column.
+- `ci.network.tx_bytes`: Bytes transmitted (uploaded) during the operation. Stored in `tx_bytes` column.
 - `ci.git.depth`: Clone/fetch depth (for example, `50` for shallow clone)
 - `ci.git.filter`: Partial clone filter (for example, `blob:none`)
 - `ci.git.strategy`: Git strategy used (`fetch`, `clone`, `none`)
-- `ci.cache.size_bytes`: Cache archive size in bytes
-- `ci.artifact.size_bytes`: Artifact size in bytes
 - `ci.artifact.type`: Artifact report type (`junit`, `coverage`, `archive`, etc.)
 - `ci.operation.error_message`: Error details for failed operations (set via Operation attributes, not function-specific)
 
@@ -348,6 +349,8 @@ CREATE TABLE ci_finished_builds_telemetry
     resource_operation LowCardinality(String) DEFAULT '',
     resource_key String DEFAULT '',
     resource_hit LowCardinality(String) DEFAULT '',
+    rx_bytes Int64 DEFAULT -1,
+    tx_bytes Int64 DEFAULT -1,
     metadata String DEFAULT '',
     created_at DateTime64(6, 'UTC') DEFAULT now(),
     version DateTime64(6, 'UTC') DEFAULT now(),
@@ -370,10 +373,16 @@ Notes:
   [Siphon-like hierarchy de-normalization](https://docs.gitlab.com/development/database/clickhouse/clickhouse_table_design_with_siphon/#create-a-hierarchy-lookup-optimized-table).
   The value is computed at insert time from a dictionary lookup.
 - `resource_type`, `resource_key`, `resource_operation`, and `resource_hit` enable efficient aggregation queries (for example, cache hit ratios) without JSON extraction. See [Resource abstraction](#resource-abstraction).
+- `rx_bytes` and `tx_bytes` track bytes received and transmitted during network operations. This enables transfer rate analysis
+  (`rx_bytes / duration_ms` for download speed) and cross-function aggregations. Populated based on function type:
+  downloads (`pull_image`, `get_sources`, `restore_cache`, `download_artifacts`) set `rx_bytes`;
+  uploads (`archive_cache`, `upload_artifacts`) set `tx_bytes`.
+  Default is `-1` (not reported/unavailable) to distinguish from `0` (reported as zero bytes). Use `WHERE rx_bytes >= 0` to filter to spans that reported the metric.
 - `metadata` is stored as `String` rather than ClickHouse's native `JSON` type. While the `JSON` type (stable since ClickHouse 24.1)
   offers direct path access, GitLab still supports ClickHouse 23.x and existing tables use `String` for JSON data.
   We follow this convention for consistency. The `resource_*` columns handle the most common query patterns;
   `metadata` is for less-frequently-queried fields.
+- The ORDER BY columns `(project_id, build_id, span_name, start_time)` also serve as the PRIMARY KEY for deduplication in ReplacingMergeTree.
 - `project_id` is first in ORDER BY to optimize queries filtering by project.
 - `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
 - 180-day TTL matches existing time spans available in the GitLab dashboards.
@@ -512,6 +521,8 @@ Field mapping:
 - `start_time`, `finish_time` ← `span.startTimeUnixNano`, `span.endTimeUnixNano` (converted)
 - `duration_ms` ← computed from timestamps
 - `resource_*` ← extracted from `ci.resource.*` span attributes
+- `rx_bytes` ← `attributes["ci.network.rx_bytes"]`
+- `tx_bytes` ← `attributes["ci.network.tx_bytes"]`
 - `metadata` ← remaining span attributes serialized as JSON (includes `ci.operation.error_message` for failed spans)
 
 **3. ClickHouse Exporter inserts multiple rows:**
@@ -521,24 +532,29 @@ INSERT INTO ci_finished_builds_telemetry
   (build_id, project_id, runner_id, runner_manager_system_xid,
    trace_id, span_id, parent_span_id, span_name, status,
    start_time, finish_time, duration_ms, retry_count,
-   resource_type, resource_key, resource_operation, resource_hit, metadata)
+   resource_type, resource_key, resource_operation, resource_hit,
+   rx_bytes, tx_bytes, metadata)
 VALUES
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'EEE19B7EC3C1B174', '0000000000003039', 'restore_cache', 'success',
    '2025-01-12 14:30:08.900', '2025-01-12 14:30:12.100', 3200, 0,
-    'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true', '{"ci.cache.size_bytes":52428800}'),
+   'cache', 'ruby-gems-a1b2c3d4', 'restore', 'true',
+   52428800, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'FFF19B7EC3C1B175', '0000000000003039', 'step_script', 'success',
    '2025-01-12 14:30:12.100', '2025-01-12 14:32:12.100', 120000, 0,
-   '', '', '', '', '{}'),
+   '', '', '', '',
+   0, 0, '{}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'AAA19B7EC3C1B176', '0000000000003039', 'upload_artifacts', 'success',
    '2025-01-12 14:32:12.100', '2025-01-12 14:32:15.600', 3500, 0,
-    'artifact', 'junit-report', 'upload', '', '{"ci.artifact.size_bytes":1048576,"ci.artifact.type":"junit"}'),
+   'artifact', 'junit-report', 'upload', '',
+   0, 1048576, '{"ci.artifact.type":"junit"}'),
   (12345, 67890, 1001, 'r_vMRp4ZzJkLy2',
    '5B8EFFF798038103D269B633813FC60C', 'BBB19B7EC3C1B177', '0000000000003039', 'upload_artifacts', 'failed',
    '2025-01-12 14:32:15.600', '2025-01-12 14:32:18.200', 2600, 2,
-    'artifact', 'coverage-html', 'upload', '', '{"ci.artifact.size_bytes":2097152,"ci.artifact.type":"coverage","ci.operation.error_message":"connection timeout"}');
+   'artifact', 'coverage-html', 'upload', '',
+   0, 2097152, '{"ci.artifact.type":"coverage","ci.operation.error_message":"connection timeout"}');
 ```
 
 The `traversal_path` column is computed automatically by ClickHouse using the `DEFAULT` expression
@@ -897,12 +913,29 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Which jobs are CPU-bound vs. I/O-bound?
    - Which jobs would benefit from larger instance types?
    - Are there resource-intensive spans that could be optimized?
+   - What is the disk write throughput for cache archiving?
+
+   **Proposed columns** (similar to `rx_bytes`/`tx_bytes` for network):
+   - `disk_read_bytes` (`Int64`): Bytes read from disk during the span
+   - `disk_write_bytes` (`Int64`): Bytes written to disk during the span
+   - `cpu_time_ms` (`Int64`): CPU time consumed (user + system)
+
+   All would default to `-1` (not reported) to distinguish from `0` (reported as zero), matching the pattern used for `rx_bytes`/`tx_bytes`.
+
+   **OTLP attributes**: `ci.disk.read_bytes`, `ci.disk.write_bytes`, `ci.cpu.time_ms`
+
+   **Use cases by function**:
+   - `pull_image`: disk writes (extracted layers), CPU (decompression)
+   - `restore_cache`: disk writes (extracted files), CPU (decompression)
+   - `archive_cache`: disk reads (source files), disk writes (archive), CPU (compression)
+   - `step_script`: varies by workload
 
    **Considerations**:
-   - The Runner would need to collect resource metrics from the executor (container stats, cgroup metrics)
-   - Granularity: job-level aggregates vs. per-span samples
-   - Additional columns in ClickHouse schema (for example, `cpu_usage_ms`, `memory_peak_bytes`, `disk_read_bytes`, `disk_write_bytes`)
+   - The Runner would need to collect resource metrics from the executor (container stats, cgroup metrics, `/proc` parsing)
+   - Per-span measurement requires capturing deltas before/after each span
+   - Not all executors can easily measure these (Docker executor vs. shell executor)
    - Impact on payload size and storage costs
+   - Could start with job-level aggregates and add per-span granularity later
 
 ## References
 
