@@ -72,7 +72,6 @@ Phone: (408) 712-3237
 
 </details>
 
-
 </details>
 
 ## Getting Started with Your Benefits
