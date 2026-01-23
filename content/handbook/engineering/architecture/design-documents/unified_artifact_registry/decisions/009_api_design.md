@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 006: High level API organization"
+title: "Unified Artifact Registry ADR 009: API Design"
 owning-stage: "~devops::package"
 description: "Decision on the API endpoints organization for the registry"
 toc_hide: true
@@ -10,11 +10,11 @@ toc_hide: true
 The Unified Artifact Registry requires a comprehensive API design with the following constraints:
 
 1. **Two API categories**: Management APIs to interact with registry concepts, and Artifact Management Client APIs that follow strict specifications to be used by specific clients.
-1. **Follow the database data organization**: The API endpoints are organized by artifact format, matching the database schema (see [ADR-004](004_high_level_database_organization.md)) where repositories have format-specific tables and fields. This one-to-one mapping simplifies implementation by avoiding complex multi-format abstractions and enables format-specific optimizations.
+1. **Follow the database data organization**: The API endpoints are organized by artifact format, matching the database schema (see [ADR-007](007_database_schema.md)) where repositories have format-specific tables and fields. This one-to-one mapping simplifies implementation by avoiding complex multi-format abstractions and enables format-specific optimizations.
 
 All API endpoints will be mounted to a base URL and common prefix which, among other things, will contain other metadata on the API such as the version. These will be determined during implementation. The specifications in this document omit this base path for readability.
 
-Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups (see [ADR-000](000_top_level_groups_as_anchor_point.md) for rationale). The `registries` table acts as an abstraction layer (see [ADR-004](004_high_level_database_organization.md)), minimizing API changes if the feature is later migrated to a different anchor level (e.g., organizations).
+Throughout this document, `groups` refers to **top-level groups only**. The Unified Artifact Registry is scoped to top-level groups, not nested subgroups (see [ADR-001](001_top_level_groups_as_anchor_point.md) for rationale). The `registries` table acts as an abstraction layer (see [ADR-007](007_database_schema.md)), minimizing API changes if the feature is later migrated to a different anchor level (e.g., organizations).
 
 ### API Classification
 

@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 005: System Requirements"
+title: "Unified Artifact Registry ADR 004: System Requirements"
 owning-stage: "~devops::package"
 description: "Infrastructure requirements and performance constraints for the Unified Artifact Registry"
 toc_hide: true
@@ -18,7 +18,7 @@ The registry must support:
 - **Distributed caching** for frequently accessed data, rate limiting, and session management
 - **Event-driven architecture** for real-time notifications and platform integration
 
-Technology choices fulfilling these requirements are documented in [ADR-008](008_technology_stack.md), based on the decision to build within the Rails monolith ([ADR-007](007_implementation_architecture.md)).
+Technology choices fulfilling these requirements are documented in [ADR-006](006_technology_stack.md), based on the decision to build within the Rails monolith ([ADR-005](005_implementation_architecture.md)).
 
 ## Decision
 
@@ -59,7 +59,7 @@ The Unified Artifact Registry requires the following infrastructure capabilities
 **Use Cases**:
 
 - Store actual artifact data (container layers, package files, binary blobs)
-- Support top-level group deduplication (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md))
+- Support top-level group deduplication (see [ADR-003](003_storage_deduplication_scope.md))
 - Enable efficient garbage collection and lifecycle management
 - Support multi-region replication and disaster recovery
 
@@ -158,7 +158,7 @@ Detailed infrastructure sizing, deployment topologies, and environment-specific 
 
 ## References
 
-- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups
-- [ADR-003: Content-Addressable Storage](003_content_addressable_storage.md) - Storage approach enabling deduplication
-- [ADR-007: Implementation Architecture](007_implementation_architecture.md) - Rails monolith decision
-- [ADR-008: Technology Stack](008_technology_stack.md) - Technology choices based on these requirements
+- [ADR-003: Storage Deduplication Scope](003_storage_deduplication_scope.md) - Deduplication scoped to top-level groups
+- [ADR-008: Content-Addressable Storage](008_content_addressable_storage.md) - Storage approach enabling deduplication
+- [ADR-005: Implementation Architecture](005_implementation_architecture.md) - Rails monolith decision
+- [ADR-006: Technology Stack](006_technology_stack.md) - Technology choices based on these requirements

@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 000: Top-Level Groups as Anchor Point"
+title: "Unified Artifact Registry ADR 001: Top-Level Groups as Anchor Point"
 owning-stage: "~devops::package"
 description: "Decision to anchor the Unified Artifact Registry to top-level groups rather than Organizations"
 toc_hide: true
@@ -49,7 +49,7 @@ This means:
 
 - All repositories, artifacts, lifecycle policies, and access controls belong to a top-level group
 - Storage and cost attribution are calculated at the top-level group boundary
-- Deduplication is scoped to the top-level group (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md))
+- Deduplication is scoped to the top-level group (see [ADR-003](003_storage_deduplication_scope.md))
 - Top-level groups serve as the isolation and sharding boundary
 
 This decision applies to the MVP and likely v1.0 releases. We will evaluate migrating to Organizations once they become available and stable across all installation types.
@@ -156,6 +156,6 @@ This is **deferred, not rejected**. Once Organizations become stable, we will co
 - [Organizations Team Handbook](/handbook/engineering/infrastructure-platforms/tenant-scale/organizations/)
 - [GitLab Group Structure Recommendation](https://docs.gitlab.com/user/group/#group-structure)
 - [Cells Design Document](../../cells/)
-- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - How scoping within top-level groups works
-- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Deduplication boundary
-- [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Database schema using `group_id`
+- [ADR-002: Top-Level Group Scope](002_top_level_group_scope.md) - How scoping within top-level groups works
+- [ADR-003: Storage Deduplication Scope](003_storage_deduplication_scope.md) - Deduplication boundary
+- [ADR-007: Database Schema](007_database_schema.md) - Database schema using `group_id`

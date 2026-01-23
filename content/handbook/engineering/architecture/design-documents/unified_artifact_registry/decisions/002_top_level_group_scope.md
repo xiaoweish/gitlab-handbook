@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 001: Top-Level Group Scope"
+title: "Unified Artifact Registry ADR 002: Top-Level Group Scope"
 owning-stage: "~devops::package"
 description: "Decision to scope the entire registry (repositories, artifacts, lifecycle policies, workspaces, etc.) to the top-level group rather than project or nested subgroup level"
 toc_hide: true
@@ -12,7 +12,7 @@ toc_hide: true
 
 This ADR determines where all registry components belong within a top-level group: artifacts, repositories, workspaces, lifecycle policies, access controls, cost tracking, and management capabilities.
 
-**Note**: See [ADR-000](000_top_level_groups_as_anchor_point.md) for why the registry anchors to top-level groups rather than Organizations.
+**Note**: See [ADR-001](001_top_level_groups_as_anchor_point.md) for why the registry anchors to top-level groups rather than Organizations.
 
 We could keep artifacts linked to projects or nested subgroups (similar to today's package and container registries) and aggregate them at the top-level group. The scope level choice affects:
 
@@ -35,14 +35,14 @@ This means:
 - Configure lifecycle policies, access controls, and security settings at the top-level group
 - Projects link to (rather than own) artifact repositories, consuming them through CI/CD integration
 
-**Note**: See [ADR-000](000_top_level_groups_as_anchor_point.md) for the recommendation to use a single dedicated top-level group for artifact management, particularly for Self-Managed and Dedicated installations with multiple top-level groups.
+**Note**: See [ADR-001](001_top_level_groups_as_anchor_point.md) for the recommendation to use a single dedicated top-level group for artifact management, particularly for Self-Managed and Dedicated installations with multiple top-level groups.
 
 Top-level groups serve as the primary boundary for:
 
 - All registry entities (repositories, workspaces, artifacts)
 - All management capabilities (lifecycle policies, access controls, analytics)
 - Storage and cost attribution
-- Storage deduplication scope (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md))
+- Storage deduplication scope (see [ADR-003](003_storage_deduplication_scope.md))
 
 ## Consequences
 
@@ -109,5 +109,5 @@ This approach retains hierarchy constraints, rename/move complexity, and perform
 
 ## References
 
-- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Related decision on deduplication scope within top-level groups
+- [ADR-003: Storage Deduplication Scope](003_storage_deduplication_scope.md) - Related decision on deduplication scope within top-level groups
 - [CI job token access control](https://docs.gitlab.com/ci/jobs/ci_job_token/#control-job-token-access-to-your-project) - GitLab documentation on controlling job token access

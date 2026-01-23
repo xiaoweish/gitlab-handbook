@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 004: High level database organization"
+title: "Unified Artifact Registry ADR 007: Database Schema"
 owning-stage: "~devops::package"
 description: "Data tables organization for the registry"
 toc_hide: true
@@ -21,7 +21,7 @@ Before diving into the decisions, a few notes on the following schemas. These ar
 
 - This document describes the core tables of the feature. Additional tables will be required for sub-features and are not described here. For example, see [Cleanup tasks](#cleanup-tasks) for background on auxiliary tables needed for blob storage cleanup.
 - Table names have been shortened for readability. They will share a common prefix that is not shown here (for example, `artifacts_registry_container_repositories`).
-- Throughout this document, `groups` refers to **top-level groups only**. See [ADR-000](000_top_level_groups_as_anchor_point.md) for why the registry anchors to top-level groups rather than Organizations.
+- Throughout this document, `groups` refers to **top-level groups only**. See [ADR-001](001_top_level_groups_as_anchor_point.md) for why the registry anchors to top-level groups rather than Organizations.
 - Several common columns, such as primary keys or timestamps, are omitted for clarity.
 - All tables will include a `group_id` column as the [Cells sharding key](https://docs.gitlab.com/ee/development/database/multiple_databases/#guidelines-on-choosing-a-sharding-key). This technical constraint for data partitioning is omitted from most table definitions below for clarity. Only the `registries` root table has a logical foreign key to `groups`; all other artifact registry tables reference `registries` through `registry_id`. The `blob_storage_*` tables are an exception and use `group_id` directly for two reasons: (1) deduplication must be enforced at the top-level group scope, requiring `group_id` to check for existing blobs before creating new ones, and (2) the blob storage feature is designed to be reusable outside the Unified Artifact Registry.
 
@@ -859,7 +859,7 @@ This blueprint establishes the high-level database primitives (attachment tracki
 
 The blob storage schema is designed to make registry-level storage usage calculations and attribution both accurate and efficient:
 
-- Blobs and attachments are scoped to a registry, and deduplication happens **within** a top-level group only (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)).
+- Blobs and attachments are scoped to a registry, and deduplication happens **within** a top-level group only (see [ADR-003](003_storage_deduplication_scope.md)).
 - `blob_storage_blobs` has **one row per unique stored blob per registry**: each physical object in object storage is represented once per registry.
 - Physical blobs and `blob_storage_blobs` records are cleaned up asynchronously when they lose all attachments (through the [cleanup process](#cleanup-tasks)), so `blob_storage_blobs` only references blobs that are still in use (or pending async deletion). As a result, storage usage queries do not need to filter by attachment counts.
 
@@ -945,5 +945,5 @@ Additionally, each artifact format has specific data that needs to be stored (fo
 
 ## References
 
-- [ADR-002: Organization-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (organization vs instance-wide)
+- [ADR-003: Storage Deduplication Scope](003_storage_deduplication_scope.md) - Detailed decision on deduplication scope
 - [Package Registry common tables decomposition](https://gitlab.com/groups/gitlab-org/-/work_items/16000) - Details the issues faced when storing common artifact related data in central tables.

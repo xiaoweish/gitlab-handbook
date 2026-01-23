@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 007: Implementation Architecture"
+title: "Unified Artifact Registry ADR 005: Implementation Architecture"
 owning-stage: "~devops::package"
 description: "Decision on whether to build the Unified Artifact Registry within the Rails monolith or as a satellite service"
 toc_hide: true
@@ -51,7 +51,7 @@ This means:
 - Feature flags use GitLab's system
 - Deployment follows standard release processes
 
-Technology choices following from this decision are documented in [ADR-008](008_technology_stack.md).
+Technology choices following from this decision are documented in [ADR-006](006_technology_stack.md).
 
 ## Consequences
 
@@ -71,7 +71,7 @@ Technology choices following from this decision are documented in [ADR-008](008_
 ### Mitigations
 
 - **Modular implementation**: Keep artifact registry code self-contained with [clear boundaries](https://docs.gitlab.com/development/software_design/#bounded-contexts) to facilitate extraction if needed
-- **Database decomposition**: Separate logical database isolates registry data (see [ADR-008](008_technology_stack.md))
+- **Database decomposition**: Separate logical database isolates registry data (see [ADR-006](006_technology_stack.md))
 
 ### Future Considerations
 
@@ -124,8 +124,8 @@ Management APIs in Rails, artifact transfers as a satellite service.
 
 ## References
 
-- [ADR-005: System Requirements](005_system_requirements.md)
-- [ADR-008: Technology Stack](008_technology_stack.md)
+- [ADR-004: System Requirements](004_system_requirements.md)
+- [ADR-006: Technology Stack](006_technology_stack.md)
 - [Original Proposal](https://gitlab.com/gitlab-org/gitlab/-/issues/568349)
 - [Database Migration Style Guide](https://docs.gitlab.com/ee/development/migration_style_guide/)
 - [Batched Background Migrations](https://docs.gitlab.com/ee/development/database/batched_background_migrations.html)

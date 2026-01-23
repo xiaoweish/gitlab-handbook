@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 003: Content-Addressable Storage"
+title: "Unified Artifact Registry ADR 008: Content-Addressable Storage"
 owning-stage: "~devops::package"
 description: "Decision to use content-addressable storage"
 toc_hide: true
@@ -36,12 +36,12 @@ We evaluated three approaches for managing deduplication:
 
 We identify all artifacts by their SHA256 content hash, enabling:
 
-- Automatic deduplication within top-level groups (identical content stored once per top-level group) - see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)
+- Automatic deduplication within top-level groups (identical content stored once per top-level group) - see [ADR-003](003_storage_deduplication_scope.md)
 - Immutable content paths (integrity verification through content hash)
 - Efficient storage utilization within top-level group boundaries
 - Clear integrity verification through hash comparison
 
-**Deduplication scope is limited to within individual top-level groups**, not instance-wide (see [ADR-002](002_top_level_group_scoped_storage_deduplication.md)). This provides storage efficiency within each top-level group while maintaining clear boundaries for security, predictable performance, and cost attribution.
+**Deduplication scope is limited to within individual top-level groups**, not instance-wide (see [ADR-003](003_storage_deduplication_scope.md)). This provides storage efficiency within each top-level group while maintaining clear boundaries for security, predictable performance, and cost attribution.
 
 ### Storage Path Strategy (Under Evaluation)
 
@@ -62,7 +62,7 @@ artifact_registry/
 
 Where:
 
-- `registry_hash`: SHA256 hash of the Registry ID (see [ADR-004](004_high_level_database_organization.md)) for registry isolation. Using the Registry ID rather than the top-level group ID ensures object storage paths remain stable if the feature's anchor point changes (for example, from top-level groups to Organizations)
+- `registry_hash`: SHA256 hash of the Registry ID (see [ADR-007](007_database_schema.md)) for registry isolation. Using the Registry ID rather than the top-level group ID ensures object storage paths remain stable if the feature's anchor point changes (for example, from top-level groups to Organizations)
 - `obj_key`: The content identifier (implementation options detailed below)
 - `upload_id`: UUID for temporary upload sessions
 
@@ -118,9 +118,9 @@ To be filled once a decision is made on the path and two-phase strategies descri
 
 ## References
 
-- [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group
-- [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (top-level group vs instance-wide)
-- [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Registry root table and database schema
+- [ADR-002: Top-Level Group Scope](002_top_level_group_scope.md) - The entire registry operates at the top-level group
+- [ADR-003: Storage Deduplication Scope](003_storage_deduplication_scope.md) - Detailed decision on deduplication scope (top-level group vs instance-wide)
+- [ADR-007: Database Schema](007_database_schema.md) - Registry root table and database schema
 - [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Shows ~95% of images are not shared across top-level namespaces
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
 - [Cells Design Document](../../cells/)

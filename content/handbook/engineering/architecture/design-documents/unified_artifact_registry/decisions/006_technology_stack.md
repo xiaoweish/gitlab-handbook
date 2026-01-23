@@ -1,5 +1,5 @@
 ---
-title: "Unified Artifact Registry ADR 008: Technology Stack"
+title: "Unified Artifact Registry ADR 006: Technology Stack"
 owning-stage: "~devops::package"
 description: "Technology choices for the Unified Artifact Registry based on system requirements and architecture decisions"
 toc_hide: true
@@ -7,7 +7,7 @@ toc_hide: true
 
 ## Context
 
-This ADR maps system requirements ([ADR-005](005_system_requirements.md)) to specific technologies, given the decision to build within the Rails monolith ([ADR-007](007_implementation_architecture.md)).
+This ADR maps system requirements ([ADR-004](004_system_requirements.md)) to specific technologies, given the decision to build within the Rails monolith ([ADR-005](005_implementation_architecture.md)).
 
 Building in Rails provides access to existing tooling for distribution, database migrations, [Geo support](https://docs.gitlab.com/development/geo/), and background migrations without additional infrastructure.
 
@@ -153,8 +153,8 @@ Using EventStore's abstraction in the MVP makes migration to NATS or other event
 
 ## References
 
-- [ADR-005: System Requirements](005_system_requirements.md)
-- [ADR-007: Implementation Architecture](007_implementation_architecture.md)
+- [ADR-004: System Requirements](004_system_requirements.md)
+- [ADR-005: Implementation Architecture](005_implementation_architecture.md)
 - [GitLab Object Storage Documentation](https://docs.gitlab.com/administration/object_storage/)
 - [GitLab NATS Abstraction](/handbook/engineering/architecture/abstractions/candidate/nats/)
 - [GitLab EventStore](https://docs.gitlab.com/ee/development/event_store.html)
