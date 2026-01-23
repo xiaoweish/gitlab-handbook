@@ -3,7 +3,7 @@ title: "DAP - Tool Approval Memory"
 status: proposed
 creation-date: "2026-01-20"
 authors: [ "@dbernardi" ]
-coach:
+coach: [ "@john-slaughter" ]
 approvers: [ ]
 owning-stage: "~devops::ai_powered"
 participating-stages: []
