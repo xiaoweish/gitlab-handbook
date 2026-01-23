@@ -212,6 +212,33 @@ The DRI owns the functions as outlined here:
 - Update the temporary escalation slack channel daily, at minimum
 - The escalation progress should also be communicated to the customer on a regular basis - expectation is 3 or more times a week depending on the situation.
 
+#### Tracking escalation work / engagement
+
+To ensure escalation management efforts are visible and measurable, CSMs should log all escalation-related activities in the CTA's timeline.
+
+__Workflow for tracking escalation work:__
+
+1. Navigate to the __Cockpit view__ in Gainsight
+2. Locate the __escalation CTA__ (auto-created from the Salesforce case)
+3. Go to the __Timeline tab__ within the CTA
+4. Log any escalation-related activity using the appropriate timeline entry type
+
+__Activities to track include:__
+
+- Customer update calls and emails
+- Internal coordination meetings with Engineering, Support, or Product teams
+- Status updates and progress tracking
+- Resolution activities and follow-ups
+
+__Why this matters:__
+
+- Makes escalation management work visible to leadership
+- Enables reporting on CSM time investment and effort
+- Supports capacity planning and performance reviews
+- Provides a complete audit trail for each escalation
+
+By tracking all activities in the CTA's timeline, reports can be generated showing escalation volume, time spent, and resolution outcomes across the team.
+
 Tips & Tricks:
 
 - Create a daily reminder (at afternoon before you leave, for example) in your Google calendar just for yourself to update the escalation case + temporary slack channel with latest status/next steps. This ensures everyone is kept informed.
