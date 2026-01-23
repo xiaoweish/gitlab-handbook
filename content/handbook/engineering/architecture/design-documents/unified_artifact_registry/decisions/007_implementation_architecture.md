@@ -61,7 +61,7 @@ This means:
 
 ### Negative
 
-- Registry scales with overall GitLab, not independently
+- Registry scales with GitLab, not independently. [Cells](https://docs.gitlab.com/ee/architecture/blueprints/cells/) may be required for GA on GitLab.com due to added load
 - Ruby/Rails only; cannot optimize with Go or Rust for high-throughput I/O
 - Adds size and complexity to the Rails application
 - Shares memory space with other features

@@ -421,7 +421,11 @@ each alternative solution/path.
 
 ## Decisions
 
-Key architectural decisions are documented as Architecture Decision Records (ADRs):
+Key architectural decisions are documented as Architecture Decision Records (ADRs).
+
+{{< note >}}
+Some ADRs include an **Open Questions** section capturing details not yet decided during the initial proposal. These do not block review and will be addressed in subsequent updates or new ADRs.
+{{< /note >}}
 
 0. [ADR-000: Top-Level Groups as Anchor Point](decisions/000_top_level_groups_as_anchor_point.md) - Why the registry anchors to top-level groups instead of Organizations
 1. [ADR-001: Top-Level Group Scope](decisions/001_top_level_group_scope.md) - The entire registry operates at the top-level group

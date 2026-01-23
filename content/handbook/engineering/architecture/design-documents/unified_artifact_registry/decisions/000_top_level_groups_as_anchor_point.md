@@ -121,6 +121,9 @@ If Organizations stabilize after GA:
   - Coordinated transition with other affected features
   - Single migration event for customers
   - Requires cross-team planning
+- **Option C**: Restrict to single top-level group per Organization
+  - 1:1 mapping simplifies migration
+  - Users not following the [single top-level group recommendation](#self-managed-and-dedicated) must consolidate first
 
 **Note**: The decision on whether the feature will be available at top-level group level, organization level, or both has not been made and is out of scope for this ADR. This will be evaluated when Organizations become stable.
 
@@ -141,6 +144,11 @@ Organizations remain the conceptually correct anchor point for enterprise artifa
 - Delays market entry and customer value delivery
 
 This is **deferred, not rejected**. Once Organizations become stable, we will consider appropriate measures.
+
+## Open Questions
+
+1. **Single top-level group enforcement**: For [Self-Managed and Dedicated](#self-managed-and-dedicated) customers, should we recommend or enforce a single top-level group?
+2. **Migration tooling scope**: If enforced, do we provide tooling to help customers consolidate from multiple top-level groups, or is this their responsibility?
 
 ## References
 
