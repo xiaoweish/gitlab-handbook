@@ -17,26 +17,60 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 ### Quick Start Resources
 
-- Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs.
 - Review the [2026 Benefits At A Glance](https://drive.google.com/file/d/1mWNnQw97V_tMrI9_uAvOoYojX7av8yjc/view) for benefits overview
 - See the [2026 US Benefits Guide](https://drive.google.com/file/d/1vC3BQ6rorJiu_6e7bO9kzKcD3nIBIEQT/view) for a full review of the GitLab Benefit Plans
+- Need help selecting a plan? Use the [2026 Flimp PlanSelect tool](https://flimpdecisions.net/welcome/633c8d6807f8b) to help you find the plan that best fits you and your family’s needs.
 - See the [2026 Cigna Formulary](https://drive.google.com/file/d/1b_YCRHDNsfHlgnc-ls0xwc173krF_RT7/view)
 - See our 2026 [Annual Rights Notices](https://drive.google.com/file/d/1YK79mgmrv3qwkD-7DqWF8ZfBlOTFsEoq/view)
 - See the [Transparency in Coverage](https://www.cigna.com/legal/compliance/machine-readable-files). These machine readable files are made available in response to the federal Transparency in Coverage Rule and include negotiated service rates and out-of-network allowed amounts between health plans and healthcare providers. The machine-readable files are formatted to allow researchers, regulators, and application developers to more easily access and analyze data.
 
+#### Important Documents, Archived Plans, Medicare Notices & Tax Documents
+
 <details markdown="1">
-<summary>Additional Important Documents, Archived Plans, Medicare Notices & Tax Documents</summary>
+<summary> Tax Documents: ACA Tax Form 1095-C: Health Coverage Statements & How to Request</summary>
+
+**IMPORTANT NOTICE:** This information explains how to access your ACA Form 1095-C, a tax statement that reports the health coverage GitLab offered to you as a full-time employee.
+
+GitLab no longer automatically mails paper 1095-C forms. This change is due to the Paperwork Burden Reduction Act (PBRA) enacted in December 2024.
+
+**Getting Your Form Online**
+
+Your 1095-C tax form is available through PlanSource:
+
+- Log into [PlanSource](https://drive.google.com/file/d/1py7C8ngTpVlYNSKG4If3yBw43dg3F6Ml/view)
+- Go to Documents > ACA Documents > List of your documents by years
+- Select the tax year you need, tax documents will be available to download no later than March 2nd
+
+**Requesting a Paper Copy by Mail**
+
+You can opt in to receiving a physical 1095-C form at any time by:
+
+- Logging into PlanSource and clicking "I want to receive my 1095-C by mail" on the ACA Documents screen, OR
+- Contacting Total Rewards using any method below
+
+Contact Total Rewards
+
+Email: total-rewards@gitlab.com
+Mail: GitLab Inc., 268 Bush Street #350, San Francisco, CA 94104
+Phone: (408) 712-3237
+
+</details>
+
+<details markdown="1">
+
+<summary>Additional Important Documents, Archived Plans, Medicare Notices</summary>
 
 - [Summary of Material Modifications](https://drive.google.com/file/d/1_j61NVNqUQ0A4RBWM3ihooRuf094QdWr/view?usp=sharing) from Jan 1, 2022
 - **Illinois Team Members:** [2023 Coverage Summary](https://drive.google.com/file/d/1LUjsk4eWyQIktMR1li_Mp0KIKQ2ZKarF/view?usp=sharing) per Illinois Consumer Coverage Disclosure Act
 - [2025 Calendar Year archived plans](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/77ba1198a74543f39ff60ff3c50a13aa5c88b89a/content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md)
-- **1095-C Tax Documents:** Access via PlanSource through your Workday profile
 
 **Medicare Resources:**
 
 - Our plans are Medicare-creditable; check the [2025 Annual Notice](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing) if you're Medicare-eligible
 - Visit [medicare.gov](http://medicare.gov/) or call 1-800-MEDICARE (1-800-633-4227)
 - Contact your State Health Insurance Assistance Program
+
+</details>
 
 </details>
 
