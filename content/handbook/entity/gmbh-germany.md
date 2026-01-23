@@ -593,6 +593,85 @@ All team members.
 2. Day 4+: Email [leaves@gitlab.com](mailto:leaves@gitlab.com) with dates
 3. Private insurance holders: Submit AU certificate by day 4
 
+### Education Leave (Bildungsurlaub)
+
+This policy outlines the entitlement and procedures for Bildungsurlaub (educational leave) in accordance with the applicable state law.
+
+<details markdown="1">
+
+<summary>Eligibility</summary>
+
+Team members are entitled to 5 working days of paid educational leave per calendar year. This entitlement applies after 6 months of continuous employment with the company. You can merge this year's and next year's entitlement to take 10 consecutive days.
+Part-time team members receive pro-rata entitlement based on their working hours.
+
+<details markdown="1">
+
+<summary>Eligibile Education Programs</summary>
+
+**Educational leave may be used for**:
+- Professional development courses directly related to current or future job responsibilities
+- General education courses (languages, political education, digital literacy, etc.)
+- Courses for civic engagement and personal development
+
+**Requirements**:
+- The course must be officially recognized as Bildungsurlaub by the relevant state authority
+- Course providers must present valid certification from the state education ministry
+- Courses must meet minimum hour requirements (typically 6 hours per day)
+
+<details markdown="1">
+
+<summary>Required Documentation</summary>
+
+**The application must include**:
+- Completed Bildungsurlaub application form (Issue template to be developed)
+- Course description and schedule
+- Official recognition certificate from the state authority
+- Confirmation of course fees and costs
+
+<details markdown="1">
+
+<summary>Approval Process</summary>
+
+- Applications will be submitted through the Growth & Development Fund (https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/) Issue should be submitted to your manager and People Business Partner (PBP) 
+(Note: a new issue template will be developed for this new policy)
+- The company will review and respond within 2-3 weeks
+- The company will consider whether the application meets the eligibility requirements above, and reserves the right to deny or postpone requests if: 
+- Multiple team members from the same department request leave during the same period
+- Critical business operations would be significantly impacted
+- The denial is justified under applicable state law
+
+**Once Approved**: Please submit Paid Time Off - Germany-Other Leave in Workday and link the approved issue in the comment section when submitting. Team members should coordinate with their team to minimize operational disruption.
+
+</details>
+
+<details markdown="1">
+
+<summary>Costs and Compensation</summary>
+
+**Salary**: Team members continue to receive their regular salary during Bildungsurlaub
+**Course fees**: Aligned to our Growth & Development budget guidelines, you will find details on reimbursement here(https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/#step-5---reimbursement).
+
+</details>
+
+<details markdown="1">
+
+<summary>Documentation</summary>
+
+**After completing the course, team members should**:
+- Provide a certificate of attendance by creating a HelpLab ticket with the Absence Management team who will add your certificate to your Workday profile
+- Submit a brief summary of key learnings (for professionally-related courses) to your manager
+- The company maintains records of all Bildungsurlaub taken for compliance purposes.
+
+</details>
+
+<details markdown="1">
+
+<summary>Relationship to Annual Leave</summary>
+
+Bildungsurlaub is **separate from and additional** to regular annual vacation leave (Erholungsurlaub). Educational leave days cannot be used to extend annual vacation.
+
+
+
 </details>
 
 ## Resources Available to You
