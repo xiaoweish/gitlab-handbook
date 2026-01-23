@@ -123,14 +123,22 @@ to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL stagi
 
 ```mermaid
 sequenceDiagram
-    participant Runner as GitLab Runner
-    participant KAS as Job Router (KAS)
-    participant Workhorse as GitLab Workhorse
-    participant Ingester as OTEL Ingester
-    participant NATS as NATS
-    participant Enricher as Enricher
-    participant Exporter as ClickHouse Exporter
-    participant CH as ClickHouse
+    box rgba(255, 180, 130, 0.5) Telemetry Sources
+        participant Runner as GitLab Runner
+        participant KAS as Job Router (KAS)
+    end
+    box rgba(180, 150, 220, 0.5) GitLab
+        participant Workhorse as GitLab Workhorse
+    end
+    box rgba(130, 200, 200, 0.5) Data Insights Platform
+        participant Ingester as OTEL Ingester
+        participant NATS as NATS
+        participant Enricher as Enricher
+        participant Exporter as ClickHouse Exporter
+    end
+    box rgba(130, 180, 255, 0.5) Storage
+        participant CH as ClickHouse
+    end
 
     Note over KAS,Workhorse: Job Router streams its own spans during scheduling
     KAS->>Workhorse: gRPC stream: job_pending span
@@ -220,17 +228,17 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
 then proxies the OTLP payload to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
 
-**Response codes**:
+**gRPC status codes**:
 
-- `202 Accepted`: Telemetry accepted for processing
-- `400 Bad Request`: Malformed OTLP payload or schema validation failure
-- `401 Unauthorized`: Invalid or missing job/runner token
-- `403 Forbidden`: Token valid but runner not assigned to this job
-- `404 Not Found`: Job ID does not exist
-- `413 Payload Too Large`: Exceeds 64 KB limit
+- `OK`: Span accepted for processing
+- `INVALID_ARGUMENT`: Malformed OTLP payload or schema validation failure
+- `UNAUTHENTICATED`: Invalid or missing job/runner token
+- `PERMISSION_DENIED`: Token valid but runner not assigned to this job
+- `NOT_FOUND`: Job ID does not exist
+- `RESOURCE_EXHAUSTED`: Rate limit exceeded or span too large
 
-**Error handling**: Validation failures return structured error responses. The Runner logs errors but does not
-retry or fail the job, as telemetry is non-critical.
+**Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
+fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with backoff.
 
 #### Request payload
 
@@ -745,9 +753,9 @@ This section analyzes security considerations for the telemetry endpoint.
 |---------|----------------|
 | Authentication | CI job and runner token |
 | Authorization | Runner-to-job assignment verification |
-| Input validation | JSON schema validation, allowlists |
-| Rate limiting | Per-job submission limit |
-| Size limiting | 64 KB payload, 100 functions max |
+| Input validation | Schema validation, allowlists |
+| Rate limiting | Per-stream rate limit, max spans per job |
+| Size limiting | 4 KB per span, 1000 spans max per job |
 | Data isolation | Project-scoped queries in ClickHouse |
 
 ## Relationship to GitLab Observability
