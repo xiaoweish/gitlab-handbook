@@ -609,11 +609,13 @@ Part-time team members receive pro-rata entitlement based on their working hours
 <summary>Eligible Education Programs</summary>
 
 **Educational leave may be used for**:
+
 - Professional development courses directly related to current or future job responsibilities
 - General education courses (languages, political education, digital literacy, etc.)
 - Courses for civic engagement and personal development
 
 **Requirements**:
+
 - The course must be officially recognized as Bildungsurlaub by the relevant state authority
 - Course providers must present valid certification from the state education ministry
 - Courses must meet minimum hour requirements (typically 6 hours per day)
@@ -623,6 +625,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 <summary>Required Documentation</summary>
 
 **The application must include**:
+
 - Completed Bildungsurlaub application form (Issue template to be developed)
 - Course description and schedule
 - Official recognition certificate from the state authority
@@ -632,8 +635,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 
 <summary>Approval Process</summary>
 
-- Applications will be submitted through the [Growth & Development Fund](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/). Issue should be submitted to your manager and People Business Partner (PBP)
-(Note: a new issue template will be developed for this new policy)
+- Applications will be submitted through the [Growth & Development Fund](/handbook/people-group/learning-and-development/growth-and-development/). Issue should be submitted to your manager and People Business Partner (PBP). Note: a new issue template will be developed for this new policy
 - The company will review and respond within 2-3 weeks
 - The company will consider whether the application meets the eligibility requirements above, and reserves the right to deny or postpone requests if: 
 - Multiple team members from the same department request leave during the same period
@@ -649,7 +651,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 <summary>Costs and Compensation</summary>
 
 **Salary**: Team members continue to receive their regular salary during Bildungsurlaub
-**Course fees**: Aligned to our Growth & Development budget guidelines, you will find details on reimbursement [here](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/#step-5---reimbursement).
+**Course fees**: Aligned to our Growth & Development budget guidelines, you will find details on reimbursement [here](/handbook/people-group/learning-and-development/growth-and-development/#step-5---reimbursement).
 
 </details>
 
@@ -658,6 +660,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 <summary>Documentation</summary>
 
 **After completing the course, team members should**:
+
 - Provide a certificate of attendance by creating a HelpLab ticket with the Absence Management team who will add your certificate to your Workday profile
 - Submit a brief summary of key learnings (for professionally-related courses) to your manager
 - The company maintains records of all Bildungsurlaub taken for compliance purposes.
