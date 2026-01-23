@@ -147,7 +147,7 @@ For obvious bugs or outages:
 
 ## Requesting new data connectors
 
-If you need Glean to index a new system (or make a major change to an existing connector), please request it in *[**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
+If you need Glean to index a new system (or make a major change to an existing connector), please request it in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
 
 **To request a new data connector:**
 
