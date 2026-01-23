@@ -289,3 +289,8 @@ For NPM virtual repositories:
 
 - **Dual authentication systems**: Maintaining two authentication approaches (GitLab standard + protocol-specific) increases implementation and testing complexity
 - **Human-friendly URLs**: The 2-level depth rule has a heavy reliance on identifiers. Human-friendly URLs could challenge this design choice, which means they will require a different URL structure.
+
+## Open Questions
+
+1. **Human-friendly URLs**: How to support name-based URLs (repository and artifact names) alongside ID-based URLs?
+2. **Mixed-format artifact listing**: Should the API support listing artifacts of all types in a unified view? Current design uses format-specific endpoints (`/registries/:registry_id/:format/repositories`), but a unified listing could simplify UI implementation for cross-format views.

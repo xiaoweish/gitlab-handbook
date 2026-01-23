@@ -111,6 +111,11 @@ The decision on storage path strategy and upload approach will be made during de
 
 To be filled once a decision is made on the path and two-phase strategies described above.
 
+## Open Questions
+
+1. **Storage path strategy**: Use content hash directly as object key, or use random identifiers with hash stored in database metadata?
+2. **Two-phase upload strategy**: Use move-based approach (container registry pattern) or confirm-in-place approach (CI artifacts pattern)?
+
 ## References
 
 - [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group

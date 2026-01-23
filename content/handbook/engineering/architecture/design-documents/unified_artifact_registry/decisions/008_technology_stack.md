@@ -146,6 +146,11 @@ Using EventStore's abstraction in the MVP makes migration to NATS or other event
 3. **Event bus limitations (MVP)**: Redis Pub/Sub lacks persistence; migration to NATS will be needed for advanced event sourcing
 4. **Analytics latency**: ClickHouse may have higher latency than real-time metrics systems
 
+## Open Questions
+
+1. **Dedicated logical database**: Should the Unified Artifact Registry use a dedicated logical database for isolation, following the `main`/`ci` pattern?
+2. **Analytics engine**: Is ClickHouse the right choice for analytics and cost tracking, or is another technology better suited?
+
 ## References
 
 - [ADR-005: System Requirements](005_system_requirements.md)
