@@ -379,23 +379,16 @@ Bitsight's Daily Alerting is leveraged to establish a system for continuously mo
 
 ### TPRM Approval Windows
 
-The Security Risk team has established approval windows dictating the lifecycle of our TPRM assessments and their reliance in approving requisitions, after which a new assessment must be completed prior to approval of subsequent requisitions to ensure continued adherence to GitLab's regulatory and due diligence requirements. These windows are defined in alignment with the nature of the requisition, sensitivity of data shared, and **origin** of data shared.
+The Security Risk team has established approval windows dictating the lifecycle of our TPRM assessments and their reliance in approving requisitions, after which a new assessment must be completed prior to approval of subsequent requisitions to ensure continued adherence to GitLab's regulatory and due diligence requirements. These windows are defined in alignment with the nature of the requisition, sensitivity of data shared, and the Critical System Tier
 
-**Operational Data:** Data pertaining solely to GitLab's internal operations (employees, systems, processes). Breach impact is contained to GitLab.
-**External Data:** Data pertaining to customers, candidates, partners, or other third parties. Breach impact extends beyond GitLab with regulatory and reputational consequences.
+| Critical System Tier | Assessment Scope | Approval Window |
+| --- | --- | --- |
+| Tier 1 Mission Critical | Full Scope | 12 months |
+| Tier 2 Business Critical | Full Scope | 12 months |
+| Tier 3 Business Operational | Full Scope | 24 months |
+| Tier 4 Administrative | Reduced Scope | 24 months |
 
-- **Tier 1 Vendors:** [Tier 1](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) vendors or vendors otherwise being transmitted Red customer data are subject to a 12-month approval window from the previous assessment.
-  - **Assessment Scope:** Full
-  - **Example:** Cloud infrastructure providers, logging platforms
-- **Tier 2 - 3 Vendors (External Data):** [Tier 2 - 3](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) vendors responsible for processing any amount of Orange data pertaining to customers, prospects, users, or other external parties are subject to a 12-month approval window from the previous assessment.
-  - **Assessment Scope:** Full
-  - **Example:** Marketing platforms, CRM systems processing prospect and customer contact data
-- **Tier 2 - 3 Vendors (Operational Data):** [Tier 2 - 3](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) vendors responsible for Orange data pertaining exclusively to GitLab team members, with no processing of data belonging to external parties, are subject to a 24-month approval window from the previous assessment. These vendors typically support centralized, enterprise-wide functions or maintain persistent access to internal systems.
-  - **Assessment Scope:** Reduced
-  - **Example:** Benefits providers, HR platforms, payroll processors
-- **Tier 4 Vendors:** [Tier 4 Vendors](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) are subject to a 24-month approval window, as these commonly are leveraged on an individual-use basis or otherwise have limited data processing, and are generally individual-use or transactional with limited or no ongoing access.
-  - **Assessment Scope:** Reduced
-  - **Example:** Productivity tools, swag fulfillment
+Professional services providers with access to **Red** data are assessed in alignment with our Tier 1 Mission Critical requirements. Providers with access to **Orange** data are assessed in alignment with our Tier 3 Business Operational requirements.
 
 Requisitions must be reviewed to determine whether a scope change has occurred since the previous assessment that could indicate a material change in the data transmitted to the vendor. See the [Material Changes](#material-changes) section for guidance.
 
