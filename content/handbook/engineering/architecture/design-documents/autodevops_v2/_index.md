@@ -164,9 +164,9 @@ The following areas require careful design decisions and will be documented in s
 - Notification and alert strategies
 - Handling user rejection or customization of recommendations
 
-## Key Design Decisions
+## Architecture Decision Records
 
-### Decision 1: Implement core logic as a Foundational Agent
+### ADR 1: Implement core logic as a Foundational Agent
 
 **Context**: AutoDevOps v2 requires sophisticated capabilities including project analysis, pipeline generation, configuration validation, failure investigation, and interactive assistance. These capabilities span multiple domains (code analysis, CI/CD expertise, debugging) and require continuous learning and adaptation.
 
@@ -191,7 +191,7 @@ The following areas require careful design decisions and will be documented in s
 - Rule-based system: Limited flexibility, difficult to improve over time, cannot handle novel scenarios
 - Custom ML models: High development cost, requires ML expertise, longer time-to-market
 
-### Decision 2: AI-Driven Component Selection with Explainability
+### ADR 2: AI-Driven Component Selection with Explainability
 
 **Context**: AutoDevOps v2 needs to intelligently select components based on project analysis, but users must understand and trust the recommendations.
 
@@ -207,7 +207,7 @@ The following areas require careful design decisions and will be documented in s
 - The agent needs to balance reusability with maintainability and clarity
 - May only recommend GitLab-maintained and organization's internal components
 
-### Decision 3: Focus on CI only for MVP
+### ADR 3: Focus on CI only for MVP
 
 **Context**: AutoDevOps v2 must balance ambition with delivery risk. CD (Continuous Deployment) introduces significantly higher complexity and risk than CI (Continuous Integration).
 
@@ -234,19 +234,30 @@ The following areas require careful design decisions and will be documented in s
 - Include CD in MVP: Higher implementation complexity, increased security risk, longer delivery timeline.
 - Hybrid approach with limited CD: Still requires sensitive credential handling and approval workflows.
 
-### Decision 4: Complementary feature as the CI Pipeline Language Service
+### ADR 4: Complementary feature as the CI Pipeline Language Service
 
-The [CI Pipeline Language Service](https://gitlab.com/groups/gitlab-org/editor-extensions/-/work_items/158) proposal
-aims to improve the pipeline authoring experience by:
-- Supporting multiple IDEs out of the box bringing UX where users feel more productive.
-- Supporting pipeline visualizations.
-- Showing inline and contex-aware autosuggestions and documentation
-- Integrating seamlessly with Duo (to make changes or ask questions)
-- Integrating with CI catalog (components and functions)
+**Context**: AutoDevOps v2 generates initial pipelines and provides recommendations, but users need tools to understand, customize, and maintain their CI/CD configurations. A dedicated pipeline authoring experience would improve usability and reduce friction.
 
-AutoDevOps v2 can help new users and new projects generate their first `.gitlab-ci.yml` tailored to their project.
-AutoDevOps v2 will bring AI-powered and project-tailored CI configurations to users.
-Users can then start customizing it according to their needs.
+**Decision**: Position the [CI Pipeline Language Service](https://gitlab.com/groups/gitlab-org/editor-extensions/-/work_items/158) as a complementary feature to AutoDevOps v2, rather than building pipeline authoring capabilities directly into AutoDevOps v2.
+
+**Rationale**:
+- **Separation of concerns**: AutoDevOps v2 focuses on generation and recommendations; CI Pipeline Language Service handles authoring and editing experience
+- **Broader impact**: CI Pipeline Language Service benefits all pipeline authors, not just AutoDevOps v2 users
+- **Reduced scope**: Allows AutoDevOps v2 to focus on core intelligence without building comprehensive IDE/editor features
+- **Synergistic integration**: Both features enhance each other—AutoDevOps v2 generates initial configurations that users refine with CI Pipeline Language Service
+- **Faster delivery**: Enables parallel development of both features without blocking each other
+
+**Rationale for CI Pipeline Language Service capabilities**:
+- Supporting multiple IDEs brings productivity where users feel most comfortable
+- Pipeline visualizations help users understand execution flow and dependencies
+- Inline, context-aware autosuggestions and documentation reduce learning curve
+- Seamless Duo integration enables users to ask questions and request changes naturally
+- Integration with CI catalog (components and functions) enables discoverability and reuse
+
+**Trade-offs**:
+- Requires coordination between two separate features
+- Users must adopt both tools to get full benefit
+- Depends on CI Pipeline Language Service development timeline
 
 ## Threat Model
 
