@@ -123,7 +123,7 @@ Once we have a sufficient pool of refined issues, we can proceed with milestone 
     - If the PM identifies an issue that must go in the next milestone but is not yet labelled as "workflow::ready for development", they must flag that as early as possible and loop in a team member to refine the issue.
 5. Issue Labels
     - The Product manager adds the correct `code-creation-priority` labels to indiciate the importance of each issue
-    - The Engineering Manager adds the ["Deliverable" label](/handbook/product-development/how-we-work/product-development-flow/#required-statuses) to items we commit to focusing on in this milestone
+    - The Engineering Manager adds the ["Deliverable" label](/handbook/product-development/how-we-work/product-development-flow/#required-labels) to items we commit to focusing on in this milestone
     - Mark issues that exceed predicted capacity as "Stretch"
 
 ## Role of Team Members
