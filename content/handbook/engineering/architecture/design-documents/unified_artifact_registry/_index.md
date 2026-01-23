@@ -432,6 +432,7 @@ Some ADRs include an **Open Questions** section capturing details not yet decide
 2. [ADR-002: Top-Level Group-Scoped Storage Deduplication](decisions/002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups rather than instance-wide
 3. [ADR-003: Content-Addressable Storage](decisions/003_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
 4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
-5. [ADR-005: System Requirements and Technology Stack](decisions/005_system_requirements_and_technology_stack.md) - Infrastructure components and performance/scale requirements
+5. [ADR-005: System Requirements](decisions/005_system_requirements.md) - Infrastructure requirements and performance constraints
 6. [ADR-006: High level API organization](decisions/006_high_level_api_organization.md) - API endpoints organization for the registry
 7. [ADR-007: Implementation Architecture](decisions/007_implementation_architecture.md) - Rails monolith vs satellite service decision
+8. [ADR-008: Technology Stack](decisions/008_technology_stack.md) - Technology choices based on requirements and architecture

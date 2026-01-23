@@ -51,6 +51,8 @@ This means:
 - Feature flags use GitLab's system
 - Deployment follows standard release processes
 
+Technology choices following from this decision are documented in [ADR-008](008_technology_stack.md).
+
 ## Consequences
 
 ### Positive
@@ -69,7 +71,7 @@ This means:
 ### Mitigations
 
 - **Modular implementation**: Keep artifact registry code self-contained with [clear boundaries](https://docs.gitlab.com/development/software_design/#bounded-contexts) to facilitate extraction if needed
-- **Database decomposition**: Separate logical database isolates registry data (see [ADR-005](005_system_requirements_and_technology_stack.md))
+- **Database decomposition**: Separate logical database isolates registry data (see [ADR-008](008_technology_stack.md))
 
 ### Future Considerations
 
@@ -122,7 +124,8 @@ Management APIs in Rails, artifact transfers as a satellite service.
 
 ## References
 
-- [ADR-005: System Requirements and Technology Stack](005_system_requirements_and_technology_stack.md)
+- [ADR-005: System Requirements](005_system_requirements.md)
+- [ADR-008: Technology Stack](008_technology_stack.md)
 - [Original Proposal](https://gitlab.com/gitlab-org/gitlab/-/issues/568349)
 - [Database Migration Style Guide](https://docs.gitlab.com/ee/development/migration_style_guide/)
 - [Batched Background Migrations](https://docs.gitlab.com/ee/development/database/batched_background_migrations.html)
