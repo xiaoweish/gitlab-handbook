@@ -955,7 +955,8 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 1. **Job Router telemetry**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/)
    (KAS Job Router Module) handles job scheduling before the Runner sees the job. Each component (Runner, Job Router)
-   sends telemetry directly to Workhorse - the Job Router is an optional link in the chain that contributes its own spans.
+   sends telemetry directly to Workhorse - the Job Router is an optional link in the chain that contributes
+   its own spans.
 
    Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
    - `job_pending`: Time waiting in queue
