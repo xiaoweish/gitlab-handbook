@@ -180,7 +180,9 @@ Team members who have worked for the company for less than one year are entitled
 
 Team members must take at least 7 weeks of maternity leave after the child is born.  After the 7th week of leave, the mother can choose to return to work and transfer the remaining maternity leave period to her spouse.
 
-Maternity leave runs concurrently with [GitLab's Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).  About 30 days before the expected due date, team members should enter their time away into 'Workday' by selecting the label `Parental Leave`.
+Maternity leave runs concurrently with [GitLab's Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave). Please note that because Israel’s social security benefit amount will be deposited directly into your bank account, GitLab is unable to proactively calculate and provide top-up pay until you have received all 15 weeks of statutory paid maternity leave. Instead, you will need to present a letter outlining the total maternity leave benefits received from the government. Then, payroll be able to calculate your top-up pay and ensure you have received 100% of pay for 16 weeks total. The Absence Management team will send you a reminder email asking for the letter at the end of the 15 week paid period.
+
+About 30 days before the expected due date, team members should enter their time away into 'Workday' by selecting the label `Parental Leave`.
 
 ### Adoption Leave
 
