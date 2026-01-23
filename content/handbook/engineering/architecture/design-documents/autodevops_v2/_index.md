@@ -75,6 +75,7 @@ After the initial pipeline commit, AutoDevOps v2 will autonomously observe pipel
 This autonomous loop reduces manual intervention and enables projects to achieve working pipelines without requiring users to debug and fix issues manually. The system maintains a record of all fixes applied, enabling users to review and understand what changes were made to their pipeline configuration.
 
 **Key constraints**:
+
 - Fixes are limited to configuration and dependency issues that can be safely resolved without human judgment
 - Complex failures requiring architectural changes or external dependencies remain flagged for user review
 - All automated changes are committed with clear commit messages documenting the issue and fix applied
@@ -129,6 +130,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 **Decision**: Implement the core logic of AutoDevOps v2 as a foundational agent based on a modified version of [CI/CD Expert Agent](https://gitlab.com/explore/ai-catalog/agents/1169/) from the GitLab AI Catalog, rather than building discrete microservices or rule-based systems.
 
 **Rationale**:
+
 - **Unified intelligence**: A foundational agent can seamlessly handle multiple tasks (project analysis, pipeline generation, validation, debugging, user assistance) with consistent reasoning and context awareness
 - **Leverages proven expertise**: The Agent will understand GitLab CI/CD patterns, best practices, and common issues, reducing development time and improving quality
 - **Adaptability**: Agent-based approach enables continuous improvement through tuning and feedback without requiring architectural changes
@@ -137,6 +139,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - **Extensibility**: Agent framework enables adding new capabilities (e.g., security analysis, performance optimization) without redesigning core architecture
 
 **Trade-offs**:
+
 - Depends on foundational agent platform stability and performance
 - Requires careful prompt engineering and validation to ensure reliable outputs
 - Agent responses must be validated before taking actions (commits, pipeline execution)
@@ -154,12 +157,14 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 **Decision**: Implement AI-driven component selection of GitLab-maintained and organization-level components with clear explanations of why each component is recommended, enabling users to accept, customize, or reject recommendations.
 
 **Rationale**:
+
 - Provides intelligent, context-aware recommendations
 - Maintains user agency and control
 - Builds trust through transparency
 - Enables continuous improvement through user feedback
 
 **Trade-offs**:
+
 - The agent needs to balance reusability with maintainability and clarity
 - May only recommend GitLab-maintained and organization's internal components
 
@@ -183,10 +188,12 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
   Relies on project-specific details that cannot be deduced from repository context alone.
 
 **Trade-offs**:
+
 - Limits initial value proposition to pipeline quality and testing.
 - Defers deployment automation to future phases.
 
 **Alternatives Considered**:
+
 - Include CD in MVP: Higher implementation complexity, increased security risk, longer delivery timeline.
 - Hybrid approach with limited CD: Still requires sensitive credential handling and approval workflows.
 
@@ -197,6 +204,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 **Decision**: Position the [CI Pipeline Language Service](https://gitlab.com/groups/gitlab-org/editor-extensions/-/work_items/158) as a complementary feature to AutoDevOps v2, rather than building pipeline authoring capabilities directly into AutoDevOps v2.
 
 **Rationale**:
+
 - **Separation of concerns**: AutoDevOps v2 focuses on generation and recommendations; CI Pipeline Language Service handles authoring and editing experience
 - **Broader impact**: CI Pipeline Language Service benefits all pipeline authors, not just AutoDevOps v2 users
 - **Reduced scope**: Allows AutoDevOps v2 to focus on core intelligence without building comprehensive IDE/editor features
@@ -204,6 +212,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - **Faster delivery**: Enables parallel development of both features without blocking each other
 
 **Rationale for CI Pipeline Language Service capabilities**:
+
 - Supporting multiple IDEs brings productivity where users feel most comfortable
 - Pipeline visualizations help users understand execution flow and dependencies
 - Inline, context-aware autosuggestions and documentation reduce learning curve
@@ -211,6 +220,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - Integration with CI catalog (components and functions) enables discoverability and reuse
 
 **Trade-offs**:
+
 - Requires coordination between two separate features
 - Users must adopt both tools to get full benefit
 - Depends on CI Pipeline Language Service development timeline
@@ -222,6 +232,7 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 **Decision**: Prioritize reading and analyzing `AGENTS.md` files (when present) as a primary source of project context, supplemented by automated project structure analysis and dependency detection.
 
 **Rationale**:
+
 - **Rich contextual information**: AGENTS.md files contain explicit documentation of project structure, build procedures, testing strategies, and deployment considerations written by project maintainers
 - **Accuracy and reliability**: Maintainer-provided information is more accurate than inferred patterns, reducing false assumptions and incorrect pipeline generation
 - **Handles edge cases**: Captures non-standard project structures, polyglot projects, and custom build processes that automated detection struggles with
@@ -230,11 +241,13 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - **Aligns with community standards**: AGENTS.md is gaining adoption as a best practice for documenting agent-readable project information
 
 **Trade-offs**:
+
 - Depends on projects maintaining accurate AGENTS.md files
 - Requires fallback to automated analysis for projects without AGENTS.md
 - Agent must handle inconsistent or outdated AGENTS.md content gracefully
 
 **Alternatives Considered**:
+
 - Rely solely on automated project analysis: Limited accuracy for complex or non-standard projects, requires extensive CI/CD variable configuration
 - Require AGENTS.md as mandatory: Blocks adoption for existing projects without documentation
 - Use only file structure heuristics: Misses important project-specific context and best practices
