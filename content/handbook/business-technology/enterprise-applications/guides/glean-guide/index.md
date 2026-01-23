@@ -147,18 +147,18 @@ For obvious bugs or outages:
 
 ## Requesting new data connectors
 
-If you need Glean to index a new system (or make a major change to an existing connector), submit a request via HelpLab (ServiceNow) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
+If you need Glean to index a new system (or make a major change to an existing connector), please request it in *[**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
 
 **To request a new data connector:**
 
-1. Go to the HelpLab request form
+1. Post your request in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG)
 2. Include:
-   - System name and business owner.
-   - Data classification (public, internal, restricted/red).
-   - Who needs it and typical use cases.
-   - Any timelines or dependencies (for example, specific customers or projects).
+   - System name and business owner
+   - Data classification (public, internal, restricted/red)
+   - Who needs it and typical use cases
+   - Any timelines or dependencies (for example, specific customers or projects)
 
-The owning teams will triage, prioritize, and respond via the HelpLab ticket.
+The owning teams will review, prioritize, and respond.
 
 ### Share Your Best Practices
 
@@ -166,7 +166,7 @@ Found a great way to use Glean? Help other team member by sharing your use case!
 
 **How to share:**
 
-1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), click the ⚡ lightning bolt icon
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), insert the command `/glean` in the text box
 2. Select "Glean - Share Glean Use Case"
 3. Fill out the quick form (2-3 minutes)
 4. Submit!
