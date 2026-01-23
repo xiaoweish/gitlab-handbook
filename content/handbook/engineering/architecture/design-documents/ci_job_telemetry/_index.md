@@ -601,7 +601,7 @@ The Runner collects timing data for each CI Function during execution.
 It calls the telemetry endpoint after the job completes (including after `after_script` and artifact upload).
 Key implementation points:
 
-1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to collect structured function data
+1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to collect structured function data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
 1. **Graceful degradation**: If the endpoint call fails, log the error but do not fail the job
 1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting the telemetry call.
@@ -900,6 +900,32 @@ for reference patterns if this becomes a requirement.
 
 This aggregation strategy will be designed in detail when we implement the alerting goal post-MVC.
 
+### CI job log correlation
+
+The trace context (`trace_id`, `span_id`) included in telemetry spans enables future correlation with CI job logs.
+OTLP defines three observability signals: **traces** (what we're building), **logs**, and **metrics**.
+These signals can be correlated through shared trace context.
+
+**Future scenario**: CI job log lines could be enriched with trace context during collection:
+
+```json
+{
+  "timestamp": "2025-01-12T14:30:10.123Z",
+  "severity": "INFO",
+  "body": "Restoring cache from ruby-gems-a1b2c3d4...",
+  "trace_id": "5B8EFFF798038103D269B633813FC60C",
+  "span_id": "EEE19B7EC3C1B174"
+}
+```
+
+This would enable:
+
+- **Log-to-trace navigation**: Click a log line to see the span it belongs to
+- **Trace-to-log drill-down**: From a slow `restore_cache` span, jump to its log output
+- **Cross-signal queries**: "Show me logs for all failed `upload_artifacts` spans in this project"
+
+This correlation is a natural extension once CI job logs are ingested into an OTLP-compatible system.
+
 ## Open Questions
 
 The following questions (non-exhaustive) need team discussion before finalizing the design:
@@ -1036,3 +1062,5 @@ Major direction changes during review:
    - Changed ORDER BY from `(project_id, ...)` to `(traversal_path, ...)` for efficient namespace hierarchy queries
    - Updated rate limiting to allow multiple requests per job per source (Runner, Job Router, Rails) with streaming support
    - Clarified alerting queries are independent of span nesting depth
+
+1. **CI job log correlation**: Added future consideration for correlating telemetry spans with CI job logs through shared trace context (`trace_id`, `span_id`)
