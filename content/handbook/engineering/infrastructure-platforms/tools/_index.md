@@ -12,4 +12,4 @@ The Platforms section builds and maintains various tools to help deploy, operate
 | [Stage Group Ownership Index](https://gitlab-com.gitlab.io/gl-infra/platform/stage-groups-index/)              | Index of stage groups and their owned objects                |
 | [Stage Group Error Budgets](https://dashboards.gitlab.net/dashboards/f/stage-groups/stage-groups)              | Objective metrics to determine the reliability of a service |
 | [Service Maturity Model](/handbook/engineering/infrastructure-platforms/service-maturity-model/) | Overview of each service's operating capabilities            |
-| [Runway](/handbook/engineering/infrastructure/platforms/tools/runway)                  | GitLab's internal Platform as a Service implementation       |
+| [Runway](/handbook/engineering/infrastructure-platforms/tools/runway)                  | GitLab's internal Platform as a Service implementation       |

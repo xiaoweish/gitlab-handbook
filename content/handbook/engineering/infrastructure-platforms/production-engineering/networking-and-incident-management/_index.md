@@ -36,7 +36,7 @@ The Networking and Incident Management team focuses on:
 
 ## How We Work
 
-We follow [Infrastructure Platforms Project Management practices](/handbook/engineering/infrastructure/platforms/project-management/).
+We follow [Infrastructure Platforms Project Management practices](/handbook/engineering/infrastructure-platforms/project-management/).
 
 As a new team within Production Engineering, we are currently establishing our workflows and processes. We'll continue to update this page as our team evolves.
 

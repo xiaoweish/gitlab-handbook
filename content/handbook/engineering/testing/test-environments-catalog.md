@@ -472,7 +472,7 @@ Only known environment for OpenShift testing. [Operator CI Documentation](https:
 
 **Purpose:** Multi-level upgrade path validation. Built for testing complex upgrade scenarios across multiple GitLab versions.
 
-[Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/software-delivery/upgrade/upgrade-path-testing)
+[Upgrade Path Testing](https://internal.gitlab.com/handbook/engineering/infrastructure-platforms/software-delivery/upgrade/upgrade-path-testing)
 
 ---
 

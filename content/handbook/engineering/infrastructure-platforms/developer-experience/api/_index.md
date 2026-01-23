@@ -112,6 +112,6 @@ The API Platform meets synchronously once a week. For more information on sync m
 
 ### Project Management
 
-The API Platform team follows project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure/platforms/project-management/).
+The API Platform team follows project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure-platforms/project-management/).
 
 For more information on current projects, refer to [parent epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/200).

@@ -104,6 +104,6 @@ To facilitate a productive discussion, topics should be entered into the agenda 
 
 ### Project Management
 
-We follow project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure/platforms/project-management/).
+We follow project management process for [Infrastructure Platforms department](/handbook/engineering/infrastructure-platforms/project-management/).
 
 For more information on current projects, refer to our [parent epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/114).

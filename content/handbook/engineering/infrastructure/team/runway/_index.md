@@ -14,7 +14,7 @@ The team has ownership over the following areas:
 
 The Runway team handles issues labeled `Service::Runway`
 
-For [services deployed to Runway](/handbook/engineering/infrastructure/platforms/tools/runway/#services-deployed-on-runway), the Runway team is responsible for building functionality for the platform, operating the platform, and maintaining the platform for service owners.
+For [services deployed to Runway](/handbook/engineering/infrastructure-platforms/tools/runway/#services-deployed-on-runway), the Runway team is responsible for building functionality for the platform, operating the platform, and maintaining the platform for service owners.
 
 #### Production Readiness Review
 
@@ -44,7 +44,7 @@ Should you require assistance from the Runway team, please reference [getting as
 
 The Runway team [has a single top level Epic](https://gitlab.com/groups/gitlab-com/gl-infra/platform/runway/-/epics/14) that links sub-epics for all projects the team is working on.
 Every sub-epic has a completion date and a DRI for providing a weekly status update.
-We follow Platforms Project Management practices as outlined in the [Handbook](/handbook/engineering/infrastructure/platforms/project-management/). You can read [our 2024 Team Impact Review](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/431)
+We follow Platforms Project Management practices as outlined in the [Handbook](/handbook/engineering/infrastructure-platforms/project-management/). You can read [our 2024 Team Impact Review](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/431)
 
 ### Issues
 
