@@ -62,7 +62,7 @@ Top-level groups serve as the primary boundary for:
 
 ### Negative
 
-1. **CI/CD integration patterns**: Projects publish to top-level group repositories rather than their own repositories. Requires clear conventions for repository naming and access.
+1. **CI/CD integration patterns**: Projects publish to top-level group repositories rather than their own repositories. Requires clear conventions for repository naming, access, and [CI job token permissions](https://docs.gitlab.com/ci/jobs/ci_job_token/#control-job-token-access-to-your-project).
 
 2. **Migration required**: Existing project-level artifacts require migration to top-level group repositories (planned for post-MVP).
 
@@ -99,6 +99,15 @@ This approach retains hierarchy constraints, rename/move complexity, and perform
 - Access control uses standard GitLab member roles (guest, reporter, developer, maintainer, owner) at the top-level group/workspace/repository levels
 - Migration tooling (post-MVP) will transition artifacts from project-level registries to top-level group repositories
 
+## Open Questions
+
+1. **CI job token access**: How do CI job tokens access registry resources?
+   - Projects within the top-level group
+   - Projects outside the top-level group, which require explicit access grants
+2. **Repository naming conventions**: How to name repositories when multiple projects publish to shared top-level group repositories?
+3. **Access control inheritance**: How do permissions cascade between top-level group, workspace, and repository levels?
+
 ## References
 
 - [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Related decision on deduplication scope within top-level groups
+- [CI job token access control](https://docs.gitlab.com/ci/jobs/ci_job_token/#control-job-token-access-to-your-project) - GitLab documentation on controlling job token access
