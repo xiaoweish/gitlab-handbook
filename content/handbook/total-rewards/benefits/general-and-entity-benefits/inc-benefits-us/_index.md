@@ -64,7 +64,6 @@ Phone: (408) 712-3237
 - **Illinois Team Members:** [2023 Coverage Summary](https://drive.google.com/file/d/1LUjsk4eWyQIktMR1li_Mp0KIKQ2ZKarF/view?usp=sharing) per Illinois Consumer Coverage Disclosure Act
 - [2025 Calendar Year archived plans](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/77ba1198a74543f39ff60ff3c50a13aa5c88b89a/content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md)
 
-
 **Medicare Resources:**
 
 - Our plans are Medicare-creditable; check the [2025 Annual Notice](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing) if you're Medicare-eligible
