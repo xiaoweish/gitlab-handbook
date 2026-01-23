@@ -166,53 +166,36 @@ The following areas require careful design decisions and will be documented in s
 
 ## Key Design Decisions
 
-### Decision 1: Leverage GitLab CI/CD Components as Foundation
+### Decision 1: Implement core logic as a Foundational Agent
 
-**Context**: AutoDevOps v2 needs to generate maintainable, reusable pipelines that align with GitLab's modern CI/CD architecture.
+**Context**: AutoDevOps v2 requires sophisticated capabilities including project analysis, pipeline generation, configuration validation, failure investigation, and interactive assistance. These capabilities span multiple domains (code analysis, CI/CD expertise, debugging) and require continuous learning and adaptation.
 
-**Decision**: Use GitLab CI/CD components from the catalog as the primary building blocks for generated pipelines, with support for the upcoming Steps/Functions feature in the catalog.
-
-**Rationale**:
-- Components provide modularity, reusability, and maintainability
-- Aligns with GitLab's strategic direction for CI/CD
-- Enables users to understand and customize generated pipelines
-- Facilitates component updates and improvements across all generated pipelines
-
-**Trade-offs**:
-- Requires component ecosystem maturity and coverage
-- May limit customization options compared to hand-written YAML
-- Depends on catalog stability and component quality
-
-**Alternatives Considered**:
-- Generate raw YAML pipelines: Less maintainable, harder to update, doesn't leverage component ecosystem
-- Use GitLab Runner templates: Less flexible, doesn't align with modern CI/CD patterns
-
-### Decision 2: Implement Dynamic Child Pipelines for MVP
-
-**Context**: Externalizing CI YAML configuration to `.gitlab-ci.yml` files requires significant UX work and may not be necessary for initial validation.
-
-**Decision**: Use dynamic child pipelines to validate the AutoDevOps v2 proposal in MVP phase, with a migration to externalized `.gitlab-ci.yml` files for GA.
+**Decision**: Implement the core logic of AutoDevOps v2 as a foundational agent based on a modified version of [CI/CD Expert Agent](https://gitlab.com/explore/ai-catalog/agents/1169/) from the GitLab AI Catalog, rather than building discrete microservices or rule-based systems.
 
 **Rationale**:
-- Enables faster MVP delivery and validation
-- Reduces complexity of initial implementation
-- Allows gathering user feedback before committing to file-based approach
-- Provides a clear migration path to GA
+- **Unified intelligence**: A foundational agent can seamlessly handle multiple tasks (project analysis, pipeline generation, validation, debugging, user assistance) with consistent reasoning and context awareness
+- **Leverages proven expertise**: The Agent will understand GitLab CI/CD patterns, best practices, and common issues, reducing development time and improving quality
+- **Adaptability**: Agent-based approach enables continuous improvement through tuning and feedback without requiring architectural changes
+- **Reduced complexity**: Avoids building and maintaining multiple specialized services with complex inter-service communication
+- **Alignment with platform strategy**: Supports GitLab's vision of AI-powered development workflows through foundational agents
+- **Extensibility**: Agent framework enables adding new capabilities (e.g., security analysis, performance optimization) without redesigning core architecture
 
 **Trade-offs**:
-- Users cannot easily inspect or version control generated pipelines in MVP
-- May require refactoring during GA transition
-- Dynamic pipelines have different debugging and troubleshooting experience
+- Depends on foundational agent platform stability and performance
+- Requires careful prompt engineering and validation to ensure reliable outputs
+- Agent responses must be validated before taking actions (commits, pipeline execution)
+- May require ongoing tuning as AutoDevOps v2 capabilities expand
 
 **Alternatives Considered**:
-- Externalize to `.gitlab-ci.yml` immediately: Higher implementation complexity, longer MVP timeline
-- Use GitLab CI/CD templates: Less flexible, doesn't leverage component ecosystem
+- Microservices architecture: Requires building and maintaining multiple specialized services with complex orchestration
+- Rule-based system: Limited flexibility, difficult to improve over time, cannot handle novel scenarios
+- Custom ML models: High development cost, requires ML expertise, longer time-to-market
 
-### Decision 3: AI-Driven Component Selection with Explainability
+### Decision 2: AI-Driven Component Selection with Explainability
 
 **Context**: AutoDevOps v2 needs to intelligently select components based on project analysis, but users must understand and trust the recommendations.
 
-**Decision**: Implement AI-driven component selection with clear explanations of why each component is recommended, enabling users to accept, customize, or reject recommendations.
+**Decision**: Implement AI-driven component selection of GitLab-maintained and organization-level components with clear explanations of why each component is recommended, enabling users to accept, customize, or reject recommendations.
 
 **Rationale**:
 - Provides intelligent, context-aware recommendations
@@ -221,15 +204,10 @@ The following areas require careful design decisions and will be documented in s
 - Enables continuous improvement through user feedback
 
 **Trade-offs**:
-- Requires explainable AI/ML models
-- May only recommend GitLab-maintained or partners components
-- Adds complexity to recommendation UI
+- The agent needs to balance reusability with maintainability and clarity
+- May only recommend GitLab-maintained and organization's internal components
 
-**Alternatives Considered**:
-- Rule-based component selection: Less flexible, harder to improve over time
-- Black-box AI recommendations: Users may not trust or understand recommendations
-
-### Decision 4: Focus on CI only for MVP
+### Decision 3: Focus on CI only for MVP
 
 **Context**: AutoDevOps v2 must balance ambition with delivery risk. CD (Continuous Deployment) introduces significantly higher complexity and risk than CI (Continuous Integration).
 
@@ -256,7 +234,7 @@ The following areas require careful design decisions and will be documented in s
 - Include CD in MVP: Higher implementation complexity, increased security risk, longer delivery timeline.
 - Hybrid approach with limited CD: Still requires sensitive credential handling and approval workflows.
 
-### Decision 5: Complementary feature as the CI Pipeline Language Service
+### Decision 4: Complementary feature as the CI Pipeline Language Service
 
 The [CI Pipeline Language Service](https://gitlab.com/groups/gitlab-org/editor-extensions/-/work_items/158) proposal
 aims to improve the pipeline authoring experience by:
