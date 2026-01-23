@@ -421,6 +421,7 @@ In this section, we'll spotlight tips and advice from other experts and companie
 
 1. Book, TV, and movie clubs
 1. Movie nights leveraging [Netflix Party](https://www.teleparty.com/)
+1. Gaming, Play Oline [minecraft guide](https://minecrftipa.com/)
 1. Group game/dance/music nights via a streaming service like [Twitch](https://www.twitch.tv)
 1. Lunch and Learn webinars (ideally learning about something not directly work related, such as playing an instrument)
 1. Group fitness, yoga, and meditation sessions
