@@ -18,7 +18,7 @@ The registry must support:
 - **Distributed caching** for frequently accessed data, rate limiting, and session management
 - **Event-driven architecture** for real-time notifications and platform integration
 
-The technology choices in this ADR follow from the decision to build within the Rails monolith (see [ADR-007](007_implementation_architecture.md)). This provides access to existing tooling for distribution, database migrations, and background migrations without additional infrastructure.
+The technology choices in this ADR follow from the decision to build within the Rails monolith (see [ADR-007](007_implementation_architecture.md)). This provides access to existing tooling for distribution, database migrations, [Geo support](https://docs.gitlab.com/development/geo/) and background migrations without additional infrastructure.
 
 ## Decision
 
@@ -68,7 +68,7 @@ The Unified Artifact Registry will use the following technology stack:
 - Existing expertise, operational runbooks, and backup/recovery procedures
 - Strong consistency guarantees for critical metadata
 
-**Database Decomposition**: Given the expected scale, ideally the Unified Artifact Registry should use a separate logical database for isolation purposes, following the pattern established for `main` and `ci` databases. See the [multiple databases documentation](https://docs.gitlab.com/ee/development/database/multiple_databases.html) for implementation patterns.
+**Database Decomposition**: Given the expected scale, ideally the Unified Artifact Registry should use a dedicated logical database for isolation purposes, following the pattern established for `main` and `ci` databases. See the [multiple databases documentation](https://docs.gitlab.com/ee/development/database/multiple_databases.html) for implementation patterns.
 
 ### 3. Blob Storage Backend: Object Storage
 

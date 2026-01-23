@@ -17,8 +17,6 @@ The Unified Artifact Registry needs a home: the GitLab Rails monolith or a separ
 - **Rails monolith**: Most features live here, including the Package Registry. Shared infrastructure, tooling, and operational expertise.
 - **Satellite service**: Standalone applications like the Container Registry (Go). Independent deployment and scaling, but limited monolith tooling access.
 
-### Existing Registries
-
 The Package stage has 6+ years operating both patterns: the Package Registry in the Rails monolith, and the Container Registry as a Go satellite service.
 
 ### What the Monolith Provides
@@ -70,7 +68,7 @@ This means:
 
 ### Mitigations
 
-- **Modular implementation**: Keep artifact registry code self-contained with clear boundaries to facilitate extraction if needed
+- **Modular implementation**: Keep artifact registry code self-contained with [clear boundaries](https://docs.gitlab.com/development/software_design/#bounded-contexts) to facilitate extraction if needed
 - **Database decomposition**: Separate logical database isolates registry data (see [ADR-005](005_system_requirements_and_technology_stack.md))
 
 ### Future Considerations
