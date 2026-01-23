@@ -27,8 +27,8 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-Telemetry is streamed in real-time through gRPC to Workhorse, then to the Data Insights Platform.
-Each component (Runner, Job Router/KAS) streams spans directly to Workhorse as state transitions occur.
+Telemetry is streamed in real-time through gRPC: Runner streams to KAS, KAS forwards to Workhorse, then to the Data Insights Platform.
+KAS also contributes its own spans for scheduling phases.
 See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
@@ -123,8 +123,8 @@ to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL stagi
 
 ```mermaid
 sequenceDiagram
-    participant KAS as Job Router (KAS)
     participant Runner as GitLab Runner
+    participant KAS as Job Router (KAS)
     participant Workhorse as GitLab Workhorse
     participant Ingester as OTEL Ingester
     participant NATS as NATS
@@ -132,7 +132,7 @@ sequenceDiagram
     participant Exporter as ClickHouse Exporter
     participant CH as ClickHouse
 
-    Note over KAS,Runner: Job Router streams spans during scheduling
+    Note over KAS,Workhorse: Job Router streams its own spans during scheduling
     KAS->>Workhorse: gRPC stream: job_pending span
     Workhorse->>Ingester: Forward OTLP
     Ingester->>NATS: Publish event
@@ -141,13 +141,14 @@ sequenceDiagram
     KAS->>Workhorse: gRPC stream: job_assigned span
     KAS->>Workhorse: gRPC stream: job_running span
 
-    Note over Runner,Workhorse: Runner streams spans during execution
-    Runner->>Workhorse: gRPC stream: job_execution span (start)
-    Runner->>Workhorse: gRPC stream: prepare_executor span
-    Runner->>Workhorse: gRPC stream: pull_image span
-    Runner->>Workhorse: gRPC stream: get_sources span
-    Runner->>Workhorse: gRPC stream: ... more spans
-    Runner->>Workhorse: gRPC stream: job_execution span (end)
+    Note over Runner,Workhorse: Runner streams spans through KAS during execution
+    Runner->>KAS: gRPC stream: job_execution span (start)
+    KAS->>Workhorse: Forward span
+    Runner->>KAS: gRPC stream: prepare_executor span
+    Runner->>KAS: gRPC stream: pull_image span
+    Runner->>KAS: gRPC stream: get_sources span
+    Runner->>KAS: gRPC stream: ... more spans
+    Runner->>KAS: gRPC stream: job_execution span (end)
 
     Note over NATS,CH: Async processing (continuous)
     NATS->>Enricher: Consume events
@@ -164,12 +165,17 @@ sequenceDiagram
 - **Long-running jobs**: No need to accumulate spans in memory for hours-long jobs
 - **Efficient**: Persistent connection avoids per-request overhead
 
-**Why Workhorse as entry point**:
+**Why KAS as Runner entry point**:
 
-- Runners already connect to Workhorse for job communication - no firewall changes needed for self-managed runners
+- Runner already connects to KAS for job routing (per [Job Router architecture](/handbook/engineering/architecture/design-documents/runner_job_router/))
+- KAS forwards Runner telemetry to Workhorse alongside its own scheduling spans
+- Single gRPC connection from Runner handles both job communication and telemetry
+
+**Why Workhorse as DIP entry point**:
+
 - Authentication (job token + runner token) handled at the Workhorse layer using existing validation logic
 - Workhorse forwards validated spans to the OTEL Ingester without Rails involvement
-- Both Runner and Job Router (KAS) stream through Workhorse - KAS contributes its own spans for scheduling phases
+- KAS streams both its own spans (scheduling) and forwarded Runner spans through Workhorse
 
 **Why Data Insights Platform**:
 
@@ -995,18 +1001,18 @@ The following questions (non-exhaustive) need team discussion before finalizing 
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
 1. **Job Router telemetry**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/)
-   (KAS Job Router Module) handles job scheduling before the Runner sees the job. Each component (Runner, Job Router)
-   sends telemetry directly to Workhorse - the Job Router is an optional link in the chain that contributes
-   its own spans.
+   (KAS Job Router Module) sits between Runner and Workhorse. It contributes its own spans for scheduling phases
+   and forwards Runner telemetry to Workhorse.
 
    Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
    - `job_pending`: Time waiting in queue
    - `job_routing`: Capability fingerprint matching and runner selection
    - `job_admitted`: Admission controller processing (instance → group → project)
    - `job_assigned`: Final assignment to specific runner
+   - `job_running`: Duration of Runner execution phase
 
-   While detailed Job Router telemetry is out of scope for the initial design, the system should be designed
-   to allow the Job Router to submit spans through the same Workhorse → DIP pipeline.
+   While detailed Job Router telemetry is out of scope for the initial design, the architecture supports
+   KAS streaming spans to Workhorse → DIP alongside forwarded Runner spans.
 
 1. **Data Insights Platform deployment**: The design uses DIP for telemetry ingestion. Open considerations:
    - [User authentication not yet available in DIP](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98) -
