@@ -248,31 +248,17 @@ directory as the `index.md` for the proposal.
 
 ### Architecture Overview
 
-TODO: To be completed based on ADR decisions (architecture diagram, etc.)
+The Unified Artifact Registry is implemented within the Rails monolith, leveraging GitLab's existing infrastructure while maintaining clear boundaries for the new SKU. Key architectural decisions:
+
+- **Implementation**: Rails monolith integration for development velocity and operational simplicity (see [ADR-005](decisions/005_implementation_architecture.md))
+- **Technology Stack**: PostgreSQL, Redis, Sidekiq, Object Storage, ClickHouse for analytics (see [ADR-006](decisions/006_technology_stack.md))
+- **Storage**: Content-addressable with top-level group scoped deduplication (see [ADR-008](decisions/008_content_addressable_storage.md))
+- **Database**: Format-specific tables avoiding centralized table limitations (see [ADR-007](decisions/007_database_schema.md))
+- **APIs**: Management APIs (REST/GraphQL) and format-specific client APIs (OCI, Maven, npm) (see [ADR-009](decisions/009_api_design.md))
 
 ### Scalability Requirements
 
-TODO: Document expected usage patterns and performance targets based on current GitLab.com package and container registry metrics.
-
-#### Expected Workload
-
-- API requests per second (with read/write ratio)
-- Database queries per second (and read/write ratio)
-- Peak vs average load characteristics
-
-#### Expected Scale and Performance
-
-- API latency targets (p50, p95, p99)
-- Database query performance requirements
-- Concurrent upload/download capacity
-- Storage scaling projections (1 year, 3 year, 5 year)
-
-#### Expected Enterprise Scale
-
-- Repositories per top-level group
-- Artifacts per repository
-- Total storage per top-level group (typical and maximum)
-- Concurrent users per top-level group
+The registry targets GitLab.com scale and large enterprise organizations. For detailed requirements, see [ADR-004: System Requirements](decisions/004_system_requirements.md).
 
 ### Phased Implementation
 
