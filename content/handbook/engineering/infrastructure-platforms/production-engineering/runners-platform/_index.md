@@ -5,7 +5,7 @@ description: "Provides platform systems and operational interfaces that enable r
 
 ## Mission
 
-The Runners Platform team is responsible for developing and maintaining a fully operational, manageable, and maintainable Runners offering across all GitLab platforms. We focus on the core technology underpinning GitLab's runner infrastructure, including hosted runners for GitLab.com, Hosted runners for Dedicated, while ensuring compatibility with the [Cells](/handbook/engineering/architecture/design-documents/cells/infrastructure/runner/) architecture.
+The Runners Platform team is responsible for developing and maintaining a fully operational, manageable, and maintainable Runners offering across all GitLab platforms. We focus on the core technology underpinning GitLab's runner infrastructure, including hosted runners for GitLab.com, Hosted runners for Dedicated, while ensuring compatibility with the [Cells](/handbook/engineering/architecture/design-documents/cells/infrastructure/hosted_runners.md) architecture.
 
 Our mission is to provide an operational foundation with appropriate management interfaces and controls that enable reliable, scalable CI/CD execution while collaborating closely with the Runners application team to deliver features essential for smooth operations and successful product launches.
 
