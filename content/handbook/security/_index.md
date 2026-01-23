@@ -158,6 +158,72 @@ This email address is only accessible to GitLab team members and can be reached 
 
 Additionally if a GitLab team member experiences a personal emergency the People Group also provides an [emergency contact email](/handbook/people-group/#in-case-of-emergency).
 
+#### Piloting Product Security new engagement model
+
+We are currently piloting our new engagement model across the Product Security department, if you want to learn more about it, consult the dedicated handbook [page here](product-security/unified-ingestion-funnel.md).
+
+Click on your desired request and it will automatically open the right issue.
+
+##### PILOT - Engaging with the Application Security team
+
+- [Application Security Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-security-review)
+  - Use this request if you need to perform an AppSec review to validate the feature implementation from a security point of view. If you need comprehensive security validation of a feature, choose Application Security Review. If you just need a quick security check before merging, choose Point in time MR Security Review. This review falls under the [SDX Code Review](handbook/security/product-security/application-security/#scope--responsibilities) service that AppSec offers.
+- [Point in time MR Security Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-pit-mr-review)
+  - Use this request if your code change wasn't part of a feature being reviewed by us, but you would like to have a security code review to validate the code changes from security point of view before it is merged.
+- [Threat model assessment](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/issues/new?description_template=Threat%20Model)
+  - Use this request if you need to perform a Threat Model assessment of your feature. This review will be particularly useful when done during the feature design phase or before the implementation starts. This review falls under the [SDX Design Review](/handbook/security/product-security/application-security/#scope--responsibilities) service that AppSec offers.
+- [AppSec Field Security Requests](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-fieldsecurity-request)
+  - Use this request if you're from the Field Security team and you received AppSec related questions from a customer.
+     - If you're receiving those questions but you're not part of [Field Security team](handbook/security/security-assurance/field-security/), please reach out to them first.
+     - Container scanner and dependency scanner related questions should be directed to the [Vulnerability Management](handbook/security/product-security/vulnerability-management/) team.
+- [General AppSec Question](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=appsec-other-request)
+  - Use this request for general AppSec questions that do not fall under any of the review types mentioned above.
+
+**Service Level Objectives**
+
+The Application Security team maintains the following SLOs (Service Level Objectives) for `point in time MR security review requests`:
+
+- Requests received at least 10 calendar days before the next milestone starts: We’ll provide our review within the next milestone
+- Requests received later than 10 days before the next milestone starts: Our review will typically be provided in milestone+2
+
+This advance notice helps us allocate capacity to provide you with the most thorough and valuable feedback. For critical features, consider engaging with us at the begining of the new feature design (or change) for the best collaborative results.
+
+##### PILOT - Engaging with the Infrastructure Security team
+
+- [Production Readiness Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-production-readiness):
+  - Use this request if you need an InfraSec Review on a service before it goes into production. :warning: Our engagement should happen much earlier than that. This is only for final validation before a production release.
+- [Infrastructure Security Review](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-security-review):
+  - Use this request if you need to have an InfraSec review to validate the infrastructure implementation and/or design from an Infrastructure Security Point of View in during any phase of the development lifecycle before a release is planned.
+- [Other types of requests](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-requests/-/issues/new?description_template=infrasec-other-request)
+  - Use this request for everything else.
+
+**Service Level Objectives**
+
+The Infrastructure Security team maintains the following SLOs (Service Level Objectives) for security review requests:
+
+- Review requests are triaged every Tuesday during our weekly intake session
+- Requests submitted after Tuesday will be addressed in the following week's intake session
+- A minimum of two weeks from the triage date is required for standard review completion.
+  - Depending on the complexity, more time may be needed and this will be communicated early on to the requestor as soon as known.
+
+##### [PILOT] Engingaging with SPA - Security Research team
+
+- [Technical Security Validation](https://gitlab.com/gitlab-com/gl-security/security-assurance/technical-security-validation/-/issues/new?description_template=TSV%20Intake%20Template)
+  - Use this request if you need to [validate the design and operating effectiveness of third party system-related controls managed by GitLab](handbook/security/security-assurance/technical-security-validation/#tsv-workflow).
+- [Code Review Session](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engagements/product-security-requests/-/issues/new?description_template=code-review-session)
+   - Use this request if you would like Security Research to host a [code review session](handbook/security/product-security/security-platforms-architecture/security-research/#code-review-sessions) to go through vulnerability identification in an educational way for both sides.
+
+##### [PILOT] - Engaging with Vulnerability Management team
+
+- [FedRAMP Deviation Requests](https://gitlab.com/gitlab-com/gl-security/security-assurance/team-security-dedicated-compliance/poam-deviation-requests/-/issues/new)
+  - Use this request if you need to submit a [FedRAMP Deviation Request](/handbook/security/security-assurance/security-compliance/poam-deviation-request-procedure/). A team member will assess and response to you directly within the issue.
+- [non-FedRAMP Vulnerability Exception Requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=exception):
+  - Use this request if you need to submit a [non-FedRAMP SLA Exception request](/handbook/security/product-security/vulnerability-management/sla-exceptions/). A team member will assess and response to you directly within the issue.
+- [Vulnerability Management Capability Requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=feature_request)
+  - Use this request if you want to request a new capability in the Vulnerability Management automation that will help you work with vulnerability more efficiently. A team member will review your request and respond in the issue to continue the collaboration.
+- [Other types of requests](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/new?description_template=default)
+  - Use this request for everything else. We welcome feedback. A team member will review and respond in the issue.
+
 #### Sub-groups and projects
 
 Many teams follow a convention of having a GitLab group `team-name-team` with a primary project used for issue tracking underneath `team-name` or similar.
