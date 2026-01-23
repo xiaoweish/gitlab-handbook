@@ -812,7 +812,7 @@ The blob storage data organization has been done under the following assumptions
 - We need to track how many blob storage clients use a single blob (deduplication) for proper [cleanup handling](#cleanup-tasks).
 - Additionally, we might want to track the different origins of each usage for a single blob.
 
-The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](003_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
+The schema we're presenting here only takes into account the storage side of the data. There might be auxiliary tables required for additional aspects such as metrics, [cleanup](#cleanup-tasks) or [2 phase uploads](008_content_addressable_storage.md#two-phase-upload-strategy-under-evaluation) that are not described here as these parts are still under evaluation.
 
 ```mermaid
 erDiagram
