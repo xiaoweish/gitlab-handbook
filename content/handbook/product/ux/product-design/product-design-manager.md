@@ -39,10 +39,11 @@ The primary goal of the skills analysis is to inform individual team member's gr
 
 ## Career development conversations
 
-Regular 1:1s focused on growth and development are essential for supporting designers' career progression.
+Regular 1:1s focused on growth and development are essential for supporting designers' career progression. Managers should work with their designers to create an [Individual Growth Plan](https://handbook.gitlab.com/handbook/people-group/learning-and-development/career-development/#individual-growth-plan), with measurable goals for that fiscal year, in Q1 on a yearly cadence. Any format can be used to do this, but we recommend creating these plans transparently using work items, such as [this one](https://gitlab.com/gitlab-org/ci-cd-ux/-/work_items/77).
 
 **Use these resources:**
 
+- [Document your career development](/handbook/people-group/learning-and-development/career-development/#document-your-career-development)
 - [Performance factor worksheets](/handbook/product/ux/product-design/operations/#talent-assessment) - Facilitate talent assessment and growth conversations
 - [Growth and Development Benefit](/handbook/people-group/learning-and-development/growth-and-development/) - Support team member development
 - [Product Design job families](/job-families/product/product-designer/) - Understand career progression paths
