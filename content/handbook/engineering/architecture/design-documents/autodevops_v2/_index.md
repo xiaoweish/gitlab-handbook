@@ -88,7 +88,7 @@ For projects with existing CI/CD configurations, AutoDevOps v2 will provide cont
 - Identify outdated dependencies or deprecated CI/CD patterns
 - Propose component upgrades based on project analysis
 
-Recommendations will be surfaced through the GitLab UI.
+Recommendations will be surfaced through the GitLab UI or Duo Agentic Chat, also compatible with GitLab CI Language Service available in IDEs.
 
 ## Current State
 
