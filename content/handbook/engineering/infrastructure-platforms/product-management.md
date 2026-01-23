@@ -52,7 +52,7 @@ For general inquiries, use the [Infrastructure PM Slack Channel](https://gitlab.
 
 ## Workflow
 
-To request assistance from the Infrastructure Product Manager, add the ~"infrapm" label to an issue. Next, the Infra PM will consider the issue by moving it to the ~"workflow::problem validation" phase for validation, scoping, and prioritization. After completing these steps, if the Infra PM determines the effort is worth pursuing, they will then follow the established [Infrastructure team](/handbook/engineering/infrastructure/#teams) workflows by adding the appropriate team label and moving the issue to the ~"workflow-infra::Triage" phase for engineering review.
+To request assistance from the Infrastructure Product Manager, add the ~"infrapm" label to an issue. Next, the Infra PM will consider the issue by moving it to the ~"workflow::problem validation" phase for validation, scoping, and prioritization. After completing these steps, if the Infra PM determines the effort is worth pursuing, they will then follow the established [Infrastructure Platforms team](/handbook/engineering/infrastructure-platforms/#organization-structure) workflows by adding the appropriate team label and moving the issue to the ~"workflow-infra::Triage" phase for engineering review.
 
 ## Prioritization Framework
 
