@@ -50,7 +50,7 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     fi
     
     # Extract expiry date from YAML file
-    expires=$(yq eval '.expires // ""' "$file" | tr -d '"' | tr -d "'" || echo "")
+    expires=$(yq eval -r '.expires // ""' "$file" || echo "")
     
     if [[ -z "$expires" ]]; then
         echo "⚠️  Warning: $filename has no expiry date"
@@ -63,7 +63,7 @@ for file in "$REDIRECTS_DIR"/*.yml; do
         EXPIRED_FILES+=("$file")
         
         # Extract description if available
-        description=$(yq eval '.description // ""' "$file" | tr -d '"' | tr -d "'" || echo "No description")
+        description=$(yq eval -r '.description // ""' "$file" || echo "No description")
         redirect_count=$(yq eval '.redirects | length' "$file" 2>/dev/null || echo "0")
         
         echo "❌ Expired: $filename"

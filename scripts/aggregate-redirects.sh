@@ -56,7 +56,7 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     fi
     
     # Extract top-level fields
-    expires=$(yq '.expires // ""' "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "")
+    expires=$(yq -r '.expires // ""' "$file" 2>/dev/null || echo "")
     description=$(yq '.description // ""' "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "")
     default_status_code=$(yq '.status_code // 301' "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "301")
     
@@ -85,9 +85,9 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     
     # Process each redirect in the array
     for i in $(seq 0 $((redirect_count - 1))); do
-        source=$(yq ".redirects[$i].source // \"\"" "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "")
-        destination=$(yq ".redirects[$i].destination // \"\"" "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "")
-        status_code=$(yq ".redirects[$i].status_code // $default_status_code" "$file" 2>/dev/null | tr -d '"' | tr -d "'" || echo "$default_status_code")
+        source=$(yq -r ".redirects[$i].source // \"\"" "$file" 2>/dev/null || echo "")
+        destination=$(yq -r ".redirects[$i].destination // \"\"" "$file" 2>/dev/null || echo "")
+        status_code=$(yq -r ".redirects[$i].status_code // $default_status_code" "$file" 2>/dev/null || echo "$default_status_code")
         
         if [[ -z "$source" ]] || [[ -z "$destination" ]]; then
             echo "⚠️  Warning: $filename redirect[$i] is missing source or destination"
