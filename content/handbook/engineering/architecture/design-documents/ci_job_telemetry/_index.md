@@ -402,11 +402,13 @@ gantt
     job_lifecycle (root)           :crit, rails, 00:00:00, 3m
 
     section Depth 2 - Job Router
-    job_routing                    :active, jr1, 00:00:00, 5s
-    admission_control              :active, jr2, after jr1, 3s
+    job_pending                    :active, jr1, 00:00:00, 3s
+    job_routing                    :active, jr2, after jr1, 2s
+    job_admitted                   :active, jr3, after jr2, 2s
+    job_assigned                   :active, jr4, after jr3, 1s
 
     section Depth 2 - Runner
-    job_execution                  :active, exec, 00:00:08, 170s
+    job_running                    :active, exec, 00:00:08, 170s
 
     section Depth 3 - CI Functions
     prepare_executor               :prep, 00:00:08, 4s
@@ -418,6 +420,8 @@ gantt
     upload_artifacts (junit)       :up1, after archive, 7s
     upload_artifacts (coverage)    :up2, after up1, 5s
 ```
+
+The Job Router spans align with the [job state machine](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration): `pending → routing → admitted → assigned → running`. The Runner's `job_running` span owns all CI Function spans as children.
 
 The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
 
@@ -948,15 +952,18 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Custom executor support: Where should telemetry submission code live to prevent custom executors
      from pushing arbitrary data? (The code should be in the Runner core, not executor-controlled)
 
-1. **Job Router telemetry**: The [Job Router](https://gitlab.com/gitlab-org/gitlab-runner/-/tree/main/router) handles
-   job scheduling before the Runner sees the job, and could contribute valuable telemetry beyond just forwarding
-   Runner data:
-   - **Pre-execution**: Job enqueuing/dequeuing, admission control decisions, routing latency
-   - **Post-execution**: Any post-processing overhead
+1. **Job Router telemetry**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/)
+   (KAS Job Router Module) handles job scheduling before the Runner sees the job. Each component (Runner, Job Router)
+   sends telemetry directly to Workhorse - the Job Router is an optional link in the chain that contributes its own spans.
+
+   Job Router spans would capture the [job state transitions](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration):
+   - `job_pending`: Time waiting in queue
+   - `job_routing`: Capability fingerprint matching and runner selection
+   - `job_admitted`: Admission controller processing (instance → group → project)
+   - `job_assigned`: Final assignment to specific runner
 
    While detailed Job Router telemetry is out of scope for the initial design, the system should be designed
-   to allow the Job Router to "hook into" this telemetry infrastructure in the future. This may influence
-   decisions around trace context propagation and span hierarchy.
+   to allow the Job Router to submit spans through the same Workhorse → DIP pipeline.
 
 1. **Data Insights Platform deployment**: The design uses DIP for telemetry ingestion. Open considerations:
    - [User authentication not yet available in DIP](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98) -
@@ -1001,7 +1008,17 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Per-span measurement requires capturing deltas before/after each span
    - Not all executors can easily measure these (Docker executor vs. shell executor)
    - Impact on payload size and storage costs
-   - Could start with job-level aggregates and add per-span granularity later
+
+1. **Capability fingerprint as telemetry metadata**: The [Job Router](/handbook/engineering/architecture/design-documents/runner_job_router/#capability-fingerprinting)
+   uses capability fingerprinting - a stable hash identifying job-runner compatibility factors (tags, runner type, protected status, project access).
+
+   Should we capture `capability_fingerprint` as a span attribute? This would enable queries like:
+   - "Which capability groups have slow cache restores?"
+   - "What's the average queue time per capability fingerprint?"
+   - "Are certain runner configurations consistently slower?"
+
+   The fingerprint is available from GitLab's runner check endpoint and GraphQL APIs, so it could be included
+   in the job payload passed to the Runner.
 
 ## References
 
@@ -1065,3 +1082,9 @@ Major direction changes during review:
    - Clarified alerting queries are independent of span nesting depth
 
 1. **CI job log correlation**: Added future consideration for correlating telemetry spans with CI job logs through shared trace context (`trace_id`, `span_id`)
+
+1. **Job Router alignment**:
+   - Updated span hierarchy to align with Job Router state machine (`pending → routing → admitted → assigned → running`)
+   - Fixed Job Router link to point to KAS Job Router Module design document
+   - Clarified that Job Router submits telemetry directly to Workhorse (parallel to Runner)
+   - Added open question about capturing capability fingerprint as telemetry metadata
