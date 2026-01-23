@@ -27,8 +27,9 @@ The proposed solution introduces a telemetry infrastructure where multiple sourc
 1. **Job Router**: Scheduling and routing metrics (pending→accepted, admission control)
 1. **Runner**: Execution-level metrics (CI Functions, resource operations)
 
-The initial focus is on Runner-reported telemetry through a dedicated HTTP endpoint.
-See [Open Question: Job Router telemetry](#open-questions) for future expansion.
+Telemetry is streamed in real-time through gRPC to Workhorse, then to the Data Insights Platform.
+Each component (Runner, Job Router/KAS) streams spans directly to Workhorse as state transitions occur.
+See [Open Question: Job Router telemetry](#open-questions) for Job Router integration details.
 CI Functions are the unified abstraction for all timed operations within a job, encompassing:
 
 - Traditional job sections (`prepare`, `script`, `after_script`)
@@ -88,13 +89,16 @@ These metrics help identify problems early and assess impact without manually di
   the existing [`metrics_reports` feature](https://docs.gitlab.com/ci/testing/metrics_reports/). The suggested solution
   can also accommodate capturing test coverage metrics through a compliant CI Function reporting the relevant metadata.
 - **In-product visualization**: Initial delivery focuses on data collection; UI dashboards in GitLab are post-MVC scope
-- **Real-time streaming**: This proposal covers batch reporting at job completion, not live streaming during
-  job execution
 
 ## Proposal
 
-Implement a dedicated HTTP endpoint that GitLab Runner calls when a job completes to report telemetry metrics
-using **OpenTelemetry Protocol (OTLP)**. Each CI Function is represented as a span with the job as the parent span.
+Implement a gRPC streaming endpoint for real-time telemetry submission using **OpenTelemetry Protocol (OTLP)**.
+Each CI Function is represented as a span with the job as the parent span.
+Spans are streamed as state transitions occur, enabling:
+
+- **Real-time visibility**: See job progress as it happens, not just after completion
+- **Long-running job support**: No need to wait for job completion to analyze performance
+- **Multi-source telemetry**: Job Router (KAS) and Runner stream spans independently through Workhorse
 
 **Why a dedicated endpoint** (vs. parsing trace logs):
 
@@ -119,6 +123,7 @@ to ingest OTLP data and write directly to ClickHouse, bypassing PostgreSQL stagi
 
 ```mermaid
 sequenceDiagram
+    participant KAS as Job Router (KAS)
     participant Runner as GitLab Runner
     participant Workhorse as GitLab Workhorse
     participant Ingester as OTEL Ingester
@@ -127,27 +132,44 @@ sequenceDiagram
     participant Exporter as ClickHouse Exporter
     participant CH as ClickHouse
 
-    Runner->>Workhorse: POST /api/v4/jobs/:id/telemetry
-    Workhorse->>Workhorse: Validate job & runner tokens
-    Workhorse->>Ingester: Proxy OTLP payload
+    Note over KAS,Runner: Job Router streams spans during scheduling
+    KAS->>Workhorse: gRPC stream: job_pending span
+    Workhorse->>Ingester: Forward OTLP
     Ingester->>NATS: Publish event
-    Ingester-->>Workhorse: 202 Accepted
-    Workhorse-->>Runner: 202 Accepted
+    KAS->>Workhorse: gRPC stream: job_routing span
+    KAS->>Workhorse: gRPC stream: job_admitted span
+    KAS->>Workhorse: gRPC stream: job_assigned span
+    KAS->>Workhorse: gRPC stream: job_running span
 
-    Note over NATS,CH: Async processing
-    NATS->>Enricher: Consume event
+    Note over Runner,Workhorse: Runner streams spans during execution
+    Runner->>Workhorse: gRPC stream: job_execution span (start)
+    Runner->>Workhorse: gRPC stream: prepare_executor span
+    Runner->>Workhorse: gRPC stream: pull_image span
+    Runner->>Workhorse: gRPC stream: get_sources span
+    Runner->>Workhorse: gRPC stream: ... more spans
+    Runner->>Workhorse: gRPC stream: job_execution span (end)
+
+    Note over NATS,CH: Async processing (continuous)
+    NATS->>Enricher: Consume events
     Enricher->>Enricher: Denormalize spans to rows
-    Enricher->>Enricher: Extract resource_* fields
     Enricher->>NATS: Publish enriched events
     NATS->>Exporter: Consume enriched events
     Exporter->>CH: Insert into ci_finished_builds_telemetry
 ```
 
-**Why Workhorse as proxy**:
+**Why gRPC streaming**:
+
+- **Real-time collection**: Spans submitted as they complete, not batched at job end
+- **Job Router alignment**: KAS uses gRPC for Runner communication; telemetry follows the same pattern
+- **Long-running jobs**: No need to accumulate spans in memory for hours-long jobs
+- **Efficient**: Persistent connection avoids per-request overhead
+
+**Why Workhorse as entry point**:
 
 - Runners already connect to Workhorse for job communication - no firewall changes needed for self-managed runners
 - Authentication (job token + runner token) handled at the Workhorse layer using existing validation logic
-- Workhorse proxies the validated payload to the OTEL Ingester without Rails involvement
+- Workhorse forwards validated spans to the OTEL Ingester without Rails involvement
+- Both Runner and Job Router (KAS) stream through Workhorse - KAS contributes its own spans for scheduling phases
 
 **Why Data Insights Platform**:
 
@@ -162,24 +184,36 @@ sequenceDiagram
 
 ### Telemetry ingestion endpoint
 
-Runners submit telemetry through the existing GitLab API, with Workhorse proxying to the OTEL Ingester:
+Telemetry sources (Runner, Job Router) stream spans through gRPC to Workhorse, which forwards to the OTEL Ingester.
 
-```http
-POST /api/v4/jobs/:id/telemetry
-Job-Token: <job_token>
-Authorization: Bearer <runner_token>
-Content-Type: application/json
+```protobuf
+service CITelemetry {
+  // Stream spans for a job in real-time
+  rpc StreamSpans(stream StreamSpansRequest) returns (StreamSpansResponse);
+}
+
+message StreamSpansRequest {
+  string job_token = 1;
+  string runner_token = 2;
+  int64 job_id = 3;
+  // OTLP-encoded span (one span per message)
+  opentelemetry.proto.trace.v1.Span span = 4;
+}
+
+message StreamSpansResponse {
+  // Number of spans successfully processed
+  int32 accepted_count = 1;
+}
 ```
 
-The endpoint accepts OpenTelemetry Protocol (OTLP) encoded spans using JSON encoding.
-The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and export them.
+The endpoint accepts OpenTelemetry Protocol (OTLP) encoded spans.
+The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create spans and stream them.
 
-JSON is preferred over protobuf for this use case because:
+**Streaming benefits**:
 
-- Payload size is small (telemetry for one job)
-- Easier to debug and log
-- Consistent with existing Runner-to-GitLab HTTP/JSON communication
-- Protobuf optimization is unnecessary at this scale
+- Spans submitted immediately as CI Functions complete
+- No memory accumulation for long-running jobs
+- Graceful handling of job cancellation (partial telemetry preserved)
 
 Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
 then proxies the OTLP payload to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
@@ -602,25 +636,28 @@ that looks up the project's namespace hierarchy from `project_traversal_paths_di
 
 ### GitLab Runner changes
 
-The Runner collects timing data for each CI Function during execution.
-It calls the telemetry endpoint after the job completes (including after `after_script` and artifact upload).
+The Runner streams telemetry spans in real-time as each CI Function completes.
+A persistent gRPC connection to Workhorse is established at job start and used throughout execution.
 Key implementation points:
 
-1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to collect structured function data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
+1. **gRPC streaming**: Open a `StreamSpans` connection at job start, stream spans as CI Functions complete
+1. **Timing collection**: Runner already tracks section start/end for trace log output; extend this to stream structured span data. The trace context (`trace_id`, `span_id`) enables future [correlation with CI job logs](#ci-job-log-correlation).
 1. **Metadata enrichment**: Add relevant context (image names, cache keys, Git parameters) from the job configuration
-1. **Graceful degradation**: If the endpoint call fails, log the error but do not fail the job
-1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting the telemetry call.
-1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a telemetry entry
+1. **Graceful degradation**: If the stream fails, buffer spans locally and retry; do not fail the job for telemetry issues
+1. **Feature negotiation**: Runner uses feature negotiation to determine GitLab capabilities. Add a new feature `job_telemetry` to `GitlabFeatures` that GitLab returns when the endpoint is available through the `/api/v4/jobs/:id/request` response under the `features` object. Runner checks this before attempting to open the telemetry stream.
+1. **CI Functions support**: As the Runner adopts CI Functions, each function becomes a streamed span
+1. **Connection lifecycle**: Stream closes gracefully after `job_execution` span is sent (after `after_script` and artifact upload)
 
 NOTE: See [Open Question: Runner implementation approach](#open-questions) for additional implementation details to be decided.
 
 ### Rate limiting and security
 
-- Endpoint authenticated by both job token and runner token (dual authentication)
+- gRPC stream authenticated by both job token and runner token (dual authentication)
   - Job token validates the job exists and is in a valid state
   - Runner token validates the runner is authorized and is the one executing the job
-- Rate limited per job (one request per job completion, containing all CI Function spans)
-- Payload size limited to 64 KB (sufficient for ~200 functions with metadata, balancing memory usage and functionality)
+- Rate limited per stream: maximum spans per second per job (protects against runaway telemetry)
+- Individual span size limited to 4 KB (sufficient for metadata, prevents abuse)
+- Maximum spans per job: 1000 (covers complex jobs with many CI Functions)
 
 ## Threat Model
 
@@ -665,15 +702,17 @@ This section analyzes security considerations for the telemetry endpoint.
 - Metadata field validation (type checking, length limits)
 - ClickHouse Exporter handles type conversion and escaping during batch insertion
 
-#### T3: Denial of service through large payloads
+#### T3: Denial of service through excessive streaming
 
-**Threat**: Attacker sends oversized payloads to exhaust resources.
+**Threat**: Attacker streams excessive spans to exhaust resources.
 
 **Mitigations**:
 
-- Payload size limit: 64 KB
-- Maximum number of spans per request: 100
-- Rate limiting per source: limited requests per job per source (Runner, Job Router, Rails), with allowance for streaming during long-running jobs
+- Individual span size limit: 4 KB
+- Maximum spans per job: 1000
+- Rate limiting: Maximum spans per second per stream
+- gRPC flow control provides natural backpressure
+- Stream terminated if job completes or is cancelled
 
 #### T4: Information disclosure through metadata
 
@@ -860,22 +899,24 @@ are already available in both Rails and Go.
 
 </details>
 
-### Alternative 3: gRPC endpoint
+### Alternative 3: HTTP batch endpoint
 
-**Approach**: Use gRPC instead of HTTP/JSON for the telemetry endpoint.
+**Approach**: Use HTTP POST to submit all spans at job completion instead of gRPC streaming.
 
 **Pros**:
 
-- More efficient serialization
-- Better for future streaming use cases
-- Type safety through protobuf
+- Simpler to implement initially
+- Easier to debug (JSON payloads)
+- Consistent with existing Runner-to-GitLab HTTP communication
 
 **Cons**:
 
-- More complex to debug
-- HTTP/JSON sufficient for current batch reporting needs
+- No real-time visibility during job execution
+- Memory accumulation for long-running jobs
+- Doesn't align with Job Router's gRPC-based architecture
+- All-or-nothing: job cancellation loses all telemetry
 
-**Decision**: Deferred. HTTP/JSON is simpler for MVC; gRPC can be considered if we add real-time log streaming later.
+**Decision**: Rejected. gRPC streaming is necessary to support real-time telemetry and align with the Job Router architecture.
 
 ## Future Considerations
 
@@ -1090,3 +1131,11 @@ Major direction changes during review:
    - Fixed Job Router link to point to KAS Job Router Module design document
    - Clarified that Job Router submits telemetry directly to Workhorse (parallel to Runner)
    - Added open question about capturing capability fingerprint as telemetry metadata
+
+1. **Pivot to gRPC streaming**:
+   - Changed from HTTP batch endpoint to gRPC streaming for real-time telemetry collection
+   - Spans streamed as CI Functions complete, not batched at job end
+   - Both Runner and Job Router (KAS) stream through Workhorse to DIP
+   - Updated sequence diagram to show streaming flow from both sources
+   - Removed "real-time streaming" from non-goals (now a core feature)
+   - Updated rate limiting for streaming (per-span limits vs. per-request)
