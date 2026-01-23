@@ -606,7 +606,7 @@ Part-time team members receive pro-rata entitlement based on their working hours
 
 <details markdown="1">
 
-<summary>Eligibile Education Programs</summary>
+<summary>Eligible Education Programs</summary>
 
 **Educational leave may be used for**:
 - Professional development courses directly related to current or future job responsibilities
