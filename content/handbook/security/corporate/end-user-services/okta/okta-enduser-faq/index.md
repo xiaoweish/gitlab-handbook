@@ -48,7 +48,7 @@ To delete a tab, you will need to move all applications out of that tab into ano
 
 First, please open a [CorpSec Issue](https://gitlab.com/gitlab-com/gl-security/corp/issue-tracker/-/issues/new?description_template=okta_app_change)
 
-[All new software must go through Procurement](/handbook/finance/procurement/individual-use-software/) before being added to Okta.
+[All new software must go through Procurement](/handbook/finance/procurement/non-enterprise-software/) before being added to Okta.
 
 **Things to consider before opening a request:**
 

@@ -30,7 +30,7 @@ Accruals submission reminder notifications are automatically sent through Bright
 
 ## Legal & Corporate Affairs Expenditure Request Process
 
-This process is designed to enable LACA team members to submit requests related to attending events/conferences, furthering development, or purchasing tools/software funded by LACA. This process does not apply to [equipment](/handbook/finance/expenses/#equipment), [Individual Use Software](/handbook/finance/procurement/individual-use-software/) or other personal reimbursement requests.
+This process is designed to enable LACA team members to submit requests related to attending events/conferences, furthering development, or purchasing tools/software funded by LACA. This process does not apply to [equipment](/handbook/finance/expenses/#equipment), [Non-Enterprise Software](/handbook/finance/procurement/non-enterprise-software/) or other personal reimbursement requests.
 
 - All expenses / reimbursements must be in accordance with [GitLab's Travel & Expense Policy](/handbook/finance/expenses/).
 - All requests for use of LACA funds require approval from applicable stakeholders within the LACA Expenditure Request Issue Template.
