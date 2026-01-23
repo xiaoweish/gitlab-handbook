@@ -406,11 +406,12 @@ gantt
     job_routing                    :active, jr2, after jr1, 2s
     job_admitted                   :active, jr3, after jr2, 2s
     job_assigned                   :active, jr4, after jr3, 1s
+    job_running                    :active, jr5, 00:00:08, 170s
 
-    section Depth 2 - Runner
-    job_running                    :active, exec, 00:00:08, 170s
+    section Depth 3 - Runner
+    job_execution                  :exec, 00:00:08, 170s
 
-    section Depth 3 - CI Functions
+    section Depth 4 - CI Functions
     prepare_executor               :prep, 00:00:08, 4s
     pull_image                     :pull, after prep, 13s
     get_sources                    :git, after pull, 10s
@@ -421,7 +422,7 @@ gantt
     upload_artifacts (coverage)    :up2, after up1, 5s
 ```
 
-The Job Router spans align with the [job state machine](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration): `pending → routing → admitted → assigned → running`. The Runner's `job_running` span owns all CI Function spans as children.
+The Job Router spans align with the [job state machine](/handbook/engineering/architecture/design-documents/runner_job_router/#phase-3-full-job-orchestration): `pending → routing → admitted → assigned → running`. The Runner's `job_execution` span runs within the Job Router's `job_running` state and owns all CI Function spans as children.
 
 The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
 
