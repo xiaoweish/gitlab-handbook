@@ -57,9 +57,10 @@ When a project lacks a `.gitlab-ci.yml` file, an AI-driven process will analyze 
 - Presence of Dockerfile or container-related files
 - Existing test frameworks and configurations
 - Security-sensitive files (secrets, credentials)
+- Reading the `AGENTS.md` files to get more context of the project, how to build and test.
 
-The generated pipeline will be composed of reusable GitLab CI/CD components from the catalog, ensuring maintainability and consistency.
-Users can choose to commit the generated `.gitlab-ci.yml`.
+The generated configuration will be composed of CI templates or GitLab-maintained CI/CD components from the catalog but also specific jobs tailored to the project.
+The process will use CI lint tool to validate the generated `.gitlab-ci.yml` and make required adjustments.
 
 ### 2. Intelligent recommendations for existing pipelines
 
