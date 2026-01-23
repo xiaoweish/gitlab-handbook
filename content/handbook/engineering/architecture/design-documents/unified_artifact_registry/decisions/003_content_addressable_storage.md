@@ -49,9 +49,9 @@ The storage hierarchy uses multi-level sharding to ensure efficient access patte
 
 ```plaintext
 artifact_registry/
-├── {group_hash[0..1]}/
-│   └── {group_hash[2..3]}/
-│       └── {group_hash[4..-1]}/
+├── {registry_hash[0..1]}/
+│   └── {registry_hash[2..3]}/
+│       └── {registry_hash[4..-1]}/
 │           ├── objects/
 │           │   └── {obj_key[0..1]}/
 │           │       └── {obj_key[2..3]}/
@@ -62,7 +62,7 @@ artifact_registry/
 
 Where:
 
-- `group_hash`: SHA256 hash of the top-level group's ID (immutable identifier) for top-level group isolation
+- `registry_hash`: SHA256 hash of the Registry ID (see [ADR-004](004_high_level_database_organization.md)) for registry isolation. Using the Registry ID rather than the top-level group ID ensures object storage paths remain stable if the feature's anchor point changes (for example, from top-level groups to Organizations)
 - `obj_key`: The content identifier (implementation options detailed below)
 - `upload_id`: UUID for temporary upload sessions
 
@@ -115,6 +115,7 @@ To be filled once a decision is made on the path and two-phase strategies descri
 
 - [ADR-001: Top-Level Group Scope](001_top_level_group_scope.md) - The entire registry operates at the top-level group
 - [ADR-002: Top-Level Group-Scoped Storage Deduplication](002_top_level_group_scoped_storage_deduplication.md) - Detailed decision on deduplication scope (top-level group vs instance-wide)
+- [ADR-004: High Level Database Organization](004_high_level_database_organization.md) - Registry root table and database schema
 - [Storage Inefficiency Analysis](https://gitlab.com/groups/gitlab-org/-/epics/13120#note_1874046581) - Shows ~95% of images are not shared across top-level namespaces
 - [Container Registry Deduplication Complexity](https://gitlab.com/gitlab-org/container-registry/-/issues/1242)
 - [Cells Design Document](../../cells/)
