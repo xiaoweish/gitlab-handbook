@@ -28,7 +28,6 @@ fi
 echo "Checking for expired redirects (today: $TODAY)..."
 echo ""
 
-EXPIRED_COUNT=0
 EXPIRED_FILES=()
 
 # Check each YAML file in the redirects directory
@@ -78,12 +77,12 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     fi
 done
 
-if [[ $EXPIRED_COUNT -eq 0 ]]; then
+if [[ ${#EXPIRED_FILES[@]} -eq 0 ]]; then
     echo "✅ No expired redirects found"
     exit 0
 fi
 
-echo "Found $EXPIRED_COUNT expired redirect file(s)"
+echo "Found ${#EXPIRED_FILES[@]} expired redirect file(s)"
 echo ""
 
 if [[ "$REMOVE" == "true" ]]; then
@@ -93,7 +92,7 @@ if [[ "$REMOVE" == "true" ]]; then
         rm "$file"
     done
     echo ""
-    echo "✅ Removed $EXPIRED_COUNT expired redirect file(s)"
+    echo "✅ Removed ${#EXPIRED_FILES[@]} expired redirect file(s)"
 else
     echo "To remove these files automatically, run:"
     echo "  $0 --remove"
