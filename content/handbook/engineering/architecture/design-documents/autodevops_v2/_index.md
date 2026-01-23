@@ -62,7 +62,24 @@ When a project lacks a `.gitlab-ci.yml` file, an AI-driven process will analyze 
 The generated configuration will be composed of CI templates or GitLab-maintained CI/CD components from the catalog but also specific jobs tailored to the project.
 The process will use CI lint tool to validate the generated `.gitlab-ci.yml` and make required adjustments.
 
-### 2. Intelligent recommendations for existing pipelines
+### 2. Continuous commit-validate loop for autonomous pipeline fixing
+
+After the initial pipeline commit, AutoDevOps v2 will autonomously observe pipeline execution and automatically fix runtime failures in a merge request through an iterative commit-validate cycle. This capability enables the system to:
+
+- **Detect runtime failures**: Monitor pipeline execution for failures caused by missing dependencies, misconfigured commands, or environment issues
+- **Analyze failure root causes**: Use pipeline logs and error messages to identify the underlying problem (e.g., missing package, incorrect command syntax, incompatible versions)
+- **Generate fixes**: Automatically create commits that resolve identified issues (e.g., adding missing dependencies to build configuration, correcting command parameters, updating package versions)
+- **Validate fixes**: Re-run the pipeline to verify that the fix resolves the failure
+- **Iterate until success**: Repeat the cycle until the pipeline executes successfully in the merge request
+
+This autonomous loop reduces manual intervention and enables projects to achieve working pipelines without requiring users to debug and fix issues manually. The system maintains a record of all fixes applied, enabling users to review and understand what changes were made to their pipeline configuration.
+
+**Key constraints**:
+- Fixes are limited to configuration and dependency issues that can be safely resolved without human judgment
+- Complex failures requiring architectural changes or external dependencies remain flagged for user review
+- All automated changes are committed with clear commit messages documenting the issue and fix applied
+
+### 3. Intelligent recommendations for existing pipelines
 
 For projects with existing CI/CD configurations, AutoDevOps v2 will provide contextual recommendations:
 
