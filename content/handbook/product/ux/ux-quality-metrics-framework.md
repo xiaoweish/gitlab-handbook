@@ -150,7 +150,8 @@ Metric tiers for B2B systems:
 | Accessibility | Can all users, despite any accessibility needs, use the product effectively? | Accessibility barriers prevent users with accessibility needs from using the product effectively, limiting adoption and market reach. | Subjective : I do not encounter accessibility issues in GitLab (related to vision, hearing, physical, speech, or cognitive needs). (1=Strongly Disagree; 2=Disagree; 3=Neither agree nor disagree; 4=Agree; 5=Strongly Agree) | Excellent: ≥ 4<br><br>Good: ≥ 3.5<br><br>Needs improvement: < 3 |
 | Visual Appeal | How visually attractive do users find the product interface? | A visually appealing interface creates a positive user experience and contributes to product perception. | "The GitLab interface is visually appealing." (1=Strongly Disagree; 2=Disagree; 3=Neither agree nor disagree; 4=Agree; 5=Strongly Agree) | Excellent: ≥ 4<br><br>Good: ≥ 3.5<br><br>Needs improvement: < 3 |
 | Consistency | Is the design consistent across different parts of the product? | Inconsistency disrupts user workflows and creates friction by making the product harder to predict and use. | "There is too much inconsistency in GitLab." (1=Strongly Disagree; 2=Disagree; 3=Neither agree nor disagree; 4=Agree; 5=Strongly Agree) | Excellent: ≥ 4<br><br>Good: ≥ 3.5<br><br>Needs improvement: < 3 |
-| *For more inspiration on metrics for AI, see [this handbook page](/handbook/product/ux/ux-research/research-in-the-ai-space/)* |
+
+*For more inspiration on metrics for AI, see [this handbook page](/handbook/product/ux/ux-research/research-in-the-ai-space/)*
 
 🔴 = Must measure for all features
 
@@ -166,7 +167,7 @@ Priority for B2B systems:
 
 Coordinate with UX Research to run the appropriate method for your needs.
 
-- [USAT+ Survey](/handbook/product/ux/performance-indicators/usat/) for overall product perception - quarterly turnover time (managed by UX Research)
+- [USAT+ Survey](/handbook/product/ux/performance-indicators/usat-plus/) for overall product perception - quarterly turnover time (managed by UX Research)
 - Follow-up interviews - 2-3 weeks (for example: you can contact users who opted in via USAT+)
 - [Longitudinal studies](/handbook/product/ux/ux-research/longitudinal-studies/) - 4-12 weeks
 
@@ -182,7 +183,6 @@ Coordinate with UX Research to run the appropriate method for your needs.
 | Feature engagement depth | Behavioral | Frequency of feature use by active users (e.g., daily, weekly, monthly active users) | Shows feature stickiness and value; high depth = feature is integral to workflows | Context dependent - benchmark against historical data and set feature-specific goals based on intended use frequency |
 | Feature engagement width | Behavioral | Average number of distinct features used per user within a timeframe | Indicates product stickiness and comprehensive value delivery; higher width = better retention | Context dependent - benchmark against historical data. Note: Higher width generally correlates with retention but varies by product complexity |
 | UX bugs | Behavioral | Unexpected and unintended behavior that is detrimental to the user experience. | [UX bugs](/handbook/product-development/how-we-work/issue-triage/#ux-bugs) indicate the quality of the feature. | See [issue severity](/handbook/product-development/how-we-work/issue-triage/#severity) for details. |
-| *Add more ...* |
 
 **Notes**
 
