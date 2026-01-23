@@ -191,7 +191,7 @@ The following areas require careful design decisions and will be documented in s
 - Rule-based system: Limited flexibility, difficult to improve over time, cannot handle novel scenarios
 - Custom ML models: High development cost, requires ML expertise, longer time-to-market
 
-### ADR 2: AI-Driven Component Selection with Explainability
+### ADR 2: CI Component selection
 
 **Context**: AutoDevOps v2 needs to intelligently select components based on project analysis, but users must understand and trust the recommendations.
 
@@ -258,6 +258,30 @@ The following areas require careful design decisions and will be documented in s
 - Requires coordination between two separate features
 - Users must adopt both tools to get full benefit
 - Depends on CI Pipeline Language Service development timeline
+
+### ADR 5: Leverage AGENTS.md for enhanced project context
+
+**Context**: AutoDevOps v2's foundational agent requires accurate project understanding to generate appropriate pipelines and provide relevant recommendations. Project analysis based solely on file structure and dependency detection has limitations in capturing project-specific build processes, testing strategies, and architectural decisions.
+
+**Decision**: Prioritize reading and analyzing `AGENTS.md` files (when present) as a primary source of project context, supplemented by automated project structure analysis and dependency detection.
+
+**Rationale**:
+- **Rich contextual information**: AGENTS.md files contain explicit documentation of project structure, build procedures, testing strategies, and deployment considerations written by project maintainers
+- **Accuracy and reliability**: Maintainer-provided information is more accurate than inferred patterns, reducing false assumptions and incorrect pipeline generation
+- **Handles edge cases**: Captures non-standard project structures, polyglot projects, and custom build processes that automated detection struggles with
+- **Supports best practices**: Encourages projects to document their build and test procedures, improving overall project maintainability
+- **Reduces configuration burden**: Eliminates need for extensive CI/CD variables or manual configuration when AGENTS.md provides clear guidance
+- **Aligns with community standards**: AGENTS.md is gaining adoption as a best practice for documenting agent-readable project information
+
+**Trade-offs**:
+- Depends on projects maintaining accurate AGENTS.md files
+- Requires fallback to automated analysis for projects without AGENTS.md
+- Agent must handle inconsistent or outdated AGENTS.md content gracefully
+
+**Alternatives Considered**:
+- Rely solely on automated project analysis: Limited accuracy for complex or non-standard projects, requires extensive CI/CD variable configuration
+- Require AGENTS.md as mandatory: Blocks adoption for existing projects without documentation
+- Use only file structure heuristics: Misses important project-specific context and best practices
 
 ## Threat Model
 
