@@ -387,6 +387,39 @@ Notes:
 - `duration_ms` is materialized for efficient filtering and aggregation without computing from timestamps.
 - 180-day TTL matches existing time spans available in the GitLab dashboards.
 
+#### Span hierarchy
+
+The following diagram illustrates the span hierarchy for a typical job:
+
+```mermaid
+gantt
+    title CI Job Telemetry - Span Hierarchy Example (Job #12345)
+    dateFormat X
+    axisFormat %s
+
+    section Depth 1 - Rails
+    job_lifecycle (root)           :crit, rails, 0, 180
+
+    section Depth 2 - Job Router
+    job_routing                    :active, jr1, 0, 5
+    admission_control              :active, jr2, after jr1, 3
+
+    section Depth 2 - Runner
+    job_execution                  :active, exec, 8, 170
+
+    section Depth 3 - CI Functions
+    prepare_executor               :prep, 8, 12
+    pull_image                     :pull, 12, 25
+    get_sources                    :git, 25, 35
+    restore_cache                  :cache, 35, 42
+    step_script                    :script, 42, 150
+    archive_cache                  :archive, 150, 158
+    upload_artifacts: junit        :up1, 158, 165
+    upload_artifacts: coverage     :up2, 165, 170
+```
+
+The hierarchy depth is extensible. As CI Functions mature, nested function calls (for example, `step_run` invoking `step_action`) would add deeper levels to the trace.
+
 ### Data Insights Platform pipeline
 
 The telemetry pipeline leverages the [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/)
@@ -621,9 +654,9 @@ This section analyzes security considerations for the telemetry endpoint.
 **Mitigations**:
 
 - Strict schema validation on all input fields
-- Allowlist of permitted function names (defined by instance/group admin)
+- Span names validated against known function types (built-in Runner functions and registered CI Functions)
 - Metadata field validation (type checking, length limits)
-- ClickHouse insertion through CSV files with proper escaping
+- ClickHouse Exporter handles type conversion and escaping during batch insertion
 
 #### T3: Denial of service through large payloads
 
@@ -632,8 +665,8 @@ This section analyzes security considerations for the telemetry endpoint.
 **Mitigations**:
 
 - Payload size limit: 64 KB
-- Maximum number of functions per request: 100
-- Rate limiting: one telemetry request per job (containing all spans)
+- Maximum number of spans per request: 100
+- Rate limiting per source: limited requests per job per source (Runner, Job Router, Rails), with allowance for streaming during long-running jobs
 
 #### T4: Information disclosure through metadata
 
@@ -961,7 +994,7 @@ Major direction changes during review:
 
 1. **`spans` column**: Renamed PostgreSQL column from `functions` to `spans` to align with OTLP terminology and support future data sources like Job Router. _(Superseded by #8)_
 
-1. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use the platform's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from Analytics Instrumentation team: DIP is production-ready, OTEL ingester and ClickHouse exporter already exist.
+1. **Data Insights Platform consideration**: Added as open question - potential alternative to PostgreSQL staging that would use DIP's ingester → NATS → enricher → ClickHouse pipeline. Updated with feedback from the Platform Insights team: DIP is production-ready and an implementation of the OTEL ingester and ClickHouse exporter already exists from their previous work on Opstrace.
 
 1. **Alerting goal**: Added goal for automated alerting when metrics deviate from baselines, with future considerations section on aggregated metrics strategy.
 
