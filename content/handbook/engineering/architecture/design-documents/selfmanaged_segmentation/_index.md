@@ -113,7 +113,7 @@ We can not expect customers to be accepting of ever increasing resource demands,
 In no way are we advocating for, or intending to facilitate the product moving towards microservice based architecture.
 
 The same considerations for feature and component additions that have always been present, will still be present.
-See [Component Ownership Model](../../../infrastructure/production/component-ownership-model/) and Readiness Assessments.
+See [Component Ownership Model](../../../infrastructure-platforms/production/component-ownership-model/) and Readiness Assessments.
 
 #### Orthogonal Topics
 
@@ -128,7 +128,7 @@ We intend to keep those separate, as they are important but not directly impacte
 
 ## Related Initiatives
 
-- [Component Ownership Model](../../../infrastructure/production/component-ownership-model/)
+- [Component Ownership Model](../../../infrastructure-platforms/production/component-ownership-model/)
 - [Technical Strategy for Self-Managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/413)
 - [Cloud Native First Reference Architectures](https://gitlab.com/groups/gitlab-com/gl-infra/software-delivery/framework/-/epics/36)
 - [Navigating a path towards Cloud Native: Approach Evaluation](https://gitlab.com/groups/gitlab-org/-/epics/17606)

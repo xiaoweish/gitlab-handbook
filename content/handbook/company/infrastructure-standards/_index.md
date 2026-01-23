@@ -95,7 +95,7 @@ Learn more on the [sandbox realm handbook page](/handbook/company/infrastructure
 - Any infrastructure that does not have global infrastructure support coverage (ex. is this managed by the SRE team?).
 - Please review the [Data Classification Policy](/handbook/security/policies_and_standards/data-classification-standard/) and the [Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) to ensure your infrastructure does not contain sensitive information. It is best practice to contact the [Security team](/handbook/security/) for a review if your infrastructure is in a gray area.
 
-In the near future, we will be introducing [readiness reviews](/handbook/engineering/infrastructure/production/readiness/) for more infrastructure realms.
+In the near future, we will be introducing [readiness reviews](/handbook/engineering/infrastructure-platforms/production/readiness.md) for more infrastructure realms.
 
 ### Realm Owners
 

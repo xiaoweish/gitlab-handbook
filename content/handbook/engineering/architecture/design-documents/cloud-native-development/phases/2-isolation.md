@@ -132,7 +132,7 @@ resulting in a Runway-supporting Service Runtime.
 As production-parity is out of scope, viable container images can theoretically come from a variety of sources.
 
 > [!note]
-> These images are not development-optimized. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure/production/component-ownership-model/#roles), they are artifacts intended to be owned by the Component Owner.
+> These images are not development-optimized. They are simply the images needed to deploy a service in a containerized environment. As such, [following the Component Ownership Model](/handbook/engineering/infrastructure-platforms/production/component-ownership-model/#roles), they are artifacts intended to be owned by the Component Owner.
 
 1. Ideally, CNG images would be great candidates for being used in a cloud-enabled GDK.
 2. A subset of satellite services, such as the GitLab Runner, are readily available in the form of a [container image](https://gitlab.com/gitlab-org/gitlab-runner/container_registry/29383).

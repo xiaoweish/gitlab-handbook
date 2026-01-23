@@ -227,6 +227,10 @@
 /handbook/engineering/infrastructure/team/gitlab-dedicated/ /handbook/engineering/infrastructure-platforms/gitlab-dedicated/ 301
 /handbook/engineering/infrastructure/team/gitlab-dedicated/* /handbook/engineering/infrastructure-platforms/gitlab-dedicated/:splat 301
 
+# Production pages moved to infrastructure-platforms - remove 2026-03-21
+/handbook/engineering/infrastructure/production/ /handbook/engineering/infrastructure-platforms/production/ 301
+/handbook/engineering/infrastructure/production/* /handbook/engineering/infrastructure-platforms/production/:splat 301
+
 # Incident Management moved to infrastructure-platforms - remove 2026-02-26
 /handbook/engineering/infrastructure/incident-management/ /handbook/engineering/infrastructure-platforms/incident-management/ 301
 /handbook/engineering/infrastructure/incident-management/* /handbook/engineering/infrastructure-platforms/incident-management/:splat 301

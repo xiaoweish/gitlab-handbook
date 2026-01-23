@@ -22,7 +22,7 @@ one of the top two biggest tailwinds that are helping us grow faster as a
 company behind the project.
 
 This effort is described in more detail
-[in the infrastructure team handbook page](../../../infrastructure/production/architecture/).
+[in the infrastructure team handbook page](../../../infrastructure-platforms/production/architecture/).
 
 GitLab Pages is tightly coupled with NFS and to unblock Kubernetes
 migration a significant change to GitLab Pages' architecture is required. This
