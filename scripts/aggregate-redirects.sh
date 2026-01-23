@@ -81,6 +81,11 @@ for file in "$REDIRECTS_DIR"/*.yml; do
     
     # Get redirects array
     redirect_count=$(yq '.redirects | length' "$file" 2>/dev/null || echo "0")
+    if ! [[ "$redirect_count" =~ ^[0-9]+$ ]]; then
+        echo "⚠️  Error: $filename has invalid redirects array"
+        ERROR_COUNT=$((ERROR_COUNT + 1))
+        continue
+    fi
     
     if [[ "$redirect_count" == "0" ]]; then
         echo "⚠️  Warning: $filename has no redirects in the 'redirects' array"
