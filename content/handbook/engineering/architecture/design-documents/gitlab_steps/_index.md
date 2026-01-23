@@ -216,6 +216,7 @@ Finally all the compiled inputs and outputs for each step are collected in a ste
 
 - [Usage of the GitLab Steps with `.gitlab-ci.yml`](gitlab-ci.md).
 - [Runner Integration](runner-integration.md).
+- [Runner as Customer 0 Rollout Strategy and Risk Mitigations](rollout-strategy.md)
 
 ## Architecture Decisions
 
