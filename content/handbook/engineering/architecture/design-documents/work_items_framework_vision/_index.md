@@ -14,15 +14,25 @@ toc_hide: true
 
 ## Summary
 
-This document serves as an engineering vision and decision-making framework for the Work Item Framework. It establishes architectural principles and technical direction for the next 2-3 years to guide teams building enterprise agile planning capabilities in GitLab.
+This document serves as an engineering vision and decision-making framework for the Work Item Framework.
+It establishes architectural principles and technical direction for the next 2-3 years to guide teams building enterprise agile planning capabilities in GitLab.
 
-The vision is intentionally high-level to allow flexibility in implementation details while providing clear boundaries on what we should and should not do to ensure our platform remains scalable, extensible, and flexible.
+The vision is intentionally high-level to allow flexibility in implementation details while providing clear
+boundaries on what we should and should not do to ensure our platform remains scalable, extensible, and flexible.
 
 ## Motivation
 
-To build the future of enterprise agile planning in GitLab and implement the UX vision (INSERT LINK), we need a flexible system on both backend and frontend that scales the work item framework beyond its current state.
+To build the future of enterprise agile planning at GitLab and implement the [Plan stage's strategic UX vision (internal link)](https://gitlab.com/gitlab-org/plan-stage/product-design/-/wikis/Plan-Strategic-UX-Vision/),
+we need a flexible system on both backend and frontend that scales the work item framework beyond its current state.
 
-Multiple teams work on the work item framework with varying levels of interaction. This vision functions as a blueprint that teams members can use to check every decision they make along the way of implementing a feature. It helps ensure consistency across teams and prevents architectural drift.
+Multiple teams work on the work item framework with varying levels of interaction. This vision functions as a blueprint that teams members can use
+to check every decision they make along the way of implementing a feature. It helps ensure consistency across teams and prevents architectural drift.
+
+## North Star: Everything's a Work Item
+
+Everything is a work item. This principle unifies GitLab's planning and collaboration framework. The framework is built once, for all types. Capabilities scale across everything.
+
+Every architectural decision in this document must work towards this vision.
 
 ## Related documents
 
@@ -30,8 +40,36 @@ Multiple teams work on the work item framework with varying levels of interactio
 - [Configurable Work Item Types](../configurable_work_item_types/_index.md) - Configuration-based approach for types
 - [Work Items Custom Status](../work_items_custom_status/_index.md) - FixedItemsModel pattern and system-defined entities
 - [Fields vs. widgets investigation](https://gitlab.com/gitlab-org/gitlab/-/issues/582173)
+- [Plan: strategic UX vision (internal link)](https://gitlab.com/gitlab-org/plan-stage/product-design/-/wikis/Plan-Strategic-UX-Vision/)
+- [Plan UX Vision Concepts (internal link)](https://www.figma.com/slides/RszQADhSrckltNpEZQp9w5/Plan-UX-Vision-Concepts?node-id=369-214114&t=aFCRoKAmf18tFY91-0)
 
 ## Core principles
+
+### 0. Framework Alignment is Non-Negotiable
+
+Every feature, fix, and addition must be framework-aligned. There are no excuses for quick fixes that work only for specific types or require hardcoded checks.
+
+**What this means:**
+
+- A feature built for issues must work for tickets, epics, tasks, and any future type
+- The framework must be type-agnostic—it doesn't matter what types exist or which are available
+- Configuration and data-driven design are requirements, not nice-to-haves
+- Quick fixes that violate this principle delay the vision; doing it right accelerates it
+
+**Why this matters:**
+
+- Every framework-aligned feature automatically works for all types
+- Type-agnostic design means organizations can configure their own work item types without code changes
+- Future setups might not include issues at all—the framework must work regardless
+- This is how we scale without fragmentation
+
+**When to delay:**
+
+If a feature can't be built framework-aligned, it should be delayed until it can be. See [When to delay a release](#when-to-delay-a-release) for details.
+
+**Exception:**
+
+Some types may have domain-specific functionality (see [Special type handling](#special-type-handling)). The exception is for specialized features, not core framework functionality.
 
 ### 1. Configuration over type checks
 
@@ -71,13 +109,13 @@ Frontend should query configuration flags to determine behavior rather than perf
 
 ### 2. Data-driven frontend architecture
 
-The frontend should be completely data-driven, relying on metadata and API responses to determine what to display and how to behave.
+The frontend should be completely data-driven, relying on API responses to determine what to display and how to behave.
 
 **What this means:**
 
-- Filters are fueled by data from metadata or workItemTypes queries
-- Fields to show in lists are fueled by metadata or workItemTypes query
-- Fields for bulk edit are fueled by workItemTypes query
+- Filters are fueled by data from API responses (workItemTypes queries, metadata endpoints)
+- Fields to show in lists are fueled by API responses
+- Fields for bulk edit are fueled by API responses
 - No hard-coded assumptions about what fields or widgets are available
 
 **Why this matters:**
@@ -329,6 +367,33 @@ Types like `ticket` and `incident` have mandatory widgets needed for their assoc
 **Related work:**
 
 - [Configurable Work Item Types](../configurable_work_item_types/_index.md) defines this approach
+
+## Licensing and downgrade strategy
+
+When designing features for the work item framework, we must always consider tiering and downgrade paths from the start.
+
+**Core principle:**
+
+Keep existing configurations and data intact on downgrade, but disallow mutations. Simply hide licensed functionality rather than destroying or converting data.
+
+**What this means:**
+
+- **On reads:** Continue to use already-configured features and data as-is
+- **On writes:** Block creating new configurations and modifying existing ones that require a higher tier
+- **For widgets:** If a widget is licensed, hide it on downgrade rather than removing the underlying data
+- **For relationships:** Keep existing relationships intact but prevent new ones that violate tier limits
+
+**Why this matters:**
+
+- Avoids destructive actions and perceived data loss
+- Simplifies re-upgrade scenarios (no need to restore or migrate data)
+- Provides clear, expected behavior for customers
+- Reduces complexity in downgrade/upgrade logic
+
+**Related work:**
+
+- [License downgrades for custom work item types](https://gitlab.com/gitlab-org/gitlab/-/issues/579231) - Detailed downgrade strategy for configurable work item types
+- [Work Items Custom Status](../work_items_custom_status/_index.md) - Existing pattern for status downgrades
 
 ## Decision-making framework
 
