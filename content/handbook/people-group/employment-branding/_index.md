@@ -350,7 +350,7 @@ Here are samples of the statements team members were asked to consider:
 
 ### Team member turnover
 
-[Defined](/handbook/people-group/people-success-performance-indicators/) on the People Success Performance Indicators page.
+[Defined](/handbook/people-group/offboarding/#turnover-data) on the GitLab Offboarding page.
 
 ### Team member referrals
 
