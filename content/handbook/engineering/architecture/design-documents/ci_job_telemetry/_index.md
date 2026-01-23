@@ -220,17 +220,17 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
 then proxies the OTLP payload to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
 
-**Response codes**:
+**gRPC status codes**:
 
-- `202 Accepted`: Telemetry accepted for processing
-- `400 Bad Request`: Malformed OTLP payload or schema validation failure
-- `401 Unauthorized`: Invalid or missing job/runner token
-- `403 Forbidden`: Token valid but runner not assigned to this job
-- `404 Not Found`: Job ID does not exist
-- `413 Payload Too Large`: Exceeds 64 KB limit
+- `OK`: Span accepted for processing
+- `INVALID_ARGUMENT`: Malformed OTLP payload or schema validation failure
+- `UNAUTHENTICATED`: Invalid or missing job/runner token
+- `PERMISSION_DENIED`: Token valid but runner not assigned to this job
+- `NOT_FOUND`: Job ID does not exist
+- `RESOURCE_EXHAUSTED`: Rate limit exceeded or span too large
 
-**Error handling**: Validation failures return structured error responses. The Runner logs errors but does not
-retry or fail the job, as telemetry is non-critical.
+**Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
+fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with backoff.
 
 #### Request payload
 
@@ -745,9 +745,9 @@ This section analyzes security considerations for the telemetry endpoint.
 |---------|----------------|
 | Authentication | CI job and runner token |
 | Authorization | Runner-to-job assignment verification |
-| Input validation | JSON schema validation, allowlists |
-| Rate limiting | Per-job submission limit |
-| Size limiting | 64 KB payload, 100 functions max |
+| Input validation | Schema validation, allowlists |
+| Rate limiting | Per-stream rate limit, max spans per job |
+| Size limiting | 4 KB per span, 1000 spans max per job |
 | Data isolation | Project-scoped queries in ClickHouse |
 
 ## Relationship to GitLab Observability
