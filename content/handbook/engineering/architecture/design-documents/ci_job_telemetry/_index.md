@@ -226,23 +226,23 @@ The Runner uses the OpenTelemetry Go SDK (`go.opentelemetry.io/otel`) to create 
 - Graceful handling of job cancellation (partial telemetry preserved)
 
 Workhorse validates authentication tokens (job token + runner token) using existing Runner authentication logic,
-then proxies the OTLP payload to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
+then forwards spans to the Data Insights Platform OTEL Ingester. Rails is not involved in the telemetry path.
 
 **gRPC status codes**:
 
 - `OK`: Span accepted for processing
-- `INVALID_ARGUMENT`: Malformed OTLP payload or schema validation failure
+- `INVALID_ARGUMENT`: Malformed span or schema validation failure
 - `UNAUTHENTICATED`: Invalid or missing job/runner token
-- `PERMISSION_DENIED`: Token valid but runner not assigned to this job
+- `PERMISSION_DENIED`: Runner not assigned to this job
 - `NOT_FOUND`: Job ID does not exist
 - `RESOURCE_EXHAUSTED`: Rate limit exceeded or span too large
 
 **Error handling**: Validation failures return gRPC errors with details. The Runner logs errors but does not
 fail the job, as telemetry is non-critical. Transient errors (for example, `UNAVAILABLE`) may be retried with backoff.
 
-#### Request payload
+#### Span format
 
-The payload follows the [OTLP specification](https://opentelemetry.io/docs/specs/otlp/). Each CI Function
+Each streamed span follows the [OTLP specification](https://opentelemetry.io/docs/specs/otlp/). Each CI Function
 is a span with:
 
 - **Span name**: The function name (for example, `pull_image`, `restore_cache`)
@@ -501,14 +501,14 @@ components, reusing existing infrastructure from GitLab Observability:
 #### Data transformation example
 
 This example shows how a job with multiple CI Functions is transformed as it flows through the pipeline.
-One OTLP payload with multiple spans results in multiple ClickHouse rows.
+Each streamed span results in a ClickHouse row.
 
 **Span ID encoding**: The Runner derives the job's root span ID from the job ID by encoding it as a
 zero-padded 16-character hex string: `fmt.Sprintf("%016x", jobID)`. For job ID `12345`, this produces
 `0000000000003039`. All CI Function spans use this as their `parentSpanId`, making the parent-child
 relationship explicit and enabling easy correlation without additional lookups.
 
-**1. Runner submits OTLP payload with multiple spans:**
+**1. Runner streams OTLP spans (shown as batch for illustration):**
 
 ```json
 {
@@ -1024,8 +1024,8 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    - Will require setting up and/or productionizing a new DIP instance for this effort
 
 1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
-   and Job Router). With the DIP approach, multiple OTLP payloads for the same job would result in multiple
-   ClickHouse rows, which is the desired behavior (one row per span).
+   and Job Router). With the DIP approach, spans from multiple sources result in multiple ClickHouse rows,
+   which is the desired behavior (one row per span).
 
    **Trace context coordination**: Rails could initialize the trace context (trace ID, root span ID) when the job
    becomes pending, then pass it to the Runner in the job request payload. This would allow:
