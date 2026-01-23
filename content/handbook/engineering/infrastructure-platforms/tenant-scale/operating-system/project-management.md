@@ -13,7 +13,7 @@ Structured and consistent project management practices are important for ensurin
 
 ## Expectations
 
-1. We align to the Infrastructure Platforms [guidance](../../../infrastructure//platforms/project-management/#epics) for implementation epics for both epics and issues. Most importantly:
+1. We align to the Infrastructure Platforms [guidance](/handbook/engineering/infrastructure-platforms/project-management/#epics) for implementation epics for both epics and issues. Most importantly:
 
 - Epics/issues have a problem statement that explains why we’re doing the work and how it delivers customer value.
 - Epics/issues that are in-progress have an assignee.
@@ -30,7 +30,7 @@ Structured and consistent project management practices are important for ensurin
 
 - We denote these epics with the “Deliverable” label for tracking purposes.
 - Deliverable epics should be scoped to a quarter or milestone. If a deliverable epic is projected to span multiple quarters, it is an indication that we need to narrow the scope or break it down into smaller milestones.
-- Deliverable epics align to the Infrastructure Platforms [guidance](../../../infrastructure//platforms/project-management/#epics) for implementation epics.
+- Deliverable epics align to the Infrastructure Platforms [guidance](/handbook/engineering/infrastructure-platforms/project-management/#epics) for implementation epics.
 - We use the epic’s health status field to denote the following broad delivery confidence:
   - On Track: 80%+ confidence to complete by due date
   - Needs Attention: 50-80% confidence to complete by due date. Additional support may be required to be back on track.

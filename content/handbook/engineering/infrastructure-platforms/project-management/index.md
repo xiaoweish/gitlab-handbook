@@ -123,7 +123,7 @@ We can then report on our progress towards that goal regularly and clearly demon
 We also work on corrective actions and security issues labeled as `~"corrective action"` or `~"security"`.
 For these issues, `severity::*` labels are set to meet specific SLOs.
 
-- For security issue see the [Time to resolve table by severity](/handbook/security/#severity-and-priority-labels-on-security-issues)
+- For security issue see the [Time to resolve table by severity](/handbook/security/engaging-with-security/#severity-and-priority-labels-on-security-issues)
 - Corrective Actions SLOs are currently based on definitions from [Quality](/handbook/product-development/how-we-work/issue-triage/#severity-slos):
 
 ## Labels
