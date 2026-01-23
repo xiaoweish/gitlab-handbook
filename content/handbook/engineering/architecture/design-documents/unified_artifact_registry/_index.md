@@ -148,7 +148,7 @@ GitLab's current artifact management is fragmented and project-centric:
 - **Repetitive configuration**: Security policies, lifecycle rules, and access controls must be configured per-project with limited inheritance
 - **Event data silos**: Usage and security events scatter across services with no centralized harvesting. Security features like container scanning are reactive rather than proactive
 - **Storage inefficiencies**: Package registry lacks deduplication; container registry's instance-wide deduplication creates operational complexity with expensive cross-partition operations
-- **Development velocity gap**: Container registry has limited access to Rails monolith tooling (migrations, feature flags, automated releases), slowing feature delivery (see [ADR-007](decisions/007_implementation_architecture.md))
+- **Development velocity gap**: Container registry has limited access to Rails monolith tooling (migrations, feature flags, automated releases), slowing feature delivery (see [ADR-005](decisions/005_implementation_architecture.md))
 - **Limited enterprise features**: No virtual repositories, limited upstream proxying, no migration path from JFrog/Nexus
 
 **Target Market:**
@@ -427,12 +427,12 @@ Key architectural decisions are documented as Architecture Decision Records (ADR
 Some ADRs include an **Open Questions** section capturing details not yet decided during the initial proposal. These do not block review and will be addressed in subsequent updates or new ADRs.
 {{< /note >}}
 
-0. [ADR-000: Top-Level Groups as Anchor Point](decisions/000_top_level_groups_as_anchor_point.md) - Why the registry anchors to top-level groups instead of Organizations
-1. [ADR-001: Top-Level Group Scope](decisions/001_top_level_group_scope.md) - The entire registry operates at the top-level group
-2. [ADR-002: Top-Level Group-Scoped Storage Deduplication](decisions/002_top_level_group_scoped_storage_deduplication.md) - Deduplication scoped to top-level groups rather than instance-wide
-3. [ADR-003: Content-Addressable Storage](decisions/003_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
-4. [ADR-004: High level database organization](decisions/004_high_level_database_organization.md) - Data tables organization for the registry
-5. [ADR-005: System Requirements](decisions/005_system_requirements.md) - Infrastructure requirements and performance constraints
-6. [ADR-006: High level API organization](decisions/006_high_level_api_organization.md) - API endpoints organization for the registry
-7. [ADR-007: Implementation Architecture](decisions/007_implementation_architecture.md) - Rails monolith vs satellite service decision
-8. [ADR-008: Technology Stack](decisions/008_technology_stack.md) - Technology choices based on requirements and architecture
+1. [ADR-001: Top-Level Groups as Anchor Point](decisions/001_top_level_groups_as_anchor_point.md) - Why the registry anchors to top-level groups instead of Organizations
+2. [ADR-002: Top-Level Group Scope](decisions/002_top_level_group_scope.md) - The entire registry operates at the top-level group level
+3. [ADR-003: Storage Deduplication Scope](decisions/003_storage_deduplication_scope.md) - Deduplication scoped to top-level groups rather than instance-wide
+4. [ADR-004: System Requirements](decisions/004_system_requirements.md) - Infrastructure requirements and performance constraints
+5. [ADR-005: Implementation Architecture](decisions/005_implementation_architecture.md) - Rails monolith vs satellite service decision
+6. [ADR-006: Technology Stack](decisions/006_technology_stack.md) - Technology choices based on requirements and architecture
+7. [ADR-007: Database Schema](decisions/007_database_schema.md) - Data tables organization for the registry
+8. [ADR-008: Content-Addressable Storage](decisions/008_content_addressable_storage.md) - SHA256-based identification for deduplication and integrity verification
+9. [ADR-009: API Design](decisions/009_api_design.md) - API endpoints organization for the registry
