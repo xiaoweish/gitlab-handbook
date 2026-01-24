@@ -36,7 +36,7 @@ If you need to request access again, please reopen your initial Access Request i
 
 If your job function requires you to manage budget and management approvals, purchase orders and invoice approvals in Coupa, follow the below steps:
 
-1. Utillize the [Lumos App Store](/handbook/security/corporate/systems/lumos/ar/) to request access to Coupa.
+1. Utilize the [Lumos App Store](/handbook/security/corporate/systems/lumos/ar/) to request access to Coupa.
 1. Enter your *Justification for this access*, please describe what budget, management approvals, purchase orders and invoices approvals you will manage.
 1. If you require immediate Coupa access, please ping in the `#coupa_help` Slack channel.
 

@@ -14,7 +14,7 @@ CorpSec and Security Engineering has all of MacOS's accessibility features enabl
 
 MacOS has features that support the following:
 
-1. [Hearing](https://support.apple.com/guide/mac-help/hearing-mchlb4f015b1/15.0/mac/15.0) - Closed captions, Screen Flast and support for assistive hearing devices
+1. [Hearing](https://support.apple.com/guide/mac-help/hearing-mchlb4f015b1/15.0/mac/15.0) - Closed captions, Screen Flash and support for assistive hearing devices
 
 2. [Mobility](https://support.apple.com/guide/mac-help/mobility-mchl654a7cc7/15.0/mac/15.0) - Voice Commands and shortcuts, eye tracking and use of assistive input devices and switch controls.
 
@@ -44,7 +44,7 @@ The following table lists accessibility solutions that can be requested as neede
 | **Solution Name**                         | **Category**              | **Availability**      |
 |---------------------------------------|------------------------|-------------------|
 | Hearing Aids                          | Hearing Aids           | Accommodation     |
-| Humanware Braile Devices              | Braile Device          | Accommodation     |
+| Humanware Braille Devices              | Braille Device          | Accommodation     |
 | Humanware Magnifier                   | Magnifier              | Accommodation     |
 | [Be My Eyes](https://www.bemyeyes.com/)                            | Screen Reader          | Accommodation     |
 | [TapTapSee](https://taptapseeapp.com/)                             | Screen Reader          | Accommodation     |
