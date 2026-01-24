@@ -149,7 +149,7 @@ There are several activities that take place to prepare for new commits and repo
 
 - **Project List & Priorities from Business**: The IT EntApps PMO team reaches out to Business stakeholders to get a list of projects and priorities for upcoming work.
 - **IT EntApps PMO & Leadership - Upcoming Priorities Review**: The PMO team reviews the business projects and priorities with IT EntApps Leadership to add initiatives to the upcoming commits tracker.
-- **Cross Functional Meeting - Commits Review**: The IT EntApps PMO team hosts the `IT EntApps Portfolio Planning` mmeetings to review the list of projects and priorities with Business stakeholders.
+- **Cross Functional Meeting - Commits Review**: The IT EntApps PMO team hosts the `IT EntApps Portfolio Planning` meetings to review the list of projects and priorities with Business stakeholders.
 - **Commits - Corporate Rank**: The IT EntApps Leadership works with the business leaders to rank the initiatives in order of priority for the company.
 - **Upcoming Commits Shared with the Business**: IT EntApps PMO team shares the upcoming commits with the Business stakeholders.
 
