@@ -117,15 +117,13 @@ Comprehensive parental leave to support you during one of life's most important 
 - Runs concurrently with statutory benefits where applicable
 - Access to [Parentaly](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly) to help with coverage planning, transitioning work, and supporting your career through parental leave
 
-**How to Apply:** Submit your request through Workday and notify leaves@gitlab.com. Start the process 4-6 weeks before your due date or adoption date.
-
 **Returning to Work:**
 
 - 50% capacity option available for 2-4 weeks (discuss with your manager)
 - Access to [Parentaly](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave-support-parentaly) support for return to work coaching
 - Support through #intheparenthood Slack channel
 
-For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
+For complete details on parental leave planning, how to apply, commission policies during leave, and resources for returning to work, please see the full [Parental Leave policy handbook page](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave).
 
 </details>
 
@@ -227,6 +225,48 @@ Flexible time off designed to support your overall well-being, with the option t
 GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
+
+### Leave of Absence Support with Tilt - :us: & :flag-ca: only
+
+GitLab recognizes that navigating a leave of absence–whether expected or unexpected–can often be confusing and complex. We’re committed to support our team members during life’s most challenging or cherished moments, which is why we have partnered with Tilt to provide comprehensive leave management support for team members in the **US and Canada**.
+
+**Effective 2026-02-02**, Tilt will serve as the Third Party Administrator for leaves of absence in the US and Canada, streamlining processes, answering questions, and facilitating communication throughout your leave journey.
+
+<details markdown="1">
+<summary>Benefit Features</summary>
+
+**For US & Canada Team Members:**
+
+- **Resources:** Access to comprehensive guides on navigating various types of leaves (FMLA, state disability, parental leave, etc.).
+  - **:flag-ca::** Tilt will administer **parental leaves only**. The Absence Management team will continue to be your administrator for medical or caregiving leaves.
+- **Practical Checklists:** Step-by-step guides.
+- **24/7 Access:** Platform available whenever you need support.
+- **Direct Support:** Leave specialists available to answer your questions.
+
+[Getting Started: A Tour of the Tilt Platform](https://www.loom.com/share/8a725a7c2a8b4b50bd82e746541e4feb?sid=090da1bb-d493-46c7-8737-508686b1005e)
+
+**For People Managers:**
+
+- **People Manager Resources:** People Managers will be able to easily see status on their team members leave of absence and reminders of return to work details.
+
+[Tilt Walkthrough Video](https://www.loom.com/share/5752ba41afc1414eb87c94a1781f6b67?sid=03be40ff-272c-413a-999a-82b68607fa33)
+
+</details>
+
+<details markdown="1">
+<summary>How to Access</summary>
+
+1. Access Tilt in your Okta account
+1. Explore the Quick Start Guide upon login
+
+</details>
+
+<details markdown="1">
+<summary>Contact Details</summary>
+
+For support, contact Tilt directly at help@Tilt.io or through the platform's messaging feature.
+
+</details>
 
 ### Travel, Community & Support
 

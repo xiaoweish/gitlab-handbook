@@ -42,7 +42,11 @@ You may not extend paid parental leave through the use of Paid [Caregiver Sick T
 ### How to Initiate Your Leave
 
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
-1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
+1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits)!* 
+
+**USA and Canada:** Please submit your Parental Leave request to Tilt (accessed through Okta).
+
+**All other Locations:** Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
 - This request will route to the Absence Management team who will gather information and next steps relevant to your location. You can expect to receive an email within 48 hours of your submission (please keep in mind that this may vary depending on your timezone).
 - **We understand that babies arrive on their own schedule!** If you need to change your leave dates, please contact the Absence Management team to make those edits, as team members cannot edit dates themselves once the request has been approved in Workday.

@@ -107,7 +107,7 @@ GitLab makes employer contributions to CPP on your behalf.
 
 ## Parental Leave
 
-GitLab supplements government benefits to provide 100% salary for up to 16 weeks.
+[GitLab's Parental Leave](/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave) supplements government benefits to provide 100% salary for up to 16 weeks.
 
 ### Benefits
 
@@ -131,12 +131,11 @@ GitLab supplements government benefits to provide 100% salary for up to 16 weeks
 <details markdown="1">
 <summary>How to Apply</summary>
 
-1. Select "Parental Leave" in Workday (6+ weeks advance notice)
-2. Submit health certificate to leaves@domain.com (if pregnant)
-3. Apply for government benefits:
-   - Outside Quebec: [Service Canada](https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/maternity-parental.html#h2.3)
-   - Quebec: [QPIP](https://www.rqap.gouv.qc.ca/en/about-the-plan/general-information/premiums-and-maximum-insurable-earnings)
-4. Access ROE through [My Service Canada Account](https://www.canada.ca/en/employment-social-development/services/my-account.html)
+GitLab has partnered with Tilt to provide comprehensive leave management support for Parental Leave (including paternity/maternity).
+
+1. Access Tilt in your Okta account
+1. Explore the Quick Start Guide upon login
+1. [Submit your leave request](https://tilt.kustomer.help/en_us/submit-a-leave-request-as-an-employee-rJAlppSVo)
 
 </details>
 
