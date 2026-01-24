@@ -12,6 +12,7 @@ This page is designed to educate our team members about the different US-specifi
 All US leave requests are administered through Tilt, our Third Party Administrator. Tilt provides comprehensive leave management support, streamlining processes, answering questions, and facilitating communication throughout your leave journey.
 
 **To request leave or get support:**
+
 - Access Tilt through your Okta account
 - Contact Tilt at help@Tilt.io or through the platform's messaging feature
 - Explore resources, practical checklists, and step-by-step guides available 24/7 on the Tilt platform
