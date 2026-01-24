@@ -1,6 +1,6 @@
 ---
 title: "The GitLab Mentorship Program hosted by the Women TMRG"
-description: "Mentorship opportunities for women at GitLab sponspored by a partnership between the Women TMRG, GitLab Learning and Development team, and the GitLab DIB team"
+description: "Mentorship opportunities for women at GitLab sponsored by a partnership between the Women TMRG, GitLab Learning and Development team, and the GitLab DIB team"
 ---
 
 The GitLab Mentorship program hosted by the Women TMRG is a 5-month career development opportunity for participants to build trust across the organization, enable pathways for internal growth and development, and increase collaboration across teams. The program is hosted by the Women's TMRG.
@@ -139,7 +139,7 @@ Other mentorship resources at GitLab can be found [here in the handbook](/handbo
 
 1. Total Participants: 136 team members / 73 mentor/mentee pairs
 
-In 2023, mentees and mentors were surveyed using Culture Amp before and after the program to meausre key impacts of their mentorship. The following data outlines the impact that mentorship had on these impacts for mentees and mentors.
+In 2023, mentees and mentors were surveyed using Culture Amp before and after the program to measure key impacts of their mentorship. The following data outlines the impact that mentorship had on these impacts for mentees and mentors.
 
 We used CultureAmp to collect feedback. CultureAmp sorts data as `favorable`, `neutral`, and `unfavorable` based on responses. The data below indicates the rating for each question, and the number by which the score changed from pre to post program, if at all.
 
@@ -157,7 +157,7 @@ All mentee impacts trended upwards post program, with the greatest impact being 
 
 **Mentor Results**
 
-Both mentor impacts trended sligntly downward. Survey participation went from 91% to 67% pre to post.
+Both mentor impacts trended slightly downward. Survey participation went from 91% to 67% pre to post.
 
 | Question | Trend Pre to Post Program |
 | ---------- | ----- |
