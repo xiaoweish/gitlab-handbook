@@ -133,6 +133,10 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 Sick absences that are 6 days or longer are considered a **leave of absence**.
 
+**USA:** Please submit your Leave request to Tilt (accessed through Okta).
+
+**All other Locations:** Follow the instructions below.
+
 1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review [statutory benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-specific-benefits) you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Out Sick".
    - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf.
@@ -197,6 +201,10 @@ GitLab's caregiver sick time policy supports team members who need time away to 
 ### For Caregiver Sick Absences 6+ Consecutive Days
 
 Caregiver sick absences that are 6 days or longer are considered a **leave of absence**.
+
+**USA:** Please submit your Leave request to Tilt (accessed through Okta).
+
+**All other Locations:** Follow the instructions below.
 
 1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Caregiver Sick Time Policy, review statutory benefits you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Caregiver Sick Time"
