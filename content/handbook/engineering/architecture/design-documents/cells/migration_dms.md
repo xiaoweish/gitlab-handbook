@@ -12,7 +12,7 @@ toc_hide: true
 
 ## Summary
 
-This blueprint outlines the Cohort 1 strategy for migrating GitLab's organization data from our legacy cell in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We are moving approximately 600GB of PostgreSQL data from a read-only replica of our GCP Patroni cluster to the Protocells (AWS RDS instance). The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we will copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
+This blueprint outlines the Cohort 1 strategy for migrating GitLab's organization data from our legacy cell in Google Cloud Platform (GCP) to our new cell architecture running on Amazon Web Services (AWS). We are moving PostgreSQL data from a read-only replica of our GCP Patroni cluster to the Protocells (AWS RDS instance). The migration leverages AWS Database Migration Service (DMS) and uses a full-load approach, meaning we will copy all the data once without ongoing synchronization. This is made possible by the cross-cloud VPN connectivity we've already established between GCP and AWS, which provides a secure encrypted tunnel for data transfer.
 
 This document serves as the foundational reference for our first cohort of organization data migration and establishes repeatable patterns that we can apply to subsequent cohorts. We are also evaluating alternative tools like Siphon for future migrations, but DMS is our chosen approach for Cohort 1.
 
@@ -20,9 +20,9 @@ This document serves as the foundational reference for our first cohort of organ
 
 Our primary objectives for this migration are:
 
-- Successfully migrate approximately 600GB of PostgreSQL data from the GCP Patroni archived replica to the AWS Protocells RDS instance
+- Successfully migrate PostgreSQL data from the GCP Patroni archived replica to the AWS Protocells RDS instance
 - Take advantage of the existing cross-cloud VPN infrastructure (specifically the GCP HA VPN connected to AWS Transit Gateway) to securely transfer data
-- Achieve a consistent data transfer rate of approximately 6-9MB per second during the full load phase
+- Achieve a consistent data transfer rate of approximately 6-9MB/s during the full load phase. This estimate is based on our POC results where we transferred 20GB in 2 hours (~2.78 MB/s) using a single VPN tunnel. With the upgrade to Large VPN with 4 tunnels (from 2 tunnels without ECMP load balancing), we estimate throughput to increase to 6-9 MB/s when accounting for all network hops and ECMP load balancing across tunnels.
 - Create a repeatable and well-documented migration pattern that we can use for future cohort migrations
 - Validate data integrity both before and after the migration to ensure no data loss or corruption
 
@@ -40,7 +40,7 @@ This blueprint covers the following areas:
 This blueprint does not cover:
 
 - Change Data Capture (CDC) or ongoing replication—this is a one-time migration, not a continuous sync
-- Setting up logical replication on the production primary database
+- Setting up logical replication on the production primary database. We synced with the DBRE team who raised concerns about performance degradation and saturation issues if logical replication is enabled on production. They are evaluating a PostgreSQL upgrade that might address these issues, but the outcome is uncertain. Based on their recommendation, we are proceeding with the archived replica approach.
 - Application-level changes needed for multi-cloud operation
 - DNS cutover and how traffic gets routed to the new infrastructure
 - Migration of non-PostgreSQL organization data stores
@@ -49,13 +49,32 @@ This blueprint does not cover:
 
 For this migration to succeed, we need to meet several key requirements:
 
-**Network and Performance**: We need a minimum of 3-5 Gbps of sustained throughput between GCP and AWS to move 600GB of data efficiently. The inter-cloud VPN infrastructure must be capable of handling this volume.
+**Network and Performance**: We need a minimum of 3-5 Gbps of sustained throughput between GCP and AWS to move data efficiently. The inter-cloud VPN infrastructure must be capable of handling this volume.
 
-**Time Window**: We have a 18 hour window to complete the full load migration. This gives us flexibility but also sets a clear deadline.
+**Time Window**: We have a 12-18 hour window to complete the full load migration. This estimate is derived from [our POC results](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/tenant-services/team/-/work_items/329#note_2986582882) and planned infrastructure upgrades:
+
+- POC baseline: 20GB migrated in 2 hours using dms.c5.xlarge = 10GB/hour (~2.78 MB/s)
+- Upgrading to dms.c5.9xlarge provides 12Gbps network baseline, but cross-cloud VPN is limited to ~5 Gbps (4 tunnels × 1.25 Gbps each)
+- Expected improvement: ~3x throughput increase with dms.c5.9xlarge, yielding ~9 MB/s
+- Additional optimization: Increasing MaxFullLoadSubTasks from default 8 to 16 enables loading 16 tables simultaneously instead of 8, further reducing migration time
+- Combined optimizations should allow completing the migration within the 12-18 hour window
 
 **Data Integrity**: Every row of data must be accurately transferred. We'll validate that checksums match between source and target to ensure nothing was corrupted or lost during transfer.
 
-**Source Isolation**: The migration must read from an Patroni archived replica, never from the production Patroni database. This ensures we don't impact live traffic or create replication slots on production.
+**Source Isolation**: The migration must read from a Patroni archived replica, never from the production Patroni database. The DBRE team has advised against using the production primary due to performance and saturation concerns. Since we are performing a full load migration (not CDC), we do not require replication slots—logical replication slots cannot be created on replicas as they require a primary database. The archived replica approach ensures we don't impact live traffic while providing a consistent data snapshot.
+
+**Concurrent Organization Transfer**: We need to determine how many organizations can be transferred concurrently per DMS task. Based on our [analysis](https://gitlab.slack.com/archives/C06TF40SAG4/p1769172175936049), we recommend:
+
+- Max organizations per DMS task: 100-500 (depending on average projects per org)
+- Max total projects per task: 5,000-10,000
+
+Optimization strategies include:
+
+- Pre-migration staging with filter tables containing org/project IDs for batch selection
+- Partitioned migrations using multiple smaller DMS tasks instead of one large filtered task
+- Range-based filtering using `WHERE project_id BETWEEN x AND y` for sequential IDs instead of large IN clauses
+
+These limits should be validated with realistic data volumes in testing before production migrations.
 
 **Security**: All data crossing between clouds must be encrypted using VPN tunnels. No unencrypted data should traverse the internet.
 
@@ -142,7 +161,7 @@ On the GCP side, we have an HA VPN Gateway with a Cloud Router that uses BGP ASN
 
 ### AWS DMS Migration Flow
 
-This diagram shows the complete data path from the GCP Patroni replica all the way to the AWS RDS instance. When DMS needs data, it sends a query through the VPN tunnel. The data comes back through the same encrypted tunnel and gets written to RDS. DMS can read from multiple tables in parallel (we're using 16 tables at a time) to maximize throughput and let traffic flow through multiple tunnels speeding up the overall migration. The entire 600GB dataset flows through this path, with DMS handling the orchestration and optimization.
+This diagram shows the complete data path from the GCP Patroni replica all the way to the AWS RDS instance. When DMS needs data, it sends a query through the VPN tunnel. The data comes back through the same encrypted tunnel and gets written to RDS. DMS can read from multiple tables in parallel (we're using 16 tables at a time) to maximize throughput and let traffic flow through multiple tunnels speeding up the overall migration. The entire dataset flows through this path, with DMS handling the orchestration and optimization.
 
 ```mermaid
 sequenceDiagram
@@ -155,7 +174,7 @@ sequenceDiagram
     participant DMS as AWS DMS<br/>dms.c5.9xlarge
     participant RDS as Protocells<br/>AWS RDS PostgreSQL
 
-    Note over Patroni,RDS: Full Load Migration Flow (~600GB)
+    Note over Patroni,RDS: Full Load Migration Flow
 
     DMS->>AWSVPC: Request data from source
     AWSVPC->>TGW: Route to GCP
@@ -183,31 +202,74 @@ sequenceDiagram
 
 ### Source Database: Archived Replica
 
-We are not migrating directly from our production primary database. Instead, we create an archived replica—essentially a read-only copy of the database at a specific point in time. This approach has several important benefits. First, it completely isolates the migration traffic from production workloads, so our live systems aren't affected by the heavy I/O of reading 600GB of data. Second, we don't need to create replication slots on the production primary, which can cause performance issues. Third, we get a consistent snapshot of the data at a specific moment, which makes validation easier.
+We are not migrating directly from our production primary database. Instead, we create an archived replica—essentially a read-only copy of the database at a specific point in time. This approach has several important benefits. First, it completely isolates the migration traffic from production workloads, so our live systems aren't affected by the heavy I/O of reading large amounts of data. Second, we don't need to create replication slots on the production primary, which can cause performance issues. Third, we get a latest snapshot of the data at a specific moment, which makes validation easier.
 
 The archived replica is created from a point-in-time snapshot of the Patroni production database. It runs on GCP VM that has plenty of memory to handle the read workload. The storage is about 1TB of SSD, and it sits in a private network within the GCP VPC. Only the DMS migration user has access to this replica, and that user has read-only permissions.
 
 ### Target Database: AWS Aurora PostgreSQL
 
-Our target is an RDS PostgreSQL cluster running on AWS. RDS is a managed database service that provides high availability and automatic scaling. We still need to decide the instance class which should ideally give us plenty of compute and memory to handle the bulk inserts from DMS. RDS's storage auto-scales, so we don't need to pre-allocate all 600GB upfront. We have enabled Multi-AZ deployment for high availability, and the cluster sits in private subnets within our cells-prod-vpc.
+Our target is an RDS PostgreSQL cluster running on AWS. RDS is a managed database service that provides high availability and automatic scaling. We still need to decide the instance class which should ideally give us plenty of compute and memory to handle the bulk inserts from DMS. RDS's storage auto-scales, so we don't need to pre-allocate all storage upfront. We have enabled Multi-AZ deployment for high availability, and the cluster sits in private subnets within our cells-prod-vpc.
 
 ### DMS Task Configuration
 
 The DMS task is where we define how the migration should work. We are using a full-load migration type because this is a one-time copy with no ongoing replication. We configure DMS to load up to 16 tables in parallel, which maximizes throughput while staying within the resource limits of our DMS instance (a c5.9xlarge). For large objects (LOBs) like text fields, we use limited mode with a 64KB threshold—this balances performance with proper handling of large data. We enable batch apply, which groups multiple inserts together for better write performance. The target table preparation is set to DO_NOTHING because we pre-create the schema using pg_dump before the migration starts. Finally, we set the commit rate to 50,000 rows, which is optimized for bulk inserts.
 
+**Data Filtering Strategy:**
+
+DMS source filters allow us to selectively migrate specific organizations. Key considerations:
+
+1. **Single task with multiple orgs vs. one task per org**: Using a single task with multiple organizations (via IN clause or multiple filter conditions) results in fewer tasks to manage, lower overhead on the replication instance, but creates a single point of failure which means that if the task fails, all orgs in that batch are affected. One task per org provides granular control with the ability to pause, resume, or retry individual orgs independently, but increases management overhead.
+
+2. **Filter execution location**: Filters are applied at the source query level, not after data transfer. DMS adds a WHERE clause to the SELECT query, and if the filter criteria is selective enough to use an index, performance can be significantly faster than transferring all data.
+
+3. **Query logic limitations**: There are edge cases where filtering might not be applied optimally, particularly with complex queries or certain data types. Range-based filtering (`WHERE project_id BETWEEN x AND y`) typically performs better than large IN clauses for sequential IDs.
+
+4. **Example filter configuration**: For organization-based filtering, a task configuration might include:
+
+```json
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "org-filter",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "projects"
+      },
+      "rule-action": "include",
+      "filters": [
+        {
+          "filter-type": "source",
+          "column-name": "organization_id",
+          "filter-conditions": [
+            {
+              "filter-operator": "ste",
+              "value": "100"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
 ### Pre-Migration Checklist
 
-Before we start the migration, we need to prepare both the source and target databases, as well as verify the network is ready.
+Before we start the migration, we need to prepare both the source and target databases, as well as verify the network is ready. Below we distinguish between **automated** and **manual** steps.
 
-**On the Source (GCP Patroni archived replica):**
+**On the Source (GCP Patroni archived replica) - Mixed:**
 
-First, we create the archived replica from a production snapshot. This gives us a consistent point-in-time copy of the data. Next, we create a dedicated DMS migration user with SELECT permissions on all tables—this user should have minimal privileges for security. We verify that the DMS instance can actually reach the replica through the VPN tunnel by testing the connection. Finally, we document the row counts for all tables so we can validate that the same number of rows made it to the target.
+Creating the archived replica is a manual process performed as close to the migration start time as possible to ensure data freshness. We create a new archived replica from a production snapshot specifically for each migration cohort. Next, we create a dedicated DMS migration user with SELECT permissions on all tables—this user should have minimal privileges for security. We verify that the DMS instance can actually reach the replica through the VPN tunnel by testing the connection. Finally, we document the row counts for all tables so we can validate that the same number of rows made it to the target.
 
-**On the Target (AWS Protocells RDS):**
+**On the Target (AWS Protocells RDS) - Mixed:**
 
-We create the RDS cluster in the target VPC with the appropriate security groups and subnet configuration. Before DMS starts writing data, we pre-create the schema using pg_dump with the -s flag (schema only) from the source database. This ensures the table structure, indexes, and constraints are already in place. We disable foreign key constraints and triggers during the migration because they can slow down bulk inserts and cause errors if data arrives out of order. We create a DMS migration user with write permissions on all tables.
+The RDS cluster is created via Terraform with the appropriate security groups and subnet configuration (automated). Before DMS starts writing data, we manually pre-create the schema using pg_dump with the -s flag (schema only) from the source database to ensure the table structure, indexes, and constraints are already in place. We disable foreign key constraints and triggers during the migration because they can slow down bulk inserts and cause errors if data arrives out of order. We create a DMS migration user with write permissions on all tables.
 
-**Network Verification:**
+**Network Verification - Mixed:**
+
+Cross-cloud VPN peering between GCP and AWS may require manual intervention or tweaking directly via the console. While we automate the majority of our infrastructure, there could be edge cases that need hands-on attention. Our setup uses GCP BGP dynamic routing (required for GCP HA VPN), which differs from static routing approaches. We are exploring whether the Dedicated team's IPSec VPN setup can be adapted for GCP, which would simplify cross-cloud peering in Instrumentor.
 
 We verify that all four VPN tunnels are in the UP state. We check that BGP routes are being advertised correctly from both sides. We run iperf3 to test the actual bandwidth available. We are targeting 5 Gbps, _but actual bandwidth might come out to be around 3-5 Gbps._ Finally, we confirm that the DMS instance can reach both the source and target databases by testing connections.
 
@@ -227,7 +289,9 @@ We verify that all four VPN tunnels are in the UP state. We check that BGP route
 
 ### During Migration
 
-While the migration is running, we continuously monitor the DMS CloudWatch metrics to track progress. We watch the throughput (rows per second and MB per second) to ensure we're on track to complete within the 14-18 hour window. We monitor latency to detect any network issues. We watch for any table failures or errors that might indicate data corruption or connectivity issues. We set up CloudWatch alarms to alert us immediately if throughput drops below expected levels or if any errors occur.
+While the migration is running, we continuously monitor the DMS CloudWatch metrics to track progress. We watch the throughput (rows per second and MB per second) to ensure we're on track to complete within the 12-18 hour window. We monitor latency to detect any network issues. We watch for any table failures or errors that might indicate data corruption or connectivity issues. We set up CloudWatch alarms to alert us immediately if throughput drops below expected levels or if any errors occur.
+
+To integrate DMS monitoring with our observability stack, we will need a CloudWatch exporter that ships metrics to Prometheus, enabling visualization via Grafana dashboards alongside our existing tenant monitoring. This may require custom tooling to bridge CloudWatch metrics into our observability platform.
 
 We track which tables have completed and which are still in progress. If a table fails, DMS can usually restart from where it left off, but we need to monitor this carefully. We also monitor the source and target databases to ensure they're not becoming bottlenecks or running out of resources.
 
