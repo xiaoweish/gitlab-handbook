@@ -64,7 +64,7 @@ A remote leader must be intuitive and able to adapt to the preferences of their 
 
 Being a remote manager means building a support system for your team, while at the same time striking a balance to hold them accountable. Building trust and maintaining transparency, frequent and open communication, and ensuring a safe working environment are critical skills.
 
-Use weekly [1-1 meetings](/handbook/leadership/1-1/) to discuss business topics, challenges, and focus areas to build trust. Managers can supplement formal meetings with [coffee chats](informal-communication/#coffee-chats) where no business is discussed. Listening and sharing during these discussions can facilitate more open conversations. Consider structuring team meetings with a social component where team members can share the personal side of themselves.
+Use weekly [1-1 meetings](/handbook/leadership/1-1/) with [meeting planners](https://www.syncmytime.com/meeting-planner) to ensure it is working hours for everyone across different timezones, to discuss business topics, challenges, and focus areas to build trust. Managers can supplement formal meetings with [coffee chats](informal-communication/#coffee-chats) where no business is discussed. Listening and sharing during these discussions can facilitate more open conversations. Consider structuring team meetings with a social component where team members can share the personal side of themselves.
 
 ## Tips for being a great remote manager
 
