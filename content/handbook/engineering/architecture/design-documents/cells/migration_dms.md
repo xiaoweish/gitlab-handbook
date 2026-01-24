@@ -39,7 +39,7 @@ This blueprint covers the following areas:
 
 This blueprint does not cover:
 
-- Change Data Capture (CDC) or ongoing replication—this is a one-time migration, not a continuous sync
+- Change Data Capture (CDC) or ongoing replication since this is a one-time migration, not a continuous sync
 - Setting up logical replication on the production primary database. We synced with the DBRE team who raised concerns about performance degradation and saturation issues if logical replication is enabled on production. They are evaluating a PostgreSQL upgrade that might address these issues, but the outcome is uncertain. Based on their recommendation, we are proceeding with the archived replica approach.
 - Application-level changes needed for multi-cloud operation
 - DNS cutover and how traffic gets routed to the new infrastructure
@@ -61,7 +61,7 @@ For this migration to succeed, we need to meet several key requirements:
 
 **Data Integrity**: Every row of data must be accurately transferred. We'll validate that checksums match between source and target to ensure nothing was corrupted or lost during transfer.
 
-**Source Isolation**: The migration must read from a Patroni archived replica, never from the production Patroni database. The DBRE team has advised against using the production primary due to performance and saturation concerns. Since we are performing a full load migration (not CDC), we do not require replication slots—logical replication slots cannot be created on replicas as they require a primary database. The archived replica approach ensures we don't impact live traffic while providing a consistent data snapshot.
+**Source Isolation**: The migration must read from a Patroni archived replica, never from the production Patroni database. The DBRE team has advised against using the production primary due to performance and saturation concerns. Since we are performing a full load migration (not CDC), we do not require replication slots since logical replication slots cannot be created on replicas as they require a primary database. The archived replica approach ensures we don't impact live traffic while providing a consistent data snapshot.
 
 **Concurrent Organization Transfer**: We need to determine how many organizations can be transferred concurrently per DMS task. Based on our [analysis](https://gitlab.slack.com/archives/C06TF40SAG4/p1769172175936049), we recommend:
 
@@ -157,7 +157,7 @@ sequenceDiagram
 
 **Key VPN Configuration Details:**
 
-On the GCP side, we have an HA VPN Gateway with a Cloud Router that uses BGP ASN 65001 to advertise routes. On the AWS side, we have a Transit Gateway with BGP ASN 64512 and two Customer Gateways for redundancy. The four tunnels provide high availability—if one fails, the others continue operating. All traffic is encrypted using IKEv2 with AES-256-GCM, which is a strong encryption standard. BGP with ECMP automatically distributes traffic across all available tunnels, so we get the full 5 Gbps capacity.
+On the GCP side, we have an HA VPN Gateway with a Cloud Router that uses BGP ASN 65001 to advertise routes. On the AWS side, we have a Transit Gateway with BGP ASN 64512 and two Customer Gateways for redundancy. The four tunnels provide high availability that is if one fails, the others continue operating. All traffic is encrypted using IKEv2 with AES-256-GCM, which is a strong encryption standard. BGP with ECMP automatically distributes traffic across all available tunnels, so we get the full 5 Gbps capacity.
 
 ### AWS DMS Migration Flow
 
@@ -202,7 +202,7 @@ sequenceDiagram
 
 ### Source Database: Archived Replica
 
-We are not migrating directly from our production primary database. Instead, we create an archived replica—essentially a read-only copy of the database at a specific point in time. This approach has several important benefits. First, it completely isolates the migration traffic from production workloads, so our live systems aren't affected by the heavy I/O of reading large amounts of data. Second, we don't need to create replication slots on the production primary, which can cause performance issues. Third, we get a latest snapshot of the data at a specific moment, which makes validation easier.
+We are not migrating directly from our production primary database. Instead, we create an archived replica, essentially a read-only copy of the database at a specific point in time. This approach has several important benefits. First, it completely isolates the migration traffic from production workloads, so our live systems aren't affected by the heavy I/O of reading large amounts of data. Second, we don't need to create replication slots on the production primary, which can cause performance issues. Third, we get a latest snapshot of the data at a specific moment, which makes validation easier.
 
 The archived replica is created from a point-in-time snapshot of the Patroni production database. It runs on GCP VM that has plenty of memory to handle the read workload. The storage is about 1TB of SSD, and it sits in a private network within the GCP VPC. Only the DMS migration user has access to this replica, and that user has read-only permissions.
 
@@ -212,7 +212,7 @@ Our target is an RDS PostgreSQL cluster running on AWS. RDS is a managed databas
 
 ### DMS Task Configuration
 
-The DMS task is where we define how the migration should work. We are using a full-load migration type because this is a one-time copy with no ongoing replication. We configure DMS to load up to 16 tables in parallel, which maximizes throughput while staying within the resource limits of our DMS instance (a c5.9xlarge). For large objects (LOBs) like text fields, we use limited mode with a 64KB threshold—this balances performance with proper handling of large data. We enable batch apply, which groups multiple inserts together for better write performance. The target table preparation is set to DO_NOTHING because we pre-create the schema using pg_dump before the migration starts. Finally, we set the commit rate to 50,000 rows, which is optimized for bulk inserts.
+The DMS task is where we define how the migration should work. We are using a full-load migration type because this is a one-time copy with no ongoing replication. We configure DMS to load up to 16 tables in parallel, which maximizes throughput while staying within the resource limits of our DMS instance (a c5.9xlarge). For large objects (LOBs) like text fields, we use limited mode with a 64KB threshold since this balances performance with proper handling of large data. We enable batch apply, which groups multiple inserts together for better write performance. The target table preparation is set to DO_NOTHING because we pre-create the schema using pg_dump before the migration starts. Finally, we set the commit rate to 50,000 rows, which is optimized for bulk inserts.
 
 **Data Filtering Strategy:**
 
@@ -261,7 +261,7 @@ Before we start the migration, we need to prepare both the source and target dat
 
 **On the Source (GCP Patroni archived replica) - Mixed:**
 
-Creating the archived replica is a manual process performed as close to the migration start time as possible to ensure data freshness. We create a new archived replica from a production snapshot specifically for each migration cohort. Next, we create a dedicated DMS migration user with SELECT permissions on all tables—this user should have minimal privileges for security. We verify that the DMS instance can actually reach the replica through the VPN tunnel by testing the connection. Finally, we document the row counts for all tables so we can validate that the same number of rows made it to the target.
+Creating the archived replica is a manual process performed as close to the migration start time as possible to ensure data freshness. We create a new archived replica from a production snapshot specifically for each migration cohort. Next, we create a dedicated DMS migration user with SELECT permissions on all tables, this user should ideally have minimal privileges for security. We verify that the DMS instance can actually reach the replica through the VPN tunnel by testing the connection. Finally, we document the row counts for all tables so we can validate that the same number of rows made it to the target.
 
 **On the Target (AWS Protocells RDS) - Mixed:**
 
