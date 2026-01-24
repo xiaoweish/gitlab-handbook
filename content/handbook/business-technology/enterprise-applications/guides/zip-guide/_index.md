@@ -17,7 +17,7 @@ Check this [2 Minute Zip Overview Video](https://ziphq.wistia.com/medias/d7isqa8
 
 To request access to Zip:
 
-1. Utillize the [Lumos App Store](/handbook/security/corporate/systems/lumos/ar/) to submit a request for Zip and a separate request for Coupa]. All users requesting access to Zip also need a Coupa license to manage POs and invoices
+1. Utilize the [Lumos App Store](/handbook/security/corporate/systems/lumos/ar/) to submit a request for Zip and a separate request for Coupa]. All users requesting access to Zip also need a Coupa license to manage POs and invoices
 
    - a) Enter a *Justification for this access* question, please describe what budget, management approvals, purchase orders and invoices approvals you will manage.
 

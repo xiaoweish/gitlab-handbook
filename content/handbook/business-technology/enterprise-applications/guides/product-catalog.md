@@ -64,7 +64,7 @@ This section covers business and technical requirements for product offerings. M
     - Identify whether the SKU is a base product (i.e. Premium, Ultimate, Dedicated, etc.) or an add-on product (i.e. Storage, Professional Services, etc.)
 4. `How will the SKU be sold to Customers?`
     - Identify whether customers can purchase the SKU without assistance from the sales team or will customers purchase with assistance from a sales rep
-    - Cross-functional Approval from Fulfillment required for Self-servce
+    - Cross-functional Approval from Fulfillment required for Self-service
     - If required, the SKU can be sold both Self-serve and Sales-assisted
 5. `What GitLab product features should this SKU enable?`
    - Identify which GitLab product feature(s) need to be enabled for this SKU
@@ -280,7 +280,7 @@ Outline the estimated dates above and then ensure that these teams approve the t
   - This would be either Direct or Partnership
 - **Column E:** Term
   - Term is the length of the contract (12 months, 24 months, 36 months)
-- **Columen F:** Ramp?
+- **Column F:** Ramp?
   - This would be Yes or No whether the price ramps over multi-year terms
 - **Column G:** Ramp Segments
 - **Column H:** Product Type
