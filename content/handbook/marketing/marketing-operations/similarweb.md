@@ -1,5 +1,5 @@
 ---
-title: "SimilarWeb"
+title: "Similarweb"
 description: "Traffic Analysis — Uncover traffic sources, top-performing keywords, traffic sources, ads and landing pages. A comprehensive range of tools and data-driven insights."
 ---
 
