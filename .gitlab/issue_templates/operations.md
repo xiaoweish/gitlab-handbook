@@ -8,7 +8,7 @@ and verify the issue you're about to submit isn't a duplicate.
 
 ## Summary
 
-<!-- Summarize the requeset, need, or problem to solve. -->
+<!-- Summarize the request, need, or problem to solve. -->
 
 ## Relevant logs and/or screenshots and/or links to examples
 
