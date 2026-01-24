@@ -21,7 +21,7 @@ Talking about the weather; sharing photos of pets, favorite foods or holidays; s
 
 Since GitLab is an all-remote organization that [works asynchronously](asynchronous/), nearly all work communication is [documented](/handbook/product/ux/technical-writing/#documentation), making all work-related communications "formal" communications. This helps support our value of [transparency](/handbook/values/#transparency).
 
-We are big on relationship-buiding. We highly value intentionally creating time to build relationships via informal communications.
+We are big on relationship-building. We highly value intentionally creating time to build relationships via informal communications.
 
 ## Why is informal communication so important in a remote work setting?
 

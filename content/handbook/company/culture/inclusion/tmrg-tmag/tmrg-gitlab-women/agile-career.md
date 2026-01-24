@@ -9,7 +9,7 @@ description: "An overview of our remote TMRG GitLab Women"
 **Calling all Women TMRG Members!**
 
 - Do you have a career goal at GitLab, but not sure how to make it happen?
-- Are you confused, overwhelmned, or unsure about the career development resources available to team members?
+- Are you confused, overwhelmed, or unsure about the career development resources available to team members?
 - Are you strapped for time and capacity to work on the goals you've set for yourself?
 - Do you feel a bit lost in your career development and not sure where to start?
 - Are you interested in learning and developing yourself and want to be part of a new challenge?
@@ -35,7 +35,7 @@ As a participant in this program, GitLab team members will:
 
 ## Eligibility
 
-All members, including allys, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/#how-to-join) to join before applying.
+All members, including allies, in the Women TMRG are welcome to participate. If you are not yet a member of the TMRG, please follow [these instructions](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/#how-to-join) to join before applying.
 
 The size of this cohort is limited to 50 total participants. Applications for this pilot are currently closed.
 

@@ -32,13 +32,13 @@ Many people adhere to routines simply because they know no other way. Remote all
 
 {{< youtube "SeTTehyZsFc" >}}
 
-*In the [video](https://youtu.be/SeTTehyZsFc) above, GitLab's Head of Remote talks with Megan Dilley (Director, Remote Work Association) about remote work's democritizating power, the importance of community, and projections for what life will look like after the great remote work migration of 2020. Discover more in GitLab's [Remote Work playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq7QUX-Ux5fOunQotqJbECc).*
+*In the [video](https://youtu.be/SeTTehyZsFc) above, GitLab's Head of Remote talks with Megan Dilley (Director, Remote Work Association) about remote work's democratizing power, the importance of community, and projections for what life will look like after the great remote work migration of 2020. Discover more in GitLab's [Remote Work playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq7QUX-Ux5fOunQotqJbECc).*
 
 Perhaps the most useful approach to describing a non-linear workday is to share an example. In transparency, this is an actual example from a GitLab team member.
 
 - Darren wakes up at 6:00 AM on a Tuesday in Montana. After a shockingly brief 30 second commute from one room to another, he's ready to start his workday, coffee in hand.
 
-- Darren begins work at 6:30 AM, and works until 8:30 AM. He changes his Slack status to a skiier emoji, noting to colleagues that he'll be out through 4:30 PM local time. (This distinction is important, as his company works asynchronously with colleagues across an ever-changing array of time zones. Said another way, time is relative.)
+- Darren begins work at 6:30 AM, and works until 8:30 AM. He changes his Slack status to a skier emoji, noting to colleagues that he'll be out through 4:30 PM local time. (This distinction is important, as his company works asynchronously with colleagues across an ever-changing array of time zones. Said another way, time is relative.)
 
 - He then cooks breakfast, eats with his family, and packs his ski gear into the car. By 10:00 AM, the family is skiing. There is almost no one on the mountain, as the vast majority of the world is following a typical routine that pulls them into a colocated office by 10:00 AM on any given Tuesday. Lift lines are nonexistent. Lift tickets were heavily discounted — it's Tuesday, after all — and there was no traffic to contend with. All of these are [spoils of an off-peak life](/handbook/company/culture/all-remote/).
 
@@ -102,7 +102,7 @@ The most common distractions to remote workers are ambient sounds, visual distra
 
 It can be tempting to default to old ways, whereas working a non-linear schedule or from a unique location requires doing things differently. [Basecamp's Handbook](https://basecamp.com/handbook) tells us that **there's as much to unlearn as there is to learn** when it comes to thriving in a remote role.
 
-While remote work provides flexibility, freedom, and autonomy, it also requires adaptibility and experimentation when it comes to learning remote communication. A few pro tips include:
+While remote work provides flexibility, freedom, and autonomy, it also requires adaptability and experimentation when it comes to learning remote communication. A few pro tips include:
 
 - Learn and adapt to the [communication preferences of your co-workers](getting-started/#get-accustomed-to-the-communication-preferences-of-your-co-workers)
 - [Bolster your internet connection](getting-started/#bolster-your-internet-connection-and-consider-redundancy), and have a back up plan
@@ -172,7 +172,7 @@ The example detailed here would not have been possible without a few realities a
 - A personal dedication to being a [manager of one](/handbook/values/#managers-of-one), able to focus on the right tasks while working from a foreign environment.
 - An understanding that not every single day will look like this. Even masters of non-linear workdays recognize that some days are less amenable to midday excursions than others. Rather than being sour about that, embrace the thrill of it being possible at all, and put effort into structuring your upcoming schedule in a way that allows for such days. As a manager of one, you have to take control over (and be accountable for) your schedule. Otherwise, other forces of the world and work will control it for you.
 
-In December of 2021, the Learning and Development team hosted [Dr. Krystal Wilkinson](https://www.mmu.ac.uk/staff/profile/dr-krystal-wilkinson), senior lecturer at Manchester Metropolitain University, to speak about her research on the impact, challenges, and realities of working structures similar to the non-linear workday. Watch the recording on the [GitLab Unfiltered YouTube channel](https://www.youtube.com/watch?v=m-GBiLbfTVk).
+In December of 2021, the Learning and Development team hosted [Dr. Krystal Wilkinson](https://www.mmu.ac.uk/staff/profile/dr-krystal-wilkinson), senior lecturer at Manchester Metropolitan University, to speak about her research on the impact, challenges, and realities of working structures similar to the non-linear workday. Watch the recording on the [GitLab Unfiltered YouTube channel](https://www.youtube.com/watch?v=m-GBiLbfTVk).
 
 ### What about meetings?
 
