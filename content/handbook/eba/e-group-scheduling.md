@@ -24,19 +24,6 @@ Before scheduling with an E-Group member, please be sure to reach out to their p
 - For candidate interviews: CES should tag the Staff EBA in #eba-team-interview-requests to review times submitted by the candidate, or to provide alternate times for the CFO. CFO prefers 25 minute candidate interviews.
 - A calendar key is available for viewing in the CFO's daily schedule.
 
-## Scheduling for Stella Treas, Chief of Staff to the CEO
-
-- All meeting requests should go through Sr. EBA, Carla Sylva.
-- Priority given to candidate interviews, CEO, E-Group, GitLab BoD, and direct reports to the CoS to the CEO
-- Limited availability due to personal commitments from 7-9am PT Mon.-Fri. Can often make meetings during these blocks, if given advance notice, but strong preference for meeting outside of these times
-- If meetings need to happen before 9am PT or after 5pm PT check with the Sr. EBA
-- Do not schedule over DNB (Do Not Book) without reaching out for approval from CoS to the CEO or the Sr. EBA
-- For meetings outside of set business hours contact the CoS to the CEO's Sr. EBA
-- During Zoom meetings please do not post information in the chat, add it to the meeting doc or in slack
-- Sr. EBA to add reminders at 1 month, 2 weeks, 1 week and 2 days on the calendar for the following events: OKR How to Achieve, Group Conversations and Board of Director meetings
-- All meeting requests should include an agenda or some sort of reference material
-- A calendar key is available for viewing in the CoS to the CEO's daily schedule
-
 ## Scheduling for Robin Schulman, Chief Legal Officer and Head of Corporate Affairs
 
 - All meeting requests should go through the CLO's Staff EBA, Sharlene Seemungal
