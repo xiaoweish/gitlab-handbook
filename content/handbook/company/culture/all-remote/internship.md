@@ -36,8 +36,10 @@ Particularly for interns who are in university, or recently graduated, they may 
 
 Remote internships are more common than ever, though finding them can be challenging. Below, we're highlighting destinations that feature remote internships, where employers can post and job seekers can apply.
 
-- [Covintern](https://covintern.com/jobs/)
-- [RemoteOK](https://remoteok.io/remote-internships)
+- [RemoteOK](https://remoteok.io/remote-internships) – A global job board featuring remote internships across industries.  
+- [Virtual Internships](https://www.virtualinternships.com/) – Matches students with global companies and provides structured remote internship programs.  
+- [Capital Placement](https://capital-placement.com/remote-internships/) – Offers structured remote internships with placement guarantees, mentorship, and career support.  
+- [Extern](https://www.extern.com/) – Provides short-term, project-based remote “Externships” with guided mentorship.  
 
 ## What makes a remote internship different?
 
