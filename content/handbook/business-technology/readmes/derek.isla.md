@@ -31,7 +31,7 @@ I value clear, direct, and efficient communication. Here's what you can expect w
 
 - I prefer straightforward, fact-based discussions
 - I'm punctual and respect deadlines
-- For quick discussions, I dont mind impromptu Slack huddles or Zoom calls as they can often be more efficient
+- For quick discussions, I don't mind impromptu Slack huddles or Zoom calls as they can often be more efficient
 - In writing, I'm concise and to the point
 - I appreciate well-organized, logical presentations of information
 - While I'm direct, I'm always open to input and value team collaboration and feedback

@@ -6,7 +6,7 @@ job: "Systems Analyst - Enterprise Applications"
 
 ### Introduction
 
-Hello! my name is Bien Balaba. I'm a Systems Analyst - Enterprise Applications" with the [IT Enterprise Applications Services](//handbook.gitlab.com/handbook/business-technology/enterprise-applications/entapps-services/) divison.
+Hello! my name is Bien Balaba. I'm a Systems Analyst - Enterprise Applications" with the [IT Enterprise Applications Services](//handbook.gitlab.com/handbook/business-technology/enterprise-applications/entapps-services/) division.
 
 ### About me
 

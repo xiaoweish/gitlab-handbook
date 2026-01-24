@@ -30,9 +30,9 @@ I have worked for GitLab for over five years now, in my time here I....
 - Later on became CODEOWNER of the same tech stack and I work to maintain its accuracy.
 - Assisted our compliance teams with achieving and maintain SOC and ISO certifications.
 - Provided Technical support for all first year company earnings calls.
-- Spearheaded the largest bulk refresh and distrubtion of laptops of my entire career...all while battling covid delays. (over 400 laptops to 30 countries)
+- Spearheaded the largest bulk refresh and distribution of laptops of my entire career...all while battling covid delays. (over 400 laptops to 30 countries)
 - Assisted with the groundwork for our current laptop End Point Management stack. (ABM, JAMF, etc)
-- Parterned with an engineering colleague to design the #IT-Help Slack Tool.
+- Partnered with an engineering colleague to design the #IT-Help Slack Tool.
 - Established a large number of our original IT vendors and providers.
 - Attended one summit and three offsites.
 - Worked on and helped design and develop a number of automations that improved our IT Service delivery.
