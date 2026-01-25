@@ -1,5 +1,5 @@
 ---
-title: "DAP - Tool Approval Memory"
+title: "Tool Approval Memory"
 status: proposed
 creation-date: "2026-01-20"
 authors: [ "@dbernardi" ]
@@ -21,20 +21,20 @@ Tool Approval Memory enables GitLab Duo agents to remember user approvals across
 1. **Reduce Approval Fatigue**: Approve tools once per session instead of every invocation
 2. **Maintain Security**: Secure-by-default with explicit opt-in for safe tools
 3. **Architectural Consistency**: Align with existing MCP tool approval patterns
-4. **Backwards Compatibility**: Work with any backend version without migrations
+4. **Backwards Compatibility**: Work with any GitLab instance version and Duo Workflow Service version without migrations
 
 ## Motivation
 
 ### Problem
 
-Users must approve dangerous tools on every invocation, even when repeating the exact same operation within a workflow:
+Users must approve untrusted tools on every invocation, even when repeating the exact same operation within a workflow:
 
 ```text
-User: "Install dependencies, run tests, then install again if tests fail"
-Agent: "I need approval for shell_command npm install" [USER PROMPT]
+User: "Run tests, fix the failures, then run tests again"
+Agent: "I need approval for cargo test" [USER PROMPT]
 User: [Approves]
 Agent: [Tests fail]
-Agent: "I need approval for shell_command npm install" [USER PROMPT AGAIN]
+Agent: "I need approval for cargo test" [USER PROMPT AGAIN]
 User: [Must approve the same command again]
 ```
 
