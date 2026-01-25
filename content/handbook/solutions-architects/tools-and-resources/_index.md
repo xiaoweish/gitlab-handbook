@@ -25,14 +25,12 @@ If a ticket later becomes a priority, the assigned Support Engineer can escalate
 
 ### SaaS Trials for Existing Customers
 
-Paid customers must set up a new namespace on SaaS when trialing Ultimate.  There are two primary reasons for this:
+Premium customers on GitLab.com can trial Ultimate using their production namespace. 
 
-1. Some paid features are not available in a trial, so a customer might lose functionality they had been using if a trial license is applied
-2. GitLab does not have an appropriate mechanism for applying and reverting a trial license on SaaS without the namespace potentially being reverted to free when the trial expires ([see issue](https://gitlab.com/gitlab-org/gitlab/-/issues/12186))
+The trial lasts 60 days and includes access to Duo Enterprise. The limits on standard GitLab.com trials do not apply. Refer to [Ultimate trials for SaaS Customers
+](https://internal.gitlab.com/handbook/product/fulfillment/saas-ultimate-trials)(internal link) for more information. 
 
-Both situations put customer production GitLab usage at risk if a trial is applied to the SaaS namespace.
-
-Instead, a customer should create a new namespace and trial there.  We have put together some [trial guidelines](/handbook/solutions-architects/tools-and-resources/trial-guidelines/) in order to make the process as seamless as possible for customers.
+If desired, customers can also create a new namespace and run the trial there. We have put together some [trial guidelines](/handbook/solutions-architects/tools-and-resources/trial-guidelines/) in order to make the process as seamless as possible for customers.
 
 ### Hands-on Workshops
 
