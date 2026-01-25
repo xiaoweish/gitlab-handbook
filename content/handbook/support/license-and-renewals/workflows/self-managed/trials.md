@@ -43,7 +43,7 @@ We are allowed to issue trial licenses because they:
         1. If a temp extension does not exist, proceed to step 2 (3).
     1. The ticket type is `Extend an (almost) expired subscription`.
         - If the salesperson selects a different form (e.g. the IR `Other`), then redirect them to submit a new ticket by using the `Deviation from SM License Extension Workflow` macro and close the ticket.
-        - The `I acknowledge that approval for this extension has been granted..` checkbox has been checked and the requestor has provided the required proof that a Manager or Director has approved the extension. If the submitter has not provided the necessary proof then use the macro `Deviation from SM License Extension Workflow` and subsequently close the ticket.
+        - The `I understand that the extension will not be created until a Sales leader has stated in this ticket their approval for the extension` checkbox has been checked and the required proof has been given in an internal comment by a Manager or Director.
         - If the ticket type is correct and the license expiry has passed, then also proceed with step 3.
 1. Select `Duplicate License`.
 1. Set the `License type` to `Legacy License`.
@@ -122,6 +122,6 @@ In certain scenarios where customer renewals or new customer sales are experienc
 | ------ | ------ |
 |  Customer renewal is taking longer than expected      | The sales AE (Account Executive) generates a one-off 21 day [temporary renewal extension](/handbook/product/groups/fulfillment-guide/#temporary-renewal-extensions) via SFDC        |
 |  Customer renewal exceeds the additional 21 days     |  The sales AE can open a new Internal Request (IR) ticket with L&R support and request a trial license extension for up to 1 month      |
-|  Customer renewal exceeds the additional 21 days + 1 month     | The sales AE can open a new Internal Request (IR) ticket with L&R support who request approval via the ticket from the senior director of revenue @andrew_murray       |
+|  Customer renewal exceeds the additional 21 days + 1 month     | The sales AE can open a new Internal Request (IR) ticket and request that the senior director of revenue, @andrew_murray, state their approval in that ticket       |
 |  New customer potential sale     |  The sales AE can request up to 1 month trial extension via an IR with L&R support.|
-|  New customer sale taking longer than 1 month | The sales AE generates a $0 dollar opportunity in SFDC, then opens a new IR ticket with L&R support who request approval via the ticket from the senior director of revenue @andrew_murray       |
+|  New customer sale taking longer than 1 month | The sales AE generates a $0 dollar opportunity in SFDC, then opens a new IR ticket and requests that the senior director of revenue, @andrew_murray, state their approval in that ticket       |

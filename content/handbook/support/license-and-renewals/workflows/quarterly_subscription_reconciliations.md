@@ -56,21 +56,29 @@ Given that support team has no influence over the process at this point, direct 
 
 ## Resolving Max Seats Overages
 
-**Important:** Do not reset a namespace's `Max Seats` without the necessary approvals in chatter. View this step as waiving trueups, and refer to the sales-ops handbook page [Waived True-Ups: Policy and Approval Requirements](/handbook/sales/field-operations/order-processing/#waived-true-ups-policy-and-approval-requirements)
+**Important:** Do not reset a namespace's `Max Seats` without the necessary approval in an internal comment in the ticket. View this step as waiving trueups, and refer to the sales-ops handbook page [Waived True-Ups: Policy and Approval Requirements](/handbook/sales/field-operations/order-processing/#waived-true-ups-policy-and-approval-requirements)
 
-**For Waived True-Ups of 10 seats or less:** Sales can bypass the True-Up approval process and directly submit a ticket to the Support Super Form using the L&R internal requests option, followed by reset max seats for QSR. When the waived number of seats is specified as <=10, the form field “What is the link to the chatter in SFDC where this was approved?” will be automatically removed, allowing the ticket to be submitted without prior approval.
+**For Waived True-Ups of 10 seats or less:** Sales can bypass the True-Up
+approval process and directly submit an internal request ticket using this
+[form](https://gitlab-internal.zendesk.com/hc/en-us/requests/new?ticket_form_id=22783840298780)
+and selecting the `GitLab.com Subscription Related` category and the
+`Reset max seats for QSR` subcategory. When the waived number of seats
+is 10 or less, the form field
+“What is the Salesforce chatter link containing the approval?*” will not be
+displayed, and the ticket can be submitted.
 
 ### Checking for approvals
 
-In the ticket, follow the URL given as `Chattr link containing approval`.
+Approval can only be given by a leader in Sales, typically an area VP. Watch for
+an internal comment in the ticket stating approval for the request, and verify
+that the author of the comment is a Sales leader.
 
-Often, a statement of approval will be given in replies to that chatter on the relevant opportunity.  The approval will come from a leader in sales, typically an area VP.  Hover over the approver's name for details.
-
-When a QSR case is being processed by Deal Desk team, the approval may be on the Salesforce case itself.  On the SFDC case, look for the fields `Approved` and `Approver`, both of which should be marked when the QSR waiver is approved by the relevant approver.
+When a QSR case is being processed by the Deal Desk team, the approval will come
+from a Deal Desk manager or above.
 
 - See [here for more information](/handbook/sales/field-operations/requesting-internal-support/#navigating-an-internal-case) on SFDC cases
 
-If no approval is located in the linked chatter, or the SFDC case, inform the requestor of this fact, and do not proceed.
+- Do not proceed with the reset until appropriate approval is received
 
 ### When approved
 
