@@ -263,7 +263,7 @@ After all [Stage 1](#stage-1-engage) tasks have been complete we will manage the
 
 #### Update Incident
 
-To publicly communicate attention and progress incidents should be updated according to the [frequency of incident updates table](/handbook/support/workflows/cmoc_workflows#frequency-of-updates) unless you communicate otherwise.
+To publicly communicate attention and progress, incidents should be updated according to the [frequency of incident updates table](/handbook/support/workflows/cmoc_workflows#frequency-of-updates) unless you communicate otherwise.
 
 To update an active incident, click the incidents icon from the dashboard.
 
