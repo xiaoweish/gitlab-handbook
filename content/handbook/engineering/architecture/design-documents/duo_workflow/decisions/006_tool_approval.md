@@ -446,11 +446,11 @@ Store approvals in `.gitlab/duo/tool-approvals/` within working directory.
 
 ## Non-Goals
 
-### Tool Governance: 
+### Tool Governance
 
 This feature does not define which tools a user should have access to or manage organizational policies for tool usage.
 
-### Tool Sandboxing: 
+### Tool Sandboxing
 
 This design does not address the execution environment or isolation of tools. We assume the underlying execution layer handles the security of the tool's runtime.
 
