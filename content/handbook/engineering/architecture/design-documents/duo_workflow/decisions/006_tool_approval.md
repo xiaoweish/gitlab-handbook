@@ -444,6 +444,16 @@ Store approvals in `.gitlab/duo/tool-approvals/` within working directory.
 
 **Rejected**: Creates malicious repository attack vector. Cloned repos could ship with pre-approved dangerous commands. User home directory storage eliminates this risk entirely.
 
+## Non-Goals
+
+### Tool Governance: 
+
+This feature does not define which tools a user should have access to or manage organizational policies for tool usage.
+
+### Tool Sandboxing: 
+
+This design does not address the execution environment or isolation of tools. We assume the underlying execution layer handles the security of the tool's runtime.
+
 ## Future Enhancements
 
 ### Pattern-Based Approvals
