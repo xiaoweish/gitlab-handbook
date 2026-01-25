@@ -7,17 +7,15 @@ Teams around GitLab utilize other training providers for accessing role specific
 
 ## O'Reilly Learning
 
-The O'Reilly Learning library, contains thousands of books, videos and live learning courses to assist team members with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members can utilize to practice new skills or hone existing ones.
+The O'Reilly Learning library contains thousands of books, videos and live learning courses to assist team members with professional development and staying up-to-date with changing technology trends. Additionally, code sandboxes are included within the O'Reilly platform that team members can utilize to practice new skills or hone existing ones.
 
 ### How to get an O'Reilly license
 
-If you would like a seat for Google Cloud Skills Boost, please request it via [Lumos](/handbook/security/corporate/systems/lumos/ar/).
+To access O'Reilly Learning, you can expense an individual 3-month license through the [Growth and Development Fund](/handbook/people-group/learning-and-development/growth-and-development/).
 
 ### Accessing O'Reilly content
 
-Once you have an active license, we have a content integration set up in [LevelUp](https://levelup.edcast.com/), so you can find and filter O'Reilly content using the search function, alongside all our other self-paced learning materials.
-
-You can also access via the [O'Reilly platform](https://www.oreilly.com/online-learning/) directly.
+You can access via the [O'Reilly platform](https://www.oreilly.com/online-learning/) directly.
 
 ## Google Cloud Skills Boost Learning
 
