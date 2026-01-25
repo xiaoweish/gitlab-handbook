@@ -372,7 +372,7 @@ Potential scenarios where enforcement delay may be requested:
    1. In Admin > Users, click "Edit" on each user
    2. Scroll to the "Access" section and locate "Email OTP"
    3. Use the datepicker or set it to blank as required.
-   4. Add an [admin note](https://handbook.gitlab.com/handbook/support/workflows/admin_note/) on the account describing the change e.g. `<date> | Email OTP required set to <value> | <ticket link>`
+   4. Add an [Admin Note](/handbook/support/workflows/admin_note.md) on the account describing the change e.g. `<date> | Email OTP required set to <value> | <ticket link>`
    5. Click save
    6. Check the updated `Email OTP` field. The UI reflects the saved value, respecting validation rules, for example:
       1. Cannot be `nil` if MFA is mandatory (`Gitlab::CurrentSettings.require_minimum_email_based_otp_for_users_with_passwords?`) and user lacks alternative MFA
