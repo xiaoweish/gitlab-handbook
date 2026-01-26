@@ -371,7 +371,7 @@ Potential scenarios where enforcement delay may be requested:
 6. For a small number of users, use the GitLab Admin area:
    1. In Admin > Users, click "Edit" on each user
    2. Scroll to the "Access" section and locate "Email OTP"
-   3. Use the datepicker or set it to blank as required.
+   3. Use the datepicker to select a date reflecting the chosen delay. (Note: a blank date may be overriden as part of account security logic).
    4. Add an [Admin Note](/handbook/support/workflows/admin_note.md) on the account describing the change e.g. `<date> | Email OTP required set to <value> | <ticket link>`
    5. Click save
    6. Check the updated `Email OTP` field. The UI reflects the saved value, respecting validation rules, for example:
