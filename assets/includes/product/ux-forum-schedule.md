@@ -3,7 +3,6 @@
 
 | Date       | Host                 | Speaker 1              | Speaker 2         | Speaker 3         | Speaker 4\* |
 |------------|----------------------|------------------------|-------------------|-------------------|------------|
-| 2026-01-21 | Paul Wright          | Ilonah Pelaez          | Lina Fowler       | Michael Moyers    |            |
 | 2026-01-29 | APAC                 | Michael Le             | Alex Fracazo      | Bonnie Tsang      |            |
 | 2026-02-04 | Emily Sybrant        | Nick Brandt            | Jeremy Elder      | Bindu Upadhyay   |            |
 | 2026-02-18 | Rayana Verissimo     | Dan Mizzi-Harris       | Erhan D'Silva     | Jaclyn Touchstone |            |
