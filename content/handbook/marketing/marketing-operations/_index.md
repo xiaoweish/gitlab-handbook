@@ -21,7 +21,7 @@ Marketing Operations supports the marketing organization to streamline processes
 
 | Person | Role |
 | ------ | ------ |
-| [Christine Lee](https://gitlab.com/christinelee ) | VP, Marketing Ops and Analytics |
+| [Andy Ramirez](https://gitlab.com/anramirez) | VP, Growth Marketing |
 | [Amy Waller](https://gitlab.com/amy.waller) | [Director, Marketing Operations](/job-families/marketing/marketing-operations-manager/#director-marketing-operations) |
 | [Gill Murphy](https://gitlab.com/gillmurphy) | [Manager, Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#manager-marketing-operations) |
 | [Rob Rosu](https://gitlab.com/RobRosu) | [Manager, Marketing Operations Manager](/job-families/marketing/marketing-operations-manager/#manager-marketing-operations)|
@@ -49,14 +49,11 @@ Marketing Operations supports the marketing organization to streamline processes
 
 ### Handbook Updates
 
-When making an update to a handbook page for `ABM`, `FMM`, `MOps`, or `SDR` handbook pages (or sub-pages), we have a Zapier workflow set up that will push the MR (upon merge) to the related Slack channel to ensure our teams are aware of any change that is made to the page. In order for the merged MR to show up in the respective Slack channel, you must add one of the following corresponding `labels` on the MR. Slack updates will also trigger for MktgOps MRs when created.
+When making an update to a handbook page workflow set up that will push the MR (upon merge) to the related Slack channel to ensure our teams are aware of any change that is made to the page. In order for the merged MR to show up in the respective Slack channel, you must add one of the following corresponding `labels` on the MR.
 
 | Label you add | Slack channel the merged MR pushes to |
 | ------------- | ------------------------------------- |
 | `MktgOps - HB Update` | `#hbupdate-mktgops` `#mktgops` |
-| `FMM-HB Update` | `#fieldmarketing-FYI` |
-| `SDR-HB Update` | `#hbupdate-sdr` |
-| `ABM-HB Update` | `#hbupdate-abm` |
 
 ## <i class="far fa-paper-plane" id="biz-tech-icons"></i> How to Communicate with Us
 
@@ -69,7 +66,7 @@ When making an update to a handbook page for `ABM`, `FMM`, `MOps`, or `SDR` hand
 | Inquiry | Slack Reaction |
 | ------ | ------ |
 | Questions specific to SFDC | `:mktgops_salesforce:` |
-| Complex questions that require an issue | `:mktgops_issue:` |
+| Complex questions that require an issue (auto-creates issue)| `:mktgops_issue:` |
 | Bugs | `:mktgops_bug:` |
 | Questions about tool status | `:mktgops_status:` |
 | List import questions | `:mktgops_lists:` |
@@ -84,7 +81,7 @@ The Marketing Operations team has created the '@mktgops-support' Chatter in Sale
 - Investigating routing logic if you think a lead was routed improperly
 - Requesting additional lead support from the Marketing Operations team
 - The Marketing Ops team does not manage requests related to Contact, Account, or Opportunity objects.
-- Please refrain from mentioning individual Marketing Ops team members and use this Chatter instead. Thank you!
+- Please refrain from mentioning individual Marketing Ops team members and use this Chatter instead.
 
 **Emergency Comms**
 
@@ -386,6 +383,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Optimizely](/handbook/marketing/digital-experience/optimizely/)
 - [MeetUp](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
 - [SEMRush](/handbook/marketing/inbound-marketing/search-marketing/seo-strategy/) (Search Marketing)
+- [Similarweb](/handbook/marketing/marketing-operations/similarweb) (Search Marketing)
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
 - [Zendesk Community](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
