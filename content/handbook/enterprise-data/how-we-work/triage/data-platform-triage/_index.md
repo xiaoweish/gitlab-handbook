@@ -1,99 +1,19 @@
 ---
-title: "Data Triage Guide"
-description: "GitLab Data Triage Guide"
+title: "Data Platform Triage Guide"
 ---
 
-## <i class="fas fa-users fa-fw color-orange font-awesome" aria-hidden="true"></i>Data Triage
+## Overview
 
-### Enterprise Data Program Triage
+The Data Platform team rotate weekly through triage duties. While the rotation is assigned by week, the triager is responsible for **daily monitoring**, **issue processing**, and **communication** throughout their shift. This guide outlines what needs to happen each day, how to handle issues, and what to complete at the end of the rotation
 
-GitLab has a robust and vibrant Data Program which includes a Central Data Team and many Functional Analytics Teams. GitLab total team members are growing as well and we need to uplevel our triaging process to keep up with GitLab's growth.
-
-Steps to uplevel triaging process:
-
-1. Incorporate Functional Analytics Teams into the #data channel triaging process.
-1. Create Slack Aliases so that GitLab Team members can ping a group of folks to get help with their questions in #data.
-1. Create a Triage Schedule for the Data Program to follow on the Data Program Calendar. Ask for a commitment of one team member, per Business Team, per day to help triage.
-
-### Enterprise Data Triage Groups
-
-| Triage Group Name   | Triage Slack Alias  | Triage Group Members  |
-| -------------- | ------------------- | -------------------- |
-| Go To Market Analytics Triage | `@GTMAnalyticsTriage` |  Revenue Strategy & Analytics Team, Marketing Strategy and Performance Team, Business Insights and Analytics Team, GTM Data Fusion Team |
-| R&D Analytics Triage | `@R&DAnalyticsTriage` | Product Data Insights Team, R&D Data Fusion Team |
-| People Analytics Triage | `@PeopleAnalyticsTriage` | People Group Analytics Team, G&A Data Fusion Team |
-| Engineering Analytics Triage | `@EngineeringAnalyticsTriage` | Engineering Analytics Team, G&A Data Fusion Team |
-| Data Platform Triage | `@DataPlatformTriage`   | Data Platform Team |
-
-### Enterprise Data GitLab Projects
-
-| Link to GitLab Data Projects |
-| -------------- |
-| [Data Team](https://gitlab.com/gitlab-data/analytics) |
-| [Sales Strategy and Analytics](https://gitlab.com/gitlab-com/sales-team/field-operations/analytics) |
-| [Marketing Strategy and Performance](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance) |
-| [Product Data Insights](https://gitlab.com/gitlab-data/product-analytics) |
-| [Business Analytics](https://gitlab.com/gitlab-com/business-analytics) |
-| [People Analytics](https://gitlab.com/gitlab-com/people-group/people-analytics) |
-| [Customer Success Operations - Use CSAnalytics label](https://gitlab.com/gitlab-com/sales-team/field-operations/customer-success-operations) |
-| [Online Sales and Self-Service](https://gitlab.com/gitlab-com/sales-team/self-service) |
-
-### Enterprise Data Triager
-
-| Slack Channel Alias| Analytics Team | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday |
-| ---------     | -----------------    | -------| -------|---------| ----------|----------|--------|
-| `@GTMAnalyticsTriage` | Revenue Strategy and Analytics | | `@melia` | |  | | |
-|                   | Marketing Strategy and Performance | |  | `@David Egan` | | `@rkohnke` | |
-|                   | Business Insights and Analytics | |  `@Vikas Agrawal` |  |  |      |   |
-| `@R&DAnalyticsTriage` | Product Data Insights |  | `@Matthew Petersen` `@Carolyn Braza` | `@Dave Peterson` | `@Emma Neuberger` | `@Nicole Hervas` | `@Neil Raisinghani` |
-| `@PeopleAnalyticsTriage` | People Analytics | |  | | | `@Adrian Pérez` | |
-| `@DataPlatformTriage` | Data Platform | | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation |
-|            | BI Team - Tableau |  | BI Team Member  | BI Team Member | BI Team Member  | BI Team Member | BI Team Member |
-|  `@GTMAnalyticsTriage` `@R&DAnalyticsTriage`  `@PeopleAnalyticsTriage` | Analytics Engineering |  | Weekly rotation  | Weekly rotation | Weekly rotation  | Weekly rotation | Weekly rotation |
-
-#### Data Platform weekly rotation schedule
-
-In FY23-Q4, the data platform team moved to a weekly triage schedule. The schedule is maintained on the Data Program Google Calendar.
-
-#### Tableau Support
-
-The BI / Tableau Administration team supports requests and ad hoc questions in the #data-tableau channel. There is no individual on triage - any team member can help with Tableau needs. The team also facilitates Tableau Office Hours each week.
-
-#### Analytics Engineering weekly rotation schedule
-
-Beginning on `2025-01-02` Analytics Engineering will move to a weekly triage schedule. The schedule is maintained on the Data Program Google Calendar.
-
-### Enterprise Data Program Triage Instructions
-
-All triage team members, regardless of their team, share the following responsibilities:
-
-1. Triagers should review Slack messages in #data
-1. Triagers should respond in Slack threads by linking to relevant handbook pages, dashboards, or pointing team members to others who may have deeper expertise on the topic
-1. If a request requires more than five minutes of investigation from a Data Program team member, triagers should direct the requestor to the channel description. The description includes links to the various Data Program projects where an issue can be created
-1. Triagers should support team members who are new to the issue labeling process by reviewing issues with the `clean-up::review` label and offering guidance on proper labels to use
-1. Triagers are responsible for monitoring and triaging all issues labeled with their team’s label to ensure timely responses and resolution of team-specific requests.
-
-A team member who is off, on vacation, or working on a high priority project is responsible for finding coverage and communicating to the team who is taking over their coverage;
-this should be updated on the [Data Program's Google Calendar](https://calendar.google.com/calendar?cid=Z2l0bGFiLmNvbV9kN2RsNDU3ZnJyOHA1OHBuM2s2M2VidW84b0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t). To avoid putting the *Monday workload* on the same shoulders every week again, the Data Platform Team will rotate/exchange every now and then triage days in good collaboration on an ad-hoc basis.
-
-Having dedicated triagers on the team helps address the bystander affect. The schedule shares clear daily ownership information but is not an on-call position. Through clear ownership, we create room for everyone else on the team to spend most of the day around deep work. The triager is encouraged to plan their day for the kind of work that can be accomplished successfully with this additional demand on time.
-
-#### Triage responsibilities by team
-
-Data triagers are the first responders to requests and problems for the Data Program.
-
-**Functional Analysts Responsibilities**
-
-- The Functional Analyst triage handle is primarily responsible for responding to GitLab team member requests that relate to their functions via Slack in **#data**.
-
-**Data Platform Responsibilities**
+## Responsibilities
 
 The Data Platform triager is responsible for resolving problems with our data platform, which will either be in the **#data-pipelines** and **#data-prom-alerts** slack channels, on the [DE - Triage Errors board](https://gitlab.com/groups/gitlab-data/-/boards/1917859) and on the [MonteCarlo Incident page](https://getmontecarlo.com/incidents?include-normalized=false&types=freshness_anomaly%2Cvolume_anomaly%2Cdimension_anomaly%2Cfield_metrics_anomaly%2CDBT_ERRORS%2Cfreshness_sli_rule_breach%2Cvolume_sli_rule_breach%2Csql_rule_breach) (make sure to filter on the `Data Platform` domain in MonteCarlo). Issues created from these errors should use the [DE Triage Errors issue template](https://gitlab.com/gitlab-data/analytics/issues/new?issuable_template=Triage%20Errors%20DE).
 
 - During the assigned triage week the Data Platform Team member will focused on (in priority order):
   - Incoming incidents
   - [Open incidents](https://gitlab.com/gitlab-data/analytics/-/incidents)
-  - New issues: Every issue that comes in during a team member's triage week must be [resolved](/handbook/enterprise-data/how-we-work/triage.md#new-issue-triaging-for-the-data-platform-team).
+  - New issues: Every issue that comes in during a team member's triage week must be [resolved](/handbook/enterprise-data/how-we-work/triage/data-platform-triage/#issue-assignment-and-processing).
     - A new issue is defined as an issue with no assignee and the workflow label `triage & validation`. [This issue list](https://gitlab.com/groups/gitlab-data/-/issues/?sort=updated_desc&state=opened&assignee_id=None&label_name%5B%5D=Team%3A%3AData%20Platform&label_name%5B%5D=workflow%3A%3A1%20-%20triage%20%26%20validation&not%5Blabel_name%5D%5B%5D=Triage&first_page_size=100) tracks these items.
   - Open issues on the [Data Platform - Triage Errors board](https://gitlab.com/groups/gitlab-data/-/boards/1917859).
     - If an open incident or issue is already assigned it is still the triager responsibility to either take that issue or ensure progress is made.
@@ -106,36 +26,7 @@ The Data Platform triager is responsible for resolving problems with our data pl
 - Monte Carlo incidents are posted in the `#data-pipelines` Slack channel (except schema changes). Because Monte Carlo only initially notifies an incident, checking the Monte Carlo Incident page is needed to avoid missing any incidents. **Schema changes** are filtered out using [this link](https://getmontecarlo.com/incidents?include-normalized=false&types=freshness_anomaly%2Cvolume_anomaly%2Cdimension_anomaly%2Cfield_metrics_anomaly%2CDBT_ERRORS%2Cfreshness_sli_rule_breach%2Cvolume_sli_rule_breach%2Csql_rule_breach), because these don't require action (and are also not reported in the Slack channel). **All Monte Carlo incidents need to be given an appropriate resolution status or linked to an assigned GitLab issue end of day.**
   - Note: Currently there is a large backlog of unclassified incidents in MonteCarlo. We currently focus only on the last 7 days.
 
-**Analytics Engineering Responsibilities**
-
-The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization.
-
-They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed.
-
-**Data Science Responsibilities**
-
-The Data Science triager is primarily responsible for reviewing model run issues / breakages and supporting operational requests such as executing field replacements due to dbt model updates.
-
-We will iterate on triage responsibilities to include additional activities such as extract refresh failure review, job failure review, etc. as the team expands.
-
-- For more information on responsibilities of a triager watch the [Data Engineer triage training session video](https://www.youtube.com/watch?v=0eGpgaQgEGg).
-
-### How to Complete Data Triage
-
-The triager is responsible for both triaging and validating issues to determine if they warrant development. Furthermore, the triager should double-check that correct labels have been added (i.e., the correct `Team::` label).
-
-**Note:**
-The Triager:
-
-- is not expected to know the answer to all the questions
-- should cc (mention) other team members who are subject matter experts (SME) or [functional DRIs](/handbook/enterprise-data/organization/#data-team-organization) for their feedback
-- should document any issues stumbled upon and help to disseminate knowledge amongst all team members
-
-The Central Data Team triager will create [an issue in the Data Team project](https://gitlab.com/gitlab-data/analytics/issues/new?issue%5Bassignee_id%5D=&issue%5Bmilestone_id%5D=&issuable_template=Data%20Triage). Task and duties are stated in the issue template.
-
-[Read](/handbook/enterprise-data/how-we-work/triage/) the FAQ and common issues.
-
-#### New issue triaging for the Data Platform Team
+## Issue Assignment and Processing
 
 Every issue that comes in during a Data Platform Team member's triage week must be resolved as follows:
 
@@ -182,7 +73,7 @@ flowchart TD
     V-->U
 ```
 
-#### Follow up
+### Follow up
 
 - Incidents are always given immediate attention.
 - Every incident has a DRI assigned. This is not necessarily the triager/creator of the incident. Due to the nature of asynchronous working at GitLab, the triager/creator is the DRI until another GitLab Team Member is actively contacted/involved.
@@ -192,67 +83,6 @@ flowchart TD
   - Timelines should be documented in the [timeline section](https://docs.gitlab.com/ee/operations/incident_management/incident_timeline_events.html) under the incident Subject/Header for use in retrospectives and other investigations.
   - When the incident is solved, an update is posted in Slack
 
-### Triage Bot
-
-The Data Team uses the [GitLab Triage gem](https://gitlab.com/gitlab-org/gitlab-triage) to automate issue management and keep the analytics project organized. The triage policy for the analytics repo is defined in the [.triage-policies.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/.triage-policies.yml?ref_type=heads) file.
-
-### Label Enforcement
-
-Triagers use labels to identify and prioritize work within their domain. If you're unsure which labels to apply to an issue, just add the `clean-up::review` label and the team will help with proper labeling. This automation ensures that every issue includes the required scoped labels: `team`, `work category`, `champion`, and `workflow`. Labels like `Documentation`, `Iteration Planning`, and `Discussion` are excluded from this requirement.
-
-- **After 3 days**: If an issue is missing required labels, the bot adds a comment listing the missing labels and applies both `Needs Triage` and `clean-up::warning`. The comment includes instructions on how to ask for help using the `clean-up::review` label.
-- **After 14 days**: If the labels are still missing, the bot adds a reminder comment.
-- **After 30 days**: If there's still no update, the issue is automatically closed. The bot adds the `clean-up::close` label and a comment explaining why. Team members can reopen these issues at any time. To prevent future auto-closure, make sure to add the required labels.
-
-When a closed issue is reopened, the bot removes the `clean-up::close` label and checks for the required labels. If any are still missing, it adds `clean-up::warning` and includes a comment listing what's needed.
-
-Once the correct labels are in place, the bot automatically removes any warning labels. This creates a self-maintaining system where issues either get labeled correctly or are closed for review.
-
-### Stale Issue Management
-
-The triage bot flags issues that haven’t had any activity in over a year to help keep the backlog manageable. When that happens, it adds the `stale::warning` label and posts a comment. From that point, the issue has 14 days before it is automatically closed unless someone takes action.
-
-To prevent an issue from being closed, you can do one of the following:
-
-- Leave a comment on the issue with an update on its current status, then remove the stale::warning label.
-- Add the `stale::exempt` label if the issue should remain open without needing regular updates
-
-**Just adding a comment won't stop the process**. The warning label needs to be removed or replaced with `stale::exempt`.
-
-Here's how the timeline works:
-
-1. **After 1 year of inactivity**: The bot adds `stale::warning` and posts a comment
-2. **7 days later**: It adds `stale::7day_warning` as a final reminder
-3. **After another 7 days (14 since initial warning)**: The issue is closed and tagged with `stale::closed`
-
-Closed issues can be reopened at any time. Once reopened, make sure to update the issue or apply the `stale::exempt` label so it is not flagged again in the future.
-
-### Testing Policy Updates
-
-To test changes to the triage policy file, run the `dry-run:triage` CI job in the `Stage: Triage` of your merge request. This job will not make any actual changes but simulates the outcome of applying the policy file and prints what actions *would* be taken.
-
-> **Important:** A successful job (green check) only means the bot ran without errors. It does **not** mean your triage rules are correct or effective. You must open the job logs and carefully review the output to confirm that the rules match your expectations.
-
-The logs will show:
-
-- Which triage rules were triggered
-- How many issues matched each rule
-- What actions would be taken (like labels added, comments posted)
-
-### End of day wrap-up
-
-In order to get better and be more efficient in daily triage, we wrap-up the work by the end of the day. The following information is provided by the Data Analyst each day:
-
-- Time Tracking: Listing down the time spent that day on triage and which activities are performed. The general idea is to gain an understanding on where the workload is, in order to optimize those activities. Please list down the work so it is useful for analysis purposes. I.e:
-  - 2 hours solving data ingestion issue, for source x
-  - 1 hours solving data transformation issue
-  - 1 hour on solving a broken Tableau Dashboard
-  - 1 hour triaging and re-routing (new) issues
-  - 0.5 hour on answering Slack questions
-- Groundhog Issues. Issues that occur on a regular basis are annoying and costing us unnecessary time. List down any issue that is popping up time after time. This is in order to find any spots in the current landscape to address.
-
-A triage roundup will take place on a weekly or twice-weekly basis in order for the data leadership team to consolidate triage efforts. Please bear in mind the purpose of the information provided, to make it useful and improve Triage.
-
 ### End of week wrap-up
 
 The Data Platform Team follows a weekly rotation schedule which means that by the end of the triage week the triager will hand over the triage responsibilities.
@@ -261,6 +91,10 @@ The Data Platform Team follows a weekly rotation schedule which means that by th
 - The triager will report/verbalize in the Weekly Data Platform Team meeting any notable things happened on triage on Tuesday in the next week.
 
 Although running a weekly rotation, we expect the triager to post an EOD announcement in the applicable Slack channels.
+
+## Triage common issues
+
+In this section we state down common issues and resolutions
 
 ### GitLab.com databases structure changes
 
@@ -351,10 +185,6 @@ Determination matrix: **
 *We are not loading all the tables and columns by default. Thus if new tables or columns are added, we only will load these tables if there is a specific business request. Any change to the current structure that causes a potential break of operation needs to be determined.
 
 ** Determination matrix is not extensive. Every MR should be checked carefully.
-
-## Triage common issues
-
-In this section we state down common issues and resolutions
 
 ### GitLab Postgres Database not accessible
 
@@ -537,26 +367,6 @@ The point to consider in this command is the date in the path and the log file n
 Validate in [GCS storage](https://console.cloud.google.com/storage/browser/zuora_revpro_gitlab/RAW_DB/staging?project=gitlab-analysis&pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&prefix=&forceOnObjectsSortingFiltering=false) that the log file is present for the respective table.
 
 **Step 5:-** Re-run the task from the airflow by clearing the task.
-
-## Triage FAQ
-
-**Is Data Triage 24/7 support or shift where we need to support it for 24 hours?** <br>
-We need to work in our normal working hour perform the list of task mentioned for the triage day in the [Triage Template (internal link)](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Data%20Triage)
-
-**If any issue is found do we directly jump to fix it in production or take it as part of the incident and solve it within the defined time?** <br>
-On the Triage day the data team member present will look for all the failures, questions or errors in:
-
-- The Slack-channels; #data-prom-alerts #analytics-pipelines and #data
-- Newly added [issues](https://gitlab.com/groups/gitlab-data/-/boards/1917859?&label_name[]=Priority%3A%3A1-Ops&label_name[]=Triage)
-
-It includes all the failures since the last person did sign off and will create an issue for all the failures since then till the person signs off.
-If any data pipeline has broken and there is expected to be a delay in getting data loaded or refreshed. The concerned team has to be notified using the [Triage Template (internal link)](https://gitlab.com/gitlab-data/analytics/-/issues/new)
-
-**Is there ETA for a different kind of issue?** <br>
-If the pipeline is broken it needs to be fixed, currently we are working on defining SLO's for our data assets. For our data extraction pipelines, there is a comprehensive overview [here](/handbook/enterprise-data/platform/).
-
-**If I work my normal hours on triage day i.e. till 11 AM of US timeline. What happens when the pipeline breaks post my normal hours and there is a delay in data availability?** <br>
-Yes, the benefit of our presence is that we have a wide overage of hours. If the person who is on Triage is ahead of US timelines, we have an advantage of solving issues timely. The downside is that we have not full coverage that day for US timelines. This is an attention point towards the future.
 
 ## Useful regex
 
