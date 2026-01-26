@@ -1,11 +1,11 @@
 ---
 title: "Glean End User Guide"
-description: "Glean End User Guide"
+description: ""
 ---
 
 ## Glean End User Guide
 
-Glean is GitLab's AI-powered enterprise search platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
+Glean is GitLab's AI Knowledge Platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
 
 This page is for all GitLab team members as a quick reference for why Glean exists, what it does, how to use it, and how to get help or request changes.
 
@@ -60,6 +60,11 @@ At a high level, Glean:
 - From the Glean web app, install the Chrome extension for quick access and in-page sidebar search.
 - We would also recommend accepting the option to replace the "new tab" experience.
 - However, this is optional and can be rolled back if you decide in future that you don't like it!
+
+**Mobile app:**
+
+- Download the [Glean app](https://www.glean.com/download-glean) from the iOS App Store or Google Play Store.
+- Sign in with Okta to search GitLab information on-the-go.
 
 ### When to use Search vs Assistant
 
@@ -142,18 +147,18 @@ For obvious bugs or outages:
 
 ## Requesting new data connectors
 
-If you need Glean to index a new system (or make a major change to an existing connector), submit a request via HelpLab (ServiceNow) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
+If you need Glean to index a new system (or make a major change to an existing connector), please request it in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG) so Enterprise Applications and AI Engineering can review security, privacy, and licensing.
 
 **To request a new data connector:**
 
-1. Go to the HelpLab request form
+1. Post your request in [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG)
 2. Include:
-   - System name and business owner.
-   - Data classification (public, internal, restricted/red).
-   - Who needs it and typical use cases.
-   - Any timelines or dependencies (for example, specific customers or projects).
+   - System name and business owner
+   - Data classification (public, internal, restricted/red)
+   - Who needs it and typical use cases
+   - Any timelines or dependencies (for example, specific customers or projects)
 
-The owning teams will triage, prioritize, and respond via the HelpLab ticket.
+The owning teams will review, prioritize, and respond.
 
 ### Share Your Best Practices
 
@@ -161,7 +166,7 @@ Found a great way to use Glean? Help other team member by sharing your use case!
 
 **How to share:**
 
-1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), click the ⚡ lightning bolt icon
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), type `/share` in the message box
 2. Select "Glean - Share Glean Use Case"
 3. Fill out the quick form (2-3 minutes)
 4. Submit!
