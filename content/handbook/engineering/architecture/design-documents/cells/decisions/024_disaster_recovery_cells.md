@@ -6,8 +6,7 @@ toc_hide: true
 
 ## Context
 
-The open question is whether backup-and-restore alone is sufficient to meet disaster recovery requirements for Cells,
-or whether more complex replication-based approaches are required.
+This ADR examines the use of a backup-and-restore strategy as Cells disaster recovery model.
 
 Today, we regularly back up cell data and store those backups in AWS Vault. As discussed in
 [this issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/work_items/483),
