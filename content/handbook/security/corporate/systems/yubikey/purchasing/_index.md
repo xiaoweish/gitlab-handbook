@@ -11,8 +11,6 @@ Any team member (any division) can request a YubiKey as an alternative to using 
 
 ### Self Service Order
 
->**IMPORTANT**: As of 11/2025, we are experiencing procurement issues for YubiKeys across all regions. If you urgently require a Yubikey, please self-procure one via official resellers and expense it via Navan. If you have any questions or concerns, reach out via #it_help.
-
 You can self service order a primary YubiKey using the following process. We will be iterating on ordering backup keys in the near future.
 
 If you would like a replacement YubiKey or a new YubiKey for the first time, verify that your country is the list of [supported countries](#countries). If your country in the list of [Unsupported Countries](#unsupported-countries) or you have questions, please ask in `#it_help` for guidance.
