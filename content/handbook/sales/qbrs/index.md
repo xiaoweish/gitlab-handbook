@@ -5,7 +5,7 @@ description: "Overview of GitLab's Quarterly Business Review process"
 
 ## Quarterly Business Review (QBR) Overview
 
-QBRs are held during the **first two weeks of every quarter.** The sessions span between 5-7 business days. The goal of these sessions is to:
+QBRs are held between the 11th calendar day of the month and the 20th calendar day of the first month in the quarter depending on when the CRO LT QBR is scheduled. The sessions span between 5-7 business days. The goal of these sessions is to:
 
 1. Review team performance and lessons learned from the past quarter
 1. Review customer wins, use cases and insights to repeat "what good looks like"
@@ -22,10 +22,10 @@ QBRs are categorized into two types:
 
 Field Manager QBRs are held in the following months and *typically* are a mix of in-person and virtual formats. This is subject to change based on any outside conditions that make it unsafe for the team to travel (i.e. COVID-19) and [GitLab's travel policy](/handbook/finance/travel/).
 
-1. Feb: In-Person (FY24 TBD)
+1. Feb: Virtual
 1. May: Virtual
 1. Aug: Virtual
-1. Nov: In-Person
+1. Nov: Virtual
 
 Field Manager QBRs are typically organized by region and are held starting at the ASM/manager level and roll up by leadership tier from there. ASMs/managers are responsible for gathering the necessary insights and asks from their teams in self-organized, team-level QBRs. See [QBR Best Practices](/handbook/sales/qbrs/#qbr-best-practices) section for more information. Schedule overlap is avoided to the best of the planning team's ability, but note that some overlap, especially cross-segment, is typically unavoidable.
 
@@ -33,52 +33,21 @@ See below for a list of QBR sessions by segment.
 
 **ENT Sales QBRs**
 
-1. ENT AMER Geo
-   1. East Central
-   1. Northeast
-   1. Southeast
-   1. West
-   1. PacNW & Midwest, Rockies/SoCal
+1. AMER Geo
+   1. Leadership
+   1. AMER-FINS
+   1. AMER-EAST
+   1. AMER-WEST
+   1. AMER-COM
 1. ENT PubSec Geo
-   1. National Security Group (NSG includes DHS, DoJ, and DoE)
-   1. Civilian
-   1. DoD
-   1. SLED
-   1. FSI
-1. ENT EMEA Geo
-   1. EMEA North
-   1. EMEA South
-   1. DACH
-1. ENT APAC
-1. ENT AMER Regional
-   1. AMER East
-   1. AMER West
-1. ENT Leadership
-   1. ENT AMER
-   1. ENT PubSec
-   1. ENT EMEA
-   1. ENT APAC
 
-**COMM Sales QBRs**
+**Global Ecocystem QBRs**
 
-1. COMM SMB - AMER & EMEA
-1. COMM MM - AMER & EMEA
-1. COMM SMB & MM - APAC
-1. COMM Sales Leadership (Closed Session)
-
-**Channel & Alliances QBRs**
-
-1. Channels & Alliances Program Leadership
-   1. Alliances
-   1. Programs & Services
-   1. Channel Ops
-   1. Partner SA
-   1. Channel GTM
-   1. Channel Marketing
-1. Channel Geo/Field Leadership
-   1. EMEA Channel
-   1. PubSec Channel
-   1. AMER Channel
+1. Global Ecosystem Leadership
+   1. AMER
+   1. APJ
+   1. Google Cloud & GSIs
+   1. AWS
 
 **CS QBRs**
 
@@ -89,14 +58,26 @@ See below for a list of QBR sessions by segment.
 1. Professional Services Team
 1. CS Leadership
 
+**EMEA QBRs**
+
+1. Leadership
+
+**Global Self Service**
+
+1. Leadership
+
+**APAC QBRs**
+
+1. Leadership
+
 ![QBR Structure Pyramid](/images/sales/qbrs/QBR_Structure_Pyramid.png)
 
 ### Field Manager QBR Participation - Virtual
 
 Field Manager QBRs include managers, leadership, and delegates from across the business: (for leadership QBR or CS QBR participation details, see below)
 
-1. All Sales, Channel, and Customer Success ASMs or managers applicable for the QBR session
-1. All Sales, Channel, and Customer Success leaders applicable for the QBR session (i.e. VP, AVP, RD)
+1. All Sales, Ecosystem, and Customer Success ASMs or managers applicable for the QBR session
+1. All Sales, Ecosystem, and Customer Success leaders applicable for the QBR session (i.e. VP, AVP, RD)
 1. 1-2 delegates from the following teams will participate
    1. Sales Dev
    1. Field Marketing
@@ -105,7 +86,7 @@ Field Manager QBRs include managers, leadership, and delegates from across the b
    1. Product
    1. Sales Ops
    1. Field Enablement
-   1. Channel/Alliance
+   1. Ecosystem
    1. People Team
 1. Optional GTM leaders (* indicates optional on the QBR invite)
    1. CRO*
@@ -124,7 +105,7 @@ Field Manager QBRs include managers, leadership, and delegates from across the b
    1. Customer Reference*
    1. Field Security*
 
-**ENT Leadership QBR**
+**AMER, EMEA, Global Self Service, Ecocystem, CS, APJ Leadership QBR**
 
 1. Segment Sales VP
 1. Segment Sales VP direct reports (RDs, ASMs, and Inside Sales Managers)
@@ -137,14 +118,6 @@ Field Manager QBRs include managers, leadership, and delegates from across the b
 1. VP of Field Ops direct reports
 1. Sr. Program Manager, ENT Sales Enablement
 1. Sr. Program Manager, Customer Success Enablement (optional)
-
-**COMM Leadership QBR**
-
-1. Segment Sales VP
-1. Segment Sales VP direct reports (RDs, ASMs)
-1. People Business Partner
-1. Field Operations, COMM Support
-1. Program Managers, COMM Sales Enablement
 
 **CS Leadership QBR**
 
@@ -216,10 +189,13 @@ Wherever possible, the QBR planning team will incorporate the ability for team m
 
 1. QBR-related Slack channels will be created no later than five weeks before the start of Field Manager QBRs.
    1. The naming will follow this format:
-      1. #qbr-comm-qxfyxx
-      1. #qbr-ent-qxfyxx
-      1. #qbr-channel-alliances-qxfyxx
-      1. #qbr-cs-qxfyxx
+      1. qbr-amer-fy27q1
+      1. qbr-emea-fy27q1
+      1. qbr-apj-fy27q1
+      1. qbr-solutions-architecture-fy27q1
+      1. qbr-csm-fy27q1
+      1. qbr-professional-services-fy27q1
+      1. qbr-digital-sales-fy27q1
    1. These channels will be used to:
       1. Coordinate asks/reminders for RD/ASM planning action items.
       1. Send reminders about QBR schedules and timing.
@@ -229,7 +205,6 @@ Wherever possible, the QBR planning team will incorporate the ability for team m
    1. Uses do *not* include:
       1. Facilitate manager approval or feedback for QBR decks. This is meant to be handled by managers with their leaders via their own preferred channels.
       1. Make any QBR asks that should be included in QBR decks.
-   1. These channels will be archived within 60 days of QBRs being completed.
 
 ### QBR Note Taking
 
@@ -289,23 +264,23 @@ Below is a sample roll-out of the Field Manager QBR planning and execution proce
 
 ### 1 month before end of Q4 (each FY)
 
-1. Field Events, Field EBAs and Field Comms to collaborate and present a tentative schedule of Field Manager QBRs for the following 4 quarters, including a recommendation on which quarters will include virtual vs. in-person QBRs.
-   1. Field Comms to socialize to segment VPs for buy-in
+1. Field EBAs to collaborate and present a tentative schedule of Field Manager QBRs for the following 4 quarters, including a recommendation on which quarters will include virtual vs. in-person QBRs.
+   1. CRO Chief of Staff to socialize to segment VPs for buy-in
    1. Once approved, socialize to all AVPs and RDs for buy-in
 
 ### 5 weeks before Field Manager QBRs are scheduled to start
 
-1. Field Events & Field EBAs to finalize initial QBR Schedule, Attendee and Agenda document. (See past documents in the [Field Operatons Google Drive folder](https://drive.google.com/drive/u/0/folders/1Zy1AFhJoHo3_nXCiKU8gtM3a1UBBJu6Y).)
-   1. Field Comms will provide a sample agenda for ENT and COMM segments to be used as a reference point for QBR hosts.
-1. Field Events and Field EBAs establish a timeline of key dates and milestones
-1. Field Comms to create a QBR issue that will be used to share:
+1. Field EBAs to finalize initial QBR Schedule, Attendee and Agenda document. (See past documents in the [Field Operatons Google Drive folder](https://drive.google.com/drive/u/0/folders/1Zy1AFhJoHo3_nXCiKU8gtM3a1UBBJu6Y).)
+   1. RSO will provide a sample agenda to be used as a reference point for QBR hosts.
+1. Field EBAs establish a timeline of key dates and milestones
+1. RSO EBA to create a QBR issue that will be used to share:
    1. Agenda documents
    1. Deck templates
    1. Notes documents for each session
    1. A checklist of key dates and milestones
-1. Field Comms and Field Events will host a "Field Manager QBR Kickoff Call" with the CRO, Segment VPs, and all Field Managers and above to overview the upcoming QBR planning process and reiterate asks/responsibilities. (All field managers will be added as optional.)
+1. RSO EBA will host a "Field Manager QBR Kickoff Call" with the CRO Chief of Staff and appropriate RSO team members to overview the upcoming QBR planning process and reiterate asks/responsibilities. 
    1. If there are no material changes in the schedule or QBR process, this call can be canceled in favor of an async approach.
-1. Field Comms to stand up QBR-specific Slack channels to address questions and requests from field managers.
+1. RSO EBA to stand up QBR-specific Slack channels to address questions and requests from field managers.
 1. Designated QBR hosts for each session (AVPs/RDs/ASMs or equivalent) to provide input in the following areas by EOW.
    1. Final approval/check on the assigned date for their QBR
    1. A full list of attendees – team members, relevant SA/CSM managers, any delegates they want to ensure are included (SDR managers, PMMs, etc.)
@@ -332,8 +307,8 @@ Below is a sample roll-out of the Field Manager QBR planning and execution proce
 
 ### 3 weeks before QBRs are scheduled to start
 
-1. Field Operations in coordination with Enablement Program Managers finalize QBR deck templates with VPs. QBR deck templates distributed to leaders for them to cascade down to their teams.
-1. Sales Ops to create notes spreadsheet and notes documents for each QBR. Notes document to include the following:
+1. RSO team finalize QBR deck templates with VPs. QBR deck templates distributed to leaders for them to cascade down to their teams.
+1. Field EBAs to create notes spreadsheet and notes documents for each QBR. Notes document to include the following:
    1. Note Taking Best Practices
    1. Example notes section
    1. Link to final QBR schedule
@@ -350,24 +325,17 @@ Below is a sample roll-out of the Field Manager QBR planning and execution proce
 ### 1 week before QBRs are scheduled to start
 
 1. ASMs/managers encouraged to complete their self-organized, team-level QBR sessions to gather final details for their Field Manager QBR presentations.
-1. Field Comms to create a "Manager Responsibilies" issue outlining the asks/responsibilities for QBR hosts before, during and after the calls and socialize this issue in the QBR Slack channels.
-1. Field Comms to send a reminder to all QBR delegates regarding the [attendee best-practices](/handbook/sales/qbrs/#best-practices-for-attendees) outlined above in QBR Slack channels.
 
 #### Week(s) of QBRs
 
 1. The AVP/RD or equivalent will lead the meeting.
 1. Assigned note takers will take QBR notes following the [best practices](/handbook/sales/qbrs/#qbr-note-taking) outlined above.
-1. Field EBAs and Field Events should consistently monitor the QBR Slack channels for questions.
-
-#### 1 week following QBRs
-
-1. Field Comms to create a QBR feedback issue and socialize the link in each QBR Slack channel. Issue will remain open for two weeks after the final QBR session.
-1. Field Ops team begins triaging and actioning on QBR asks. Execute on top-priority asks in a Cannonball run.
+1. Field EBAs should consistently monitor the QBR Slack channels for questions.
 
 #### 3 weeks following QBRs
 
-1. Field Ops completes initial review and assignment of consolidated/prioritized QBR asks in an issue. Assigns asks to the appropriate DRIs. Determines which Ops-related asks will be actioned on in the quarterly Cannonball run.
-1. Field Ops collaborates with Field Comms to socialize the consolidated list of QBR asks and next steps.
+1. RSO completes initial review and assignment of consolidated/prioritized QBR asks in an issue. Assigns asks to the appropriate DRIs. Determines which Ops-related asks will be actioned on in the quarterly Cannonball run.
+1. RSO to socialize the consolidated list of QBR asks and next steps.
 
 ## Sample Field Manager QBR Roll-Out - In-Person
 
@@ -375,41 +343,41 @@ Below is a sample roll-out of the Field Manager QBR planning and execution proce
 
 ### 1 month before end of Q4 (each FY)
 
-1. Field Events, Field EBAs and Field Comms to collaborate and present a tentative schedule of Field Manager QBRs for the following 4 quarters, including a recommendation on which quarters will include virtual vs. in-person QBRs.
-   1. Field Comms to socialize to segment VPs for buy-in
+1. Field EBAs to present a tentative schedule of Field Manager QBRs for the following 4 quarters, including a recommendation on which quarters will include virtual vs. in-person QBRs.
+   1. CRO Chief of Staff to socialize to segment VPs for buy-in
    1. Once approved, socialize to all AVPs and RDs for buy-in
 
 ### 3 months before QBRs are scheduled to start
 
-1. Field Events to create a workback plan of all key dates and milestones.
-1. Field Comms to create a QBR issue that will be used to share:
+1. RSO EBA to create a workback plan of all key dates and milestones.
+1. RSO EBA to create a QBR issue that will be used to share:
    1. Agenda documents
    1. Deck templates
    1. Notes documents for each session
    1. A checklist of key dates and milestones
-1. Field Events to send a calendar hold to all Field leadership sharing in-person QBR dates and location.
-1. Field Events & Field EBAs to create an initial QBR Schedule, Attendee and Agenda document.
-1. Field Events & Field EBAs to circulate above document to Field leaders / QBR hosts to ask for input on in-person attendees at their session. All input should be provided by leaders/QBR hosts within two weeks.
+1. Field EBAs to send a calendar hold to all Field leadership sharing in-person QBR dates and location.
+1. Field EBAs to create an initial QBR Schedule, Attendee and Agenda document.
+1. Field EBAs to circulate above document to Field leaders / QBR hosts to ask for input on in-person attendees at their session. All input should be provided by leaders/QBR hosts within two weeks.
 1. CRO Chief of Staff and CRO LT to review list of requested attendees. Once reviewed and approved, the attendee list will be considered final and any additional attendees will be required to go through a formal approval process.
 
 ### 2 months before QBRs are scheduled to start
 
-1. Field Events to set up a landing page for in-person QBRs that will serve as a SSOT for event details. Collaborate with Field Comms on an FAQ to be included on this page.
-1. Field Comms and Field Events to co-host a "In-Person Field Manager QBR Kickoff Session" sharing event dates, initial event details and upcoming asks.
-1. Field Events to work with field leadership and leadership of delegate organizations to determine who should participate in the QBR sessions virtually (if applicable).
-1. Field Comms to stand up QBR-specific Slack channels to address questions and requests from field managers. All approved QBR attendees will be added. Channel should be monitored by Field Events and EBAs in addition to Comms for full coverage.
+1. Field EBAs to set up a landing page for in-person QBRs that will serve as a SSOT for event details. Collaborate with Field Comms on an FAQ to be included on this page.
+1. Field EBAs to co-host a "In-Person Field Manager QBR Kickoff Session" sharing event dates, initial event details and upcoming asks.
+1. Field EBas to work with field leadership and leadership of delegate organizations to determine who should participate in the QBR sessions virtually (if applicable).
+1. RSO EBA to stand up QBR-specific Slack channels to address questions and requests from field managers. All approved QBR attendees will be added. Channel should be monitored by Field Events and EBAs in addition to Comms for full coverage.
 1. In-Person QBR registration opens.
 
 ### 4 weeks before QBRs are scheduled to start
 
 1. Field EBAs to send out final QBR calendar invites to all approved in-person attendees. Separate calendar invites should go out to all virtual attendees with Zoom details.
 1. AVPs/RDs/ASMs to populate final QBR schedules in their respective QBR Schedule, Attendee and Agenda document/tab by EOW following the best-practices outlined in their respective Sample Schedule.
-1. Field Operations in coordination with Enablement Program Managers begin working with VPs on QBR deck templates (if applicable).
+1. RSO team members begin working with VPs on QBR deck templates (if applicable).
 
 ### 3 weeks before QBRs are scheduled to start
 
-1. Field Operations in coordination with Enablement Program Managers finalize QBR deck templates with VPs. QBR deck templates distributed to leaders for them to cascade down to their teams.
-1. Sales Ops to create notes spreadsheet and notes documents for each QBR. Notes document to include the following:
+1. RSO Team members finalize QBR deck templates with VPs. QBR deck templates distributed to leaders for them to cascade down to their teams.
+1. Field EBAs to create notes spreadsheet and notes documents for each QBR. Notes document to include the following:
    1. Note Taking Best Practices
    1. Example notes section
    1. Link to final QBR schedule
@@ -417,21 +385,9 @@ Below is a sample roll-out of the Field Manager QBR planning and execution proce
 ### 1 week before QBRs are scheduled to start
 
 1. ASMs/managers encouraged to complete their self-organized, team-level QBR sessions to gather final details for their Field Manager QBR presentations.
-1. Field Comms to create a "Manager Responsibilies" issue outlining the asks/responsibilities for QBR hosts before, during and after the calls and socialize this issue in the QBR Slack channels.
-1. Field Comms to send a reminder to all QBR delegates regarding the [attendee best-practices](/handbook/sales/qbrs/#best-practices-for-attendees) outlined above in QBR Slack channels.
 
 ### Week(s) of QBRs
 
 1. The AVP/RD or equivalent will lead the meeting.
 1. Assigned note takers will take QBR notes following the [best practices](/handbook/sales/qbrs/#qbr-note-taking) outlined above.
-1. Field Events & Field EBAs should consistently monitor the QBR Slack channels for questions.
-
-### 1 week following QBRs
-
-1. Field Comms to create a QBR feedback issue and socialize the link in each QBR Slack channel. Issue will remain open for two weeks after the final QBR session.
-1. Field Ops team begins triaging and actioning on QBR asks. Execute on top-priority asks in a Cannonball run.
-
-### 3 weeks following QBRs
-
-1. Field Ops completes initial review and assignment of consolidated/prioritized QBR asks in an issue. Assigns asks to the appropriate DRIs. Determines which Ops-related asks will be actioned on in the quarterly Cannonball run.
-1. Field Ops collaborates with Field Comms to socialize the consolidated list of QBR asks and next steps.
+1. Field EBAs should consistently monitor the QBR Slack channels for questions.
