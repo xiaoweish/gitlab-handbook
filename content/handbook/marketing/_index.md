@@ -31,7 +31,7 @@ Our FY25 Marketing Strategy and Plan can be found in [the internal handbook](htt
 
 Each quarter, the Marketing team creates [OKRs (Objectives and Key Results)](/handbook/company/okrs/).
 
-Each department within the Marketing team manages their own cascading OKRs. Team members can access the [filtered OKR search](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=created_date&state=opened&label_name%5B%5D=division%3A%3AMarketing&label_name%5B%5D=OKR&search=marketing&search=okr&first_page_size=20).
+Each department within the Marketing team manages their own cascading OKRs. Team members can access the [filtered OKR search](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Division%3A%3AMarketing&label_name%5B%5D=OKR&search=marketing&search=okr&first_page_size=20).
 
 ## <i class="fas fa-users fa-fw color-orange font-awesome"></i> How we work
 
