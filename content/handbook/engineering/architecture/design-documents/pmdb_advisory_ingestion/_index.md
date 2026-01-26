@@ -19,17 +19,17 @@ toc_hide: true
 
 ## Summary
 
-This document describes the architecture for ingesting security advisories from multiple sources ([GLAD/gemnasium-db](https://gitlab.com/gitlab-org/security-products/gemnasium-db) and trivy-db) into the Package Metadata Database (PMDB, also known as License DB). The ingested advisories are then exported to GCP buckets for consumption by the GitLab Rails backend to support [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/).
+This document describes the architecture for ingesting security advisories from multiple sources ([GLAD/gemnasium-db](https://gitlab.com/gitlab-org/security-products/gemnasium-db) and trivy-db) into the Package Metadata Database (see [repo](https://gitlab.com/gitlab-org/security-products/license-db/deployment)). The ingested advisories are then exported to GCP buckets for consumption by the GitLab Rails backend to support [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/).
 
 ## Problem Statement
 
-GitLab needs to keep the Rails backend's `vulnerability_advisories` table in sync with external advisory databases to enable continuous vulnerability scanning. Previously, advisories were manually seeded into the database, but this approach doesn't scale for ongoing updates.
+GitLab needs to keep the Rails backend's `vulnerability_advisories` table in sync with external advisory databases to enable timely vulnerability scanning. Previously, advisories were manually seeded into the database, but this approach doesn't scale for ongoing updates.
 
 ### Goals
 
-1. **Ingest advisories from multiple sources:** GLAD (gemnasium-db) for application layer and trivy-db for OS layer advisories
+1. **Ingest advisories from multiple sources:** GLAD (GitLab Advisory Database) for application and trivy-db for OS advisories
 2. **Keep data synchronized:** Automatically sync new and updated advisories
-3. **Support self-managed instances:** Allow offline instances to ingest advisories from local copies of advisory databases
+3. **Support self-managed instances:** Allow offline instances to ingest advisories from local copies of advisory databases with minimal configuration
 4. **Normalize data:** Convert different advisory formats into a unified export format
 5. **Scale efficiently:** Handle thousands of advisories and affected packages without excessive resource consumption
 
@@ -41,9 +41,9 @@ GitLab needs to keep the Rails backend's `vulnerability_advisories` table in syn
 
 The PMDB advisory ingestion system consists of two independent data flows that synchronize security advisories across GitLab instances. 
 
-* In Flow 1 (Ingestion), two separate scheduled pipelines trigger the Advisory-Feeder: one pipeline fetches advisories from GLAD (gemnasium-db) for application layer advisories, while another pipeline fetches from Trivy-db for OS layer advisories. Both sources are published to PubSub where the Advisory-Processor consumes them and stores the data in Cloud SQL. 
+* In Flow 1 (Ingestion), two separate scheduled pipelines trigger the Advisory-Feeder: one pipeline fetches advisories from GLAD for application layer advisories, while another pipeline fetches from Trivy-db for OS layer advisories. Both sources are published to PubSub where the Advisory-Processor consumes them and stores the data in Cloud SQL. 
 
-* In Flow 2 (Export), another scheduled pipeline triggers the Advisory-Exporter to read advisories from Cloud SQL, transform them into a unified format, and write them to a GCP Bucket. Finally, multiple GitLab instances (both SaaS and self-managed) sync advisory deltas from the GCP Bucket every 5 minutes, ensuring all instances have up-to-date advisory data for continuous scanning. This architecture decouples ingestion from export, allowing each component to scale independently while providing reliable, asynchronous processing through PubSub and efficient delta synchronization to downstream consumers.
+* In Flow 2 (Export), another scheduled pipeline triggers the Advisory-Exporter to read advisories from Cloud SQL, transform them into a unified format, and write them to a GCP Bucket. Finally, GitLab instances (both SaaS and self-managed) connect to the advisory bucket on a scheduled interval to check whether the instance advisory data is up to date for continuous scanning.
 
 ## Architecture Overview
 
