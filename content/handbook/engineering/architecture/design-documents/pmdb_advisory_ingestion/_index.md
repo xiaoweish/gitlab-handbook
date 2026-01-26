@@ -109,11 +109,11 @@ graph LR
 
 **Key Responsibilities:**
 
-- Monitor GLAD and trivy-db sources for changes
-- Parse advisory data from YAML (gemnasium-db) and JSON (trivy-db) formats
-- Keep raw data advisories
-- Publish messages to PubSub for downstream processing
-- Track cursor position for incremental updates
+* Monitor GLAD and trivy-db sources for changes
+* Parse advisory data from YAML (gemnasium-db) and JSON (trivy-db) formats
+* Keep raw data advisories
+* Publish messages to PubSub for downstream processing
+* Track cursor position for incremental updates
 
 **Design Decisions:**
 
@@ -128,9 +128,9 @@ graph LR
 
 **Key Responsibilities:**
 
-- Consume messages from PubSub
-- Validate advisory data
-- Store advisories in Cloud SQL with no transformation
+* Consume messages from PubSub
+* Validate advisory data
+* Store advisories in Cloud SQL with no transformation
 
 #### 3. Advisory-Exporter
 
@@ -138,11 +138,11 @@ graph LR
 
 **Key Responsibilities:**
 
-- Query advisories from Cloud SQL
-- Join trivy-db data (CVEs + affected packages) to match GLAD structure
-- Normalize data to unified export format
-- Write to GCP buckets organized by PURL type
-- Support both full and incremental exports
+* Query advisories from Cloud SQL
+* Join trivy-db data (CVEs + affected packages) to match GLAD structure
+* Normalize data to unified export format
+* Write to GCP buckets organized by PURL type
+* Support both full and incremental exports
 
 ### Database Schema
 
@@ -150,9 +150,9 @@ The PMDB uses a flexible schema to store advisories as-is without transformation
 
 **Key Tables:**
 
-- `trivy_db_advisories`: Stores trivy-db specific advisory data
-- `trivy_db_affected_packages`: Maps advisories to affected packages with version ranges
-- `glad_db_advisories`: Stores glad advisories (combined CVE + affected package)
+* `trivy_db_advisories`: Stores trivy-db specific advisory data
+* `trivy_db_affected_packages`: Maps advisories to affected packages with version ranges
+* `glad_db_advisories`: Stores glad advisories (combined CVE + affected package)
 
 ## Additional Design Decisions
 
@@ -162,15 +162,15 @@ The PMDB uses a flexible schema to store advisories as-is without transformation
 
 **Rationale:**
 
-- **Decoupling:** Feeder and processor don't need to understand export format requirements
-- **Flexibility:** Export format can evolve (e.g., v1 to v2) without re-ingesting all data
-- **Auditability:** Raw data is preserved in the database for debugging and validation
-- **Iterative improvements:** Can optimize export logic without touching ingestion pipeline
-- **Source fidelity:** Maintains original data structure for potential future use cases
+* **Decoupling:** Feeder and processor don't need to understand export format requirements
+* **Flexibility:** Export format can evolve (e.g., v1 to v2) without re-ingesting all data
+* **Auditability:** Raw data is preserved in the database for debugging and validation
+* **Iterative improvements:** Can optimize export logic without touching ingestion pipeline
+* **Source fidelity:** Maintains original data structure for potential future use cases
 
 **Alternatives Considered:**
 
-- Normalize in feeder: Would couple feeder to export format and require re-ingestion on format changes. We would not have a SSOT in the database.
+* Normalize in feeder: Would couple feeder to export format and require re-ingestion on format changes. We would not have a SSOT in the database.
 
 ### 2. Export Format Evolution (v1 to v2: CSV to NDJSON)
 
@@ -178,17 +178,17 @@ The PMDB uses a flexible schema to store advisories as-is without transformation
 
 **Rationale:**
 
-- **Structured data:** NDJSON better represents advisory metadata with multiple references, CVSS vectors, and affected versions
-- **Scalability:** NDJSON allows streaming processing without loading entire files into memory
-- **Flexibility:** JSON structure accommodates both GLAD and trivy-db data without flattening
-- **Backward compatibility:** v1 format can coexist with v2 during transition period
-- **Future extensibility:** JSON schema can evolve to support additional advisory sources and metadata
+* **Structured data:** NDJSON better represents advisory metadata with multiple references, CVSS vectors, and affected versions
+* **Scalability:** NDJSON allows streaming processing without loading entire files into memory
+* **Flexibility:** JSON structure accommodates both GLAD and trivy-db data without flattening
+* **Backward compatibility:** v1 format can coexist with v2 during transition period
+* **Future extensibility:** JSON schema can evolve to support additional advisory sources and metadata
 
 **Alternatives Considered:**
 
-- Keep CSV format: Would require flattening complex nested data, losing information or creating redundant rows
-- Use XML: More verbose than JSON, harder to stream process
-- Use Protocol Buffers: More efficient but less human-readable and harder to debug
+* Keep CSV format: Would require flattening complex nested data, losing information or creating redundant rows
+* Use XML: More verbose than JSON, harder to stream process
+* Use Protocol Buffers: More efficient but less human-readable and harder to debug
 
 ### 3. Separate Pipelines for GLAD and Trivy-db Ingestion
 
@@ -196,42 +196,42 @@ The PMDB uses a flexible schema to store advisories as-is without transformation
 
 **Rationale:**
 
-- **Independent scheduling:** Each source can have different update frequencies based on their release cycles
-- **Failure isolation:** If one source has issues, the other can continue ingesting independently
-- **Resource optimization:** Can tune each pipeline's resources based on source-specific characteristics
-- **Clear ownership:** Makes it explicit which pipeline handles which advisory source
-- **Easier debugging:** Simpler to identify which source caused issues in the ingestion pipeline
+* **Independent scheduling:** Each source can have different update frequencies based on their release cycles
+* **Failure isolation:** If one source has issues, the other can continue ingesting independently
+* **Resource optimization:** Can tune each pipeline's resources based on source-specific characteristics
+* **Clear ownership:** Makes it explicit which pipeline handles which advisory source
+* **Easier debugging:** Simpler to identify which source caused issues in the ingestion pipeline
 
 **Alternatives Considered:**
 
-- Single pipeline for both sources: Would require complex branching logic and make it harder to debug source-specific issues
-- Manual triggering: Would not scale for continuous advisory updates
+* Single pipeline for both sources: Would require complex branching logic and make it harder to debug source-specific issues
+* Manual triggering: Would not scale for continuous advisory updates
 
 ## Scalability Considerations
 
 ### Data Volume
 
-- **gemnasium-db:** ~50,000 advisories
-- **trivy-db:** ~1,000,000+ advisories and affected packages
-- **Total PubSub messages:** ~1,000,000+ full initial ingestion
+* **gemnasium-db:** ~50,000 advisories
+* **trivy-db:** ~1,000,000+ advisories and affected packages
+* **Total PubSub messages:** ~1,000,000+ full initial ingestion
 
 ### Resource Usage
 
 **Database:**
 
-- Initial ingestion consumes ~50% of Cloud SQL resources
-- Scales well with Cloud Run auto-scaling
-- Incremental updates have minimal impact
+* Initial ingestion consumes ~50% of Cloud SQL resources
+* Scales well with Cloud Run auto-scaling
+* Incremental updates have minimal impact
 
 **PubSub:**
 
-- Handles 1M+ messages efficiently
-- Automatic scaling handles load spikes
+* Handles 1M+ messages efficiently
+* Automatic scaling handles load spikes
 
 **GCP Buckets:**
 
-- Organized by PURL type for efficient querying
-- Supports both full and incremental exports
+* Organized by PURL type for efficient querying
+* Supports both full and incremental exports
 
 ## Self-Managed Air-gapped Instance Support
 
