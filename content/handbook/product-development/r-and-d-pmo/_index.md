@@ -61,6 +61,24 @@ Our team is (as of this writing) distributed across the United States and EMEA. 
 
 Generally, our team will default to async communication in alignment with GitLab values. When it is needed, we will pull team members into a call or meeting to ensure we are working effectively and efficiently if needed. Cross-functional initiatives typically need more sync time. If you are part of a core project team, we will likely find recurring meeting time to drive execution for the length of the project.
 
+### Program Flow
+
+Programs managed by the R&D PMO typically follow a structured journey from initial request through completion. Understanding this flow helps stakeholders know what to expect and when to engage with the PMO team.
+
+**Program Lifecycle Stages:**
+
+1. **[Requesting TPM Support](#requesting-tpm-support)** - Submit a request for program management coverage using our standard template. The PMO evaluates the request and assigns an appropriate TPM based on availability and expertise.
+
+2. **Program Planning & Setup** - The assigned TPM works with stakeholders to define program scope, goals, timeline, dependencies, and success metrics. This phase establishes the foundation for successful execution. A [program landing page](https://internal.gitlab.com/handbook/engineering/r-and-d-pmo/) is created in the internal handbook to serve as the central hub for program information, decisions, and communications.
+
+3. **Program Execution** - The TPM facilitates cross-functional collaboration, manages risks and dependencies, maintains stakeholder communication, and tracks progress against the plan. Regular status updates and course corrections occur as needed. The program landing page is continuously updated to reflect the latest program status and decisions.
+
+4. **Program Closure** - As the program nears completion, the TPM ensures all deliverables are met, documents lessons learned, and prepares for the transition to business-as-usual operations.
+
+5. **[Post-Program Completion Surveys](#post-program-completion-surveys)** - After program completion, stakeholders provide feedback on the program's effectiveness and the TPM's support. This feedback helps the PMO continuously improve our practices and processes.
+
+Each stage is designed to ensure clear communication, proactive risk management, and successful delivery of program objectives.
+
 ### Requesting TPM Support
 
 In order to request TPM coverage, please open an issue using [this template](https://gitlab.com/gitlab-com/Product/-/blob/main/.gitlab/issue_templates/TPM-Coverage-Request.md). Details on this process can be found in our [TPM Epic](https://gitlab.com/groups/gitlab-com/-/epics/2471). Work that can benefit from program management support is typically complex, cross-functional, and critical to the business. We determine if a project is a good match for TPM support with the [TPM Coverage Calculator](https://docs.google.com/spreadsheets/d/1Tv9WK9LIBJgLbEWWMEvXLtewDDv-luJWPjQDtkhWaJ0/edit?usp=sharing) (internal only link). The calculator is currently being revised to incorporate security projects.
