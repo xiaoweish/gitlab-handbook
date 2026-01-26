@@ -8,13 +8,15 @@ authors: [ "@peterhegman" ]
 
 ## Context
 
-Due to some privacy and security concerns with the previous organization sign in flow documented in [Organizations ADR 005](./005_organization_login.md) the flow will be modified to avoid leaking information about the organization the user is signing into. Previously we planned to redirect to branded organization sign in pages at `/o/<org-path>/users/sign_in` after entering your email/username. Concerns were raised about redirecting users with generic email addresses (such as `john@gmail.com`) to branded organization sign in pages and leaking information about the organization.
+Due to some privacy and security concerns with user identification documented in [Organizations ADR 005](./005_organization_login.md#step-1-user-identification) the user identification flow will be modified to avoid leaking information about the organization the user is signing into. Previously we planned to redirect to branded organization sign in pages at `/o/<org-path>/users/sign_in` after entering your email/username. Concerns were raised about redirecting users with generic email addresses (such as `john@gmail.com`) to branded organization sign in pages and leaking information about the organization.
 
 ## Decision
 
-Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell behind the scenes. In the future when organizations support verified domains, users with a verified domain will be redirected to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
+Users will go through the sign in flow on the global sign in page (`/users/sign_in`) and be routed to the correct cell behind the scenes. In the future when organizations support [verified domains](https://docs.gitlab.com/user/enterprise_user/#manage-group-domains), users with a verified domain will be redirected to branded organization sign in pages (e.g. `/o/<org-path>/users/sign_in`).
 
 ## Sign in flow
+
+NOTE: The terms `Legacy cell` and `Protocell` are used to simplify the below diagrams. However, the flows will be the same for any two cells.
 
 ### Without verified domains
 
