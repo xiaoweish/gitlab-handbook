@@ -85,6 +85,41 @@ In order to request TPM coverage, please open an issue using [this template](htt
 
 Incoming project requests will be routed to the right TPM based on resource availability, TPM specialties, and project goals.
 
-Please don’t directly DM individual members of the TPM team to ask for their support on a project. This can seem like a fast way to get support, but it doesn’t allow for proper resource allocation across the PMO. Filing an issue ensures that you are connected with a program manager who is a good fit for your project and has bandwidth to take on something new.
+Please don't directly DM individual members of the TPM team to ask for their support on a project. This can seem like a fast way to get support, but it doesn't allow for proper resource allocation across the PMO. Filing an issue ensures that you are connected with a program manager who is a good fit for your project and has bandwidth to take on something new.
 
-If you’d like to contact the team for general questions or advice, please reach out over slack in #r-and-d-pmo.
+If you'd like to contact the team for general questions or advice, please reach out over slack in #r-and-d-pmo.
+
+### Post-Program Completion Surveys
+
+Post-program completion surveys are an important feedback mechanism that helps the R&D PMO continuously improve our practices and processes. After a program concludes, we gather structured feedback from stakeholders to understand what worked well and where we can enhance our support.
+
+**Survey Purpose:**
+
+These surveys serve two key purposes:
+
+1. **Measure Stakeholder Satisfaction** - Understand how well the program met stakeholder expectations and delivered value.
+2. **Identify TPM Improvement Areas** - Highlight specific areas where our Technical Program Management processes and practices can be enhanced.
+
+This feedback is distinct from a program retrospective, which focuses on systemic improvements to the program itself. Instead, post-program surveys specifically measure the effectiveness of the TPM's support and engagement.
+
+**Feedback Areas:**
+
+We gather feedback across several dimensions of program management:
+
+- **Program Delivery** - Were timelines met? Was scope managed effectively? Were risks communicated proactively?
+- **Communication** - Was communication frequency and clarity adequate? Were stakeholders kept informed?
+- **Collaboration** - How well did the TPM facilitate cross-functional teamwork? Were blockers resolved efficiently?
+- **Planning & Execution** - Was the program well-planned? Were dependencies identified and managed?
+- **TPM Support** - How helpful was the TPM in supporting the team? What could be improved?
+- **Outcomes** - Did the program deliver the expected business value?
+
+**Using Survey Insights:**
+
+Feedback from post-program surveys is used to:
+
+- Identify patterns and trends in TPM effectiveness across different program types
+- Provide coaching and development opportunities for individual TPMs
+- Refine our program management processes and best practices
+- Build stronger relationships with stakeholders through demonstrated responsiveness to feedback
+
+For managers, this structured feedback is valuable in assessing individual contributor performance and identifying opportunities for professional growth.
