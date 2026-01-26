@@ -51,7 +51,7 @@ The Solutions Architecture promotion process augments the [People Group Promotio
 
 ##### Staff Reccomendations and Presentation
 
-1. For Staff level promotions, the promotion candidate's manager will consult with existing Staff and Principal level SAs for peer-level review and feedback while taking detailed notes to be reviewed with SA leadership ([Staff Solution Architect Promotion Review Questionaire](https://docs.google.com/document/d/1yrHfXPOEtpdBiakaPLjtx09kApda47ezpa9TZFr4K2w/edit?tab=t.0#heading=h.do0pa3gyqsd9)).
+1. For Staff level promotions, the promotion candidate's manager will consult with existing Staff and Principal level SAs for peer-level review and feedback while taking detailed notes to be reviewed with SA leadership ([Staff Solution Architect Promotion Review Questionaire](https://docs.google.com/document/d/1yrHfXPOEtpdBiakaPLjtx09kApda47ezpa9TZFr4K2w/edit?tab=t.0#heading=h.do0pa3gyqsd9)). It is recommended to share the promotion justification documents with the peers in advanced of the review. 
 1. In addition to the standard promotion document, Staff candidates have the option to prepare a presentation of their accomplishments and alignment to the expectations of a Staff level SA, and their vision for driving future impact.  They also can optionally present to the panel of stakeholders, SA leaders, and current Staff/Principal SAs.
 
 ##### Principal Reccomendations and Presentation
