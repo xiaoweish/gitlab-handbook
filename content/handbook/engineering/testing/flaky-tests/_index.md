@@ -30,6 +30,10 @@ The ci-alerts system analyzes test failure data from ClickHouse to identify test
 
 For detailed information about the classification algorithm and configuration, see the [ci-alerts flaky tests reporting documentation](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/doc/flaky_tests_reporting.md).
 
+### Frequency
+
+We create top flaky tests issues weekly (Sundays at 10:00 UTC)
+
 ### Triage Process
 
 Issues created by the automation are triaged by the Development Analytics team and dispatched to the responsible Engineering Managers. The complete triage workflow is documented in the [ci-alerts TRIAGE.md](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts/-/blob/main/TRIAGE.md).
