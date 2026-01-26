@@ -277,8 +277,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR-002: One GCP Project per Cell](decisions/002_gcp_project_boundary.md)
 - [ADR-003: One GKE Cluster per Cell](decisions/003_num_gke_clusters_per_cell.md)
 - [ADR-004: One VPC per Cell, with Private Service Connect for internal communication between Cells](decisions/004_vpc_subnet_design.md)
-- [ADR-005: Cells use Flexible Reference Architectures](decisions/005_flexible_reference_architectures.md)
-- [ADR-006: Use Geo for Disaster Recovery](decisions/006_disaster_recovery_geo.md)
+- [ADR-005: Cells use Flexible Reference Architectures](decisions/005_flexible_reference_architectures.md)[006_disaster_recovery_geo.md](decisions/006_disaster_recovery_geo.md)
 - [ADR-007: Cells 1.0 for internal customers only (obsolete)](decisions/007_internal_customers.md)
 - [ADR-008: Cluster wide unique database sequences](decisions/008_database_sequences.md)
 - [ADR-009: Initial Cell Sizes](decisions/009_cell_initial_sizing.md)
@@ -296,6 +295,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 021: Topology Service Claims In Database Transactions](decisions/021_claims_in_database_transaction.md)
 - [ADR 022: Ring definition for Protocells](decisions/022_ring_definition_for_protocells.md)
 - [ADR 023: Database Configuration for Cells](decisions/023_database_configuration.md)
+- [ADR-024: Use Backup and Restore for Disaster Recovery](decisions/006_disaster_recovery_geo.md)
 
 ## Links
 
