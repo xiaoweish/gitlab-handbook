@@ -9,7 +9,7 @@ description: "This page contains group Test Governance's official workflows"
 
 ### Workflow labels definitions**
 
-These definitions are based on guidelines of [The Infrastructure Platforms Project Management](/handbook/engineering/infrastructure/platforms/project-management/#labels)
+These definitions are based on guidelines of [The Infrastructure Platforms Project Management](/handbook/engineering/infrastructure-platforms/project-management/#labels)
 
 #### workflow-infra::Triage
 

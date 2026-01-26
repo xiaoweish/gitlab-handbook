@@ -1021,7 +1021,7 @@ Cloud Spanner uses Multi-Version Concurrency Control (MVCC), storing all version
 
 1. How and where the Topology Service will be deployed?
 
-    We will use [Runway](../../../infrastructure/platforms/tools/runway/),
+    We will use [Runway](../../../infrastructure-platforms/tools/runway/),
     and configure Topology Service to use [Spanner](https://cloud.google.com/spanner) for data storage.
 
 1. How Topology Service handle regions?

@@ -4,7 +4,7 @@ title: "Production Engineering Group - Project Management"
 
 ## Project Management
 
-The majority of our [project management process is described at the Infrastructure Platforms level](/handbook/engineering/infrastructure/platforms/project-management/)  and is shared between all Infrastructure Platform teams.
+The majority of our [project management process is described at the Infrastructure Platforms level](/handbook/engineering/infrastructure-platforms/project-management/)  and is shared between all Infrastructure Platform teams.
 Please read this first.
 
 This page describes the additions to the process described on the Platforms page.
@@ -30,7 +30,7 @@ The owner needs to:
 
 ## Project Workflow
 
-[Workflow labels](/handbook/engineering/infrastructure/platforms/project-management/#workflow-labels) for issues also apply to epics.
+[Workflow labels](/handbook/engineering/infrastructure-platforms/project-management/#workflow-labels) for issues also apply to epics.
 
 ### Preparation
 
@@ -168,7 +168,7 @@ The start and target date should be set, the DRI assigned, and the participants 
 
 ### Completed
 
-When the project is complete, follow the instructions on the [Infrastructure Plaforms project management page](/handbook/engineering/infrastructure/platforms/project-management/#when-a-project-is-finished).
+When the project is complete, follow the instructions on the [Infrastructure Plaforms project management page](/handbook/engineering/infrastructure-platforms/project-management/#when-a-project-is-finished).
 
 When the epic is closed, it can remain associated to the top-level epic. When we have too many epics associated, or when the end-of-year summary is produced, these epics are moved to the "Completed in Year xxx" epics, of which [this](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1266) is an example.
 

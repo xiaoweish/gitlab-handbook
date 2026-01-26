@@ -127,7 +127,7 @@ The team are responsible for provisioning access to the services listed below, a
 
 ## How we work
 
-We default to working inline with the GitLab [values](/handbook/values/) and by following the processes of the wider [Infrastructure Platforms section](/handbook/engineering/infrastructure/platforms/project-management/).
+We default to working inline with the GitLab [values](/handbook/values/) and by following the processes of the wider [Infrastructure Platforms section](/handbook/engineering/infrastructure-platforms/project-management/).
 In addition to this, listed below are some processes that are specific, or particularly important, to how we work in Observability.
 
 ### Roadmap

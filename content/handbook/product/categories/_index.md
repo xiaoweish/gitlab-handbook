@@ -398,7 +398,7 @@ Maybe we should make our features easier to search to replace the section below.
 - [Zero Downtime Testing Tool](https://gitlab.com/gitlab-org/quality/zero-downtime-testing-tool)
 - [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
 
-Internal Customers: [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/), [SaaS Platforms section](/handbook/engineering/infrastructure/platforms/), [Infrastructure Department](/handbook/engineering/infrastructure/), [Support Department](/handbook/support/), [Customer Success](/handbook/customer-success/)
+Internal Customers: [Gitaly](/handbook/engineering/infrastructure-platforms/tenant-scale/gitaly/), [SaaS Platforms section](/handbook/engineering/infrastructure-platforms/), [Infrastructure Department](/handbook/engineering/infrastructure/), [Support Department](/handbook/support/), [Customer Success](/handbook/customer-success/)
 
 ### Other functionality in Analytics
 

@@ -119,7 +119,7 @@ The team does have a set of regular synchronous calls:
 
 ### Project Management
 
-The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure/platforms/project-management/) and is shared between all Infrastructure Platform teams.
+The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure-platforms/project-management/) and is shared between all Infrastructure Platform teams.
 
 Project management links
 

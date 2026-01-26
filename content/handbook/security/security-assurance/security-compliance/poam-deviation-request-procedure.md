@@ -26,7 +26,7 @@ For further detail on each type, see the definitions in the [DR types](#dr-types
 
 ### Assets in scope
 
-Only the assets and scan types listed [here (internal)](https://internal.gitlab.com/handbook/engineering/infrastructure/platforms/gitlab-dedicated/us-public-sector-services/architecture/#vulnerability-scanning-scope-and-targeted-assets) are in-scope. Do not submit a DR for a scan type (e.g. SAST) or asset not included within the FedRAMP production authorization boundary.
+Only the assets and scan types listed [here (internal)](https://internal.gitlab.com/handbook/engineering/infrastructure-platforms/gitlab-dedicated/us-public-sector-services/architecture/#vulnerability-scanning-scope-and-targeted-assets) are in-scope. Do not submit a DR for a scan type (e.g. SAST) or asset not included within the FedRAMP production authorization boundary.
 
 Vulnerabilities in-scope for FedRAMP get the `FedRAMP::Vulnerability` label applied. See the [standard vulnerability labels (internal)](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnerability-management-tracker/-/issues/34199373) for more details.
 

@@ -15,7 +15,7 @@ Production Engineering consists of:
 
 ## How We Work
 
-We default to working inline with the GitLab [values(/handbook/values/)] and by following the [processes of the wider Infrastructure Platforms section](./../../infrastructure/platforms/project-management/). In addition to this, listed below are some processes that are specific, or particularly important, to how we work in Production Engineering.
+We default to working inline with the GitLab [values(/handbook/values/)] and by following the [processes of the wider Infrastructure Platforms section](/handbook/engineering/infrastructure-platforms/project-management/). In addition to this, listed below are some processes that are specific, or particularly important, to how we work in Production Engineering.
 
 ### Operating Model
 

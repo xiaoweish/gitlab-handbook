@@ -107,8 +107,8 @@ DRIs should also drive a [pivot to synchronous discussion](/handbook/company/cul
 In the case where the UX design has been agreed upon prior to implementation, the DRI can accelerate the MR review process and reduce the workload on the PM and UX designer by ensuring the MR deliverable matches the design provided in Figma and approving accordingly.
 
 The Epic Refinement process followed by the DRI at the beginning of the project is described below in the [Epic Refinement](#epic-refinement) section.
-The DRI is also responsible for weekly status updates ([further details](/handbook/engineering/infrastructure/platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review)) and ensuring the epic has a demo link attached (see [Switchboard Demos](#switchboard-demos)).
-The instructions for delivering the final status update and closing an epic can be found [here](/handbook/engineering/infrastructure/platforms/project-management/#when-a-project-is-finished).
+The DRI is also responsible for weekly status updates ([further details](/handbook/engineering/infrastructure-platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review)) and ensuring the epic has a demo link attached (see [Switchboard Demos](#switchboard-demos)).
+The instructions for delivering the final status update and closing an epic can be found [here](/handbook/engineering/infrastructure-platforms/project-management/#when-a-project-is-finished).
 
 #### Epic Refinement
 
@@ -160,7 +160,7 @@ Switchboard team process to refine issues:
 
 1. Engineers use Progress Threads to share progress in an async fashion
 1. At the beginning of the Switchboard Sync the team will check in on epics labeled ~"workflow-infra::In Progress" or ~"workflow-infra::Triage" to ensure due dates are appropriate and highlight any blockers
-1. Epic DRIs update the status in the Epic Description every Wednesday in preparation for the [Grand Review](/handbook/engineering/infrastructure/platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review)
+1. Epic DRIs update the status in the Epic Description every Wednesday in preparation for the [Grand Review](/handbook/engineering/infrastructure-platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review)
 1. Epic DRIs review the due date weekly. The epic status update should include the DRI's confidence level in the due date and any risks to delivery
 
 #### Picking up work / What to work on next

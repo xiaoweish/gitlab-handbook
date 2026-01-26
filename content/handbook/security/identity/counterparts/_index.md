@@ -68,7 +68,7 @@ Please tag `@jeffersonmartin` for any architecture, decisions, discussions, guid
     - marin
   gitlab_saas_group_tag: '@marin'
   slack_channel: '#s_platforms'
-  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure/platforms/'
+  handbook_page: 'https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/'
   issue_tracker: 'https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues'
 - infra_foundations:
   team_name: 'Production Engineering Foundations'
