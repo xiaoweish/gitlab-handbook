@@ -46,15 +46,15 @@ Just because something is available for free on the internet (including on Googl
 
 ## Creative assets 
 
-Creative assets must be sourced following the Brand team's [Sourcing creative assets](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) guidelines, starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
+Creative assets must be sourced following the Brand team's [Sourcing creative assets](/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) guidelines, starting with existing Brand-approved assets and only progressing to the next option after confirming the previous option cannot provide suitable assets.
 
 ## AI-generated images
 
-AI-generated images should be used only when existing Brand-approved assets, stock photography, and net new designs are not viable options. Refer to the Brand team's [Sourcing creative assets guidance](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) first. 
+AI-generated images should be used only when existing Brand-approved assets, stock photography, and net new designs are not viable options. Refer to the Brand team's [Sourcing creative assets guidance](/handbook/marketing/brand-and-product-marketing/design/#sourcing-creative-assets) first. 
 
 ### **General Requirements for AI-generated images:**
 
-- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
+- All AI-generated images must be reviewed and approved by Brand before use. [Contact the Brand team](/handbook/marketing/brand-and-product-marketing/design/#contacting-the-team) to request approval. 
 - Follow Brand's [photography guidelines](https://design.gitlab.com/brand-design/photography/) and the [General Purpose AI Tool Usage Requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/).
 - Use only the following tools for generating images:
   - Google Gemini
