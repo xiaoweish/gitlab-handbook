@@ -38,7 +38,7 @@ Notify Oncall then determines a list of agents available using the following cri
 
 It then translates this list of agents to their Slack user IDs (as per the Support Team YAML files). With this information, Notify Oncall then makes a post in the [#spt_us-government  Slack channel](https://gitlab.enterprise.slack.com/archives/C03RTN3JEJ2) to notify about the emergency ticket.
 
-## Changing Notify Oncall
+### Changing Notify Oncall
 
 {{% alert title="Note" color="primary" %}}
 
