@@ -72,20 +72,120 @@ After each review is complete, the reviewer should write up a justification abou
 
 At any time, the manager/mentor may choose to open a merge request, adding the reviewer as a maintainer. This merge request should have a justification from the manager/mentor as to why the reviewer should become a maintainer. You are also welcome to open this merge request yourself at any time. There are [merge request templates available](https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/.gitlab/merge_request_templates) to help you with the content and steps.
 
-#### Pre-requesites for Maintainership
+#### Maintainer Readiness Criteria
 
-Before opening the merge request, the author should:
+**Philosophy**: Readiness is demonstrated through quality of work and judgment, not volume of contributions. One excellent, complex MR can demonstrate more readiness than twenty trivial ones.
 
-1. Review justifications for several of the reviewer's recent merge requests.
-1. Reach out to at least two of the maintainers privately for feedback on the reviewer. The reviewer may have some suggestions on who these maintainers could be.
+##### Core Capabilities (Must demonstrate ALL)
 
-#### Request Maintainership feedback
+**Technical Judgment**
+- [ ] Has made architectural decisions and can articulate trade-offs
+- [ ] Identified and prevented at least one significant bug/design flaw through review
+- [ ] Successfully navigated a complex technical problem with multiple constraints
+- [ ] Demonstrates understanding of when to ask for help vs. proceed independently
+
+**Code Quality**
+- [ ] Writes code that other maintainers consider exemplary (provide examples)
+- [ ] Consistently includes appropriate tests without being reminded
+- [ ] Code reviews rarely require fundamental rewrites
+- [ ] Handles edge cases and error conditions thoughtfully
+
+**Review Excellence**
+- [ ] Provides reviews that improve code beyond surface-level issues
+- [ ] Catches problems that would impact production or user experience
+- [ ] Gives feedback that helps others grow, not just fixes problems
+- [ ] Balances being thorough with being pragmatic
+
+**Collaboration & Ownership**
+- [ ] Follows through on feedback and iterates constructively
+- [ ] Has unblocked or helped other contributors meaningfully
+- [ ] Demonstrates understanding of team standards and enforces them
+- [ ] Takes responsibility for their code in production
+
+**Domain Knowledge**
+- [ ] Understands the broader system context, not just isolated features
+- [ ] Can explain how their changes impact other parts of the codebase
+- [ ] Knows when changes need extra scrutiny (security, performance, data)
+
+##### Discipline-Specific Capabilities
+
+**Backend - Must demonstrate 3 of 4:**
+- [ ] Designed or modified a database schema with migration strategy
+- [ ] Made API decisions considering backward compatibility
+- [ ] Addressed a performance or scalability concern
+- [ ] Demonstrated security awareness in code or review
+
+**Verify/CI-CD - Must demonstrate 3 of 4:**
+
+In addition to backend maintainership expectations, they should have:
+- [ ] Debugged and fixed a complex pipeline issue
+- [ ] Improved test reliability or reduced flakiness
+- [ ] Optimized CI/CD performance or resource usage
+- [ ] Implemented or improved testing strategy
+
+
+##### Red Flags (Any of these requires discussion)
+
+- [ ] Defensive about feedback or resistant to iteration
+- [ ] Rushes work leading to quality issues
+- [ ] Doesn't follow up on their own MRs after initial submission
+- [ ] Reviews are consistently superficial or miss important issues
+- [ ] Caused production incident due to lack of care/attention
+
+#### Assessment Process
+
+**Step 1: Evidence Gathering**
+Trainee maintainer provides examples that demonstrating each checked capability in their trainee maintainer issue:
+- Link to MR/review
+- Brief explanation of what it demonstrates
+- What they learned or would do differently
+
+_Focus on more complex MRs that demonstrate depth of understanding instead of just MRs that only required rubber-stamping._
+
+**Step 2: Maintainer Review**
+3 current maintainers independently review evidence in the trainee maintainer issue and check off items they agree are demonstrated.
+
+**Reviewer Requirements:**
+- At least 50% of reviewing maintainers must be from the trainee maintainer's stage
+- Reviewers should have domain expertise relevant to the trainee maintainer's work
+
+**Step 3: Calibration Discussion**
+- Focus on any disagreements
+- Discuss borderline cases
+- Identify gaps if not ready
+
+**Step 4: Decision**
+- **Ready**: All core capabilities + discipline requirements + maturity indicators met
+- **Nearly Ready**: 1-2 specific gaps identified, create 30-60 day plan
+- **Not Ready**: Multiple gaps, continue development with clear focus areas
+
+**Final Approval Required**: Both the trainee maintainer's maintainer mentor AND their manager must confirm readiness based on these guidelines before proceeding.
+
+**Key Principle**: If there's doubt about readiness, the answer is "not yet." Maintainer status should feel earned and clear, not borderline.
+
+#### Sample Feedback Format for a Trainee Maintainer
+
+```markdown
+#### Technical Judgment
+**Claim**: Made architectural decisions and can articulate trade-offs
+
+**Evidence**: MR !12345 - Chose PostgreSQL JSONB over separate table
+- **Context**: Feature needed flexible metadata storage
+- **Decision**: JSONB for flexibility vs. normalized table for query performance
+- **Trade-off**: Accepted slower queries for faster iteration, documented migration path
+- **Learning**: Would add query performance benchmarks earlier next time
+
+**Maintainer Assessment**: 
+- @maintainer1: ✅ Demonstrates solid judgment
+- @maintainer2: ✅ Good articulation of trade-offs
+````
+
+### Request Maintainership feedback
 
 Before merging, the manager/mentor should:
 
 1. Mention the maintainers from the given specialty and ask them to provide feedback to the manager/mentor directly. Emphasize that any negative feedback should be communicated privately to the manager/mentor, not in the merge request. This is inline with our Collaboration value that [Negative feedback is 1-1](/handbook/values/#negative-feedback-is-1-1). Refer to the additional guidance for [managing negative feedback](#managing-negative-feedback).
 1. Leave the merge request open for 1 week, to give the maintainers time to provide feedback to the manager/mentor.
-1. Have at least 2 approvals from existing maintainers.
 
 ##### Managing negative feedback
 
