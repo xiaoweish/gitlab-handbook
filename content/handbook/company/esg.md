@@ -203,7 +203,7 @@ Our team members are critical to our success. We provide pathways for them to th
   - [Pride](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-pride/)
   - [GitLab Women](/handbook/company/culture/inclusion/tmrg-tmag/tmrg-gitlab-women/)
 
-- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmrgs-and-tmags-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
+- **[Team Member Advocacy Groups](/handbook/company/culture/inclusion/tmrg-tmag/#how-to-join-current-tmxgs-slack-channels)** (TMAGs) – TMAGs are groups that share common interests and work together to drive change on behalf of the community through education, action, and enablement across a specific need.
 
   - Mental Health – Coming soon
 
