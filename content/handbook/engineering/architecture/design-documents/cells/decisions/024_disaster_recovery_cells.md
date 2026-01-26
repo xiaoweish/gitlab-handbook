@@ -9,7 +9,6 @@ toc_hide: true
 The open question is whether backup-and-restore alone is sufficient to meet disaster recovery requirements for Cells,
 or whether more complex replication-based approaches are required.
 
-
 Today, we regularly back up cell data and store those backups in AWS Vault. As discussed in
 [this issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/work_items/483),
 these backups are intended to be the primary mechanism for Disaster Recovery (DR) in a Cells-based architecture.
@@ -22,6 +21,7 @@ Each cell is responsible for producing consistent backups of its stateful compon
 a new cell can be provisioned potentially in the same or different AWS region and restored from the most recent valid backup.
 
 This approach implies:
+
 - Backups are treated as first-class recovery artifacts.
 - Restore workflows must be automated, repeatable, and regularly exercised.
 - Recovery is performed by creating a new cell rather than attempting in-place repair of a failed one.
@@ -31,17 +31,20 @@ Backup data stored in AWS Vault will be considered the source of truth for disas
 ## Consequences
 
 ### Positive
+
 - Strong alignment with the Cells isolation model: failures and recoveries are scoped to individual cells
 - Reduced operational complexity/cost compared to global synchronous replication as we have with geo.
 - Flexibility to restore into a new region or account, helping mitigate AWS quota exhaustion and regional outages.
 - Clear and testable recovery procedures that can be validated through drills.
 
 ### Negative
+
 - Recovery is not instantaneous; RTO and RPO are bounded by tenant provision and restore time.
 - Data loss up to the last successful backup is possible.
 - Restore workflows must be reliable; failures in restore tooling directly impact RTO.
 
 ### Operational Implications
+
 - Backup freshness and integrity must be continuously monitored
 - Restore procedures must be documented, automated, and owned by the Cells/Tenant Services team
 - Regular disaster recovery exercises are required to ensure backups are usable under real conditions
