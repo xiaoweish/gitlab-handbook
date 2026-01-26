@@ -344,6 +344,428 @@ OKR data is maintained in the [Co-Create Metrics Spreadsheet](https://docs.googl
 
 Run this pipeline weekly during the quarter or as needed for reporting. Note: Automatic scheduling is pending implementation; currently requires manual execution.
 
+#### New Co-Create Lead Received from CSM/AE
+
+This playbook covers the Program Manager's response workflow when an Account Team member (CSM, AE, or SA) surfaces a potential Co-Create opportunity.
+
+##### Trigger
+
+A CSM, AE, or SA reaches out (typically via Slack) with a customer interested in Co-Create.
+
+##### Initial Assessment (Same Day)
+
+Review what information the Account Team has provided:
+
+| Information | Action if Missing |
+| ----- | ----- |
+| Customer name | Ask immediately |
+| Account tier (Premium/Ultimate) | Check SFDC or ask |
+| Specific issues or feature areas | Note as TBD \- will explore in discovery |
+| Customer contacts identified | Ask who from customer side is interested |
+| Context (escalation, roadshow, proactive outreach) | Ask what prompted the interest |
+
+**Tip**: Leads arrive in different states. Some come with specific GitLab issues already identified (like support escalations), others are exploratory. Both are valid starting points.
+
+##### Respond to Account Team
+
+Reply within 1 business day with:
+
+1. Acknowledgment and enthusiasm
+2. Any clarifying questions from assessment above
+3. Proposed next step (usually: "Let's schedule a quick sync" or "I'll create the tracking issue")
+
+Example response:
+
+"Thanks for bringing this forward\! \[Customer\] sounds like a great fit. Before I create the tracking issue, can you confirm they're on Ultimate and who from their side expressed interest? Happy to schedule a quick call to align on approach."
+
+##### Check for Timing Considerations
+
+Before pushing forward, ask the Account Team:
+
+- Is there an active escalation or sensitive situation with this customer?
+- Is there an existing regular call we could join vs. scheduling something new?
+- Any upcoming renewals or expansion conversations to be aware of?
+
+**Why this matters**: Joining an existing customer call (like a CSM weekly sync) can be more effective than scheduling a separate meeting. If there's an active escalation, the Account Team may need to resolve that first.
+
+##### Create Tracking Issue
+
+Once you have basic information confirmed, create the Initial Engagement issue in the [Co-Create Program project](https://gitlab.com/gitlab-org/developer-relations/strategy-programs/contributor/co-create-program):
+
+1. Use the `Company Name - Initial Engagement` template
+2. Assign yourself and the CSM
+3. Add to the appropriate customer epic (create one under [Contributor epic](https://gitlab.com/groups/gitlab-org/developer-relations/strategy-programs/contributor/-/epics) if needed)
+4. Apply `Strategy Programs::Co-Create` label
+5. Tag the Account Team member in a comment with next steps
+
+##### Determine Path Forward
+
+Based on information gathered, choose the appropriate next step:
+
+| Scenario | Next Step |
+| ----- | ----- |
+| Customer has specific issues in mind | Verify issues exist, check with relevant PM for co-create suitability before discovery call |
+| Customer interest is exploratory | Schedule discovery call to understand their goals; use [Co-Create Pitch Deck](https://docs.google.com/presentation/d/1B6DuuqPdBbFiwJuWhbJxBe-1nhw7rbVKPeUaRivJUr0) |
+| Lead came from event/roadshow | Connect with GitLab attendee (often Technical Lead) for context before reaching out |
+| Account Team wants alignment first | Schedule internal sync before customer contact |
+
+##### Schedule the Discovery Call
+
+Coordinate with Account Team to schedule the discovery call. See Discovery Call Agenda for meeting structure.
+
+**Attendees**:
+
+- Program Manager (you)
+- CSM (required)
+- SA (if technical depth needed)
+- Customer: Engineering lead \+ manager ideally
+
+**Don't create the dedicated Slack channel yet** \- wait until after discovery call confirms mutual fit.
+
+##### Update Tracking
+
+After each interaction, update the Initial Engagement issue:
+
+- Check off completed tasks
+- Add notes
+- Update status field as appropriate
+
+##### Common Scenarios
+
+**"Customer is dealing with an escalation right now"** Acknowledge timing, offer to wait, and set a reminder to follow up in 2-3 weeks. Keep the tracking issue open with a note.
+
+**"Customer wants a feature that isn't on our roadmap"** This is still worth exploring \- see [Getting Product Approval for a Co-Create Issue](#getting-product-approval-for-a-co-create-issue) playbook. The discovery call can help clarify if the contribution aligns with product direction.
+
+**"Customer already submitted via the application form"** Check the form responses, merge information with what Account Team provided, and proceed to discovery call scheduling.
+
+#### Getting Product Approval for a Co-Create Issue
+
+This playbook covers the process for securing Product Manager approval when a customer wants to work on an issue that isn't already on the curated Co-Create list.
+
+##### When to Use This Playbook
+
+| Scenario | Action |
+| -------- | ------ |
+| Customer wants to work on an issue with the `~co-create` label | **No approval needed** - proceed directly to qualification |
+| Customer wants to work on an issue without `~co-create` label | **Use this playbook** |
+| Customer has a feature idea not yet captured as an issue | Create the issue first, then **use this playbook** |
+| Account team nominates an issue for the curated list | **Use this playbook** |
+
+##### Prerequisites Before Contacting PM
+
+Gather this information before reaching out:
+
+| Information | Why It Matters |
+| ----------- | -------------- |
+| **GitLab issue link** | PM needs to review the specific issue |
+| **Customer name and tier** | Demonstrates strategic value |
+| **Customer's use case** | Helps PM understand the business need |
+| **Customer's timeline** | Affects prioritization discussion |
+| **Technical team readiness** | Shows customer commitment |
+
+**Tip**: If the customer doesn't have a specific issue, search [GitLab Issues](https://gitlab.com/gitlab-org/gitlab/-/issues) first. There may already be an issue that matches their need.
+
+##### Step 1: Identify the Right Product Manager
+
+Use the [GitLab Product Categories page](/handbook/product/categories/) to find the PM responsible for the relevant area.
+
+**Quick lookup process:**
+
+1. Identify the GitLab feature area (e.g., "Package Registry", "CI/CD Pipelines", "Security Scanning")
+2. Navigate to the [Product Categories](/handbook/product/categories/) page
+3. Find the Stage → Group → Category that matches
+4. Note the PM listed for that category
+
+**If unclear which PM owns it:**
+
+- Check the issue labels for stage/group hints (e.g., `~devops::package`, `~group::pipeline authoring`)
+- Ask in `#product` Slack channel
+- Reach out to Contributor Success team for guidance
+
+##### Step 2: Assess Issue Readiness
+
+Before contacting the PM, quickly assess the issue's current state:
+
+**Ready for Co-Create**
+
+- ✅ Clear problem statement
+- ✅ Defined scope/acceptance criteria
+- ✅ Assigned milestone (not just Backlog)
+- ✅ Weight estimated
+- ✅ No open technical debates
+
+**Likely Needs Work First**
+
+- ⚠️ Issue is in "problem validation" or "solution validation" phase
+- ⚠️ Multiple competing technical approaches being discussed
+- ⚠️ No milestone assigned
+- ⚠️ Recent significant scope changes
+- ⚠️ Blocked by other issues
+
+**If the issue isn't ready**: Consider whether the customer can wait, or discuss with the PM what would be needed to get the issue Co-Create ready.
+
+##### Step 3: Loop in the PM
+
+**Where to Have the Conversation**
+
+Bring the PM into the existing conversation rather than starting a separate thread:
+
+| Situation | Channel |
+| --------- | ------- |
+| Customer-specific channel already exists | `#cocreate-initiative-[customer]` - tag the PM there |
+| No customer channel yet | `#cocreate-initiative` - start the conversation there |
+
+This keeps context visible to the account team and avoids fragmented conversations.
+
+**What to Include When Tagging the PM**
+
+- Link to the issue
+- Brief context on the customer's use case
+- Why the customer wants to work on this specific issue
+- Any timeline considerations
+
+**What PMs Evaluate**
+
+When you reach out, the PM will assess:
+
+| Criterion | What They're Looking For |
+| --------- | ------------------------ |
+| **Roadmap alignment** | Does this fit with planned direction? |
+| **Maintenance burden** | Can Engineering support this long-term? |
+| **Scope appropriateness** | Is this achievable in a Co-Create engagement? |
+| **Community benefit** | Will this help more than just this customer? |
+| **Technical readiness** | Is the issue well-defined enough to start? |
+
+##### Step 4: Handle the Response
+
+**PM Says "Yes"**
+
+1. Thank them and confirm they'll add the `~co-create` label (or ask if you should)
+2. Ask if there's anything specific to note for the on-site engineer
+3. Update your tracking issue with PM approval date and any notes
+4. Proceed with customer qualification
+
+**PM Says "Yes, but needs work first"**
+
+Common scenarios and responses:
+
+| PM Says | Your Response |
+| ------- | ------------- |
+| "Issue needs clearer scope" | Ask: "Would you be able to refine the scope, or should we schedule a call with the customer to clarify requirements?" |
+| "Needs technical design first" | Ask: "What's the timeline for that? Should we pause or can the customer help with the design?" |
+| "Need to check with Engineering" | Ask: "Should I reach out to the EM, or will you loop them in?" |
+
+**Key question to ask**: "What would need to happen for this to be Co-Create ready, and what's a realistic timeline?"
+
+**PM Says "Not aligned with roadmap"**
+
+This doesn't always mean "no" - probe further:
+
+1. **Ask for specifics**: "Can you help me understand why? Is it the approach, the timing, or the feature itself?"
+
+2. **Explore alternatives**: "Is there a related issue that would address a similar need and fit better?"
+
+3. **Check for flexibility**: "If the customer is willing to adjust the approach, would that change things?"
+
+**If it's a firm no:**
+
+- Thank the PM for their time
+- Return to the Account Team with the feedback
+- Help identify alternative contribution opportunities for the customer
+
+**PM Says "This issue is too early"**
+
+Issues in "problem validation" or without clear technical direction aren't ready for Co-Create.
+
+**Questions to ask:**
+
+- What milestone do you expect this to be ready for development?
+- Is there anything the customer's use case could help clarify?
+- Are there any related issues that might work in the meantime?
+
+**Decision point**: If the timeline is 3+ months, recommend the customer consider a different contribution opportunity while waiting.
+
+**PM is Unresponsive (>3 business days)**
+
+1. **Send a polite follow-up** in the same channel
+
+2. **Try alternative channels**:
+   - Tag them in the GitLab issue
+   - Ask in their team's Slack channel
+   - Reach out to their Engineering Manager
+
+3. **Escalate if needed** (see escalation section below)
+
+##### Step 5: Escalation Path
+
+Use escalation sparingly and only when:
+
+- PM is unresponsive after multiple attempts (5+ business days)
+- PM declines but reasoning seems inconsistent with GitLab's open source values
+- Customer opportunity is time-sensitive and strategic
+
+**Escalation Steps**
+
+1. **First**: Reach out to the relevant Engineering Manager for the group
+2. **Second**: Contact the Group Product Manager (PM's manager)
+3. **Third**: Raise in `#cocreate-initiative` for Contributor Success leadership guidance
+
+**When NOT to Escalate**
+
+- PM gave a reasonable "no" based on product direction
+- Issue genuinely isn't ready for contribution
+- Timeline just doesn't work out
+- There's a better alternative issue available
+
+##### Step 6: Document the Outcome
+
+Update your tracking issue with the PM's response and any relevant context from the conversation. This ensures the account team and anyone picking up the engagement later has visibility into what was discussed and decided.
+
+##### Quick Reference: Common Scenarios
+
+| Situation | Likely Path |
+| --------- | ----------- |
+| Customer found a `~Seeking community contributions` issue | Usually straightforward - confirm with PM and proceed |
+| Customer wants to fix a bug they reported | Good fit - PM typically receptive |
+| Customer wants a feature that benefits only them | May not align - explore if scope can be broadened |
+| Issue has active MR from GitLab engineer | Likely conflict - find alternative |
+| Issue is in a security-critical area | Extra scrutiny required - may need Staff+ engineer review |
+| Issue requires architectural changes | Complex - PM will likely need Engineering input |
+
+#### Customer Declines or Doesn't Qualify - Closing an Opportunity
+
+This playbook covers how to gracefully close a Co-Create opportunity when it's not moving forward, and how to keep the door open for future engagement.
+
+##### When to Use This Playbook
+
+| Scenario | Action |
+| :---- | :---- |
+| Customer explicitly declines to participate | **Use this playbook** |
+| Customer doesn't meet qualification criteria | **Use this playbook** |
+| Customer is interested but timing doesn't work | **Use this playbook** - close as "revisit later" |
+| Customer goes silent after multiple follow-ups | **Use this playbook** |
+| PM declines the issue and no alternative works | **Use this playbook** |
+| Engagement stalls indefinitely in qualification | **Use this playbook** |
+
+##### Common Reasons for Closing
+
+**Customer-Side Reasons**
+
+| Reason | Typical Situation |
+| :---- | :---- |
+| **Resource constraints** | Customer can't dedicate engineering time right now |
+| **Timing** | Busy period, competing priorities, or upcoming deadlines |
+| **Legal/compliance concerns** | Internal policies prevent open source contribution |
+| **Loss of champion** | Key advocate left or changed roles |
+| **Scope mismatch** | What they wanted doesn't align with what's possible |
+| **Cold feet** | Interest faded once they understood the commitment |
+
+**GitLab-Side Reasons**
+
+| Reason | Typical Situation |
+| :---- | :---- |
+| **Doesn't meet criteria** | Not CSM-led, wrong tier, or no clear contribution fit |
+| **No suitable issue** | PM declined their issue and alternatives don't interest them |
+| **Engineering capacity** | Can't schedule an on-site engineer in their timeframe |
+
+**Mutual Reasons**
+
+| Reason | Typical Situation |
+| :---- | :---- |
+| **Timeline mismatch** | Neither side can align schedules |
+| **Stalled conversation** | Back-and-forth died out, no momentum |
+
+##### Step 1: Confirm It's Time to Close
+
+Before closing, make sure you've:
+
+- [ ] Followed up at least twice over 2+ weeks if they've gone quiet
+- [ ] Explored alternatives if their first-choice issue didn't work out
+- [ ] Confirmed with the account team (CSM/AE) that closing makes sense
+- [ ] Checked if there's a "revisit later" date vs. a hard close
+
+**Don't rush to close** \- some opportunities just need more time. But don't let them linger indefinitely either.
+
+##### Step 2: Determine the Close Type
+
+| Close Type | When to Use | What It Means |
+| :---- | :---- | :---- |
+| **Revisit Later** | Customer interested but timing doesn't work | Set a follow-up date, keep tracking |
+| **Soft Close** | Went quiet, may re-engage | Note last status, stop active pursuit |
+| **Hard Close** | Explicit decline or doesn't qualify | Remove from active pipeline |
+
+##### Step 3: Close the Conversation Gracefully
+
+**If Customer Explicitly Declined**
+
+Acknowledge their decision and leave the door open. A brief message in the channel or to the CSM is sufficient \- thank them for considering it and let them know they're welcome to revisit anytime.
+
+**If Customer Went Quiet**
+
+Send a final check-in through the account team. If still no response, it's fine to let it rest. No need for a formal "we're closing this" message \- that can feel pushy.
+
+**If They Don't Qualify**
+
+Redirect them appropriately:
+
+- Point them to [standard contribution resources](https://about.gitlab.com/community/contribute/) if they want to contribute independently
+- Let them know they're welcome to reach out again if circumstances change (tier upgrade, account growth, etc.)
+
+If an AE or other team member surfaced the lead, loop them in on the outcome.
+
+##### Step 4: Offer Alternatives Where Appropriate
+
+Not every close has to be final. Consider:
+
+| Situation | Alternative to Offer |
+| :---- | :---- |
+| Can't do full Co-Create engagement | Point to self-serve contribution path |
+| Timing doesn't work now | Agree on a timeframe to revisit |
+| Their issue didn't qualify | Suggest curated issues that might interest them |
+| Resource constraints | Smaller scope engagement or async contribution |
+
+**Don't force it** - if they're not interested in alternatives, that's fine.
+
+##### Step 5: Update Tracking
+
+Update your tracking issue to reflect the closure:
+
+- Note the reason for closing
+- Indicate whether it's a hard close or revisit-later
+- If revisit-later, note when to follow up
+- Close the issue (or move to appropriate status)
+
+If a customer Slack channel was created, coordinate with the account team on whether to archive it.
+
+##### Step 6: Debrief with Account Team
+
+Quick sync with the CSM/AE to:
+
+- Share any feedback the customer gave about why they declined
+- Discuss whether there are other teams at the customer who might be interested
+- Align on if/when to revisit
+
+This doesn't need to be a formal meeting \- a Slack thread is usually enough.
+
+##### Re-Engagement Triggers
+
+Closed opportunities can reopen. Watch for:
+
+| Signal | Action |
+| :---- | :---- |
+| Customer creates new GitLab issues | CSM mentions it, gauge interest |
+| Champion returns or new advocate emerges | Account team flags for outreach |
+| Customer tier changes (upgrade to Premium/Ultimate) | May now qualify |
+| GitLab adds feature they wanted | Reach out \- contribution opportunity may exist |
+| 6+ months pass on a "revisit later" | Check in with account team |
+
+##### What Not to Do
+
+- **Don't burn bridges** - even a "no" today could be a "yes" later
+- **Don't over-communicate the close** - a simple update is enough, no need for formal closure emails
+- **Don't take it personally** - many factors are outside your control
+- **Don't leave it in limbo** - if it's dead, close it so your pipeline reflects reality
+
 ### For Account Teams: Identifying Candidates
 
 #### Step 1: Assess Customer Fit
