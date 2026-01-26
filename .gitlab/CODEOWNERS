@@ -27,7 +27,7 @@
 /content/handbook/about/ @gitlab-com/content-sites
 
 # The higher level job-families directory needs to be outside of a section and near the top of this CODEOWNERS file as job-families require additional approvals beyond what's listed in other sections below
-/content/job-families/  @glucchesi @carlierussell @bmcdonald5 @JennyBurns @jessdurbin @ltepper  @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
+/content/job-families/ @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
 
 ##
 ## Add handbook sections below in alphabetical order, except Controlled Documents
@@ -428,7 +428,7 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/people-group/offboarding/faq.md @johnniejones @shensiek @Mowry @rallen3
 /content/handbook/people-group/learning-and-development/growth-and-development/processing-g-and-d.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/learning-and-development/growth-and-development/ @smahlebjian @jallen16 @lcairns @mqgillespie
-/content/handbook/people-group/quarterly-talent-review.md @mtavano4 @glucchesi @bmcdonald5 @d3miller @dweiskopf @aakpan
+/content/handbook/people-group/quarterly-talent-review.md @mtavano4 @glucchesi @d3miller @dweiskopf @aakpan
 /content/handbook/people-group/learning-and-development/self-paced-learning.md @smahlebjian @jallen16 @lcairns @mqgillespie
 /content/handbook/people-group/team-member-relations.md @mtavano4 @dgoodgame
 /content/handbook/people-group/givelab-volunteer-initiatives.md @smahlebjian @jallen16 @lcairns @mqgillespie
@@ -478,18 +478,18 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/product/groups/product-analysis/ @cbraza @manav-gl
 /content/handbook/product/groups/product-analysis/engineering/ @ddeng1 @lmai1 @cbraza
 /content/job-families/product/ @manav-gl @vkarnes @dparsonage @glucchesi @carlierussell
-/content/job-families/product/pricing.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-analyst.md @cbraza  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-design-management.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-designer.md @vkarnes  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-management-leadership.md @manav-gl  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/product-manager.md @manav-gl @fzimmer  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/technical-writer.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
-/content/job-families/product/technical-writing-manager.md @dianalogan  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
-/content/job-families/product/ux-fullstack-engineer.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf
-/content/job-families/product/ux-research-manager.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/ux-research-operations-specialist.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
-/content/job-families/product/ux-researcher.md  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/product/pricing.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/product-analyst.md @cbraza @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/product-design-management.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/product-designer.md @vkarnes @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/product-management-leadership.md @manav-gl @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/product-manager.md @manav-gl @fzimmer @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/technical-writer.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-families/product/technical-writing-manager.md @dianalogan @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-families/product/ux-fullstack-engineer.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @jonahsterling @dweiskopf @mtavano4
+/content/job-families/product/ux-research-manager.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/ux-research-operations-specialist.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
+/content/job-families/product/ux-researcher.md @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
 /content/handbook/product/product-processes/planning-with-gitlab.md @johnhope @izzychu @gweaver
 /content/handbook/product/product-processes/dogfooding-for-r-d.md @johnhope @izzychu @gweaver
 
@@ -596,8 +596,8 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 /content/handbook/security/threat-management/identity/ @gitlab-com/gl-security/identity
 /content/handbook/security/security-operations/red-team/ @cmoberly
 /content/handbook/security/security-operations/threat-intelligence/ @cmoberly
-/content/job-families/security/ @joshlemos @jlongo_gitlab @juliedavila  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf
-/content/job-families/chief-information-security-officer/chief-information-security-officer.md @joshlemos @robin @brianwald  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @dweiskopf
+/content/job-families/security/ @joshlemos @jlongo_gitlab @juliedavila @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @cibericua @dweiskopf @mtavano4
+/content/job-families/chief-information-security-officer/chief-information-security-officer.md @joshlemos @robin @brianwald @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @dweiskopf @mtavano4
 
 ## Approval required pages. See also "Controlled Documents" for more from this section.
 [Security Operations]
@@ -720,9 +720,9 @@ content/handbook/people-group/time-off-and-absence/ @amccrank @dparsonage @vanes
 
 ## Job Families that require an approval, near the end to override any optional listing
 [Job Families]
-/content/job-families/legal-and-corporate-affairs/ @robin  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @dweiskopf
-/content/job-families/people-group/ @rallen3  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
-/content/job-families/people-group/candidate-experience.md @rallen3  @glucchesi @carlierussell  @bmcdonald5 @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf
+/content/job-families/legal-and-corporate-affairs/ @robin @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/egroup @gitlab-com/content-sites @dweiskopf @mtavano4
+/content/job-families/people-group/ @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
+/content/job-families/people-group/candidate-experience.md @rallen3 @glucchesi @carlierussell @JennyBurns @jessdurbin @ltepper @gitlab-com/content-sites @gitlab-com/egroup @dweiskopf @mtavano4
 
 ## This section is for SOX related documents.
 [SOX-Documents]
