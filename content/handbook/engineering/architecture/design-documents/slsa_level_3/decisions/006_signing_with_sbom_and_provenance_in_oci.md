@@ -99,6 +99,8 @@ CI_REGISTRY_USER
 CI_REGISTRY_PASSWORD
 ```
 
+We can access build variables as demonstrated in our [current implementation](https://gitlab.com/gitlab-org/gitlab/-/blob/de39b0f3e6901619aca2fd39fe2f17d35c3a552b/app/services/ci/slsa/publish_provenance_service.rb#L40).
+
 As mentioned above, `cosign` uses `go-containerregistry` for integration with
 registries. How that package handles authentication is documented in the [README file](https://github.com/google/go-containerregistry/blob/main/pkg/authn/README.md).
 
@@ -107,59 +109,19 @@ registries. How that package handles authentication is documented in the [README
 > Windows -- or the location described by the DOCKER_CONFIG environment
 > variable, if set.
 
-We can observe the `authn` documentation above, and correlate with the grep
-output below, which shows the `*Keychain` invocations in `cosign`:
-
-```golang
-
-    opts := []remote.Option{
-            remote.WithContext(ctx),
-            remote.WithUserAgent(UserAgent()),
-    }
-
-    switch {
-    case o.Keychain != nil:
-            opts = append(opts, remote.WithAuthFromKeychain(o.Keychain))
-    case o.KubernetesKeychain:
-            kc := authn.NewMultiKeychain(
-                    authn.DefaultKeychain,
-                    google.Keychain,
-                    authn.NewKeychainFromHelper(ecr.NewECRHelper(ecr.WithLogger(io.Discard))),
-                    authn.NewKeychainFromHelper(credhelper.NewACRCredentialsHelper()),
-                    authn.NewKeychainFromHelper(alibabaacr.NewACRHelper().WithLoggerOut(io.Discard)),
-                    github.Keychain,
-            )
-            opts = append(opts, remote.WithAuthFromKeychain(kc))
-    case o.AuthConfig.Username != "" && o.AuthConfig.Password != "":
-            opts = append(opts, remote.WithAuth(&authn.Basic{Username: o.AuthConfig.Username, Password: o.AuthConfig.Password}))
-    case o.AuthConfig.RegistryToken != "":
-            opts = append(opts, remote.WithAuth(&authn.Bearer{Token: o.AuthConfig.RegistryToken}))
-    default:
-            opts = append(opts, remote.WithAuthFromKeychain(authn.DefaultKeychain))
-    }
-
-    tlsConfig, err := o.getTLSConfig()
-```
-
 In practice, this means we can authenticate in the backend job:
 
-* using the same techniques `docker login` uses, leveraging `cosign login`. This
-  is likely not a feasible approach because the credentials will be stored in a
-  global, physical location. This will lead to a race condition in the event two
-  attestations happen at the same time. Additionally, it is not appropriate to
-  store a customer's credentials in this way.
-* Using the `cosign` command's `--registry*` parameters: ` --registry-password, --registry-server-name, --registry-token, --registry-username`. This avoids
-  the pitfalls above but passing the password with a command-line parameter can
-  lead to disclosure. See [Sending passwords securely with command line without being exposed in ps/wmic](https://stackoverflow.com/questions/50960822/sending-passwords-securely-via-command-line-without-being-exposed-in-ps-wmic-wi)
+* Using the same techniques `docker login` uses, leveraging `cosign login`. By
+  default, this way of authenticating stores credentials in a global location
+  (specifically `~/.docker/config.json`). By overriding `DOCKER_CONFIG` as
+  indicated above, we can override this behavior.
+* Using the `cosign` command's `--registry*` parameters: ` --registry-password,
+  --registry-server-name, --registry-token, --registry-username`. Passing the
+  password with a command-line parameter can lead to disclosure. See [Sending passwords securely with command line without being exposed in ps/wmic](https://stackoverflow.com/questions/50960822/sending-passwords-securely-via-command-line-without-being-exposed-in-ps-wmic-wi)
 
-The second method is more likely to be feasible for implementation. It is likely
-that there will be concerns around the use of credentials in command line
-parameters, but this can be mitigated by finding alternative means of
-authentication such as a custom keychain or by creating a merge request on the
-`cosign` repository.
-
-A merge request is likely to be accepted as there are several locations that
-provide alternative mechanisms for providing passwords within `cosign` already.
+Of these two, overriding the `DOCKER_CONFIG` environment variable seems like the
+most viable, in combination with temporary directories. An example of this can
+be seen in the [container attestation proof of concept](https://gitlab.com/gitlab-org/gitlab/-/blob/0a81968df87d0f18e648b3c81db47ba8a7f68886/app/services/ci/slsa/publish_provenance_service.rb#L70).
 
 Additional documentation regarding authentication:
 
@@ -168,4 +130,15 @@ Additional documentation regarding authentication:
 * [Personal access tokens](https://docs.docker.com/security/access-tokens/#use-personal-access-tokens)
 * [Private registry authentication in Amazon ECR - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/registry_auth.html)
 
-We can access build variables as demonstrated in our [current implementation](https://gitlab.com/gitlab-org/gitlab/-/blob/de39b0f3e6901619aca2fd39fe2f17d35c3a552b/app/services/ci/slsa/publish_provenance_service.rb#L40).
+### Integration with `Ci::Slsa::Attestation` and `glab`
+
+### New worker versus modifying the existing worker
+
+### Testing
+
+#### Overall
+
+#### Performance
+
+#### Availability
+
