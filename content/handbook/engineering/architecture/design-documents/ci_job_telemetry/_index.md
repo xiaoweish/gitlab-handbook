@@ -175,11 +175,11 @@ sequenceDiagram
 
 **Why Workhorse as entry point**:
 
+- No firewall changes needed for self-managed runners (existing Workhorse connectivity)
 - Runner streams telemetry directly to Workhorse (same pattern as job logging - bypasses KAS)
 - KAS streams its own scheduling spans directly to Workhorse
 - Authentication (job token + runner token) handled at the Workhorse layer using existing validation logic
 - Workhorse forwards validated spans to the OTEL Ingester without Rails involvement
-- No firewall changes needed for self-managed runners (existing Workhorse connectivity)
 
 **Why Data Insights Platform**:
 
@@ -189,6 +189,70 @@ sequenceDiagram
   [ClickHouse exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
   from GitLab Observability work
 - Platform is production-ready, currently powering Usage Billing for DAP
+
+## Scope and Phases
+
+### MVC (Minimum Viable Change)
+
+The MVC focuses on establishing the core telemetry pipeline for GitLab.com:
+
+1. **Runner telemetry collection**: Instrument GitLab Runner to collect timing and metadata for built-in build stages
+   (`prepare_executor`, `pull_image`, `get_sources`, `restore_cache`, `step_script`, `after_script`, `archive_cache`, `upload_artifacts`)
+1. **gRPC streaming endpoint**: Implement the Workhorse endpoint for receiving OTLP spans from Runner
+1. **DIP pipeline**: Set up and configure a new Data Insights Platform instance to ingest, enrich,
+   and store spans in ClickHouse
+1. **ClickHouse schema**: Create `ci_finished_builds_telemetry` table with core columns
+1. **Internal dashboards**: Enable the DevExp team (Customer 0) to build Grafana dashboards for GitLab.com CI/CD performance
+
+**MVC explicitly excludes**:
+
+- Job Router telemetry (KAS spans)
+- Rails job lifecycle spans
+- Self-Managed and Dedicated deployment
+- In-product UI visualization
+- Automated alerting
+- Resource usage metrics (CPU, memory, disk I/O)
+- CI Functions DAG telemetry (nested function calls)
+
+### Post-MVC phases
+
+1. **Phase 2 - Job Router integration**: Add telemetry from KAS Job Router (scheduling spans: `job_pending`, `job_routing`, `job_admitted`, `job_assigned`, `job_running`)
+1. **Phase 3 - Rails integration**: Add job lifecycle spans from Rails (created→pending duration, wrap-up processing)
+1. **Phase 4 - Self-Managed and Dedicated**: Deploy DIP components for self-managed instances
+1. **Phase 5 - Alerting**: Implement aggregated metrics and baseline alerting
+1. **Phase 6 - CI Functions DAG**: Support nested spans for CI Functions calling other functions
+1. **Phase 7 - In-product visualization**: Build GitLab UI dashboards for pipeline performance insights
+
+## Cross-Team Dependencies (TODO)
+
+This initiative requires coordination across multiple teams. MVC work items can proceed in parallel once the design is approved:
+
+| Team/Domain | Responsibility | Blocking | Status |
+|-------------|----------------|----------|--------|
+| **Runner Core** (Verify) | [Instrument Runner to collect and stream telemetry spans](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3022842795) | Yes (MVC) | Design phase |
+| **Platform Insights** | [DIP instance setup and integration](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) (OTEL Ingester, ClickHouse Exporter) | Yes (MVC) | Needs timeline alignment |
+| **CI Platform** (Verify) | gRPC streaming endpoint implementation (Workhorse) | Yes (MVC) | Not started |
+| **CI Platform** (Verify) | Enricher configuration (transforming OTLP spans into the `ci_finished_builds_telemetry` schema)  | Yes (MVC) | Not started |
+| **Runner Core** (Verify) | Job Router telemetry integration | No (Phase 2) | Future |
+| **Pipeline Execution** (Verify) | Rails job lifecycle telemetry | No (Phase 3) | Future |
+| **Distribution** | [Self-Managed and Dedicated packaging and deployment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358) | No (Phase 4) | Future |
+| **Observability** | Potential integration with GitLab Observability (SigNoz) | No | Coordination only |
+
+**Notes**:
+
+- **Platform Insights scope** ([discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/17980#note_3024525358)):
+  The [OTEL Ingester](https://gitlab.com/gitlab-org/opstrace/opstrace/-/tree/main/go/cmd/tracing) and
+  [ClickHouse Exporter](https://gitlab.com/gitlab-org/opstrace/opstrace/-/blob/main/go/pkg/otel/exporter/gitlabobservabilityexporter/exporter_traces.go)
+  already exist from GitLab Observability work. DIP is production-ready (powering Usage Billing for DAP).
+  What's needed is a [company-wide DIP instance](https://gitlab.com/gitlab-com/gl-infra/readiness/-/merge_requests/248/diffs#77e394cdb92268108e369aaad1cd4146dbdaa9b3_0_26) to ingest telemetry from all environments (GitLab.com, Dedicated, Self-Managed), and
+  integrating these existing components for CI telemetry ingestion.
+- User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated traffic.
+
+**Key coordination points for MVC**:
+
+- Platform Insights team capacity and timeline for DIP setup and integration
+- Workhorse team guidance for CI Platform's gRPC endpoint implementation
+- Runner Core team coordination for telemetry instrumentation implementation
 
 ## Design and implementation details
 
@@ -1020,10 +1084,13 @@ The following questions (non-exhaustive) need team discussion before finalizing 
    KAS streaming spans directly to Workhorse → DIP.
 
 1. **Data Insights Platform deployment**: The design uses DIP for telemetry ingestion. Open considerations:
-   - [User authentication not yet available in DIP](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/98) -
-     needs exploration for this use case
    - Self-Managed and Dedicated deployment approach still being finalized
    - Will require setting up and/or productionizing a new DIP instance for this effort
+   - **Timeline commitment needed**: DIP is on the critical path for this feature. We need to align with the
+     Platform Insights team on timeline and capacity for supporting this use case.
+
+   Note: User authentication is handled by Workhorse before forwarding to DIP, so DIP receives pre-authenticated
+   traffic and does not need its own authentication layer for this use case.
 
 1. **Multiple span sources per job**: Multiple components may contribute spans for the same job (for example, Runner
    and Job Router). With the DIP approach, spans from multiple sources result in multiple ClickHouse rows,
@@ -1087,7 +1154,8 @@ The following questions (non-exhaustive) need team discussion before finalizing 
 
 ## Changelog (temporary, remove before merging)
 
-Major direction changes during review:
+<details>
+<summary>Major direction changes during review</summary>
 
 1. **OTLP over custom JSON**: Changed from custom JSON payload format to OpenTelemetry Protocol (OTLP) with JSON encoding for industry-standard span hierarchy and future observability integration.
 
@@ -1150,3 +1218,13 @@ Major direction changes during review:
    - Updated sequence diagram to show streaming flow from both sources
    - Removed "real-time streaming" from non-goals (now a core feature)
    - Updated rate limiting for streaming (per-span limits vs. per-request)
+
+1. **Cross-team dependencies and scope**:
+   - Added "Scope and Phases" section with MVC scope and post-MVC phases
+   - Added "Cross-Team Dependencies" table listing teams, responsibilities, blocking status
+   - Clarified Platform Insights scope: company-wide DIP instance, existing OTEL Ingester and ClickHouse Exporter components
+   - Clarified Workhorse auth: user authentication handled by Workhorse before forwarding to DIP
+   - Added Workhorse implementation scope section
+   - Simplified Self-Managed and Dedicated section (to be expanded by Platform Insights team)
+
+</details>
