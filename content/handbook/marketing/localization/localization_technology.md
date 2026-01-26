@@ -55,7 +55,8 @@ See more details and visuals in the [Localization management technology stack at
 ### AI-powered translation
 
 - **[Tech Docs AI-powered translation](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation)** - Google Cloud Vertex AI with Gemini LLM processing GitLab product documentation, using advanced NLP, chained prompt systems, multiple glossaries and style guide injection, and file transformations and validations
-- **Emerging AI tools** - standalone AI projects in Claude in the early stages of prototype and trial for translation production, to be transformed into services orchestrated by Argo
+- [GitLab Duo Agent Translation Platform](https://gitlab.com/gitlab-com/localization/gitlab-duo-agent-translation-platform) project with configurations and specifications for the custom [GitLab Translation Agent](https://gitlab.com/explore/ai-catalog/agents/532/)
+- **Emerging AI tools** - standalone projects in Claude in the early stages of prototype
 
 ### Content management system integrations
 
@@ -64,13 +65,13 @@ See more details and visuals in the [Localization management technology stack at
 
 ### Supporting tools and services
 
-- **[GitLab String Search](https://gitlab.com/gitlab-com/localization/gitlab-string-search)** - context-enhanced localization solution for product UI ([implementation epic](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/342))
-- **[Crowdin Automation](https://gitlab.com/gitlab-com/localization/crowdin-automation)** - automated workflow management for product UI translations
-- **[Kalcium Quickterm](https://gitlab.com/groups/gitlab-com/localization/-/epics/51)** - terminology management system.
+- **[GitLab String Search](https://gitlab.com/gitlab-com/localization/gitlab-string-search)** - web interface for searching GitLab's translatable source code strings. The website is used by wider community translators on Crowdin. For details, see this [implementation epic](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/342)
+- **[Crowdin Automation](https://gitlab.com/gitlab-com/localization/crowdin-automation)** - automation scripts for adding context to strings on Crowdin, tracking translator contributions, analyzing comments in Crowdin
+- **[Kalcium Quickterm](https://gitlab.com/groups/gitlab-com/localization/-/epics/51)** - terminology management system
 
 ## Central content repository
 
-All localization workflows converge through GitLab as the single source of truth for content and translations. This GitLab-centric approach ensures:
+All localization workflows converge through GitLab as the single source of truth for content management and translations. This GitLab-centric approach ensures:
 
 - **Version control** for all source and translated content
 - **Unified delivery mechanism** through Translation MRs
