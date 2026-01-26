@@ -106,11 +106,11 @@ GitLab has transitioned from using scoped workflow labels (`workflow::*`) to usi
 |----------------------|----------------|
 | `workflow::validation backlog` | `Validation backlog` |
 | `workflow::problem validation` | `Problem validation` |
-| `workflow::ready for design` | _Removed_ |
+| `workflow::ready for design` | *Removed* |
 | `workflow::design` | `Design` |
 | `workflow::solution validation` | `Solution validation` |
 | `workflow::planning breakdown` | `Planning breakdown` |
-| `workflow::scheduling` | _Removed_ |
+| `workflow::scheduling` | *Removed* |
 | `workflow::refinement` | `Refinement` |
 | `workflow::ready for development` | `Ready for development` |
 | `workflow::in dev` | `In dev` |
@@ -119,8 +119,8 @@ GitLab has transitioned from using scoped workflow labels (`workflow::*`) to usi
 | `workflow::verification` | `Verification` |
 | `workflow::awaiting security release` | `Awaiting security release` |
 | `workflow::complete` | `Complete` |
-| _None_ | `Duplicate` |
-| _None_ | `Won't do` |
+| *None* | `Duplicate` |
+| *None* | `Won't do` |
 
 Statuses provide a cleaner, more integrated way to track issue progress through the value stream.
 
