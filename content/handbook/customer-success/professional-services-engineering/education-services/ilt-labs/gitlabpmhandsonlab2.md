@@ -29,7 +29,7 @@ To help you organize your work, GitLab provides epics, iterations, and milestone
 
 > Epics provide a way to organize and manage a set of issues and sub-epics that share a strategic theme. In addition to logical grouping, epics enable project managers to perform higher level planning and build a roadmap with visual status tracking. You can read more about epics in the [documentation](https://docs.gitlab.com/ee/user/group/epics/).
 
-1. *In the lab environment browser tab,* at the top of the page, Click on **My Test Group - XXXXX**, where the X's are replaced by your username.
+1. *In the lab environment browser tab,* at the top of the page, Click on **Grouop XXXXX**, where the X's are replaced by random letters and numbers.
 
 1. On the groups page, click on the **Awesome Inc** subgroup. Inside the subgroup, click **Software**.
 
