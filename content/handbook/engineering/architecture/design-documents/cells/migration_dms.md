@@ -63,12 +63,9 @@ For this migration to succeed, we need to meet several key requirements:
 
 **Source Isolation**: The migration must read from a Patroni archived replica, never from the production Patroni database. The DBRE team has advised against using the production primary due to performance and saturation concerns. Since we are performing a full load migration (not CDC), we do not require replication slots since logical replication slots cannot be created on replicas as they require a primary database. The archived replica approach ensures we don't impact live traffic while providing a consistent data snapshot.
 
-**Concurrent Organization Transfer**: We need to determine how many organizations can be transferred concurrently per DMS task. Based on our [analysis](https://gitlab.slack.com/archives/C06TF40SAG4/p1769172175936049), we recommend:
+**Concurrent Organization Transfer**: We need to determine how many organizations can be transferred concurrently per DMS task. Considering our [analysis](https://gitlab.slack.com/archives/C06TF40SAG4/p1769172175936049), we are still figuring out our strategy as we basically need to put upper limits on the number of orgs we migrate in a single DMS job and a limit on the number of projects per org.
 
-- Max organizations per DMS task: 100-500 (depending on average projects per org)
-- Max total projects per task: 5,000-10,000
-
-Optimization strategies include:
+Optimization strategies further include:
 
 - Pre-migration staging with filter tables containing org/project IDs for batch selection
 - Partitioned migrations using multiple smaller DMS tasks instead of one large filtered task
