@@ -11,10 +11,6 @@ Beyond simply testing existing features, Security, Engineering, and Product acti
 
 While GitLab has always emphasized dogfooding and cross-functional collaboration, we're increasing our focus and formalizing these efforts in FY26.
 
-## Out of Scope
-
-The Security interlock Initiative will not cover Q&A testing as part of our workstreams, it's outside of Product Security's department responsibilities.
-
 ## Security Interlock Workstreams
 
 In FY26, we are executing on our Security Interlock vision by launching three distinct, parallel workstreams.
@@ -36,3 +32,7 @@ The Security Interlock Initiative will have 3 designated leaders:
 - An Engineering DRI from the [Sec Section](/handbook/engineering/development/sec/).
 
 While all Security Teams will continue to pilot applicable features and provide feedback, this leadership structure will create clear channels for communication and accountability. The goal is to streamline our collaborative efforts, ensure that consolidated, actionable feedback reaches product teams efficiently, and facilitating coordinated development of security features that address real-world needs. By centralizing these interactions, we can better validate requirements, dogfood existing functionality, and contribute security capabilities through a cohesive, cross-functional partnership.
+
+## Out of Scope
+
+The Security interlock Initiative is focused on validating feature's usability/usefulness for the Product Security Department. This initiative is not a replacement for functional Q&A testing and we highly recommend to cover it as part of the normal software development process.
