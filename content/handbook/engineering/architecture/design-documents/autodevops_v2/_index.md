@@ -253,6 +253,25 @@ The current AutoDevOps implementation (see [AutoDevOps documentation](https://do
 - Require AGENTS.md as mandatory: Blocks adoption for existing projects without documentation
 - Use only file structure heuristics: Misses important project-specific context and best practices
 
+### ADR 6: Initial `.gitlab-ci.yml` generation as a Flow
+
+**Context:** AutoDevOps v2 needs to generate initial `.gitlab-ci.yml` configurations for new projects. While the foundational agent provides the core intelligence for project analysis and configuration generation, the process of creating the initial configuration is a highly specific task that requires specific prompt while allowing users to steer the requirements.
+
+**Decision:** Implement the initial `.gitlab-ci.yml` configuration generation as a Flow built on top of the CI/CD foundational agent, rather than as a fully autonomous agent capability.
+
+**Rationale:**
+
+- **Specific task focus:** Configuration generation is a well-defined, scoped task that benefits from a structured Flow rather than open-ended agent autonomy
+- **User agency and control:** Flows maintain clear user control over the generation process, building trust and enabling users to understand and validate each step
+- **Iterative refinement:** Users can review intermediate results, request adjustments, and guide the agent toward the desired outcome, improving configuration quality and user satisfaction
+- **Better UX:** Flows provide a guided experience with clear prompts and feedback loops, making the process more intuitive for users unfamiliar with CI/CD
+
+**Trade-offs:**
+
+- Requires more user interaction compared to fully autonomous generation
+- Flow design must balance guidance with flexibility to accommodate diverse project types
+- Requires clear communication of what information the Flow needs from users
+
 ## Threat Model
 
 ### Security Considerations
