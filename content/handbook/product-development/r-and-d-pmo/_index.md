@@ -67,11 +67,11 @@ Programs managed by the R&D PMO typically follow a structured journey from initi
 
 **Program Lifecycle Stages:**
 
-1. **[Requesting TPM Support](#requesting-tpm-support)** - Submit a request for program management coverage using our standard template. The PMO evaluates the request and assigns an appropriate TPM based on availability and expertise.
+1. **[Requesting TPM Support](#requesting-tpm-support)** - Submit a request for program management coverage using our standard template. The PMO leadership team evaluates the request against company priorities and assigns an appropriate TPM based on availability and expertise, schedules the request for future work, or closes the request.
 
-2. **Program Planning & Setup** - The assigned TPM works with stakeholders to define program scope, goals, timeline, dependencies, and success metrics. This phase establishes the foundation for successful execution. A [program landing page](https://internal.gitlab.com/handbook/engineering/r-and-d-pmo/) is created in the internal handbook to serve as the central hub for program information, decisions, and communications.
+2. **Program Planning & Setup** - The assigned TPM works with stakeholders to define program scope, goals, timeline, dependencies, and success metrics. This phase establishes the foundation for successful execution. A [program landing page](https://internal.gitlab.com/handbook/engineering/r-and-d-pmo/) is created in the internal handbook to serve as the central hub for program information, governance and important links.
 
-3. **Program Execution** - The TPM facilitates cross-functional collaboration, manages risks and dependencies, maintains stakeholder communication, and tracks progress against the plan. Regular status updates and course corrections occur as needed. The program landing page is continuously updated to reflect the latest program status and decisions.
+3. **Program Execution** - The TPM facilitates cross-functional collaboration, manages risks and dependencies, maintains stakeholder communication, and tracks progress against the plan. Regular status updates and course corrections occur as needed. The program landing page, or linked resources, are continuously updated to reflect the latest program status and decisions.
 
 4. **Program Closure** - As the program nears completion, the TPM ensures all deliverables are met, documents lessons learned, and prepares for the transition to business-as-usual operations.
 
