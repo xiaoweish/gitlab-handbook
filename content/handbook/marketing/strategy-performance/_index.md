@@ -8,7 +8,6 @@ description: >-
 
 ### Leadership
 
-- [Christine Lee, VP, Marketing Operations & Analytics](/handbook/marketing/readmes/christine-lee/)
 - [Viola Hempel, Director, Marketing Analytics](https://gitlab.com/vhempel)
 
 ### Team Members
