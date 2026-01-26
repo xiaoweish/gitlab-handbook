@@ -5,7 +5,7 @@ description: ""
 
 ## Glean End User Guide
 
-Glean is GitLab's AI-powered enterprise search platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
+Glean is GitLab's AI Knowledge Platform, used to find people, documents, issues, tickets, and conversations across our internal tools in one place.
 
 This page is for all GitLab team members as a quick reference for why Glean exists, what it does, how to use it, and how to get help or request changes.
 
@@ -166,7 +166,7 @@ Found a great way to use Glean? Help other team member by sharing your use case!
 
 **How to share:**
 
-1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), insert the command `/glean` in the text box
+1. In [**#glean-community**](https://gitlab.enterprise.slack.com/archives/C0A897TSKNG), type `/share` in the message box
 2. Select "Glean - Share Glean Use Case"
 3. Fill out the quick form (2-3 minutes)
 4. Submit!
