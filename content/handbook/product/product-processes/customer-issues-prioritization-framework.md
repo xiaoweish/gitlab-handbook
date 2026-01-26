@@ -2,158 +2,169 @@
 title: "Customer Issues Prioritization Framework"
 ---
 
-## Context
+# Customer Issues Prioritization Framework
 
-The Customer Prioritization Framework was developed by the [Issue Prioritization Framework Working Group](/handbook/company/working-groups/issue-prioritization-framework/) as a way to improve the efficiency of the feedback loops among Sales, Solutions Architecture, Customer Success, and Product. It provides a comprehensive system to categorize and measure customer, and prospective customer, demand for capabilities within GitLab. This page covers how the first iteration of the model works and how to interact with and interpret, the [not public, internal-only](/handbook/communication/confidentiality-levels/#not-public) dashboards that it powers.
+## Why This Framework Exists
 
-The outcomes the framework is aimed at providing:
+Product teams at GitLab receive customer feedback through multiple channels—support tickets, sales conversations, CSM interactions, and direct customer issues. Without a consistent prioritization system, critical customer needs can get lost in the noise, and teams struggle to align on what matters most for customer success.
 
-1. **Collaboration & Transparency:** Provide quantitative data at scale that enables various GitLab departments and teams to evaluate and discuss customer and prospect needs in an "apples to apples" manner.
-1. **Efficiency:** Increase the efficiency of GitLab team members by leveraging a single model to replace many manual, tedious, and time-consuming processes such as maintaining the Top ARR Spreadsheet, Customer Success Managers tracking customer requests in issue descriptions within collaboration projects or external spreadsheets, and product managers scouring dozens issues and many external sources to gather information about customer priorities.
-1. **Results:** Establish a fair "influence economy" across all customers and prospects to help keep the focus on delivering results that are inclusive of all customers. Provide GitLab leadership with simple mechanisms to change the global prioritization of customer issues across R&D depending on the desired growth and retention outcomes.
+This framework provides a shared language for GitLab team members to communicate customer impact to product teams, ensuring that issues blocking sales, risking renewals, or representing committed deliverables receive appropriate attention.
 
-## Quickstart
+## Quick Start
 
-#### Add SFDC Account / Opportunity or ZenDesk Ticket
+To prioritize a customer issue, add an **internal note** comment to the issue with the appropriate label and context. 
 
-You can copy/paste this to make sure you don't miss anything or [create a comment template](https://docs.gitlab.com/user/profile/comment_templates/#create-comment-templates) for reusability:
+Here are the labels available:
 
+- **Ultimate:** `~Ultimate::Blocker` or `~Ultimate::Retention` or `~Ultimate::Fast Follow`
+- **Premium:** `~Premium::Blocker` or `~Premium::Retention` or `~Premium::Fast Follow`
+- **DAP:** `~DAP::Blocker` or `~DAP::Retention` or `~DAP::Fast Follow`
+- **Ultimate:** `~Ultimate::Blocker` or `~DAP::Retention` or `~DAP::Fast Follow`
+
+Here are examples:
+
+**Blocker Example:**
 ```
-The following ~customer is interested in this capability
+~DAP::Blocker
 
-- Link to request: 
-- Why interested: 
-- Problem they are trying to solve: 
-- Current solution for this problem: 
-- Impact to the customer of not having this: 
-- PM to mention: 
+Cannot close opportunity (SFDC: https://gitlab.my.salesforce.com/0061234567890) without SAML group sync capability. Customer requires automatic provisioning based on IdP groups for their deployment. No workaround available that meets their security requirements.
+
+Customer Tier: Strategic
+Expected Close: Q2-2025
 ```
 
-#### View Issues Impacting a Customer
+**Retention Example:**
+```
+~Ultimate::Retention
 
-To view a list of requested issues by customer, stage, CSM, or category, visit the [Customer Requested Issues (Product) dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views) and apply the relevant filters.
+Customer (SFDC: https://gitlab.my.salesforce.com/0061234567891) has flagged this as a renewal blocker renewing in July 2025. Performance degradation with large monorepos is preventing adoption across their engineering org. They are actively evaluating alternatives.
 
+Customer has provided specific metrics showing 15+ minute wait times for pipeline starts.
+```
 
-## Use cases this framework was designed to support
+**Fast Follow Example:**
+```
+~Premium::Fast Follow
 
-#### Product
+Committed to customer (SFDC: https://gitlab.my.salesforce.com/0061234567892) during renewal conversation that we would deliver enhanced audit log filtering by end of Q3-2025. Customer accepted renewal based on this commitment.
 
-> "What problems should I prioritize solving that would have the greatest impact on ARR retention and growth?"
+This capability allows them to meet compliance requirements without manual log exports. Current workaround is acceptable but creates operational overhead.
+```
 
-#### Sales
+## How It Works
 
-> "How much existing account ARR is at stake vs. potential new opportunity net ARR?"
+### Prioritization Labels
 
-#### Customer success
+Customer-facing teams (Sales, Customer Success, Support, Solutions Architecture) add product-specific scoped labels **in their internal note comments** on issues that directly impact customers:
 
-> "How can I easily see and track a list of issues requested by my customers without having to manually compile and maintain a list that requires constantly check-in on when solutions are expected to be shipped."
+- **`ProductName::Blocker`** - Cannot sell customer the SKU without this capability
+- **`ProductName::Retention`** - Cannot keep customer on this SKU that they've already purchased without this capability
+- **`ProductName::Fast Follow`** - Yes we can sell or keep this customer, but they are expecting committed delivery on this capability
 
+### Adding Labels to Comments
 
-## Framework Inputs and Outputs
+**Who can add labels:**
+- Solutions Architects
+- Customer Success Managers
+- Support Engineers
+- Account Executives (Strategic and Enterprise segments)
+- Product team members
 
-The customer prioritization framework is loosely based on concepts rooted in [cost of delay](https://en.wikipedia.org/wiki/Cost_of_delay) and [CD3](https://blackswanfarming.com/cost-of-delay-divided-by-duration/). **Important:** While ARR is a key input to determining value, the scores are derivitive measurements and should not be conflated with the notion that if a given issue or epic is delivered, GitLab's ARR will increase by the derivative score amount or the customer is guaranteed to continue buying GitLab.
+**When to add labels:**
+- During technical evaluations when gaps are identified
+- When customers report issues affecting their workflows
+- During renewal conversations where specific capabilities are blocking expansion
+- When commitments are made regarding future delivery
 
-There are many inputs to the framework with the underlying goal of segmenting and measuring the value of an open issue on the basis of how it will contribute to the retention of current ARR and/or growth of net new ARR, and to do so within the context of every other issue in order to get a better understanding of what customer requested issues we could prioritize within R&D to significantly impact retaining existing customers or growing net ARR via landing or expanding.
+**How to add labels:**
+1. Create an **internal note** comment (not a public comment)
+2. Include the appropriate scoped label in your comment
+3. Link to the customer record in Salesforce (or other external system)
+4. Describe the business impact without including customer names or revenue figures
 
-The model is re-calculated on a daily basis to incorporate the dynamic nature of the inputs. Changes made to issues/epics on any given day will be reflected in the dashboards the following day.
+**Required context in your comment:**
+- The prioritization label (e.g., `DAP::Blocker`)
+- Link to customer account (Salesforce opportunity or account)
+- Description of business impact
+- Affected customer segment/tier when relevant
 
-The framework is powered by a model that consists of several key components:
+**Critical privacy requirements:**
+- **Always use internal notes** - Never post customer details in public comments
+- **Never include customer names** in the issue comment
+- **Never include Net ARR, contract values, or revenue figures** in the issue comment
+- **All sensitive information must remain in the linked external system** (Salesforce, etc.)
+- Reference customers generically (e.g., "Customer", "Strategic customer", "Enterprise prospect")
 
-### Customer links
+### What Each Label Means
 
-To link an account, opportunity, or support ticket to an issue or epic, [use the feedback template and Salesforce/Zendesk link](/handbook/product/product-management/#feedback-template) to add a comment to the issue or epic in `gitlab-org` or any project or sub-group within this top-level namespace (ex: `/gitlab-org/gitlab`). For best results, only include one Salesforce or Zendesk link per comment. If you want to "unlink" an account from an issue or epic, simply remove the Salesforce or Zendesk link from the respective comment(s) on the issue or epic.
+#### Blocker
+Cannot sell customer the SKU without this capability.
 
-Supported link types:
+**Key question:** Is this capability a hard requirement to close the deal?
 
-- **Zendesk Ticket:** Use the link of a Zendesk ticket to connect a customer support request to an issue or epic. This will map the issue or epic to the customer's `CARR (total)` field value in Salesforce.
-- **Salesforce Opportunity (Growth):** Use the link of a Salesforce opportunity when the opportunity represents net new ARR. Typically this would map to the following order types in Salesforce: `1. New - First Order`, `2. New - Connected`, and `3. Growth`. This will map the issue or epic to the Net ARR in the linked opportunity.
-- **Salesforce Account (Retention):** Use the link of a Salesforce account for all other use cases that don't directly correlate to net new ARR. This will map the issue or epic to the customer's `CARR (total)`
+**Examples:**
+- Customer requires specific compliance certification not available
+- Integration with required enterprise system doesn't exist
+- Security control is mandatory for customer's deployment model
+- Missing API capability prevents customer's critical automation workflow
 
+#### Retention
+Cannot keep customer on this SKU that they've already purchased without this capability.
 
-#### Edge cases worth highlighting
+**Key question:** Will the customer churn or downgrade without this capability?
 
-1. ~~If there is no `~customer priority::` label present, a default value of `1` is assigned.~~
-1. ~~There can only be one `~customer priority::` label per description or comment. If there are multiple Salesforce or Zendesk links referenced in the same comment or description, we will attribute the first `~customer priority::` label to all of the links found in the comment or description.~~
-1. If multiple comments or references on an issue link to the same account or opportunity, the most recently updated comment is used.
-1. If an issue is marked as a duplicate of another issue, the GitLab team member will need to add the comment with the link and `~customer priority::` label to the respective open issue.
-1. ~~For completeness sake, `/gitlab-org/...` issues that are referenced in a customer's collaboration project creates an automated link between the account and the issue/epic, but the recommended path to take full advantage of the model is to add a comment directly to the `/gitlab-org/...` issue as `~customer priority::` can't be defined from a collaboration project.~~
+**Examples:**
+- Customer explicitly raised issue as renewal blocker
+- Competitive gap driving active evaluation of alternatives
+- Missing functionality preventing adoption across purchased seats
+- Performance or reliability issue causing business disruption
 
-### Theme labels
+#### Fast Follow
+Yes we can sell or keep this customer, but they are expecting committed delivery on this capability.
 
-You can add any number of `~theme:...` labels to issues or epics to enable aggregating priority score grouped by theme labels within the dashboard. Using theme labels is a helpful for tool for segmenting different groups of related customer requested issues. **Note:** Aggregate values are not de-duplicated among all theme labels. For example, if the priority score of Issue A is 100 and it has two theme labels, the value aggregated for each theme label will be 100.
+**Key question:** Did we make a commitment to deliver this capability to close or retain the customer?
 
-## Dashboards
+**Examples:**
+- Feature commitment made during sales process with expected timeline
+- Roadmap item discussed in renewal conversation with delivery expectations
+- Enhancement requested by customer with agreement on future delivery
+- Capability gap where workaround exists but customer expects proper solution
 
-### Product user requested issue prioritization
+## Product Team Responsibilities
 
-[View dashboard in Tableau](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views)
+Product teams use these labels as input to their planning processes, not as strict ordering mechanisms. Labels signal customer urgency and business impact, which teams balance against technical dependencies, strategic priorities, and overall product direction.
 
-Column definitions:
+### Triage Expectations
 
-- `Notable ID`: The ID of the issue or epic.
-- `Notable Type`: If the link is on an issue or epic.
-- `Notable Title`: The title of the issue or epic.
-- `Group`: The relevant [product group](/handbook/product/categories/#hierarchy) that is the DRI for the issue or epic.
-- `Stage`: The relevant [stage](/handbook/product/categories/#hierarchy) to which the issue or epic belongs.
-- `Category`: The relevant [category](/handbook/product/categories/#hierarchy) to which the issue or epic belongs.
-- `Notable Weight`: The weight of the issue or the aggregate weight of all issues within an epic.
-- `Milestone`: The milestone to which the issue is currently assigned or the furthest out milestone to which an issue within an epic is assigned.
-- `Upvote Count`: The number of 👍 an issue or epic currently has.
-- `Unique Accounts`: The number of unique SFDC accounts linked to the issue or epic.
-- `Customer Reach`: The number of total licenses across all SFDC accounts linked to an issue.
-- `Retention Score`: [See "Retention score"](#retention-score)
-- `Growth Score`: [See "Growth score"](#growth-score)
-- `Combined Score`: [See "Combined score"](#combined-score)
-- `Priority Score`: [See "Priority score"](#priority-score)
-- `Weighted Priority Score`: [See "Weighted priority score"](#weighted-priority-score)
+A triage bot monitors issues with customer prioritization labels in comments. If an issue with a prioritization label remains without a milestone or planning label after 5 business days, relevant team members receive a reminder to ensure the issue receives proper consideration during planning.
 
-Filters:
+This automation ensures customer-flagged issues receive timely review without mandating specific outcomes—product teams retain full autonomy in final prioritization decisions.
 
-- Notable ID
-- Customer Heath Score
-- Product Group
-- Product Section
-- Product Stage
-- Salesforce Account Name
-- Customer Success Manager
-- Strategic Account Executive / Account Owner
-- Sales Segment
-- Aggregation
-- Date Range
+## Guidelines and Best Practices
 
-### CSM user requested issue prioritization
+**Always use internal notes.** Customer prioritization comments must be internal notes to protect customer privacy and sensitive business information.
 
-[View dashboard in Tableau](https://10az.online.tableau.com/#/site/gitlab/workbooks/2015827/views)
+**Protect customer information.** Never include customer names, revenue figures, or contract values in issue comments. All sensitive details should remain in linked external systems like Salesforce.
 
-Column definitions:
+**Blocker means deal-blocking.** Reserve this label for situations where the sale genuinely cannot proceed without the capability. If a workaround exists that allows the customer to purchase, it's not a blocker.
 
-- `Link Last Updated Date:` The date the comment or descrption containing the link on the issue or epic was last updated.
-- `Milestone:` The milestone the issue or epic is scheduled to be completed.
-- `Deliverable:` Whether or not the relevant engineering team has committed to delivering the issue or epic within the scheduled milestone.
-- `CRM Account Name:` The customer or prospect name from their respective SFDC account.
-- `Issue Epic Title:` The title of the issue or epic.
-- `User Request Link:` Which type of link is referenced on the issue. Account and ZenDesk ticket are retention while an opportunity is growth.
+**Retention means churn risk.** Use this label when a customer has explicitly indicated they cannot continue with the SKU, not just when they've requested a feature during a renewal conversation.
 
-Filters:
+**Fast Follow means we made a commitment.** Only use this label when GitLab team members have set delivery expectations with the customer. General feature requests without commitments should not receive this label.
 
-- Customer Success Manager
-- Salesforce Account Name
-- Strategic Account Executive / Account Owner
-- Sales Segment
-- Notable Type
-- Notable ID
-- Customer Health Score
-- Product Stage
-- Product Section
-- Product Group
-- Customer/Account
+**Document business context clearly in your internal note.** Product teams need to understand customer impact to make informed decisions. Include account links, customer tier/segment, and specific details about commitments made—but keep names and revenue in external systems.
 
-## Roadmap
+**One label per comment.** If an issue affects multiple products, choose the primary product area and add separate comments for each product if necessary. If customer impact is uncertain, discuss with product team before adding a label.
 
-1. [v1.1 Improvements](https://gitlab.com/gitlab-com/Product/-/issues/4170)
-1. [Provide snapshots of the data](https://gitlab.com/gitlab-com/Product/-/issues/3361) to better understand historical trends.
-1. [Explore how incorporate non-customer issues and epics](https://gitlab.com/gitlab-com/Product/-/issues/1639) such as longer horizon market opportunities and other types of work items (bugs, infradev, security, and so on) that product managers routinely need to schedule.
-1. Determine the best method for [pushing prioritization data back into GitLab](https://gitlab.com/gitlab-com/Product/-/issues/1637).
+**Update as context changes.** If a workaround is identified, a deal closes without the capability, or customer priorities shift, add a new internal note comment with updated context or clarification.
+
+## Feedback and Evolution
+
+This framework will evolve based on team usage and product feedback. Submit questions or suggestions through:
+- `#unified-gtm-product-feedback` Slack channel
+- Create an issue in the [handbook project](https://gitlab.com/gitlab-com/content-sites/handbook) and assign `@poffey21`
+
+*See also: [Product Development Flow](https://handbook.gitlab.com/handbook/product-development-flow/), [Working with Product](https://handbook.gitlab.com/handbook/product/product-processes/#working-with-product)*
 
 ## Resources
 
