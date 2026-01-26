@@ -226,7 +226,7 @@ GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-fo
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
-### Leave of Absence Support with Tilt - :us: & :flag-ca: only
+### Leave of Absence Support with Tilt - :us: & :ca: only
 
 GitLab recognizes that navigating a leave of absence–whether expected or unexpected–can often be confusing and complex. We’re committed to support our team members during life’s most challenging or cherished moments, which is why we have partnered with Tilt to provide comprehensive leave management support for team members in the **US and Canada**.
 
