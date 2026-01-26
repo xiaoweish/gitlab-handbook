@@ -229,6 +229,6 @@ The PMDB uses a flexible schema to store advisories as-is without transformation
 - Organized by PURL type for efficient querying
 - Supports both full and incremental exports
 
-## Self-Managed Air-grapped Instance Support
+## Self-Managed Air-gapped Instance Support
 
 **Approach:** Users can manually copy advisory database repositories and configure GitLab to ingest from local paths.
