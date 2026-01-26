@@ -194,7 +194,8 @@ Currently, widgets are nested in an array using inline fragments requiring front
 
 **Related issue:**
 
-1. TODO: Link to specific issue for flattening widgets
+1. [Spike: Flatten Work Items object structure](https://gitlab.com/gitlab-org/gitlab/-/issues/493472)
+2. [MR: Expose work item widgets as separate fields](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/214524)
 
 ### REST API strategy
 
