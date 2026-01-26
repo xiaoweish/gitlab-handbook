@@ -1,9 +1,9 @@
 ---
-title: "TMRG - Team Member Resource and Advocacy Group Guide"
+title: "TMRG/TMAG - Team Member Resource and Team Member Advocacy Group Guide"
 description: "An overview of what is needed to start and sustain a Team Member Resource Group or a Team Member Advocacy Group"
 ---
 
-On this page you will be provided an overview of what is needed to start and sustain a GitLab TMRG (Team Member **Resource** Group) or a Team Member **Advocacy** Group.
+On this page you will be provided an overview of what is needed to start and sustain a GitLab TMRG (Team Member **Resource** Group) or a Team Member **Advocacy** Group. We will refer to the TMRG/TMAG as the abbreviated version TMxG to indicate we are referring to both.
 
 We have two types of groups.  Some are community based groups that support both their communities and their allies, and cause-based groups that bring our team members together around topics like mental health that matter to everyone.  They are voluntary, team member-led groups focused on fostering diversity, inclusion and belonging within GitLab. They help build stronger internal and external connections; offer social, educational, and outreach activities; create development opportunities for future leaders; and increase engagement among team members. Each is supported by Executive Sponsors who provide visibility support and amplify the communities voice across GitLab.
 
@@ -19,7 +19,7 @@ Team Member **Advocacy Group** are caused based groups that bring team members t
 - They provide awareness, education, and advocacy that benefits the whole company.
 - The goal is to strengthen inclusion and belonging across all communities
 
-### What is not an TMRG at GitLab
+### What is not an TMxG at GitLab
 
 There are many types of groups and not all of them meet the criteria of being a GitLab supported TMRG. Here are some examples of those that would not be considered TMRGs here at GitLab:
 
@@ -30,7 +30,7 @@ There are many types of groups and not all of them meet the criteria of being a 
 
 **NOTE:** "GitLab supported TMRG or TMAG" means the group is formally recognized by the company as a GitLab TMRG or TMAG.
 
-## How to Join Current TMRGs and TMAGs Slack Channels
+## How to Join Current TMxGs Slack Channels
 
 The following groups have completed the process to be an TMRG or TMAG and received formal support as part of the [DIB framework](/handbook/company/culture/inclusion/#tmrgs---team-member-resource-groups). Click the signup link (GitLab team members only) to join:
 
@@ -72,17 +72,17 @@ An Executive Sponsor can be any leader at GitLab who is an E-Group, Functional L
 
 **Accountabilities and Commitments:**
 
-- Champion TMRG/TMAG initiatives/success/challenges within E-Group/Functional leaders
+- Champion TMxG initiatives/success/challenges within E-Group/Functional leaders
 - Provide strategic guidance on annual planning and priority setting
-- Remove organizational barriers that impede TMRG/TMAG impact
+- Remove organizational barriers that impede TMxG impact
 - Provide strategic guidance on career development to the community & allys
-- Provide visibility opportunities for TMRG/TMAG initiatives & Leads
+- Provide visibility opportunities for TMxG initiatives & Leads
 
 **Engagement and Visibility**
 
 Co-create and Action an Engagement Plan with the TMRG/TMAG
 Participate in quarterly sync meetings with TMRG/TMAG leadership
-Share TMRG/TMAG initiatives/successes/challenges in executive communications
+Share TMxG initiatives/successes/challenges in executive communications
 Provide visibility to lead with E-Group/Functional leaders
 
 **Be Authentic and Open
@@ -90,13 +90,13 @@ Provide visibility to lead with E-Group/Functional leaders
 - Genuine interest in the community and its mission
 - Personal connection to diversity, inclusion, and belonging initiatives
 - Willingness to learn and acknowledge areas for growth
-- Provide feedback to leads in support of TMRG/AG communities betterment
+- Provide feedback to leads in support of TMxG communities betterment
 - Expect feedback from the TMRG/TMAG leads and community around exec sponsor role
 
 **Choosing an Executive Sponsor:**
 
-- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMRG/TMAG will be the first to be allocated as an executive sponsor.
-- If an E-Group or Functional Leader is not available for executive sponsorship, TMRG/TMAG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMRG must be approved by the E-Group in the E-Group weekly meeting.
+- Any E-Group or Functional Leader with the capacity to be an executive sponsor for a TMxG will be the first to be allocated as an executive sponsor.
+- If an E-Group or Functional Leader is not available for executive sponsorship, TMxG leaders can identify a VP level team member to be their executive sponsor. This nomination by the TMxG must be approved by the E-Group in the E-Group weekly meeting.
 - Alternatively, the TMRG/TMAG can ask the DIB Team to assist with identifying a suitable Executive Sponsor.
 - The Chief of Staff and/or Executive Business Administrator will assist in .
 
@@ -130,9 +130,9 @@ We want to ensure our Executive Sponsors are the exception to this data.
 - That as leaders of the business you are setting the standard for participation for the wider team.
 - That TMRG leaders feel valued and that they are at the height of belonging at GitLab.
 
-## Benefits of TMRGs and TMAGs
+## Benefits of TMxGs
 
-In general, TMRGs are an excellent support system and key to providing awareness, respect, and building diversity, inclusion and belonging within the workplace. These groups are a proven way to increase cultural competency, retention of team members, provide marketplace insights to the business, attract diverse talent, and more.  The endorsement of TMRGs gives team members the opportunity to identify common interests, and decide how they can be shared with others.
+In general, TMxGs are an excellent support system and key to providing awareness, respect, and building diversity, inclusion and belonging within the workplace. These groups are a proven way to increase cultural competency, retention of team members, provide marketplace insights to the business, attract diverse talent, and more.  The endorsement of TMxGs gives team members the opportunity to identify common interests, and decide how they can be shared with others.
 
 ### GitLab Benefits of TMRG and TMAGs
 
