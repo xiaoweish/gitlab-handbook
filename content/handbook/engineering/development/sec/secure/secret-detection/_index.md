@@ -220,3 +220,38 @@ The process to add metrics to our projects is documented in our
 #### Runbooks
 
 The process for monitoring, responding to, and mitigating incidents is documented within our [Secret Detection Runbooks](runbooks/) page.
+
+### Secret Detection CVE Investigation and Resolution Process
+
+#### Weekly CVE Review
+On a weekly basis, review reported CVEs to investigate severity, applicability, and resolution status.
+
+#### Access the CVE Dashboard
+
+* Visit the Vulnerability Report of Secret Detection maintained projects to identify new and existing CVEs
+* Filter by severity (Critical → High → Medium → Low) and assign yourself to the CVE tracking issue
+
+#### Investigation Process
+
+* Verify if the CVE affects Secret Detection's dependencies or codebase
+* Determine exploitability and impact scope
+* Determine if a fix is available by checking the redhat site for the CVE
+
+#### Resolution Actions
+
+* If applicable: Create merge request to update dependencies or apply patches
+* If not applicable: Document why (e.g., unused code path, configuration prevents exploitation) and mark as resolved
+* If needs exception: Follow the SLO exception process
+
+#### Closure
+
+* Verify CVE is no longer found in Vulnerability Report after your patch
+* Update CVE status in vulnerability dashboard
+* Close tracking issue with resolution summary
+
+#### Additional Notes:
+
+* Make sure you do not have any filters applied when checking the Vulnerability Report so that you see all vulnerabilities
+* Duo is helpful with triaging and identifying vulnerable package locations
+* Sometimes automation will open an issue that was resolved a long time ago, it is always good to check that the report is referencing current OS and builds and that the CVE is actually still present in the Vulnerability Report
+  * If the CVE is not present and the vulnerability is connected to an older image, you can safely close the issue with a comment explaining that
