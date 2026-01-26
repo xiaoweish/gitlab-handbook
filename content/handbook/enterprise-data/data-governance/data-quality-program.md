@@ -302,7 +302,7 @@ The quarterly retrospective drives continuous improvement by:
 
 - Maintain accurate metric definitions
 - Define quality monitoring metrics for owned domains
-- Lead remediation for domain-specific issues
+- Lead remediation for domain-specific issues related to business logic within out data/analytics models
 - Participate in retrospectives
 - Contribute to data catalog (Atlan)
 
