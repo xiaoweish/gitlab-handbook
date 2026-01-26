@@ -64,15 +64,6 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>Create a password for your local Mac account</li>
       <li>Click <b>Continue</b></li>
-      <li>Use the full GitLab email address (e.g., yourname@gitlab.com)</li>
-      <li>Enter the password you created on your personal device</li>
-      <li>Click <b>Sign in</b></li>
-    </ol>
-  </li>
-  <li>Set up your computer account:
-    <ol type="a">
-      <li>Create a password for your local Mac account</li>
-      <li>Click <b>Continue</b></li>
     </ol>
   </li>
   <li>Agree to the Apple Terms and Conditions</li>
@@ -117,11 +108,6 @@ You will receive an Okta activation email in your personal email. This is the fi
       <li>Wait for the automatic restart or initiate it yourself</li>
       <li>After restart, log back in</li>
     </ol>
-   </li>
-  <li>Enable FileVault
-    <ol type="a">
-      <li>Click <b>Enable Now</b> when prompted to enable FileVault (disk encryption)</li>
-    </ol>
   </li>
 </ol>
 
@@ -160,7 +146,7 @@ You will receive an Okta activation email in your personal email. This is the fi
     <ol type="a">
       <li>On the <b>Set up Security methods</b> screen, click <b>Set up</b> for <b>Security Key or Biometric authenticator</b></li>
       <li>Click <b>Set up</b> again to confirm</li>
-      <li>On the <b>Create a passkey for gitlab.okta.com</b> pop-up, click <b>Save another way</b></li>  
+      <li>On the <b>Create a passkey for gitlab.okta.com</b> pop-up, click <b>Save another way</b></li>
       <li>Select <b>Your Chrome profile</b> followed by <b>Continue</b></li>
         <ol>
           <li><code><b>IMPORTANT</b>: Make sure to save the passkey to your Chrome profile and <b>NOT</b> your Google account as this will make the key inaccessible and will result in getting locked out of your account</code>
