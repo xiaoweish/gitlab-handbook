@@ -140,8 +140,8 @@ Define the escalation procedures for when an on-call team member doesn't respond
 Options include:
 
 1. Setting the page to round-robin all team members after 15 minutes
-2. Creating an escalation schedule of a smaller group
-3. Creating a shared escalation schedule consisting of rotation leaders
+2. Escalating to the rotation of the non-responding on-call team member. Each rotation should list "Escalation upon non-response: `@here + msg` on appropriate slack channel `#tier-2-(team-name)-rotation-swaps`" under [Tier 2 handbook page](/handbook/engineering/infrastructure-platforms/incident-management/on-call/tier-2.md#active-tier-2-rotations) — or any other similar action.
+3. Creating a custom escalation schedule if it is a special case that IMOC can't handle
 
 Escalations are rare, but it's still important to have a plan to respond to requests for help.
 
