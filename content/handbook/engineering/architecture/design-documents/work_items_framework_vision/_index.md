@@ -452,10 +452,6 @@ This section tracks major technical decisions that need investigation and resolu
 1. **Notes rendering** - Which optimization approach to implement?
 2. **Deep linking** - How to handle deep links to not-yet-loaded content?
 
-### Lower priority
-
-1. **Widget flattening** - Specific implementation approach?
-
 ## Success criteria
 
 We'll know this vision is successful when:
