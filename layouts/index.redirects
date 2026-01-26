@@ -311,5 +311,38 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 /handbook/engineering/ai/code-creation/duo_context_exclusion /handbook/engineering/ai/context-systems/duo_context_exclusion 301
 /handbook/engineering/ai/code-creation/* /handbook/engineering/ai/ai-coding/:splat 301
 
-# GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
-/handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+# For managing redirects, please see https://handbook.gitlab.com/docs/development/#redirects
+# tl;dr - do not add to this file anymore, but add files to ./data/redirects instead
+
+{{/* Read redirects directly from data/redirects/ directory */}}
+{{- $now := now -}}
+{{- $activeFiles := slice -}}
+
+{{/* Collect non-expired redirect files */}}
+{{- with site.Data.redirects -}}
+{{- range $fileName, $fileData := . -}}
+  {{/* Skip if missing required fields */}}
+  {{- if and $fileData.expires $fileData.redirects -}}
+    {{- $expires := time $fileData.expires -}}
+    {{/* Only include non-expired redirects */}}
+    {{- if $expires.After $now -}}
+      {{- $entry := dict
+          "expires" $fileData.expires
+          "description" ($fileData.description | default "Redirect")
+          "status_code" ($fileData.status_code | default 301)
+          "redirects" $fileData.redirects
+      -}}
+      {{- $activeFiles = $activeFiles | append $entry -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- end -}}
+
+{{/* Sort files by expiry date and render */}}
+{{- $activeFiles = sort $activeFiles "expires" -}}
+{{- range $file := $activeFiles }}
+# {{ $file.description }} - expires {{ $file.expires }}
+{{- range $redirect := $file.redirects }}
+{{ printf "%s %s %d" $redirect.source $redirect.destination ($redirect.status_code | default $file.status_code) }}
+{{- end }}
+{{ end -}}

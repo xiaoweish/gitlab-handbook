@@ -1,0 +1,7 @@
+expires: 2026-12-18
+description: GitLab Dedicated SLAs page moved to docs
+status_code: 301
+redirects:
+  - source: /handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/
+    destination: https://docs.gitlab.com/administration/dedicated/disaster_recovery/
+
