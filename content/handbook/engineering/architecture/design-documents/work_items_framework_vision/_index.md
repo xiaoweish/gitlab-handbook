@@ -218,7 +218,7 @@ Provide clear migration path for customers moving from issue-specific endpoints 
 
 **Approach:**
 
-- Deprecate issue endpoints with clear timeline
+- Deprecate issue and epic endpoints with clear timeline
 - Potentially work towards deprecating whole `v4` version of REST API
 - Deprecate GraphQL issue-specific endpoints
 - Clearly state we won't add new functionality to legacy endpoints, but here's how you can migrate and it's easy
