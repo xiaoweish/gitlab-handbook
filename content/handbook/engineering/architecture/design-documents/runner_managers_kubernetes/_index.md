@@ -343,6 +343,8 @@ This script runs with a concurrency of 3, which is slow for high-capacity shards
 
 3. **External cleanup.** Accept that VMs may be orphaned on pod termination and clean them up asynchronously via a separate process (e.g., a CronJob or controller that periodically removes stale Docker Machine VMs). Trade-off: potential cost from VMs running longer than necessary.
 
+4. **Persistent state with StatefulSet.** Use a Kubernetes StatefulSet with persistent volumes to preserve docker-machine state across pod restarts. New pods inherit the state and continue managing existing VMs. Trade-off: StatefulSets scale down in reverse ordinal order—Kubernetes always removes the highest-ordinal pod first, regardless of job load. This means rollouts must wait for that specific pod to drain, even if other pods are idle, making deploys much slower.
+
 **Recommendation:** Combine options 1 and 3. Use an entrypoint wrapper for best-effort cleanup on graceful shutdown, plus external async cleanup for orphans. Unlike VMs where docker-machine state persists on disk, Kubernetes pod storage is ephemeral—if a pod crashes, gets OOM-killed, or the node fails, the docker-machine state is lost and no cleanup runs. External cleanup is essential as a safety net for these cases.
 
 **Idle pool churn on deploys:** Docker-machine state is ephemeral in Kubernetes, so each deploy drains and recreates the idle VM pool. The Chef-based setup preserves state on disk, allowing config changes without cycling VMs. More frequent deploys means more churn—added cost and GCP API pressure. This is a trade-off of increased deployment velocity.
