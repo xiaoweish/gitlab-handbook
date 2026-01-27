@@ -32,7 +32,7 @@ Ensure maximum operational uptime of mission critical infrastructure and informa
 |Hasan Chawich|[Security Engineer](/job-families/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
 |Janina Roppelt|[Senior Security Engineer](/job-families/security/security-incident-response-team/#senior-security-incident-response-team-engineer)|
 |Jason Hawkins|[Senior Security Engineer](/job-families/security/security-incident-response-team/#senior-security-incident-response-team-engineer)|
-|Laurens Van Dijk|[Staff Security Engineer](/job-families/security/security-incident-response-team/#senior-security-incident-response-team-engineer)|
+|Laurens Van Dijk|[Staff Security Engineer](/job-families/security/security-incident-response-team/#staff-security-incident-response-team-engineer)|
 |Leslie Anzures|[Security Engineer](/job-families/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
 |Natalie Laundergan|[Security Engineer](/job-families/security/security-incident-response-team/#security-incident-response-team-engineer-intermediate)|
 |Neil McDonald|[Senior Security Engineer](/job-families/security/security-incident-response-team/#senior-security-incident-response-team-engineer)|
