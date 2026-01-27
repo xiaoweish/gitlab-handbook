@@ -25,6 +25,8 @@ We will implement a multi-step authentication flow that separates user identific
 
 ### Step 1: User Identification
 
+NOTE: This section of the architecture design document has been superseded by [Organizations ADR 007: Organization sign in](007_organization_sign_in).
+
 - Users visit `gitlab.com/users/sign_in` and enter their email address
 - The system uses the Topology Service to determine which organization the user belongs to
 - Users are redirected to their organization-specific login page at `gitlab.com/o/<org-path>/users/sign_in`
