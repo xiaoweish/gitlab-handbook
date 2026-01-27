@@ -12,6 +12,7 @@ description: "This Hands-On Guide walks you through the lab exercises in the Git
 | Working with Issues and Merge Requests | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduolab3) |
 | Using GitLab Duo to Write New Code | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduolab4) |
 | Working with Security Vulnerabilities | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduolab5) |
+| Duo Agent Platform | [Lab Guide](/handbook/customer-success/professional-services-engineering/education-services/ilt-labs/devsecopswithduolab6) |
 
 ## Quick links
 
