@@ -436,8 +436,20 @@ Product tours are published in the following locations:
 - [Developer Advocacy content library](#product-tours)
 - [Highspot](#highspot)
 - [GitLab documentation](https://docs.gitlab.com/) (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
+- [Demo Hub](#demo-hub-submission) - centralized platform for all product demos
 
 Additionally, select tours may be featured on the website.
+
+##### Demo Hub Submission
+
+To add your demo to the centralized demo hub, follow these steps:
+
+1. Ensure your product tour or demo is complete and tested.
+2. Submit a merge request to the [DAP Demo Hub project](https://gitlab.com/gitlab-da/projects/dap-demo-hub) with your demo details.
+3. The demo will be accessible at [http://localhost:5173/#/duo-agent-platform](http://localhost:5173/#/duo-agent-platform) (local development) or the production URL once merged.
+4. Update the [Product tours](#product-tours) table in this handbook to include your new demo with relevant metadata (title, area, last updated date, DRI).
+
+For questions about the demo hub, reach out to the Developer Advocacy team in [#dev-advocacy-team](https://app.slack.com/client/T02592416/CMELFQS4B).
 
 #### Contribute to product tours
 
