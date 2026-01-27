@@ -43,6 +43,23 @@ For an understanding of how these components work together, take a look at the [
 
 ## 📦 Team Processes
 
+### Retrospective
+
+We believe that continuously evolving and improving the way we work is crucial to delivering good outcomes. Traditionally, retrospectives are used to facilitate this improvement.
+Due to our geographical distribution we cannot run typical sync retrospectives that include everyone.
+We've also found that completely async retrospectives only see limited participation and discussion.
+
+We're currently trialing a mixed retrospective format, where team members pair on filling in the retro issue. The process is as follows:
+
+1. Every milestone the [async-retrospective project](https://gitlab.com/gitlab-org/async-retrospectives) automatically creates an issue in the [agent-foundations retro project](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations/-/work_items) which contains a list of retro questions.
+1. Every 4th week a [donut Slackbot](https://www.donut.com/) will pair up all team members in random groups of two.
+1. Every group of two should pair on filling out the retro issue for the current iteration together within that week:
+   1. This should happen ideally through a sync meeting or alternatively via Slack.
+   1. Focus on what happened the last two weeks, since the last pairing.
+   1. Pairing should involve taking the time to think through the questions, talking about the answers with your pair and coming up with action items based on the identified problems.
+   1. Expect an overall time commitment of 30 minutes to an hour for the bi-weekly pairing.
+1. Every 2nd week we have a 30-minute time blocker event, that is meant for everyone to take the time to answer Retro discussions.
+
 ### 📆 Regular team meetings
 
 **❗️Important**: For every meeting, the [Agent Foundations team's meeting document](https://docs.google.com/document/d/15N9G3UWoB_u8KOErdk_aGk5IdBoxEFBWMSgg9FvwVXo/edit?tab=t.0#heading=h.j3rcm4sf2nc9) should be used, and filled with the meeting notes, as well as references to any other sync meeting agendas/notes/recordings which have recently occurred. This will make it easier for people to find any meeting notes.
@@ -125,7 +142,7 @@ Demo, Progress and sharing designs is ok, but internal feedback issues and unstr
 
 ## 🔗 Useful Links
 
-* [Monthly Retros](https://gitlab.com/gl-retrospectives/data-science/ai-powered/duo-workflow)
+* [Monthly Retros](https://gitlab.com/gl-retrospectives/data-science/ai-powered/agent-foundations/-/work_items)
 * [LangGraph Workshop](https://gitlab.com/gitlab-org/duo-workflow/langgraph-workshop)
 
 ### 📝 Dashboards (internal only)
