@@ -51,7 +51,7 @@ flowchart LR
     PRODENG --> Observability
     click Observability "/handbook/engineering/infrastructure-platforms/production-engineering/observability/"
     PRODENG --> Runway
-    click Runway "/handbook/engineering/infrastructure/team/runway/"
+    click Runway "/handbook/engineering/infrastructure-platforms/production-engineering/runway/"
     PRODENG --> CCU[Cloud Cost Utilization]
     click CCU "/handbook/engineering/infrastructure-platforms/production-engineering/cloud-cost-utilization/"
 
