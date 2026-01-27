@@ -49,7 +49,7 @@ F. In the event of an inconsistency between these API Terms and those of an agre
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.8. Not to use the GitLab APIs in any manner or for any purpose that infringes, misappropriates, or otherwise violates the rights of any third party;
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.9. Not to use the GitLab APIs for the bulk collection or scraping of information.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.9. Not to use the GitLab APIs for the bulk collection or scraping of information, including for repeated or systematic bulk exporting GitLab API Data, except where permitted by applicable law. "**GitLab API Data**" means any data obtained from GitLab APIs, including code, and epic, issue, and merge request content.
 
 1.4. We reserve the right to terminate your access to the GitLab APIs at any time and at our discretion, if you are, or are suspected of being, in violation of these API Terms.
 
