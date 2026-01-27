@@ -73,7 +73,7 @@ We think this aligns well with a number of [stated requirements](https://gitlab.
 - URT: Uniform Request Token holding end-user entitlements
 - STS: Secure Token Service, mints tokens before a request passes into Rails, where it expands into session context
 - PDP: Holds and executes logic as it relates to granting user entitlements encoded in a token
-- IAM_TS: Query and update IAM data, including Cloud Connector entitlements and customer keys
+- IAM: Query and update IAM data, including Cloud Connector entitlements and customer keys
 
 **New in this proposal:**
 
@@ -126,7 +126,7 @@ CDot itself does not store them itself.
 Because their utility expires along with the embedded certificate (after which no more tokens can be validated
 with this certificate), new keys and CloudCreds need to be requested from CDot regularly.
 
-Keys and CloudCreds are sent to the L2 cell-local [IAM_TS RPC service](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/proposals/003-iam-ts-service.md) and its underlying database, where they are accessible to other GATE services.
+Keys and CloudCreds are sent to the L2 cell-local [IAM RPC service](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/proposals/003-iam-ts-service.md) and its underlying database, where they are accessible to other GATE services.
 Customer keys and CloudCreds will be scoped (and linked) to an Organization.
 
 Both data structure are not needed in GATE levels other than L2, because they only used by STS to create Cloud Connector tokens,
@@ -220,7 +220,7 @@ sequenceDiagram
     participant CDot
     participant CDotDB as PG (CDot)
     participant Rails as Rails/Sidekiq
-    participant IAMTS as IAM_TS
+    participant IAM
     participant IAMDB as pg_iam Database
 
     %% Step 1: Customer purchases subscription
@@ -239,7 +239,7 @@ sequenceDiagram
     Note over CDot: 3c. Create new JWK + CloudCreds
     CDot-->>Rails: Response with JWK + CloudCreds
 
-    %% Step 4: Rails sends to IAM_TS
+    %% Step 4: Rails sends to IAM
     Rails->>IAMTS: 4a. Update Notification<br/>with JWK + CloudCreds
     IAMTS->>IAMDB: 4b. Store JWK + CloudCreds as encrypted blob
     IAMDB-->>IAMTS: Storage confirmation
@@ -280,7 +280,7 @@ sequenceDiagram
     participant Client
     participant Envoy
     participant STS as STS/PDP
-    participant IAMTS as IAM_TS
+    participant IAM
     participant Rails
     participant AIGW as AI Gateway
     participant CDot
@@ -347,8 +347,8 @@ key used to validate token signatures.
   - **JWS is not embedded in JWT**
   - Only a reference to it (attestation)
   - JWS must therefore be accessible to cloud services
-    - CDot could post this to cloud IAM_TS instead of just making it accessible to Rails
-      - When validating a JWT, a cloud backend lazily loads the referenced JWS from the cloud IAM_TS
+    - CDot could post this to cloud IAM instead of just making it accessible to Rails
+      - When validating a JWT, a cloud backend lazily loads the referenced JWS from the cloud IAM
         - Alternatively: Cloudflare worker does this and injects it into the request path
   - Benefits:
     - Smaller token size
@@ -397,8 +397,8 @@ Today we carry all customer entitlements in the IJWT rather than CloudCreds. How
 constructs, a natural progression path opens up:
 
 - Instead of creating CloudCreds, continue issuing IJWTs via CDot
-- Instead of storing CloudCreds in IAM_TS, store IJWTs
-- Instead of minting new user-scoped tokens in STS, load IJWT from IAM_TS instead
+- Instead of storing CloudCreds in IAM, store IJWTs
+- Instead of minting new user-scoped tokens in STS, load IJWT from IAM instead
 - Inject IJWT into request path before request hits Rails
 
 This allows us to put all required architectural pieces into place without reworking the entire permissioning
@@ -417,7 +417,7 @@ We have the option to do some or none of what is proposed here, because unlike P
 
 Instead of using trust delegation, we could "daisy-chain" STS instances such that for self-managed customers,
 the local L2 GATE STS forward its request to the GitLab-hosted cloud STS. All customer permissions, regardless
-of whether they are SM, Dedicated or gitlab.com customers, would need to be stored in the cloud IAM_TS DBs.
+of whether they are SM, Dedicated or gitlab.com customers, would need to be stored in the cloud IAM DBs.
 
 Since it would add significant latency for a SM customer to put a cloud service on every request path, these
 token fetches from a cloud STS would need to be cached for some time (e.g. in Redis).
