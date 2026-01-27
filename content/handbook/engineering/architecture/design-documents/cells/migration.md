@@ -345,6 +345,19 @@ The following sections describe many possible paths to performing organization d
 
 The current direction is the [Geo-leveraged migration process](#geo-leveraged-migration-process).
 
+### Dependencies
+
+1. Ensure that Cells has the same secret keys as Legacy Cell, e.g. `db_key_base`.
+   This is because secrets rotation/re-encryption is not yet implemented.
+1. Ensure that the organization in question is isolated.
+   We need an organization to be isolated so that we have certainty that
+   migrating that org will not lead to data loss.
+1. There is a way to determine if the organization has any data in Unsupported Tables.
+   A table can be unsupported due to either sharding, or feature parity.
+1. Most background operations are annotated with the organization in question.
+   Unannotated background operations are guaranteed to be idempotent, and are
+   eventually re-scheduled for the migrated organization.
+
 ### Geo-leveraged migration process
 
 This approach repurposes existing Geo replication infrastructure to handle organization migration. By configuring the destination cell as a temporary Geo secondary site, we can leverage proven replication mechanisms while minimizing custom development.
@@ -371,7 +384,9 @@ sequenceDiagram
 
   Note right of SRE: Copy PG data
 
-  SRE ->> LPG: Select data for org 2
+  SRE ->> SRE: Cohort check. If Org has data in Unsupported Tables, STOP.
+
+  SRE ->> LPG: Select data for org 2 (all 3 DBs: main, ci, sec)
   LPG ->> SRE: Return data
   SRE ->> PPG: Insert data for org 2
   SRE ->> PPG: If session_replication_role is used, check all foreign keys for org 2
@@ -389,9 +404,11 @@ sequenceDiagram
   SRE ->> PDeploy: Block post-deployment migrations
   SRE ->> LDeploy: Block upgrades
   SRE ->> PDeploy: Block upgrades
+  SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
+  SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2 (block non-group user actions)
-  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+  SRE ->> SRE: Drain background jobs for org 2
   SRE ->> LPG: Capture unstarted and in-progress background migrations
 
   Note right of SRE: Copy PG data again
@@ -415,10 +432,13 @@ sequenceDiagram
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
   SRE ->> PRails: Unarchive root group
+  SRE ->> PRails: Unblock all users belonging to the organization
 
   Note right of SRE: Post move hooks
 
   SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+
+  Note right of SRE: Cleanup organization on Legacy Cell after 1 week.
 ```
 
 ### Fully manual migration process
@@ -441,12 +461,16 @@ sequenceDiagram
   participant PS3 as Protocell S3
   Note right of SRE: A fully manual process
 
+  SRE ->> SRE: Cohort check. If Org has data in Unsupported Tables, STOP.
+
+  SRE ->> LRails: Prevent new groups, projects, and users
   SRE ->> LRails: Archive root group
+  SRE ->> LRails: Block all users belonging to the organization
   SRE ->> TS: Add maintenance page for org 2
-  SRE ->> SRE: Drain org 2 requests/jobs if possible to observe. Else wait X minutes
+  SRE ->> SRE: Drain background jobs for org 2
 
   Note right of SRE: Copy PG data
-  SRE ->> LPG: Select data for org 2
+  SRE ->> LPG: Select data for org 2 (all 3 DBs: main, ci, sec)
   LPG ->> SRE: Return data
   SRE ->> PPG: Select existing data for org 2
   SRE ->> PPG: Delete org 2 data that should not exist
@@ -491,10 +515,14 @@ sequenceDiagram
 
   SRE ->> TS: Route org 2 to Protocell
   SRE ->> TS: Remove maintenance page for org 2
+  SRE ->> PRails: Unarchive root group
+  SRE ->> PRails: Unblock all users belonging to the organization
 
   Note right of SRE: Post move hooks
 
   SRE ->> LRails: Re-run background migrations that are in-progress on legacy cell
+
+  Note right of SRE: Cleanup organization on Legacy Cell after 1 week.
 ```
 
 #### Manual options for copying Git data
