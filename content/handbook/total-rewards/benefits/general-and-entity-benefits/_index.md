@@ -129,7 +129,7 @@ For complete details on parental leave planning, how to apply, commission polici
 
 #### Parental Leave Support: Parentaly
 
-Parentaly helps you build a strong coverage plan, transition work effectively, and return to work with confidence. You’ll gain access to templates, a personalized toolkit and materials, plus 3-9 sessions with a dedicated Parentaly Expert (before and after your leave) who has supported hundreds of others through parental leave. Sign up instructions are outlined below. 
+Parentaly helps you build a strong coverage plan, transition work effectively, and return to work with confidence. You’ll gain access to templates, a personalized toolkit and materials, plus 3-9 sessions with a dedicated Parentaly Expert (before and after your leave) who has supported hundreds of others through parental leave. Sign up instructions are outlined below.
 
 <details markdown="1">
 <summary>Program Details</summary>
@@ -138,7 +138,7 @@ Parentaly helps you build a strong coverage plan, transition work effectively, a
 - Participants should sign up 2-3 months before starting their parental leave (though you can also join while already on leave or early upon your return)
 - You’ll be matched with a Parentaly Expert and all your conversations and work will be confidential
 - You’ll also receive a personalized checklist to build your coverage plan quickly and effectively - setting you and your team up for success
-- Upon return, your Parentaly Expert will help you navigate whatever challenges or priorities are top of mind - whether that is ramping back up, pursuing a promotion, getting to know a new manager, or anything else that comes up in this transition 
+- Upon return, your Parentaly Expert will help you navigate whatever challenges or priorities are top of mind - whether that is ramping back up, pursuing a promotion, getting to know a new manager, or anything else that comes up in this transition
 - The program cost is funded under your [Growth and Development benefit](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund). More specific information about the sign-up process and funding through the G&D benefit can be found [here](/handbook/people-group/learning-and-development/growth-and-development/#parentaly)
 - Questions about the program? Email Parentaly at info@parentaly.com
 
@@ -226,7 +226,7 @@ GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-fo
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
-### Leave of Absence Support with Tilt - :us: & :flag_canada: only
+### Leave of Absence Support with Tilt - :us: & :canada: only
 
 GitLab recognizes that navigating a leave of absence–whether expected or unexpected–can often be confusing and complex. We’re committed to support our team members during life’s most challenging or cherished moments, which is why we have partnered with Tilt to provide comprehensive leave management support for team members in the **US and Canada**.
 
