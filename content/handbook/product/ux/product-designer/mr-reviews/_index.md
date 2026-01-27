@@ -174,7 +174,7 @@ Some MRs require additional setup:
   - If there are concerns, consider:
     - Iterating instead of reverting.
     - Educating to collaborate by sharing your context and asking for adaptations.
-    - Seeking a second opinion from a [quad member](/handbook/product/product-processes/#pm-em-ux-and-set-quad-dris), design manager, or other designers.
+    - Seeking a second opinion from a [planning team member](/handbook/product-development/how-we-work/roles-and-responsibilities/#its-a-team-effort), design manager, or other designers.
     - Creating a follow-up issue to address concerns.
     - Blocking the full release of a feature by creating an issue with a list of items that need addressing ([example](https://gitlab.com/gitlab-org/gitlab/-/issues/398152)).
 

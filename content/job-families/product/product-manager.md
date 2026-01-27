@@ -42,12 +42,12 @@ In addition, as a PM, you also play a critical role in the regular development a
 | --- | --- |
 | Maintain and update [Direction pages](https://about.gitlab.com/direction/#devops-stages) | Direction pages communicate our [vision](https://about.gitlab.com/direction/) and plan externally and internally. |
 | Review PIs and update [PI pages](https://internal.gitlab.com/handbook/company/performance-indicators/product/) | Product Indicators are how we know whether or not we are making the right investments or measuring the right thing. PMs should be intimately knowledgeable with the PIs in their domain. |
-| Release planning for every milestone | PMs are the DRIs for planning and [prioritizing](/handbook/product/product-processes/#prioritization-ahead-of-kickoff) the work for their respective development group. Some of the output for release planning can be planning issues. |
-| Create [release post content](/handbook/product/product-processes/#release-posts) | The release post is the way to broadcast what features have been released. PMs are responsible to ensure release post item MRs are created, reviews are complete and posted. |
-| Drive alignment with stable counterparts via [OKRs](/handbook/product/product-processes/#objectives-and-key-results-okrs) | PMs play a role in facilitating alignment by ensuring individual functional groups' objectives are appropriately prioritized within their development group. |
-| Connect user and customer insights with [product prioritization](/handbook/product/product-processes/#issues-important-to-customers) | Customer interviewing, collecting insights about customer adoption, pain points, and reprioritizing "What's Next". PMs are responsible for continuously refining the most important feature, bugs, and tech debt to ensure relevance to the market, install base, and expansion. |
-| [Triage new issues](/handbook/product/product-processes/#prioritization) (features, bugs, security vulnerabilities, etc) | PMs [share responsibility](/handbook/product/product-processes#prioritization-for-feature-maintenance-and-bugs) for prioritizing the most important issues based on [work type](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification). |
-| Determine [pricing tier for features](/handbook/company/pricing/) | [The CEO is responsible for pricing, but PMs are responsible for determining which plan features belong to.](/handbook/company/pricing/#departments) |
+| Release planning for every milestone | PMs are the DRIs for planning and [prioritizing](/handbook/product/product-processes/cross-functional-prioritization/) the work for their respective development group. Some of the output for release planning can be planning issues. |
+| Create [release post content](/handbook/marketing/blog/release-posts/#pm-contributors) | The release post is the way to broadcast what features have been released. PMs are responsible to ensure release post item MRs are created, reviews are complete and posted. |
+| Drive alignment with stable counterparts via [OKRs](/handbook/product/product-processes/#planning-and-okrs) | PMs play a role in facilitating alignment by ensuring individual functional groups' objectives are appropriately prioritized within their development group. |
+| Connect user and customer insights with [product prioritization](/handbook/product/product-processes/customer-issues-prioritization-framework/) | Customer interviewing, collecting insights about customer adoption, pain points, and reprioritizing "What's Next". PMs are responsible for continuously refining the most important feature, bugs, and tech debt to ensure relevance to the market, install base, and expansion. |
+| [Triage new issues](/handbook/product/product-processes/#prioritization) (features, bugs, security vulnerabilities, etc) | PMs [share responsibility](/handbook/product-development/how-we-work/roles-and-responsibilities/) for prioritizing the most important issues based on [work type](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification). |
+| Determine [pricing tier for features](/handbook/company/pricing/) | [The CEO is responsible for pricing, but PMs are responsible for determining which plan features belong to.](/handbook/company/pricing/#departments-and-decision-making) |
 
 ### How does a PM ensure they are solving a problem for our users?
 
@@ -330,7 +330,7 @@ Beyond the [base requirements](#base-pm-requirements), Senior Principal Product 
 - In addition to being an individual contributor product manager of one (or more) of the groups, the Senior Principal PM should be designated as the product collaborator for one (or more) [SEG](/handbook/company/structure/#single-engineer-groups)s.
 - Lead cross stage initiatives, for example: [Working group](/handbook/company/working-groups/)
 - Maintains and owns [cross-section directions](/handbook/product/product-processes/#navigating-cross-stage-or-cross-section-direction-pages).
--Leads working groups to accomplish cross-section [BHAG](/handbook/company/mission/#big-hairy-audacious-goal-bhag)s and targets
+-Leads working groups to accomplish cross-section and targets
 - Identifies and submits investment cases for SEGs, Product Groups, and Categories
 
 #### Requirements

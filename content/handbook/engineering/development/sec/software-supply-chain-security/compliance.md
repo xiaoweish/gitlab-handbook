@@ -158,7 +158,7 @@ We plan in monthly cycles in accordance with our [Product Development Timeline](
 
 ### Issue Prioritization
 
-Our priorities should follow [overall guidance for Product](/handbook/product/product-processes/#how-we-prioritize-work). This should be reflected in the priority label for scheduled issues:
+Our priorities should follow [overall guidance for Product](/handbook/product/product-processes/cross-functional-prioritization/). This should be reflected in the priority label for scheduled issues:
 
 | Priority | Description | Probability of shipping in milestone |
 | ------ | ------ | ------ |

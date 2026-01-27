@@ -15,8 +15,8 @@ Skim / read the following, focusing on an overview then on Gitaly:
 
 Other useful links:
 
-- [Product sections, stages, groups, and categories](../../../../../product/categories/)
-- [Features by Group](../../../../../product/categories/features)
+- [Product sections, stages, groups, and categories](/handbook/product/categories/)
+- [Features by Group](/handbook/product/categories/features)
 
 ### Gitaly specific background
 

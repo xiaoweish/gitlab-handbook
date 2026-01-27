@@ -82,7 +82,7 @@ Coordinating communication between people working on the communication escalatio
 
 ##### Create Coordination Slack Channels
 
-- A communication escalation coordination channel with all DRIs and stakeholders. The traffic here will be low to medium volume and focused on coordination, mitigation and strategy. Invite one person designated as the representative from the core team listed above, as well as, a representative of each specific area of business that is central to the incident. [RADCIE](/handbook/people-group/directly-responsible-individuals/#radcie) will inform our value of Collaboration.
+- A communication escalation coordination channel with all DRIs and stakeholders. The traffic here will be low to medium volume and focused on coordination, mitigation and strategy. Invite one person designated as the representative from the core team listed above, as well as, a representative of each specific area of business that is central to the incident. [DACI](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) will inform our value of Collaboration.
 - A communication escalation discussion channel, open to anyone at GitLab. Everyone at GitLab can provide their input, and some discussions or topics will be escalated to the incident coordination channel. The traffic here will be high volume and focused on enabling GitLab team members visibility on particular topics or developments related to the incident.
 
 All Slack channels related to the incident should contain a link to the issue and a link to the communication escalation action plan in their channel description
@@ -91,7 +91,7 @@ All Slack channels related to the incident should contain a link to the issue an
 
 Open a new issue in the corporate marketing project using the [comms-reactive-tier-2-incident-checklist template](https://gitlab.com/gitlab-com/marketing/corporate_marketing/corporate-marketing/-/blob/master/.gitlab/issue_templates/comms-reactive-tier-2-incident-checklist.md). Be sure to confirm that  the issue is marked as confidential, as it pertains to work prior to releasing communications. Use the issue as our project center, assigning to-do's and accomplishing tasks. Updates including links to external messages from the community should also be added as a comment in the issue, we should look to reduce the volume and locations of chatter on the topic into a singular location, since we will always need to corral several slack threads to the issue.
 
-Our values guide our actions: [our sense of urgency](/handbook/values/#sense-of-urgency) under Results and our value of not [waiting](/handbook/values/#dont-wait) under Iteration and [RADCIE](/handbook/people-group/directly-responsible-individuals/#radcie) will under our value of Collaboration.
+Our values guide our actions: [our sense of urgency](/handbook/values/#sense-of-urgency) under Results and our value of not [waiting](/handbook/values/#dont-wait) under Iteration and [DACI](/handbook/people-group/directly-responsible-individuals/#dri-accountable-consulted-informed-daci) will under our value of Collaboration.
 
 ##### Internal Response
 

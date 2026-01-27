@@ -20,7 +20,7 @@ Defining bounded contexts means to organize the code around product structure ra
 organizational structure.
 
 From the research in [Proposal: split GitLab monolith into components](https://gitlab.com/gitlab-org/gitlab/-/issues/365293)
-it seems that following [product categories](../../../../product/categories/#hierarchy), as a guideline,
+it seems that following [product categories](/handbook/product/categories/), as a guideline,
 would be much better than translating organization structure into folder structure (for example, `app/modules/verify/pipeline-execution/...`).
 
 However, this guideline alone is not sufficient and we need a more specific strategy:

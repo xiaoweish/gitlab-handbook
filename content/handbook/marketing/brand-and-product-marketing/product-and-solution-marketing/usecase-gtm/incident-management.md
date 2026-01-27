@@ -27,7 +27,7 @@ Incident Management is a critical tool in your DevOps toolbox. The right inciden
 
 ### User Persona
 
-- [Devon the DevOps Engineer](/handbook/product/personas/#devon-devops-engineer)
+- [Devon the DevOps Engineer](/handbook/product/personas/#priyanka-platform-engineer)
 - [Allison in Application Ops](/handbook/product/personas/#allison-application-ops)
 - [Priyanka the Platform Engineer](/handbook/product/personas/#priyanka-platform-engineer)
 

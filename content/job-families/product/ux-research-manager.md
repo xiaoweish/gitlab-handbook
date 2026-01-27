@@ -187,7 +187,7 @@ The Director, UX Research is a [grade 10](/handbook/total-rewards/compensation/c
 
 - Create an open and collaborative culture based on trust in the UX Research team.
 - Align UX Research to business goals and company revenue and clearly communicate the resulting impact.
-- Mentor UX Research Managers in their career growth, including making sure they each have an [Individual Growth Plan](/handbook/people-group/learning-and-development/career-development/#internal-resources).
+- Mentor UX Research Managers in their career growth, including making sure they each have an [Individual Growth Plan](/handbook/people-group/learning-and-development/career-development/igp-guide/).
 - Help scale UX research by providing research training for Product Managers and Product Designers within GitLab to enable the company to conduct UX research at scale. This also involves keeping a pulse on the needs of the business and team members in order to provide the appropriate training needs.
 - Actively advocate for UX Research throughout the company, so that the company is aware of what UX Research does, how they do it, and what insights they have delivered.
 - Stay informed of industry best practices, and help the team to evolve our research practice accordingly.

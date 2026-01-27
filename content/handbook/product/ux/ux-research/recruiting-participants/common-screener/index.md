@@ -33,9 +33,9 @@ Our pilot focuses on User Personas across Verify and Package teams:
 
 - [Presley, Product Designer](/handbook/product/personas/#presley-product-designer)
 - [Sasha, Software Developer](/handbook/product/personas/#sasha-software-developer)
-- [Devon, DevOps Engineer](/handbook/product/personas/#devon-devops-engineer)
+- [Devon, DevOps Engineer](/handbook/product/personas/#priyanka-platform-engineer)
 - [Sidney, Systems Administrator](/handbook/product/personas/#sidney-systems-administrator)
-- [Sam, Security Analyst](/handbook/product/personas/#sam-security-analyst)
+- [Sam, Security Analyst](/handbook/product/personas/#amy-application-security-engineer)
 - [Rachel, Release Manager](/handbook/product/personas/#rachel-release-manager)
 - [Alex, Security Operations Engineer](/handbook/product/personas/#alex-security-operations-engineer)
 
@@ -71,9 +71,9 @@ Table 1. Lists tasks from the handbook page that help us differentiate which res
 | ------ | ------ |
 | [Presley, Product Designer](/handbook/product/personas/#presley-product-designer) | Lead the design of an effective, empathetic and efficient user experience |
 | [Sasha, Software Developer](/handbook/product/personas/#sasha-software-developer) | Translate product designs into code |
-| [Devon, DevOps Engineer](/handbook/product/personas/#devon-devops-engineer) | Deploy, build and release code; Provide pipeline definitions and CI templates; Use code to implement features and bug fixes |
+| [Devon, DevOps Engineer](/handbook/product/personas/#priyanka-platform-engineer) | Deploy, build and release code; Provide pipeline definitions and CI templates; Use code to implement features and bug fixes |
 | [Sidney, Systems Administrator](/handbook/product/personas/#sidney-systems-administrator) | Maintain and scale infrastructure and configurations; Build servers deploy to them and/or help developers to do so|
-| [Sam, Security Analyst](/handbook/product/personas/#sam-security-analyst) | Work with teams to implement security fixes; Run security tests and/or flag potential security issue |
+| [Sam, Security Analyst](/handbook/product/personas/#amy-application-security-engineer) | Work with teams to implement security fixes; Run security tests and/or flag potential security issue |
 | [Rachel, Release Manager](/handbook/product/personas/#rachel-release-manager) | Run and test pipeline builds; Automate pipelines; Coordinate teams across releases |
 |  [Alex, Security Operations Engineer](/handbook/product/personas/#alex-security-operations-engineer) | Address security incidents; Build and implement tools to enhance security |
 

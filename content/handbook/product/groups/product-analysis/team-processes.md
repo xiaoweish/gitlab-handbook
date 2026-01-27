@@ -292,7 +292,7 @@ and best practices.
 
 ## Gearing ratios
 
-At GitLab, we use gearing ratios as [Business Drivers](/handbook/finance/financial-planning-and-analysis/#business-drivers-also-known-as-gearing-ratios)
+At GitLab, we use gearing ratios as Business Drivers
 to forecast long term financial goals by function. The Product Data Insights group currently
 focuses on one gearing ratio: Product Managers per Product Analyst. In the future, we may
 consider other ratios (ex: Active Experiments per Product Analyst), but for the moment we are

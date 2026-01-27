@@ -25,10 +25,9 @@ The section is covered by groups from teams across two primary departments, Engi
 - Engineering
   - [Analytics Instrumentation](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/)
   - Product Analytics
-  - [UX](/handbook/product/ux/#team-structure)
   - [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)
 - Product
-  - TBD
+  - [UX](/handbook/product/ux/)
 
 ## Investment Allocation
 

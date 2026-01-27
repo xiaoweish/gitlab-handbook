@@ -215,7 +215,7 @@ We strive to provide excellent usability in all of our workflows, creating a bal
   - `UX`, `devops::fulfillment`, `section::fulfillment` and `group::`.
   - `workflow::` labels to indicate where the issue is in the [product development flow](/handbook/product-development/how-we-work/product-development-flow/)
   - `UX Problem Validation` and `UX Solution Validation` for research efforts
-  - `design weight::` for [UX issue weights](/handbook/product/ux/product-designer/#ux-issue-weights)
+  - `design weight::` for UX issue weights
 
 #### Product Designer focus areas
 
@@ -244,7 +244,7 @@ If the work is small enough that implementation can happen in a single issue, th
 - [UX] issues are the SSOT for design goals, design drafts, design conversation and critique, and the chosen design direction that will be implemented. Implementation issues should link to the designs in the [UX] issue as the SSOT.
 - Product requirement discussions should continue to happen in the main Issue or Epic as much as possible.
 - When the Product Designer wants to indicate that the design is ready for ~"workflow::planning breakdown", they should apply this label to their issue, notify the PM and EM, and close the issue.
-- Issue weights should follow the [UX Department's definitions](/handbook/product/ux/product-designer/#ux-issue-weights) and are applied using the ~'design weight:" label.
+- Issue weights should follow the label definitions and are applied using the ~'design weight:" label.
 
 ### Approving and merging the work
 

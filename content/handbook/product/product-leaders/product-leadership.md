@@ -13,7 +13,7 @@ The GitLab Product team includes team members at various levels of [Product Mana
 | ----- | ------------ | ---------------- |
 | IC | [Product Manager](/job-families/product/product-manager/) | Group, Stage |
 | Manager | [Group Manager Product](/job-families/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-families/product/product-management-leadership/) | Section |
-| Senior Leader | [VP](/job-families/product/product-management-leadership/#vp-of-product) | All Sections |
+| Senior Leader | [VP](/job-families/product/product-leadership/#vp-of-product-management) | All Sections |
 | Executive | [Chief Product Officer](/job-families/product/chief-product-officer/) | Entire Function |
 
 ## Product Leaders

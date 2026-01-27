@@ -36,7 +36,7 @@ A service would connect to the SCM, registry or issues through release artifacts
 a specific version of the given release artifact is deployed (or being deployed).
 
 Having a concept of services allows our users to track their applications in production, not only in CI/CD pipelines. This opens up possibilities, like cost management.
-The current work in [Analyze:Observability](../../../../product/categories/#observability-group) could be integrated into GitLab if it supports services.
+The current work in [Analyze:Observability](/handbook/product/categories/#platform-insights-group) could be integrated into GitLab if it supports services.
 
 ### Goals
 
@@ -62,7 +62,7 @@ The current work in [Analyze:Observability](../../../../product/categories/#obse
 
 - Metrics related to a service should be customizable and configurable by project maintainers (developers?). Metrics might differ from service to service both in the query and in the meaning. (e.g. traffic does not make sense for a queue).
 - Metrics should integrate with various external tools, like OpenTelemetry/Prometheus, Datadog, etc.
-- We don't want to tackle GitLab observability solution built by [Analyze:Observability](../../../../product/categories/#observability-group). The proposal here should treat it as one observability integration backend.
+- We don't want to tackle GitLab observability solution built by [Analyze:Observability](/handbook/product/categories/#platform-insights-group). The proposal here should treat it as one observability integration backend.
 - We don't want to cover alerting, SLOs, SLAs and incident management.
 - Some infrastructures might already have better support within GitLab than others (Kubernetes is supported better than pure AWS). There is no need to discuss functionalities that we provide or plan to provide for Kubernetes and how to achieve feature parity with other infrastructures.
 - Services can be filtered by metadata (e.g. tenant, region). These could vary by customer or even by group.

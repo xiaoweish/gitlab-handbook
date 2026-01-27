@@ -25,7 +25,7 @@ with fullstack teams (frontend, backend, and fullstack engineers), and/or Engine
   - Leading business critical cross-functional initiatives in addition to managing a team.
 - Develop and execute process enhancements while strategically influencing leadership decisions across multiple organizational levels.
 - Grow and develop engineering leadership (ICs or people managers) through mentorship, coaching, and learning and development opportunities
-- Enable [quad planning team](/handbook/product/product-processes/#pm-em-ux-and-set-quad-dris) [collaboration](/handbook/values/#collaboration) within [product groups](/handbook/company/structure/#product-groups)
+- Enable [planning team](/handbook/product-development/how-we-work/roles-and-responsibilities/#its-a-team-effort) [collaboration](/handbook/values/#collaboration) within [product groups](/handbook/company/structure/#product-groups)
 - Enable [Product](https://internal.gitlab.com/handbook/company/performance-indicators/product/), [Quality](/handbook/engineering/infrastructure/), and [UX](/handbook/product/ux/performance-indicators/) performance via solid [stable-counterpart](/handbook/leadership/#stable-counterparts) partnership
 - Contribute to the sense of psychological safety of multiple teams.
 - Give regular and clear feedback around the [individual's performance](/handbook/leadership/1-1/suggested-agenda-format/)

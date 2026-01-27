@@ -147,7 +147,7 @@ We use the following type labels to classify our Issues, Epics and Merge Request
 
 The 3 types (Bug, Feature & Maintenance) is key to our report to industry analysts. It is important for GitLab to communicate effort spent into a format that is easily understandable widely in the industry. We provide this [metric](https://10az.online.tableau.com/#/site/gitlab/workbooks/2228822/views) to our leadership reporting and improve the accuracy with subtypes categorization. The 3 top level types can be applied without having to apply a sub-category type.
 
-1. `~"type::bug"`: Defects in shipped code and fixes for those defects. Read more about [features vs bugs](/handbook/product/product-processes/#issues).
+1. `~"type::bug"`: Defects in shipped code and fixes for those defects. Read more about [features vs bugs](/handbook/product/product-management/#customer-feature-requests).
    * `~"bug::performance"`: Performance defects or response time degradation
    * `~"bug::availability"`: Defects related to GitLab SaaS availability. See [the definition](/handbook/product-development/how-we-work/issue-triage/#availability) for more guidance.
    * `~"bug::vulnerability"`: Defects related to Security Vulnerabilities

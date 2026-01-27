@@ -6,7 +6,7 @@ title: "Devon Persona snippets"
 
 ### Devon (DevOps Engineer)
 
-[Devon (DevOps Engineer)](/handbook/product/personas/#devon-devops-engineer)
+[Devon (DevOps Engineer)](/handbook/product/personas/#priyanka-platform-engineer)
 
 **Overview**
 

@@ -388,7 +388,7 @@ I have responsibility for providing, maintaining and operating the shared infras
 
 ##### Job Summary
 
-Dakota is a key IT leader who manages and leads several teams of developers supporting a specific set of business applications. See the [buyer persona](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/buyer-persona/#dakota---the-application-development-director) and [Engineering Director Persona](https://docs.google.com/presentation/d/13mr-6CLhQJicjcYjcxme89PtBR97rWZ4GVZMpJSIYHw/edit#slide=id.g29a70c6c35_0_68) research for more details.
+Dakota is a key IT leader who manages and leads several teams of developers supporting a specific set of business applications. See the [buyer persona](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/roles-personas/buyer-persona/#tech-exec-tristan) and [Engineering Director Persona](https://docs.google.com/presentation/d/13mr-6CLhQJicjcYjcxme89PtBR97rWZ4GVZMpJSIYHw/edit#slide=id.g29a70c6c35_0_68) research for more details.
 
 ##### Motivations
 

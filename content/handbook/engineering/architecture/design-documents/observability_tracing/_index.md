@@ -54,7 +54,7 @@ Specific goals:
 
 ## Timeline
 
-In order to achieve the group objectives, the following timelines must be met for [GitLab phased rollout](../../../../product/gitlab-the-product/#experiment-beta-ga) of Tracing.
+In order to achieve the group objectives, the following timelines must be met for [GitLab phased rollout](https://docs.gitlab.com/policy/development_stages_support/) of Tracing.
 
 - **Tracing Experiment Release**: 16.2
 - **Tracing Beta Release**: 16.3

@@ -18,7 +18,7 @@ If this page serves it's purpose, Product Analysts should be able to visit this 
 
 - Need to quickly learn how a certain Stage/Group feature works? [GitLab Docs](https://docs.gitlab.com/)
 
-- [Metrics dictionary](https://metrics.gitlab.com/) contains metrics and events collected in Service Ping and Snowplow. For more information visit the dedicated [Analytics Instrumentation Guide](/handbook/product/product-processes/analytics-instrumentation-guide/#metrics-dictionary).
+- [Metrics dictionary](https://metrics.gitlab.com/) contains metrics and events collected in Service Ping and Snowplow. For more information visit the dedicated [Analytics Instrumentation Guide](/handbook/product/product-processes/analytics-instrumentation-guide/).
 
 - [Features by Group handbook page](/handbook/product/categories/features/#product-planning) contains a tabular breakdown of features included in each Stage Group by Core, Premium or Ultimate categories.
 
@@ -35,58 +35,6 @@ If this page serves it's purpose, Product Analysts should be able to visit this 
 Why are these groupings called 'Stages'? At GitLab, we build a product that supports every **stage** of the DevOps Lifecycle.
 
 ### Dev Section
-
-#### Manage Stage
-
-This Stage helps teams manage their software delivery lifecycle with metrics and value stream insight in order to streamline and increase their delivery velocity. Insights, authentication, audits, compliance, user management, group & sub-group management, and project management.
-
-<details markdown="1"><summary>Click to expand</summary>
-
-**Top dashboards referenced by this team**
-
-- [Centralized Metrics](https://10az.online.tableau.com/#/site/gitlab/workbooks/2069845/views): Key reporting dashboard for GitLab product usage metrics.
-
-**Helpful video resources**
-
-[Plan:Optimize YouTube Channel](https://www.youtube.com/playlist?list=PL05JrBw4t0KopcuINFaWBEHYlaDnbDxpl)
-
-Team meetings, AMAs, etc. for the Plan:Optimize Group
-
-[Manage:Access YouTube Channel](https://www.youtube.com/playlist?list=PL05JrBw4t0Kot4GcDlWPsZOM8YgncnPUi)
-
-Team meetings, AMAs, etc. for the Manage:Access Group
-
-[Manage:Organization YouTube Channel](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq-9cR2cz4uxUIfVYtB4Gq8)
-
-Team meetings, AMAs, etc. for the Manage:Organization Group
-
-**Product direction**
-
-[Problems to Solve from Product Direction Page](https://about.gitlab.com/direction/foundations/#problems-to-solve)
-
-The Problems to Solve section of Manage's Product Direction Page is the most condensed documentation to understand Manage's big picture focus quickly.
-
-**Performance indicators**
-
-[Metrics from Product Direction Page](https://about.gitlab.com/direction/foundations/#metrics)
-
-This link breaks down the performance indicators for each Manage Group clearly and links out to the Internal Handbook PI page.
-
-**Key handbook pages**
-
-[Manage Direction Page](https://about.gitlab.com/direction/foundations/)
-
-[Main Manage Stage Page](/handbook/engineering/development/dev/manage/)
-
-**Slack channels**
-
-**#s_manage**
-
-**Team members**
-
-[Handbook page to find Manage team members to collaborate with](/handbook/product/categories/#manage-stage)
-
-</details>
 
 #### Plan Stage
 
@@ -443,7 +391,7 @@ Manage security vulnerabilities, policies, and compliance across your organizati
 
 [Handbook page to find Software Supply Chain Security team members to collaborate with](/handbook/product/categories/#software-supply-chain-security-stage)
 
-[Software Supply Chain Security Handbook page section to find Software Supply Chain Security engineering team members to collaborate with](/handbook/engineering/development/sec/software-supply-chain-security/#sub-department-development-people-leaders)
+[Software Supply Chain Security Handbook page section to find Software Supply Chain Security engineering team members to collaborate with](/handbook/engineering/development/sec/software-supply-chain-security/)
 
 </details>
 

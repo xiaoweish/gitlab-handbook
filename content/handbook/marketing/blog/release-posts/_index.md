@@ -313,7 +313,7 @@ If a feature being announced involves references to external business partners, 
 
 #### Option 1: automated MR creation
 
-The [release post item generator](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/bin/release-post-item) automates the creation of release post items using issues and epics. Draft your release post content under the **Release notes** section of the [feature issue template](/handbook/product/product-processes/#feature-templates) and then follow the [release post item generator](#release-post-item-generator) instructions.
+The [release post item generator](https://gitlab.com/gitlab-com/www-gitlab-com/blob/master/bin/release-post-item) automates the creation of release post items using issues and epics. Draft your release post content under the **Release notes** section of the feature issue template and then follow the [release post item generator](#release-post-item-generator) instructions.
 
 {{% note %}}
 The generator will not create an MR for a confidential issue. To add a release post item for work relating to a confidential issue, follow the steps below to create an MR manually and remove any confidential information or links.
@@ -541,7 +541,7 @@ On or before the third thursday of the month:
 
 {{% alert title="Note" color="info" %}}
 Technical writers review the individual release post items according
-to the [stage/group they are assigned to](/handbook/product/ux/technical-writing/#designated-technical-writers).
+to the [stage/group they are assigned to](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups).
 Each month, one of the technical writers is also responsible for the structural
 check of the final release post merge request. This section is about the latter.
 {{% /alert %}}
@@ -654,7 +654,7 @@ TW reviewers should not be confused with the [TW lead](#tw-lead).
 
 Each person in the Technical Writing team is responsible for the review
 of each individual release post item and deprecation item that falls under their
-[respective stage/group](/handbook/product/ux/technical-writing/#designated-technical-writers).
+[respective stage/group](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups).
 
 When the PM creates a release post item merge request, or [creates a deprecation announcement](#deprecations-and-other-planned-breaking-change-announcements), they should assign it to the TW
 of their group for review (required). The process for TW reviews is described in the:
@@ -1261,7 +1261,7 @@ Apply the following labels to the MR:
 - `release post`
 - `release post item::extras`
 
-For review, select the [technical writer](/handbook/product/ux/technical-writing/#designated-technical-writers) assigned to the stage.
+For review, select the [technical writer](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups) assigned to the stage.
 
 When the MR is approved, add the `Ready` label before merging.
 
@@ -1317,7 +1317,7 @@ This video will walk you through the process of making an announcement:
       If the entry is not actionable, delay the deprecation or change announcement until there is an action available for users to address the change.
 1. Assign reviewers as recommended in the template.
 1. Set the `breaking_change` value to `true` and add the `~"breaking change"` label to the MR. If the deprecation or planned change will not cause a breaking change (rare, but possible), use `false` and do not add the label.
-1. Assign the MR to the technical writer [assigned to the stage](/handbook/product/ux/technical-writing/#designated-technical-writers).
+1. Assign the MR to the technical writer [assigned to the stage](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups).
 
 ##### Reviewing and merging the announcement
 
@@ -1355,7 +1355,7 @@ To edit an existing entry:
 1. Find and edit the `.yml` file in the [`data/deprecations`](https://gitlab.com/gitlab-org/gitlab/-/tree/master/data/deprecations) directory.
 1. Create a merge request for the change, and use the [Deprecations](https://gitlab.com/gitlab-org/gitlab/-/tree/master/.gitlab/merge_request_templates/Deprecations.md) MR template for your change.
 1. Assign reviewers as recommended in the template.
-1. Assign the MR to the technical writer [assigned to the stage](/handbook/product/ux/technical-writing/#designated-technical-writers). (By the Thursday, 1 week before release if revising an entry for the upcoming release)
+1. Assign the MR to the technical writer [assigned to the stage](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups). (By the Thursday, 1 week before release if revising an entry for the upcoming release)
 1. The TW Reviewer reviews the content, adds a commit that [updates the docs](#update-the-deprecations-doc), and merges the MR. (By the Thursday, 1 week before release)
 
 ---
@@ -1386,7 +1386,7 @@ Apply the following labels to the MR:
 - `release post item`
 - `release post item::upgrades`
 
-For review, select the [technical writer](/handbook/product/ux/technical-writing/#designated-technical-writers) assigned to the stage.
+For review, select the [technical writer](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups) assigned to the stage.
 
 When the MR is approved, add the `Ready` label before merging.
 

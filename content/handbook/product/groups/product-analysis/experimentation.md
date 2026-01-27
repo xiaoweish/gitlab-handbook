@@ -7,7 +7,7 @@ description: Overview of PDI's approach to experimentation
 
 At GitLab, we have a unique approach to experimentation that is built in-house by our incredible development team. The reason we use this approach is to uphold our commitment to our users and customers to protect their privacy. This custom approach leads to some challenges that are not experienced with more commonly used 3rd party experimentation tools. Due to this reality, experimentation at GitLab must be approached with a high level of intentionality and forethought. The purpose of this handbook page is to create some guidelines around experimentation to avoid common errors and to define best practices.
 
-In order to increase our [velocity](/handbook/engineering/development/growth/#experiment-cadence)
+In order to increase our velocity
 while maintaining our ability to learn from experiments, the GitLab Growth stage (including the
 Product Analysis group) is adopting a new framework for designing and analyzing experiments. This
 framework is adapted from the work of data scientist [Danielle Nelson](https://www.linkedin.com/in/daniellevnelson/).

@@ -229,7 +229,7 @@ or automated.
 
 ### Prioritizing technical decisions
 
-Please see the [Product Management section](/handbook/product/product-processes/#how-we-prioritize-work) that governs how they prioritize work, and also should guide our technical decision making.
+Please see the [Product Management section](/handbook/product/product-processes/cross-functional-prioritization/) that governs how they prioritize work, and also should guide our technical decision making.
 
 Despite the high priority of velocity to our project and our company, there is one set of things we must prioritize over it: GitLab availability & security. Neither we, nor our customers, can run an Enterprise-grade service if we are willing to risk users' productivity and data.
 
@@ -304,7 +304,7 @@ roadmap and could be shipped within the GitLab Project).
 
 #### Dogfooding Process
 
-Follow the [dogfooding process described in the Product Handbook](/handbook/product/product-processes/#dogfooding-process) when considering building a tool outside of GitLab.
+Follow the [dogfooding process described in the Product Handbook](/handbook/product/product-processes/dogfooding-for-r-d/) when considering building a tool outside of GitLab.
 
 ### Code Quality and Standards
 

@@ -72,7 +72,7 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 ### Senior Pricing Analyst
 
-The Senior Pricing Analyst role reports to the [Director of Pricing](/job-families/product/pricing/#sr-director-of-pricing).
+The Senior Pricing Analyst role reports to the [Director of Pricing](#director-of-pricing).
 
 #### Senior Pricing Analyst Job Grade
 
@@ -86,7 +86,7 @@ The Senior Pricing Analyst is a [grade 7](/handbook/total-rewards/compensation/c
 
 ### Senior Pricing Manager
 
-The Senior Pricing Manager brings pricing and packaging domain expertise, contributing to the overall success of the monetization strategy of GitLab.  This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization)
+The Senior Pricing Manager brings pricing and packaging domain expertise, contributing to the overall success of the monetization strategy of GitLab.  This role reports to the [VP of Product Monetization](/job-families/product/product-leadership/#monetization)
 
 #### Senior Pricing Manager Responsibilities
 
@@ -122,7 +122,7 @@ Candidates for this position can expect the hiring process to follow the order b
 
 ### Principal Pricing Manager
 
-The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing initiatives. This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization).
+The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing initiatives. This role reports to the [VP of Product Monetization](/job-families/product/product-leadership/#monetization).
 
 #### Principal Pricing Manager Responsibilities
 
@@ -160,7 +160,7 @@ Additional details about our process can be found on our [hiring page](/handbook
 
 ### Director of Pricing
 
-The Director of Pricing reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization)
+The Director of Pricing reports to the [VP of Product Monetization](/job-families/product/product-leadership/#monetization)
 
 #### Director of Pricing Responsibilities
 

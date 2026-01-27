@@ -15,10 +15,10 @@ The GitLab Product team includes team members at various levels of [Product Mana
 
 | Level | Job Titles| Hierarchy Scopes |
 | ----- | ------------ | ---------------- |
-| IC | [Product Manager](/job-families/product/product-manager/#intermediate-product-manager), [Senior PM](/job-families/product/product-manager/#senior-product-manager), [Principal PM](/job-families/product/product-manager/#principal-product-manager) | Group, Stage |
+| IC | [Product Manager](/job-families/product/product-manager/#product-manager), [Senior PM](/job-families/product/product-manager/#senior-product-manager), [Principal PM](/job-families/product/product-manager/#principal-product-manager) | Group, Stage |
 | Manager | [Group Manager Product](/job-families/product/product-management-leadership/#group-manager-product-gmp), [Director of Product](/job-families/product/product-management-leadership/#director-of-product-management) | Collection of Groups, Stage, Section |
 | Director | [Director of Product](/job-families/product/product-management-leadership/#director-of-product-management), [Senior Director of Product](/job-families/product/product-management-leadership/#senior-director-of-product-management) | Section, Collection of Sections |
-| Senior Leader | [VP](/job-families/product/product-management-leadership/#vp-of-product-management) | All Sections (though depending on scope and business need, can also cover less) |
+| Senior Leader | [VP](/job-families/product/product-leadership/#vp-of-product-management) | All Sections (though depending on scope and business need, can also cover less) |
 | Executive | Chief Product Officer | Entire Function |
 
 ---
@@ -77,7 +77,7 @@ planned, not come up with every idea or change.
 
 The job requirements and expectations for [Product Managers, Sr. Product Managers, and Principal Product Managers](/job-families/product/product-manager/), [Group Manager, Product Management](/job-families/product/product-management-leadership/#group-manager-product-gmp)
 [Director of Product](/job-families/product/product-management-leadership/#director-of-product-management) and
-[VP of Product](/job-families/product/product-management-leadership/#vp-of-product-management) are outlined in our job families pages.
+[VP of Product](/job-families/product/product-leadership/#vp-of-product-management) are outlined in our job families pages.
 
 As product managers progress in their product career, we encourage our product managers to take on new challenges by moving to new product areas. Alternatively, IC PMs are encouraged to apply for roles in the management track and vice versa.
 
@@ -117,7 +117,7 @@ projects:
 * customers.gitlab.com
 * version.gitlab.com
 
-This includes the entire stack and all its facets. The product team needs to weigh and prioritize not only bugs, features, regressions, and performance, but also architectural changes and other aspects required for ensuring GitLab's excellence. Product managers are the [DRIs](/handbook/people-group/directly-responsible-individuals/) for overall work prioritization but work collaboratively with their EM, UX, and QEM stable counterparts to ensure the right priorities from each [work type](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) are considered as [each has a different DRI](/handbook/product/product-processes#prioritization-for-feature-maintenance-and-bugs).
+This includes the entire stack and all its facets. The product team needs to weigh and prioritize not only bugs, features, regressions, and performance, but also architectural changes and other aspects required for ensuring GitLab's excellence. Product managers are the [DRIs](/handbook/people-group/directly-responsible-individuals/) for overall work prioritization but work collaboratively with their EM, UX, and QEM stable counterparts to ensure the right priorities from each [work type](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) are considered as [each has a different DRI](/handbook/product-development/how-we-work/roles-and-responsibilities/).
 
 ## Learning and Development for Product Management
 

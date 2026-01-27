@@ -23,9 +23,7 @@ a high paced, pragmatic way of working. And everything we do is [in the open](/h
 We recommend looking at our [about page](/handbook/company/) and at the
 [Product Data Insights handbook](/handbook/product/groups/product-analysis/) to get started.
 
-<a id="base-pa-requirements"></a>
-
-### Base Requirements Across All Levels
+### Base Requirements Across All Levels {#base-pa-requirements}
 
 - 3+ years of data analysis experience, leveraging descriptive and predictive data techniques
 - 2+ years of experience focused on feature and usage metrics, A/B testing, conversion and
@@ -70,9 +68,7 @@ Read more about GitLab [Job Grades](/handbook/total-rewards/compensation/compens
 
 The Product Analyst position is a [grade 6](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-<a id="base-pa-expectations"></a>
-
-##### Expectations
+##### Expectations {#base-pa-expectations}
 
 **Collaborate with product teams**
 
@@ -135,9 +131,7 @@ their assigned product team
 other teams to self-serve on product data
 - Help connect the dots across disparate bodies of work across the Data program
 
-<a id="senior-pa-requirements"></a>
-
-##### Requirements
+##### Requirements {#senior-pa-requirements}
 
 Senior Product Analysts are expected to meet the [base requirements](#base-pa-requirements),
 with the experience requirements adjusted to:

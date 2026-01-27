@@ -149,7 +149,7 @@ This content is divided into five key competencies for Product Managers.
 
 <hr>
 
-## <a id="discovery"></a>💡 Discovery
+## 💡 Discovery {#discovery}
 
 ---
 
@@ -306,7 +306,7 @@ This content is divided into five key competencies for Product Managers.
 <br>
 <br>
 
-## <a id="delivery"></a> 🚀 Delivery
+## 🚀 Delivery {#delivery}
 
 ---
 
@@ -388,7 +388,7 @@ _Please contribute your favorite resources here_
 - Join the iteration office hours GitLab Team Meeting: [Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_6ekbk8ffqnkus3qpj9o26rqejg%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 - Watch the videos from [the Iteration playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqJOf21O9cbAMxtpUpdLFoZ)
 
-## <a id="business-acumen"></a> 📈 Business acumen
+## 📈 Business acumen {#business-acumen}
 
 ---
 
@@ -460,7 +460,7 @@ _Please contribute your favorite resources here_
 <br>
 <br>
 
-## <a id="communication"></a> 💬 Communication
+## 💬 Communication {#communication}
 
 ---
 
@@ -528,7 +528,7 @@ _Please contribute your favorite resources here_
 <br>
 <br>
 
-## <a id="team-management"></a> 🤝 Team management
+## 🤝 Team management {#team-management}
 
 ---
 
@@ -621,7 +621,7 @@ _Please contribute your favorite resources here_
 <br>
 <br>
 
-## <a id="team-management"></a> 🧑‍💻 DevOps
+## 🧑‍💻 DevOps {#devops}
 
 ### Kubernetes
 

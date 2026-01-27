@@ -8,7 +8,7 @@ An organization archetype is a typical example of an organizational setup. In ou
 
 ### How do you use organization archetypes as a Product Manager?
 
-An organization archetype can be considered an additional layer to an end-user's demographics alongside [personas](.../personas). When collecting insights during interviews, it would be useful to understand the context of the user within their role and organization via organization archetypes.
+An organization archetype can be considered an additional layer to an end-user's demographics alongside [personas](../_index.md). When collecting insights during interviews, it would be useful to understand the context of the user within their role and organization via organization archetypes.
 
 ## Cloud Infrastructure Resourcing
 

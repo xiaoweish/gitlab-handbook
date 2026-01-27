@@ -7,7 +7,7 @@ This job family represents all Managers in the Product Management department. Th
 directly or indirectly GitLab team members performing in the role of [Product Manager](/job-families/product/product-manager/).
 These roles are responsible for managing and building teams which focus on specific specialties as part
 of GitLab's [product hierarchy](/handbook/product/categories/#hierarchy)
-([sometimes encompassing entire stages or a section](/handbook/product/product-leaders/product-leadership/#product-organizational-structure)).
+([sometimes encompassing entire stages or a section](/handbook/product/product-leaders/product-leadership/#general-product-organizational-structure)).
 
 ## References
 
@@ -56,7 +56,7 @@ The Group Manager, Product is a [grade 9](/handbook/total-rewards/compensation/c
 - Coach Product Managers through their [responsibilities](/job-families/product/product-manager/#responsibilities)
 - Ensure PMs receive regular [CDF](/handbook/product/product-management/product-cdf-competencies/) feedback and, if desired, Career Coaching
 - Ensure that Product Managers participate in [Validation](/handbook/product-development/how-we-work/product-development-flow/#validation-track) and [Build](/handbook/product-development/how-we-work/product-development-flow/#build-track) track activities while following our product principles so that our Product Performance indicators are met
-- Enable product managers to make the most effective decisions when [prioritizing R&D investment](/handbook/product/product-processes/#how-we-prioritize-work) in their [product groups](/handbook/company/structure/#product-groups) so that our upcoming releases contain relevant enhancements for our customers, users, prospects and us.
+- Enable product managers to make the most effective decisions when [prioritizing R&D investment](/handbook/product/product-processes/cross-functional-prioritization/) in their [product groups](/handbook/company/structure/#product-groups) so that our upcoming releases contain relevant enhancements for our customers, users, prospects and us.
 - Convene a set of stable counterparts for your assigned [Product Hierarchy](/handbook/product/categories/#hierarchy) and Use Cases to ensure R&D and GTM [KPIs](/handbook/company/kpis/) are met
 - Join customer and partner visits that spawn ideas for new features
 - Ensure PMs develop an understanding of the market for their categories, including ensuring that the [DevOps tools](https://about.gitlab.com/why-gitlab/) and category directions relevant to their markets are up to date
@@ -261,7 +261,7 @@ Product Leadership is responsible for building the capacity and capability of th
 1. Our global [Product KPIs](/handbook/company/kpis/#product-kpis)
 1. Job satisfaction of the team members who report to them (as measured by annual employee engagement survey)
 1. Hiring versus plan and [new hire location factor](https://internal.gitlab.com/handbook/company/performance-indicators/product/#new-hire-location-factor)
-1. IACV attained by assigned [use case](/handbook/marketing/use-cases/#specific-use-cases) as designated in `Why GitLab` of opportunity [Command Plans](/handbook/sales/command-of-the-message/command-plan/) ([Dashboard](https://app.periscopedata.com/app/gitlab/705822/Product-Management-+-Sales-Opportunity-Feedback)).
+1. IACV attained by assigned [use case](/handbook/marketing/use-cases/) as designated in `Why GitLab` of opportunity [Command Plans](/handbook/sales/command-of-the-message/command-plan/) ([Dashboard](https://app.periscopedata.com/app/gitlab/705822/Product-Management-+-Sales-Opportunity-Feedback)).
 
 In addition, some roles have role-specific activities and performance indicators.
 

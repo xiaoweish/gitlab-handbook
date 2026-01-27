@@ -18,7 +18,7 @@ Product Managers are responsible for helping determine and maintain the optimal 
 
 ### Pricing Tiers
 
-The [CEO is the DRI for pricing and tiers](/handbook/company/pricing/#departments). This includes any changes that directly impact how we charge customers under our licensing model, such as a [change to how we handle active users](https://gitlab.com/gitlab-org/gitlab/issues/22257). GitLab leverages a [buyer-based *open core*](/handbook/company/pricing/#buyer-based-open-core) pricing model. Please review the entirety of the [stewardship](/handbook/company/stewardship/) and [pricing model](/handbook/company/pricing/) pages before making any determinations as to which tier a given feature should go in.
+The [CEO is the DRI for pricing and tiers](/handbook/company/pricing/#departments-and-decision-making). This includes any changes that directly impact how we charge customers under our licensing model, such as a [change to how we handle active users](https://gitlab.com/gitlab-org/gitlab/issues/22257). GitLab leverages a [buyer-based *open core*](/handbook/company/pricing/#buyer-based-open-core) pricing model. Please review the entirety of the [stewardship](/handbook/company/stewardship/) and [pricing model](/handbook/company/pricing/) pages before making any determinations as to which tier a given feature should go in.
 
 #### Determining the tier of a new feature
 
