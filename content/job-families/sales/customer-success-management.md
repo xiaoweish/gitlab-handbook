@@ -1,5 +1,5 @@
 ---
-title: "Customer Success Management"
+title: "Customer Success Management (CSM)"
 description: "The Customer Success Management (CSM) team focuses on the themes of align, enable, and expand."
 ---
 
