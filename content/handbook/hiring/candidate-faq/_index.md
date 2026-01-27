@@ -174,6 +174,26 @@ Please note that not every member of the team will be observing that holiday, so
 1. If you need to reschedule, follow the special instructions in your confirmation email if the interview is within 24 hours. You can also email ces@gitlab.com anytime.
 {{% /details %}}
 
+## Metaview: Our AI Interview Assistant
+
+During interviews, we use Metaview, an AI note-taking assistant, to capture the conversation. This allows our interviewers to stay fully present and engaged with you, rather than being distracted by typing notes.
+
+### Opting Out
+
+You can opt out of using Metaview at any time before your interview by using the link in your interview confirmation email or calendar invite. Your decision to opt out will not affect your candidacy or evaluation in any way.
+
+### Data Retention
+
+- **Video:** Not recorded or retained
+- **Audio:** Kept for 30 days only (to verify transcript accuracy), then deleted
+- **Transcript and notes:** Retained for 3 years to align with our hiring records policy
+
+All data is encrypted and processed pursuant to global data protection laws and regulations, and processed according to [GitLab's Recruitment Privacy Policy](/handbook/hiring/candidate-faq/recruitment-privacy-policy/).
+
+### Important to Know
+
+Metaview is only a transcription tool. It does not evaluate your responses, make hiring recommendations, or influence decisions in any way. All hiring decisions are made entirely by our team members. Metaview also does not use your interview data for AI training purposes.
+
 ## References
 
 ### How references are conducted
