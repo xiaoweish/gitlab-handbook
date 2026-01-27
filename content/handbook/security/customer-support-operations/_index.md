@@ -21,6 +21,8 @@ The purpose of Customer Support Operations is to enable GitLab to provide deligh
 | [Alyssa Villa](https://gitlab.com/avilla4) | Customer Support Operations Specialist |
 | [Dylan Tragjasi](https://gitlab.com/dtragjasi) | Customer Support Operations Specialist |
 | [Sarah Cole](https://gitlab.com/Secole) | Customer Support Operations Specialist |
+| [Nabeel Bilgrami](https://gitlab.com/nabeel.bilgrami) | Customer Support Operations Specialist |
+| [Rene Verschoor](https://gitlab.com/rverschoor) | Customer Support Operations Specialist |
 
 ## Working with us
 
