@@ -123,7 +123,7 @@ The verification phase serves as a quality gate to ensure vulnerabilities are pr
 ## PSIRT Release Workflow
 
 Patch releases are a shared engineer and analyst responsibility.
-Refer to the [General process for the application security team in patch releases](/handbook/security/product-security/psirt/runbooks/security-engineer/) for general information and [AppSec Patch Release Duties](https://internal.gitlab.com/handbook/security/product_security/application_security/runbooks/security_release/) for specific steps.
+Refer to the [General process for the product security incident response team in patch releases](/handbook/security/product-security/psirt/runbooks/security-engineer/) for general information and [PSIRT Patch Release Duties](https://internal.gitlab.com/handbook/security/product_security/psirt/runbooks/security_release/) for specific steps.
 
 ## PSIRT Post-Release Workflow
 
