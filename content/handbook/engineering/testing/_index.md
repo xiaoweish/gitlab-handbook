@@ -137,7 +137,7 @@ our established request process:
 #### Test Health and Pipeline Stability
 
 - [Flaky Tests](flaky-tests/_index.md) - Automated detection and reporting
-  - [Automated Reporting for the most flaky tests](flaky-tests/_index.md#automated-reporting-of-top-flaky-test-files) - Weekly assignments for high-impact flaky tests
+  - [Reporting of Top Flaky Test Files](flaky-tests/_index.md#reporting-of-top-flaky-test-files) - Weekly assignments for high-impact flaky tests
 - [Product Engineer guide to E2E test failure issues](guide-to-e2e-test-failure-issues.md)
 - [Unhealthy Tests (Developer Docs)](https://docs.gitlab.com/development/testing_guide/unhealthy_tests/) - Technical debugging reference for GitLab contributors
 - [🪄 Debug MR Test Failures with Duo](using-duo-to-debug-test-failures-in-mrs.md) - Use Duo to quickly diagnose and fix test failures in your MR
