@@ -3,7 +3,8 @@ owning-stage: "~devops::data stores" # because Tenant Scale is under this
 title: 'Cells ADR 006: Use Geo for Disaster Recovery'
 toc_hide: true
 ---
-[**Deprecated**]
+
+**Note:** This ADR reflects an earlier approach. The current decision is documented in [024_disaster_recovery_cells.md](024_disaster_recovery_cells.md)
 
 ## Context
 

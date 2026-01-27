@@ -25,7 +25,7 @@ This approach implies:
 - Restore workflows must be automated, repeatable, and regularly exercised.
 - Recovery is performed by creating a new cell rather than attempting in-place repair of a failed one.
 
-Backup data stored in AWS Vault will be considered the source of truth for disaster recovery operations.
+Backup data stored in AWS will be considered the source of truth for disaster recovery operations.
 
 ## Consequences
 
@@ -38,12 +38,12 @@ Backup data stored in AWS Vault will be considered the source of truth for disas
 
 ### Negative
 
-- Recovery is not instantaneous; RTO and RPO are bounded by tenant provision and restore time.
+- Unlike Geo, RTO will be bounded by tenant provision and restore time which will be longer than a Geo failover.
 - Data loss up to the last successful backup is possible.
 - Restore workflows must be reliable; failures in restore tooling directly impact RTO.
 
 ### Operational Implications
 
 - Backup freshness and integrity must be continuously monitored
-- Restore procedures must be documented, automated, and owned by the Cells/Tenant Services team
+- Restore procedures must be documented and automated.
 - Regular disaster recovery exercises are required to ensure backups are usable under real conditions
