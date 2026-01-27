@@ -252,3 +252,58 @@ By providing a comprehensive summary of your review process, concerns, and cover
 - More efficient resolution of any concerns or questions raised during the review
 
 A well-documented MR review not only helps in the immediate code review process but also contributes to the overall quality and maintainability of the project in the long run.
+
+### Collaborative Review Process
+
+An AppSec engineer conducting a review may include one or more additional application security engineers at their discretion when any of the following situations arise:
+
+- **Complex architecture or multi-component systems**: Reviews involving intricate system architectures, microservices interactions, or features spanning multiple GitLab components
+- **Specialized domain knowledge requirements**: When the review requires specific expertise in areas
+- **Blocked or stalled review process**: When the primary reviewer encounters obstacles that could benefit from fresh perspective or additional expertise
+- **High-risk or critical security features**: Reviews involving priority::1 issues, especially those handling RED data or core authentication/authorization mechanisms
+- **Time-sensitive reviews requiring parallel analysis**: When review timelines are compressed and multiple engineers can work on different aspects simultaneously
+- **Second opinion validation**: For reviews where the primary engineer wants to validate findings or approach with a peer
+- **Mentoring and knowledge transfer**: When involving a less experienced engineer for learning purposes, or when documenting institutional knowledge
+- **Cross-team boundary reviews**: Features that span multiple product areas where different engineers have established relationships with different development teams or have performed stable counterpart work with them
+
+#### Collaboration Process
+
+When an appsec engineer adds additional engineers in a review:
+
+1. Assignment and Communication:
+   - Update the AppSec review issue to reflect the collaborative approach
+   - Clearly define roles and responsibilities for each participating engineer
+   - Add the `~collaboration::multi-engineer` label to track collaborative reviews
+
+2. Coordination Methods:
+   - Use threaded discussions in the review issue for asynchronous coordination
+   - Schedule focused sync meetings for complex discussions when needed or an exchange of ideas, which would clutter the MR discussion 
+   - Whenever possible, establish clear ownership for different review aspects (e.g., one engineer focuses on threat modeling, another on code review)
+3. Documentation Standards:
+   - Each participating engineer should document their specific contributions and findings
+   - Maintain a collaborative review log within the issue
+
+#### Review Contributor Documentation Template
+
+Add this to the standard review template:
+```
+## Review Contributors
+- **Primary Reviewer**: @username (Overall coordination, [specific areas])
+- **Additional Reviewers**: 
+  - @username2: [specific contribution, e.g., "Cryptographic implementation analysis, 30% effort"]
+  - @username3: [specific contribution, e.g., "Threat modeling and architecture review, 20% effort"]
+
+## Collaboration Summary
+[Brief description of how the review was divided and coordinated]
+```
+
+#### Metrics and Tracking
+
+Add tracking labels to measure collaborative review effectiveness:
+
+- `~collaboration::single-engineer` (default)
+- `~collaboration::multi-engineer`
+- `~collaboration::mentoring`
+- `~collaboration::domain-expert`
+
+This approach ensures that collaboration enhances rather than complicates the review process while maintaining accountability and consistency in security assessments. 
