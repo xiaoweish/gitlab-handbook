@@ -16,7 +16,7 @@ However, extracting information from these sources and incorporating it into a s
 
 By automating as much of the process as possible and utilizing scheduled CI/CD pipelines to run the automation regularly, we arrive at what we call __Continuous Planning__. This approach saves time and ensures that the presentation assets are always up-to-date and available to stakeholders at any time, shifting the focus from manual updates to continuous generation.
 
-See an [example success plan](https://example-company-success-plan-gitlab-sales-contin-3ced2975f21bc1.gitlab.io/).
+See an [example success plan](https://gitlab.com/gitlab-sales-continuous-planning/examples/example-company/example-company-success-plan).
 
 More information can be found in the [Continuous Planning open-source project](https://gitlab.com/gitlab-sales-continuous-planning).
 
