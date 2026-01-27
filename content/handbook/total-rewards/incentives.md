@@ -332,11 +332,9 @@ Visit our [GitLab Anniversary Gift](/handbook/people-group/celebrations/#anniver
 Every GitLab team member can request the [Ultimate](https://about.gitlab.com/pricing/#gitlab-com) tier for GitLab.com.
 In case a team member has separate private and work accounts on GitLab.com, they can request it for both. This incentive **does not** apply to groups owned by GitLab team members (Group-level Ultimate features such as epics will not be available for Ultimate GitLab team-member personal accounts, for instance).
 
-In order to request Ultimate, please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission. If you have questions about this process or don't see this upgrade after 2 hours please reach out in the [#it_help GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
+In order to request Ultimate, please [submit this form](https://docs.google.com/forms/d/e/1FAIpQLSddexI8VZTCiyxme1_7QtbQZ6WoIJRlHdaI2Gi6PD8Eti-DLQ/viewform). Your account(s) will be upgraded to the Ultimate tier within 2 hours of submission. If you have questions about this process or don't see this upgrade after 2 hours please reach out in the [`#it_help` GitLab slack channel](https://gitlab.slack.com/archives/CK4EQH50E).
 
-Separately, GitLab team members can request a single seat Ultimate plan group with [Duo Enterprise](https://about.gitlab.com/gitlab-duo/#addons) for their *personal* account. Do not change the [group path](https://docs.gitlab.com/user/group/manage/#change-a-groups-path) for this group. If the subscription expires and you are still a GitLab team member, please re-request it.
-
-*The process to request Duo Enterprise is still being implemented. Once ready, the incentive will be announced on Slack, and this paragraph will be updated. For progress, please follow [the proposal issue](https://gitlab.com/gitlab-com/people-group/total-rewards/-/issues/1860).*
+Additionally, GitLab team members can request a single seat Ultimate plan group with [Duo Enterprise](https://about.gitlab.com/gitlab-duo/#addons) for a single group on their personal account (the same account used for the Ultimate tier request above) by using the [`GitlabCom_Licensed_Demo_Group_Request` issue template](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?type=ISSUE&description_template=GitlabCom_Licensed_Demo_Group_Request).
 
 These options are provided to encourage using all our features whenever possible as part of [dogfooding](/handbook/values/#dogfooding) our product.
 
