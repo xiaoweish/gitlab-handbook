@@ -15,9 +15,9 @@ An epic is created at a group level and defines larger sets of work on a project
 
 1. Navigate to your **QA** group.
 
-1. In the left sidebar, select **Plan > Epics**.
+1. In the left sidebar, select **Plan > Work items**.
 
-1. Select **New epic**.
+1. Select **New item**.
 
 1. For the title, enter `My first epic`.
 

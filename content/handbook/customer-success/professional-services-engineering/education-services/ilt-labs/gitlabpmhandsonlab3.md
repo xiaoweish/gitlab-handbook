@@ -51,9 +51,9 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 ## Task B. Create issues for tracking work
 
-1. In your **Family Budget Calculator** project, click **Plan > Issues** from the left sidebar.
+1. In your **Family Budget Calculator** project, click **Plan > Work items** from the left sidebar.
 
-1. Click the **New issue** button.
+1. Click the **New item** button.
 
 1. In the title section, type `Third-party financial services integration`.
 
@@ -83,9 +83,9 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Repeat the previous 2 steps to apply the **Priority::Medium** and **Dev** labels to the issue.
 
-1. In the left pane, click **Plan > Issues**. You will see the issue you just created in the list along with its labels.
+1. In the left pane, click **Plan > Work Items**. You will see the issue you just created in the list along with its labels.
 
-1. Create a second issue by clicking **New issue** in the top right of the issue list page.
+1. Create a second issue by clicking **New item** in the top right of the issue list page.
 
 1. In the **Title** section, type `Backend services`.
 
@@ -103,9 +103,9 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Apply the following labels to the **Backend services** issue by clicking on the label, then click away from the metadata pane to apply the label to the issue: **Dev**, **Status::Open**, and **Priority::High**.
 
-1. In the left pane, click **Plan > Issues** to see both issues with their labels.
+1. In the left pane, click **Plan > Work items** to see both issues with their labels.
 
-1. Create a third issue by clicking **New issue** in the top right of the issue list page.
+1. Create a third issue by clicking **New item** in the top right of the issue list page.
 
 1. In the **Title** section, type `Frontend services`.
 
@@ -123,7 +123,7 @@ Issues are a core building block in GitLab that enable collaboration, discussion
 
 1. Apply the following labels to the **Frontend services** by clicking on the label, then click away from the metadata pane to apply the label to the issue: **Dev**, **Status::WIP**, and **Priority::High**.
 
-1. In the left pane, click **Plan > Issues** to see all 3 issues with their labels.
+1. In the left pane, click **Plan > Work items** to see all 3 issues with their labels.
 
 ## Lab Guide Complete
 
