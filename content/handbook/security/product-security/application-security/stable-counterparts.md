@@ -2,6 +2,9 @@
 title: "Application Security Stable Counterparts"
 ---
 
+> [!warning]
+> The Application Security Stable Counterparts program is deprecated. This page is left for reference only and is not to be used anymore.
+
 The overall goal of Application Security Stable Counterparts is to help
 integrate security themes early in the development process. This is intending
 to reduce the number of vulnerabilities released over the long term.
