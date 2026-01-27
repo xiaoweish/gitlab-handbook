@@ -147,12 +147,12 @@ Escalations are rare, but it's still important to have a plan to respond to requ
 
 ### Updating the list of participants
 
-When you add a team member to an existing rotation, the schedule recalculates automatically and may change who is currently on call. To keep the current shift intact, choose one of these options:
+When you add a team member to an existing rotation, the schedule recalculates automatically and may change who is currently on call. To keep the current shift intact, add the new team member(s) to the top of the list and choose one of these options:
 
 1. Click the deferral button that appears when adding the user
-1. Select the "delay changes" option
+1. Select the "delay changes" option and set the effective date to the end of the current shift
 
-Either choice will apply your changes at the next scheduled handover instead.
+This applies your changes at the next scheduled handover, with new team members taking the first shift in the updated rotation.
 
 ### Slack Channels
 
