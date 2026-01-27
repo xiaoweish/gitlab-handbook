@@ -87,7 +87,7 @@ Any purchase over $5,000 USD (or equivalent local currency) are not permissible.
 
 ### Conferences Training/Tuition and Membership fees for individual team members
 
-- These purchases must follow the [Growth and Development Benefit](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/) process.
+- These purchases must follow the [Growth and Development Benefit](/handbook/people-group/learning-and-development/growth-and-development/) process.
 - All Costs should be expensed via the Employee reimbursement process.
 
 ### Gift Card Purchases
@@ -101,7 +101,7 @@ Any purchase over $5,000 USD (or equivalent local currency) are not permissible.
 
 ### Marketing Events - Prizes and Gifts for external customers
 
-- All purchases related to Event Prizes and Gifts are not permitted. A Virtual Card request must be submitted through Zip and must comply with GitLab's [Gift and Contributions Policy](https://handbook.gitlab.com/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy).
+- All purchases related to Event Prizes and Gifts are not permitted. A Virtual Card request must be submitted through Zip and must comply with GitLab's [Gift and Contributions Policy](/handbook/legal/policies/gifts-contributions/#gifts-and-entertainment-policy).
 
 ### Meals relating to customer/partner dinners
 
