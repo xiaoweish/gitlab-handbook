@@ -145,7 +145,7 @@ In addition to the general requirements for [Application Security Engineers](#ap
 
 ### Security Manager, Application Security
 
-This position reports to the [Application Security Senior Manager](/job-families/security/security-platforms-architecture/application-security/) role at GitLab.
+This position reports to the [Application Security Senior Manager](/job-families/security/application-security/) role at GitLab.
 
 #### Job Grade
 
