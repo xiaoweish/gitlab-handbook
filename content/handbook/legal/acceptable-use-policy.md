@@ -24,7 +24,7 @@ By using our services, you agree to abide by the latest version of this policy, 
     - To access, modify, delete, or disseminate GitLab's or our users' confidential information.
     - In any other way that could significantly or repeatedly disrupt the experience of other users or otherwise cause harm.
 1. So our services, and those of others, run securely, and without disruption, you must not:
-    - Do anything to compromise, overburden, or otherwise impair our services or those of others, including using our services to mine or demonstrate proof-of-work for a cryptocurrency or blockchain, or for the primary purpose of distributing content.
+    - Do anything to compromise, overburden, or otherwise impair our services or those of others, including using our services to mine or demonstrate proof-of-work for a cryptocurrency or blockchain, for the primary purpose of distributing content, or for repeatedly or systematically bulk exporting your GitLab data except where permitted by applicable law. By "your GitLab data," we mean all code and other data provided by you or on your behalf through your use of GitLab.
     - Use our services such that your usage significantly exceeds that of other users of similar features, or in any other way that may impact our services' stability or availability.
     - Interfere with the security or integrity of, or seek to obtain unauthorized access to, any system, data or device.
     - Undertake any unauthorized scans, attacks, or penetration testing on our services or GitLab users.
