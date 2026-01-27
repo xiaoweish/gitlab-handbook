@@ -37,7 +37,7 @@ Process to be added below.
 
 ### JiHu engineering contact
 
-[MAO Chao](https://gitlab.com/chaomao) is the JiHu engineering contact
+[Shiyuan Chen](https://gitlab.com/shreychen) is the JiHu engineering contact
 for GitLab Inc. When GitLab Inc makes changes which requires JiHu to also
 change, MAO can help coordinate.
 
