@@ -5,7 +5,7 @@ description: Application Security Team Operations home page
 <!-- markdownlint-disable MD052 -->
 Last updated: May 27, 2025
 
-The [**Application Security Subdepartment**](../../security-platforms-architecture/application-security/) is made up of two teams, the [**Secure Development and Design Team**](sdd-services.md) and the [**Product Security Incident Response Team (PSIRT)**](psirt-services.md). These two teams work together to anticipate and prevent the introduction of vulnerabilities during design and development, as well as identify, assess, and respond to security vulnerabilities discovered in GitLab products and services.
+The [**Application Security Subdepartment**](../../../security-platforms-architecture/application-security/) is made up of two teams, the [**Secure Development and Design Team**](sdd-services.md) and the [**Product Security Incident Response Team (PSIRT)**](psirt-services.md). These two teams work together to anticipate and prevent the introduction of vulnerabilities during design and development, as well as identify, assess, and respond to security vulnerabilities discovered in GitLab products and services.
 
 ## Helpful Quicklinks for GitLab Engineers
 
