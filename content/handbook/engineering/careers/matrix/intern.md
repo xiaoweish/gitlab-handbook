@@ -14,9 +14,13 @@ title: "Engineering Career Framework: Intern"
 
 ### Intern Leadership Competencies
 
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
+
 {{% include "includes/engineering-careers/intern-leadership-competency.md" %}}
-  
+
 ### Intern Technical Competencies
+
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
 
 {{% include "includes/engineering-careers/intern-technical-competency.md" %}}
 

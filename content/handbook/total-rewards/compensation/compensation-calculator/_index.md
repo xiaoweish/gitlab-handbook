@@ -327,6 +327,24 @@ _Note: This table excludes Enterprise Sales, Commercial Sales, Channel Sales, an
 
 Dual career tracks can be added to each job family (regardless of division) when supported by data. Each individual contributor level above senior (grade 7) will have links to market examples of that level in the relevant section of the job family.
 
+##### Engineering Job Levels
+
+The Engineering Job Architecture was recently adjusted to use levels instead of grades as part of the [Job Architecture Project](/handbook/total-rewards/compensation/#job-architecture-project-update).
+
+Please refer to the [Engineering Job Leveling Matrix](https://theloop.gitlab.com/site/70d35807-248d-4f6e-91a5-622cd09d2331/page/79626fef-22a6-480c-ae20-66bd4a14557f) for the current functional and leadership competencies for each engineering job level.
+
+| Individual Contributor (IC) | Management         |
+|-----------------------------|--------------------|
+| P0 Intern                   |                    |
+| P1 Entry (not used)         |                    |
+| P2 Associate                |                    |
+| P3 Intermediate             | P4 Senior          |
+| P5 Staff                    | M3 Manager         |
+| P5b Senior Staff            | M4 Senior Manager  |
+| P6 Principal                | M5 Director        |
+| P7 Distinguished            | M6 Senior Director |
+| P8 Fellow                   | E1 Vice President  |
+
 ##### Sales/Sales Development
 
 | Grade    | Management      | Individual Contributor          |

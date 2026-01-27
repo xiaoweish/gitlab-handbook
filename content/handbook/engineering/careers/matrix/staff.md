@@ -15,9 +15,13 @@ title: "Engineering Career Framework: Staff"
 
 ### Staff Leadership Competencies
 
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
+
 {{% include "includes/engineering-careers/staff-leadership-competency.md" %}}
 
 ### Staff Technical Competencies
+
+Please refer to [Engineering Job Levels](/handbook/total-rewards/compensation/compensation-calculator/#engineering-job-levels) for current competencies.
 
 {{% include "includes/engineering-careers/staff-technical-competency.md" %}}
 
