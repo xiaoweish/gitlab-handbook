@@ -34,9 +34,21 @@ The PSRR tracks systemic weaknesses, inadequate design choices, or functional lo
 
 ## PSRR Issues and Dashboard
 
-You can find this list in the [STORM repository](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=20) (internal), or [consult the dashboard here](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/7816349?label_name[]=Department%3A%3AProduct%20Security) (internal).
+You can find this list in the [STORM repository](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_date&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=20) (internal), or consult the following boards (internal):
+
+- [Board by workflow](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/9959116) - To transition candidates to VP approved
+- [Board by Department/Section](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/9234872) - Organize by organizational structure
+- [Board by Severity](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/boards/7816349?label_name%5B%5D=PSRR) - Prioritize by risk rating
+
+View the [PSRR Tableau Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/ProductSecurityRiskRegister/Dashboard) (internal) for risk analytics and trends.
 
 To create a new issue follow this [link](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/new?issuable_template=ProdSec%20StORM%20Risk%20Template) (internal). Make sure to reference the [guide to defining well-articulated risks](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks).
+
+## PSRR Strategy
+
+The Product Security Risk Register (PSRR) integrates risk treatment planning into GitLab'd quarterly Operating Model planning and reporting mechanisms using a top-down commitment approach. To allocate resources effectively, the core principle is to designate one single, most critical Product Security priority for each Functional Leader. The proposed priorities are based on a risk impact, the business roadmap, existing work, risk evidence, and estimated effort. We will exclude any work that is already committed. The final selection, or an alternative, will be determined by each Department.
+
+Security can act as a risk owner to drive risk reduction, even for efforts that rely on FL dependencies. These types of security-led efforts are not counted against the capacity allocated for a "Top 1 PSRR candidate," thus allowing FL resources to concentrate on new risks.
 
 ## Roles and Responsibilities
 
@@ -44,7 +56,7 @@ PSRR follows the [USRM roles and Authority Matrix](/handbook/security/security-o
 
 | Role | Responsibility |
 |------|----------------|
-| **Business risk owner** | Accountable for the overall risk related to the finding. Can make decisions on whether to remediate or accept the risk. Required approval level per USRM Authority Matrix. |
+| **Business risk owner** | DRI for the driving risk reduction and defining treatment plan. Risk acceptance requires approval level per USRM Authority Matrix. |
 | **Security risk owner** | Security team member accountable for validating the risk treatment plan and implementing risk monitoring. |
 
 ### PSRR-Specific Responsibilities
@@ -56,18 +68,18 @@ The SPA team is additionally responsible for these activities:
 - Conducting monthly reviews with Engineering and Security leadership.
 - Coordinating STORM alignment and escalation
 
+
 ## PSRR Workflow
 
 PSRR follows the USRM workflow with product security-specific stages:
 
 | Stage | Entry Criteria | Key Activities | Exit Criteria |
 |-------|---------------|----------------|---------------|
-| **Identified** | Risk discovered through assessment, incident, or escalation | - Score risk using STORM methodology<br> - Apply risk rating and scope labels <br>- Identify Business risk owner and Security risk owner | Risk scored with owner identified |
-| **Treatment plan defined** | Business risk owner acknowledged risk | - Select risk response <br>- Define KRIs and milestones<br>- Set target dates<br>- Obtain approvals (if needed)<br>- Apply health labels | Treatment plan approved with dates |
-| **In progress** | Treatment plan approved, resources allocated | - Execute treatment activities <br>- Onboard Technical Program Manager (if needed) <br>- Hold regular syncs<br>- Update health labels based on progress | Remediation activities completed |
-| **Blocked** | Work stopped due to dependency | - Document blocker in issue<br>- Escalate to remove blocker<br>- Update health-treatment label<br>- Set target unblock date | Blocker label removed |
+| **Finding Identified** | Risk discovered through assessment, incident, or escalation | - Score risk using STORM methodology<br> - Apply risk rating and scope labels <br>- Identify Business risk owner and Security risk owner | Risk scored with owner identified |
+| **Remediation plan** | Business risk owner acknowledged risk | - Select risk response <br>- Define KRIs and milestones<br>- Set target dates<br>- Obtain approvals (if needed)<br>- Apply health labels | Treatment plan approved with dates |
+| **Monitoring** | Treatment plan approved, resources allocated | - Execute treatment activities <br>- Onboard Technical Program Manager (if needed) <br>- Update epic status <br>- Update health labels based on progress | Remediation activities completed |
 | **Monitored** | Risk response is "Monitor" - no active remediation planned | - Track KRIs monthly<br>- Review risk score quarterly<br>- Assess for priority changes<br>- Update if new incidents occur | Risk priority increases OR risk accepted/closed |
-| **Risk accepted** | Formal acceptance process | - Follow USRM risk acceptance procedure<br>- Set periodic review per USRM schedule<br>- Monitor for changes | Acceptance recorded, review scheduled |
+
 | **Closed** | Remediation validated or risk eliminated | - Security risk owner validates effectiveness<br>- Document outcome<br>- Close issue | Risk within tolerance or eliminated |
 
 ## PSRR Risk Scoring
@@ -215,12 +227,12 @@ PSRR extends USRM labels with product security-specific labels for risk categori
 
 #### PSRR Owners
 
-- `Department::<group>|<section>|Engineering` - Department following [product categories](/handbook/product/categories/features/)
-- `Division::<team>` - Security division based on [security team structure](/handbook/security/)
+- `Department::<group>|<section>|Engineering or section::` - Department following [product categories](/handbook/product/categories/features/)
+- `security-owner::<team>` - Security team owning risk based on [security team structure](/handbook/security/)
 
 #### Workflow and status
 
-Refer to [USRM labels](/handbook/security/security-observations-risk-management/#usrm-label-reference)
+Refer to [USRM labels](/handbook/security/security-observations-risk-management/#usrm-label-reference) including `risk-acceptance::active` and `Blocked` labels.
 
 #### Health Indicators
 
@@ -246,18 +258,6 @@ PSRR adopts [GitLab Triage Bot](https://gitlab.com/gitlab-org/ruby/gems/gitlab-t
 - **Enforce PSRR labels** - Flags issues missing psrr-risk-rating, psrr-scope, or health-* labels
 - **Validate health indicators** - Ensures health labels match actual risk status (example: No owner but green status).
 
-## Reporting and Metrics
-
-### Monthly Reviews
-
-Product Security conducts monthly risk reviews with Engineering and Security leadership to discuss:
-
-- **Top Risks** - Highest priority PSRR risks requiring executive action or escalation
-- **Risk Distribution** - Breakdown by psrr-scope, severity, and health indicators
-- **Treatment Progress** - Remediation velocity, milestone completion, blockers
-
-Monthly reviews ensure alignment between Product Security and Engineering on risk priorities and resource allocation.
-
 ## Integration with STORM
 
 PSRR risks may escalate to [STORM](/handbook/security/security-assurance/security-risk/storm-program/) based on business impact and strategic alignment. All PSRR risks are also linked to their STORM related risk.
@@ -268,5 +268,6 @@ PSRR risks may escalate to [STORM](/handbook/security/security-assurance/securit
 - [Unified Security Risk Management (USRM)](/handbook/security/security-observations-risk-management/)
 - [USRM Authority Matrix](/handbook/security/security-observations-risk-management/#authority-matrix)
 - [Risk Drafting Guidance](/handbook/security/security-assurance/security-risk/storm-program/#risk-drafting-guidance)
-
+- [PSRR Wiki - Functional Leader Views](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/wikis/Product-Security-Risk-Register) (internal)
+- [PSRR Treatment Plan Template](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/comment_templates/1001048) (internal)
 ---
