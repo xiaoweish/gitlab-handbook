@@ -223,7 +223,7 @@ Labels:
 ### 5. Accelerator Review Stage
 
 **Labels:**  
-`workflow| scheduling → workflow| in review`
+`workflow| scheduling → workflow| review`
 
 - Represents the review and refinement process.
 - Ensures Accelerators meet quality standards and deliver intended outcomes.
@@ -231,7 +231,7 @@ Labels:
 ### 6. Peer Review Stage
 
 **Labels:**  
-`workflow| in review → Issue closed`
+`workflow| review → Issue closed`
 
 - Issues are reviewed by peers.
 - The stage is exited once the issue is closed.
@@ -249,7 +249,7 @@ To streamline the development of Accelerators and make the process more actionab
 The CSA Issue Board provides a Kanban-style view of Accelerator states, making it easy to track progress.  
 
 - **Kanban Workflow**:  
-  Organize issues by labels (e.g., `workflow| in progress`, `workflow| in review`) and track them through stages like Backlog, Validation, Planning, and Development.  
+  Organize issues by labels (e.g., `workflow| in progress`, `workflow| review`) and track them through stages like Backlog, Validation, Planning, and Development.  
 
 - **Pull-Based Workflow**:  
   Developers can self-assign tasks based on their bandwidth, ensuring balanced workloads and reducing bottlenecks.
@@ -267,7 +267,7 @@ GitLab's Value Stream Analytics offers key insights into the Accelerator develop
   - Example: If the average `workflow| in progress` stage duration is 2 weeks, you can plan delivery milestones accordingly.  
 
 - **Optimize Processes**:  
-  Spot bottlenecks, such as extended time in `workflow| in review`, and refine review processes.  
+  Spot bottlenecks, such as extended time in `workflow| review`, and refine review processes.  
 
 ### 3. Example: Balancing Workloads with VSA  
 
