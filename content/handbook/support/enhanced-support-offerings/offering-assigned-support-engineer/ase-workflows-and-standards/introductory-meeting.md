@@ -15,7 +15,7 @@ for signing that contract.
 
 With that purpose in mind, the ASE and their manager should work with the
 account team to schedule an hour-long introductory meeting with key members of
-the customer's team, idealy on the first business day of the SOW or soon thereafter.
+the customer's team, ideally on the first business day of the SOW or soon thereafter.
 
 ## **Optional** Pre-introductory meeting between ASE and CSA
 
