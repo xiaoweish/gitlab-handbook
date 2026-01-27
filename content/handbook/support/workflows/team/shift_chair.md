@@ -31,13 +31,14 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
 
 **At shift start**, run the Shift Chair script to identify, sort, and publish a prioritized ticket list using the following criteria:
 
-**Priority 1**: NEW tickets, breached or breaching FRT SLA within **shift hours** +1h*<br>
-**Priority 2**: OPEN EMEA tickets, BREACHED or breaching NRT SLO within **shift hours** +1h*<br>
-**Priority 3**: All other NEW or OPEN EMEA tickets within **EMEA hours** +1h*
+**Priority 1 (Immediate FRTs)**: NEW tickets, breached or breaching FRT SLA within **shift hours** +1h*<br>
+**Priority 2 (Transfers)**: All OPEN EMEA tickets, also known as ["Rehomes" or "Handovers"](../ticket-transfers.md)<br>
+**Priority 3 (Business Hours)**: All other NEW or OPEN EMEA tickets within **EMEA hours** +1h*
+**Priority 4 (Missing SLA & Outside BH)**: All other NEW EMEA tickets
 
 *The extra hour covers shift and region handovers
 
-**Expected Outcome**: Each ticket under Priorities 1 and 2 should have an assignee by the end of the shift, as long as sufficient engineers are available and have capacity for it.
+**Expected Outcome**: Each ticket under Priorities 1, 2 and 3 should have an assignee by the end of the shift, as long as sufficient engineers are available and have capacity for it.
 
 ### 2. Coordinate (Team Facilitation)
 
@@ -72,7 +73,7 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
 ### During Shift Hours
 
 - Each engineer SHOULD strive to assign at least 1 ticket from the EMEA priority list daily. When possible, take a second ticket to be Rehomed
-- FRTs, breached and near breach Rehome tickets SHOULD take precedence over any other ticket
+- FRTs breaching within shift hours, and any [Transferred tickets](../ticket-transfers.md) SHOULD take precedence over any other ticket
 - **Transparency**: Communicate which tickets you're taking from the priority list. If you're unable to take tickets or prefer to skip prioritization, indicate this with a brief explanation or even just an emoji - whatever level of detail feels appropriate.
 
 ### Outside Shift Hours
