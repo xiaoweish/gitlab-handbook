@@ -39,7 +39,7 @@ Backup data stored in AWS will be considered the source of truth for disaster re
 ### Negative
 
 - Unlike Geo, RTO will be bounded by tenant provision and restore time which will be longer than a Geo failover.
-- Data loss up to the last successful backup is possible.
+- Unlike Geo, RPO will be bounded by the time of the last successful backup which is configurable and will be longer than a Geo failover.
 - Restore workflows must be reliable; failures in restore tooling directly impact RTO.
 
 ### Operational Implications
