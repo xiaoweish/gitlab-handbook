@@ -354,8 +354,8 @@ type.configured_for?(:incident_management)  # Is this the incident type?
 
 ```ruby
 # Finding the designated type for a feature
-WorkItems::TypeProvider.new(namespace).service_desk_type
-WorkItems::TypeProvider.new(namespace).incident_type
+WorkItems::TypesFramework::Provider.new(namespace).service_desk_type
+WorkItems::TypesFramework::Provider.new(namespace).incident_type
 ```
 
 **Required widgets:**
@@ -363,7 +363,7 @@ WorkItems::TypeProvider.new(namespace).incident_type
 Types like `ticket` and `incident` have mandatory widgets needed for their associated features. These required widgets are:
 
 - Defined as part of the system-defined type definition
-- Inherited by converted custom types via `converted_from_system_defined_identifier`
+- Inherited by converted custom types via `converted_from_system_defined_type_identifier`
 
 **Related work:**
 
