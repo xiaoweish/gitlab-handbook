@@ -380,7 +380,7 @@ If the vulnerability impacts a dependency:
 1. Evaluate if the dependency (software library, system library, base image, etc.) can be upgraded *or* removed.
 1. Set the vulnerability status to "Confirmed".
 1. Release a new version of the analyzer with the dependency upgrade/removal and follow the process on [resolving a vulnerability](#resolving-a-vulnerability).
-1. If the dependency cannot be updated or removed then [SLA exception](/handbook/security/product-security/vulnerability-management/sla-exceptions/#sla-exception-procedures) can be requested to extend SLA based on the [circumstance](/handbook/security/product-security/vulnerability-management/sla-exceptions/#when-is-an-sla-exception-request-appropriate).
+1. If the dependency cannot be updated or removed then [SLA exception](/handbook/security/product-security/vulnerability-management/sla-exceptions/#sla-exception-procedure) can be requested to extend SLA based on the [circumstance](/handbook/security/product-security/vulnerability-management/sla-exceptions/#when-is-an-sla-exception-request-appropriate).
 
 #### Resolving a vulnerability
 
