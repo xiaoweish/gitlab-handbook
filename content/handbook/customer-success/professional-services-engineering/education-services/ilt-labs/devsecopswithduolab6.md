@@ -17,76 +17,76 @@ This lab showcases GitLab Duo Agent Platform, an AI-powered suite of tools desig
 
 1. Select the **Instance** tab.
 
-1. Select **Use template** next to the **GitLab Swag Shop**= template.
+1. Select **Use template** next to the **GitLab Swag Shop** template.
 
 1. In the Project name field, enter **DAP Demo**.
 
-Throughout this workshop, you will get AI-generated support from GitLab Duo Chat.
+1. Leave everything else as default and select **Create project**
+
+    Throughout this workshop, you will get AI-generated support from GitLab Duo Chat.
 
 1. In the upper-right corner, select the `Add new Chat` of GitLab Duo Chat icon.
 
 1. Select GitLab Duo. If you are already using the GitLab Duo agent, click **Current GitLab Duo Chat**.
 
-1. During this workshop we will be taking advantage of our new Agentic AI features, so please enable **Agentic mode (Beta)** at the bottom of the chat modal.
+    **NOTE:** If you didn't get the option of choosing the agent, it is probably because you are not using Agentic chat. If this is the case, simply click on the `Agentic` slider just above the input field to activate Agentic chat. Then repeat the step above.
 
 1. Type `/reset` to clear the context.
 
-1. Copy the below prompt into GitLab Duo agentic chat and send it. Next steps below the prompt blob
+1. Copy and paste the following prompt into chat:
 
-1. Copy and paste the following instructions into chat:
+    ```prompt
+    Read the file `issues_and_mrs_lvl-101.json` and create GitLab issues and merge requests.
 
-```prompt
-Read the file `issues_and_mrs.json` and create GitLab issues and merge requests.
+    **RULES:**
+    - Process items sequentially - finish one completely before starting the next
+    - Once an issue is created, move on (do NOT recreate)
+    - Skip labels entirely (not supported)
 
-**RULES:**
-- Process items sequentially - finish one completely before starting the next
-- Once an issue is created, move on (do NOT recreate)
-- Skip labels entirely (not supported)
+    **For each item in "issues" array:**
 
-**For each item in "issues" array:**
+    1. **Create Issue** - use "title" and "description" fields
+    2. **Create Branch** - use exact "source_branch" name, base from main
+    3. **Create MR** - use "mr_title", "mr_description" + "Closes #<issue_iid>", target main
+    4. **Add Note** - only if "add_note" is true, use "note_content"
 
-1. **Create Issue** - use "title" and "description" fields
-2. **Create Branch** - use exact "source_branch" name, base from main
-3. **Create MR** - use "mr_title", "mr_description" + "Closes #<issue_iid>", target main
-4. **Add Note** - only if "add_note" is true, use "note_content"
+    **Expected Result:**
+    - 3 issues
+    - 3 branches
+    - 3 MRs (each linked to its issue)
+    - 1 note on the third MR
 
-**Expected Result:**
-- 3 issues
-- 3 branches
-- 3 MRs (each linked to its issue)
-- 1 note on the third MR
+    **After completion, report:**
+    - Each issue IID and URL
+    - Each MR IID, URL, and linked issue
+    - Any errors encountered
+    ```
 
-**After completion, report:**
-- Each issue IID and URL
-- Each MR IID, URL, and linked issue
-- Any errors encountered
-```
-
-> These features are early access and prone to mistake. If you encounter an error /reset, or clicking **New GitLab Duo Chat** again can help
+    > These features are early access and prone to mistake. If you encounter an error /reset, or clicking **New GitLab Duo Chat** again can help
 
 1. If you are asked to `Approve` an action Duo Chat wants to execute, please do so.
 
-> Duo Chat will create issues, merge Request on existing branches for us, so that we have a project setup we can work with. It will be around 9 approvals you need to give, you are the HIL (human in the Loop). Then you will see as a closing statement a `Completion Report`
+    > Duo Chat will create issues, merge Request on existing branches for us, so that we have a project setup we can work with. It will be around 9 approvals you need to give, you are the HITL (Human in the Loop). Then you will see as a closing statement a `Completion Report`
 
 1. Once the Flow completes, view your issues and merge requests to see the tasks have been completed.
 
 Let's explore how GitLab Duo Chat can act as an intelligent agent to help with various development tasks:
 
-## Task C. Ask Duo Chat to analyze your current project
+## Task B. Ask Duo Chat to analyze your current project
 
 1. Using the right hand navigation options click the **Add New Chat** button, and select **GitLab Duo** as the agent we want to converse with.
 
 1. In the new chat window ask the following prompt:
 
-```prompt
-Analyze this project's structure and suggest improvements for maintainability and scalability
-```
+    ```prompt
+    Analyze this project's structure and suggest improvements for maintainability and scalability
+    ```
 
 1. Follow up after you read the output with this prompt
 
-```prompt
-Create an issue in this project based on your recommendations.
-```
+    ```prompt
+    Create an issue in this project based on your recommendations.
+    ```
 
 1. Approve the Tool usage and read the issue Duo has created.
 
@@ -96,17 +96,17 @@ Create an issue in this project based on your recommendations.
 
 1. Prompt in the chatbox with (make sure Agentic mode is switched on).
 
-```prompt
-Give me the Quick Wins for this project.
-```
+    ```prompt
+    Give me the Quick Wins for this project.
+    ```
 
 1. We see how AI understands the entire project context and prioritizes our work. Let us follow those recommendations of the agent, and continue working with our agent by typing in:
 
-```prompt
-Give me the link to the item in Priority 1.
-```
+    ```prompt
+    Give me the link to the item in Priority 1.
+    ```
 
-## Task D. Review the state of your project issues
+## Task C. Review the state of your project issues
 
 1. Open `Plan > Issues` using the menu on the left. You get a list with existing issues.
 
@@ -120,13 +120,13 @@ Which issues are missing estimates, due dates or assignees?
 
 Observe the results, which help you and your team to get a better grip on your project state.
 
-## Task E. Issue to MR Automation
+## Task D. Issue to MR Automation
 
 1. Still in the issues view (Plan > Issues), click the Add New Chat icon, in the upper-right corner and select the GitLab Duo Agent. Make sure Agentic mode is still selected.
 
-```prompt
-Create issue: Implement dark mode for the swag shop. A toggle button (moon/sun icon) in the navbar switches between light and dark theme. Dark mode must change background colors, text colors, and card styles across all pages. Use CSS custom properties, localStorage persistence, and respect prefers-color-scheme. Follow KISS principle from AGENTS.md.
-```
+    ```prompt
+    Create issue: Implement dark mode for the swag shop. A toggle button (moon/sun icon) in the navbar switches between light and dark theme. Dark mode must change background colors, text colors, and card styles across all pages. Use CSS custom properties, localStorage persistence, and respect prefers-color-scheme. Follow KISS principle from AGENTS.md.
+    ```
 
 1. You'll get a prompting response from Duo asking to create a work item / issue, click Approve.
 
@@ -138,7 +138,7 @@ Create issue: Implement dark mode for the swag shop. A toggle button (moon/sun i
 
 1. In the issue look for a button that says **Generate MR with Duo**, click this button.
 
-1. A pop up with `Issue to merge request #XXXXX created` appears. Click the **View** link. If this popup is not show you can click through **Build > Pipelines** and click into the running pipeline to track its progress.
+1. A pop up with `Issue to merge request #XXXXX created` appears. Click the **View** link. If this popup is not shown you can click through **Build > Pipelines** and click into the running pipeline to track its progress.
 
 1. Follow the activities that are being executed. It might take some time before you see activities popping up.
 
@@ -178,7 +178,7 @@ How can I modernize this Python application to use current best practices and fr
 
 1. Wait until the MR pipeline, visible under the pipelines tab in the MR, completes.
 
-## Task F. Automated Code Review
+## Task E. Automated Code Review
 
 Remember, our Daily Compass had stated: `Code Reviews needed`, you can also review their answer in the chat history of GitLab Duo Chat. In the right bar of the new GitLab UI click the button `GitLab Duo Chat history`. Go to `Give me the Quick Wins for this project` and you are back in this conversation to review.
 
