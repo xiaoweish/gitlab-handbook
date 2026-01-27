@@ -392,9 +392,9 @@ Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.
 4. **Use the appropriate capture type** – Navattic supports two types of screen captures:
    - **Web captures** (preferred) create an in-product experience.
    - **Screenshots** should be used for non-web-based applications (e.g., IDEs).
-5. **Set the correct resolution** – When capturing in Chrome, set your browser to **1680x1050 (Full HD)**. You can use [Window Resizer](https://chromewebstore.google.com/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh) to adjust the resolution.
+5. **Set the correct resolution** – When capturing in Chrome, set your browser to **1440x900**, which is Navattic's recommended resolution. You can use the built-in resize tool in the Navattic recording toolbar to adjust the resolution.
 6. **Include a call to action** – The final step should feature a **CTA**, typically a **Free Trial** link.
-7. **Use Beacons to highlight elements** – Apply the **Highlight** appearance setting to emphasize key elements.
+7. **Consider using Beacons to highlight relevant elements** – Apply the **Highlight** appearance setting to emphasize key elements.
 8. **Enable keyboard navigation** – This features in the tour settings allows users to navigate the tour using arrow keys for a smoother experience.
 9. **Use Presenter Mode** – This feature hides pop-ups when necessary, ensuring a cleaner visual presentation.
 10. **Set pop-ups appropriately**:
@@ -414,6 +414,20 @@ If your team has special requirements for tours and you want to develop tours wi
 - To request access, open an [issue](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?issuable_template=other-activities)
 
 For questions or assistance, reach out to us in our team channel: [#dev-advocacy-team](https://app.slack.com/client/T02592416/CMELFQS4B).
+
+#### Adding a new Navattic user (Developer Advocacy team process)
+
+This section provides instructions for the Developer Advocacy team to onboard new team members to Navattic.
+
+When a team member requests access to Navattic, follow this process:
+
+1. **Validate the request** – Ensure the team member provides a valid business justification for using Navattic.
+2. **Check license availability** – Verify that our license pool allows adding more team members. Review the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) to confirm available licenses.
+3. **Send Navattic invitation** – Use the invite member feature in Navattic (you should have the proper permissions) to send an invitation to the team member.
+4. **Send guidelines** – Share the [Navattic guidelines](#guideline-and-tips-for-creating-gitlab-tours-with-navattic) with the team member.
+5. **Communicate the trial period** – Inform the team member that access is granted for a **default period of 3 months**, based on the [Requesting Access to Navattic](#requesting-access-to-navattic) process.
+6. **Update tracking spreadsheet** – Add the team member to the [Navattic users tracking spreadsheet](https://docs.google.com/spreadsheets/d/1x5T3rXhsqUZYHdMAz1BWt5gExNA_MLO9AtFpTVbzDwc/edit?gid=0#gid=0) with their name, email, start date, and expected end date.
+7. **Add to Slack channel** – Invite the team member to the [#navattic-updates](https://gitlab.slack.com/archives/navattic-updates) Slack channel for ongoing communication and updates.
 
 #### Publishing Product Tours
 
