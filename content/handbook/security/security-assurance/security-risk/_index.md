@@ -22,7 +22,7 @@ Please refer to the [communication section of the STORM Program & Procedures](/h
 
 ### Security Third Party Risk Management (TPRM) Program{#tprm}
 
-GitLab maintains an industry-leading [Third Party Risk Management (TPRM) Program](/handbook/security/security-assurance/security-risk/third-party-risk-management) through the use of automation, continuous monitoring, and deep integration across business functions to validate the security of GitLab data shared with external parties. The integration of GitLab's TPRM program within the vendor Procurement flow enables cross-functional [collaboration](/handbook/values/#collaboration) between Privacy, Legal, IT, and People Operations to facilitate [transparent](/handbook/values/#transparency), risk-based decision making, Business and Stakeholder-focused [Results](/handbook/values/#results), and adherence to GitLab's Regulatory and [Compliance Obligations](/handbook/security/security-assurance/security-compliance/certifications/). The vendor relationships maintained through this program are leveraged to create efficiencies across the organization.
+GitLab maintains an industry-leading Third Party Risk Management (TPRM) Program(/handbook/security/security-assurance/security-risk/third-party-risk-management) through AI-powered automation and continuous security monitoring to validate the security of GitLab data shared with external parties. The seamless integration of the TPRM program within the vendor Procurement flow enables cross-functional [collaboration](/handbook/values/#collaboration) between Privacy, Legal, IT, and People Operations to facilitate [transparent](/handbook/values/#transparency), data-driven decision making, Business and Stakeholder-focused [Results](/handbook/values/#results), and adherence to GitLab's Regulatory and [Compliance Obligations](/handbook/security/security-assurance/security-compliance/certifications/). Vendor relationships maintained through this program are leveraged to create efficiencies across the organization.
 
 ### Business Impact Analysis (BIA) and Critical System Tiering (CST){#bia}
 
@@ -30,7 +30,7 @@ The [Business Impact Analysis](/handbook/security/security-assurance/security-ri
 
 ### Asset Inventory Maintenance{#asset-inventory}
 
-Establishing a complete and accurate inventory of assets is key to the success of GitLab's Risk Program. As such, the Security Risk Team collaborates closely with IT and Business Owners to ensure new systems are added to the [Tech Stack](/handbook/business-technology/tech-stack-applications/#roles-and-responsibilities).
+Establishing a complete and accurate inventory of assets is key to the success of GitLab's Risk Program. The Security Risk Team coordinates with Business Technology to maintain oversight and accuracy of the [Tech Stack](/handbook/business-technology/tech-stack-applications/#roles-and-responsibilities).
 
 ## Operating Model
 
@@ -45,8 +45,9 @@ Establishing a complete and accurate inventory of assets is key to the success o
 |[Ongoing SecRisk-Related Observations Management](/handbook/security/security-assurance/observation-management-procedure/)     |Nirmal Devarajan|
 |[Ongoing Risk Treatment](storm-program#storm-procedures)     |Kyle Smith|
 |[Ongoing TPRM Assessments](/handbook/security/security-assurance/security-risk/third-party-risk-management/)     |Ryan Lawson|
-|[Periodic SOX CUEC Facilitation](/handbook/security/security-assurance/security-risk/sox_cuec_mapping_procedure/)     |Eric Geving|
+|[Periodic SOX CUEC Facilitation](/handbook/security/security-assurance/security-risk/sox_cuec_mapping_procedure/)     |Nirmal Devarajan|
 |[Periodic TPRM Assessments](/handbook/security/security-assurance/security-risk/third-party-risk-management/#annual-high-risk-vendor-assessments)     |Eric Geving|
+|[Acceptable Use Policy Iteration](/handbook/legal/acceptable-use-policy/) | Eric Geving |
 |TPRM Data Quality and Emerging Requirements Management | Eric Geving |
 |[STORM Metrics and Reporting](/handbook/security/security-assurance/security-risk/storm-program/#risk-tracking-and-reporting)  |Kyle Smith|
 |TPRM Metrics and Reporting     |Ryan Lawson|
@@ -87,5 +88,3 @@ This charter will be reviewed and updated quarterly to ensure alignment with:
 1. [Security's Multi-year Strategy](https://internal.gitlab.com/handbook/security/information_security_goals_and_priorities/) (internal only)
 1. [Security Assurance Mission and Vision](/handbook/security/security-assurance/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-assurance-mission-and-vision)
 1. [Security Assurance Multi-year Strategy](https://internal.gitlab.com/handbook/security/security-assurance/security_assurance_strategy/) (internal only)
-
-Next scheduled review: 2025-12-15
