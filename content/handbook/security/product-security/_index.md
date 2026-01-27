@@ -40,7 +40,6 @@ Success in product security is not confined to PSD or even the Security Division
 
 The Product Security sub-department includes the following teams. Learn more about each by visiting their Handbook pages.
 
-- [Application Security](application-security/)
 - [Infrastructure Security](infrastructure-security/)
 - [Vulnerability Management](vulnerability-management/)
 - [Security Platforms and Architecture](security-platforms-architecture)
