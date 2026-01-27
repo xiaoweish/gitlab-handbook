@@ -105,30 +105,38 @@ variables:
   NPM_CACHE: $CI_PROJECT_DIR/.npm
   HUGO_CACHEDIR: $CI_PROJECT_DIR/.hugo_cache
 
-.default-branch: &default-branch
-  if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
+.rule-default-branch:
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
 
-.merge-request-only: &merge-request-only
-  if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+.rule-merge-request-only:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
-.merge-request-or-tag: &merge-request-or-tag
-  if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
+.rule-merge-request-or-tag:
+  rules:
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
 
-.scheduled-pipeline: &scheduled-pipeline
-  if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULED_DEPLOY == "true"'
+.rule-scheduled-pipeline:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULED_DEPLOY == "true"'
 
-.build-and-test-only: &build-and-test-only
-  if: '$BUILD_AND_TEST_ONLY == "true"'
+.rule-build-and-test-only:
+  rules:
+    - if: '$BUILD_AND_TEST_ONLY == "true"'
 
-.is-fork: &is-fork
-  if: '$CI_PROJECT_ID != "42817607"'
+.rule-is-fork:
+  rules:
+    - if: '$CI_PROJECT_ID != "42817607"'
 
-.scheduled-update: &scheduled-update
-  if: '$CI_PIPELINE_SOURCE == "schedule" && $RUN_TYPE == "count-update"'
+.rule-scheduled-update:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule" && $RUN_TYPE == "count-update"'
 
-.skip-bot-authored: &skip-bot-authored
-  if: '$GITLAB_USER_LOGIN =~ /^(project|group)_/'
-  when: never
+.rule-skip-bot-authored:
+  rules:
+    - if: '$GITLAB_USER_LOGIN =~ /^(project|group)_/'
+      when: never
 ###################################
 #
 # JOB TEMPLATES
@@ -150,9 +158,10 @@ variables:
   stage: notify
   rules:
     # Skip if MR is authored by a project or group access token
-  - <<: *skip-bot-authored
+    - if: '$GITLAB_USER_LOGIN =~ /^(project|group)_/'
+      when: never
     # Otherwise run the job as usual
-  - <<: *merge-request-or-tag
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
 
 ###################################
 #
@@ -209,12 +218,12 @@ build:
     paths:
       - public
   rules:
-  - <<: *default-branch
-  - <<: *build-and-test-only
-  - <<: *merge-request-only
-    variables:
-      PAGES_PREFIX: 'mr$CI_MERGE_REQUEST_IID'
-      HUGO_BASEURL: "${CI_PAGES_URL}/${PAGES_PREFIX}/"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
+    - if: '$BUILD_AND_TEST_ONLY == "true"'
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+      variables:
+        PAGES_PREFIX: 'mr$CI_MERGE_REQUEST_IID'
+        HUGO_BASEURL: "${CI_PAGES_URL}/${PAGES_PREFIX}/"
 
 ###################################
 #
@@ -229,8 +238,6 @@ pages:
     url: $HUGO_BASEURL
   variables:
     GIT_STRATEGY: none
-  pages:
-    path_prefix: "$PAGES_PREFIX"
   artifacts:
     paths:
       - public
@@ -239,14 +246,14 @@ pages:
     - echo "PAGES_PREFIX ${PAGES_PREFIX}"
     - echo "Pages accessible through ${HUGO_BASEURL}"
   rules:
-    - <<: *default-branch
-    - <<: *scheduled-pipeline
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
+    - if: '$CI_PIPELINE_SOURCE == "schedule" && $SCHEDULED_DEPLOY == "true"'
     - if: '$CI_MERGE_REQUEST_LABELS =~ /deploy-review-app-always/'
       variables:
         PAGES_PREFIX: 'mr$CI_MERGE_REQUEST_IID'
         ENVIRONMENT: 'review/mr$CI_MERGE_REQUEST_IID'
         HUGO_BASEURL: "${CI_PAGES_URL}/"
-    - <<: *merge-request-only
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
       variables:
         PAGES_PREFIX: 'mr$CI_MERGE_REQUEST_IID'
         ENVIRONMENT: 'review/mr$CI_MERGE_REQUEST_IID'
@@ -276,8 +283,8 @@ markdownlint:
   script:
     - scripts/markdownlint.sh
   rules:
-    - <<: *merge-request-or-tag
-    - <<: *is-fork
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
+    - if: '$CI_PROJECT_ID != "42817607"'
   artifacts:
     when: always
     expire_in: 1 month
@@ -299,8 +306,8 @@ vale:
   script:
     - scripts/vale.sh
   rules:
-    - <<: *merge-request-or-tag
-    - <<: *is-fork
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
+    - if: '$CI_PROJECT_ID != "42817607"'
   artifacts:
     when: always
     expire_in: 1 month
@@ -316,8 +323,8 @@ handbooklint:
   script:
     - scripts/handbook-lint.sh
   rules:
-    - <<: *merge-request-or-tag
-    - <<: *is-fork
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
+    - if: '$CI_PROJECT_ID != "42817607"'
   artifacts:
     when: always
     expire_in: 1 month
@@ -332,26 +339,27 @@ check_path_change:
   script:
     - scripts/check-path-change.sh
   rules:
-      # Skip if MR is authored by a project or group access token
-    - <<: *skip-bot-authored
+    # Skip if MR is authored by a project or group access token
+    - if: '$GITLAB_USER_LOGIN =~ /^(project|group)_/'
+      when: never
     - if: $CI_MERGE_REQUEST_LABELS =~ /skip-path-check/
       when: never
     - if: $CI_MERGE_REQUEST_SOURCE_PROJECT_ID != $CI_PROJECT_ID
       when: never
-    - <<: *is-fork
+    - if: '$CI_PROJECT_ID != "42817607"'
       when: never
     - if: $CI_MERGE_REQUEST_EVENT_TYPE == 'merge_train'
       when: never
-    - <<: *merge-request-only
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
 
 hugolint:
   stage: build
   needs: []
   rules:
-    - <<: *build-and-test-only
-    - <<: *is-fork
-    - <<: *default-branch
-    - <<: *merge-request-or-tag
+    - if: '$BUILD_AND_TEST_ONLY == "true"'
+    - if: '$CI_PROJECT_ID != "42817607"'
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
   image:
     name: registry.gitlab.com/gitlab-com/content-sites/handbook-tools/hugolint:v${HUGOLINT_VERSION}
   before_script:
@@ -381,9 +389,9 @@ secret_detection:
   needs: []
   dependencies: [] # Don't download artifacts, especially `./public/`
   rules:
-    - <<: *build-and-test-only
-    - <<: *merge-request-or-tag
-    - <<: *is-fork
+    - if: '$BUILD_AND_TEST_ONLY == "true"'
+    - if: '$CI_MERGE_REQUEST_IID || $CI_COMMIT_TAG'
+    - if: '$CI_PROJECT_ID != "42817607"'
 
 ####################################
 ##
@@ -419,9 +427,9 @@ notify_slack_on_build_failures:
   stage: notify
   script: scripts/send-failure-notification-to-slack.sh
   rules:
-  - <<: *is-fork
-    when: never
-  - <<: *default-branch
+    - if: '$CI_PROJECT_ID != "42817607"'
+      when: never
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $BUILD_AND_TEST_ONLY != "true"
 
 ####################################
 ##
@@ -435,4 +443,4 @@ update_counts:
     - apk add git
   script: scripts/update-counts.sh
   rules:
-  - <<: *scheduled-update
+    - if: '$CI_PIPELINE_SOURCE == "schedule" && $RUN_TYPE == "count-update"'
