@@ -319,6 +319,34 @@ The current VM-based deployment uses a 2-hour systemd timeout (`TimeoutStopSec=2
 
 **ArgoCD and long-running deploys:** ArgoCD does not block new syncs while pods are terminating — rapid successive deploys may cause resource pressure (multiple pod generations running). Renovate's MR-based workflow provides a natural gate.
 
+### Docker Machine VM Cleanup on Shutdown
+
+The current VM-based deployment includes a post-shutdown cleanup mechanism that is **not part of gitlab-runner itself**. It's implemented as a systemd `ExecStopPost` script that removes stale Docker Machine VMs after the runner manager stops:
+
+```bash
+#!/bin/bash
+set -eo pipefail
+parallel=${1:-1}
+export MACHINE_STORAGE_PATH=${MACHINE_STORAGE_PATH:-/root/.docker/machine}
+ls ${MACHINE_STORAGE_PATH}/machines/ | xargs -n 1 -P ${parallel} docker-machine rm -f
+```
+
+This script runs with a concurrency of 3, which is slow for high-capacity shards (e.g., 600 idle VMs on small-amd64 could take 20-30 minutes).
+
+**Kubernetes limitation:** Unlike systemd's `ExecStopPost`, Kubernetes has no "post-mortem" hook. The `preStop` hook runs *before* SIGQUIT is sent, not after. Once the container terminates (gracefully or via SIGKILL after grace period), there's no built-in mechanism to run cleanup commands.
+
+**Kubernetes implementation options:**
+
+1. **Entrypoint wrapper.** Wrap gitlab-runner with a script that traps the shutdown signal, forwards it to gitlab-runner, waits for it to exit, then runs cleanup. This mimics systemd's `ExecStopPost` behavior. Constraint: cleanup must complete within `terminationGracePeriodSeconds` (shared with job drain time).
+
+2. **Build into gitlab-runner.** Implement the cleanup logic directly in gitlab-runner's shutdown sequence. Cleaner long-term solution but requires changes to gitlab-runner itself.
+
+3. **External cleanup.** Accept that VMs may be orphaned on pod termination and clean them up asynchronously via a separate process (e.g., a CronJob or controller that periodically removes stale Docker Machine VMs). Trade-off: potential cost from VMs running longer than necessary.
+
+**Recommendation:** Combine options 1 and 3. Use an entrypoint wrapper for best-effort cleanup on graceful shutdown, plus external async cleanup for orphans. Unlike VMs where docker-machine state persists on disk, Kubernetes pod storage is ephemeral—if a pod crashes, gets OOM-killed, or the node fails, the docker-machine state is lost and no cleanup runs. External cleanup is essential as a safety net for these cases.
+
+**Idle pool churn on deploys:** Docker-machine state is ephemeral in Kubernetes, so each deploy drains and recreates the idle VM pool. The Chef-based setup preserves state on disk, allowing config changes without cycling VMs. More frequent deploys means more churn—added cost and GCP API pressure. This is a trade-off of increased deployment velocity.
+
 ### Secrets Management
 
 - Runner tokens already in Vault; provision fresh tokens for new runners
