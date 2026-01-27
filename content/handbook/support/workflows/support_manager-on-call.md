@@ -1,19 +1,22 @@
 ---
-title: How to be a Support Manager On-call
+title: How to be a Duty Support Manager
 category: On-call
-description: "Describes the role and responsibilities for the Support Managers rotation in Support Engineering"
+description: "Describes the role and responsibilities for the Duty Support Manager rotation in Support Engineering"
 ---
 
 ## Introduction
 
-The Support Manager On-call helps coordinate responses to urgent and important situations that arise within the scope of delivering a quality
+The Duty Support Manager helps coordinate responses to urgent and important situations that arise within the scope of delivering a quality
 experience to GitLab customers.
 
-The Support Manager On-call is one of the rotations that make up [GitLab Support On-call](/handbook/support/on-call/).
+The Duty Support Manager is one of the rotations that make up [GitLab Support On-call](/handbook/support/on-call/).
 
-## Expectations for Support Manager On-call
+## Expectations for the Duty Support Manager role
 
-As part of [GitLab Support on-call](/handbook/support/on-call/), Support Managers serve in a rotation. The support manager on-call is responsible generally for:
+The Duty Support Manager role is a follow-the-sun 24/7 rotation staffed in-seat on regular workdays
+and on-call on weekends, public holidays and other forms of time off.
+
+The Duty Support Manager is responsible generally for:
 
 1. Ensuring customer emergencies are [handled promptly and accurately](#handling-customer-emergencies-and-incidents), [according to SLAs](https://about.gitlab.com/support/)
 1. [Handling Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests) during [Global Support Hours](https://about.gitlab.com/support/#hours-of-operation)
@@ -32,14 +35,14 @@ The [Support Engineer on-call](/handbook/support/on-call/) is the first responde
 - Assist the on-call engineer in difficult communications with the customer,
   such as [telling them that their request does not qualify as an emergency](/handbook/support/workflows/customer_emergencies_workflows/#communicate-the-emergency-downgrade)
 - Be aware of ongoing emergencies and assist or lead in our initial response as appropriate
-- During an emergency: find additional staff for subject-matter expertise; replace the on-call engineer if needed; lead any Zoom call(s) as needed; hand off the emergency to the next on-call manager.
-- Find additional staff when there are [multiple emergencies](/handbook/support/on-call/#handling-multiple-simultaneous-emergencies).
+- During an emergency: find additional staff for subject-matter expertise; replace the on-call engineer if needed; lead any Zoom call(s) as needed; hand off the emergency to the next Duty Support Manager.
+- Find additional staff when there are [multiple emergencies](/handbook/support/workflows/customer_emergencies_workflows#handling-multiple-simultaneous-emergencies).
 - Convert [customer emergencies into Account Escalations](/handbook/support/workflows/emergency-to-escalation-process) as needed.
 - The CMOC should coordinate a [Support Response](/handbook/support/workflows/cmoc_workflows.md#about-coordinating-a-support-response) when an incident requires a non-standard workflow or communication from Support. Support the CMOC by ensuring there is clarity and communication with relevant decision-makers in Support or other teams. You can also create the [Support Response issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/blob/master/.gitlab/issue_templates/Support%20Response.md) if this has not yet been done.
 
 ### Situations that Might or Might not Be Emergencies
 
-At times, an emergency page may come in for a situation that is not quite yet an emergency, but may quickly become one. In this situation, we want to assist the customer in preventing the situation from becoming an emergency. If this situation arises during working hours, the Support Engineer on-call may reach out for assistance. The on-call manager should respond by finding additional staff to handle the request as a `high` priority ticket that requires an immediate response. If this situation arises on a weekend, the Support Engineer on-call will reach out to the manager on-call if they are handling another emergency. In that case, the manager on-call should assist or attempt to find additional staff to assist.
+At times, an emergency page may come in for a situation that is not quite yet an emergency, but may quickly become one. In this situation, we want to assist the customer in preventing the situation from becoming an emergency. If this situation arises during working hours, the Support Engineer on-call may reach out for assistance. The Duty Support Manager should respond by finding additional staff to handle the request as a `high` priority ticket that requires an immediate response. If this situation arises on a weekend, the Support Engineer on-call will reach out to the Duty Support Manager if they are handling another emergency. In that case, the Duty Support Manager should assist or attempt to find additional staff to assist.
 
 See more examples of [situations that might be emergencies](/handbook/support/workflows/emergency_exception_workflow#examples-of-situations-that-might-or-might-not-qualify-for-an-exception) and [situations that are not emergencies](/handbook/support/workflows/emergency_exception_workflow#situations-that-are-not-emergencies).
 
@@ -47,7 +50,7 @@ See more examples of [situations that might be emergencies](/handbook/support/wo
 
 The APAC region has a pool of [**backup engineers**](/handbook/support/workflows/customer_emergencies_workflows) that are available to reach out to during the weekend on-call hours, in the event that a concurrent emergency occurs.
 
-If you are the Support Manager on-call and a concurrent emergency occurs, you will be paged by the Support Engineer On-call escalated via Pagerduty. You will then be responsible for checking the current situation and determining if the **backup engineers** need to be paged. If so, the Support Manager will then **manually page** the **backup engineers**. At this point, the backup engineers are all pinged. Only one backup engineer needs to acknowledge the page and lend assistance, and there is no expectation that **backup engineers** will be available to respond to a page.
+If you are the Duty Support Manager and a concurrent emergency occurs, you will be paged by the Support Engineer On-call escalated via Pagerduty. You will then be responsible for checking the current situation and determining if the **backup engineers** need to be paged. If so, the Duty Support Manager will then **manually page** the **backup engineers**. At this point, the backup engineers are all pinged. Only one backup engineer needs to acknowledge the page and lend assistance, and there is no expectation that **backup engineers** will be available to respond to a page.
 
 To page the backup pool, you can:
 
@@ -65,7 +68,7 @@ When prompted, update:
 
 ## Handling Support Ticket Attention Requests during business hours
 
-STARs ([Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests)) are handled by the Support Manager on-call.
+STARs ([Support Ticket Attention Requests](/handbook/support/internal-support/support-ticket-attention-requests)) are handled by the Duty Support Manager.
 
 Your responsibilities are as follows:
 
@@ -120,7 +123,7 @@ When a STAR is resolved:
 
 ## Finding a Support Manager DRI for an Account Escalation
 
-In case an Account Escalation opens where support involvement is needed, it is the responsibility of the support manager on-call to find a Lead Support Manager. In case this is an ASE account (you can find this in the org notes) please ping Lissa Roberts (AMER), Ilia Kosenko (EMEA) or Wei Meng Lee (APAC).
+In case an Account Escalation opens where support involvement is needed, it is the responsibility of the Duty Support Manager to find a Support Manager DRI. In case this is an ASE account (you can find this in the org notes) please ping Lissa Roberts (AMER), Ilia Kosenko (EMEA) or Wei Meng Lee (APAC).
 
 ## Handling mid ticket feedback requesting manager contact during business hours
 
@@ -140,7 +143,7 @@ The following action should be taken promptly:
 
 ## Act as a notification point for security incidents
 
-When GitLab experiences a [security incident](/handbook/security/security-operations/sirt/security-incident-communication-plan#extended-team-roles-responsibilities-and-points-of-contact), the Support Manager on-call is responsible for triaging and responding to customer communications stemming from the security incident. This may include involving the [CMOC](/handbook/support/workflows/cmoc_workflows).
+When GitLab experiences a [security incident](/handbook/security/security-operations/sirt/security-incident-communication-plan#extended-team-roles-responsibilities-and-points-of-contact), the Duty Support Manager is responsible for triaging and responding to customer communications stemming from the security incident. This may include involving the [CMOC](/handbook/support/workflows/cmoc_workflows).
 
 [Upgrade assistance requests](https://about.gitlab.com/support/scheduling-upgrade-assistance/) are currently triaged by engineers as part of the [Working on Tickets](/handbook/support/workflows/working-on-tickets) but in some cases the triaging agent(s) may need assistance from Support management.
 
