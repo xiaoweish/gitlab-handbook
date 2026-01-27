@@ -1,5 +1,5 @@
 ---
-title: "TMRG - Team Member Resource and Advocacy Group Guide"
+title: "TMRG/TMAG (TMxG) - Team Member Resource and Team Member Advocacy Group Guide"
 description: "An overview of what is needed to start and sustain a Team Member Resource Group or a Team Member Advocacy Group"
 ---
 
