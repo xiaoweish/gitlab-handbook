@@ -140,7 +140,7 @@ A "steel" position should be against the absolute most effective version of your
 
 ##### Address behavior, but don't label people
 
-There is a lot of good in [this article](https://bobsutton.typepad.com/my_weblog/2006/10/the_no_asshole_.html) about not wanting jerks on our team, but we believe that **jerk** is a label for behavior rather than an inherent classification of a person.  We avoid classifications.
+There is a lot of good in [this article](https://www.bobsutton.org/2006/10/the_no_asshole_-6/) about not wanting jerks on our team, but we believe that **jerk** is a label for behavior rather than an inherent classification of a person.  We avoid classifications.
 
 ##### Say sorry
 
