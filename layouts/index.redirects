@@ -313,3 +313,6 @@ handbook/company/culture/inclusion/tmrg-gitlab-women/ /handbook/company/culture/
 
 # GitLab Dedicated SLAs page moved to docs - remove 2026-12-18
 /handbook/engineering/infrastructure-platforms/gitlab-dedicated/slas/ https://docs.gitlab.com/administration/dedicated/disaster_recovery/ 301
+
+# Andrew Newdigate DE page moved to infrastructure-platforms - remove 2026-07-22
+/handbook/engineering/infrastructure/team/dei/ /handbook/engineering/infrastructure-platforms/andrew-newdigate/ 301
