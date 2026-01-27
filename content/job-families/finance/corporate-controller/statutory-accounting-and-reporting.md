@@ -6,7 +6,7 @@ The Statutory Accounting and Reporting job family is responsible for ensuring en
 
 ## Statutory Compliance and Reporting Senior Manager
 
-The Statutory Compliance and Reporting Senior Manager reports to the [Director of Tax](/job-families/finance/tax/#director-tax).
+The Statutory Compliance and Reporting Senior Manager reports to the Director, International Accounting.
 
 ### Job Grade
 
@@ -39,10 +39,6 @@ The Statutory Accounting and Compliance Senior Manager is a [grade 9](/handbook/
 - Flexible to meet changing priorities and the ability to prioritize workload to achieve on time accurate results
 - Proficient with Microsoft Office and/or Google Docs and Sheets
 
-### Performance Indicators
-
-- [Audit Adjustments](https://internal.gitlab.com/handbook/tax/performance-indicators/#audit-adjustments)
-
 ### Career Ladder
 
 The next step in the Statutory Accounting and Compliance job family is to move to a higher level role would could be in various other job families in Accounting or Tax.
@@ -51,8 +47,8 @@ The next step in the Statutory Accounting and Compliance job family is to move t
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-- Qualified candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Global Recruiters.
-- Next, candidates will be invited to schedule a 45 minute interview with our Director of Tax
+- Qualified candidates will be invited to schedule a 30 minute screening call with one of our Global Recruiters.
+- Next, candidates will be invited to schedule a 45 minute interview with our Director of International Accounting.
 - Candidates will then be invited to schedule a 45 minute interview with our VP Corporate Controller
 - Finally, candidates may be asked to interview with other members of the Tax team
 - Successful candidates will subsequently be made an offer via email
