@@ -436,6 +436,7 @@ Product tours are published in the following locations:
 - [Developer Advocacy content library](#product-tours)
 - [Highspot](#highspot)
 - [GitLab documentation](https://docs.gitlab.com/) (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
+- [Demo Hub](https://gitlab.com/gitlab-da/projects/dap-demo-hub), centralized platform for all product demos
 
 Additionally, select tours may be featured on the website.
 
