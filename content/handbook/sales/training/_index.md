@@ -7,7 +7,7 @@ description: "GitLab's sales learning framework and sales training resources"
 
 GitLab field team members are expected to be knowledgeable and proficient across a variety of topics, skills, behaviors, and processes. For ease of consumption, sales training resources are organized in 6 categories below. If you are looking for more immediate access to resources to support your selling efforts, please check out the [Sales Resources](https://gitlab.highspot.com/spots/615dd7e3911d70c4887812a7) page.
 
-For the latest Field Enablement Spotlight videos and training resources please see the [Field Enablement Spotlight: Continuous Education at GitLab](https://gitlab.highspot.com/items/6480e56aff37cbf397ac752f?lfrm=srp.2) page on Highspot.
+For the latest Field Enablement Spotlight videos and training resources please see the [Field Enablement Spotlight: Continuous Education at GitLab](https://gitlab.highspot.com/items/6543ce4214eff9c9b102378a?lfrm=shp.0) page on Highspot.
 
 ## GitLab Target Audiences
 
