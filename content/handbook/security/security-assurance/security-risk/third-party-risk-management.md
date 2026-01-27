@@ -379,10 +379,16 @@ Bitsight's Daily Alerting is leveraged to establish a system for continuously mo
 
 ### TPRM Approval Windows
 
-The Security Risk team has established approval windows dictating the lifecycle of our TPRM assessments and their reliance in approving requisitions, after which a new assessment must be completed prior to approval of subsequent requisitions to ensure continued adherence to GitLab's regulatory and due diligence requirements. These windows are defined in alignment with the sensitivity of data shared and the nature of the associated requisition.
+The Security Risk team has established approval windows dictating the lifecycle of our TPRM assessments and their reliance in approving requisitions, after which a new assessment must be completed prior to approval of subsequent requisitions to ensure continued adherence to GitLab's regulatory and due diligence requirements. These windows are defined in alignment with the nature of the requisition, sensitivity of data shared, and the Critical System Tier
 
-- **Red and Orange Vendors:** [Tier 1 - 3 vendors](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) being transmitted Red or Orange data are subject to a 12-month approval window from the previous assessment, with the exception of Low Risk Orange Vendors defined below.
-- **Low-Risk Orange Vendors:** [Tier 4 Vendors](/handbook/security/security-assurance/security-risk/storm-program/critical-systems) and those receiving Orange data elements limited to GitLab Team Member physical addresses and phone numbers are subject to a 24-month approval window. An example may be a SWAG provider that receives GitLab employee names and addresses for the purposes of delivering shipments. The transmission of this type of GitLab Team Member personal data presents a low level of risk and does not present a Security Risk that could impact GitLab customers.
+| Critical System Tier | Assessment Scope | Approval Window |
+| --- | --- | --- |
+| Tier 1 Mission Critical | Full Scope | 12 months |
+| Tier 2 Business Critical | Full Scope | 12 months |
+| Tier 3 Business Operational | Full Scope | 24 months |
+| Tier 4 Administrative | Reduced Scope | 24 months |
+
+Professional services providers with access to **Red** data are assessed in alignment with our Tier 1 Mission Critical requirements. Providers with access to **Orange** data are assessed in alignment with our Tier 3 Business Operational requirements.
 
 Requisitions must be reviewed to determine whether a scope change has occurred since the previous assessment that could indicate a material change in the data transmitted to the vendor. See the [Material Changes](#material-changes) section for guidance.
 
