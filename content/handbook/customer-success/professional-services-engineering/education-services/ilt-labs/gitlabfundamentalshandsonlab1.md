@@ -13,17 +13,17 @@ In this lab, we will explore how we can organize work in GitLab, using groups, s
 
 To start, in the left sidebar, select **Groups**.
 
-1. In the **Groups** section, select the dropdown arrow on the left of **Training Users**.
+1. In the **Groups** section, select the dropdown arrow on the left of **Events**.
 
 1. Below **Training users**, you should now see a group with a name like **Session XXXXXXXX**.
 
-1. Click the dropdown arrow next to the **Session** group. You should now see a group named **My Test Group - XXXXXXXX**. Click this group to access it.
+1. Click the dropdown arrow next to the **Session** group. You should now see a group named **Group XXXXXXXX**. Click this group to access it.
 
-This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session XXXXXXXX**. Inside of these groups is a set of subgroups, one group for each student in the class. The **My Test Group** subgroup is your own group, which you can organize and modify in any way you like.
+This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session XXXXXXXX**. Inside of these groups is a set of subgroups, one group for each student in the class. The **Group XXXXXXX** subgroup is your own group, which you can organize and modify in any way you like.
 
 ## Task B. Creating a Group Structure
 
-To start, make sure you are in the **My Test Group** subgroup. For this task, imagine you are working at a company with two departments: Development, and QA. These departments have the following projects:
+To start, make sure you are in the **Group XXXXXXX** subgroup. For this task, imagine you are working at a company with two departments: Development, and QA. These departments have the following projects:
 
 - Development: A mobile and desktop version of an application named `Cool App`. Of note, `Cool App` contains many microservices spread over many repositories for both versions.
 - QA: Two testing frameworks, one for the mobile version of `Cool App` and one for the desktop version. Both frameworks are monolithic, stored in a single project.
@@ -34,13 +34,13 @@ Take some time here to consider a structure for these two teams. After consideri
 
 1. In the **Subgroup name**, enter `Development`. Leave all other options as default and select **Create subgroup**.
 
-1. At the top of the page, you will see a set of breadcrumbs which shows your location in the application. Click **My Test Group** to return to your main group.
+1. At the top of the page, you will see a set of breadcrumbs which shows your location in the application. Click **Group XXXXXXX** to return to your main group.
 
 1. From here, you will now see your `Development` group. Select **New subgroup** to create your group for QA.
 
 1. In the **Subgroup name**, enter `QA`. Leave all other options as default and select **Create subgroup**.
 
-1. Select **My Test Group** from the breadcrumbs again to return to your main group. You will now see two groups: `Development` and `QA`.
+1. Select **Group XXXXXXX** from the breadcrumbs again to return to your main group. You will now see two groups: `Development` and `QA`.
 
     Next, we can structure subgroups for both team's projects. Since the development applications have many projects, it makes sense to create a subgroup for each project type.
 
@@ -64,7 +64,7 @@ For the QA team, they have a single project. There are two main options for stru
 
 ## Task C. Creating a repository
 
-Let's create a new repository for the QA team. Select the `QA` group in your **My Test Group**. From here:
+Let's create a new repository for the QA team. Select the `QA` group in your **Group XXXXXXX**. From here:
 
 1. Select **New project**.
 
