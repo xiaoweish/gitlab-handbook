@@ -60,6 +60,7 @@ Note: In countries with a star (*) hiring is limited to only certain roles.
 | Finland *                                                   | Employee            | GitLab BV                                              |            12 | GitLab Payroll Dept | Y                     |
 | France *                                                    | Employee            | GitLab France S.A.S.                                   |            12 | GitLab Payroll Dept | Y                     |
 | Germany                                                     | Employee            | GitLab GmbH                                            |            12 | GitLab Payroll Dept | Y                     |
+| India                                                       | Employee            | GitLab India Private Ltd                               |            12 | GitLab Payroll Dept | Y                     |
 | Ireland                                                     | Employee            | GitLab Ireland Ltd                                     |            12 | GitLab Payroll Dept | Y                     |
 | Israel                                                      | Employee            | GitLab Israel Ltd.                                     |            12 | GitLab Payroll Dept | Y                     |
 | Japan                                                       | Employee            | GitLab GK                                              |            12 | GitLab Payroll Dept | Y                     |
@@ -83,7 +84,7 @@ Note: In countries with a star (*) hiring is limited to only certain roles.
 |    Austria *   | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       14      |   PEO   |        EUR       |           Y           |          Y         |           Y           |
 |     Chile *    | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       12      |   PEO   |        CLP       |           Y           |          Y         |           Y           |
 |  Costa Rica *  | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       12      |   PEO   |        USD       |           Y           |          Y         |           Y           |
-|     India *    | Employed via a PEO |   Global Upside  |           GitLab IT BV          |       12      |   PEO   |        INR       |           Y           |          Y         |           Y           |
+|    Denmark *   | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       12      |   PEO   |        DKK       |           Y           |          Y         |           N           |
 |     Kenya *    | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       12      |   PEO   |        KES       |           Y           |          Y         |           Y           |
 |    Latvia *    | Employed via a PEO | Global Expansion |       GitLab Services Inc       |       12      |   PEO   |        EUR       |           Y           |          Y         |           Y           |
 |  Luxembourg *  | Employed via a PEO |    Remote.com    |       GitLab Services Inc       |       12      |   PEO   |        EUR       |           Y           |          Y         |           Y           |
