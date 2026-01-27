@@ -3,7 +3,7 @@ title: Introductory Meeting
 description: Purpose, structure and goals of an introductory meeting between an ASE and their new account, and tips for how to make the meeting successful
 ---
 
-## Overview and Purpose
+## Overview
 
 When a customer account signs their first contract for a GitLab Assigned
 Support Engineer (ASE), we need to be prepared to start delivering the service
@@ -15,26 +15,12 @@ for signing that contract.
 
 With that purpose in mind, the ASE and their manager should work with the
 account team to schedule an hour-long introductory meeting with key members of
-the customer's team to occur on the first business day of the SOW. If the ASE or
-the customer is not available on that day, schedule the meeting for no more
-than five business days later.
-
-## Goals
-
-There are only a few goals for this meeting:
-
-- Gain a shared understanding of how you and the customers will and won't work
-  together
-- Begin the relationship building between you and the customers
-- Learn what the customers really want and need from you
+the customer's team, ideally on the first business day of the SOW or soon thereafter.
 
 ## **Optional** Pre-introductory meeting between ASE and CSA
 
 Before your introductory call, it's advisable to meet with the CSA you'll
-be working alongside. Here are some key points you should go over to ensure
-you're both aligned and can help each other succeed:
-
-- Brief Introduction / Chat: Discuss work styles, preferences, expectations,
+be working alongside. You can discuss work styles, preferences, expectations,
 and how you can best support one another.
 
 In addition, it's also **highly recommended** to address the following items
@@ -57,18 +43,21 @@ to maintain professionalism and avoid undermining confidence.
 discuss matters thoroughly before considering the need to involve other
 resources.
 
-## Customer Introductory Meeting Structure
+## Goals
+
+There are only a few goals for this meeting:
+
+- Gain a shared understanding of how you and the customers will work together
+- Begin the relationship building between you and the customers
+- Learn what the customers really want and need from you
+
+## Meeting Structure
 
 1. Introduce yourself
    1. Tell them your name
-      - be sure you say your name clearly and slowly enough for them to
-        understand
    1. Tell them a little about your experience at and with GitLab
       - how long you've been at the company
-      - how long you've been a support engineer
-      - how long you've been using our products
       - what are your biggest strengths with GitLab and supporting technologies
-   1. Tell them why you are excited about the opportunity
    1. Tell them how you work
    1. Tell them your time zone
 1. Ask them to introduce themselves
@@ -83,7 +72,6 @@ resources.
    1. Ask who your primary contact(s) will be
    1. Ask what their goals are for working with you
 1. Learn about their GitLab-related Plans
-   1. Why did they become GitLab customers?
    1. How are they using the product right now?
    1. What's going well and what's not going well?
    1. What are their goals for using GitLab?
@@ -98,7 +86,7 @@ resources.
       that work can wait or needs to be done by someone else
    1. discussing upcoming projects, tasks, changes, time off, etc.
 
-## Customer Introductory Meeting Tips
+## Meeting Tips
 
 1. State clearly to the account team when the meeting is being scheduled that
    the ASE will run the meeting and that they will use the entire meeting for
@@ -115,8 +103,7 @@ resources.
    slowly, and loudly enough but not too loudly - your aim is to be heard and
    understood the first time
 1. Be yourself, gently: let the customers get to know you a little at a time
-1. Be friendly and happy, and let the customers feel your energy and
-   excitement around this opportunity
+1. Be friendly and happy
 1. Be **early** to the meeting, and welcome each person as they join
 1. This meeting is your first opportunity to set expectations with the customer,
    so let them see how we, and you, operate: stay on your agenda, keep the meeting
