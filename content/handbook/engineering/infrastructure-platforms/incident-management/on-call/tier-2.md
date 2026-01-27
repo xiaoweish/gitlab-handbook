@@ -63,6 +63,15 @@ A summary of currently active Tier 2 rotations is listed below.  For more detail
 - Primary Slack Channel: ##s_software-supply-chain-security (or #g_sscs_authentication, #g_sscs_authorization, #g_sscs_pipeline_security)
 - [More Information](/handbook/engineering/development/sec/software-supply-chain-security/oncall/)
 
+### Security Risk Management Stage
+
+- Rotation Leader: AJ Biton
+- Coverage: 24x5 (Monday-Friday), coverage gap 23:00-07:00 UTC, occassionally low coverage on Fridays for Israeli employees
+- Schedule: [schedule](https://app.incident.io/gitlab/on-call/schedules/01KFB5JGPAR7JJ5CXG2BCBGPMF)
+- Escalation History Link: [escalations](https://app.incident.io/gitlab/on-call/escalations?escalation_path%5Bone_of%5D=01KFJX8MWG237NPR6HCAH38GJP)
+- Primary Slack Channel: #s_srm
+- [More Information](/handbook/engineering/development/sec/security-risk-management/oncall/)
+
 ### Dev Escalation
 
 - This on-call process is designed for GitLab.com operational issues that are escalated by the Infrastructure team.
