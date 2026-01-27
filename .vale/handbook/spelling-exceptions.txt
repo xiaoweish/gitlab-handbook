@@ -265,6 +265,7 @@ crowdsourced
 crowdsourcing
 crypto
 CSEs
+cutover
 CSMs
 CSSComb
 CSV
@@ -608,6 +609,7 @@ interdependency
 interruptible
 inviter
 IPs
+IPsec
 IPython
 irker
 ISOs
@@ -891,6 +893,7 @@ Permifrost
 PgBouncer
 pgFormatter
 pgLoader
+pg_dump
 pgLogical
 pgMustard
 pgvector
