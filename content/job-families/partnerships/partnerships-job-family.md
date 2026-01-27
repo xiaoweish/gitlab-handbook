@@ -63,7 +63,7 @@ The VP, Business Development and Strategic Parterships is a [grade 12](/handbook
 - Demonstrated complete understanding of the company, product, and landscape to make informed long-term strategic business decisions
 - Established network of executive level contacts within the public cloud space, DevOps and open-source communities. Proven ability to translate those to new partnerships and business opportunities.
 - Demonstrated analytical and data led decision-making.
-- [Leadership at GitLab](/handbook/company/structure/#s-group)
+- [Leadership at GitLab](/handbook/company/structure/#senior-directors-and-vps)
 - Ability to use GitLab
 
 ## Performance Indicators

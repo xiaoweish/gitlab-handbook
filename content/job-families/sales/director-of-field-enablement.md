@@ -65,7 +65,7 @@ The Senior Director, Field Enablement is a [grade 11](/handbook/total-rewards/co
 - Experience planning and executing large global Sales Kickoff and related events
 - Shares our values, and works in accordance with those values.
 - Holds their peers and team accountable for working in accordance with our values.
-- [Senior Leadership at GitLab](/handbook/company/structure/#s-group)
+- [Senior Leadership at GitLab](/handbook/company/structure/#senior-directors-and-vps)
 - Ability to use GitLab
 
 ### Performance Indicators

@@ -45,7 +45,7 @@ In an all-remote organization, we want each team member to be a [manager of one]
 
 ## Interim and Acting Leadership
 
-In some cases, a individual in the [Management group](/handbook/company/structure#management-group), [Director group](/handbook/company/structure/#director-group), [S-group](/handbook/company/structure/#s-group), or even [E-group](/handbook/company/structure/#e-group) may have an "Interim" or "Acting" title.
+In some cases, a individual in the [Management group](/handbook/company/structure#management-group), [Director group](/handbook/company/structure/#director-group), [Senior Directors and VPs](/handbook/company/structure/#senior-directors-and-vps), or even [E-group](/handbook/company/structure/#e-group) may have an "Interim" or "Acting" title.
 
 1. **Acting** means that someone is occupying this role temporarily and will move back to their original role after a set amount of time or other conditions, such as an external hire.
 1. **Interim** means the individual is working on a promotion into the role.

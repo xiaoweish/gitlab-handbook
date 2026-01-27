@@ -118,27 +118,23 @@ Members of the director group are expected to demonstrate leadership in the way 
 1. They ambitiously define roles for, grow and hire their teams for what is needed from the business in the next 3-4 years.
 1. They coach their teams to work within the [communication guidelines](/handbook/communication/) and lead by example.
 
-#### Senior Directors
+Slack channel: `#directors-and-above` (private)
 
-Senior leaders are defined as Senior Directors or VPs. They are all members of our [S-group](#s-group). Senior Directors are typically managers of Managers and/or Directors. In some divisions, senior leaders map to departments in the cost center structure.
-Members of the S-group are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework.
-Typically a Senior Director reports to a VP or above.
+#### Senior Directors and VPs
 
-##### S-group
+Senior leaders are defined as Senior Directors or VPs.
 
-Members of the S-group are expected to demonstrate leadership in the way all members of the [director group](#director-group) are, plus:
+Senior Directors are typically managers of Managers and/or Directors. In some divisions, senior leaders map to departments in the cost center structure. Typically a Senior Director reports to a VP or above.
+
+VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments. Typically a VP reports to an Executive.
+
+Senior leaders are expected to demonstrate leadership in the way all members of the director group are, plus the additional competencies you can find in the Job Framework:
 
 1. They have significant strategic and functional responsibility.
 1. They have significant operating budget responsibility (things like compensation planning, budget allocation, negotiation, investment tradeoff decisions).
 1. They have leverage and influence over the performance and success of large teams (both reporting directly and indirectly) and their success will result in increased success across large numbers of people.
 1. The impact of their decisions are broad and significant.
 1. Some of them have critical external responsibility to represent the company and make decisions and statements for which the company is accountable.
-
-#### VP
-
-VP's are members of our [S-group](#s-group). VP's are typically managers of Senior Directors and/or Directors. Similar to Senior Directors they map to departments.
-
-Typically a VP reports to an Executive.
 
 #### VP-Directs
 
@@ -157,7 +153,7 @@ Except for Sales and Marketing, there are usually multiple executives to a [cost
 
 ##### E-group
 
-Members of the E-group are expected to demonstrate leadership in the way all members of the [S-group](#s-group) are, plus:
+Members of the E-group are expected to demonstrate leadership in the way all members of the [Senior Directors and VPs](/handbook/company/structure/#senior-directors-and-vps) are, plus:
 
 1. They suggest relevant, ambitious, and quantifiable OKRs and achieve 70% of them.
 1. They are reliable and ensure their teams complete what they agreed to do.
@@ -170,6 +166,8 @@ Members of the E-group are expected to demonstrate leadership in the way all mem
 1. They suggest and implement improvements to our cross-functional processes.
 1. They frequently help achieve results outside their function.
 1. They make other executives better in their discipline
+
+Slack channels: `#e-group` (public), and a private channel for confidential matters
 
 #### Management group
 
@@ -213,6 +211,8 @@ Members of the management group are expected to demonstrate leadership in the wa
 1. Coach team members to establish good [remote work practices](/handbook/company/culture/all-remote/), by encouraging [asynchronous communication](/handbook/company/culture/all-remote/), being [handbook-first](/handbook/about/handbook-usage/#why-handbook-first), communicating poor audio or [video quality](https://about.gitlab.com/blog/2019/08/05/tips-for-mastering-video-calls/), or pointing out an open microphone.
 1. Ensuring that GitLab's policies are upheld is an essential part of a manager's responsibility. Managers have an obligation to look out for both their team members and the business's best interest. If a manager becomes aware that a team member is in violation of a GitLab policy (including *but not limited to* the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) and [Relocation policy](/handbook/people-group/relocation/) as examples), it is their responsibility to communicate this to the [aligned People Business Partner](/handbook/people-group/people-business-partners/#people-business-partner-alignments) or Legal team immediately.
 
+Slack channels: `#managers`, `#people-managers-and-above` (private)
+
 #### Board Members
 
 [Board Members](/job-families/board-of-directors/board_member) serve on the GitLab board and participate in board meetings and board committees, as well as other responsibilities.
@@ -230,6 +230,8 @@ Functional Leaders include all CEO Skips and a small number of other team member
 This group is called on to help provide input and communicate messaging when appropriate.
 
 As an example, the [Functional Leaders meets after every e-group offsite](/handbook/company/offsite/#functional-leaders-meetings).
+
+Slack channel: `#functional-leaders` (private)
 
 ## Directs-Group
 
