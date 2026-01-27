@@ -41,36 +41,34 @@ For who the DRI is, refer to the [Product Development Roles and Responsibilities
   Unable to load this content, check console for details.
 </object>
 
-> <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> We use workflow labels to efficiently communicate an issue's state. Using these labels enables collaboration across teams and communicates an issue's current state.
+> <i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> We use issue statuses to efficiently communicate an issue's state. Using these statuses enables collaboration across teams and communicates an issue's current state.
 
-The workflow labels are prefixed with `workflow::`, such as `workflow::ready for development`. The following diagram shows how a new issue moves to each workflow label, though states can be skipped when appropriate. The rest of this document describes each workflow step in detail.
+The following diagram shows how a new issue moves through each status, though states can be skipped when appropriate. The rest of this document describes each workflow step in detail.
 
 ```mermaid
 stateDiagram-v2
     [*] --> ValidationBacklog: New issue created
 
-    ValidationBacklog: validation backlog
-    ProblemValidation: problem validation
-    ReadyForDesign: ready for design
-    Design: design
-    SolutionValidation: solution validation
+    ValidationBacklog: Validation backlog
+    ProblemValidation: Problem validation
+    Design: Design
+    SolutionValidation: Solution validation
 
     ValidationBacklog --> ProblemValidation
-    ProblemValidation --> ReadyForDesign: (Optional) Needs design
-    ReadyForDesign --> Design
+    ProblemValidation --> Design: (Optional) Needs design
     ProblemValidation --> SolutionValidation
     Design --> SolutionValidation
 
-    PlanningBreakdown: planning breakdown
-    Scheduling: scheduling
-    Refinement: refinement
-    ReadyForDev: ready for development
-    InDev: in dev
-    InReview: in review
-    Verification: verification
-    Complete: complete
-    Blocked: blocked
-    Security: awaiting security release
+    PlanningBreakdown: Planning breakdown
+    Scheduling: Scheduling
+    Refinement: Refinement
+    ReadyForDev: Ready for development
+    InDev: In dev
+    InReview: In review
+    Verification: Verification
+    Complete: Complete
+    Blocked: Blocked
+    Security: Awaiting security release
 
     SolutionValidation --> PlanningBreakdown: PM signals intent to prioritize
     PlanningBreakdown --> Scheduling: (Optional) Awaiting scheduling
@@ -99,6 +97,34 @@ stateDiagram-v2
 It's not [efficient](/handbook/values/#efficiency) for contributors to need to read every comment in an issue to understand the current state.
 
 - Issue description accuracy should be maintained by the DRIs throughout each phase. However all collaborators can and should contribute when they see discrepancies or needed updates.
+
+## Migration from Workflow Labels to Statuses
+
+GitLab has transitioned from using scoped workflow labels (`workflow::*`) to using issue statuses for tracking progress through the Product Development Flow. The following mapping shows the equivalent status for each former workflow label:
+
+| Former Workflow Label | Current Status |
+|----------------------|----------------|
+| `workflow::validation backlog` | `Validation backlog` |
+| `workflow::problem validation` | `Problem validation` |
+| `workflow::ready for design` | *Removed* |
+| `workflow::design` | `Design` |
+| `workflow::solution validation` | `Solution validation` |
+| `workflow::planning breakdown` | `Planning breakdown` |
+| `workflow::scheduling` | *Removed* |
+| `workflow::refinement` | `Refinement` |
+| `workflow::ready for development` | `Ready for development` |
+| `workflow::in dev` | `In dev` |
+| `workflow::in review` | `In review` |
+| `workflow::blocked` | `Blocked` |
+| `workflow::verification` | `Verification` |
+| `workflow::awaiting security release` | `Awaiting security release` |
+| `workflow::complete` | `Complete` |
+| *None* | `Duplicate` |
+| *None* | `Won't do` |
+
+Statuses provide a cleaner, more integrated way to track issue progress through the value stream.
+
+Teams should update their workflows to use statuses instead of the corresponding workflow labels, which will be unsupported after 2026-02-27. Share tips and leave feedback in the [feedback issue](https://gitlab.com/gitlab-com/Product/-/work_items/14487).
 
 ### Prioritization
 
@@ -142,7 +168,7 @@ If we don't have confidence in the MVC or what success looks like, we should con
 
 ### Validation phase 1: Validation backlog
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: `workflow::validation backlog`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Validation backlog`
 
 #### Description
 
@@ -157,7 +183,7 @@ The growth of a world class product is built from a well maintained backlog. Pro
 
 ### Validation phase 2: Problem validation
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: `workflow::problem validation`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Problem validation`
 
 #### Description
 
@@ -177,7 +203,7 @@ If the problem is nuanced or not yet well understood, then it will likely take l
 
 ### Validation phase 3: Design
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Labels: `workflow::design`
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Design`
 
 #### Description
 
@@ -187,13 +213,13 @@ This phase involves ideating potential solutions and exploring different approac
 
 THe DRI is responsible for reviewing the [Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/legal-risk-checklist/) (accessible to team members only) and determining whether any sections need to be completed. After the team converges on the proposed solution or identifies a small set of options to validate, the issue moves into the Solution Validation phase.
 
-To start the Design phase, apply the `workflow::design` label to an existing issue or, if needed, creates a new issue with this label.
+To start the Design phase, set the issue status to `Design`.
 
 #### Outcomes and Activities
 
 | Outcomes | Activities |
 |----------|------------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Proposed solution(s) identified and documented**: The DRI works with the team to explore solutions and identifies the approach(es) that strike the best balance of user experience, customer value, business value, and development cost. | The DRI optionally applies the `workflow::ready for design` label to the issue, signaling the design backlog of next issues to be done is prioritized. <br/> <br/> **Diverge**: explore multiple different approaches as a team. Example activities: <br/>- [Think Big](/handbook/product/ux/thinkbig/) session. <br/>Internal interviews (be sure to [document findings in Dovetail](/handbook/product/ux/dovetail/)). <br/> - Creating [user flows](https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/). <br/><br/>  **Converge**: identify a small set of options to validate. Example activities:<br/> - [Think Small](/handbook/product/ux/thinkbig/#think-small) session with the team.<br/> - Design reviews with team<br/> - Low fidelity design ideas. <br/> - Update issue/epic description with proposed solution. Add Figma design file link or attach design to [GitLab's Design Management](https://docs.gitlab.com/ee/user/project/issues/design_management.html) to communicate the solution idea. <br/> - Validate approach with help from stakeholders. Run user validation using any of the [proposed methods](/handbook/product/ux/ux-research/solution-validation-and-methods/) and [document your findings in Dovetail](/handbook/product/ux/dovetail/) and appropriate GitLab issue. <br/> - Draw inspiration from competitive and adjacent offerings. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Proposed solution(s) identified and documented**: The DRI works with the team to explore solutions and identifies the approach(es) that strike the best balance of user experience, customer value, business value, and development cost. | **Diverge**: explore multiple different approaches as a team. Example activities: <br/>- [Think Big](/handbook/product/ux/thinkbig/) session. <br/>Internal interviews (be sure to [document findings in Dovetail](/handbook/product/ux/dovetail/)). <br/> - Creating [user flows](https://careerfoundry.com/en/blog/ux-design/what-are-user-flows/). <br/><br/>  **Converge**: identify a small set of options to validate. Example activities:<br/> - [Think Small](/handbook/product/ux/thinkbig/#think-small) session with the team.<br/> - Design reviews with team<br/> - Low fidelity design ideas. <br/> - Update issue/epic description with proposed solution. Add Figma design file link or attach design to [GitLab's Design Management](https://docs.gitlab.com/ee/user/project/issues/design_management.html) to communicate the solution idea. <br/> - Validate approach with help from stakeholders. Run user validation using any of the [proposed methods](/handbook/product/ux/ux-research/solution-validation-and-methods/) and [document your findings in Dovetail](/handbook/product/ux/dovetail/) and appropriate GitLab issue. <br/> - Draw inspiration from competitive and adjacent offerings. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Shared understanding in the team of the proposed solution**: The DRI leads the broader team through a review of the proposed solution(s). | - Review the proposed solution as a team so that everyone has a chance to contribute, ask questions, raise concerns, and suggest alternatives. <br/>- Review the proposed solution with leadership. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Confidence in the technical feasibility**: It's important that Engineering understands the technical feasibility of the solution(s) to avoid rework or significant changes when we start the build phase. | - Discuss the technical implications with Engineering to ensure that what is being proposed is possible within the desired timeframe. When sharing design work, use both Figma's collaboration tools and GitLab's design management features. <br/>- Engage engineering peers early and often through Slack messages, pings on issues or by scheduling sessions to discuss the proposal.<br>- If the solution is large and complex, consider scheduling a [spike](/handbook/product/product-processes/#spikes) to mitigate risks and uncover the optimal iteration path. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Updated issues/epic descriptions**: The DRI ensures issues and epics are up-to-date. | - Ensure issues and epics are up-to-date, so we can continue our work efficiently and asynchronously. <br/>- [Experiment definition](/handbook/engineering/development/growth/#experimentation). |
@@ -201,7 +227,7 @@ To start the Design phase, apply the `workflow::design` label to an existing iss
 
 ### Validation phase 4: Solution Validation
 
-<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Label: <code>workflow::solution validation</code>
+<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> Status: `Solution validation`
 
 #### Description
 
@@ -209,7 +235,7 @@ After identifying one or more potential solutions that meet business requirement
 
 In addition, any [non-functional requirements](/handbook/product/product-processes/#foundational-requirements) for the feature need to be considered and documented. These include such things as evaluating whether or not [application limits](/handbook/product/product-processes/#introducing-application-limits) need to be introduced, or any [considerations around data storage](/handbook/product/product-processes/#considerations-around-data-storage) should be evaluated. Defining these non-functional requirements up front ensures we are considering scalability and the long-term success of the feature. Sensible default values should be identified at this stage which align with the long-term vision for the feature.
 
-To start the Solution Validation phase, the DRI applies the `workflow::solution validation` label to an existing issue.
+To start the Solution Validation phase, set the issue status to `Solution Validation`.
 
 #### Outcomes and Activities
 
@@ -242,23 +268,28 @@ The build track is where we plan, develop, and deliver value to our users by bui
 
 ### Build phase 1: Plan
 
+#### Required Statuses
+
+| Status | Usage |
+|--------|-------|
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Planning breakdown` | Set by the DRI on or before the [4th of the month](/handbook/engineering/workflow/#product-development-timeline) signaling an intent to prioritize the issue for the next milestone. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Ready for development` | Issue has been broken down and prioritized for development. Issue also has a [work type classification](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) (`type::`) label and milestone assigned at this point. |
+
 #### Required Labels
 
 | Label | Usage |
-|-------|-------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::planning breakdown` | Applied by the DRI on or before the [4th of the month](/handbook/engineering/workflow/#product-development-timeline) signaling an intent to prioritize the issue for the next milestone. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::ready for development` | Issue has been broken down and prioritized for development. Issue also has a [work type classification](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) (`type::`) label and milestone assigned at this point. |
+|--------|-------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Deliverable` | Applied to issues by DRI indicating it's been accepted into the current milestone. |
 
 #### Description
 
-This phase prepares features so they are ready to be built by engineering. Bugs, technical debt, and other similar changes that are not features may enter the process in this phase (or may benefit from entering in earlier phases based on the cost of doing the work requiring the full problem to be validated to ensure it makes sense to do the work). Following Validation Phase 4 the feature should already be broken down into the quickest change possible to improve the user's outcome and be ready for a more detailed review by engineering. During this phase, the DRI will surface issues they intend to prioritize for a milestone by applying the `workflow::planning breakdown` label. At this point, the appropriate DRI will assign an engineer to further break down and apply weights to that work. Tradeoff decisions can be made and feature issues evolve from validation solutions to clear MVCs that can be delivered in a single milestone. Be sure to document all decisions on issues.
+This phase prepares features so they are ready to be built by engineering. Bugs, technical debt, and other similar changes that are not features may enter the process in this phase (or may benefit from entering in earlier phases based on the cost of doing the work requiring the full problem to be validated to ensure it makes sense to do the work). Following Validation Phase 4 the feature should already be broken down into the quickest change possible to improve the user's outcome and be ready for a more detailed review by engineering. During this phase, the DRI will surface issues they intend to prioritize for a milestone by setting the status to `Planning breakdown`. At this point, the appropriate DRI will assign an engineer to further break down and apply weights to that work. Tradeoff decisions can be made and feature issues evolve from validation solutions to clear MVCs that can be delivered in a single milestone. Be sure to document all decisions on issues.
 
 During this phase, the DRI must revisit the [Legal Risk Checklist](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/legal-risk-checklist/) (accessible to team members only) to make sure none of their previous determinations during Validation phase 3: Design need revision.
 
-By reviewing and weighing work in the beginning of the Build Track, the DRI is able to make better prioritization tradeoffs and engineering teams can ensure they've scoped the right amount of work for the milestone. If an issue enters the `workflow::planning breakdown` state it doesn't necessarily mean it will be prioritized in the next milestone, the DRI may make a tradeoff decision depending on capacity, and urgency.
+By reviewing and weighing work in the beginning of the Build Track, the DRI is able to make better prioritization tradeoffs and engineering teams can ensure they've scoped the right amount of work for the milestone. If an issue enters the `Planning breakdown` state it doesn't necessarily mean it will be prioritized in the next milestone, the DRI may make a tradeoff decision depending on capacity, and urgency.
 
-Once work has passed the `workflow::planning breakdown` step, the `workflow::ready for development`, `type::` labels along with an upcoming milestone are applied to the issue. If an issue has been broken down, but not yet ready to pull into a milestone you may optionally apply the `workflow::scheduling` label; however, in this state any issue that has the `workflow::ready for development` label without a milestone has an implied status of "waiting to be scheduled". The DRI will apply `Deliverable` label to issues with a milestone and marked `workflow::ready for development` signaling acceptance of the issue for that milestone. This process occurs at the [beginning of milestone planning](/handbook/engineering/workflow/#product-development-timeline).
+Once work has passed the `Planning breakdown` step, the `Ready for development` status, `type::` label, and an upcoming milestone are applied to the issue. If an issue has been broken down, but not yet ready to pull into a milestone you may optionally set the status to `Scheduling`; however, in this state any issue that has the `Ready for development` status without a milestone has an implied status of "waiting to be scheduled". The DRI will apply `Deliverable` label to issues with a milestone and set to `Ready for development`, signaling acceptance of the issue for that milestone. This process occurs at the [beginning of milestone planning](/handbook/engineering/workflow/#product-development-timeline).
 
 During this phase, it's important to keep Application Security Engineers informed to ensure that they have visibility into planning schedule. This provides them with sufficient time for planning dynamic testing so they can keep the product manager and development team informed of any time/resource requirements.
 
@@ -267,34 +298,34 @@ During this phase, it's important to keep Application Security Engineers informe
 | Outcomes  | Activities                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |-         |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Well-scoped MVC issues** - Issues are the [SSOT](/handbook/values/#single-source-of-truth) for all feature development. | - Refine issues into something that can be delivered within a single milestone<br>- Open follow on issues to track work that is de-prioritized<br>- Promote existing issues to Epics and open implementation issues for the upcoming milestone<br>- Review feature issues with contributors<br>- Consider scheduling a POC or engineering investigation issue<br>- Make scope tradeoffs to reach for a [right-sized MVC](/handbook/product/product-principles/#the-minimal-valuable-change-mvc)<br>- Request an issue review to ensure communication is clear and have proposed the [right iteration plan](/handbook/product/product-processes/#iteration-strategies) to execute on the solution. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Prioritized Milestone** - The team should understand what issues should be delivered during the next milestone  | - The DRI sets `workflow::ready for development`, `type::`, and a milestone signaling intent to prioritize <br> - The DRI applies `Deliverable` label signaling acceptance of issue in the next milestone - DRI creates a planning issue                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Prioritized Milestone** - The team should understand what issues should be delivered during the next milestone  | - The DRI sets `Ready for development` status, `type::` label, and a milestone signaling intent to prioritize <br> - The DRI applies `Deliverable` label signaling acceptance of issue in the next milestone - DRI creates a planning issue                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Defined Plan** - DRI ensures they are able to understand and effectively plan their own capacity before engineering is truly underway.| Coordinated Planning                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|**Implementation Issue Refinement** - Some teams have found it useful to treat issue refinement as a separate, iterative task from planning breakdown. This separation allows them to focus backlog refinement on the aspects of the original feature that will be delivered first.| - Further refine implementation issues identified in the `workflow::planning breakdown` step by  additionally applying `workflow::refinement`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+|**Implementation Issue Refinement** - Some teams have found it useful to treat issue refinement as a separate, iterative task from planning breakdown. This separation allows them to focus backlog refinement on the aspects of the original feature that will be delivered first.| - Further refine implementation issues identified in the `Planning breakdown` step by additionally setting the status to `Refinement`.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 
 ### Build phase 2: Develop & Test
 
-#### Required Labels
+#### Required Statuses
 
-| Labels | Usage |
+| Status | Usage |
 |--------|-------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::in dev` | Applied after work (including documentation) has begun on the issue. An MR is typically linked to the issue at this point. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::in review` | Applied to indicate that all MRs required to close an issue are in review. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::blocked` | Applied if at any time during development the issue is blocked. For example: technical issue, open question to PM or PD, cross-group dependency. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::verification` | After the MRs in the issue have been merged, this label is applied signaling the issue needs to be verified in staging or production. |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::awaiting security release` | Applied after the security issue has passed verification, this label signals that it is ready but awaiting the next [monthly security release](https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/security-releases-development).|
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `In dev` | Set after work (including documentation) has begun on the issue. An MR is typically linked to the issue at this point. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `In review` | Set to indicate that all MRs required to close an issue are in review. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Blocked` | Set if at any time during development the issue is blocked. For example: technical issue, open question to PM or PD, cross-group dependency. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Verification` | After the MRs in the issue have been merged, this status is set signaling the issue needs to be verified in staging or production. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Awaiting security release` | Set after the security issue has passed verification, this status signals that it is ready but awaiting the next [monthly security release](https://gitlab.com/gitlab-com/gl-infra/readiness/-/tree/master/library/security-releases-development).|
 
 #### Description
 
 The develop and test phase is where we build the features, address bugs or technical debt and test the solutions before launching them. The DRI is directly responsible for [overall prioritization](/handbook/product/product-processes/) of a milestone, including bugs and maintenance work; however, the Engineering team is responsible for the implementation using the [engineering workflow](/handbook/engineering/workflow/#basics). Engineering owns the [definition of done](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done) and issues are not moved into the next phase until those requirements are met. Keep in mind that many team members are likely to contribute to a single issue and collaboration is key.
 
-This phase begins after work has been broken down, and [prioritized](/handbook/product/product-processes/) in Phase 1. Work is completed in priority order as set at the beginning of the milestone. The DRI will assign an issue to an engineer who is responsible for building the feature or addressing a bug or maintenance issue. An engineer can also self-serve and pick up the next priority order issue from the `workflow::ready for development` queue on their team's board. That engineer will update its `workflow::` label to indicate where it's position in the [development process](/handbook/engineering/workflow/#basics).
+This phase begins after work has been broken down, and [prioritized](/handbook/product/product-processes/) in Phase 1. Work is completed in priority order as set at the beginning of the milestone. The DRI will assign an issue to an engineer who is responsible for building the feature or addressing a bug or maintenance issue. An engineer can also self-serve and pick up the next priority order issue from the `Ready for development` queue on their team's board. That engineer will update the issue status to indicate where it's position in the [development process](/handbook/engineering/workflow/#basics).
 
-When an issue is in `workflow::in review`, the Application Security Engineer would help validate the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
+When an issue is in `In review` state, the Application Security Engineer would help validate the risk mitigations through the non-blocking [application security review process](/handbook/security/product-security/application-security/appsec-reviews/).
 
 Documentation for the work will be developed by the engineer and the Technical Writer (see [Documentation with code as a workflow](https://docs.gitlab.com/development/documentation/workflow/#documentation-with-code-as-a-workflow)). The Technical Writer should review the documentation as part of the development process. Items discovered during a documentation review should not block issues moving into the next phase. This may drive the creation of follow-on improvement MRs for the documentation, after release.
 
-After the feature code has been merged, the issue should be moved to `workflow::verification`.
-When an issue is in `workflow::verification`, the responsible engineer will [manually test the feature](/handbook/engineering/#manual-verification) in either the Staging or Production environment.
+After the feature code has been merged, the issue should be moved to `Verification` status.
+When an issue is in `Verification` state, the responsible engineer will [manually test the feature](/handbook/engineering/#manual-verification) in either the Staging or Production environment.
 
 *Note: Work deemed out-of-scope or incomplete by engineering is taken back into the [plan phase](#build-phase-1-plan) for refinement and rescheduling for completion.*
 
@@ -309,15 +340,15 @@ When an issue is in `workflow::verification`, the responsible engineer will [man
 
 Issue Status: `Closed`
 
-#### Required Labels
+#### Required Statuses
 
-| Label | Usage |
-|-------|-------|
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `workflow::complete` | Applied after the feature is deployed to production, any needed verification is complete, and the issue has been closed. |
+| Status | Usage |
+|--------|-------|
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> `Complete` | Set after the feature is deployed to production, and any needed verification is complete. |
 
 #### Description
 
-When the change becomes available in production and any needed verification is complete, the issue is closed and the `workflow::complete` label is added so stakeholders know work on it has been completed. Afterward, the DRI coordinates the [release post](/handbook/marketing/blog/release-posts/) and [dogfooding process](/handbook/product/product-processes/dogfooding-for-r-d/) when they apply.
+When the change becomes available in production and any needed verification is complete, the issue is set to `Complete` status so stakeholders know work on it has been completed. Afterward, the DRI coordinates the [release post](/handbook/marketing/blog/release-posts/) and [dogfooding process](/handbook/product/product-processes/dogfooding-for-r-d/) when they apply.
 
 #### Outcomes and Activities
 
@@ -325,7 +356,7 @@ When the change becomes available in production and any needed verification is c
 |----------|------------|
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Feature is available to GitLab.com hosted customers**: After it's deployed to production (and any feature-flags for it are enabled), the feature is launched and available to GitLab.com hosted customers. | - Code is deployed to production. <br/>- [Feature flag(s)](/handbook/product-development/how-we-work/product-development-flow/feature-flag-lifecycle/) enabled. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Feature is available to self-managed customers**: The feature will be available in the next scheduled release for self-managed customers to install. | - Code is included in the self-managed release, ([depending upon the cut-off](/handbook/engineering/releases/monthly-releases/#monthly-release-process)). |
-|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Stakeholders of a feature will know it's available in production** | - After the feature is deployed to production and any needed verification in production is completed, the development team will close the issue and add the `workflow::complete` label. <br/>- Product Manager may follow up with individual [stakeholders](/handbook/product/product-processes/#what-is-a-stakeholder) to let them know the feature is available. |
+|<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Stakeholders of a feature will know it's available in production** | - After the feature is deployed to production and any needed verification in production is completed, the development team will set the status to `Complete`. <br/>- Product Manager may follow up with individual [stakeholders](/handbook/product/product-processes/#what-is-a-stakeholder) to let them know the feature is available. |
 |<i class="fab fa-gitlab fa-fw" style="color:rgb(252,109,38); font-size:1.25em" aria-hidden="true"></i> **Customers will be informed about major changes**: When appropriate for a change, a release post item will be written and merged by the Product Manager. | - Product Manager follows the instructions in the [template](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/.gitlab/merge_request_templates/Release-Post.md), which will then cause it to appear on the [GitLab.com releases page](https://about.gitlab.com/releases/gitlab-com/) and be part of the release post. |
 |Continue Dogfooding process | - If the DRI wants to dogfood the feature and it's ready for internal consumption, the DRI [promotes it internally](/handbook/product/product-processes/dogfooding-for-r-d/). |
 | Experiment results and follow-up issue is created | For experiments, create a [follow-up issue](/handbook/engineering/development/growth/experimentation/#experiment-status) that will be where results of the test and next-steps are tracked. |
