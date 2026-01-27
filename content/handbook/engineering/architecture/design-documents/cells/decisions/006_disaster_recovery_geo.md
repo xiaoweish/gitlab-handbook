@@ -4,6 +4,8 @@ title: 'Cells ADR 006: Use Geo for Disaster Recovery'
 toc_hide: true
 ---
 
+**Note:** This ADR reflects an earlier approach. The current decision is documented in [024_disaster_recovery_cells.md](024_disaster_recovery_cells.md)
+
 ## Context
 
 We discussed whether we should use Geo for Disaster Recovery in [this issue](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/25246).
