@@ -465,3 +465,26 @@ Use [GRIT](https://docs.gitlab.com/runner/grit/) to manage runner infrastructure
 - **Limited adoption for Kubernetes.** GRIT is used primarily by internal teams (Dedicated, Demo Architecture) for VM-based deployments, though some external customers use it as well. The Helm chart is the most widely adopted method for deploying runners on Kubernetes.
 
 **Decision:** Not selected. GRIT's primary use case is VM-based runner deployments with scheduled releases. We need Kubernetes-native deployment for continuous delivery. Signed off by VP of Infrastructure Platforms.
+
+### Use Runway
+
+Use [Runway](/handbook/engineering/architecture/design-documents/runway/), GitLab's internal Platform as a Service, to deploy runner managers.
+
+**Pros:**
+
+- Internal platform already built and maintained by GitLab
+- Handles deployment, scaling, monitoring automatically
+- GitLab CI integration for deployments
+- Secrets management via Vault already integrated
+
+**Cons:**
+
+- **Stateless services only.** Runway targets "satellite services that are stateless and thus can be autoscaled." Runner managers maintain state (connections to Docker Machine VMs, in-progress jobs) and require long graceful shutdown periods (3-4 hours).
+
+- **Cloud Run runtime limitations.** Runway uses Cloud Run, which has strict timeout limits. Runner managers need `terminationGracePeriodSeconds` of 3-4+ hours for graceful shutdown. Cloud Run has a max request timeout of 60 minutes.
+
+- **Wrong execution model.** Runway expects services that expose HTTP endpoints, respond to incoming requests, and scale based on request concurrency. Runner managers are the opposite: they poll the GitLab API for jobs and push work outward to Docker Machine VMs. Request-based autoscaling doesn't make sense for this workload.
+
+- **Network complexity.** Runner managers need direct network access to Docker Machine subnets in multiple GCP projects. Runway's Cloud Run runtime operates in its own managed environment.
+
+**Decision:** Not selected. Runway is designed for stateless HTTP services, not long-running infrastructure components with complex networking requirements.
