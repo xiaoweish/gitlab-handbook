@@ -2,6 +2,12 @@
 title: "Internal Releases"
 ---
 
+## Internal Release Policy
+
+Internal releases follow the same policy constraints as [patch releases](/handbook/engineering/releases/patch-releases/#patch-release-policy): they contain **critical bug fixes and security fixes only**—not features, not feature flag enables, not incomplete work.
+
+For the general release policy framework including ownership, exception process, and escalation paths, see the [Release Policy](/handbook/engineering/releases/#release-policy) section.
+
 ## Internal release overview
 
 Internal Releases are private releases of GitLab for our single-tenant SaaS instances. They allow us to remediate
@@ -22,8 +28,33 @@ Internal releases are performed according to a specific criteria:
 * Target the current minus one (N-1) and current minus two (N-2) GitLab versions
 * Deliver fixes through a private channel before public disclosure
 
-If you’re a GitLab engineer looking to fix a high-severity via an internal release, please follow the steps on the
+If you're a GitLab engineer looking to fix a high-severity via an internal release, please follow the steps on the
 [internal release runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/internal-releases/engineers.md?ref_type=heads).
+
+### Relationship to Other Release Types
+
+Internal releases follow the same process as [patch releases](/handbook/engineering/releases/patch-releases/) but serve a different purpose:
+
+* Both use stable branches created during [monthly releases](/handbook/engineering/releases/monthly-releases/)
+* Internal releases deliver fixes to GitLab Dedicated *before* public patch releases
+* After an internal release, the same fixes are included in the next scheduled patch release for all self-managed customers
+
+### Timeline
+
+Internal releases have two phases with different time characteristics:
+
+| Phase | Duration | Notes |
+|-------|----------|-------|
+| **Request and approval** | Variable | Depends on issue severity validation, stakeholder availability, and fix readiness |
+| **Execution** | ~8 hours | Once approved and fix is ready, Release Managers can complete the release process |
+
+The request phase includes:
+* Issue detection and severity assessment
+* Stakeholder notification and alignment
+* Fix development and validation on GitLab.com
+* Backport preparation with passing pipelines
+
+Only after these prerequisites are met can Release Managers begin the ~8 hour execution phase.
 
 ## Internal release process
 
@@ -45,7 +76,7 @@ An internal release has the following phases:
 
 3. **GitLab.com remediation**:
    * The group relevant to the vulnerability/bug prepares the security fix on the GitLab security repositories.
-   * Release managers merge the fix to the GitLab default branch.
+   * Release Managers merge the fix to the GitLab default branch.
    * The high-severity fix is deployed to GitLab multi-tenant production environment (GitLab.com).
    * In case of a vulnerability, the [AppSec team](/handbook/security/product-security/application-security/#contacting-us)
      verifies that the vulnerability/bug has been remediated on GitLab.com.
@@ -53,7 +84,7 @@ An internal release has the following phases:
 4. **Backports**: Security merge requests targeting N-1 and N-2 stable branches are prepared by the relevant group
    associated with the vulnerability/bug.
    * Engineers ensure the backports are ready to be merged (approvals, green pipelines, etc).
-   * Once the backports are ready to be merged, release managers merge them into the stable branches.
+   * Once the backports are ready to be merged, Release Managers merge them into the stable branches.
 
 5. **Release**: The internal CNG images and Omnibus packages are built and uploaded to the pre-release channel.
 

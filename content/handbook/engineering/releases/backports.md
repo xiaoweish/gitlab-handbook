@@ -17,7 +17,7 @@ graph TD
     C -->|Yes| F[Patch Release]
     click C "https://docs.gitlab.com/policy/maintenance/#maintained-versions"
     click E "/handbook/engineering/releases/backports/#what-if-my-backport-is-not-covered-by-the-maintenance-policy"
-    click F "/handbook/engineering/releases/#patch-releases-overview"
+    click F "/handbook/engineering/releases/patch-releases/"
 
 ```
 
@@ -52,24 +52,24 @@ You can check the [Maintenance Policy](https://docs.gitlab.com/ee/policy/mainten
 
 ### What if my backport is not covered by the maintenance policy?
 
-If your backport is not covered by the maintenance policy then it is not guaranteed. However, we realize that there is sometimes a need to backport a fix to more than one stable release, depending on the severity of the bug. Backports that are outside of the maintenance policy are performed at the sole discretion of the [Release Managers](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/#delivery-domain-ownership-between-delivery-teams) .
+Backports to versions outside the [maintenance policy](https://docs.gitlab.com/policy/maintenance/#maintained-versions) are exceptions and require VP approval. This follows the same [exception process](/handbook/engineering/releases/#exception-process) as other release policy exceptions.
 
-You can request a backport by:
+To request a backport exception:
 
-1. Raising an MR to the stable branches that you want to backport to
-1. Ensuring that the pipelines are green and no new issues are introduced
-1. Raising a [backport request](https://gitlab.com/gitlab-org/release/tasks/-/issues/new?issuable_template=Backporting-request) in the [release/tasks](https://gitlab.com/gitlab-org/release/tasks) repository
-1. PM DRI shares business impact analysis and justification for exception on backport request
-1. Release Managers will accept or reject the backport request based on criteria including
-    1. Estimated severity of the bug
-    1. Estimated priority of the bug
-    1. Potentially incurring data loss and/or security breach.
-    1. Potentially affecting one or more strategic accounts due to a proven inability by the user to upgrade to a [maintained version](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
-    1. Impact to other planned release tasks
-1. Wait for confirmation and approval from the RMs
+1. Raise an MR to the stable branches that you want to backport to
+1. Ensure that the pipelines are green and no new issues are introduced
+1. Raise a [backport request](https://gitlab.com/gitlab-org/release/tasks/-/issues/new?issuable_template=Backporting-request) in the [release/tasks](https://gitlab.com/gitlab-org/release/tasks) repository
+1. **Requestor** documents business justification including:
+    * Estimated severity and priority of the bug
+    * Potential for data loss and/or security breach
+    * Customer impact and why upgrading to a [maintained version](https://docs.gitlab.com/policy/maintenance/#maintained-versions) is not feasible
+1. **Requestor** escalates to their Director/VP for sponsorship
+1. **Sponsoring Director/VP** requests exception from VP of Infrastructure or VP of Development
+1. **Approving VP** provides written approval
+1. Release Managers execute only after receiving written approval
 1. Communicate to your stakeholders if/when the release is available on our [releases blog](https://about.gitlab.com/releases/categories/releases/)
 
-Please note that this is done on a case by case basis and not covered by any of our Maintenance Policies or releases.
+Backport exceptions are evaluated on a case-by-case basis and are not guaranteed.
 
 ## Backports FAQ
 

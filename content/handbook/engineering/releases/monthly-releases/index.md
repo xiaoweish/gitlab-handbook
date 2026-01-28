@@ -2,11 +2,25 @@
 title: "Monthly releases"
 ---
 
+## Monthly Release Policy
+
+Monthly releases are the vehicle for delivering new features, bug fixes, and performance improvements to self-managed customers. Unlike [patch releases](/handbook/engineering/releases/patch-releases/) and [internal releases](/handbook/engineering/releases/internal-releases/), monthly releases can include new functionality.
+
+For the general release policy framework including ownership, exception process, and escalation paths, see the [Release Policy](/handbook/engineering/releases/#release-policy) section.
+
 ## Monthly release overview
 
 The monthly release is a [semver](https://semver.org) versioned package containing changes from many successful [deployments on GitLab.com](/handbook/engineering/deployments-and-releases/deployments/). Users on GitLab.com, therefore, receive features and bug fixes earlier than users of self-managed installations.
 
 The [deployments and releases page](/handbook/engineering/deployments-and-releases/) details how the two processes work together.
+
+### Relationship to Other Release Types
+
+Monthly releases create the foundation for all other release types:
+
+* **Stable branches** are created when the release candidate is tagged, forming the basis for patch and internal releases
+* **[Patch releases](/handbook/engineering/releases/patch-releases/)** are cut from these stable branches to deliver bug and security fixes to self-managed customers
+* **[Internal releases](/handbook/engineering/releases/internal-releases/)** use the same stable branches to deliver critical fixes to GitLab Dedicated before public disclosure
 
 ## Monthly release schedule
 
@@ -22,15 +36,46 @@ Overview of the steps involved on the monthly release process:
 
 * [Diagram source](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit#slide=id.g2951f7d5d31_1_0)
 
+### Release Steps and Timings
+
+#### Release Preparation (1-2 weeks before Tag Day)
+
+| Step | Duration | Purpose |
+|------|----------|---------|
+| Post-deploy migrations | 30-60 min | Execute pending database migrations on GitLab.com |
+| RC pipeline verification | ~120 min | Build and test release candidate packages |
+
+#### Tag Day (Third Wednesday)
+
+| Step | Duration | Purpose |
+|------|----------|---------|
+| Stable branch verification | 15-30 min | Verify branch status and mirror synchronization |
+| Version tagging | 5-10 min | Create official version tag (e.g., 18.8.0) |
+| Package building | ~90 min | Build Omnibus packages for all platforms |
+| Container image builds | 30-45 min | Build CE, EE, UBI, and FIPS container images |
+| Release environment deployment | 20-30 min | Deploy to release.gitlab.net for customer testing |
+| QA update scenario | 30-60 min | Test upgrade path from previous version |
+
+#### Release Day (Third Thursday)
+
+| Step | Duration | Purpose |
+|------|----------|---------|
+| Pre-release validation | 30-45 min | Final verification of all packages |
+| Release publication | 10-15 min | Publish packages and announce release (13:00 UTC) |
+| Post-release verification | 15-30 min | Confirm packages available in public repositories |
+| Release finalization | 5-10 min | Update tracking systems and close release |
+
+### Process Stages
+
 The end-to-end process consists on the following stages:
 
 1. **First steps** - Initial steps to setup the monthly release, including setting up the release schedule and the deployment cadence.
 1. **GitLab.com deployments** - From the start of the milestone up to one week before the release date, GitLab.com receives multiple
     deployments per day. For application changes to be included in a monthly release they need to be successfully deployed to GitLab.com.
 1. **Release candidate** - A test [release candidate (RC)](#what-is-a-release-candidate-and-when-are-they-created) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
-    tested and deployed to the [pre environment](/handbook/engineering/infrastructure-platforms/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
+    tested and deployed to the [pre environment](/handbook/engineering/infrastructure-platforms/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [Release Managers](https://about.gitlab.com/community/release-managers/) will
     announce the final commit to be included in the release.
-1. **Tag** - Release managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure-platforms/environments/#release).
+1. **Tag** - Release Managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure-platforms/environments/#release).
 1. **Release** - On the release day, the release packages are published.
 
 ### Timelines
@@ -128,7 +173,7 @@ The metrics used to display this information are updated automatically throughou
 
 #### Slack announcements on #releases channel
 
-In the runup to the [release date](/handbook/engineering/releases/), release managers will announce the final commit to make it
+In the runup to the [release date](/handbook/engineering/releases/), Release Managers will announce the final commit to make it
 into the release. Such notifications are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
 
 > :mega: The stable branch has been created and the release candidate is tagged. Barring any show-stopping issues, this is the final commit to be released on the 21st. https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
@@ -137,7 +182,7 @@ Merge Requests that have been included in the monthly release will receive [a la
 
 ## Frequently Asked Questions
 
-### Who are the release managers for release X?
+### Who are the Release Managers for release X?
 
 You can find this out by taking a look at the [GitLab Release Managers](https://about.gitlab.com/community/release-managers/) schedule.
 
@@ -164,12 +209,12 @@ best option is to join one of the following Slack channels:
 Release candidates are deployed to [`pre.gitlab.com`](/handbook/engineering/infrastructure-platforms/environments/#pre) for both automated and
 manual testing.
 
-### Will release managers create a release candidate earlier if I ask them to?
+### Will Release Managers create a release candidate earlier if I ask them to?
 
-It is up to a release manager to decide when to create a release candidate,
+It is up to a Release Manager to decide when to create a release candidate,
 taking into account the state of deployments and GitLab.com.
 
-Please do not message a release manager in private about release-related
+Please do not message a Release Manager in private about release-related
 questions or requests. Instead, post your request/question in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B)
 channel.
 
