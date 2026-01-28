@@ -16,3 +16,4 @@ The current Cloud Connector Architecture is documented on the [architecture page
 ## Decisions
 
 - [AUTH-001: Use load balancer as single entry point](decisions/auth_001_lb_entry_point.md)
+- [AUTH-002: New Auth architecture integration](decisions/auth_002_new_auth_architecture.md)
