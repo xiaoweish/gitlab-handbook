@@ -25,7 +25,7 @@ release process (monthly, patch or internal).
 ## Characteristics
 
 - Stable branch permissions are based on the [maintenance policy](https://docs.gitlab.com/policy/maintenance/). Stable branches associated with
-the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions) are opened to GitLab maintainers for merging while older stable branches are limited to release managers.
+the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions) are opened to GitLab maintainers for merging while older stable branches are limited to Release Managers.
 - To account for security fixes and [release environments](https://gitlab.com/gitlab-com/gl-infra/release-environments), security repositories represent the SSOT for stable branches.
 - Tests on stable branches are the same on canonical, security and dev repositories. With the exception
 of release environments that are only available on the GitLab security repository.

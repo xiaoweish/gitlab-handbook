@@ -2,12 +2,38 @@
 title: "Patch Releases"
 ---
 
-## Patch release overview
+## Patch Release Policy
+
+Patch releases follow [semantic versioning](https://semver.org/): **patch versions contain bug fixes only and are safe to auto-upgrade**. Many customers apply patch releases with minimal testing because they trust this guarantee.
+
+### What Patch Releases Include
+
+* Bug fixes for [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions)
+* Security fixes for all maintained versions
+* Performance regressions introduced in recent releases
+
+### What Patch Releases Do NOT Include
+
+* New features or feature flag enables
+* Incomplete work that "needs to ship"
+* Changes requested due to missed monthly release deadlines
+
+This policy exists to protect customers. It is not negotiable based on business pressure. For the general release policy framework including ownership, exception process, and escalation paths, see the [Release Policy](/handbook/engineering/releases/#release-policy) section.
+
+## Patch Release Overview
 
 Patch releases are performed according to the [GitLab Maintenance Policy](https://docs.gitlab.com/ee/policy/maintenance.html)
 in order to backport bug fixes and security fixes to the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
 
-Patches that are outside of our maintenance policy must be requested and agreed upon by the release managers and the requester (see [backporting to versions outside the maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for details). Refer to the [list of maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
+### Relationship to Other Release Types
+
+Patch releases build on the stable branches created during [monthly releases](/handbook/engineering/releases/monthly-releases/):
+
+* Fixes must first be deployed to GitLab.com before inclusion in a patch release
+* Backports target the stable branches for [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions)
+* Security fixes included in patch releases may also be delivered earlier to GitLab Dedicated via [internal releases](/handbook/engineering/releases/internal-releases/)
+
+Patches that are outside of our maintenance policy must be requested and agreed upon by the Release Managers and the requester (see [backporting to versions outside the maintenance policy](https://docs.gitlab.com/ee/policy/maintenance.html#backporting-to-older-releases) for details). Refer to the [list of maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
 
 Patch releases are prepared in parallel with regular GitLab.com deployments so that continuous deployment is not blocked. In this way we can apply security fixes to GitLab.com instances before the public release.
 
@@ -23,7 +49,19 @@ For GitLab team members looking to prepare backports, refer to the [Patch releas
 
 ## Patch release cadence
 
-Patch releases are scheduled twice a month on the Wednesdays before and after the monthly release week. These are best-effort dates and they might be subject to change.
+Patch releases are scheduled twice a month, targeting the Wednesdays before and after the [monthly release](/handbook/engineering/releases/monthly-releases/#monthly-release-schedule) (third Thursday). Exact dates vary each month and are best-effort targets that may shift based on operational needs.
+
+For upcoming patch release dates, check the [Release Information dashboard](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1) (internal).
+
+### SLO/SLA Commitments
+
+| Metric | Target |
+|--------|--------|
+| Bug fix release | Within 2 weeks |
+| Critical bug remediation | Within 1 week |
+| High-severity vulnerability | Within 30 days |
+
+Planned patch releases are scheduled to meet these targets without requiring emergency releases. For detailed vulnerability remediation SLAs, see [Security Remediation SLAs](/handbook/security/product-security/vulnerability-management/sla/).
 
 ## Patch release types
 
@@ -40,7 +78,7 @@ At GitLab, there are two types of patch releases processes:
    [`critical` vulnerabilities](/handbook/security/product-security/vulnerability-management/sla/) will be considered critical patches.
 1. **Unplanned**: An immediate patch required outside of the planned patch release cadence to mitigate a high-severity (critical) vulnerability. These ad-hoc patches
    are the result of an incident, they require a [security RCA](/handbook/security/root-cause-analysis/) done by the team that introduced the high-severity vulnerability and forced an unplanned release. The AppSec
-   team is responsible for assessing the vulnerability, working with engineering to decide on the best approach to resolve it and coordinating with release managers
+   team is responsible for assessing the vulnerability, working with engineering to decide on the best approach to resolve it and coordinating with Release Managers
    on a timeline for the release.
 
 ## Patch release process
@@ -68,19 +106,19 @@ the respective [maintained versions](https://docs.gitlab.com/policy/maintenance/
   * A backport MR for each intended version. In most cases this will mean 4 MRs to cover each supported version. Each MR must have passing pipelines, required approvals and be assigned to the release bot for processing.
   * The `~"security-target"` label is applied. This will automatically review the issue and link it to the security tracking issue if it is ready.
 
-Two days before the planned due date, release managers start the patch release process, they make sure that
+Two days before the planned due date, Release Managers start the patch release process, they make sure that
 all prepared bug and security fixes are safely released. Deployments to GitLab.com run in parallel.
 
 A patch release has the following phases:
 
-* **Step 2: First steps** Release preparation begins when release managers run the `prepare` chatops command to create the new release task issue to guide the patch release. From here they follow the checklist to complete the initial set up and communication issues needed to prepare the release.
+* **Step 2: First steps** Release preparation begins when Release Managers run the `prepare` chatops command to create the new release task issue to guide the patch release. From here they follow the checklist to complete the initial set up and communication issues needed to prepare the release.
 * **Step 3: Early Merge Phase** - Release Managers deploy security fixes to GitLab.com. Fixes with the `~"security-target"` label that are linked to the security tracking issue will have the MR targeting the default branch merged. This allows fixes to be deployed to GitLab.com before they are released to self-managed users.
 * **Step 4: Merge backports** - The day before the release due date, backports with security fixes targeting the supported versions are merged. At this point, everything included in the patch must be deployed to GitLab.com, and backports must apply to all stable branches.
-* **Step 5: Release preparation*** -  When all fixes are deployed and merge, Release managers prepare and test the packages.
-  * **Step 5a: Tag** - Release managers tag new patch release packages for the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
+* **Step 5: Release preparation*** -  When all fixes are deployed and merge, Release Managers prepare and test the packages.
+  * **Step 5a: Tag** - Release Managers tag new patch release packages for the [maintained versions](https://docs.gitlab.com/policy/maintenance/#maintained-versions).
   * **Step 5b: Deploy** - The patch release package is deployed and tested to the GitLab release instance.
-  * **Step 5c: Release** - Release managers publish the packages associated with the patch release.
-* **Step 6: Final steps** - At this point patch release packages are available to all users. Release managers wrap up the final steps of the patch release.
+  * **Step 5c: Release** - Release Managers publish the packages associated with the patch release.
+* **Step 6: Final steps** - At this point patch release packages are available to all users. Release Managers wrap up the final steps of the patch release.
   * **Step 6a**: Patch release blog post is published
   * **Step 6b**: Default branches, stable branches, and tags are synced from Security to Canonical to return to our default state of working in the open.
 
@@ -134,6 +172,6 @@ Once a security merge request has been merged, it's not advisable to revert it f
 
 If a security vulnerability introduced a non-vulnerability bug, in most cases, the appropriate path forward is to fix the issue in the canonical repository (after the patch release has been published).
 
-If a security vulnerability introduced a high severity non-vulnerability bug, engage with AppSec and release managers to coordinate next steps.
+If a security vulnerability introduced a high severity non-vulnerability bug, engage with AppSec and Release Managers to coordinate next steps.
 
 For more information, see [How to Mitigate Bugs Introduced by Security Merge Request](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/bugs_introduced_by_security_merge_request.md) runbook.
