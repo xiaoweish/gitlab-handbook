@@ -4,9 +4,10 @@ title: "Secret Detection Metrics"
 
 ## Overview
 
-This page documents the process a member of the Secure: Secret Detection team should use to add metrics to capture product insights for the features we develop.
+This page documents the process a member of the Secure: Secret Detection team should use to add
+metrics to capture product insights for the features we develop.
 
-You should this guide to help you understand the 2 different types of metrics we
+You should use this guide to help you understand the different types of metrics we
 can use, when to use each one, and give you a jumpstart in implementing them.
 
 ### Metrics workflow
@@ -26,9 +27,9 @@ For our use cases, we utilize Internal Tracking Events or Database Metrics
 (formerly Service Ping) depending on the situation:
 
 - Internal Tracking Events are good for capturing _events_ that occur but aren't
-stored in the database. E.g., a user clicks a specific button.
+stored in the database. For example, a user clicks a specific button.
 - Database metrics are useful when the data you want _is_ stored in the database
-in some way that can be extracted with the right query. E.g., the nubmer of
+in some way that can be extracted with the right query. For example, the number of
 projects that have a setting enabled.
 
 The Analytics Instrumentation team has great documentation
@@ -77,9 +78,8 @@ You should utilize them in that order when possible, i.e., `label` before
 #### Process for adding
 
 You should follow the process Analytics Instrumentation has defined in the [quick start guide](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/quick_start.html#quick-start-for-internal-event-tracking).
-linked docs.
 
-TL;DR Run the `ruby scripts/internal_events/cli.rb` CLI tool and follow the
+Run the `ruby scripts/internal_events/cli.rb` CLI tool and follow the
 prompts. The event definition is necessary for the code to know what
 events to output and the metric definition is what Snowflake and Tableau will
 make available given the events.
@@ -99,7 +99,6 @@ it_behaves_like 'internal event tracking' do
     ...
     subject
 end
-
 ```
 
 Unlike in the implementation file, when using the shared example in the specs,
@@ -162,7 +161,6 @@ that can be used to create the necessary classes:
 rails generate gitlab:usage_metric CountIssues --type database --operation distinct_count
         create lib/gitlab/usage/metrics/instrumentations/count_issues_metric.rb
         create spec/lib/gitlab/usage/metrics/instrumentations/count_issues_metric_spec.rb
-
 ```
 
 The simplest way to implement the metric is to call the class-level `#operation` and `#relation` methods.
@@ -213,6 +211,77 @@ data_source: 'database' }
 
 `time_frame` should match the value in the dictionary for the metric that was
 defined, i.e., `7d`, `28d`, or `all`.
+
+## CI-based analyzer observability metrics
+
+This section covers adding observability metrics to the
+[Secret Detection analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/secrets).
+
+For architecture and design considerations, see
+[Tutorial: Add observability metrics to a CI-based analyzer](/handbook/engineering/development/sec/secure/analyzer-observability-metrics/).
+
+### Adding observability events
+
+```plaintext
+observability/
+├── event.go      # Event interface
+├── scan.go       # ScanMetrics, ScanEvent
+└── <new>.go      # New event types
+```
+
+1. Create `observability/<name>.go` with `Metrics` struct (data collection) and `Event` struct
+   (JSON output).
+1. Add metrics field to `analysis` struct in `analyzer.go` and initialize in `NewAnalysis()`.
+1. Add event to the `Events` slice in `Serialize()`.
+1. Collect data during the scan in `analyze.go`.
+
+### Event design guidance
+
+- Create multiple events rather than using many extra properties. JSON columns with extra
+  properties are slower to query.
+- Use `label`, `property`, and `value` columns for common dimensions.
+- To join related events, include a scan UUID in a column value (for example, `property`).
+
+### Register the event
+
+Events require a corresponding definition in the GitLab monolith and must be added to the
+backend allow list. Only allowed events are processed.
+
+1. Create event definition in `config/events/` or `ee/config/events/`.
+1. Update the allow list in
+   [ProcessScanEventsService](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/services/security/process_scan_events_service.rb#L9).
+1. Add an rspec test using actual report output from the analyzer.
+
+For more information, see
+[Quick start for internal event tracking](https://docs.gitlab.com/ee/development/internal_analytics/internal_event_instrumentation/quick_start.html).
+
+### Validation
+
+After deployment:
+
+1. Query Snowflake to verify events are collected correctly.
+1. Check Sentry for exceptions during report processing.
+1. Request dashboard creation from the Analytics Instrumentation team.
+
+### Current implementation
+
+The Secret Detection analyzer emits the `collect_secret_detection_scan_metrics_from_pipeline` event.
+
+| Field | Description |
+|-------|-------------|
+| `event` | Event name. Always `collect_secret_detection_scan_metrics_from_pipeline`. |
+| `time_s` | Scan duration in seconds. |
+| `exit_code` | Gitleaks exit code. `0` for success, non-zero for errors or findings. |
+| `git_strategy` | Git fetch strategy: `FetchRange`, `FetchAll`, or `NoFetch`. |
+| `commit_count` | Number of commits scanned. Zero for directory scans. |
+| `bytes_scanned` | Approximate bytes scanned by Gitleaks. |
+| `leaks_found` | Number of secrets detected. |
+| `repo_size_kb` | Repository size in kilobytes. |
+| `error_message` | Error message if the scan failed. |
+
+### Related merge requests
+
+- [Add observability metrics to Secret Detection analyzer](https://gitlab.com/gitlab-org/security-products/analyzers/secrets/-/merge_requests/428)
 
 ## Viewing and analyzing
 

@@ -35,6 +35,17 @@ It is important to delineate who the EM and PM DRIs are for every functionality,
 
 Product direction can be found on the [Sec Section Product Direction](https://about.gitlab.com/direction/security/) handbook page.
 
+## Sec Section Resources
+
+The following resources provide guidance for common development patterns across Sec Section teams:
+
+### Observability
+
+- [Tutorial: Add observability metrics to a CI-based analyzer](/handbook/engineering/development/sec/secure/analyzer-observability-metrics/) -
+  Step-by-step guide for implementing the decentralized events pattern in security analyzers.
+- [Secret Detection metrics](/handbook/engineering/development/sec/secure/secret-detection/metrics/) -
+  Guide for adding metrics to the Secret Detection analyzer and GitLab monolith.
+
 ## Project Setup
 
 Keeping our projects organized is very important for productivity and maintainability.
